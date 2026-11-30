@@ -35,7 +35,9 @@ projects/<slug>/
 4. `python -m pipeline compose <slug> --check` → shot timings + retention warnings. Fix them.
 5. Generate images and animations (prompt style and reference ids are in `channels/<channel>/channel.yaml`).
 6. `python -m pipeline episode <slug> --until 90` → a test section; without `--until` → the full episode.
-   Rendering runs at about 6 minutes per minute of video on 2 CPUs. Run it in the background.
+   Rendering runs at about 3 minutes per minute of video on 4 CPUs (every CPU is a HyperFrames worker; the
+   'auto' setting used too few and took ~5–6). Run it in the background. Before any full render: check that every
+   source exists and is a real file (the composer refuses non-image 'photos'), and render the opening 90 s first.
 
 ### B. Stock-footage documentaries (FFmpeg) — `styles/*.yaml`, `projects/<slug>/project.yaml`
 1. `python -m pipeline new <slug> --style documentary --title "..."`, write `script.md`

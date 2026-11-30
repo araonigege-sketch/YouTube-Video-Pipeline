@@ -646,7 +646,11 @@ def run(P: Path, do_render=True, log=print) -> Path:
     a, b = edit["range"]
     out = P / "out" / f"{P.name}_{int(a)}-{int(b)}s.mp4"
     out.parent.mkdir(exist_ok=True)
-    render(P / "build/hf", out, fps=ch["fps"], quality="high", log=log)
+    if "--segmented" in sys.argv:                  # optional; see pipeline.hf.render_segmented
+        from pipeline.hf import render_segmented
+        render_segmented(P / "build/hf", out, fps=ch["fps"], quality="high", log=log)
+    else:
+        render(P / "build/hf", out, fps=ch["fps"], quality="high", log=log)
     log(f"rendered {out}")
     return out
 
