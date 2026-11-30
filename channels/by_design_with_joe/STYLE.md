@@ -65,6 +65,7 @@ follows. Keep the two style guides in step: when the owner adds a rule for Mr. D
   - **One use per clip is the norm.** A second use needs `reuse: <why it fits this line too>` on the shot. `compose --check` warns on any second use without it. Need more cuts in a long line? Search for more clips that fit; don't recycle.
   - **Named things get the real thing.** When a line names a building, company, port, ship, place or person (MSC's Geneva headquarters, a terminal, a vessel), search for that exact subject first: Openverse, Commons categories, Flickr, the company's press/media pages, news photos, or ask the owner. Generic footage is only for generic lines. Ep3 showed generic Geneva on "headquarters to Geneva" without searching for the building.
   - **Before the full render, review the shot list line by line** (the words, then what the clip shows) and replace every shot that only roughly fits.
+- **YouTube as a source (owner, 2026-11-30):** `python -m pipeline.yt` (yt-dlp). Use it for the real thing a line names: Creative Commons videos, public-domain government footage (NOAA, Navy, Coast Guard), company/port press footage, and boxed news moments of a few seconds (flag each one to the owner). Never standard-licence footage without a recorded permission (`--allow`).
 - **The close:** end on a cinematic ship carrying goods across open water (dusk or night if it's the most cinematic).
 
 ## Mr. Davos blueprint (applies in full)

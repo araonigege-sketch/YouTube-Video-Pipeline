@@ -69,6 +69,9 @@ projects/<slug>/
   rendition (often the original). Openverse also finds Commons-hosted files' Flickr originals, which helps while Wikimedia 429s.
 - Openverse's audio index (`/v1/audio/?q=...&source=wikimedia_audio`) confirms a Kevin MacLeod track's Commons licence when Commons itself refuses.
 - API keys come from environment secrets (`ELEVENLABS_API_KEY`, `PIXABAY_API_KEY`); never ask for them in chat.
+- YouTube footage: `python -m pipeline.yt search "<q>" [--cc]` / `get <slug> <url> [--from S --to E] [--allow "<why>"]` (yt-dlp).
+  Only CC BY videos, public-domain government channels, company press footage or owner-cleared clips; standard-licence
+  videos are refused without `--allow`. Needs www.youtube.com, youtube.com, i.ytimg.com and *.googlevideo.com allowed (owner adds them in Settings).
 - fal.ai: NOT used. The owner decided (2026-11-30) no AI-generated images or footage in any video.
 - ElevenLabs voiceovers: `python -m pipeline.eleven <project> [--verify] [--redo N]` (voice + model in episode.yaml `tts:`). Word times come from ElevenLabs alignment, so no `align` step.
 
