@@ -460,7 +460,7 @@ text:
   - {at: "The second is freight rates", dur: 3.4, kind: label, text: "2 · *Freight rates*"}
   - {at: "The third is age", dur: 3.4, kind: label, text: "3 · *Age & regulation*"}
   - {at: "And the fourth is disruption", dur: 3.4, kind: label, text: "4 · *Disruption*", sub: "Tariffs · wars · the Red Sea"}
-  - {at: "transferred ownership of the company", dur: 4.4, kind: label, text: "*Diego* & *Alexa* Aponte", sub: "Group president · Group CFO"}
+  - {at: "to his son Diego", dur: 7.8, kind: label, text: "*Diego* & *Alexa* Aponte", sub: "Group president · Group CFO"}
   - {at: "One second-hand ship in 1970", dur: 3.0, kind: label, text: "*1970* · one second-hand ship"}
   - {at: "A ship that used to work", dur: 3.0, kind: label, text: "*2022* · a ship that worked for Maersk"}
   - {at: "More than a thousand ships today", dur: 3.0, kind: label, text: "*Today* · 1,000+ ships"}
