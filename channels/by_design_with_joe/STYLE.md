@@ -58,11 +58,7 @@ follows. Keep the two style guides in step: when the owner adds a rule for Mr. D
   Courts: look for real cinematic courtroom or court-building footage before falling back to the gavel-on-desk cliché.
 - **"Max twice" is a ceiling, not a target.** Use a clip once unless the second use truly fits; don't repeat
   handshakes, money stacks and other generic shots. Find a fresh fitting shot instead.
-- **AI generation (fal.ai) is a backup only (owner, 2026-11-27).** Real footage (Pexels, Pixabay, archives), public
-  domain and news sources come first. Use fal.ai only where real sources can't show an essential, cinematic moment
-  (a ship cracking in two, containers floating or on the seabed, cargo washing ashore, an ancient scene) and it would
-  tighten retention. A few moments per episode at most, and none if the episode doesn't need them. Keep generated shots
-  photoreal and period-correct; never use them to fake a real news photo, a named person or a specific real event's record.
+- **No AI-generated images or footage (owner, 2026-11-30; replaces the 2026-11-27 fal.ai backup rule).** Only real footage, archive/public-domain photos and news sources. Where nothing real exists, use a pencil page or text on footage.
 - **The close:** end on a cinematic ship carrying goods across open water (dusk or night if it's the most cinematic).
 
 ## Mr. Davos blueprint (applies in full)

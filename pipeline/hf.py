@@ -53,6 +53,10 @@ class Composition:
         src = Path(src)
         if not src.exists():
             raise PipelineError(f"missing media: {src}")
+        if sub == "img" and src.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp"):
+            head = src.read_bytes()[:16]          # a failed download (e.g. a 429 error page) saved under an image name
+            if not (head.startswith(b"\xff\xd8") or head.startswith(b"\x89PNG") or head[8:12] == b"WEBP"):
+                raise PipelineError(f"not an image (failed download?): {src}")
         rel = f"assets/{sub}/{src.name}"
         if rel not in self._assets:
             shutil.copy(src, self.out / rel)
