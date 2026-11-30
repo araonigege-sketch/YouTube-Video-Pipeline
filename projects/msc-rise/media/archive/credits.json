@@ -1,0 +1,38 @@
+{
+ "news_fw_2m": {
+  "title": "FreightWaves, 25 Jan 2023: Container shipping shake-up: Maersk, MSC terminating 2M in 2025",
+  "credit": "",
+  "page": "https://www.freightwaves.com/news/container-shipping-shake-up-maersk-msc-terminating-2m-in-2025",
+  "license": "news screenshot (boxed; outlet credited on screen)"
+ },
+ "news_gc_bollore": {
+  "title": "gCaptain, 21 Dec 2022: MSC Completes Bollor\u00e9 Africa Acquisition",
+  "credit": "",
+  "page": "https://gcaptain.com/msc-completes-bollore-africa-acquisition/",
+  "license": "news screenshot (boxed; outlet credited on screen)"
+ },
+ "news_gc_spree": {
+  "title": "gCaptain / The Loadstar, 29 Jun 2021: MSC Continues \u2018Insatiable\u2019 Containership Buying Spree",
+  "credit": "",
+  "page": "https://gcaptain.com/msc-continues-insatiable-containership-buying-spree/",
+  "license": "news screenshot (boxed; outlet credited on screen)"
+ },
+ "news_gc_standalone": {
+  "title": "gCaptain / Bloomberg, 12 Sep 2024: MSC CEO Vows to Stand Alone as Global Shipping Rivals Team Up",
+  "credit": "",
+  "page": "https://gcaptain.com/msc-ceo-vows-to-stand-alone-as-global-shipping-rivals-team-up/",
+  "license": "news screenshot (boxed; outlet credited on screen)"
+ },
+ "news_gc_toft": {
+  "title": "gCaptain, 15 Nov 2019: Report: Maersk\u2019s Former Head of Operations Appointed CEO of MSC",
+  "credit": "",
+  "page": "https://gcaptain.com/report-maersks-former-head-of-operations-appointed-ceo-of-msc/",
+  "license": "news screenshot (boxed; outlet credited on screen)"
+ },
+ "c_irina": {
+  "title": "MSC IRINA TRIVANDRUM PORT HD",
+  "credit": "Giridharseeman, CC0 (Wikimedia Commons)",
+  "page": "https://commons.wikimedia.org/wiki/File:MSC_IRINA_TRIVANDRUM_PORT_HD.jpg",
+  "license": "CC0"
+ }
+}

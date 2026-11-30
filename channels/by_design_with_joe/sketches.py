@@ -763,3 +763,185 @@ def p_depth(c, s, t0, t1):
         sh.text(n["t"], n.get("x", X0 + 200), n.get("y", 520), n.get("color", "red"), _at(c, n["a"], t0), size=n.get("size", 70),
                 weight=700, rot=-2)
     sh.finish()
+
+
+# ---------------------------------------------------------------- episode 3 (msc-rise)
+def _figure(sh, x, y, color, t, h=120, dress=False):
+    """A small standing pencil figure (head, body, legs) at the rail, feet at y."""
+    r = h * 0.11
+    sh.ring(x, y - h + r, r, r, color, t, 0.35, w=3.4)
+    if dress:
+        sh.line([(x, y - h + 2 * r), (x - h * 0.16, y - h * 0.25), (x + h * 0.16, y - h * 0.25), (x, y - h + 2 * r)], color, t + 0.3, 0.4, w=3.4)
+        sh.lines([[(x - h * 0.06, y - h * 0.25), (x - h * 0.06, y)], [(x + h * 0.06, y - h * 0.25), (x + h * 0.06, y)]], color, t + 0.6, 0.3, w=3.4)
+    else:
+        sh.lines([[(x, y - h + 2 * r), (x, y - h * 0.42)], [(x, y - h * 0.42), (x - h * 0.1, y)], [(x, y - h * 0.42), (x + h * 0.1, y)]],
+                 color, t + 0.3, 0.5, w=3.4)
+    sh.lines([[(x, y - h * 0.72), (x - h * 0.17, y - h * 0.5)], [(x, y - h * 0.72), (x + h * 0.17, y - h * 0.52)]], color, t + 0.6, 0.3, w=3.2)
+
+
+def p_ferry(c, s, t0, t1):
+    """The Bay of Naples: Vesuvius, Capri, a ferry crossing; then two figures meet at its rail.
+    Anchors: a_bay, a_ferry, a_meet, a_her."""
+    import math
+    sh = Sheet(c, t0, t1, seed=s.get("seed", 81))
+    ta = _at(c, s.get("a_bay", 0.2), t0)
+    sh.text("Bay of Naples", 140, 150, "graphite", ta, size=74, weight=700)
+    sea = 640
+    sh.line([(80, sea), (1840, sea)], "blue", ta + 0.3, 1.0, w=3.4)
+    ves = [(980, sea), (1150, 360), (1230, 330), (1300, 345), (1520, sea)]
+    sh.line(ves, "brown", ta + 0.6, 1.2, w=4)
+    sh.hatch(ves, "brown", ta + 1.6, 0.8, "up", op=0.3, solid=0.1)
+    sh.text("Vesuvius", 1250, 300, "brown", ta + 1.8, size=46, anchor="middle")
+    cap = [(120, sea), (200, 520), (300, 470), (380, 540), (440, sea)]
+    sh.line(cap, "green", ta + 1.0, 0.8, w=4)
+    sh.hatch(cap, "green", ta + 1.7, 0.6, "up", op=0.35, solid=0.12)
+    sh.text("Capri", 280, 450, "green", ta + 1.9, size=46, anchor="middle")
+    for k in range(5):
+        y = sea + 40 + 55 * k
+        sh.line([(160 + 90 * k, y), (420 + 90 * k, y + 4), (700 + 60 * k, y)], "blue", ta + 1.2 + 0.15 * k, 0.6, w=2.4, op=0.5)
+    tf = _at(c, s.get("a_ferry", 2.5), t0)
+    hull = [(560, sea - 20), (1060, sea - 20), (1010, sea + 40), (600, sea + 40)]
+    sh.line(hull + [hull[0]], "graphite", tf, 0.9, w=4.4)
+    sh.hatch(hull, "graphite", tf + 0.9, 0.5, "right", op=0.35, solid=0.12)
+    deck = [(640, sea - 20), (640, sea - 90), (940, sea - 90), (980, sea - 20)]
+    sh.line(deck, "graphite", tf + 1.2, 0.6, w=3.6)
+    sh.line([(620, sea - 120), (960, sea - 120)], "graphite", tf + 1.6, 0.4, w=3)        # rail
+    sh.line([(1060, sea - 10), (1200, sea - 30), (1320, sea - 12)], "blue", tf + 1.8, 0.6, w=2.6, op=0.6)  # wake
+    tm = _at(c, s.get("a_meet", 5.0), t0)
+    _figure(sh, 740, sea - 122, "blue", tm, h=130)
+    th = _at(c, s.get("a_her", tm - t0 + 1.2), t0)
+    _figure(sh, 840, sea - 122, "red", th, h=124, dress=True)
+    sh.text("the captain", 700, 380, "blue", tm + 0.5, size=42, anchor="end", rot=-3)
+    sh.text("a passenger", 900, 372, "red", th + 0.5, size=42, rot=3)
+    sh.finish()
+
+
+def p_patricia(c, s, t0, t1):
+    """MSC's first ships: an old cargo ship drawn, named, priced; a second one beside it.
+    Anchors: a_ship, a_old, a_loan, a_second."""
+    sh = Sheet(c, t0, t1, seed=s.get("seed", 83))
+    sh.text("1970", 140, 160, "graphite", t0 + 0.2, size=96, weight=700)
+    ts = _at(c, s.get("a_ship", 0.6), t0)
+    _side_ship(sh, sh.id("pa"), 260, 560, 760, "graphite", ts, 2.0)
+    sh.text("Patricia", 640, 650, "graphite", ts + 1.8, size=80, weight=700, anchor="middle")
+    to = _at(c, s.get("a_old", ts - t0 + 2.4), t0)
+    sh.text("old · second-hand · German", 640, 720, "grey", to, size=46, anchor="middle")
+    tl_ = _at(c, s.get("a_loan", ts - t0 + 4.0), t0)
+    _, (l, b, w) = sh.text("$200,000 loan", 1120, 360, "green", tl_, size=78, weight=700, rot=-3)
+    sh.underline(l, l + w, b + 16, "green", tl_ + 1.0)
+    t2 = _at(c, s.get("a_second", ts - t0 + 7.0), t0)
+    _side_ship(sh, sh.id("pa"), 1100, 900, 560, "red", t2, 1.6)
+    sh.text("1971 · Rafaela", 1380, 980, "red", t2 + 1.4, size=60, weight=700, anchor="middle")
+    sh.finish()
+
+
+def p_cycle(c, s, t0, t1):
+    """A growth flywheel: s.items [{t, color, a}] placed round a circle, arrows drawn in turn, s.title, s.centre."""
+    import math
+    sh = Sheet(c, t0, t1, seed=s.get("seed", 85))
+    if s.get("title"):
+        sh.text(s["title"], 140, 150, "graphite", t0 + 0.2, size=70, weight=700)
+    cx, cy, R = 960, 590, 300
+    n = len(s["items"])
+    pts = [(cx + R * math.cos(-math.pi / 2 + 2 * math.pi * k / n), cy + R * math.sin(-math.pi / 2 + 2 * math.pi * k / n)) for k in range(n)]
+    for k, it in enumerate(s["items"]):
+        ta = _at(c, it["a"], t0)
+        x, y = pts[k]
+        sh.text(it["t"], x, y + 26, it.get("color", "blue"), ta, size=74, weight=700, anchor="middle")
+        if k:
+            a, b = pts[k - 1], pts[k]
+            sh.arrow((a[0] + (b[0] - a[0]) * 0.22, a[1] + (b[1] - a[1]) * 0.22), (a[0] + (b[0] - a[0]) * 0.78, a[1] + (b[1] - a[1]) * 0.78),
+                     "graphite", ta - 0.4, 0.5, bend=0.25)
+    tl_ = _at(c, s.get("a_loop", 0.0), t0) if "a_loop" in s else _at(c, s["items"][-1]["a"], t0) + 1.0
+    a, b = pts[-1], pts[0]
+    sh.arrow((a[0] + (b[0] - a[0]) * 0.22, a[1] + (b[1] - a[1]) * 0.22), (a[0] + (b[0] - a[0]) * 0.78, a[1] + (b[1] - a[1]) * 0.78),
+             "red", tl_, 0.6, bend=0.25, w=5)
+    if s.get("centre"):
+        sh.text(s["centre"], cx, cy + 20, "grey", tl_ + 0.6, size=48, anchor="middle", rot=-2)
+    sh.finish()
+
+
+def p_alliance(c, s, t0, t1):
+    """A weekly Asia–Europe loop: an oval route, ships placed one by one in two colours (MSC / Maersk), then a
+    'shared space' note. Anchors: a_route, a_loop, a_share, a_msc, a_maersk, a_note."""
+    import math
+    sh = Sheet(c, t0, t1, seed=s.get("seed", 87))
+    tr = _at(c, s.get("a_route", 0.3), t0)
+    sh.text("Asia", 300, 600, "teal", tr, size=78, weight=700, anchor="middle")
+    sh.text("Europe", 1620, 600, "violet", tr + 0.4, size=78, weight=700, anchor="middle")
+    cx, cy, rx, ry = 960, 580, 520, 230
+    oval = [(cx + rx * math.cos(a), cy + ry * math.sin(a)) for a in [2 * math.pi * k / 60 for k in range(61)]]
+    tl_ = _at(c, s.get("a_loop", 2.0), t0)
+    sh.line(oval, "blue", tl_, 1.6, w=4, op=0.75)
+    sh.text("one ship a week, every week", cx, 220, "grey", tl_ + 1.4, size=50, anchor="middle")
+    tmsc = _at(c, s.get("a_msc", tl_ - t0 + 3.0), t0)
+    tmk = _at(c, s.get("a_maersk", tmsc - t0 + 1.0), t0)
+    n = 10
+    for k in range(n):
+        ang = 2 * math.pi * k / n + 0.2
+        x, y = cx + rx * math.cos(ang), cy + ry * math.sin(ang)
+        col, tt = ("orange", tmsc + 0.12 * k) if k % 2 == 0 else ("blue", tmk + 0.12 * k)
+        bid = sh.id("sh")
+        sh.raw(f'<g id="{bid}" opacity="0" transform="translate({x:.0f},{y:.0f})">'
+               f'<path d="M-34,-10 L26,-10 L36,0 L26,10 L-34,10 Z" fill="{_pc(col)}" fill-opacity=".55" stroke="{_pc(col)}" stroke-width="3"/></g>')
+        sh.show(f"#{bid}", tt, 0.25)
+    sh.text("MSC", 520, 900, "orange", tmsc + 0.3, size=60, weight=700, anchor="middle")
+    sh.text("Maersk", 1400, 900, "blue", tmk + 0.3, size=60, weight=700, anchor="middle")
+    if s.get("a_note"):
+        sh.text("each sells space on the other's ships", cx, 1000, "red", _at(c, s["a_note"], t0), size=52, weight=700, anchor="middle", rot=-1)
+    sh.finish()
+
+
+def p_grid(c, s, t0, t1):
+    """100 squares = all the world's container capacity; s.parts [{n, color, label, a}] coloured in on cue."""
+    sh = Sheet(c, t0, t1, seed=s.get("seed", 89))
+    ta = _at(c, s.get("a_grid", 0.3), t0)
+    sh.text(s.get("title", "All the world's container space"), 140, 150, "graphite", ta, size=66, weight=700)
+    X0, Y0, S = 640, 230, 76
+    sh.rect(X0, Y0, S * 10, S * 10, "graphite", ta + 0.5, 1.2, w=3.6)
+    sh.lines([[(X0 + S * k, Y0), (X0 + S * k, Y0 + S * 10)] for k in range(1, 10)] +
+             [[(X0, Y0 + S * k), (X0 + S * 10, Y0 + S * k)] for k in range(1, 10)], "graphite", ta + 1.2, 1.2, w=1.6, op=0.45)
+    sh.text("100 equal parts", X0 + S * 5, Y0 + S * 10 + 70, "grey", ta + 2.0, size=46, anchor="middle")
+    i0 = 0
+    for p in s["parts"]:
+        tp = _at(c, p["a"], t0)
+        col = p.get("color", "orange")
+        for k in range(p["n"]):
+            i = i0 + k
+            x, y = X0 + S * (i % 10), Y0 + S * (i // 10)
+            sh.hatch([(x + 6, y + S - 6), (x + 6, y + 6), (x + S - 6, y + 6), (x + S - 6, y + S - 6)], col, tp + 0.04 * k, 0.25, "up",
+                     op=0.7, solid=0.35, spacing=7, pen=False)
+        ly = Y0 + S * ((i0 + p["n"] - 1) // 10) + S / 2 + 20
+        sh.text(p["label"], 560, ly, col, tp + 0.2, size=60, weight=700, anchor="end")
+        i0 += p["n"]
+        if p.get("skip_row"):
+            i0 = (i0 + 9) // 10 * 10
+    sh.finish()
+
+
+def p_chain(c, s, t0, t1):
+    """One container's journey as a chain of steps; then the steps a carrier owns are ringed.
+    s.steps [{t, a}], s.own [{i, a}] (indices to ring), s.note {t, a}."""
+    sh = Sheet(c, t0, t1, seed=s.get("seed", 91))
+    if s.get("title"):
+        sh.text(s["title"], 140, 150, "graphite", t0 + 0.2, size=66, weight=700)
+    steps = s["steps"]
+    n = len(steps)
+    xs = [180 + (1560 / (n - 1)) * k for k in range(n)]
+    y = 560
+    cols = ["brown", "orange", "teal", "blue", "teal", "violet", "brown"]
+    for k, st in enumerate(steps):
+        ta = _at(c, st["a"], t0)
+        col = cols[k % len(cols)]
+        sh.rect(xs[k] - 95, y - 70, 190, 140, col, ta, 0.6, w=4)
+        sh.hatch([(xs[k] - 95, y + 70), (xs[k] - 95, y - 70), (xs[k] + 95, y - 70), (xs[k] + 95, y + 70)], col, ta + 0.5, 0.4, "up",
+                 op=0.35, solid=0.15)
+        sh.text(st["t"], xs[k], y + 18, "graphite", ta + 0.3, size=40, weight=700, anchor="middle")
+        if k:
+            sh.arrow((xs[k - 1] + 100, y), (xs[k] - 100, y), "graphite", ta - 0.3, 0.35, bend=0.0, w=3.4, head=16)
+    for o in s.get("own", []):
+        to = _at(c, o["a"], t0)
+        sh.ring(xs[o["i"]], y, 130, 115, "red", to, 0.6, w=5)
+    if s.get("note"):
+        sh.text(s["note"]["t"], 960, 860, "red", _at(c, s["note"]["a"], t0), size=64, weight=700, anchor="middle", rot=-1)
+    sh.finish()
