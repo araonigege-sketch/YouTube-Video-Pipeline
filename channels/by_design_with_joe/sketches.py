@@ -788,10 +788,10 @@ def p_ferry(c, s, t0, t1):
     sh.text("Bay of Naples", 140, 150, "graphite", ta, size=74, weight=700)
     sea = 640
     sh.line([(80, sea), (1840, sea)], "blue", ta + 0.3, 1.0, w=3.4)
-    ves = [(980, sea), (1150, 360), (1230, 330), (1300, 345), (1520, sea)]
+    ves = [(1260, sea), (1430, 360), (1510, 330), (1580, 345), (1800, sea)]
     sh.line(ves, "brown", ta + 0.6, 1.2, w=4)
     sh.hatch(ves, "brown", ta + 1.6, 0.8, "up", op=0.3, solid=0.1)
-    sh.text("Vesuvius", 1250, 300, "brown", ta + 1.8, size=46, anchor="middle")
+    sh.text("Vesuvius", 1530, 300, "brown", ta + 1.8, size=46, anchor="middle")
     cap = [(120, sea), (200, 520), (300, 470), (380, 540), (440, sea)]
     sh.line(cap, "green", ta + 1.0, 0.8, w=4)
     sh.hatch(cap, "green", ta + 1.7, 0.6, "up", op=0.35, solid=0.12)
@@ -806,7 +806,7 @@ def p_ferry(c, s, t0, t1):
     deck = [(640, sea - 20), (640, sea - 90), (940, sea - 90), (980, sea - 20)]
     sh.line(deck, "graphite", tf + 1.2, 0.6, w=3.6)
     sh.line([(620, sea - 120), (960, sea - 120)], "graphite", tf + 1.6, 0.4, w=3)        # rail
-    sh.line([(1060, sea - 10), (1200, sea - 30), (1320, sea - 12)], "blue", tf + 1.8, 0.6, w=2.6, op=0.6)  # wake
+    sh.line([(1060, sea - 10), (1130, sea - 24), (1220, sea - 12)], "blue", tf + 1.8, 0.6, w=2.6, op=0.6)  # wake
     tm = _at(c, s.get("a_meet", 5.0), t0)
     _figure(sh, 740, sea - 122, "blue", tm, h=130)
     th = _at(c, s.get("a_her", tm - t0 + 1.2), t0)
@@ -816,22 +816,40 @@ def p_ferry(c, s, t0, t1):
     sh.finish()
 
 
+def _cargo_ship(sh, x, y, L, color, t, dur=2.0):
+    """A larger side-view cargo ship (bow right): hull drawn and shaded, then bridge and container stacks fade in."""
+    H = L * 0.16
+    hull = [(x, y - H), (x + L, y - H), (x + L - L * 0.06, y), (x + L * 0.03, y)]
+    sh.line(hull + [hull[0]], color, t, dur * 0.45, w=4.6)
+    sh.hatch(hull, color, t + dur * 0.45, dur * 0.3, "right", op=0.55, solid=0.25)
+    gid = sh.id("cs")
+    bx, bw, bh = x + L * 0.05, L * 0.14, H * 1.5
+    stacks = "".join(f'<rect x="{x + L * (0.24 + 0.135 * k):.0f}" y="{y - H - H * (0.9 if k % 2 else 1.1):.0f}" width="{L * 0.12:.0f}" '
+                     f'height="{H * (0.9 if k % 2 else 1.1):.0f}" fill="{_pc(c)}" fill-opacity=".38" stroke="{_pc(c)}" stroke-width="3"/>'
+                     for k, c in enumerate(["orange", "blue", "red", "teal", "orange"]))
+    sh.raw(f'<g id="{gid}" opacity="0"><rect x="{bx:.0f}" y="{y - H - bh:.0f}" width="{bw:.0f}" height="{bh:.0f}" fill="{_pc("graphite")}" '
+           f'fill-opacity=".22" stroke="{_pc("graphite")}" stroke-width="3"/>{stacks}</g>')
+    sh.show(f"#{gid}", t + dur * 0.75, 0.5)
+
+
 def p_patricia(c, s, t0, t1):
     """MSC's first ships: an old cargo ship drawn, named, priced; a second one beside it.
     Anchors: a_ship, a_old, a_loan, a_second."""
     sh = Sheet(c, t0, t1, seed=s.get("seed", 83))
     sh.text("1970", 140, 160, "graphite", t0 + 0.2, size=96, weight=700)
     ts = _at(c, s.get("a_ship", 0.6), t0)
-    _side_ship(sh, sh.id("pa"), 260, 560, 760, "graphite", ts, 2.0)
-    sh.text("Patricia", 640, 650, "graphite", ts + 1.8, size=80, weight=700, anchor="middle")
+    sh.line([(100, 600), (1820, 604)], "blue", ts, 0.8, w=3, op=0.6)
+    _cargo_ship(sh, 180, 600, 820, "graphite", ts + 0.3, 2.0)
+    sh.text("Patricia", 590, 690, "graphite", ts + 2.0, size=86, weight=700, anchor="middle")
     to = _at(c, s.get("a_old", ts - t0 + 2.4), t0)
-    sh.text("old · second-hand · German", 640, 720, "grey", to, size=46, anchor="middle")
+    sh.text("old · second-hand · German", 590, 760, "grey", to, size=48, anchor="middle")
     tl_ = _at(c, s.get("a_loan", ts - t0 + 4.0), t0)
-    _, (l, b, w) = sh.text("$200,000 loan", 1120, 360, "green", tl_, size=78, weight=700, rot=-3)
+    _, (l, b, w) = sh.text("$200,000 loan", 1180, 300, "green", tl_, size=84, weight=700, rot=-3)
     sh.underline(l, l + w, b + 16, "green", tl_ + 1.0)
     t2 = _at(c, s.get("a_second", ts - t0 + 7.0), t0)
-    _side_ship(sh, sh.id("pa"), 1100, 900, 560, "red", t2, 1.6)
-    sh.text("1971 · Rafaela", 1380, 980, "red", t2 + 1.4, size=60, weight=700, anchor="middle")
+    sh.line([(1080, 940), (1820, 944)], "blue", t2, 0.5, w=3, op=0.6)
+    _cargo_ship(sh, 1140, 940, 620, "red", t2 + 0.2, 1.6)
+    sh.text("1971 · Rafaela", 1450, 1010, "red", t2 + 1.6, size=60, weight=700, anchor="middle")
     sh.finish()
 
 

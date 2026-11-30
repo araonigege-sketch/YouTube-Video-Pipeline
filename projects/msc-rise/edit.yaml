@@ -73,10 +73,10 @@ shots:
     a_old: "An old, second-hand"
     a_loan: "$200,000 loan"
     a_second: "A year later"
-  - {at: "That was the start of the Mediterranean", src: broll/px30088.mp4, from: 2, move: push}
-  - {at: "It was founded in Brussels", src: broll/pe7798070.mp4, from: 3, move: push}
-  - {at: "headquarters to Geneva,", src: broll/px205061.mp4, from: 0.0, move: push}   # auto-split
-  - {at: "In those early years", src: broll/px29722.mp4, from: 3, move: push}
+  - {at: "That was the start of the Mediterranean", src: broll/pe34099166.mp4, from: 2, move: push}
+  - {at: "It was founded in Brussels", src: broll/px30091.mp4, from: 3, move: push}
+  - {at: "headquarters to Geneva,", src: broll/pe7798070.mp4, from: 3, move: push}   # auto-split
+  - {at: "In those early years", src: broll/pe27642728.mp4, from: 4, move: push}
   - {at: "Mediterranean and a", src: broll/px14484.mp4, from: 1.5, move: push}   # auto-split
   - {at: "And the timing was interesting", src: broll/px59269.mp4, from: 2, move: push}
   - {at: "just as shipping", src: broll/px44129.mp4, from: 1.5, move: push}   # auto-split
@@ -401,7 +401,7 @@ shots:
   - {at: "So, what’s the big lesson here", src: broll/px173137.mp4, from: 2, move: push}
   - {at: "MSC didn’t invent the shipping", src: broll/px216318.mp4, from: 6, move: push}
   - {at: "It didn’t invent the cargo ship", src: broll/pe35485559.mp4, from: 6, move: push}
-  - {at: "the first company to move goods", src: broll/px30091.mp4, from: 9, move: push}
+  - {at: "the first company to move goods", src: broll/px30089.mp4, from: 4, move: push}
   - {at: "What it did was spot", src: broll/pe30261515.mp4, from: 2, move: push}
   - {at: "buy what others didn’t want", src: broll/pe38415765.mp4, from: 5, move: push, hold: "payoff"}
   - {at: "One second-hand ship in 1970", src: broll/pe32746861.mp4, from: 2, move: push}
@@ -420,8 +420,9 @@ text:
   - {at: "it’s run from Geneva", dur: 3.2, kind: label, text: "*Geneva*", sub: "Switzerland · no coastline"}
   - {at: "On January 5, 2022", dur: 3.4, kind: label, text: "January 5, 2022", sub: "An anchorage off Singapore"}
   - {at: "The margin was just 1,888", dur: 4.0, kind: big, text: "1,888 TEU", sub: "THE MARGIN · OUT OF ≈ 4.28 MILLION EACH"}
+  - {at: "It was founded in Brussels", dur: 3.2, kind: label, text: "Founded in *Brussels*", sub: "Headquarters later moved to Geneva"}
   - {at: "Gianluigi Aponte was born", dur: 3.6, kind: label, text: "*Gianluigi Aponte*", sub: "Born 1940 · Sant’Agnello, near Sorrento"}
-  - {at: "a young passenger named", dur: 3.4, kind: label, text: "*Rafaela Diamant*", sub: "Born in Haifa, 1945"}
+  - {at: "She’d been born in Haifa", dur: 3.4, kind: label, text: "*Rafaela Diamant*", sub: "Born in Haifa, 1945"}
   - {at: "That was the start of the Mediterranean", dur: 3.6, kind: label, text: "Mediterranean Shipping *Company*", sub: "Founded 1970"}
   - {at: "chartered others", dur: 3.2, kind: label, text: "*Chartering*", sub: "Renting a ship from its owner"}
   - {at: "Terminal Investment Limited", dur: 3.4, kind: label, text: "Terminal Investment *Limited*", sub: "2000 · stakes in container terminals"}
