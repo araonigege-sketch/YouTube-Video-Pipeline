@@ -27,10 +27,14 @@ from pathlib import Path
 from .config import ROOT
 
 CC_FILTER = "EgIwAQ%253D%253D"          # YouTube search filter: Creative Commons
+# From a cloud container YouTube answers metadata requests (search, licence) for the web_safari client but serves no
+# video formats ("Sign in to confirm you're not a bot" / storyboards only). Search and licence checks work here; the
+# download itself has to run from a normal connection (the owner's computer), then the file comes in via Drive.
+META = ["--extractor-args", "youtube:player_client=web_safari", "--ignore-no-formats-error"]
 
 
 def _info(url: str) -> dict:
-    r = subprocess.run(["yt-dlp", "-J", "--no-warnings", "--skip-download", url], capture_output=True, text=True)
+    r = subprocess.run(["yt-dlp", "-J", "--no-warnings", "--skip-download", *META, url], capture_output=True, text=True)
     if r.returncode:
         sys.exit(r.stderr.strip()[-600:])
     return json.loads(r.stdout)
@@ -42,7 +46,7 @@ def search(query: str, n: int = 10, cc: bool = False):
         args = ["--playlist-end", str(n)]
     else:
         src, args = f"ytsearch{n}:{query}", []
-    r = subprocess.run(["yt-dlp", "--no-warnings", "--skip-download", *args, "--print",
+    r = subprocess.run(["yt-dlp", "--no-warnings", "--skip-download", *META, *args, "--print",
                         "%(id)s | %(license|standard)s | %(height)sp | %(duration_string)s | %(channel)s | %(title).70s", src],
                        capture_output=True, text=True)
     print(r.stdout.strip() or r.stderr.strip()[-600:])
@@ -58,6 +62,9 @@ def get(slug: str, url: str, start: float | None = None, end: float | None = Non
         sys.exit(f"refused: {info['id']} is under '{lic}'. Use only CC BY, public-domain or permitted footage "
                  f"(pass --allow \"<why we may use it>\").")
     best = max((f.get("height") or 0 for f in info.get("formats", []) if f.get("vcodec") not in (None, "none")), default=0)
+    if best == 0:
+        sys.exit(f"licence OK ({lic}), but YouTube serves no video to this container. Download it on a normal "
+                 f"connection, then add it to Drive: {info.get('webpage_url', url)}")
     if best < min_h:
         sys.exit(f"refused: best rendition is {best}p (< {min_h}p); search again")
     P = ROOT / "projects" / slug

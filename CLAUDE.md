@@ -72,6 +72,8 @@ projects/<slug>/
 - YouTube footage: `python -m pipeline.yt search "<q>" [--cc]` / `get <slug> <url> [--from S --to E] [--allow "<why>"]` (yt-dlp).
   Only CC BY videos, public-domain government channels, company press footage or owner-cleared clips; standard-licence
   videos are refused without `--allow`. Needs www.youtube.com, youtube.com, i.ytimg.com and *.googlevideo.com allowed (owner adds them in Settings).
+  From this cloud sandbox YouTube allows search and licence checks only; downloads are blocked (bot check). Pick
+  clips + timestamps here, the owner downloads them on their computer into Drive, then fetch from Drive.
 - fal.ai: NOT used. The owner decided (2026-11-30) no AI-generated images or footage in any video.
 - ElevenLabs voiceovers: `python -m pipeline.eleven <project> [--verify] [--redo N]` (voice + model in episode.yaml `tts:`). Word times come from ElevenLabs alignment, so no `align` step.
 
