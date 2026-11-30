@@ -50,8 +50,8 @@ shots:
   - {at: "what it’s doing", src: broll/pe35872101.mp4, from: 8.5, move: push}   # auto-split
   # ---------------------------------------------------------------- 1. the captain from Sorrento
   - {at: "The story starts on the Bay", page: chapter, n: 1, title: "The captain from Sorrento"}
-  - {at: "Gianluigi Aponte was born", src: broll/pe27642745.mp4, from: 4, move: push}
-  - {at: "in Sant’Agnello, near", src: broll/px227212.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "Gianluigi Aponte was born", page: photo, src: archive/owner_gianluigi.jpg, zoom: 0.05, origin: "55% 35%"}
+  - {at: "in Sant’Agnello, near", src: broll/pe27642745.mp4, from: 4, move: push}
   - {at: "into a family that had worked", src: broll/px153719.mp4, from: 2, move: push}
   - at: "He trained as a ship’s captain"
     page: illus
@@ -60,8 +60,8 @@ shots:
     a_ferry: "worked on ferries"
     a_meet: "And on one of those ferries"
     a_her: "a young passenger"
-  - {at: "She’d been born in Haifa", src: broll/pe9113160.mp4, from: 4, move: push}
-  - {at: "and her family", src: broll/px227216.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "She’d been born in Haifa", page: photo, src: archive/owner_rafaela.jpg, zoom: 0.05, origin: "45% 35%"}
+  - {at: "and her family had moved", src: broll/pe9113160.mp4, from: 4, move: push}
   - {at: "where her father worked", src: broll/px44510.mp4, from: 3, move: push}
   - {at: "The two married", src: broll/px44508.mp4, from: 2, move: push}
   - {at: "left the sea", src: broll/px93413.mp4, from: 1.5, move: push}   # auto-split
@@ -235,7 +235,8 @@ shots:
   - {at: "entire fleets. At", src: broll/pe14888819.mp4, from: 1.5, move: push}   # auto-split
   - {at: "ordered huge numbers", src: broll/pe15148914.mp4, from: 1.5, move: push}   # auto-split
   - {at: "And it made a very interesting hire", page: photo, frame: true, zoom: 0.03, h: 640, src: archive/news_gc_toft.jpg, box: "gCaptain · November 2019"}
-  - {at: "So MSC hired one of its biggest", src: broll/px199623.mp4, from: 2, move: push}
+  - {at: "In December 2020", page: photo, src: archive/owner_toft2.jpg, zoom: 0.05, origin: "50% 35%"}
+  - {at: "So MSC hired one of its biggest", page: photo, src: archive/owner_toft.jpg, frame: true, h: 880, zoom: 0.04, bg: stage}
   - {at: "rival’s most senior", src: broll/pe26728856.mp4, from: 1.5, move: push}   # auto-split
   - {at: "in charge of", src: broll/pe27275221.mp4, from: 1.5, move: push}   # auto-split
   - {at: "You can see the result", src: broll/pe16922514.mp4, from: 2, move: push}
@@ -393,8 +394,9 @@ shots:
   - {at: "The question is whether", src: broll/pe38288269.mp4, from: 6, move: push, hold: "pace"}
   - {at: "And the people answering", src: broll/pe17242172.mp4, from: 1, move: push}
   - {at: "In April 2026", src: broll/px34318.mp4, from: 2, move: push, hold: "pace"}
-  - {at: "had transferred ownership", src: broll/pe7798070.mp4, from: 12, move: push}
-  - {at: "and his daughter Alexa", src: broll/px268230.mp4, from: 4, move: push, hold: "pace"}
+  - {at: "had transferred ownership", page: photo, src: archive/owner_gianluigi.jpg, zoom: 0.05, origin: "60% 30%"}
+  - {at: "to his son Diego", page: photo, src: archive/owner_diego.jpg, zoom: 0.05, origin: "50% 35%"}
+  - {at: "and his daughter Alexa", page: photo, src: archive/owner_family.jpg, zoom: 0.04, origin: "50% 35%"}
   - {at: "The founder stays on", src: broll/px44510.mp4, from: 8, move: push}
   - {at: "And the company stays", src: broll/px44508.mp4, from: 4, move: push, hold: "pace"}
   # ---------------------------------------------------------------- finale
