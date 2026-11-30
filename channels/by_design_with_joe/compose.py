@@ -20,7 +20,8 @@ projects/<slug>/edit.yaml      the edit as data:
   nudges: ["phrase", "phrase"]      two small like & subscribe nudges mid-video (bottom-right, 4.5 s; keep that corner clear)
   music_dips: ["phrase", ...]       extra music dips (chapter cards dip automatically)
 
-Owner rules enforced here: hard cuts only, no SFX, no subtitles, no clip used more than twice
+Owner rules enforced here: hard cuts only, no SFX, no subtitles, no clip used more than twice (and a second use
+warns unless the shot carries `reuse: <why it fits this line too>`)
 (`check` also warns on shots longer than retention.max_shot outside pages), like & subscribe at the end.
 
   python -m channels.by_design_with_joe.compose <project_dir> [--check | --no-render | --remix]
@@ -614,6 +615,10 @@ def check(P: Path, log=print) -> int:
                 warn += 1
             key = f"{key}#{seg}"
         uses[key] = uses.get(key, 0) + 1
+        if uses[key] == 2 and not s.get("reuse") and not key.startswith("archive/"):
+            # owner (ep3 review): reuse is never a target; a second use needs `reuse: why it fits this line too`
+            log(f"!  {s['t0']:7.2f}s  {key} used a second time — pick a clip for this line, or add `reuse: reason`")
+            warn += 1
     for src, n in uses.items():
         if n > r["max_uses"]:
             log(f"!! {src} used {n}× (max {r['max_uses']})")
