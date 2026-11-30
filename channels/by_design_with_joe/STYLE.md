@@ -48,7 +48,8 @@ follows. Keep the two style guides in step: when the owner adds a rule for Mr. D
 - **The hook is the best spectacle in the video.** The first 15–20 s get the most cinematic shots of the episode
   (giant ships, storms, the event itself); no lingering on everyday shots (a hand on a phone, a sofa). People skim
   the opening before they commit.
-- **Pencil pages are rare and earned.** Use one only where no footage can show the idea (a process, a mechanism, a
+- **Pencil illustrations are a signature the owner loves (owner, 2026-11-30): use them where they add a premium detail footage can't (ep1's pages all qualify and stay).** CineCode can do more illustration styles and animation than the pages built so far; propose new ones when an idea calls for it.
+- **Pencil pages are earned, not filler.** Use one only where no footage can show the idea (a process, a mechanism, a
   sum that teaches: the ep1 canal lock, the ep2 salvage maths). Never two pencil pages back to back; never a page for
   a small detail. If a page can't make its point fast, use B-roll with on-screen text instead. Lists and definitions
   (types of insurance, rules) go on footage as text, not on paper. Maps of real events give way to real photos or
