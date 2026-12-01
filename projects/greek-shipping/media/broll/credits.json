@@ -172,5 +172,17 @@
   "page": "https://www.pexels.com/video/19116901/",
   "w": 1280,
   "h": 720
+ },
+ "px30289": {
+  "credit": "ch076690 (Pixabay)",
+  "page": "https://pixabay.com/videos/id-30289/",
+  "w": 1920,
+  "h": 1080
+ },
+ "pe15148909": {
+  "credit": "Stephen Pierce (Pexels)",
+  "page": "https://www.pexels.com/video/15148909/",
+  "w": 1920,
+  "h": 1080
  }
 }

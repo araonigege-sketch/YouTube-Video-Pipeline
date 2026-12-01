@@ -69,6 +69,8 @@ def p_case(c, s, t0, t1):
         src = c.asset(c.proj / "media" / it["src"])
         o = it.get("origin", "50% 50%")
         flt = f";filter:grayscale(1) contrast(1.22) brightness({it['bright']})" if it.get("bright") else ""   # lift a dark source
+        if it.get("color"):          # a source whose colour is the evidence (a national flag) keeps it
+            flt = ";filter:contrast(1.08) brightness(.92) saturate(.9)"
         parts.append(f'<div class="cs-panel" id="{pid}" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;opacity:0">'
                      f'<img src="{src}" style="object-position:{o};transform-origin:{o}{flt}"/><div class="cs-flash"></div></div>')
         parts.append(f'<div class="cs-tag" id="{pid}t" style="left:{x}px;top:{y - 36}px;opacity:0"><i></i>{esc(it["tag"])}</div>')

@@ -17,7 +17,7 @@ shots:
     centre: {src: archive/f_ship.jpg, tag: "VESSEL · OPEN SEA", q: "WHO OWNS IT?", bright: 1.35}
     items:
       - {src: archive/c_monrovia.jpg, tag: "FLAG · LIBERIA", a: "registered in Liberia", pos: tl, origin: "50% 40%", hl: [0.22, 0.24, 0.5, 0.1]}
-      - {src: archive/c_jiangnan.jpg, tag: "BUILT · CHINA", a: "built in China", pos: tr}
+      - {src: archive/f_cnflag.jpg, tag: "BUILT · CHINA", a: "built in China", pos: tr, origin: "50% 38%", color: true}   # TODO full episode: Jiangnan Shipyard photo (Commons 429 today)
       - {src: archive/f_crew.jpg, tag: "CREW · PHILIPPINES · INDIA", a: "crewed by Filipinos", pos: bl, origin: "50% 30%"}
       - {src: archive/f_bank.jpg, tag: "LOAN · EUROPEAN BANK", a: "financed by a European", pos: br}
     owner: {a: "So, who actually", tag: "OWNER", ans: "ATHENS", m_a: "follow the money", ans_a: "you might find yourself", from: 3}
@@ -47,6 +47,7 @@ shots:
   - {at: "Ships that carry oil", src: broll/pe3856439.mp4, from: 4, move: none}     # tanker at an oil berth, top-down
   - {at: "gas and raw materials", src: broll/pe16993708.mp4, from: 3, move: none}  # bulk carrier loading, top-down
   - {at: "deadweight tonnes", page: define, term: "Deadweight tonnage", phon: "/ˈdɛd.weɪt ˈtʌn.ɪdʒ/ · dwt", text: "The total weight a ship can safely carry: cargo, fuel, water and supplies."}
+  - {at: "including cargo, fuel", src: broll/pe15148909.mp4, from: 3, move: push}   # a loaded bulk carrier sitting deep in the water
 
 text:
   - {at: "an office in Athens", dur: 2.2, kind: label, text: "*Athens*", sub: "Greece"}
