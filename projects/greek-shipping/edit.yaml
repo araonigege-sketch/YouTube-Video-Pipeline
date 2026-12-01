@@ -1,0 +1,60 @@
+# By Design With Joe ep4 — "Why Greece Owns So Much of the World’s Shipping"
+# Owner rules (STYLE.md): cinematic hook, giant ships and sea, every shot fits its line (named things = the real
+# thing), one use per clip unless `reuse:` says why, places shown as they are today, no AI imagery, no photo credits on screen.
+# New for ep4: the "who owns it?" investigation board (case.py, after Lemo-Opuscar's Visual Investigation grammar)
+# and cuts snapped to the music's beats (pipeline/beats.py) when a beat is within 0.18 s of the words.
+range: [0, 89.6]
+beat_snap: 0.18
+
+shots:
+  # ---------------------------------------------------------------- cold open: the mystery ship
+  - {at: 0, src: broll/pe4911815.mp4, from: 1, move: push, quick: "one-second greeting on the hero shot"}                        # tanker at sunset, aerial
+  - {at: "Imagine stepping aboard", src: broll/pe9654558.mp4, from: 1, move: none}   # walking the deck of a giant tanker
+  - {at: "somewhere in the middle", src: broll/pe28801855.mp4, from: 4, move: push}  # bulk carrier alone on open sea
+  - at: "Your job is to find"
+    page: illus
+    name: p_case
+    centre: {src: archive/f_ship.jpg, tag: "VESSEL · OPEN SEA", q: "WHO OWNS IT?", bright: 1.35}
+    items:
+      - {src: archive/c_monrovia.jpg, tag: "FLAG · LIBERIA", a: "registered in Liberia", pos: tl, origin: "50% 40%", hl: [0.22, 0.24, 0.5, 0.1]}
+      - {src: archive/c_jiangnan.jpg, tag: "BUILT · CHINA", a: "built in China", pos: tr}
+      - {src: archive/f_crew.jpg, tag: "CREW · PHILIPPINES · INDIA", a: "crewed by Filipinos", pos: bl, origin: "50% 30%"}
+      - {src: archive/f_bank.jpg, tag: "LOAN · EUROPEAN BANK", a: "financed by a European", pos: br}
+    owner: {a: "So, who actually", tag: "OWNER", ans: "ATHENS", m_a: "follow the money", ans_a: "you might find yourself", from: 3}
+  - {at: "an office in Athens", src: broll/pe32388963.mp4, from: 3, move: push}    # Athens, Acropolis aerial
+  # ---------------------------------------------------------------- a small country
+  - {at: "Greece is a country", src: broll/pe31339170.mp4, from: 1, move: push, hold: "establishing shot of Greece under its own label"}
+  - {at: "It isn’t a manufacturing", src: broll/pe32386532.mp4, from: 1, move: push}
+  - {at: "it isn’t a major oil", src: broll/pe34294261.mp4, from: 3, move: push}
+  - {at: "it doesn’t build most", src: broll/pe1963789.mp4, from: 6, move: push}
+  - {at: "Yet, according to", src: broll/pe38043747.mp4, from: 2, move: none}      # Greek flag
+  - {at: "Greek companies control nearly", src: broll/pe6979847.mp4, from: 3, move: push}
+  - {at: "of the world’s merchant", src: broll/pe41067924.mp4, from: 2, move: push}   # a sea full of anchored ships
+  - {at: "And here’s the really", src: broll/pe13898678.mp4, from: 4, move: push}
+  - {at: "More than 98%", src: broll/pe30900249.mp4, from: 3, move: push, hold: "the 98% card reads over it"}
+  - {at: "serves trade between", src: broll/pe14807922.mp4, from: 4, move: push}
+  # ---------------------------------------------------------------- the questions
+  - {at: "So, how did such", src: broll/pe13208746.mp4, from: 2, move: push}       # Greek island harbour
+  - {at: "a maritime superpower", src: broll/pe28801896.mp4, from: 2, move: push}
+  - {at: "And if Greek shipowners", src: broll/pe16223920.mp4, from: 2, move: none}
+  - {at: "why isn’t Greece itself", src: broll/pe37903900.mp4, from: 2, move: push}  # Athens
+  - {at: "Let’s find out", src: broll/pe11395713.mp4, from: 2, move: push}
+  # ---------------------------------------------------------------- chapter 1
+  - {at: "First, let’s be clear", page: chapter, n: 1, title: "What Greece owns"}
+  - {at: "According to the Union of Greek Shipowners, Greek companies control around", src: broll/pe37186126.mp4, from: 1, move: push}
+  - {at: "5,800 ships", src: broll/pe11015515.mp4, from: 14, move: push, hold: "the 5,800 card reads over it"}
+  - {at: "representing 19.1%", src: broll/pe28801855.mp4, from: 0, move: pull, hold: "the 19.1% card reads over it", reuse: "the opening's mystery ship returns as one of the 19.1%: deliberate callback"}
+  - {at: "Ships that carry oil", src: broll/pe3856439.mp4, from: 4, move: none}     # tanker at an oil berth, top-down
+  - {at: "gas and raw materials", src: broll/pe16993708.mp4, from: 3, move: none}  # bulk carrier loading, top-down
+  - {at: "deadweight tonnes", page: define, term: "Deadweight tonnage", phon: "/ˈdɛd.weɪt ˈtʌn.ɪdʒ/ · dwt", text: "The total weight a ship can safely carry: cargo, fuel, water and supplies."}
+
+text:
+  - {at: "an office in Athens", dur: 2.2, kind: label, text: "*Athens*", sub: "Greece"}
+  - {at: "Greece is a country", until: ">ten million people", kind: label, text: "*Greece*", sub: "Just over 10 million people"}
+  - {at: "It isn’t a manufacturing", dur: 2.2, kind: label, text: "Not a *manufacturing* superpower"}
+  - {at: "it isn’t a major oil", dur: 2.0, kind: label, text: "Not a major *oil* producer"}
+  - {at: "it doesn’t build most", dur: 2.6, kind: label, text: "Builds few of its *own ships*"}
+  - {at: "nearly a fifth", dur: 4.0, kind: big, pre: "Union of Greek Shipowners", text: "≈ 1/5", sub: "OF THE WORLD’S MERCHANT SHIPPING CAPACITY"}
+  - {at: "More than 98%", dur: 4.4, kind: big, text: "98%+", sub: "SERVES TRADE BETWEEN OTHER COUNTRIES"}
+  - {at: "5,800 ships", dur: 2.6, kind: big, text: "≈ 5,800", sub: "GREEK-CONTROLLED SHIPS"}
+  - {at: "representing 19.1%", dur: 3.4, kind: big, text: "19.1%", sub: "OF THE WORLD FLEET’S CAPACITY"}

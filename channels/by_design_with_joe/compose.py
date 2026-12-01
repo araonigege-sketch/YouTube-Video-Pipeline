@@ -67,11 +67,20 @@ def resolve(words: Words, at, after=0.0, lead=0.0) -> float:
 
 
 # ---------------------------------------------------------------- picture track
-def plan_shots(edit, words, fps) -> list[dict]:
+def plan_shots(edit, words, fps, P: Path | None = None) -> list[dict]:
     a, b = edit["range"]
+    # edit.yaml `beat_snap: <s>`: cuts move onto a music beat when one is that close (pipeline/beats.py); a shot
+    # with `on_word: true` (or a numeric `at`) keeps its exact word time
+    win = float(edit.get("beat_snap") or 0)
+    beats = []
+    if win and P is not None:
+        from pipeline import beats as bt
+        beats = bt.timeline(P, a, b)
     shots, prev = [], 0.0
     for s in edit["shots"]:
         t = resolve(words, s["at"], prev, lead=0.06)
+        if beats and not s.get("on_word") and not isinstance(s["at"], (int, float)):
+            t = max(prev + 0.6, bt.snap(t, beats, win)) if shots else t
         shots.append({**s, "_t": t})
         prev = t
     for i in range(1, len(shots)):
@@ -162,7 +171,7 @@ def _footage(P: Path, s: dict, n: int, fps: int, ch, clip: Path, width=1920):
 
 def build_base(P: Path, edit, ch, words, log=print) -> tuple[Path, list[dict]]:
     fps = ch["fps"]
-    shots = plan_shots(edit, words, fps)
+    shots = plan_shots(edit, words, fps, P)
     out = P / "build/base"
     out.mkdir(parents=True, exist_ok=True)
     lines = []
@@ -351,15 +360,17 @@ class Joe(Composition):
 
     def illus(self, s, t0, t1):
         # coloured-pencil pages (sketches.py) first: this channel's illustrations and maths are drawn in pencil
-        from . import illus, sketches
-        fn = getattr(sketches, s["name"], None) or getattr(illus, s["name"])
+        from . import case, illus, sketches
+        fn = getattr(sketches, s["name"], None) or getattr(case, s["name"], None) or getattr(illus, s["name"])
         fn(self, s, t0, t1)
 
     def photo(self, s, t0, t1):
-        """Archive photo: sharp and framed over a blurred, darkened copy of itself, slow push, small credit line."""
+        """Archive photo: sharp and framed over a blurred, darkened copy of itself, slow push (no credit line: credits live in the description)."""
         gid = self.nid("ph")
         src = self.asset(self.proj / "media" / s["src"])
-        credit = s.get("credit") or self.archive_credit(s["src"])
+        # owner (2026-12-01): no photo credits on screen; they go in the description (describe.py). A shot can
+        # still force one with `credit: "..."` if a licence ever demands on-screen attribution.
+        credit = s.get("credit") or ""
         cap = f'<div class="ph-cap">{esc(s["caption"])}</div>' if s.get("caption") else ""
         z = s.get("zoom", 0.06)
         if s.get("frame") or s.get("bg") == "stage":
@@ -367,13 +378,13 @@ class Joe(Composition):
             bg = (self.stage() if s.get("bg") == "stage" else f'<div class="ph-bg" style="background-image:url({src})"></div>')
             hs = f' style="height:{int(s["h"])}px;width:auto;max-width:1600px;max-height:960px"' if s.get("h") else ""   # enlarge small photos
             inner = (bg + f'<div class="ph-frame"><img src="{src}"{hs}/></div>{cap}'
-                     f'<div class="ph-credit">{esc(credit)}</div>')
+                     + (f'<div class="ph-credit">{esc(credit)}</div>' if credit else ""))
             target = ".ph-frame"
         else:
             # default: full-bleed, slow push from a chosen focus point, credit on the image's lower edge
             origin = s.get("origin", "50% 50%")
             inner = (f'<div class="ph-fill"><img src="{src}" style="transform-origin:{origin};object-position:{origin}"/></div>'
-                     f'<div class="ph-foot"></div>{cap}<div class="ph-credit ph-credit-fill">{esc(credit)}</div>')
+                     f'<div class="ph-foot"></div>{cap}' + (f'<div class="ph-credit ph-credit-fill">{esc(credit)}</div>' if credit else ""))
             target = ".ph-fill img"
         self.add(gid, t0, t1, inner, z=10, cls="page")
         s0 = float(s.get("scale", 1.0))           # >1 opens already cropped toward `origin` (e.g. one person in a two-shot)
@@ -422,8 +433,8 @@ class Joe(Composition):
         p = self.p
         faces = "".join(f'@font-face{{font-family:"{"Inter Display" if n.startswith("InterDisplay") else "Inter"}";'
                         f'src:url(assets/fonts/{n});font-weight:{w};}}' for n, w in FONTS.items())
-        from . import pencil
-        return faces + pencil.css() + f"""
+        from . import case, pencil
+        return faces + pencil.css() + case.css() + f"""
 *{{margin:0;padding:0;box-sizing:border-box}}
 body{{background:#000;width:1920px;height:1080px;overflow:hidden;font-family:Inter,sans-serif;color:{p['text']}}}
 #root{{position:relative;width:1920px;height:1080px;overflow:hidden}}
@@ -539,8 +550,8 @@ def build_overlay(P, edit, ch, words, shots, log=print) -> tuple[Path, list[floa
     for d in edit.get("music_dips", []):
         c.dips.append(resolve(words, d, 0.0) - a)
     c.els.insert(0, f'<video id="base" class="clip" src="assets/base.mp4" muted data-start="0" data-duration="{end:.3f}"></video>')
-    from . import pencil
-    fonts = {**{n: FONT_DIR / n for n in FONTS}, **pencil.fonts()}
+    from . import case, pencil
+    fonts = {**{n: FONT_DIR / n for n in FONTS}, **pencil.fonts(), **case.fonts()}
     path = c.write(c.css(), end, fonts=fonts)
     log(f"overlay: {len(edit.get('text', []))} text, {sum(1 for s in shots if s.get('page'))} pages, {len(c.js)} tweens")
     return path, c.dips
@@ -593,7 +604,7 @@ def build_audio(P, ep, edit, ch, dips, log=print) -> Path:
 # ---------------------------------------------------------------- checks
 def check(P: Path, log=print) -> int:
     ep, edit, ch, words = load(P)
-    shots = plan_shots(edit, words, ch["fps"])
+    shots = plan_shots(edit, words, ch["fps"], P)
     r = ch["retention"]
     warn = 0
     # multi-shot packages (e.g. DVIDS B-roll reels in media/pd/) are counted per shot inside the reel, not per file;
