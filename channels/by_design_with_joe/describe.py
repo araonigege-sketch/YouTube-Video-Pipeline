@@ -41,13 +41,27 @@ def credits(P: Path) -> str:
     lines += ["", "MUSIC"]
     if (P / "music.json").exists():
         seen = set()
-        for t in json.loads((P / "music.json").read_text())["tracks"]:
-            if t["end"] > a and t["start"] < b and t["title"] not in seen:
+        tracks = [t for t in json.loads((P / "music.json").read_text())["tracks"] if t["end"] > a and t["start"] < b]
+        macleod = [t for t in tracks if "Kevin MacLeod" in t["credit"]]
+        if len(macleod) > 2:                  # one line keeps the description under YouTube's 5,000 characters
+            names = list(dict.fromkeys(f'"{t["title"]}"' for t in macleod))
+            lines.append(f'{", ".join(names)} by Kevin MacLeod (incompetech.com), licensed under Creative Commons: '
+                         'By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/')
+            seen.update(t["title"] for t in macleod)
+        for t in tracks:
+            if t["title"] not in seen:
                 seen.add(t["title"])
                 lines.append(t["credit"])
     lines += ["", "FOOTAGE"]
+    # Pexels and Pixabay need no attribution: their creators go on one line each, without links (YouTube caps a
+    # description at 5,000 characters); anything else keeps its link
+    for site in ("Pexels", "Pixabay"):
+        names = sorted({w.replace(f" ({site})", "") for w in by_creator if w.endswith(f"({site})")}, key=str.lower)
+        if names:
+            lines.append(f"{site}: " + ", ".join(names))
     for who, pages in sorted(by_creator.items(), key=lambda kv: kv[0].lower()):
-        lines.append(f"{who}: " + " ".join(pages))
+        if not (who.endswith("(Pexels)") or who.endswith("(Pixabay)")):
+            lines.append(f"{who}: " + " ".join(pages))
     af = P / "media/archive/credits.json"
     if af.exists():
         arch = json.loads(af.read_text())
@@ -55,7 +69,12 @@ def credits(P: Path) -> str:
         used_a = [Path(m).stem for m in re.findall(r"archive/[\w.-]+\.(?:jpg|jpeg|png)", (P / "edit.yaml").read_text())]
         if used_a:
             lines += ["", "PHOTOS"]
+            loc = [k for k in dict.fromkeys(used_a) if k in arch and arch[k].get("credit") == "Library of Congress"]
+            if loc:
+                lines.append(f"Library of Congress, Prints & Photographs Division ({len(loc)} photos, no known restrictions): https://www.loc.gov/pictures/")
             for k in dict.fromkeys(used_a):
+                if k in loc or (k in arch and "(Pexels)" in arch[k].get("credit", "")) or (k in arch and "(Pixabay)" in arch[k].get("credit", "")):
+                    continue
                 if k in arch and arch[k].get('credit'):
                     line = f"{arch[k]['title']}: {arch[k]['credit']} {arch[k]['page']}".rstrip()
                     if line not in lines:                      # the same photo can be used from two downloads
