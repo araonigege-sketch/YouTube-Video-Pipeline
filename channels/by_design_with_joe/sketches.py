@@ -964,3 +964,18 @@ def p_chain(c, s, t0, t1):
     if s.get("note"):
         sh.text(s["note"]["t"], 960, 860, "red", _at(c, s["note"]["a"], t0), size=64, weight=700, anchor="middle", rot=-1)
     sh.finish()
+    # a step may carry a portrait (`img: archive/x.jpg`): a print pinned above its box when the step is drawn
+    bw = s.get("bw", 190)
+    for k, st in enumerate(steps):
+        if not st.get("img"):
+            continue
+        ta = _at(c, st["a"], t0)
+        pid = c.nid("chp")
+        w, h = bw - 30, 270
+        src = c.asset(c.proj / "media" / st["img"])
+        rot = (-2.2, 1.8, -1.4, 2.4)[k % 4]
+        c.add(pid, t0, t1, f'<div id="{pid}i" style="position:absolute;left:{xs[k] - w / 2 - 10:.0f}px;top:{190}px;width:{w + 20}px;height:{h + 20}px;'
+                           f'background:#F4F1EA;padding:10px;box-shadow:0 10px 26px rgba(40,30,20,.32);transform:rotate({rot}deg);opacity:0">'
+                           f'<img src="{src}" style="width:{w}px;height:{h}px;object-fit:cover;object-position:{st.get("origin", "50% 25%")};'
+                           f'filter:saturate(.85) contrast(1.04)"/></div>', z=11, cls="page")
+        c.tw(f'tl.fromTo("#{pid}i",{{opacity:0,y:-18}},{{opacity:1,y:0,duration:0.45,ease:"power3.out"}},{ta + 0.2:.3f});')

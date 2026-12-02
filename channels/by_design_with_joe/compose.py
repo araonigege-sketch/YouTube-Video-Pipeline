@@ -7,6 +7,7 @@ projects/<slug>/edit.yaml      the edit as data:
   range: [a, b]                     seconds of the narration to render (a test section or the whole video)
   shots:                            picture track; each runs until the next one starts
     - {at: "phrase" | seconds, src: broll/<id>.mp4, from: 2.0, move: push|pull|left|right|none, speed: 1.0}
+      (+ crop: [x, y, w, h] in 0–1 to cut a burned-in label; box: "tag" frames archive/news footage in a window)
     - {at: ..., page: chapter, n: 1, title: "WHAT PILOTS DO"}
     - {at: ..., page: roadmap, items: [{t: "...", a: "phrase"}, ...]}        numbered tiles that light in turn
     - {at: ..., page: define, term: "Checkride", phon: "/ˈtʃɛk.raɪd/", text: "..."}
@@ -141,6 +142,9 @@ def _footage(P: Path, s: dict, n: int, fps: int, ch, clip: Path, width=1920):
         if d - 0.05 < need:
             speed = max(0.6, (d - 0.1) / secs)
     pts = f"setpts={1 / speed:.4f}*PTS," if abs(speed - 1) > 0.01 else ""
+    if s.get("crop"):                                # crop: [x, y, w, h] as 0–1 fractions (burned-in labels, window frames)
+        cx, cy, cw, ch_ = s["crop"]
+        pts += f"crop=trunc(iw*{cw}/2)*2:trunc(ih*{ch_}/2)*2:iw*{cx}:ih*{cy},"
     if width == 1920:
         fit = "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080"
         mv = _motion(s.get("move", "push"), ch, secs)
@@ -181,7 +185,7 @@ def build_base(P: Path, edit, ch, words, log=print) -> tuple[Path, list[dict]]:
             raise PipelineError(f"shot {i} ({s['at']!r}) has no duration")
         clip = out / f"s{i:03d}.mp4"
         key = short_hash(s.get("src"), s.get("from"), s.get("move"), s.get("speed"), s.get("page"), n, ch["grade"],
-                         ch["motion"], "v2", s.get("look"), s.get("box"))
+                         ch["motion"], "v2", s.get("look"), s.get("box"), s.get("crop"))
         kf = clip.with_suffix(".key")
         if not (clip.exists() and kf.exists() and kf.read_text() == key):
             if s.get("page") == "split":

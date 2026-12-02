@@ -120,5 +120,27 @@
   "credit": "Library of Congress",
   "page": "https://www.loc.gov/item/2018750288/",
   "licence": "No known restrictions on publication. For information, see: \"Gottscho-Schleisner Collection\"  https://hdl.loc.gov/loc.pnp/res.104.gott"
+ },
+ "p_onassis": {
+  "title": "Aristotle Onassis, 1967",
+  "credit": "Pieter Jongerhuis / Anefo, Nationaal Archief, CC BY-SA 3.0 NL (Wikimedia Commons)",
+  "page": "https://commons.wikimedia.org/wiki/File:Aristotle_Onassis_1967cr.jpg",
+  "licence": "CC BY-SA 3.0 NL"
+ },
+ "p_niarchos": {
+  "title": "Stavros Niarchos, 1967 press photo",
+  "credit": "Associated Press, 1967 press photo, public domain (Wikimedia Commons)",
+  "page": "https://commons.wikimedia.org/wiki/File:1967_Press_Photo_Greek_millionaire_Stavros_Niarchos_cleared_in_wife%27s_death.png",
+  "licence": "Public domain"
+ },
+ "p_maria": {
+  "title": "Maria Angelicoussis",
+  "credit": "Angelicoussis Group",
+  "page": "https://www.angelicoussisgroup.com"
+ },
+ "p_john": {
+  "title": "John Angelicoussis",
+  "credit": "Angelicoussis Group",
+  "page": "https://www.angelicoussisgroup.com"
  }
 }
