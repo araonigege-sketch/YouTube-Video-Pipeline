@@ -469,7 +469,7 @@ shots:
   - {at: "So, what’s the big lesson here?", src: broll/pe31804471.mp4, from: 20, move: push, reuse: "the bulk carrier off the Greek coast, a middle stretch"}
   - {at: "biggest manufacturer, oil producer", src: broll/px116105.mp4, from: 14, move: push, reuse: "the cargo ship at sunrise, later"}
   - {at: "It found a service almost every", src: broll/pe38213264.mp4, from: 16, move: push, reuse: "the tanker and its tugs, later"}
-  - {at: "From the Vagliano brothers in Taganrog", page: photo, frame: true, src: archive/l_steam_sail.jpg, zoom: 0.05, reuse: "callback montage"}
+  - {at: "From the Vagliano brothers in Taganrog", page: photo, frame: true, src: archive/l_steamers.jpg, zoom: 0.05, h: 760, reuse: "callback montage: the Vagliano-era steamer"}
   - {at: "to the hundred blessed ships", page: photo, frame: true, src: archive/l_launch_ten.jpg, zoom: 0.05, reuse: "callback montage"}
   - {at: "to Onassis and Niarchos racing", src: broll/px79147.mp4, from: 14, move: push, reuse: "a tanker bow again for the race to build tankers"}
   - {at: "the principle stayed the same", src: broll/pe4687300.mp4, from: 14, move: push, reuse: "the golden-hour ship, later"}
