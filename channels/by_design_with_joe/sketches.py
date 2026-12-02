@@ -951,15 +951,16 @@ def p_chain(c, s, t0, t1):
     for k, st in enumerate(steps):
         ta = _at(c, st["a"], t0)
         col = cols[k % len(cols)]
-        sh.rect(xs[k] - 95, y - 70, 190, 140, col, ta, 0.6, w=4)
-        sh.hatch([(xs[k] - 95, y + 70), (xs[k] - 95, y - 70), (xs[k] + 95, y - 70), (xs[k] + 95, y + 70)], col, ta + 0.5, 0.4, "up",
+        bw, fs = s.get("bw", 190), s.get("size", 40)     # box width and label size (wider boxes for longer labels)
+        sh.rect(xs[k] - bw / 2, y - 70, bw, 140, col, ta, 0.6, w=4)
+        sh.hatch([(xs[k] - bw / 2, y + 70), (xs[k] - bw / 2, y - 70), (xs[k] + bw / 2, y - 70), (xs[k] + bw / 2, y + 70)], col, ta + 0.5, 0.4, "up",
                  op=0.35, solid=0.15)
-        sh.text(st["t"], xs[k], y + 18, "graphite", ta + 0.3, size=40, weight=700, anchor="middle")
+        sh.text(st["t"], xs[k], y + 16, "graphite", ta + 0.3, size=fs, weight=700, anchor="middle")
         if k:
-            sh.arrow((xs[k - 1] + 100, y), (xs[k] - 100, y), "graphite", ta - 0.3, 0.35, bend=0.0, w=3.4, head=16)
+            sh.arrow((xs[k - 1] + bw / 2 + 8, y), (xs[k] - bw / 2 - 8, y), "graphite", ta - 0.3, 0.35, bend=0.0, w=3.4, head=16)
     for o in s.get("own", []):
         to = _at(c, o["a"], t0)
-        sh.ring(xs[o["i"]], y, 130, 115, "red", to, 0.6, w=5)
+        sh.ring(xs[o["i"]], y, s.get("bw", 190) / 2 + 36, 115, "red", to, 0.6, w=5)
     if s.get("note"):
         sh.text(s["note"]["t"], 960, 860, "red", _at(c, s["note"]["a"], t0), size=64, weight=700, anchor="middle", rot=-1)
     sh.finish()

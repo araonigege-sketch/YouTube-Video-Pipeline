@@ -163,6 +163,7 @@ shots:
     rows:
       - {t: "Allowed:", r: "17 years", rcolor: graphite, a: "They had 17 years"}
       - {t: "Needed:", r: "≈ 5 years", rcolor: green, a: "they needed about"}
+      - {t: "Greeks called them:", r: "“the blessed ships”", rcolor: blue, a: "The Greeks called them"}
     box: [{row: 1, a: "The Greeks called them"}]
     strike: [{row: 0, a: "they needed about"}]
   - {at: "And notice something", src: pd/1946-08-26_Volunteers_Unload_UNRRA_Food_Supplies.mp4, from: 26, box: "Unloading relief ships · 1946", reuse: "a third shot from the relief-ship reel"}
@@ -191,12 +192,14 @@ shots:
     page: illus
     name: p_chain
     title: "Building a tanker you can’t afford (illustration)"
+    bw: 290
+    size: 46
     steps:
       - {t: "$10M tanker", a: "Say a new tanker costs"}
       - {t: "7-year charter", a: "sign a long-term contract"}
       - {t: "Bank loan", a: "Now you go to the bank"}
-      - {t: "Charter income", a: "You use the tanker’s charter"}
-      - {t: "Ship, debt-free", a: "you eventually own a valuable"}
+      - {t: "Charter pays", a: "You use the tanker’s charter"}
+      - {t: "Debt-free ship", a: "you eventually own a valuable"}
     own: [{i: 1, a: "That contract gives the bank"}]
     note: {t: "the contract is the collateral", a: "together with the ship itself"}
   - {at: "Onassis is widely credited", page: photo, frame: true, zoom: 0.03, h: 700, src: archive/n_time3.jpg, box: "TIME · August 1956"}
@@ -214,8 +217,7 @@ shots:
   - {at: "against his brother-in-law", src: broll/pe15148906.mp4, from: 18, move: push, reuse: "an idle bulk carrier at anchor, later in the clip"}
   - {at: "no work. But then came a twist", src: broll/pe14981470.mp4, from: 2, move: push}
   - {at: "In 1956, the Suez Canal was closed", src: pd/1956-11-12_Near_East_Crisis.mp4, from: 6, box: "Suez, November 1956 · Universal Newsreel"}
-  - {at: "Tankers suddenly had to sail", src: pd/1956-11-12_Near_East_Crisis.mp4, from: 18, box: "Wrecks in Port Said · 1956", reuse: "a second shot from the Suez reel"}
-  - at: "all the way around Africa"
+  - at: "Tankers suddenly had to sail"
     page: illus
     name: p_map
     topo: world-atlas/land-110m.json
@@ -228,11 +230,10 @@ shots:
       - {name: Suez, ll: [32.5, 30.0], label: "Suez Canal", a: 0.8, dx: -18, dy: -24, anchor: end, color: red}
     routes:
       - {legs: [Gulf, [56.5, 25.0], [58, 20], [52, 13], [43.5, 12.4], [38, 20], Suez, [30, 33], [20, 35.5], [11, 37.4], [-1, 36.6], [-6, 36], [-10, 40], [-9.5, 44], [-4, 48.2], Europe], color: graphite, a: 0.9, dur: 1.6, w: 4}
-      - {legs: [Gulf, [56.5, 25.0], [60, 18], [55, 5], [45, -12], [38, -25], [32, -33], [20, -36.5], [12, -30], [8, -15], [5, 0], [-10, 5], [-18, 14], [-17, 25], [-12, 33], [-10, 40], [-9.5, 44], [-4, 48.2], Europe], color: brown, a: "and the world needed far more", dur: 3.2, w: 6}
-    rings: [{place: Suez, r: 40, color: red, a: "Tankers suddenly had to"}]
+      - {legs: [Gulf, [56.5, 25.0], [60, 18], [55, 5], [45, -12], [38, -25], [32, -33], [20, -36.5], [12, -30], [8, -15], [5, 0], [-10, 5], [-18, 14], [-17, 25], [-12, 33], [-10, 40], [-9.5, 44], [-4, 48.2], Europe], color: brown, a: "all the way around Africa", dur: 3.2, w: 6}
+    rings: [{place: Suez, r: 40, color: red, a: 0.6}]
     notes:
-      - {t: "CLOSED", x: 940, y: 520, color: red, a: "Tankers suddenly had to", size: 54, weight: 700, rot: -8}
-  - {at: "Charter rates soared", src: broll/pe38455627.mp4, from: 12, move: push, reuse: "the rising charts again for soaring rates"}
+      - {t: "CLOSED", x: 940, y: 520, color: red, a: 0.9, size: 54, weight: 700, rot: -8}
   - {at: "And thanks to all those idle ships", src: broll/pe35888036.mp4, from: 18, move: push, reuse: "later in the bulk-carrier clip"}
   - {at: "capacity than anyone else", src: broll/pe34780902.mp4, from: 10, move: push}
   - {at: "according to Harlaftis, he made", src: broll/px116105.mp4, from: 2, move: push, hold: "the $60–70M card reads over it"}
@@ -378,6 +379,8 @@ shots:
     page: illus
     name: p_chain
     title: "Three generations"
+    bw: 300
+    size: 46
     steps:
       - {t: "Anthony · 1947", a: "he started his own shipping"}
       - {t: "John · 1989", a: "His son John took over"}
@@ -497,7 +500,6 @@ text:
   - {at: "around two-thirds", dur: 3.2, kind: big, text: "≈ 2/3", sub: "OF THE GREEK FLEET LOST IN THE WAR"}
   - {at: "more than 2,000", dur: 3.4, kind: big, text: "2,000+", sub: "GREEK SEAFARERS LOST"}
   - {at: "Greek owners bought 100", dur: 3.6, kind: big, text: "100 ships", sub: "98 LIBERTY SHIPS + 2 SMALLER CARGO SHIPS"}
-  - {at: "The Greeks called them", dur: 3.4, kind: quote, text: "The blessed ships", who: "What the Greeks called them"}
   - {at: "The most famous of these", dur: 3.6, kind: label, text: "Aristotle *Onassis*", sub: "1906–1975"}
   - {at: "He was born in Smyrna", dur: 3.0, kind: label, text: "*Smyrna*", sub: "Today İzmir, Turkey"}
   - {at: "He made his first fortune", dur: 3.2, kind: label, text: "*Buenos Aires*", sub: "Argentina · tobacco trading"}
