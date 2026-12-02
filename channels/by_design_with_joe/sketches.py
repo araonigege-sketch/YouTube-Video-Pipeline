@@ -945,7 +945,9 @@ def p_chain(c, s, t0, t1):
         sh.text(s["title"], 140, 150, "graphite", t0 + 0.2, size=66, weight=700)
     steps = s["steps"]
     n = len(steps)
-    xs = [180 + (1560 / (n - 1)) * k for k in range(n)]
+    half = s.get("bw", 190) / 2 + 60                  # keep the end boxes (and their rings) clear of the frame edge
+    x0, x1 = max(180, 60 + half), min(1740, 1860 - half)
+    xs = [x0 + ((x1 - x0) / (n - 1)) * k for k in range(n)]
     y = 560
     cols = ["brown", "orange", "teal", "blue", "teal", "violet", "brown"]
     for k, st in enumerate(steps):

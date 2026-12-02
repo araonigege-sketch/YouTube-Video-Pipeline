@@ -374,7 +374,7 @@ shots:
   - {at: "Knowledge. Over generations", src: broll/pe20577903.mp4, from: 3, move: push}
   - {at: "captains, engineers, shipbrokers", src: broll/pe30295544.mp4, from: 3, move: push, quick: "a fast list"}
   - {at: "ship managers, lawyers", src: broll/pe7659850.mp4, from: 2, move: push}
-  - {at: "Many are based in and around Piraeus", src: pd/yt_piraeus.mp4, from: 173, move: none}   # Piraeus, Blue Star ferry at the quay
+  - {at: "Many are based in and around Piraeus", src: pd/yt_piraeus.mp4, from: 173, crop: [0, 0.03, 0.9, 0.94], move: none}   # Piraeus, Blue Star ferry at the quay
   - {at: "with another important hub in London", src: broll/px287386.mp4, from: 1, move: push}   # the City of London at dusk
   - {at: "Economists call this an industry", page: define, term: "Industry cluster", phon: "/ˈɪn.də.stri ˈklʌs.tər/", text: "A place where many firms and specialists in one business gather, and learn from each other."}
   - {at: "and new companies have experienced", src: broll/pe5417154.mp4, from: 2, move: push}
@@ -486,7 +486,7 @@ shots:
   # ---------------------------------------------------------------- the lesson and the close
   - {at: "So, what’s the big lesson here?", src: broll/pe31804471.mp4, from: 20, move: push, reuse: "the bulk carrier off the Greek coast, a middle stretch"}
   - {at: "biggest manufacturer, oil producer", src: broll/px116105.mp4, from: 14, move: push, reuse: "the cargo ship at sunrise, later"}
-  - {at: "to build one of its most important", src: pd/yt_piraeus.mp4, from: 200, move: none}   # Piraeus: a Greek ferry line at the quay
+  - {at: "to build one of its most important", src: pd/yt_piraeus.mp4, from: 222, move: none}   # Piraeus: a Greek ferry line at the quay
   - {at: "It found a service almost every", src: broll/pe38213264.mp4, from: 16, move: push, reuse: "the tanker and its tugs, later"}
   - {at: "and became exceptionally good", src: pd/yt_chios.mp4, from: 32, move: none}   # Chios harbour entrance, a ship arriving
   - {at: "From the Vagliano brothers in Taganrog", page: photo, frame: true, src: archive/l_steamers.jpg, zoom: 0.05, h: 760, reuse: "callback montage: the Vagliano-era steamer"}
