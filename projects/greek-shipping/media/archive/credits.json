@@ -1,8 +1,124 @@
 {
- "c_monrovia": {"title": "AAL Newcastle, Monrovia (stern)", "credit": "Mike Cogh, CC BY-SA 2.0 (Flickr)", "page": "https://www.flickr.com/photos/89165847@N00/48394893657", "licence": "CC BY-SA 2.0"},
- "c_jiangnan": {"title": "Jiangnan Shipyard, Changxing Island", "credit": "Raysonho @ Open Grid Scheduler / Scalable Grid Engine, CC0 (Wikimedia Commons)", "page": "https://commons.wikimedia.org/w/index.php?curid=128839035", "licence": "CC0"},
- "f_cnflag": {"title": "Flag of China (still)", "credit": "ch076690 (Pixabay)", "page": "https://pixabay.com/videos/id-30289/"},
- "f_ship": {"title": "Bulk carrier at sea (still)", "credit": "Julien Goettelmann (Pexels)", "page": "https://www.pexels.com/video/28801855/"},
- "f_crew": {"title": "Seafarer (still)", "credit": "Ulrich Scharwächter (Pexels)", "page": "https://www.pexels.com/video/1249414/"},
- "f_bank": {"title": "Frankfurt banking district (still)", "credit": "Tobi (Pexels)", "page": "https://www.pexels.com/video/27946285/"}
+ "c_monrovia": {
+  "title": "AAL Newcastle, Monrovia (stern)",
+  "credit": "Mike Cogh, CC BY-SA 2.0 (Flickr)",
+  "page": "https://www.flickr.com/photos/89165847@N00/48394893657",
+  "licence": "CC BY-SA 2.0"
+ },
+ "c_jiangnan": {
+  "title": "Jiangnan Shipyard, Changxing Island",
+  "credit": "Raysonho @ Open Grid Scheduler / Scalable Grid Engine, CC0 (Wikimedia Commons)",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=128839035",
+  "licence": "CC0"
+ },
+ "f_cnflag": {
+  "title": "Flag of China (still)",
+  "credit": "ch076690 (Pixabay)",
+  "page": "https://pixabay.com/videos/id-30289/"
+ },
+ "f_ship": {
+  "title": "Bulk carrier at sea (still)",
+  "credit": "Julien Goettelmann (Pexels)",
+  "page": "https://www.pexels.com/video/28801855/"
+ },
+ "f_crew": {
+  "title": "Seafarer (still)",
+  "credit": "Ulrich Scharwächter (Pexels)",
+  "page": "https://www.pexels.com/video/1249414/"
+ },
+ "f_bank": {
+  "title": "Frankfurt banking district (still)",
+  "credit": "Tobi (Pexels)",
+  "page": "https://www.pexels.com/video/27946285/"
+ },
+ "l_liberty_build": {
+  "title": "Construction of the liberty ship \"Booker T. Washington.\" This general view of three shipways at the California Shipbuild",
+  "credit": "Library of Congress",
+  "page": "http://www.loc.gov/item/2017693759/",
+  "licence": "No known restrictions on publication"
+ },
+ "l_balaklava": {
+  "title": "Balaklava harbour, the cattle pier",
+  "credit": "Library of Congress",
+  "page": "http://www.loc.gov/item/2001696137/",
+  "licence": "No known restrictions on publication."
+ },
+ "l_balaklava_wharf": {
+  "title": "Landing place, Ordnance Wharf, Balaklava, Genoese Castle",
+  "credit": "Library of Congress",
+  "page": "http://www.loc.gov/item/2001696365/",
+  "licence": "No known restrictions on publication."
+ },
+ "l_launch_bow": {
+  "title": "Bethlehem-Fairfield shipyards, Baltimore, Maryland. Bow of a Liberty ship just before a launching ceremony",
+  "credit": "Library of Congress",
+  "page": "http://www.loc.gov/item/2017851253/",
+  "licence": "No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/r"
+ },
+ "l_launch_ten": {
+  "title": "Launching of 10,000 ton ships. The first of 90 sister ships to be built for the Maritime Commission slides off the dock ",
+  "credit": "Library of Congress",
+  "page": "http://www.loc.gov/item/2017698085/",
+  "licence": "No known restrictions on publication"
+ },
+ "l_liberty_tugs": {
+  "title": "Bethlehem-Fairfield shipyards, Baltimore, Maryland. Tugs shifting Liberty ships",
+  "credit": "Library of Congress",
+  "page": "http://www.loc.gov/item/2017851925/",
+  "licence": "No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/r"
+ },
+ "l_liberty_calship": {
+  "title": "California shipbuilding yards, Terminal Island, California. Building Liberty ships",
+  "credit": "Library of Congress",
+  "page": "http://www.loc.gov/item/2017860127/",
+  "licence": "No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/r"
+ },
+ "l_tanker_load": {
+  "title": "Baytown, Texas. Loading a tanker with oil at a refinery",
+  "credit": "Library of Congress",
+  "page": "http://www.loc.gov/item/2017853800/",
+  "licence": "No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/r"
+ },
+ "l_convoy": {
+  "title": "Convoy. The men and guns of the naval vessels that protect our merchant convoys are ready for any emergency at any time.",
+  "credit": "Library of Congress",
+  "page": "http://www.loc.gov/item/2017696412/",
+  "licence": "No known restrictions on publication"
+ },
+ "l_great_eastern": {
+  "title": "Great Eastern Steamship",
+  "credit": "Library of Congress",
+  "page": "http://www.loc.gov/item/2017645276/",
+  "licence": "No known restrictions on publication."
+ },
+ "l_london1865": {
+  "title": "Piccadilly, looking east / By Valentine Blanchard.",
+  "credit": "Library of Congress",
+  "page": "https://www.loc.gov/item/2013650400/",
+  "licence": "No known restrictions on publication in the U.S. Use elsewhere may be restricted by other countries' laws. For general information see \"Copyright and Other Rest"
+ },
+ "l_clyde": {
+  "title": "General view of Clyde, shipbuilding yard, Glasgow, Scotland",
+  "credit": "Library of Congress",
+  "page": "https://www.loc.gov/item/2021644204/",
+  "licence": "No known restrictions on publication."
+ },
+ "l_steamers": {
+  "title": "[Two broadside views of steamships]",
+  "credit": "Library of Congress",
+  "page": "https://www.loc.gov/item/2004660628/",
+  "licence": "No known restrictions on publication."
+ },
+ "c_monrovia2": {
+  "title": "Santa Vanessa, Monrovia (stern)",
+  "credit": "Mike Cogh, CC BY-SA 2.0 (Flickr)",
+  "page": "https://www.flickr.com/photos/89165847@N00/52919860898",
+  "licence": "CC BY-SA 2.0"
+ },
+ "l_laidup1948": {
+  "title": "Laid up merchant ships at Stony Point. View from above",
+  "credit": "Library of Congress",
+  "page": "https://www.loc.gov/item/2018750288/",
+  "licence": "No known restrictions on publication. For information, see: \"Gottscho-Schleisner Collection\"  https://hdl.loc.gov/loc.pnp/res.104.gott"
+ }
 }
