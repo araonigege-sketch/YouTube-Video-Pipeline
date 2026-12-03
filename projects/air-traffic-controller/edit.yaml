@@ -72,8 +72,8 @@ shots:
     title: "Separation"
     blips:
       - {x: -0.35, y: -0.12, cs: "SWA21", alt: "120", at: 0.3, ring: {r: 0.4, t: "3–5 NM", at: "3 or 5 nautical miles", color: c1}}
-      - {x: 0.3, y: -0.3, cs: "JBU4", alt: "120", side: left, at: 0.6, drift: [-0.06, 0.03]}
-      - {x: -0.1, y: 0.28, cs: "N52", alt: "130", color: c2, at: "Or, typically", chip: {t: "+1,000 FT", at: "1,000 feet up", color: c2}}
+      - {x: 0.38, y: -0.42, cs: "JBU4", alt: "120", side: left, at: 0.6, drift: [-0.06, 0.03]}
+      - {x: 0.25, y: 0.42, cs: "N52", alt: "130", color: c2, at: "Or, typically", chip: {t: "+1,000 FT", at: "1,000 feet up", color: c2}}
     notes:
       - {t: "3–5 NM", sub: "Side to side", at: "3 or 5 nautical miles", side: left, y: 380, color: c1}
       - {t: "1,000 ft", sub: "Up and down", at: "1,000 feet up", side: right, y: 380, color: c2}
@@ -85,14 +85,14 @@ shots:
     name: scope
     title: "Thinking four minutes ahead"
     blips:
-      - {x: -0.62, y: -0.36, cs: "AAL12", alt: "240", at: 0.2, drift: [0.16, 0.1], chip: {t: "TURN 20° R", at: "fixes it with a turn"}}
-      - {x: 0.58, y: -0.44, cs: "UAL88", alt: "240", side: left, at: 0.4, drift: [-0.16, 0.12],
+      - {x: -0.62, y: -0.16, cs: "AAL12", alt: "240", at: 0.2, drift: [0.16, 0.1], chip: {t: "TURN 20° R", at: "fixes it with a turn"}}
+      - {x: 0.66, y: -0.5, cs: "UAL88", alt: "240", side: left, at: 0.4, drift: [-0.14, 0.1],
          chip: {t: "SPEED 250", at: "a speed change", color: c1, out: "or a new altitude"}, alt_to: [{t: "260", at: "or a new altitude"}]}
       - {x: 0.3, y: 0.3, cs: "DAL7", alt: "260", color: c1, at: 0.6, drift: [-0.05, -0.08], hl: ["into the way of another"]}
     paths:
-      - {from: [-0.62, -0.36], to: [0, -0.05], at: "on track to meet", color: c4, mark: false, out: "fixes it with a turn"}
-      - {from: [0.58, -0.44], to: [0, -0.05], at: "on track to meet", color: c4, label: "4 MIN", out: "fixes it with a turn"}
-      - {from: [0.42, -0.32], to: [0.24, 0.2], at: "into the way of another", color: c4, label: "NEW CONFLICT"}
+      - {from: [-0.62, -0.16], to: [0, -0.05], at: "on track to meet", color: c4, mark: false, out: "fixes it with a turn"}
+      - {from: [0.66, -0.5], to: [0, -0.05], at: "on track to meet", color: c4, label: "4 MIN", out: "fixes it with a turn"}
+      - {from: [0.52, -0.4], to: [0.24, 0.2], at: "into the way of another", color: c4, label: "NEW CONFLICT"}
   - {at: "Then there’s something you can’t", src: yt/yt_miP8jkt6qkA.mp4, from: 10.6, move: push}
   - {at: "Big planes leave powerful", src: yt/yt_miP8jkt6qkA.mp4, from: 26.5, move: none}
   - at: "called wake turbulence"
