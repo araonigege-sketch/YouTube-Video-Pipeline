@@ -50,23 +50,8 @@ you're happy with that; I'd show them boxed, with the company named on screen.
 | C | PSA Singapore, automated yard cranes | https://www.youtube.com/watch?v=uIIcQLWoPRc |
 | D | US Customs and Border Protection at a seaport (public domain) | https://www.youtube.com/watch?v=eFRuWt6uSYw |
 
-## 2. Five websites for the boxed source screenshots
-Open the cloud environment menu in this session's title bar → Edit (the "Default" environment) →
-Network access → Allowed domains, and add:
-
-```
-www.bostonglobe.com
-singaporepsa.com
-www.imo.org
-www.apmterminals.com
-www.portofrotterdam.com
-```
-
-They're for: the Globe Magazine piece on Conley Terminal (crane operator Richard Callahan), PSA's
-"about 85% transshipped", IMO's 2016 verified-gross-mass rule, APM Terminals' Maasvlakte II, and Rotterdam's 1993 automated terminal.
-The strike screenshot comes from CBS News, which already loads.
-
-Steps: https://code.claude.com/docs/en/cloud-environments#network-access
+## 2. Websites
+Done: added to the environment through the approval prompt (Boston Globe, PSA Singapore, IMO, APM Terminals, Port of Rotterdam).
 
 ## 3. Nothing else
 No portraits are needed this time. Callahan appears through the Globe article, not a photo.
