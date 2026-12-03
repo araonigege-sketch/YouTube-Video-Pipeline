@@ -184,3 +184,8 @@ only stay if the visuals match. **If a shot doesn't match its line and doesn't l
   labels aren't in the boxes: check them by eye.
 - **GSAP on SVG groups.** A tween on `x`/`y` replaces a `transform="translate(...)"` attribute on the same `<g>`: put the
   placement on an outer `<g>` and animate an inner one.
+- **Sweep the whole render, not just in-points.** Agency films slide title cards and info panels in a second or two
+  into a shot ("FAA Academy" 3D title, "Environmental Review" panel, a division name card), so a middle-frame review
+  misses them. After the full render, tile a frame every 1.5 s (`fps=1/1.5,tile=8x8` with the time burned in) and look
+  at every sheet; fix with an earlier in-point, a `speed` under 1, or a split shot, keeping inside the scene.
+- **Split pages:** long labels wrap and values never wrap (`.sp-t` shrinks, `.sp-v` doesn't); keep labels short anyway.
