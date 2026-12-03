@@ -177,3 +177,10 @@ only stay if the visuals match. **If a shot doesn't match its line and doesn't l
 - New illustrations: `scope` (radar scope: blips with data tags, prediction paths, storms, swarms of changing traffic),
   `wake` (heavy jet, vortices, small plane, the gap), `radio` (controller/pilot exchange with readback marks).
 - YAML: write `-0.42`, never `-.42` (PyYAML reads a leading-dot negative as a string).
+- **Scope layout.** Data tags must never overlap. `illus._blip_rects` gives each blip's symbol, tag and chip boxes (at its
+  start, drift end and `to:` point); swarms place themselves around them and the storms, and the composer warns if a swarm
+  can't fit every blip (a caption like "16 aircraft" must match what's on screen). For hand-placed blips, check the
+  boxes before rendering (a random search over positions with those boxes finds a clean layout quickly). Ring and path
+  labels aren't in the boxes: check them by eye.
+- **GSAP on SVG groups.** A tween on `x`/`y` replaces a `transform="translate(...)"` attribute on the same `<g>`: put the
+  placement on an outer `<g>` and animate an inner one.
