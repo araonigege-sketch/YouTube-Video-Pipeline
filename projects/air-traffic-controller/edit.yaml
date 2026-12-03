@@ -1,0 +1,428 @@
+# Mr. Davos ep6 — "What It Really Takes to Be an Air Traffic Controller"
+# Shots are anchored to the narration (words.json, Jake / ElevenLabs v4).
+# Footage: media/yt/credits.json (FAA = US government, public domain; CC BY creators; agency recruitment films are
+# boxed with the agency named); boxed news: media/news/news.json (CBS News, a few seconds each, framed);
+# stock: media/broll/credits.json (Pixabay). Real people only with real footage (Harrison, Morgan: CBS news boxes).
+# Never shown: Kssp00L-BsU (flight-sim render), the FAA ATC 101 cartoon, newark_audio's May quote card.
+range: [0, 770.5]         # full episode (narration ends ~768.9)
+
+shots:
+  # ---- cold open
+  - {at: 0, src: yt/yt_DmpDa6x105M.mp4, from: 10, move: none, hold: FR24 map opener}
+  - at: "Now zoom in on just two"
+    page: illus
+    name: scope
+    blips:
+      - {x: -.75, y: -.05, cs: "AAL31", alt: "350", at: "Two passenger jets", to: {x: -.3, y: -.05, at: "Two passenger jets", d: 24},
+         hl: ["at the same altitude"], chip: {t: "CLIMB ↑", at: "Tell one of them to climb"}}
+      - {x: .75, y: -.05, cs: "UAL72", alt: "350", side: left, at: "Two passenger jets", to: {x: .3, y: -.05, at: "Two passenger jets", d: 24},
+         hl: ["at the same altitude"]}
+      - {x: -.4, y: -.5, cs: "DAL5", alt: "370", color: c1, at: "another plane above it", drift: [.12, 0]}
+      - {x: -.5, y: .35, cs: "SWA9", alt: "330", color: c1, at: "And one below it", drift: [.1, -.02]}
+      - {x: .42, y: -.52, cs: "JBU40", alt: "280", color: c2, side: left, at: "A fourth pilot", chip: {t: "DESCEND?", at: "asking to descend", color: c2}}
+    paths:
+      - {from: [-.75, -.05], to: [0, -.05], at: "flying toward each other", color: c4, mark: false, out: "Tell one of them"}
+      - {from: [.75, -.05], to: [0, -.05], at: "flying toward each other", color: c4, out: "Tell one of them"}
+    storms:
+      - {x: -.42, y: -.3, rx: .26, ry: .15, at: "And a thunderstorm", rot: -12, dx: 30}
+    ask: {t: "What do you *do*?", at: "What do you do?"}
+  - {at: "Welcome to air traffic control", src: yt/yt_Em23PYhuwQE.mp4, from: 70.3, move: none}
+  - {at: "Now, here’s the strange part", src: yt/yt_6R5mMb7y9Tg.mp4, from: 23.5, move: push}
+  - {at: "this job pays", src: yt/yt_Em23PYhuwQE.mp4, from: 61.3, move: none}
+  - {at: "148,000 dollars", src: yt/yt_AZUO0iD46yI.mp4, from: 34, move: push}
+  - {at: "You don’t need a university", src: yt/yt_3f1jvnac03I.mp4, from: 39.2, move: push}
+  - {at: "You don’t need to know how", src: yt/yt_Em23PYhuwQE.mp4, from: 58.4, move: none}
+  - {at: "pay you while", src: yt/yt_ryr3yp-i8Ys.mp4, from: 59.55, move: push}
+  - {at: "when US government", src: yt/yt_AZUO0iD46yI.mp4, from: 2, move: push}
+  - {at: "than 100,000", src: broll/px39892.mp4, from: 1, move: push}
+  - {at: "only about 2 percent", src: yt/yt_ryr3yp-i8Ys.mp4, from: 113.7, move: push}
+  - {at: "or still in training", src: yt/yt_ryr3yp-i8Ys.mp4, from: 117.4, move: none}
+  - {at: "So what are they really", src: yt/yt_3f1jvnac03I.mp4, from: 78, move: push}
+  - at: "In this video,"
+    page: roadmap
+    items:
+      - {t: "One flight, gate to gate", a: "follow one flight"}
+      - {t: "What the tests measure", a: "find out what the hiring tests"}
+      - {t: "Inside the training", a: "step inside the training"}
+      - {t: "The passenger who landed a plane", a: "meet the controller"}
+
+  # ---- 01 gate to gate
+  - {at: "First, forget the picture", page: chapter, n: 1, title: "GATE TO GATE"}
+  - {at: "That tall glass tower", src: yt/yt_IZBOzB-zVRg.mp4, from: 230.1, move: none}
+  - {at: "Not all controllers work there", src: yt/yt_6R5mMb7y9Tg.mp4, from: 64.2, move: push}
+  - {at: "Follow one flight", src: yt/yt_va7cmkELTtY.mp4, from: 2, move: none}
+  - {at: "along the airport’s taxiways", src: yt/yt_s5_hMrnuphc.mp4, from: 168, move: none}
+  - {at: "the people in the tower", src: yt/yt_6R5mMb7y9Tg.mp4, from: 18.2, move: push}
+  - {at: "They clear it to taxi", src: yt/yt_s5_hMrnuphc.mp4, from: 72.8, move: none}
+  - {at: "A few minutes later", src: yt/yt_va7cmkELTtY.mp4, from: 49, move: none}
+  - {at: "in a dark room full", src: yt/yt_s5_hMrnuphc.mp4, from: 126, move: push}
+  - {at: "who guides the plane up", src: yt/yt_1D8-_p4f34I.mp4, from: 433, move: none}
+  - {at: "As it climbs to cruising", src: broll/px32975.mp4, from: 1, move: none}
+  - {at: "to controllers at a big center", src: yt/yt_7uhibcu4GHE.mp4, from: 8, move: push}
+  - {at: "The US has 21", src: yt/yt_6R5mMb7y9Tg.mp4, from: 103.4, move: none}
+  - {at: "Then, near the end", src: yt/yt_1R8AydYE5FM.mp4, from: 101, move: none}
+  - {at: "So the person who clears", src: yt/yt_3f1jvnac03I.mp4, from: 35.25, move: push}
+  - {at: "who brings it in to land", src: yt/yt_1R8AydYE5FM.mp4, from: 125, move: none}
+  - {at: "Some controllers spend", src: yt/yt_THOFe7CnBHE.mp4, from: 7.2, move: push}
+  - {at: "they’ll never actually see", src: yt/yt_Em23PYhuwQE.mp4, from: 48, move: none}
+  - {at: "Okay, but how do they stop", src: yt/yt_1R8AydYE5FM.mp4, from: 40, move: none}
+  - at: "There are rules for how far"
+    page: illus
+    name: scope
+    title: "Separation"
+    blips:
+      - {x: -.35, y: -.12, cs: "SWA21", alt: "120", at: 0.3, ring: {r: .4, t: "3–5 NM", at: "3 or 5 nautical miles", color: c1}}
+      - {x: .3, y: -.3, cs: "JBU4", alt: "120", side: left, at: 0.6, drift: [-.06, .03]}
+      - {x: -.1, y: .28, cs: "N52", alt: "130", color: c2, at: "Or, typically", chip: {t: "+1,000 FT", at: "1,000 feet up", color: c2}}
+    notes:
+      - {t: "3–5 NM", sub: "Side to side", at: "3 or 5 nautical miles", side: left, y: 380, color: c1}
+      - {t: "1,000 ft", sub: "Up and down", at: "1,000 feet up", side: right, y: 380, color: c2}
+  - {at: "What makes the job hard", src: yt/yt_6R5mMb7y9Tg.mp4, from: 108.6, move: push}
+  - {at: "You’re not looking at where", src: yt/yt_br-1Z8qb4Wc.mp4, from: 11.1, move: none}
+  - {at: "You’re thinking about where", src: yt/yt_Em23PYhuwQE.mp4, from: 34.05, move: push}
+  - at: "Two planes might be perfectly"
+    page: illus
+    name: scope
+    title: "Thinking four minutes ahead"
+    blips:
+      - {x: -.62, y: -.36, cs: "AAL12", alt: "240", at: 0.2, drift: [.16, .1], chip: {t: "TURN 20° R", at: "fixes it with a turn"}}
+      - {x: .58, y: -.44, cs: "UAL88", alt: "240", side: left, at: 0.4, drift: [-.16, .12],
+         chip: {t: "SPEED 250", at: "a speed change", color: c1, out: "or a new altitude"}, alt_to: [{t: "260", at: "or a new altitude"}]}
+      - {x: .3, y: .3, cs: "DAL7", alt: "260", color: c1, at: 0.6, drift: [-.05, -.08], hl: ["into the way of another"]}
+    paths:
+      - {from: [-.62, -.36], to: [0, -.05], at: "on track to meet", color: c4, mark: false, out: "fixes it with a turn"}
+      - {from: [.58, -.44], to: [0, -.05], at: "on track to meet", color: c4, label: "4 MIN", out: "fixes it with a turn"}
+      - {from: [.42, -.32], to: [.24, .2], at: "into the way of another", color: c4, label: "NEW CONFLICT"}
+  - {at: "Then there’s something you can’t", src: yt/yt_miP8jkt6qkA.mp4, from: 10.6, move: push}
+  - {at: "Big planes leave powerful", src: yt/yt_miP8jkt6qkA.mp4, from: 26.5, move: none}
+  - at: "called wake turbulence"
+    page: illus
+    name: wake
+    title: "Wake turbulence"
+    heavy: {t: "Heavy jet", at: 0.1}
+    wake_at: 0.6
+    small: {t: "Small plane", at: "So a small plane"}
+    gap: {t: "Up to 8 NM", sub: "Behind the very largest jets", at: "as much as 8"}
+  - {at: "Think of it like running", src: broll/px168811.mp4, from: 1, move: none}
+  - {at: "Except the cars move", src: broll/px248450.mp4, from: 1, move: none}
+  - {at: "they travel hundreds of miles", src: yt/yt_XYipbjVhht0.mp4, from: 105.3, move: none}
+  - {at: "and none of them can pull over", src: broll/px180386.mp4, from: 1, move: none}
+
+  # ---- 02 who gets in
+  - {at: "So who can actually do this", page: chapter, n: 2, title: "WHO GETS IN"}
+  - {at: "A former pilot?", src: yt/yt_lVwy_K1Hkc0.mp4, from: 100, move: none}
+  - at: "the requirements are surprisingly short"
+    page: split
+    src: yt/yt_1R8AydYE5FM.mp4
+    from: 52
+    title: "FAA requirements"
+    items:
+      - {t: "*US citizen*", v: "", a: "be a US citizen"}
+      - {t: "Apply *under 31*", v: "<31", a: "under 31 when"}
+      - {t: "Degree *or* a year of work", v: "", a: "You need a bachelor’s"}
+      - {t: "Clear *English*", v: "", a: "speak English clearly"}
+      - {t: "Medical + *security* check", v: "", a: "pass a medical exam"}
+  - {at: "And it’s not just America", src: yt/yt_hkTYtV0axX4.mp4, from: 5, move: none}
+  - {at: "aviation experience isn’t required", page: news, src: yt/yt_qC_adpMf8KA.mp4, from: 36.4, credit: "NAV CANADA · recruitment film"}
+  - {at: "and it pays you a salary", page: news, src: yt/yt_qC_adpMf8KA.mp4, from: 43.3, credit: "NAV CANADA · recruitment film"}
+  - {at: "Australia’s air traffic service", page: news, src: yt/yt_5QskA2Mw-dY.mp4, from: 24, credit: "Airservices Australia · recruitment film"}
+  - {at: "Britain’s air traffic controllers", page: news, src: yt/yt_Ox3bm7i_1WI.mp4, from: 43.7, credit: "NATS · recruitment film"}
+  - {at: "with its own trainee route", page: news, src: yt/yt_Ox3bm7i_1WI.mp4, from: 35.9, credit: "NATS · recruitment film"}
+  - {at: "Wait, so you could be working", src: broll/px21117.mp4, from: 1, move: push, crop: [0.12, 0.3, 0.12, 0]}
+  - {at: "become an air", src: yt/yt_YSc7q7PD9uI.mp4, from: 35.62, move: none}
+  - {at: "Yep. They don’t really care", src: yt/yt_1R8AydYE5FM.mp4, from: 166, move: none}
+  - {at: "They want to know how your brain", src: yt/yt_YSc7q7PD9uI.mp4, from: 60.2, move: push}
+  - at: "So let’s try something"
+    page: illus
+    name: scope
+    blips:
+      - {x: -.45, y: -.25, cs: "FLT 41", alt: "12,000", color: c1, at: "Flight 41 is at"}
+      - {x: .05, y: .2, cs: "FLT 9", alt: "8,000", color: c3, at: "Flight 9 is at"}
+      - {x: .45, y: -.35, cs: "FLT 22", alt: "10,000", color: c2, side: left, at: "Flight 22 is at"}
+    ask: {t: "Hold on to *those*.", at: "Got them?"}
+  - at: "In the US, the gatekeeper"
+    page: define
+    term: "ATSA"
+    phon: "Air Traffic Skills Assessment"
+    pos: "FAA aptitude test"
+    text: "The test every US applicant takes: about three and a half hours on a computer, and no aviation knowledge required."
+  - {at: "And it doesn’t ask what", src: broll/px130645.mp4, from: 2, move: push}
+  - {at: "Some sections test how quickly", src: yt/yt_Em23PYhuwQE.mp4, from: 36.8, move: none}
+  - {at: "remember information that keeps", src: yt/yt_THOFe7CnBHE.mp4, from: 70.9, move: none}
+  - {at: "Some test whether you can picture", src: yt/yt_arGCG51zZAM.mp4, from: 29, move: none}
+  - {at: "And some put moving targets", src: yt/yt_YSc7q7PD9uI.mp4, from: 302.2, move: push}
+  - {at: "while you deal with other", src: yt/yt_br-1Z8qb4Wc.mp4, from: 21, move: none}
+  - {at: "In Europe, many air traffic", src: yt/yt_hkTYtV0axX4.mp4, from: 70, move: none}
+  - {at: "a similar test called FEAST", page: news, src: yt/yt_9yvawVuap3A.mp4, from: 7.8, credit: "EUROCONTROL · FEAST"}
+  - {at: "built around the same idea", page: news, src: yt/yt_9yvawVuap3A.mp4, from: 24, credit: "EUROCONTROL · FEAST"}
+  - at: "Now, quick. What altitude"
+    page: illus
+    name: scope
+    blips:
+      - {x: -.45, y: -.25, cs: "FLT 41", alt: "???", color: c1, at: 0.2}
+      - {x: .05, y: .2, cs: "FLT 9", alt: "???", color: c3, at: 0.4, hl: ["What altitude was Flight 9"],
+         alt_to: [{t: "8,000", at: "If you said 8,000", color: accent}]}
+      - {x: .45, y: -.35, cs: "FLT 22", alt: "???", color: c2, side: left, at: 0.6}
+    swarm: {n: 17, at: "Now imagine twenty", seed: 5, stagger: .06, change: ["and the numbers change", 8.7, 9.5]}
+    ask: {t: "That’s the *job*.", at: "That’s the job."}
+  - {at: "So how many people make it", src: yt/yt_ryr3yp-i8Ys.mp4, from: 257.8, move: push}
+  - at: "US government auditors tracked"
+    page: illus
+    name: funnel
+    title: "FAA controller hiring · 2017–2022 · GAO"
+    stages:
+      - {n: "106,000+", v: 106000, sub: "Applications", a: "more than 106,000", color: c1}
+      - {n: "9,100", v: 9100, sub: "Tentative job offers", a: "About 9,100", color: c2}
+      - {n: "< 4,000", v: 4000, sub: "Started at the Academy", a: "Fewer than 4,000", color: c3}
+      - {n: "2,600", v: 2600, sub: "Finished it", a: "About 2,600", color: c5}
+      - {n: "2,260", v: 2260, sub: "Certified or still training", a: "around 2,260"}
+  - {at: "Now, that doesn’t mean 98", src: broll/px1383.mp4, from: 1, move: none}
+  - {at: "Lots of applicants never took", src: broll/px39892.mp4, from: 8, move: push}
+  - {at: "or dropped out of the process", src: broll/px10874.mp4, from: 1, move: none}
+  - {at: "But look closely at one number", src: yt/yt_ryr3yp-i8Ys.mp4, from: 140, move: push}
+  - {at: "Of the nearly 4,000", src: yt/yt_JcHP54W0w0Q.mp4, from: 49.55, speed: 0.97, move: none}
+  - {at: "about a third didn’t finish", src: yt/yt_3f1jvnac03I.mp4, from: 82.5, move: push}
+
+  # ---- 03 the academy
+  - {at: "Which tells you the Academy", page: chapter, n: 3, title: "THE ACADEMY"}
+  - {at: "It’s in Oklahoma City", src: yt/yt__uh_wrYPBQg.mp4, from: 240.8, move: push}
+  - {at: "runs for several months", src: yt/yt__uh_wrYPBQg.mp4, from: 114.75, move: none}
+  - {at: "the weather, the airspace", src: yt/yt__uh_wrYPBQg.mp4, from: 112.1, move: none}
+  - {at: "and how aircraft perform", src: yt/yt_ryr3yp-i8Ys.mp4, from: 121.1, move: push}
+  - {at: "Then they move to simulators", src: yt/yt_arGCG51zZAM.mp4, from: 0.2, move: none}
+  - at: "Picture it. Your simulated sky"
+    page: illus
+    name: scope
+    title: "Academy simulator"
+    blips:
+      - {x: -.5, y: -.3, cs: "AAL204", alt: "240", at: 0.5, drift: [.14, .05]}
+      - {x: .45, y: .1, cs: "DAL88", alt: "310", side: left, at: 0.9, drift: [-.1, -.04]}
+      - {x: -.12, y: .38, cs: "UAL17", alt: "180", at: 1.3, drift: [.1, -.08]}
+      - {x: .12, y: -.58, cs: "SWA312", alt: "270", at: "Then holiday traffic", drift: [.04, .04], chip: {t: "TURN?", at: "Two pilots want to turn", out: "One wants to climb"}}
+      - {x: .58, y: -.3, cs: "JBU61", alt: "350", side: left, at: "Then holiday traffic", chip: {t: "TURN?", at: "Two pilots want to turn", out: "One wants to climb"}}
+      - {x: -.66, y: .12, cs: "SKW540", alt: "160", at: "Then holiday traffic", chip: {t: "CLIMB?", at: "One wants to climb", color: c2, out: "Another is coming in"}}
+      - {x: .97, y: .32, cs: "ASA9", alt: "230", side: left, color: c1, at: "Another is coming in", to: {x: .62, y: .24, at: "Another is coming in", d: 3}}
+      - {x: -.32, y: -.62, cs: "FFT80", alt: "290", at: "Then holiday traffic", hl: ["three more are calling"]}
+      - {x: .32, y: .45, cs: "NKS21", alt: "200", side: left, at: "Then holiday traffic", hl: ["three more are calling"]}
+      - {x: -.72, y: -.12, cs: "EJA9", alt: "410", at: "Then holiday traffic", hl: ["three more are calling"]}
+    swarm: {n: 6, at: "Then holiday traffic", seed: 11, stagger: .15, color: c3}
+    storms:
+      - {x: -.18, y: -.12, rx: .15, ry: .08, at: "a line of thunderstorms", rot: -35, dx: 25}
+      - {x: .02, y: -.27, rx: .16, ry: .09, at: "a line of thunderstorms", rot: -35, dx: 25}
+      - {x: .22, y: -.42, rx: .14, ry: .08, at: "a line of thunderstorms", rot: -35, dx: 25}
+    notes:
+      - {t: "3", sub: "Aircraft", at: "You don’t have three dots", side: left, y: 380, out: "You have sixteen"}
+      - {t: "16", sub: "Aircraft", at: "You have sixteen", side: right, y: 380}
+  - {at: "You can’t pause", src: yt/yt_YSc7q7PD9uI.mp4, from: 123.3, move: push}
+  - {at: "The test isn’t whether", src: yt/yt_ryr3yp-i8Ys.mp4, from: 236, move: none}
+  - {at: "It’s whether you can use them", src: yt/yt_arGCG51zZAM.mp4, from: 39.55, move: push}
+  - {at: "Some people are brilliant", src: yt/yt_ryr3yp-i8Ys.mp4, from: 144, move: push}
+  - {at: "And knowing the rules by heart", src: yt/yt_ryr3yp-i8Ys.mp4, from: 62.35, speed: 0.9, move: none}
+  - {at: "Pass the Academy", src: yt/yt_ryr3yp-i8Ys.mp4, from: 92, move: none}
+  - {at: "You’re sent to a real facility", src: yt/yt_arGCG51zZAM.mp4, from: 73, move: push}
+  - {at: "and you start learning its airspace", src: yt/yt_6R5mMb7y9Tg.mp4, from: 47.3, move: push}
+  - {at: "position by position", src: yt/yt_6R5mMb7y9Tg.mp4, from: 60, move: none}
+  - {at: "with a certified controller beside", src: yt/yt_THOFe7CnBHE.mp4, from: 44.1, move: none}
+  - {at: "The FAA says that stage", src: yt/yt_6R5mMb7y9Tg.mp4, from: 69.1, move: push}
+  - {at: "Government auditors found", src: yt/yt_6R5mMb7y9Tg.mp4, from: 53.1, move: none}
+  - {at: "And if you later move", src: yt/yt_AZUO0iD46yI.mp4, from: 11, move: push}
+  - {at: "You often have to qualify", src: yt/yt_THOFe7CnBHE.mp4, from: 60.8, move: none}
+  - {at: "for its airspace", src: yt/yt_hKM66J-QgcY.mp4, from: 19.3, move: push}
+  - {at: "Then there’s the part you’ve", src: yt/yt_lVwy_K1Hkc0.mp4, from: 60, move: none}
+  - {at: "The way controllers talk", src: yt/yt_YSc7q7PD9uI.mp4, from: 63.4, move: push}
+  - at: "A made-up example"
+    page: illus
+    name: radio
+    title: "A made-up example"
+    y0: 200
+    gap: 165
+    lines:
+      - {who: ctl, t: "“Flight 246, climb and maintain flight level *two three zero*.”", at: "The controller says", dim_at: "If the pilot heard"}
+      - {who: pilot, t: "“Climb and maintain flight level *two three zero*, Flight 246.”", at: "And the pilot replies", mark: ok,
+         mark_at: "that readback is how", dim_at: "If the pilot heard"}
+      - {who: pilot, t: "“…flight level *two two zero*…”", at: "If the pilot heard", mark: x, mark_at: "instead of two three"}
+      - {who: ctl, t: "“Negative. Climb and maintain flight level *two three zero*.”", at: "the controller hears it"}
+  - {at: "Every word is short", src: yt/yt_s5_hMrnuphc.mp4, from: 86.8, move: none}
+  - {at: "because you might be doing", src: yt/yt_6R5mMb7y9Tg.mp4, from: 49.6, move: push}
+  - at: "with no time for"
+    page: illus
+    name: radio
+    title: "Not like this"
+    y0: 400
+    lines:
+      - {who: ctl, t: "“Hey, could you maybe go a bit higher when you get a chance?”", at: 0.3, mark: x, mark_at: 2.8}
+  - {at: "And because planes cross borders", src: yt/yt_XYipbjVhht0.mp4, from: 137.2, move: none}
+  - {at: "English matters too", src: yt/yt_1R8AydYE5FM.mp4, from: 1.5, move: none}
+  - {at: "pilots and controllers on international", src: yt/yt_XYipbjVhht0.mp4, from: 209.5, move: none}
+  - {at: "communicate in English", src: yt/yt_br-1Z8qb4Wc.mp4, from: 26, move: push}
+
+  # ---- 04 "no idea how to fly"
+  - {at: "But sometimes, the person", page: chapter, n: 4, title: "“NO IDEA HOW TO FLY”"}
+  - {at: "On May 10", src: yt/yt_Z9-yrFHJ12M.mp4, from: 175.3, move: none, hold: Caravan inbound under the date label}
+  - {at: "when the pilot had a medical", src: yt/yt_1D8-_p4f34I.mp4, from: 6.2, move: none}
+  - {at: "One of the passengers", page: news, src: news/harrison_ny.mp4, from: 49}
+  - {at: "He had never flown a plane", src: broll/px32975.mp4, from: 6, move: none}
+  - {at: "On the radio", page: news, src: news/harrison_cbs.mp4, from: 17.2}
+  - {at: "I have no idea how to fly", page: news, src: news/harrison_ny.mp4, from: 19.3}
+  - {at: "A controller at Fort Pierce", page: news, src: news/harrison_cbs.mp4, from: 31.5}
+  - {at: "Meanwhile, at Palm Beach", src: yt/yt_jSoe17yj4_E.mp4, from: 3, move: none}
+  - {at: "the team called Robert Morgan", page: news, src: news/harrison_ny.mp4, from: 40}
+  - {at: "Morgan was a controller", page: news, src: news/harrison_ny.mp4, from: 72.3}
+  - {at: "There was just one problem", src: yt/yt_Z9-yrFHJ12M.mp4, from: 10, move: push}
+  - {at: "that type of plane", src: yt/yt_Z9-yrFHJ12M.mp4, from: 110, move: none}
+  - {at: "So a colleague printed out", page: news, src: news/harrison_ny.mp4, from: 66.2}
+  - {at: "and Morgan worked from those", page: news, src: news/harrison_ny.mp4, from: 78}
+  - {at: "And he picked Palm Beach", src: yt/yt_jSoe17yj4_E.mp4, from: 78, move: none}
+  - {at: "partly because it had a long", src: yt/yt_jSoe17yj4_E.mp4, from: 20, move: none}
+  - {at: "He was fairly sure", src: yt/yt_Z9-yrFHJ12M.mp4, from: 212, move: none}
+  - {at: "Harrison landed the plane", page: news, src: news/harrison_ny.mp4, from: 90.3}
+  - {at: "Safely. Morgan later called", page: news, src: news/harrison_ny.mp4, from: 92.5}
+  - {at: "Think about what Morgan had", src: yt/yt_THOFe7CnBHE.mp4, from: 68, move: push}
+  - {at: "He couldn’t point", src: yt/yt_YSc7q7PD9uI.mp4, from: 66, move: none}
+  - {at: "his knowledge, a printed picture", page: news, src: news/harrison_ny.mp4, from: 68.6}
+  - {at: "and a team behind him", src: yt/yt_Em23PYhuwQE.mp4, from: 81.45, move: none}
+  - {at: "That’s the job too", src: yt/yt_Em23PYhuwQE.mp4, from: 85.35, move: none}
+  - {at: "not just managing", src: yt/yt_1R8AydYE5FM.mp4, from: 172, move: none}
+  - {at: "You’re managing a frightened", src: broll/px995.mp4, from: 1, move: push}
+
+  # ---- 05 the pressure
+  - {at: "Now, emergencies like that", page: chapter, n: 5, title: "THE PRESSURE"}
+  - {at: "Most shifts aren’t movie scenes", src: yt/yt_br-1Z8qb4Wc.mp4, from: 18.1, move: none}
+  - {at: "A great controller’s best work", src: yt/yt_YSc7q7PD9uI.mp4, from: 307.2, move: push}
+  - {at: "the conflicts that never happened", src: yt/yt_YSc7q7PD9uI.mp4, from: 297.3, move: none}
+  - {at: "But when things do go wrong", src: yt/yt_lVwy_K1Hkc0.mp4, from: 945, move: none}
+  - {at: "In April 2025", src: yt/yt_y13qYuIpQrY.mp4, from: 62, move: push, crop: [0, 0, 0.16, 0.08], hold: Newark skyline under the place label}
+  - {at: "lost their radar and radio", src: yt/yt_s5_hMrnuphc.mp4, from: 133, move: push}
+  - {at: "They couldn’t see the planes", page: news, src: news/newark_facility.mp4, from: 12}
+  - {at: "and for part of that time", src: yt/yt_lVwy_K1Hkc0.mp4, from: 400, move: none}
+  - {at: "Thankfully, there was no collision", page: news, src: news/newark_dark.mp4, from: 27.3}
+  - {at: "But the strain was real", page: news, src: news/newark_trauma.mp4, from: 0.2}
+  - {at: "and several of those controllers", page: news, src: news/newark_audio.mp4, from: 62.25}
+  - {at: "And controllers don’t carry", src: yt/yt_-aq3CsL6lWo.mp4, from: 32.4, move: none}
+  - {at: "They work in teams", src: yt/yt_s5_hMrnuphc.mp4, from: 88.9, move: none}
+  - {at: "and take breaks", src: yt/yt_AZUO0iD46yI.mp4, from: 15.7, move: push}
+  - {at: "at that level", src: yt/yt_YSc7q7PD9uI.mp4, from: 60.05, move: none}
+  - {at: "That’s also why rest", src: yt/yt_7NVixzJIW-E.mp4, from: 257.5, move: none}
+  - {at: "In 2024, the FAA and", src: yt/yt_7NVixzJIW-E.mp4, from: 268.5, move: none}
+  - {at: "agreed on new rest rules", src: yt/yt_ivK6wdNgUmI.mp4, from: 1, move: none}
+  - {at: "at least 10 hours", src: yt/yt_3f1jvnac03I.mp4, from: 111.6, move: push}
+  - {at: "and 12 hours before", src: yt/yt_7NVixzJIW-E.mp4, from: 262, move: none}
+  - at: "One classic controller schedule"
+    page: illus
+    name: timeline
+    title: "“The rattler”"
+    points:
+      - {t: "2 × afternoon", sub: "Shifts 1–2", a: "two afternoon shifts", color: c1}
+      - {t: "2 × morning", sub: "Shifts 3–4", a: "two morning shifts", color: c2}
+      - {t: "Overnight", sub: "Shift 5", a: "and an overnight", color: c4}
+    total: {t: "4 days", sub: "Five shifts, squeezed in", a: "all squeezed into"}
+  - {at: "One more unusual rule", src: yt/yt_6R5mMb7y9Tg.mp4, from: 118.7, move: none}
+  - {at: "Most US federal controllers", src: yt/yt_6R5mMb7y9Tg.mp4, from: 27.1, move: push}
+  - {at: "At an age when some people", src: broll/px30870.mp4, from: 1, move: none}
+  - {at: "a controller may be starting", src: yt/yt_3f1jvnac03I.mp4, from: 74.4, move: none}
+
+  # ---- 06 the pay
+  - {at: "Alright. So what does", page: chapter, n: 6, title: "THE PAY"}
+  - {at: "Remember our airline pilot", src: yt/yt_lVwy_K1Hkc0.mp4, from: 140, move: none}
+  - {at: "where flight training could cost", src: yt/yt_1D8-_p4f34I.mp4, from: 438, move: none}
+  - {at: "This works very differently", src: yt/yt_ryr3yp-i8Ys.mp4, from: 114.9, move: push}
+  - at: "In 2026, the FAA was advertising"
+    page: split
+    src: yt/yt_lVwy_K1Hkc0.mp4
+    from: 470
+    title: "What it pays"
+    items:
+      - {t: "FAA Academy trainee · 2026", v: "$22.61/h", a: "starting at 22.61"}
+      - {t: "US median · 2025", v: "$148k", a: "The median pay"}
+      - {t: "Certified, 3 years after the Academy", v: "$155k+", a: "certified controllers average"}
+      - {t: "NAV CANADA area controller", v: "C$200k", a: "up to around 200,000"}
+  - {at: "Not a bad deal", src: yt/yt_3f1jvnac03I.mp4, from: 46.2, move: push}
+  - {at: "That raises a fair question", src: broll/px1383.mp4, from: 6, move: none}
+  - {at: "If the pay is that good", src: broll/px10874.mp4, from: 6, move: none}
+  - {at: "why is there still a shortage", src: yt/yt_hKM66J-QgcY.mp4, from: 10.4, move: push}
+  - {at: "In its 2026 fiscal year", src: yt/yt_ryr3yp-i8Ys.mp4, from: 258, move: none}
+  - {at: "the FAA hired", src: yt/yt_arGCG51zZAM.mp4, from: 21.9, move: push}
+  - {at: "controller trainees", src: yt/yt_YSc7q7PD9uI.mp4, from: 312.2, move: none}
+  - at: "As of August 2026"
+    page: illus
+    name: bars
+    title: "US certified controllers · August 2026"
+    max: 13000
+    items:
+      - {label: "Certified today", value: 11000, text: "≈ 11,000", a: "about 11,000", color: c1}
+      - {label: "FAA target", value: 12500, text: "≈ 12,500", a: "roughly 12,500", color: accent}
+    note: "FAA"
+  - {at: "But look at the word", src: yt/yt_ryr3yp-i8Ys.mp4, from: 117.8, move: push}
+  - {at: "Trainees. You can hire", src: broll/px130645.mp4, from: 8, move: none}
+  - {at: "You can’t hire their judgment", src: yt/yt_br-1Z8qb4Wc.mp4, from: 15.8, move: push}
+  - {at: "That takes the Academy", src: yt/yt_IZBOzB-zVRg.mp4, from: 207.5, move: none}
+  - {at: "and years of live traffic", src: yt/yt_6R5mMb7y9Tg.mp4, from: 87.1, move: push}
+  - {at: "Getting more people to apply", src: broll/px30870.mp4, from: 8, move: none}
+  - {at: "Getting more people ready", src: yt/yt_3f1jvnac03I.mp4, from: 35.5, move: none}
+
+  # ---- outro
+  - {at: "So let’s add it up", src: yt/yt_1R8AydYE5FM.mp4, from: 25, move: none}
+  - {at: "Not an expensive degree", src: yt/yt_XYipbjVhht0.mp4, from: 339.2, move: none}
+  - {at: "It takes an unusual mix", src: yt/yt_br-1Z8qb4Wc.mp4, from: 31.1, move: push}
+  - {at: "spatial thinking", src: yt/yt_br-1Z8qb4Wc.mp4, from: 33.9, move: none}
+  - {at: "and calm when several", src: yt/yt_lVwy_K1Hkc0.mp4, from: 566, move: none}
+  - {at: "And then years of proving", src: yt/yt_7NVixzJIW-E.mp4, from: 279.5, move: none}
+  - {at: "So the next time you’re sitting", src: broll/px995.mp4, from: 8, move: push}
+  - {at: "wondering why you’re still waiting", src: yt/yt_jSoe17yj4_E.mp4, from: 105, move: none}
+  - at: "remember those two dots"
+    page: illus
+    name: scope
+    blips:
+      - {x: -.6, y: -.05, cs: "AAL31", alt: "350", at: 0.2, to: {x: -.2, y: -.05, at: 0.2, d: 7},
+         alt_to: [{t: "370", at: "Somewhere, someone", color: accent}], chip: {t: "CLIMB ↑", at: "Somewhere, someone"}}
+      - {x: .6, y: -.05, cs: "UAL72", alt: "350", side: left, at: 0.2, to: {x: .2, y: -.05, at: 0.2, d: 7}}
+  - {at: "So, which would you rather", src: yt/yt_1R8AydYE5FM.mp4, from: 183, move: none}
+  - {at: "or the person managing", src: yt/yt_Em23PYhuwQE.mp4, from: 73.5, move: none}
+  - {at: "Tell me in the comments", src: yt/yt_DmpDa6x105M.mp4, from: 100, move: none}
+  - {at: "And if you like finding out", src: yt/yt_7NVixzJIW-E.mp4, from: 272, move: none}
+  - {at: "hit like and subscribe", src: yt/yt_1R8AydYE5FM.mp4, from: 207, move: none}
+
+text:
+  - {at: "this job pays", until: ">a year.", kind: big, text: "$148,000", sub: "Median pay · US air traffic controllers"}
+  - {at: "more than 100,000", until: ">applications,", kind: big, text: "100,000+", sub: "Applications followed by US auditors"}
+  - {at: "only about 2 percent", until: ">training.", kind: big, text: "≈ 2%", sub: "Certified or still training"}
+  - {at: "the people in the tower", until: ">take off.", kind: label, text: "The *tower*", sub: "Taxi · takeoff · landing"}
+  - {at: "in a dark room full", until: ">airport.", kind: label, text: "*TRACON*", sub: "Approach & departure radar"}
+  - {at: "to controllers at a big center", until: ">away.", kind: label, text: "The *center*", sub: "High-altitude, en route"}
+  - {at: "The US has 21", until: ">centers.", kind: big, text: "21", sub: "En route centers in the US"}
+  - {at: "Wait, so you could be working", until: ">supermarket", kind: label, text: "From the *checkout*…"}
+  - at: "Some sections test how quickly"
+    until: ">same time."
+    kind: chips
+    items:
+      - {t: "Memory that keeps changing", a: "remember information"}
+      - {t: "Spatial picture", a: "picture where objects"}
+      - {t: "Spot trouble early", a: "spot trouble coming"}
+  - {at: "Of the nearly 4,000", until: ">Academy,", kind: big, text: "≈ 4,000", sub: "Started at the FAA Academy"}
+  - {at: "about a third didn’t finish", until: ">finish.", kind: big, text: "≈ 1 in 3", sub: "Didn’t finish"}
+  - {at: "The FAA says that stage", until: ">years.", kind: big, text: "1–3 years", sub: "Live training at a facility · FAA"}
+  - {at: "Government auditors found", until: ">six.", kind: big, text: "Up to 6 years", sub: "The whole journey · GAO"}
+  - {at: "pilots and controllers on international", until: ">level.", kind: label, text: "English to a *set level*", sub: "International rules · pilots and controllers"}
+  - {at: "On May 10", until: ">Florida", kind: label, text: "*10 May* 2022", sub: "Bahamas → Florida"}
+  - {at: "Meanwhile, at Palm Beach", until: ">Airport,", kind: label, text: "Palm Beach *International*", sub: "West Palm Beach, Florida"}
+  - {at: "that type of plane", until: ">Caravan.", kind: label, text: "Cessna 208 *Caravan*"}
+  - {at: "partly because it had a long", until: ">runway.", kind: big, text: "10,000 ft", sub: "Runway · Palm Beach International"}
+  - {at: "In April 2025", until: ">City,", kind: label, text: "Newark · *April 2025*", sub: "Near New York City"}
+  - {at: "lost their radar and radio", until: ">seconds.", kind: big, text: "≈ 90 seconds", sub: "No radar, no radio"}
+  - {at: "at least 10 hours", until: ">shifts,", kind: big, text: "10 hours", sub: "Off between shifts · 2024 rules"}
+  - {at: "and 12 hours before", until: ">shift.", kind: big, text: "12 hours", sub: "Before and after a midnight shift"}
+  - {at: "Most US federal controllers", until: ">56.", kind: big, text: "56", sub: "Mandatory retirement age · US federal controllers"}
+  - {at: "where flight training could cost", until: ">dollars?", kind: big, text: "$120,000+", sub: "Airline pilot flight training"}
+  - {at: "the FAA hired", until: ">record.", kind: big, text: "2,235", sub: "Trainees hired · FY2026 · a record"}
+  - {at: "But look at the word", until: ">Trainees.", kind: label, text: "“*Trainees*.”"}
+  - at: "So let’s add it up"
+    until: ">once."
+    kind: questions
+    items:
+      - {t: "Not an aviation *background*", a: "Not an aviation"}
+      - {t: "Not an expensive *degree*", a: "Not an expensive"}
+      - {t: "*Memory* & *spatial* thinking", a: "unusual mix of memory"}
+      - {t: "Clear *communication*", a: "clear communication"}
+      - {t: "*Calm* when it goes wrong", a: "and calm when"}
+
+music_dips: []
