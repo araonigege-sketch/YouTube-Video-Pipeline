@@ -17,3 +17,12 @@ projects/*/media/archive/*.jpg
 projects/*/media/archive/*.png
 projects/*/music/**/*.mp3
 *.part
+/build/
+projects/*/vo/**/*.wav
+projects/*/media/archive/*.jpeg
+projects/_pencil_test/
+projects/*/vo/parts/
+projects/*/vo/*.mp3
+projects/*/music/*.mp3
+projects/*/media/ai/*.mp4
+projects/*/media/ai/*.jpg

@@ -1,0 +1,7 @@
+title: In 15 Minutes, You’ll Understand How Container Ports Work
+hashtags: ["#shipping", "#containers", "#logistics"]
+channel: by_design_with_joe
+script_doc: https://docs.google.com/document/d/14L86BV7BEc7Ywn5ld69FjLxpYuirWUiMxnAP-1Q6j5A
+tts: {voice: XA3P1cj7XJexe6Zq0ATX, voice_name: "Dan - Friendly, Relaxed & Real", model: eleven_v4}
+voice:
+  - {file: vo/vo.wav, text: vo/vo.txt}

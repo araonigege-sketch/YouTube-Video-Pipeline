@@ -1,0 +1,468 @@
+# By Design With Joe ep3 — "How MSC Quietly Became the World’s Biggest Shipping Company"
+# Owner rules (STYLE.md): cinematic hook, giant ships and sea, pencil pages only where footage can't show it,
+# lists as text on footage, exact shot-to-line matches, max-twice is a ceiling, no AI imagery.
+range: [0, 1221.07]
+
+nudges: ["Maersk was no longer number one", "Two companies, two different bets"]
+
+shots:
+  # ---------------------------------------------------------------- cold open
+  - {at: 0, src: broll/pe36286000.mp4, from: 4, move: push}                     # an MSC ship, aerial
+  - {at: "driven past a port", src: broll/px264433.mp4, from: 2, move: push, quick: list}
+  - {at: "sat in traffic behind a truck", src: broll/pe6193732.mp4, from: 2, move: push, quick: list}
+  - {at: "or watched a cargo train", src: broll/pe15784955.mp4, from: 1, move: push}
+  - {at: "there’s a good chance", src: broll/px141462.mp4, from: 2, move: push}
+  - {at: "letters painted on", src: broll/px246840.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "M. S. C.", src: broll/pe36286000.mp4, from: 30, move: push, quick: "letters"}
+  - {at: "Now, here’s a question", src: broll/pe35888032.mp4, from: 4, move: push}
+  - {at: "Most people can’t", src: broll/px119426.mp4, from: 4, move: none}
+  - {at: "because MSC is now the biggest", src: broll/px333041.mp4, from: 4, move: push}
+  - {at: "container shipping company", src: broll/px246843.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "It operates more than 1,000", src: broll/pe37231590.mp4, from: 2, move: push}
+  - {at: "with more than a fifth", src: broll/pe30281183.mp4, from: 6, move: push}
+  - {at: "capacity on the", src: broll/px209560.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "it’s run from Geneva", src: broll/pe7797955.mp4, from: 3, move: push}
+  - {at: "A country with no coastline", src: broll/px270940.mp4, from: 2, move: push}
+  - {at: "The moment it became number one", src: broll/px44266.mp4, from: 3, move: push}
+  - {at: "On January 5, 2022", src: broll/pe32001787.mp4, from: 4, move: push}
+  - {at: "sitting at an", src: broll/px23202.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "It wasn’t the biggest ship", src: broll/pe9339459.mp4, from: 6, move: push}
+  - {at: "And unless you worked in shipping", src: broll/px12948.mp4, from: 3, move: push}
+  - {at: "But when that ship was handed over", src: broll/pe35907900.mp4, from: 6, move: push}
+  - {at: "it pushed MSC’s", src: broll/px154679.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "past Denmark’s Maersk", src: broll/px85277.mp4, from: 2, move: push}
+  - {at: "led container shipping", src: broll/px95240.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "The margin was just 1,888", src: broll/px23232.mp4, from: 4, move: push}
+  - {at: "the equivalent of", src: broll/px246840.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "standard twenty-foot containers.", src: broll/px246843.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "And that was out of a total", src: broll/pe29927991.mp4, from: 4, move: push}
+  - {at: "4.28 million each.", src: broll/pe30524229.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "that ship had recently been working", src: broll/px222294.mp4, from: 2, move: push}
+  - {at: "Maersk was no longer number one", src: broll/px6815.mp4, from: 2, move: push}
+  - {at: "So, how did a company that started", src: broll/pe6595756.mp4, from: 4, move: push}
+  - {at: "ship overtake the", src: broll/pe30522937.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "Why did it spend billions", src: broll/px264433.mp4, from: 10, move: push}
+  - {at: "biggest rival went", src: broll/px209560.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "And why, even after reaching", src: broll/pe9339459.mp4, from: 30, move: push}
+  - {at: "did it refuse", src: broll/pe34043280.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "In this video", src: broll/px129249.mp4, from: 10, move: push}
+  - {at: "MSC’s quiet climb", src: broll/px23202.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "what it’s doing", src: broll/pe35872101.mp4, from: 8.5, move: push}   # auto-split
+  # ---------------------------------------------------------------- 1. the captain from Sorrento
+  - {at: "The story starts on the Bay", page: chapter, n: 1, title: "The captain from Sorrento"}
+  - {at: "Gianluigi Aponte was born", page: photo, src: archive/owner_gianluigi.jpg, zoom: 0.05, origin: "55% 35%"}
+  - {at: "in Sant’Agnello, near", src: broll/pe27642745.mp4, from: 4, move: push}
+  - {at: "into a family that had worked", src: broll/px153719.mp4, from: 2, move: push}
+  - at: "He trained as a ship’s captain"
+    page: illus
+    name: p_ferry
+    a_bay: 0.2
+    a_ferry: "worked on ferries"
+    a_meet: "And on one of those ferries"
+    a_her: "a young passenger"
+  - {at: "She’d been born in Haifa", page: photo, src: archive/owner_rafaela.jpg, zoom: 0.05, origin: "45% 35%"}
+  - {at: "and her family had moved", src: broll/pe9113160.mp4, from: 4, move: push}
+  - {at: "where her father worked", src: broll/px44510.mp4, from: 3, move: push}
+  - {at: "The two married", src: broll/px44508.mp4, from: 2, move: push}
+  - {at: "left the sea", src: broll/px93413.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "But the sea kept calling", src: broll/pe36033494.mp4, from: 4, move: push}
+  - at: "In 1970, the couple bought"
+    page: illus
+    name: p_patricia
+    a_ship: 0.3
+    a_old: "An old, second-hand"
+    a_loan: "$200,000 loan"
+    a_second: "A year later"
+  - {at: "That was the start of the Mediterranean", src: broll/pe34099166.mp4, from: 2, move: push}
+  - {at: "It was founded in Brussels", src: broll/px30091.mp4, from: 3, move: push}
+  - {at: "headquarters to Geneva,", src: broll/pe7798070.mp4, from: 3, move: push}   # auto-split
+  - {at: "In those early years", src: broll/pe27642728.mp4, from: 4, move: push}
+  - {at: "Mediterranean and a", src: broll/px14484.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "And the timing was interesting", src: broll/px59269.mp4, from: 2, move: push}
+  - {at: "just as shipping", src: broll/px44129.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "Instead of loading thousands", src: broll/pe6595756.mp4, from: 20, move: push}
+  - {at: "barrels by hand,", src: broll/px48346.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "standard steel boxes that cranes", src: broll/pe4499159.mp4, from: 4, move: push}
+  - {at: "Loading got faster", src: broll/px141462.mp4, from: 9, move: push, quick: list}
+  - {at: "Labor costs dropped", src: broll/px216314.mp4, from: 3, move: push, quick: list}
+  - {at: "Shipping got cheaper", src: broll/pe35888032.mp4, from: 24, move: push}
+  - {at: "Aponte didn’t invent any", src: broll/px59267.mp4, from: 3, move: push}
+  - {at: "he was entering", src: broll/px135658.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "its biggest changes", src: broll/px227212.mp4, from: 4.2, move: push}   # auto-split
+  - {at: "And his real advantage", src: broll/pe39150553.mp4, from: 4, move: push}
+  - {at: "ship. It was", src: broll/px227216.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "other companies didn’t", src: broll/px93413.mp4, from: 8.5, move: push}   # auto-split
+  # ---------------------------------------------------------------- 2. buy what others don't want
+  - {at: "So, why buy old ships", page: chapter, n: 2, title: "Buy what others don’t want"}
+  - at: "Let’s do the math"
+    page: illus
+    name: p_sum
+    title: "Let’s do the math (illustration only)"
+    x: 260
+    y: 370
+    lh: 150
+    size: 76
+    rows:
+      - {t: "1 new ship:", r: "$100M · wait 2–3 years", rcolor: red, a: "A brand-new ship"}
+      - {t: "1 ten-year-old ship:", r: "$30M · sails next month", rcolor: green, a: "Meanwhile, a ten-year-old"}
+      - {t: "$100M buys:", r: "3 older ships, earning sooner", rcolor: blue, a: "With the same $100 million", rule: 1300}
+    box: [{row: 2, a: "expand your operations"}]
+  - {at: "Of course, there’s a catch", src: broll/pe38415766.mp4, from: 2, move: push}
+  - {at: "ships usually cost", src: broll/px95239.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "they burn more fuel", src: broll/pe38415765.mp4, from: 2, move: push}
+  - {at: "And used ships aren’t always cheap", src: broll/pe38557069.mp4, from: 2, move: push}
+  - {at: "is booming, everyone", src: broll/px280296.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "now, so second-hand", src: broll/px205346.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "But for a young, ambitious", src: broll/px154926.mp4, from: 2, move: push}
+  - {at: "used ships were", src: broll/px21175.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "MSC bought them, chartered others", src: broll/px216318.mp4, from: 4, move: push}
+  - {at: "is basically renting", src: broll/pe32746861.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "putting its profits", src: broll/pe30261515.mp4, from: 8.5, move: push}   # auto-split
+  - at: "More ships meant more routes"
+    page: illus
+    name: p_cycle
+    title: "The engine"
+    items:
+      - {t: "More ships", color: blue, a: "More ships meant"}
+      - {t: "More routes", color: teal, a: "more routes"}
+      - {t: "More customers", color: orange, a: "More routes meant"}
+      - {t: "More money", color: green, a: "More customers meant"}
+    a_loop: "for more ships"
+    centre: "profits back in"
+  - {at: "And it didn’t stay a used-ship", src: broll/pe33585498.mp4, from: 4, move: push}
+  - {at: "MSC only ordered its first", src: broll/px107195.mp4, from: 2, move: push}
+  - {at: "ships in the", src: broll/pe12404422.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "the big trade", src: broll/px95239.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "So second-hand ships weren’t", src: broll/pe34043267.mp4, from: 2, move: push}
+  - {at: "They were the", src: broll/px280296.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "enough to play", src: broll/pe10451873.mp4, from: 4.9, move: push}   # auto-split
+  - {at: "And the strategy worked", src: broll/px48342.mp4, from: 2, move: push}
+  - {at: "MSC had added services", src: broll/px260741.mp4, from: 6, move: push}
+  - {at: "In 2000, it set up", src: broll/px216317.mp4, from: 4, move: push}
+  - {at: "a business that", src: broll/px205346.mp4, from: 7.6, move: push}   # auto-split
+  - {at: "space at some", src: broll/px21175.mp4, from: 7.0, move: push}   # auto-split
+  - {at: "And by 2003", src: broll/pe30281183.mp4, from: 30, move: push}
+  - {at: "after buying the", src: broll/pe35699214.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "second-biggest container shipping", src: broll/px91744.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "Only Maersk stood ahead", src: broll/px85272.mp4, from: 2, move: push}
+  - {at: "way for almost", src: broll/px211544.mp4, from: 1.5, move: push}   # auto-split
+  # ---------------------------------------------------------------- 3. private
+  - {at: "Now, you might ask", page: chapter, n: 3, title: "No outside shareholders"}
+  - {at: "Well, here’s the key", src: broll/px34318.mp4, from: 2, move: push}
+  - {at: "private. It has", src: broll/px219131.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "Let’s break that down", src: broll/px219134.mp4, from: 3, move: push}
+  - {at: "like Maersk or", src: broll/px219130.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "sells pieces of itself", src: broll/pe38557069.mp4, from: 8, move: push}
+  - {at: "That brings in money", src: broll/px219132.mp4, from: 3, move: push}
+  - {at: "Those owners expect", src: broll/px138315.mp4, from: 2, move: push}
+  - {at: "and dividends, which", src: broll/px246839.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "And every few months", src: broll/px268230.mp4, from: 2, move: push}
+  - {at: "its results and", src: broll/pe16992795.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "A private family company", src: broll/px32386.mp4, from: 3, move: push}
+  - {at: "It can make long-term bets", src: broll/px32384.mp4, from: 6, move: push}
+  - {at: "of investors first.", src: broll/px91744.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "the world exactly", src: broll/px211544.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "Now, to be fair", src: broll/px137265.mp4, from: 2, move: push}
+  - {at: "can do anything", src: broll/px219131.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "banks, lenders and", src: broll/px219130.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "public companies can", src: broll/px32386.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "Private ownership also has", src: broll/px349089.mp4, from: 2, move: push}
+  - {at: "so much power", src: broll/pe29541419.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "depend on a", src: broll/pe30916173.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "generation becomes a", src: broll/px246839.mp4, from: 7.4, move: push}   # auto-split
+  - {at: "But that’s what “quietly”", src: broll/px119426.mp4, from: 9, move: push}
+  - {at: "here. MSC isn’t", src: broll/pe16992795.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "Its containers are everywhere", src: broll/px48344.mp4, from: 2, move: push}
+  - {at: "is the gap", src: broll/px120548.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "and how little", src: broll/px168811.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "Its founder rarely gives", src: broll/pe7797955.mp4, from: 14, move: push}
+  - {at: "routinely publish detailed", src: broll/px174003.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "way its publicly", src: broll/pe32747073.mp4, from: 8.5, move: push}   # auto-split
+  # ---------------------------------------------------------------- 4. sharing ships with the rival
+  - {at: "For a long time, MSC was", page: chapter, n: 4, title: "Sharing ships with the rival"}
+  - {at: "Maersk was the big name", src: broll/px85278.mp4, from: 2, move: push}
+  - {at: "And then, in 2015", src: broll/pe32001787.mp4, from: 30, move: push}
+  - {at: "did something surprising.", src: broll/pe35982854.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "something called the", src: broll/pe6618035.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "So, what’s a", src: broll/px120548.mp4, from: 8.5, move: push}   # auto-split
+  - at: "Imagine MSC and Maersk both"
+    page: illus
+    name: p_alliance
+    a_route: 0.3
+    a_loop: "Running a route"
+    a_msc: "Some ships on the loop"
+    a_maersk: "some to Maersk"
+    a_note: "and each company gets space"
+  - {at: "Now, an alliance is not", src: broll/px198982.mp4, from: 4, move: push}
+  - {at: "and Maersk stayed", src: broll/px168811.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "names, their own", src: broll/pe16922514.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "They still competed hard", src: broll/px19598.mp4, from: 2, move: push}
+  - {at: "They just shared ships", src: broll/px23544.mp4, from: 4, move: push}
+  # ---------------------------------------------------------------- 5. two bets
+  - {at: "And then came 2020", page: chapter, n: 5, title: "Two different bets"}
+  - {at: "When the pandemic first hit", src: broll/pe37231590.mp4, from: 12, move: push}
+  - {at: "a collapse in", src: broll/px3586.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "cancelled, and nobody", src: broll/px174003.mp4, from: 5.2, move: push}   # auto-split
+  - {at: "But then something", src: broll/px20857.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "People stopped spending", src: broll/px12876.mp4, from: 2, move: push}
+  - {at: "entertainment, and started", src: broll/pe34043267.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "Demand for shipping jumped", src: broll/px216314.mp4, from: 12, move: push}
+  - {at: "Ports jammed up", src: broll/pe35888025.mp4, from: 2, move: push}
+  - {at: "places, and ships", src: broll/px154679.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "The price of moving a container", src: broll/px20857.mp4, from: 2, move: push}
+  - {at: "had never seen.", src: broll/pe35888025.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "enormous profits. And", src: broll/px48346.mp4, from: 3.7, move: push}   # auto-split
+  - {at: "and Maersk really", src: broll/pe6618332.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "Maersk put much of its focus", src: broll/pe31751344.mp4, from: 4, move: push}
+  - {at: "an end-to-end logistics", src: broll/pe9702134.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "Warehouses, trucking, customs, air freight", src: broll/pe5696874.mp4, from: 2, move: push}
+  - {at: "The idea was to handle", src: broll/pe39053019.mp4, from: 10, move: push}
+  - {at: "the factory door", src: broll/px135658.mp4, from: 3.0, move: push}   # auto-split
+  - {at: "not just from", src: broll/px95240.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "MSC went big on ships", src: broll/px333041.mp4, from: 20, move: push}
+  - {at: "August 2020, in", src: broll/px14484.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "and while used", src: broll/px44129.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "started buying second-hand", src: broll/px205061.mp4, from: 0.0, move: push}   # auto-split
+  - {at: "Now, remember how MSC started", src: broll/pe39150553.mp4, from: 12, move: push}
+  - {at: "second-hand ship that", src: broll/pe10391537.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "life. Half a", src: broll/pe10391541.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "thing. Except this", src: broll/pe10452020.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "It was buying hundreds", page: photo, frame: true, zoom: 0.03, h: 640, src: archive/news_gc_spree.jpg, box: "gCaptain / The Loadstar · June 2021"}
+  - {at: "And their average age", src: broll/px59267.mp4, from: 10, move: push}
+  - {at: "August 2026, MSC", src: broll/pe10833098.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "second-hand ship purchases", src: broll/pe13372285.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "That’s more ships than many", src: broll/pe34043280.mp4, from: 2, move: push}
+  - {at: "entire fleets. At", src: broll/pe14888819.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "ordered huge numbers", src: broll/pe15148914.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "And it made a very interesting hire", page: photo, frame: true, zoom: 0.03, h: 640, src: archive/news_gc_toft.jpg, box: "gCaptain · November 2019"}
+  - {at: "In December 2020", page: photo, src: archive/owner_toft2.jpg, zoom: 0.05, origin: "50% 35%"}
+  - {at: "So MSC hired one of its biggest", page: photo, src: archive/owner_toft.jpg, frame: true, h: 880, zoom: 0.04, bg: stage}
+  - {at: "rival’s most senior", src: broll/pe26728856.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "in charge of", src: broll/pe27275221.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "You can see the result", src: broll/pe16922514.mp4, from: 2, move: push}
+  - {at: "2021, MSC grew", src: broll/pe29904000.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "about 10.7%. Maersk", src: broll/pe30281180.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "grew by about", src: broll/pe32746863.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "Which brings us back to Singapore", src: broll/px198477.mp4, from: 2, move: push}
+  - {at: "2022. MSC had", src: broll/pe3289608.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "of about 5,000", src: broll/pe33637803.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "while it was", src: broll/pe35425649.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "When it was handed over", src: broll/pe35907900.mp4, from: 30, move: push}
+  - {at: "Mexico, MSC tipped", src: broll/pe35800927.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "in total operated", src: broll/pe35907892.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "So, did Maersk make", src: broll/px85270.mp4, from: 2, move: push}
+  - {at: "Not necessarily. Maersk", src: broll/pe35907910.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "being the biggest", src: broll/pe36838502.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "It was building a different kind", src: broll/pe39053019.mp4, from: 30, move: push}
+  - {at: "And to be precise", src: broll/px129249.mp4, from: 30, move: push}
+  - {at: "in fleet capacity.", src: broll/pe37337286.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "Two companies, two", src: broll/pe39045741.mp4, from: 1.5, move: push}   # auto-split
+  # ---------------------------------------------------------------- 6. the biggest fleet
+  - {at: "Now, most business stories", page: chapter, n: 6, title: "Number one, and still growing"}
+  - {at: "But MSC kept going", src: broll/pe6618035.mp4, from: 2, move: push}
+  - {at: "November 2026, according", src: broll/pe40302721.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "MSC was operating", src: broll/pe40462420.mp4, from: 1.3, move: push}   # auto-split
+  - {at: "container ships, with", src: broll/pe40302764.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "roughly 7.5 million", src: broll/pe6595370.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "That’s more than", src: broll/pe35699216.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "container fleet capacity.", src: broll/pe9211525.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "place, had about", src: broll/pe37022665.mp4, from: 1.5, move: push}   # auto-split
+  - at: "Let’s picture that"
+    page: illus
+    name: p_grid
+    title: "All the world's container space"
+    a_grid: 0.2
+    parts:
+      - {n: 21, color: orange, label: "MSC ≈ 21", a: "MSC would control"}
+      - {n: 14, color: blue, label: "next ≈ 14", a: "The next biggest", skip_row: true}
+  - {at: "So, why keep growing", src: broll/pe35872101.mp4, from: 2, move: push}
+  - {at: "number one? Because", src: broll/px212404.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "can buy you", src: broll/pe10391537.mp4, from: 1.7, move: push}   # auto-split
+  - {at: "More ships mean more frequent", src: broll/pe4499159.mp4, from: 12, move: push}
+  - {at: "A bigger network", src: broll/px55990.mp4, from: 4, move: push}
+  - {at: "A huge fleet gives you", src: broll/pe6618332.mp4, from: 2, move: push}
+  - {at: "gets disrupted, you", src: broll/pe10391541.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "And when you’re buying ships", src: broll/px23232.mp4, from: 14, move: push}
+  - {at: "on that scale,", src: broll/pe10452020.mp4, from: 3.4, move: push}   # auto-split
+  - {at: "prices. MSC also", src: broll/pe10833098.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "some of the", src: broll/pe38288269.mp4, from: 3, move: push}   # auto-split
+  - {at: "like the MSC Irina", page: photo, src: archive/c_irina.jpg, zoom: 0.06, origin: "50% 55%"}
+  - {at: "On long, busy routes", src: broll/pe32747073.mp4, from: 2, move: push}
+  - {at: "move each container", src: broll/pe13372285.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "But remember what we learned", src: broll/px12948.mp4, from: 14, move: push}
+  - {at: "Size only helps", src: broll/pe14888819.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "A giant ship sailing half empty", src: broll/px8809.mp4, from: 4, move: push}
+  - {at: "It’s a very", src: broll/pe15148914.mp4, from: 8.5, move: push}   # auto-split
+  # ---------------------------------------------------------------- 7. owning the journey
+  - {at: "And MSC isn’t only growing", page: chapter, n: 7, title: "Owning the whole journey"}
+  - at: "Imagine a container of furniture"
+    page: illus
+    name: p_chain
+    title: "One container's journey"
+    steps:
+      - {t: "Factory", a: "leaving a factory"}
+      - {t: "Truck", a: "it needs a truck"}
+      - {t: "Terminal", a: "At the port"}
+      - {t: "Ship", a: "Then it crosses"}
+      - {t: "Terminal", a: "At the other end"}
+      - {t: "Train", a: "and then a train"}
+      - {t: "Warehouse", a: "to a warehouse"}
+    own:
+      - {i: 3, a: "if you only own the ship"}
+      - {i: 2, a: "But if you own pieces of the terminal"}
+      - {i: 4, a: "pieces of the terminal"}
+      - {i: 5, a: "the rail and the trucking"}
+      - {i: 1, a: "the trucking too"}
+    note: {t: "vertical integration", a: "That’s called vertical integration"}
+  - {at: "And MSC has been doing", src: broll/px59269.mp4, from: 9, move: push}
+  - {at: "Remember Terminal Investment", src: broll/pe26728856.mp4, from: 1.7, move: push}   # auto-split
+  - {at: "the terminal business", src: broll/pe27275221.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "It now has stakes", src: broll/px48344.mp4, from: 7, move: push}
+  - {at: "Its logistics arm, MEDLOG", src: broll/px269124.mp4, from: 4, move: push}
+  - {at: "And in Africa", src: broll/px132570.mp4, from: 2, move: push}
+  - {at: "In December 2022", page: photo, frame: true, zoom: 0.03, h: 620, src: archive/news_gc_bollore.jpg, box: "gCaptain · December 2022"}
+  - {at: "It’s now called Africa Global", src: broll/px29722.mp4, from: 14, move: push}
+  - {at: "AGL. When it", src: broll/pe29904000.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "around 21,000 employees", src: broll/pe30281180.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "with port and", src: broll/pe32746863.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "Think about that for a second", src: broll/px30091.mp4, from: 3, move: push}
+  - {at: "out running a", src: broll/pe3289608.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "and Africa now", src: broll/pe33637803.mp4, from: 5.0, move: push}   # auto-split
+  - {at: "networks on that", src: broll/pe35425649.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "So, to be fair to both sides", src: broll/pe6193732.mp4, from: 10, move: push}
+  - {at: "isn’t really “MSC", src: broll/pe35800927.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "Maersk only does", src: broll/pe35907892.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "MSC is building logistics too", src: broll/px177314.mp4, from: 2, move: push}
+  - {at: "Maersk still runs a huge fleet", src: broll/px85275.mp4, from: 2, move: push}
+  - {at: "is mostly about", src: broll/pe35907910.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "And those priorities aren’t", src: broll/pe33585498.mp4, from: 30, move: push}
+  - {at: "By 2026, Maersk", src: broll/pe36838502.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "aggressively in ships", src: broll/pe37337286.mp4, from: 5.0, move: push}   # auto-split
+  - {at: "And beyond cargo", src: broll/pe34917340.mp4, from: 10, move: push}
+  - {at: "also built MSC", src: broll/pe39045741.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "one of the", src: broll/pe40462420.mp4, from: 1.3, move: push}   # auto-split
+  - {at: "along with businesses in air cargo", src: broll/px3586.mp4, from: 4, move: push}
+  - {at: "rail and even", src: broll/pe6595370.mp4, from: 8.5, move: push}   # auto-split
+  # ---------------------------------------------------------------- 8. standing alone
+  - {at: "Meanwhile, the partnership", page: chapter, n: 8, title: "Standing alone"}
+  - {at: "In January 2023", page: photo, frame: true, zoom: 0.03, h: 720, src: archive/news_fw_2m.jpg, box: "FreightWaves · January 2023"}
+  - {at: "Both described it as", src: broll/px85270.mp4, from: 2, move: push}
+  - {at: "was. They simply", src: broll/pe9211525.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "Maersk teamed up with Hapag-Lloyd", src: broll/px216317.mp4, from: 14, move: push}
+  - {at: "And MSC? It built", src: broll/pe30916173.mp4, from: 2, move: push}
+  - {at: "In September 2024", src: broll/px107195.mp4, from: 10, move: push}
+  - {at: "East-West network starting", src: broll/px212404.mp4, from: 5.7, move: push}   # auto-split
+  - {at: "service loops across", src: broll/px23544.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "Europe, the Mediterranean", src: broll/px269124.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "As Toft told Bloomberg", page: photo, frame: true, zoom: 0.03, h: 620, src: archive/news_gc_standalone.jpg, box: "gCaptain / Bloomberg · September 2024"}
+  - {at: "Now, standalone doesn’t mean", src: broll/px154926.mp4, from: 8, move: push}
+  - {at: "never works with", src: broll/px48342.mp4, from: 4.5, move: push}   # auto-split
+  - {at: "some slot-swap deals", src: broll/pe29927991.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "But for the first time", src: broll/pe10451873.mp4, from: 2, move: push}
+  - {at: "main East-West network", src: broll/pe13378859.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "Its own schedules", src: broll/pe35699214.mp4, from: 2, move: push}
+  - {at: "For years, MSC had shared", src: broll/px6815.mp4, from: 9, move: push}
+  - {at: "rival. Now it", src: broll/pe32747081.mp4, from: 1.5, move: push}   # auto-split
+  # ---------------------------------------------------------------- 9. the risks
+  - {at: "So, is MSC unstoppable", page: chapter, n: 9, title: "Is MSC unstoppable?"}
+  - {at: "As of November 2026", src: broll/pe35982854.mp4, from: 2, move: push}
+  - {at: "182 ships on", src: broll/pe32746858.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "million TEU of", src: broll/pe29927895.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "equal to about", src: broll/pe12881607.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "Now, not all of that", src: broll/pe38415766.mp4, from: 9, move: push}
+  - {at: "ships will replace", src: broll/pe35862966.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "enormous wave of", src: broll/pe4593637.mp4, from: 1.5, move: push}   # auto-split
+  - {at: "And MSC isn’t the only one", src: broll/px198982.mp4, from: 20, move: push}
+  - {at: "orders for new", src: broll/pe40302721.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "end of October", src: broll/pe40302764.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "the existing fleet.", src: broll/pe35699216.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "The first is overcapacity", src: broll/pe12404422.mp4, from: 2, move: push}
+  - {at: "adds more ships", src: broll/pe37022665.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "too much space", src: broll/pe13378859.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "The second is freight rates", src: broll/px349089.mp4, from: 9, move: push}
+  - {at: "made buying ships", src: broll/pe32747081.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "through the next", src: broll/pe32746858.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "with the most", src: broll/pe29927895.mp4, from: 5.7, move: push}   # auto-split
+  - {at: "The third is age", src: broll/pe29541419.mp4, from: 2, move: push}
+  - {at: "those second-hand ships", src: broll/pe12881607.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "cost more to", src: broll/px153719.mp4, from: 14, move: push}   # auto-split
+  - {at: "make them more", src: broll/pe35862966.mp4, from: 8.5, move: push}   # auto-split
+  - {at: "And the fourth is disruption", src: broll/px44266.mp4, from: 10, move: push}
+  - {at: "Tariffs, wars", src: broll/px138315.mp4, from: 9, move: push}
+  - {at: "and routes like the Red Sea", src: broll/pe4593637.mp4, from: 8.5, move: push, hold: "pace"}
+  - {at: "So the big question", src: broll/pe30524229.mp4, from: 2, move: push, hold: "pace"}
+  - {at: "The question is whether", src: broll/pe38288269.mp4, from: 6, move: push, hold: "pace"}
+  - {at: "And the people answering", src: broll/pe17242172.mp4, from: 1, move: push}
+  - {at: "In April 2026", src: broll/px34318.mp4, from: 2, move: push, hold: "pace"}
+  - {at: "had transferred ownership", page: photo, src: archive/owner_gianluigi.jpg, zoom: 0.05, origin: "60% 30%"}
+  - {at: "to his son Diego", page: photo, src: archive/owner_diego.jpg, zoom: 0.05, origin: "50% 35%"}
+  - {at: "and his daughter Alexa", page: photo, src: archive/owner_family.jpg, zoom: 0.04, origin: "50% 35%"}
+  - {at: "The founder stays on", src: broll/px44510.mp4, from: 8, move: push}
+  - {at: "And the company stays", src: broll/px44508.mp4, from: 4, move: push, hold: "pace"}
+  # ---------------------------------------------------------------- finale
+  - {at: "So, what’s the big lesson here", src: broll/px173137.mp4, from: 2, move: push}
+  - {at: "MSC didn’t invent the shipping", src: broll/px216318.mp4, from: 6, move: push}
+  - {at: "It didn’t invent the cargo ship", src: broll/pe35485559.mp4, from: 6, move: push}
+  - {at: "the first company to move goods", src: broll/px30089.mp4, from: 4, move: push}
+  - {at: "What it did was spot", src: broll/pe30261515.mp4, from: 2, move: push}
+  - {at: "buy what others didn’t want", src: broll/pe38415765.mp4, from: 5, move: push, hold: "payoff"}
+  - {at: "One second-hand ship in 1970", src: broll/pe32746861.mp4, from: 2, move: push}
+  - {at: "A ship that used to work", src: broll/px222294.mp4, from: 9, move: push}
+  - {at: "More than a thousand ships today", src: broll/pe30522937.mp4, from: 2, move: push}
+  - {at: "But now that MSC has built", src: broll/px125324.mp4, from: 4, move: push, hold: "pace"}
+  - {at: "Finding enough cargo", src: broll/px236893.mp4, from: 3, move: push}
+  - {at: "So, if you were running", src: broll/px32384.mp4, from: 20, move: push, hold: "question"}
+  - {at: "Let me know in the comments", src: broll/pe9702134.mp4, from: 2, move: push, quick: "comments"}
+  - {at: "And if you want me to make", src: broll/pe34758780.mp4, from: 4, move: push, hold: "end card"}
+
+text:
+  - {at: "M. S. C.", dur: 2.6, kind: big, text: "M·S·C"}
+  - {at: "It operates more than 1,000", dur: 3.6, kind: big, text: "1,000+", sub: "CONTAINER SHIPS"}
+  - {at: "with more than a fifth", dur: 3.2, kind: label, text: "More than *a fifth*", sub: "of the world's container capacity"}
+  - {at: "it’s run from Geneva", dur: 3.2, kind: label, text: "*Geneva*", sub: "Switzerland · no coastline"}
+  - {at: "On January 5, 2022", dur: 3.4, kind: label, text: "January 5, 2022", sub: "An anchorage off Singapore"}
+  - {at: "The margin was just 1,888", dur: 4.0, kind: big, text: "1,888 TEU", sub: "THE MARGIN · OUT OF ≈ 4.28 MILLION EACH"}
+  - {at: "It was founded in Brussels", dur: 3.2, kind: label, text: "Founded in *Brussels*", sub: "Headquarters later moved to Geneva"}
+  - {at: "Gianluigi Aponte was born", dur: 3.6, kind: label, text: "*Gianluigi Aponte*", sub: "Born 1940 · Sant’Agnello, near Sorrento"}
+  - {at: "She’d been born in Haifa", dur: 3.4, kind: label, text: "*Rafaela Diamant*", sub: "Born in Haifa, 1945"}
+  - {at: "That was the start of the Mediterranean", dur: 3.6, kind: label, text: "Mediterranean Shipping *Company*", sub: "Founded 1970"}
+  - {at: "chartered others", dur: 3.2, kind: label, text: "*Chartering*", sub: "Renting a ship from its owner"}
+  - {at: "Terminal Investment Limited", dur: 3.4, kind: label, text: "Terminal Investment *Limited*", sub: "2000 · stakes in container terminals"}
+  - {at: "MSC had become the second-biggest", dur: 3.4, kind: big, text: "#2", sub: "BY 2003, BEHIND ONLY MAERSK"}
+  - {at: "MSC is private", dur: 3.0, kind: label, text: "MSC is *private*", sub: "No outside shareholders"}
+  - {at: "A public company, like Maersk", dur: 3.6, kind: label, text: "*Public* company", sub: "Shares on the stock market · results every quarter"}
+  - {at: "A private family company", dur: 3.6, kind: label, text: "*Private* family company", sub: "Long-term bets · no public results"}
+  - {at: "something called the 2M alliance", dur: 3.4, kind: label, text: "The *2M* alliance", sub: "2015 · MSC + Maersk"}
+  - {at: "Now, an alliance is not", dur: 3.4, kind: label, text: "Alliance ≠ *merger*", sub: "Shared ships, separate companies"}
+  - {at: "Maersk put much of its focus", dur: 3.6, kind: label, text: "Maersk: *end-to-end logistics*"}
+  - {at: "MSC went big on ships", dur: 3.2, kind: label, text: "MSC: *ships*"}
+  - {at: "with a combined capacity", dur: 3.6, kind: big, text: "400+", sub: "SECOND-HAND SHIPS · ≈ 1.7M TEU · AVG. AGE ≈ 20"}
+  - {at: "MSC had reached 500", dur: 3.4, kind: big, text: "500", sub: "SECOND-HAND SHIPS IN SIX YEARS"}
+  - {at: "Søren Toft took over", dur: 3.6, kind: label, text: "*Søren Toft*", sub: "MSC CEO from Dec 2020 · 25 years at Maersk"}
+  - {at: "In 2021, MSC grew", dur: 5.0, kind: chips, items: [{t: "MSC +10.7%", a: "10.7%"}, {t: "Maersk +3.4%", a: "Maersk grew by"}]}
+  - {at: "renamed the MSC Mexico", dur: 3.6, kind: label, text: "*MSC Mexico*", sub: "≈ 5,000 TEU · bought for $50.5 million"}
+  - {at: "with a total capacity of roughly 7.5", dur: 4.0, kind: big, text: "7.5M TEU", sub: "1,020+ SHIPS · NOVEMBER 2026"}
+  - {at: "Maersk, in second place", dur: 3.2, kind: label, text: "Maersk ≈ *4.7M TEU*", sub: "Second place"}
+  - {at: "More ships mean more frequent", dur: 3.0, kind: label, text: "More *sailings*"}
+  - {at: "A bigger network", dur: 3.0, kind: label, text: "More *ports*"}
+  - {at: "A huge fleet gives you", dur: 3.0, kind: label, text: "*Flexibility*"}
+  - {at: "you can often negotiate", dur: 3.0, kind: label, text: "Better *prices*"}
+  - {at: "like the MSC Irina", dur: 3.6, kind: label, text: "*MSC Irina*", sub: "24,346 TEU"}
+  - {at: "Its logistics arm, MEDLOG", dur: 3.2, kind: label, text: "*MEDLOG*", sub: "Inland transport and warehousing"}
+  - {at: "It’s now called Africa Global", dur: 4.0, kind: label, text: "Africa Global *Logistics*", sub: "≈ 21,000 people · 49 countries"}
+  - {at: "€5.7 billion", dur: 3.4, kind: big, text: "€5.7 billion", sub: "ENTERPRISE VALUE · BOLLORÉ AFRICA LOGISTICS"}
+  - {at: "And beyond cargo", dur: 3.4, kind: label, text: "*MSC Cruises*"}
+  - {at: "a new partnership called Gemini", dur: 3.2, kind: label, text: "*Gemini*", sub: "Maersk + Hapag-Lloyd"}
+  - {at: "with 34 service loops", dur: 4.0, kind: big, text: "34 loops", sub: "FIVE TRADES · STANDALONE FROM FEB 2025"}
+  - {at: "MSC had another 182 ships", dur: 4.0, kind: big, text: "182 ships", sub: "ON ORDER · ≈ 3.4M TEU · ≈ 45% OF ITS FLEET"}
+  - {at: "orders for new container ships passed", dur: 4.0, kind: big, text: "15M+ TEU", sub: "INDUSTRY ORDERBOOK · ≈ 44% OF THE FLEET"}
+  - {at: "The first is overcapacity", dur: 3.4, kind: label, text: "1 · *Overcapacity*"}
+  - {at: "The second is freight rates", dur: 3.4, kind: label, text: "2 · *Freight rates*"}
+  - {at: "The third is age", dur: 3.4, kind: label, text: "3 · *Age & regulation*"}
+  - {at: "And the fourth is disruption", dur: 3.4, kind: label, text: "4 · *Disruption*", sub: "Tariffs · wars · the Red Sea"}
+  - {at: "to his son Diego", dur: 7.8, kind: label, text: "*Diego* & *Alexa* Aponte", sub: "Group president · Group CFO"}
+  - {at: "One second-hand ship in 1970", dur: 3.0, kind: label, text: "*1970* · one second-hand ship"}
+  - {at: "A ship that used to work", dur: 3.0, kind: label, text: "*2022* · a ship that worked for Maersk"}
+  - {at: "More than a thousand ships today", dur: 3.0, kind: label, text: "*Today* · 1,000+ ships"}
+
+music_dips: ["The story starts on the Bay", "So, why buy old ships", "Now, you might ask", "For a long time, MSC was", "And then came 2020", "Now, most business stories", "And MSC isn’t only growing", "Meanwhile, the partnership", "So, is MSC unstoppable"]

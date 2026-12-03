@@ -35,7 +35,9 @@ projects/<slug>/
 4. `python -m pipeline compose <slug> --check` → shot timings + retention warnings. Fix them.
 5. Generate images and animations (prompt style and reference ids are in `channels/<channel>/channel.yaml`).
 6. `python -m pipeline episode <slug> --until 90` → a test section; without `--until` → the full episode.
-   Rendering runs at about 6 minutes per minute of video on 2 CPUs. Run it in the background.
+   Rendering runs at about 3 minutes per minute of video on 4 CPUs (every CPU is a HyperFrames worker; the
+   'auto' setting used too few and took ~5–6). Run it in the background. Before any full render: check that every
+   source exists and is a real file (the composer refuses non-image 'photos'), and render the opening 90 s first.
 
 ### B. Stock-footage documentaries (FFmpeg) — `styles/*.yaml`, `projects/<slug>/project.yaml`
 1. `python -m pipeline new <slug> --style documentary --title "..."`, write `script.md`
@@ -63,7 +65,23 @@ projects/<slug>/
   For CC photos, search Openverse (`api.openverse.org`) and download from `live.staticflickr.com`.
 - Pexels: some clips serve 720p under a 1080p filename; check heights after download (`pipeline.broll get` prints them).
 - Flickr images (`live.staticflickr.com`) answer 429 to curl's default User-Agent: send a descriptive one (`youtube-video-pipeline/1.0 (...)`). CBP's public-domain photos: find them on Commons (titles carry the Flickr id), then fetch the 1024px rendition from www.flickr.com/photos/cbpphotos/<id>/. DVIDS refuses this sandbox (CloudFront block).
+- Flickr search results (Openverse) link only the 1024 px file: `python -m pipeline.flickr <photo page> <out.jpg>` fetches the largest
+  rendition (often the original). Openverse also finds Commons-hosted files' Flickr originals, which helps while Wikimedia 429s.
+- Openverse's audio index (`/v1/audio/?q=...&source=wikimedia_audio`) confirms a Kevin MacLeod track's Commons licence when Commons itself refuses.
 - API keys come from environment secrets (`ELEVENLABS_API_KEY`, `PIXABAY_API_KEY`); never ask for them in chat.
+- YouTube footage: `python -m pipeline.yt search "<q>" [--cc]` / `get <slug> <url> [--from S --to E] [--allow "<why>"]` (yt-dlp).
+  Only CC BY videos, public-domain government channels, company press footage or owner-cleared clips; standard-licence
+  videos are refused without `--allow`. Needs www.youtube.com, youtube.com, i.ytimg.com and *.googlevideo.com allowed (owner adds them in Settings).
+  From this cloud sandbox YouTube allows search and licence checks only; downloads are blocked (bot check). Pick
+  clips + timestamps here, the owner downloads them on their computer into Drive, then fetch from Drive.
+  Don't hand the owner a list to download by hand: write a paste-ready prompt for a Claude Code session on their PC
+  (template: projects/container-ports/PC_DOWNLOAD_PROMPT.md) that checks each licence and downloads into Drive.
+  Hosts a task needs are proposed through the environment approval prompt, not listed for the owner.
+- Google Drive connector downloads stop at 10 MB; for bigger owner files use `curl "https://drive.usercontent.google.com/download?id=<id>&export=download&confirm=t"` (link-shared files).
+- Beat-synced cuts: edit.yaml `beat_snap: 0.18` moves a cut onto a music beat within that window (pipeline/beats.py, librosa; `python -m pipeline.beats <project>`).
+- Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar, clone read-only to /home/user/lemomo-ai/lemo-opuscar): 99 code-drawn film styles; follow a style's STYLE.md when building a new device (our films are ours, no credit needed; don't redistribute its docs).
+- fal.ai: NOT used. The owner decided (2026-11-30) no AI-generated images or footage in any video.
+- ElevenLabs voiceovers: `python -m pipeline.eleven <project> [--verify] [--redo N]` (voice + model in episode.yaml `tts:`). Word times come from ElevenLabs alignment, so no `align` step.
 
 ## Layout
 - `pipeline/`: core: words.py (phrase→time), hf.py (HyperFrames builder + render), align/, mix.py,

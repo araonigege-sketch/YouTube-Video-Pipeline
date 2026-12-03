@@ -7,6 +7,7 @@ tween on one paused timeline, so renders are deterministic.
 from __future__ import annotations
 
 import html
+import re
 import shutil
 import subprocess
 from pathlib import Path
@@ -53,6 +54,10 @@ class Composition:
         src = Path(src)
         if not src.exists():
             raise PipelineError(f"missing media: {src}")
+        if sub == "img" and src.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp"):
+            head = src.read_bytes()[:16]          # a failed download (e.g. a 429 error page) saved under an image name
+            if not (head.startswith(b"\xff\xd8") or head.startswith(b"\x89PNG") or head[8:12] == b"WEBP"):
+                raise PipelineError(f"not an image (failed download?): {src}")
         rel = f"assets/{sub}/{src.name}"
         if rel not in self._assets:
             shutil.copy(src, self.out / rel)
@@ -129,7 +134,7 @@ tl.seek(0);
         return self.out / "index.html"
 
 
-def render(build: Path, out: Path, fps: int = 30, quality: str = "standard", log=print) -> Path:
+def render(build: Path, out: Path, fps: int = 30, quality: str = "standard", log=print, span=None) -> Path:
     """Render a HyperFrames build dir to MP4 with the local Chromium (blocking)."""
     import os
     env = dict(os.environ, HYPERFRAMES_NO_TELEMETRY="1")
@@ -138,9 +143,84 @@ def render(build: Path, out: Path, fps: int = 30, quality: str = "standard", log
             env.setdefault("HYPERFRAMES_BROWSER_PATH", cand)
             break
     cmd = ["npx", "-y", "hyperframes@0.9.7", "render", str(build), "-o", str(out), "--fps", str(fps),
-           "--quality", quality]
+           "--quality", quality, "--workers", str(max(1, os.cpu_count() or 1))]
+    if span:
+        cmd += ["--start", f"{span[0]:.4f}", "--end", f"{span[1]:.4f}"]
     log("rendering: " + " ".join(cmd))
     proc = subprocess.run(cmd, env=env, capture_output=True, text=True)
     if proc.returncode != 0 or not Path(out).exists():
         raise PipelineError(f"hyperframes render failed:\n{proc.stdout[-2000:]}\n{proc.stderr[-2000:]}")
     return Path(out)
+
+
+# ---- segmented render (owner, 2026-11-30: faster renders, same quality) ----
+_CLIP = re.compile(r'(<(?:div|video|audio)\b[^>]*?\bid="([^"]+)"[^>]*?\bclass="clip[^"]*"[^>]*?)'
+                   r'data-start="([\d.]+)" data-duration="([\d.]+)"')
+_ENC = ["-c:v", "libx264", "-preset", "fast", "-crf", "15", "-bf", "0", "-x264-params",
+        "aq-mode=3:aq-strength=0.8:deblock=1,1:colorprim=bt709:transfer=bt709:colormatrix=bt709",
+        "-colorspace:v", "bt709", "-color_primaries:v", "bt709", "-color_trc:v", "bt709", "-color_range", "tv",
+        "-pix_fmt", "yuv420p", "-video_track_timescale", "90000"]   # the same x264 settings HyperFrames uses
+
+
+def overlay_spans(page: str, end: float, fps: int, pad=0.5, gap=4.0) -> list[tuple[float, float]]:
+    """Time spans where anything besides the base footage is on screen, padded, merged, snapped to frames."""
+    iv = sorted((float(m.group(3)), float(m.group(3)) + float(m.group(4)))
+                for m in _CLIP.finditer(page) if m.group(2) not in ("base", "vo"))
+    out: list[list[float]] = []
+    for a, b in iv:
+        a, b = max(0.0, a - pad), min(end, b + pad)
+        if out and a <= out[-1][1] + gap:
+            out[-1][1] = max(out[-1][1], b)
+        else:
+            out.append([a, b])
+    snap = lambda t: round(t * fps) / fps   # noqa: E731
+    return [(snap(a), snap(b)) for a, b in out if snap(b) > snap(a)]
+
+
+def render_segmented(build: Path, out: Path, fps: int = 30, quality: str = "high", log=print,
+                     min_gap: float = 12.0) -> Path:
+    """OPTIONAL (off by default; compose --segmented). Measured 2026-11-30 on a 4-CPU box: same colour and sharpness,
+    but HyperFrames samples the base video with its own ±1-frame jitter, so a join can step one frame, and each
+    browser run costs ~37 s to start: only ~15% faster on a footage-heavy episode. Prefer render() (all workers).
+    Same picture as render(), faster on footage-heavy edits: spans with overlays are rendered by HyperFrames
+    (--start/--end on the one build), footage-only stretches longer than `min_gap` s are encoded straight from
+    assets/base.mp4 with HyperFrames' own x264 settings (a browser run costs ~35 s to start, so shorter gaps stay
+    in the browser span). Pieces are joined without re-encoding; the soundtrack is muxed once."""
+    from .util import ffmpeg, duration
+    build, out = Path(build), Path(out)
+    page = (build / "index.html").read_text(encoding="utf-8")
+    base = build / "assets/base.mp4"
+    if 'id="base"' not in page or not base.exists():
+        return render(build, out, fps, quality, log)
+    end = float(re.search(r'id="root"[^>]*data-duration="([\d.]+)"', page).group(1))
+    spans = overlay_spans(page, end, fps, pad=0.5, gap=min_gap)
+    work = build.parent / "segs"
+    shutil.rmtree(work, ignore_errors=True)
+    work.mkdir(parents=True)
+    pieces, t = [], 0.0
+    for a, b in spans + [(end, end)]:
+        if a - t > 1 / fps / 2:
+            pieces.append(("base", t, a))
+        if b > a:
+            pieces.append(("hf", a, b))
+        t = b
+    n_hf = sum(1 for p in pieces if p[0] == "hf")
+    log(f"segmented render: {n_hf} span(s), {sum(b - a for k, a, b in pieces if k == 'hf'):.0f}s of {end:.0f}s "
+        f"through the browser")
+    files = []
+    for i, (kind, a, b) in enumerate(pieces):
+        f = work / f"p{i:03d}.mp4"
+        if kind == "base":
+            ffmpeg(["-ss", f"{a:.4f}", "-i", base, "-frames:v", round((b - a) * fps), "-an", "-r", fps, *_ENC, f])
+        else:
+            tmp = work / f"hf{i:03d}.mp4"
+            render(build, tmp, fps, quality, log=lambda *_: None, span=(a, b))
+            ffmpeg(["-i", tmp, "-map", "0:v", "-c", "copy", f])
+            tmp.unlink()
+            log(f"  span {a:7.1f}-{b:7.1f}s done ({sum(1 for k in pieces[:i + 1] if k[0] == 'hf')}/{n_hf})")
+        files.append(f)
+    (work / "list.txt").write_text("".join(f"file '{f.name}'\n" for f in files))
+    ffmpeg(["-f", "concat", "-safe", "0", "-i", work / "list.txt", "-i", build / "assets/audio.wav", "-map", "0:v",
+            "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out])
+    log(f"joined {len(files)} pieces → {out.name} ({duration(out):.2f}s)")
+    return out

@@ -1,0 +1,7 @@
+title: Why Greece Owns So Much of the World’s Shipping
+hashtags: ["#Greece", "#shipping", "#Onassis"]
+channel: by_design_with_joe
+script_doc: https://docs.google.com/document/d/1w1cb-qmh8SoMWfq6B4RtRayR4KG3P8wPHNA9yQwHPUI
+tts: {voice: XA3P1cj7XJexe6Zq0ATX, voice_name: "Dan - Friendly, Relaxed & Real", model: eleven_v4}
+voice:
+  - {file: vo/vo.wav, text: vo/vo.txt}

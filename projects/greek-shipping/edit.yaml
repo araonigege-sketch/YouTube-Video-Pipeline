@@ -1,0 +1,573 @@
+# By Design With Joe ep4 — "Why Greece Owns So Much of the World’s Shipping"
+# Owner rules (STYLE.md): cinematic hook, giant ships and sea, every shot fits its line (named things = the real
+# thing), one use per clip unless `reuse:` says why, places shown as they are today, no AI imagery, no photo credits on screen.
+# New for ep4: the "who owns it?" investigation board (case.py, after Lemo-Opuscar's Visual Investigation grammar)
+# and cuts snapped to the music's beats (pipeline/beats.py) when a beat is within 0.18 s of the words.
+range: [0, 1361.23]
+
+nudges: ["It’s spread across an entire industry", "It’s a bit like the difference"]
+beat_snap: 0.18
+
+shots:
+  # ---------------------------------------------------------------- cold open: the mystery ship
+  - {at: 0, src: broll/pe4911815.mp4, from: 1, move: push, quick: "one-second greeting on the hero shot"}                        # tanker at sunset, aerial
+  - {at: "Imagine stepping aboard", src: broll/pe9654558.mp4, from: 1, move: none}   # walking the deck of a giant tanker
+  - {at: "somewhere in the middle", src: broll/pe28801855.mp4, from: 4, move: push}  # bulk carrier alone on open sea
+  - at: "Your job is to find"
+    page: illus
+    name: p_case
+    centre: {src: archive/f_ship.jpg, tag: "VESSEL · OPEN SEA", q: "WHO OWNS IT?", bright: 1.35}
+    items:
+      - {src: archive/c_monrovia.jpg, tag: "FLAG · LIBERIA", a: "registered in Liberia", pos: tl, origin: "50% 40%", hl: [0.22, 0.24, 0.5, 0.1]}
+      - {src: archive/f_cnflag.jpg, tag: "BUILT · CHINA", a: "built in China", pos: tr, origin: "50% 38%", color: true}   # TODO full episode: Jiangnan Shipyard photo (Commons 429 today)
+      - {src: archive/f_crew.jpg, tag: "CREW · PHILIPPINES · INDIA", a: "crewed by Filipinos", pos: bl, origin: "50% 30%"}
+      - {src: archive/f_bank.jpg, tag: "LOAN · EUROPEAN BANK", a: "financed by a European", pos: br}
+    owner: {a: "So, who actually", tag: "OWNER", ans: "ATHENS", m_a: "follow the money", ans_a: "you might find yourself", from: 3}
+  - {at: "an office in Athens", src: broll/pe32388963.mp4, from: 3, move: push}    # Athens, Acropolis aerial
+  # ---------------------------------------------------------------- a small country
+  - {at: "Greece is a country", src: broll/pe31339170.mp4, from: 1, move: push, hold: "establishing shot of Greece under its own label"}
+  - {at: "It isn’t a manufacturing", src: broll/pe32386532.mp4, from: 1, move: push}
+  - {at: "it isn’t a major oil", src: broll/pe34294261.mp4, from: 3, move: push}
+  - {at: "it doesn’t build most", src: broll/pe1963789.mp4, from: 6, move: push}
+  - {at: "Yet, according to", src: broll/pe38043747.mp4, from: 2, move: none}      # Greek flag
+  - {at: "Greek companies control nearly", src: broll/pe6979847.mp4, from: 3, move: push}
+  - {at: "of the world’s merchant", src: broll/pe41067924.mp4, from: 2, move: push}   # a sea full of anchored ships
+  - {at: "And here’s the really", src: broll/pe13898678.mp4, from: 4, move: push}
+  - {at: "More than 98%", src: broll/pe30900249.mp4, from: 3, move: push, hold: "the 98% card reads over it"}
+  - {at: "serves trade between", src: broll/pe14807922.mp4, from: 4, move: push}
+  # ---------------------------------------------------------------- the questions
+  - {at: "So, how did such", src: broll/pe13208746.mp4, from: 2, move: push}       # Greek island harbour
+  - {at: "a maritime superpower", src: broll/pe28801896.mp4, from: 2, move: push}
+  - {at: "And if Greek shipowners", src: broll/pe16223920.mp4, from: 2, move: none}
+  - {at: "why isn’t Greece itself", src: broll/pe37903900.mp4, from: 2, move: push}  # Athens
+  - {at: "Let’s find out", src: broll/pe11395713.mp4, from: 2, move: push}
+  # ---------------------------------------------------------------- chapter 1
+  - {at: "First, let’s be clear", page: chapter, n: 1, title: "What Greece owns"}
+  - {at: "According to the Union of Greek Shipowners, Greek companies control around", page: photo, frame: true, zoom: 0.03, h: 700, src: archive/n_ugs2.jpg, box: "Union of Greek Shipowners · May 2026"}
+  - {at: "5,800 ships", src: broll/pe11015515.mp4, from: 14, move: push, hold: "the 5,800 card reads over it"}
+  - {at: "representing 19.1%", src: broll/pe28801855.mp4, from: 0, move: pull, hold: "the 19.1% card reads over it", reuse: "the opening's mystery ship returns as one of the 19.1%: deliberate callback"}
+  - {at: "Ships that carry oil", src: broll/pe3856439.mp4, from: 4, move: none}     # tanker at an oil berth, top-down
+  - {at: "gas and raw materials", src: broll/pe16993708.mp4, from: 3, move: none}  # bulk carrier loading, top-down
+  - {at: "deadweight tonnes", page: define, term: "Deadweight tonnage", phon: "/ˈdɛd.weɪt ˈtʌn.ɪdʒ/ · dwt", text: "The total weight a ship can safely carry: cargo, fuel, water and supplies."}
+  - {at: "including cargo, fuel", src: broll/pe15148909.mp4, from: 3, move: push}   # a loaded bulk carrier sitting deep in the water
+
+  # ---------------------------------------------------------------- capacity, not ship count
+  - {at: "So when we say", src: broll/pe31605940.mp4, from: 2, move: push}            # many ships spread over open sea
+  - {at: "we mean almost a fifth", src: broll/pe7687569.mp4, from: 8, move: none}     # top-down: a bulk carrier's long cargo deck
+  - {at: "capacity, not a fifth", src: broll/pe31025229.mp4, from: 3, move: none}      # cargo pouring into a hold
+  - {at: "Now, counting ships is surprisingly", src: broll/pe29928556.mp4, from: 8, move: push}
+  - {at: "and different organizations count", src: broll/pe38455627.mp4, from: 3, move: push}   # data on screens
+  - {at: "UNCTAD, the United Nations body", src: broll/pe34900372.mp4, from: 2, move: push}     # flags on an official building
+  - {at: "uses its own method", src: broll/pe28801857.mp4, from: 2, move: push}
+  - {at: "just under 16%", src: broll/pe30900255.mp4, from: 3, move: push, hold: "the 16% card reads over it"}
+  - {at: "Greece is the world’s number one", src: broll/pe38045859.mp4, from: 4, move: push, hold: "the No. 1 label reads over it"}  # Greek flag over the Acropolis
+  # ---------------------------------------------------------------- what Greeks own
+  - at: "Greek owners control about 26%"
+    page: illus
+    name: p_bars
+    title: "Greek owners’ share of world capacity"
+    unit: "% of each fleet, by carrying capacity"
+    max: 30
+    items:
+      - {label: "Oil tankers", value: 26, text: "26%", color: brown, a: "26% of the world’s oil"}
+      - {label: "LNG carriers", value: 23, text: "23%", color: teal, a: "23% of its LNG"}
+      - {label: "Dry bulk", value: 22, text: "22%", color: ochre, a: "22% of its dry bulk"}
+      - {label: "Containers", value: 8, text: "8%", color: blue, a: "are only about 8%"}
+  - {at: "So Greece’s real specialty", src: broll/pe28801856.mp4, from: 1, move: push}   # a tanker under way
+  - {at: "materials. And there’s one more", src: broll/pe2217549.mp4, from: 4, move: none} # coal in barges, top-down
+  - {at: "MSC is one giant company", src: broll/pe26893777.mp4, from: 2, move: push}      # an MSC container ship
+  - {at: "Greek shipping isn’t", src: broll/pe41329482.mp4, from: 4, move: push}
+  - {at: "many of them owned and run by families", src: broll/pe15148915.mp4, from: 4, move: push}
+  - {at: "Greece’s maritime power isn’t held", src: broll/pe35888036.mp4, from: 3, move: push}
+  - {at: "It’s spread across an entire industry", src: broll/pe6979840.mp4, from: 2, move: push}
+  # ---------------------------------------------------------------- chapter 2
+  - {at: "So, how did that happen?", page: chapter, n: 2, title: "Merchants far from home"}
+  - {at: "The obvious answer is geography", src: broll/pe39707569.mp4, from: 2, move: push}         # Mount Olympus
+  - {at: "it has thousands of islands", src: broll/pe31253391.mp4, from: 30, move: push}  # Aegean islands
+  - {at: "and many island communities", src: broll/pe32640402.mp4, from: 0.5, move: push} # dry, rocky island
+  - {at: "For a lot of people", src: broll/pe6449103.mp4, from: 1, move: push}            # Greek fishing boats
+  - {at: "But that can’t be the whole", src: broll/pe17426672.mp4, from: 2, move: push}
+  - {at: "Plenty of countries have long", src: broll/pe34232461.mp4, from: 3, move: push}  # a long rugged coastline
+  - {at: "Most of them never built", src: broll/pe37791811.mp4, from: 1, move: none}       # a port at night
+  - {at: "The more important story", page: photo, frame: true, src: archive/l_london1865.jpg, zoom: 0.05, h: 820}   # London, 1865
+  - {at: "Let me introduce you to three brothers", src: pd/yt_kefalonia.mp4, from: 24.2, crop: [0, 0, 1, 0.86], move: push}   # Fiskardo harbour, Kefalonia (place label cropped)
+  - at: "Marinos, Panagis"
+    page: illus
+    name: p_map
+    topo: world-atlas/land-50m.json
+    projection: mercator
+    fit: [[-12, 33], [44, 57]]
+    title: "The Vagliano brothers"
+    places:
+      - {name: Kefalonia, ll: [20.55, 38.2], label: "Kefalonia", a: 0.2, dx: -20, dy: 44, anchor: end, color: blue}
+      - {name: Taganrog, ll: [38.9, 47.2], label: "Taganrog", a: "they were based in Taganrog", dx: 18, dy: -18, color: orange}
+      - {name: London, ll: [-0.1, 51.5], label: "London", a: "the Sea of Azov", hidden: true}
+    notes:
+      - {t: "Marinos · Panagis · Andreas", x: 120, y: 240, color: graphite, a: 0.4, size: 54}
+      - {t: "Sea of Azov", x: 1440, y: 360, color: grey, a: "the Sea of Azov", size: 40}
+      - {t: "Russian Empire", x: 1340, y: 230, color: grey, a: "in the Russian Empire", size: 46}
+    rings: [{place: Taganrog, r: 46, color: red, a: "a port on the Sea"}]
+  - {at: "Back then, the lands around", src: broll/pe38492260.mp4, from: 2, move: push}    # wheat harvest
+  - {at: "and the Vaglianos became major", src: broll/pe4778066.mp4, from: 3, move: push}   # grain port, ships alongside silos
+  - {at: "sending Russian wheat west", src: broll/pe9475965.mp4, from: 3, move: none}       # grain pouring into a hold
+  - {at: "They made big profits during", page: photo, frame: true, src: archive/l_balaklava_wharf.jpg, zoom: 0.05, h: 820}
+  - {at: "when grain prices soared", page: photo, frame: true, src: archive/l_balaklava.jpg, zoom: 0.05, h: 820}
+  - {at: "in 1858, Panagis moved", src: broll/pe6823023.mp4, from: 1, move: none, hold: "the London · 1858 label reads over it"}           # the City of London
+  - {at: "And that office became", src: broll/pe12253599.mp4, from: 4, move: none}          # the City: Lloyd's building
+  - {at: "It didn’t just run", src: broll/pe8135848.mp4, from: 2, move: push}               # contracts
+  - {at: "It helped other Greek shipowners", src: broll/pe5466780.mp4, from: 2, move: push}  # loans
+  - {at: "insurance and buying and selling", src: broll/pe12442076.mp4, from: 4, move: push}
+  - {at: "Captains who dreamed", src: broll/pe28801894.mp4, from: 2, move: push}
+  - {at: "The Vaglianos also helped lead", page: photo, frame: true, src: archive/l_steamers.jpg, zoom: 0.05, h: 760}   # 1860s sketch: a steamer still carrying sail
+  - {at: "ordering new steamers from British", page: photo, frame: true, src: archive/l_clyde.jpg, zoom: 0.05, h: 820}   # a Clyde shipyard, Glasgow
+  - {at: "in the late 1870s", page: photo, frame: true, src: archive/l_great_eastern.jpg, zoom: 0.05, h: 760}   # the British steamship Great Eastern
+  - {at: "Remember that London office", src: broll/px239150.mp4, from: 2, move: push}   # the Thames and Tower Bridge   # London, the Thames
+  - {at: "What the Vaglianos show us", src: broll/pe20438709.mp4, from: 4, move: none}       # tanker at a jetty, top-down
+  - {at: "From very early on", src: broll/pe4778080.mp4, from: 1, move: push}               # a cargo ship loading
+  - {at: "on the size of Greece’s", src: broll/pe15148906.mp4, from: 3, move: push, hold: "the four chips build over it"}
+  - {at: "The money could be British", src: broll/pe35801157.mp4, from: 4, move: push, hold: "the four chips build over it"}
+  # ---------------------------------------------------------------- chapter 3: the blessed ships
+  - {at: "Fast forward to World War II", page: chapter, n: 3, title: "The blessed ships"}
+  - {at: "In 1939, Greece had", src: pd/1942-07-13_Allied_Convoy_Battles_Axis.mp4, from: 37.8, box: "Allied convoy · Universal Newsreel, 1942", hold: "the 9th card reads over the convoy"}
+  - {at: "During the war, Greek ships", src: pd/1942-07-13_Allied_Convoy_Battles_Axis.mp4, from: 128, box: "Merchant ship in convoy · 1942", reuse: "a second, different shot from the same reel"}
+  - {at: "through waters full of German", src: pd/1945-05-17_U-Boat_Menace_Ended.mp4, from: 28, box: "Surrendered U-boat · Universal Newsreel, 1945"}
+  - {at: "By the end, around two-thirds", src: pd/1942-07-13_Allied_Convoy_Battles_Axis.mp4, from: 79, box: "Ships burning after an attack · 1942"}
+  - {at: "along with more than 2,000", src: broll/pe31881455.mp4, from: 1, move: none, hold: "a quiet sea under the 2,000 card"}
+  - {at: "But when the war ended", page: photo, frame: true, src: archive/l_liberty_build.jpg, zoom: 0.05}
+  - {at: "It had mass-produced thousands", page: photo, frame: true, src: archive/l_liberty_calship.jpg, zoom: 0.05, h: 900}
+  - {at: "called Liberty ships", page: photo, frame: true, src: archive/l_launch_ten.jpg, zoom: 0.05}
+  - {at: "Now it had far more", page: photo, frame: true, src: archive/l_liberty_tugs.jpg, zoom: 0.05}
+  - {at: "So the US offered to sell", src: pd/yt_obrien_sunset.mp4, from: 0, move: none, hold: "the O’Brien label reads over it"}   # SS Jeremiah O'Brien, a surviving Liberty ship
+  - {at: "The catch?", src: broll/pe8135848.mp4, from: 8, move: push, reuse: "the contract close-up again for the loan guarantee"}
+  - {at: "In 1946, the Greek government", src: broll/pe38043747.mp4, from: 7, move: none, reuse: "the Greek flag again for the Greek state's guarantee"}
+  - {at: "Between December 1946", page: photo, frame: true, zoom: 0.03, h: 700, src: archive/n_as2.jpg, box: "The American Scholar · 2018"}
+  - at: "And look at the deal"
+    page: illus
+    name: p_sum
+    title: "One Liberty ship, 1946–47"
+    rows:
+      - {t: "Price:", r: "≈ $545,000", a: "each Liberty ship sold"}
+      - {t: "vs. build cost:", r: "less than ⅓", rcolor: green, a: "less than a third"}
+      - {t: "Paid up front:", r: "¼", a: "Buyers paid just a quarter"}
+      - {t: "The rest:", r: "17 years, low interest", rcolor: orange, a: "and the rest over 17 years"}
+  - {at: "Europe was in ruins", src: pd/1945-03-12_Air_Smashes_Devastate_Germany.mp4, from: 86.8, box: "Bombed city · Universal Newsreel, 1945"}
+  - {at: "Factories needed coal", src: pd/1946-05-29_Coal_Strike_Ended.mp4, from: 41, box: "Coal miners · Universal Newsreel, 1946"}
+  - {at: "Almost everything had to travel", src: pd/1946-08-26_Volunteers_Unload_UNRRA_Food_Supplies.mp4, from: 35, box: "Relief cargo unloaded · 1946"}
+  - {at: "cheaply, exactly when the world", src: pd/1946-08-26_Volunteers_Unload_UNRRA_Food_Supplies.mp4, from: 15.4, box: "Port cranes · 1946", reuse: "a second shot from the relief-ship reel"}
+  - {at: "ships. The ships earned money", page: photo, frame: true, src: archive/l_tanker_load.jpg, zoom: 0.05}
+  - {at: "and the profits bought more", src: pd/1942-07-13_Allied_Convoy_Battles_Axis.mp4, from: 134, box: "Merchant ship · Universal Newsreel", reuse: "one more shot from the 1942 reel"}
+  - {at: "according to The American Scholar, the owners", page: photo, frame: true, zoom: 0.03, h: 700, src: archive/n_as3.jpg, box: "The American Scholar · 2018"}
+  - at: "They had 17 years"
+    page: illus
+    name: p_sum
+    title: "Paying off the Liberty ships"
+    rows:
+      - {t: "Allowed:", r: "17 years", rcolor: graphite, a: "They had 17 years"}
+      - {t: "Needed:", r: "≈ 5 years", rcolor: green, a: "they needed about"}
+      - {t: "Greeks called them:", r: "“the blessed ships”", rcolor: blue, a: "The Greeks called them"}
+    box: [{row: 1, a: "The Greeks called them"}]
+    strike: [{row: 0, a: "they needed about"}]
+  - {at: "And notice something", src: pd/1946-08-26_Volunteers_Unload_UNRRA_Food_Supplies.mp4, from: 26, box: "Unloading relief ships · 1946", reuse: "a third shot from the relief-ship reel"}
+  - {at: "on their own. A government guarantee", page: photo, frame: true, src: archive/l_convoy.jpg, zoom: 0.05}
+  # ---------------------------------------------------------------- chapter 4: oil
+  - {at: "Those hundred ships helped", src: broll/pe12442076.mp4, from: 14, move: push, reuse: "a different stretch of the small freighter clip"}
+  - {at: "But a few Greek entrepreneurs", src: broll/pe28801894.mp4, from: 6, move: push, reuse: "the tanker wake again, later in the clip"}
+  - {at: "And it had nothing to do with ordinary", src: broll/pe4778075.mp4, from: 1, move: none}   # ordinary cargo: grain into a hold
+  - {at: "It was oil", page: chapter, n: 4, title: "The oil gamble"}
+  - {at: "The most famous of these", page: photo, frame: true, src: archive/p_onassis.jpg, zoom: 0.04, h: 860}   # Aristotle Onassis, 1967
+  - {at: "He was born in Smyrna", src: broll/pe19087522.mp4, from: 3, move: push}                            # the bay of Izmir
+  - {at: "and fled as a teenager", src: broll/pe19281398.mp4, from: 2, move: push}                           # Izmir waterfront
+  - {at: "He made his first fortune", src: broll/pe19909634.mp4, from: 2, move: push}   # Buenos Aires
+  - {at: "trading tobacco", src: broll/pe36422291.mp4, from: 2, move: push}   # Buenos Aires at sunset
+  - {at: "detail: according to the historian", src: broll/pe6823023.mp4, from: 9, move: none, reuse: "the City of London again: Harlaftis writes about its Greek offices"}
+  - {at: "Onassis started his shipping business", src: broll/pe12253599.mp4, from: 30, move: none, reuse: "the City of London street again: the same London office tradition"}
+  - {at: "grew out of the Vagliano network", page: photo, frame: true, src: archive/l_london1865.jpg, zoom: 0.04, h: 820, reuse: "callback to the Vagliano-era London"}
+  - {at: "After World War II, the world’s", src: pd/TwentyFo1950.mp4, from: 3, box: "Oil derricks · film, 1950"}
+  - {at: "And oil had to travel", src: pd/TwentyFo1950.mp4, from: 405, box: "A tanker loading · film, 1950", reuse: "a second shot from the 1950 film"}
+  - {at: "to the factories and cars", src: pd/TwentyFo1950.mp4, from: 467, box: "American traffic · film, 1950", reuse: "a fourth shot from the 1950 film"}
+  - {at: "In 1948, world oil consumption", src: pd/TwentyFo1950.mp4, from: 123.4, box: "A refinery · film, 1950", reuse: "a third shot from the 1950 film"}
+  - {at: "and tanker charter rates jumped", page: photo, frame: true, zoom: 0.03, h: 700, src: archive/n_time2.jpg, box: "TIME · August 1956"}
+  - {at: "But tankers were expensive", src: broll/pe7687569.mp4, from: 30, move: none, reuse: "a later stretch of the long top-down tanker pass"}
+  - {at: "and banks were nervous", src: broll/pe19780830.mp4, from: 1, move: none}   # bank towers at night
+  - {at: "So, how do you build a fleet", src: broll/pe31605940.mp4, from: 12, move: push, reuse: "the open-sea fleet again, later in the clip"}
+  - at: "Let’s imagine it with simple numbers"
+    page: illus
+    name: p_chain
+    title: "Building a tanker you can’t afford (illustration)"
+    bw: 290
+    size: 46
+    steps:
+      - {t: "$10M tanker", a: "Say a new tanker costs"}
+      - {t: "7-year charter", a: "sign a long-term contract"}
+      - {t: "Bank loan", a: "Now you go to the bank"}
+      - {t: "Charter pays", a: "You use the tanker’s charter"}
+      - {t: "Debt-free ship", a: "you eventually own a valuable"}
+    own: [{i: 1, a: "That contract gives the bank"}]
+    note: {t: "the contract is the collateral", a: "together with the ship itself"}
+  - {at: "Onassis is widely credited", page: photo, frame: true, zoom: 0.03, h: 700, src: archive/n_time3.jpg, box: "TIME · August 1956"}
+  - {at: "And his great rival", src: broll/pe28801856.mp4, from: 6, move: push, reuse: "a second tanker pass for the rival's fleet"}
+  - {at: "His name was Stavros Niarchos", page: photo, frame: true, src: archive/p_niarchos.png, zoom: 0.04, h: 860}   # Stavros Niarchos, 1967 press photo
+  - {at: "And here’s where it gets personal", src: broll/pe30617029.mp4, from: 2, move: push}
+  - {at: "the daughters of another Greek", src: broll/px48347.mp4, from: 3, move: push}
+  - {at: "So they were brothers-in-law", src: broll/pe28801857.mp4, from: 6, move: push, reuse: "later in the Bosphorus clip"}
+  - {at: "tankers in the world, taking", src: broll/pe38213264.mp4, from: 3, move: push}
+  - {at: "Then, in 1954, Onassis made", src: broll/pe41217555.mp4, from: 20, move: none, reuse: "the desert oil field again for Saudi oil"}
+  - {at: "He signed a deal with Saudi", src: broll/pe41217555.mp4, from: 20, move: none, reuse: "the desert oil field again, for Saudi oil", hold: "the Saudi Arabia · 1954 label reads over it"}
+  - {at: "The big American oil companies", src: broll/pe12891229.mp4, from: 10, move: push, reuse: "the refinery again for the oil majors"}
+  - {at: "They saw it as a threat", src: broll/pe33682118.mp4, from: 4, move: push}
+  - {at: "and they boycotted his tankers", src: broll/pe33256979.mp4, from: 2, move: push}                        # ships laid up
+  - {at: "against his brother-in-law", src: broll/pe15148906.mp4, from: 18, move: push, reuse: "an idle bulk carrier at anchor, later in the clip"}
+  - {at: "no work. But then came a twist", src: broll/pe14981470.mp4, from: 2, move: push}
+  - {at: "In 1956, the Suez Canal was closed", src: pd/1956-11-12_Near_East_Crisis.mp4, from: 6, box: "Suez, November 1956 · Universal Newsreel"}
+  - at: "Tankers suddenly had to sail"
+    page: illus
+    name: p_map
+    topo: world-atlas/land-110m.json
+    projection: equalEarth
+    fit: [[-25, -40], [62, 58]]
+    title: "Suez closed, 1956"
+    places:
+      - {name: Gulf, ll: [50.5, 27.0], label: "Persian Gulf", a: 0.4, dx: 20, dy: 30, color: brown}
+      - {name: Europe, ll: [-1.0, 50.5], label: "Europe", a: 0.6, dx: 14, dy: -20}
+      - {name: Suez, ll: [32.5, 30.0], label: "Suez Canal", a: 0.8, dx: -18, dy: -24, anchor: end, color: red}
+    routes:
+      - {legs: [Gulf, [56.5, 25.0], [58, 20], [52, 13], [43.5, 12.4], [38, 20], Suez, [30, 33], [20, 35.5], [11, 37.4], [-1, 36.6], [-6, 36], [-10, 40], [-9.5, 44], [-4, 48.2], Europe], color: graphite, a: 0.9, dur: 1.6, w: 4}
+      - {legs: [Gulf, [56.5, 25.0], [60, 18], [55, 5], [45, -12], [38, -25], [32, -33], [20, -36.5], [12, -30], [8, -15], [5, 0], [-10, 5], [-18, 14], [-17, 25], [-12, 33], [-10, 40], [-9.5, 44], [-4, 48.2], Europe], color: brown, a: "all the way around Africa", dur: 3.2, w: 6}
+    rings: [{place: Suez, r: 40, color: red, a: 0.6}]
+    notes:
+      - {t: "CLOSED", x: 940, y: 520, color: red, a: 0.9, size: 54, weight: 700, rot: -8}
+  - {at: "And thanks to all those idle ships", src: broll/pe35888036.mp4, from: 18, move: push, reuse: "later in the bulk-carrier clip"}
+  - {at: "capacity than anyone else", src: broll/pe34780902.mp4, from: 10, move: push}
+  - {at: "according to Harlaftis, he made", src: broll/px116105.mp4, from: 2, move: push, hold: "the $60–70M card reads over it"}
+  - {at: "in the six months the canal", src: pd/1956-07-30_Suez_Canal_Seized.mp4, from: 36, box: "The Suez Canal · Universal Newsreel, 1956"}
+  - {at: "Onassis and Niarchos didn’t invent", src: broll/pe34432942.mp4, from: 3, move: push}
+  - {at: "But they helped turn it", src: broll/px7338.mp4, from: 1, move: push}
+  - {at: "giant ships and international finance", src: broll/pe27946285.mp4, from: 1, move: push}   # Frankfurt banking towers
+  # ---------------------------------------------------------------- chapter 5: taxis, not buses
+  - {at: "So, what do Greek shipping companies", page: chapter, n: 5, title: "Taxis, not buses"}
+  - {at: "To understand that", src: broll/pe11041872.mp4, from: 12, move: push}
+  - {at: "The first is liner shipping", src: broll/px32052.mp4, from: 3, move: none}                         # a container ship from above
+  - {at: "Think of a city bus", src: broll/pe7409666.mp4, from: 2, move: none, hold: "the liner label reads over the bus"}
+  - {at: "rather than waiting until", src: broll/pe2231802.mp4, from: 4, move: push}                           # container terminal
+  - {at: "That’s MSC and its container", src: broll/pe26893777.mp4, from: 9, move: push, reuse: "the MSC ship again, later in the clip"}
+  - {at: "The second is tramp", src: broll/pe6979840.mp4, from: 10, move: push, reuse: "a bulk carrier again for tramp shipping"}
+  - {at: "Think of a taxi", src: broll/pe5834626.mp4, from: 2, move: none, hold: "the tramp label reads over the taxis"}
+  - {at: "The ship goes wherever the cargo", src: broll/pe35200489.mp4, from: 2, move: none, hold: "the mostly-tramp label reads over it"}
+  - at: "Let’s say a Greek company owns"
+    page: illus
+    name: p_map
+    topo: world-atlas/land-110m.json
+    projection: equalEarth
+    rotate: [-60, 0]
+    title: "One bulk carrier, two customers"
+    places:
+      - {name: Brazil, ll: [-40.3, -20.3], label: "Brazil", a: "iron ore from Brazil", dx: -18, dy: 40, anchor: end, color: brown}
+      - {name: China, ll: [121.5, 31.2], label: "China", a: "to China", dx: 18, dy: -16, color: brown}
+      - {name: Australia, ll: [115.9, -32.0], label: "Australia", a: "grain from Australia", dx: -18, dy: 44, anchor: end, color: ochre}
+      - {name: SEAsia, ll: [106.8, -6.1], label: "Southeast Asia", a: "to Southeast Asia", dx: -18, dy: -18, anchor: end, color: ochre}
+    routes:
+      - {legs: [Brazil, [-30, -25], [-5, -34], [20, -37], [45, -33], [75, -18], [95, -5], [104, 2], [110, 12], [118, 22], China], color: brown, a: "iron ore from Brazil", dur: 2.6, label: "iron ore", lx: 300, ly: 860, la: "to China"}
+      - {legs: [Australia, [112, -25], [108, -15], SEAsia], color: ochre, a: "grain from Australia", dur: 1.4, label: "grain", lx: 1500, ly: 880, la: "to Southeast Asia"}
+    notes:
+      - {t: "wherever the best deal is", x: 960, y: 980, color: red, a: "The ship goes wherever the best", size: 60, weight: 700, anchor: middle}
+  - {at: "And there are two main ways", src: broll/pe32209602.mp4, from: 2, move: push}
+  - {at: "In a voyage charter", src: broll/pe4778076.mp4, from: 1, move: none, hold: "the voyage-charter label reads over it"}  # one cargo into one hold
+  - {at: "In a time charter", src: broll/pe7770853.mp4, from: 3, move: push, hold: "the time-charter label reads over it"}
+  - {at: "But the Greek owner usually", src: broll/pe1249414.mp4, from: 2, move: push}                     # a crewman at work on deck
+  - {at: "That means a Greek company doesn’t", src: broll/px141056.mp4, from: 2, move: push}
+  - {at: "run a global network", src: broll/pe2231802.mp4, from: 16, move: push, reuse: "later in the container-terminal clip"}
+  - {at: "It can specialize in buying", src: broll/pe6442793.mp4, from: 1, move: none}                       # navigation radar
+  - {at: "It’s a bit like the difference", src: broll/pe13244606.mp4, from: 2, move: push, hold: "the airline analogy reads over it"}
+  - {at: "Greek owners even rent ships", src: broll/pe26893759.mp4, from: 3, move: none}
+  - {at: "In 2021, for example, the Athens-based", src: broll/pe8981893.mp4, from: 2, move: push}
+  - {at: "four large container ships on charter", src: broll/pe35801157.mp4, from: 20, move: push, reuse: "a container ship with tugs, later in the clip"}
+  - {at: "Of course, not every Greek company", src: broll/px79147.mp4, from: 3, move: push}
+  - {at: "and Greeks aren’t the only tramp", src: broll/pe18373233.mp4, from: 2, move: none}   # a Stolt (Norwegian) tanker: other tramp operators
+  - {at: "But this specialization is a big", src: broll/pe40302723.mp4, from: 2, move: push}
+  # ---------------------------------------------------------------- chapter 6: knowing when to buy
+  - {at: "And it connects to the most important", page: chapter, n: 6, title: "Knowing when to buy"}
+  - at: "Shipping moves in cycles"
+    page: illus
+    name: p_cycle
+    title: "The shipping cycle"
+    items:
+      - {t: "Trade booms", color: green, a: "When trade booms"}
+      - {t: "Rates soar", color: green, a: "freight rates shoot up"}
+      - {t: "Everyone orders", color: blue, a: "and everyone orders"}
+      - {t: "Ships arrive late", color: orange, a: "So by the time they arrive"}
+      - {t: "Too many ships", color: red, a: "Now there are too many"}
+      - {t: "Prices fall", color: red, a: "and ship prices fall"}
+    a_loop: "That’s when a patient owner"
+    centre: "buy here"
+  - at: "Let’s use simple numbers. These"
+    page: illus
+    name: p_sum
+    title: "An asset play (illustration only)"
+    rows:
+      - {t: "Buy in a downturn:", r: "$30M", a: "Imagine you buy a ship"}
+      - {t: "Sell in recovery:", r: "$50M", rcolor: green, a: "you sell it for"}
+      - {t: "Rise in value:", r: "+$20M", rcolor: green, a: "That’s a $20 million"}
+      - {t: "minus loans, upkeep, idle time, fees", color: red, a: "You still have interest"}
+    box: [{row: 2, a: "That’s a $20 million"}]
+  - {at: "And it only works if you can", src: broll/pe36050428.mp4, from: 1, move: none}   # heavy sea from a ship's deck: the bad years
+  - {at: "long enough to see the good", src: broll/pe16223922.mp4, from: 4, move: none}
+  - {at: "In the industry, betting on the value", page: define, term: "Asset play", phon: "/ˈæs.ɛt pleɪ/", text: "Buying a ship mainly to profit from a rise in its value, not just from what it earns."}
+  - {at: "And many Greek owners have a long", src: broll/px129063.mp4, from: 2, move: push}
+  - {at: "Remember Onassis? In the early 1930s", src: broll/pe41067924.mp4, from: 8, move: push, reuse: "idle ships at anchor in a slump", hold: "the Great Depression label reads over it"}
+  - {at: "he bought his first freight ships", src: broll/pe14981470.mp4, from: 12, move: push, reuse: "an idle freighter at anchor, later in the clip"}
+  - {at: "According to Britannica", src: broll/pe32209627.mp4, from: 3, move: push}
+  - {at: "Nobody wanted ships in the middle", src: broll/pe33256979.mp4, from: 12, move: push, reuse: "the laid-up ships again for a depression"}
+  - {at: "Onassis did. But this isn’t", src: broll/px34508.mp4, from: 3, move: none}
+  - {at: "Nobody predicts the market", src: broll/px129063.mp4, from: 12, move: push, reuse: "ships at dusk, later in the clip"}
+  - {at: "and 1980s, plenty of well-known", src: broll/pe18813905.mp4, from: 3, move: push}
+  - {at: "Research suggests the owners", src: broll/pe39677080.mp4, from: 14, move: push}
+  - {at: "Those who got it wrong", src: broll/pe12842757.mp4, from: 4, move: push}
+  # ---------------------------------------------------------------- chapter 7: flags and taxes
+  - {at: "Now, remember that ship from the start?", page: chapter, n: 7, title: "Flags and taxes"}
+  - at: "Flying the flag of Liberia"
+    page: illus
+    name: p_case
+    known: true
+    centre: {src: archive/f_ship.jpg, tag: "VESSEL · OPEN SEA", bright: 1.35}
+    items:
+      - {src: archive/c_monrovia.jpg, tag: "FLAG · LIBERIA", a: 0, pos: tl, origin: "50% 40%", hl: [0.22, 0.24, 0.5, 0.1]}
+      - {src: archive/f_cnflag.jpg, tag: "BUILT · CHINA", a: 0, pos: tr, origin: "50% 38%", color: true}
+      - {src: archive/f_crew.jpg, tag: "CREW · ASIA", a: 0, pos: bl, origin: "50% 30%"}
+      - {src: archive/f_bank.jpg, tag: "LOAN · EUROPE", a: 0, pos: br}
+    owner: {tag: "OWNER", ans: "GREECE", from: 3}
+  - {at: "A ship’s flag is where", page: photo, frame: true, src: archive/c_monrovia.jpg, zoom: 0.05, reuse: "the Monrovia stern full-size: the flag the board pointed at"}
+  - {at: "But the flag doesn’t have to match", page: photo, frame: true, src: archive/c_monrovia2.jpg, zoom: 0.05, h: 820}
+  - {at: "And for Greek owners", src: broll/pe13094062.mp4, from: 2, move: none}
+  - {at: "the very first ship ever registered", src: pd/TwentyFo1950.mp4, from: 343.7, box: "A tanker in port · film, 1950", reuse: "a fifth shot from the 1950 film"}
+  - {at: "back in 1949, was a tanker", src: pd/TwentyFo1950.mp4, from: 380, box: "A tanker · film, 1950", reuse: "a sixth shot from the 1950 film"}
+  - {at: "owned by Stavros Niarchos", src: broll/pe41329482.mp4, from: 14, move: push, reuse: "a tanker again, later in the clip"}
+  - {at: "close to nine-tenths", src: broll/pe31804471.mp4, from: 3, move: push, hold: "the 9/10 card reads over it"}
+  - {at: "That’s a whole story in itself", src: broll/pe37858027.mp4, from: 2, move: push}
+  - {at: "Then there are taxes", src: broll/pe37903918.mp4, from: 3, move: push}                               # Athens
+  - {at: "Greece has offered special tax", src: broll/pe37858325.mp4, from: 2, move: push}   # Athens
+  - {at: "Under its tonnage tax system", src: broll/pe35200489.mp4, from: 5, move: none, reuse: "the bulk carrier from above again: size is what the tax counts", hold: "the tonnage-tax label reads over it"}
+  - {at: "on the tonnage and age", src: broll/px3819.mp4, from: 4, move: none, hold: "a fixed amount per ton, not per euro of profit"}
+  - at: "Here’s how that works"
+    page: illus
+    name: p_bars
+    title: "Two identical ships, one year (illustration)"
+    unit: "profit, $ million"
+    max: 12
+    items:
+      - {label: "Ship A", value: 10, text: "$10M", color: green, a: "One has a great year", note: "great year"}
+      - {label: "Ship B", value: 0.4, text: "≈ $0", color: red, a: "The other has a terrible", note: "terrible year"}
+    ring: 0
+    ring_at: "they pay the same fixed amount"
+  - {at: "For a business that rides wild", src: broll/pe16223920.mp4, from: 8, move: none, reuse: "a tanker in rough water, later in the clip"}
+  - {at: "that predictability is valuable", src: broll/pe4687300.mp4, from: 4, move: push}
+  - {at: "The UK and many other countries", src: broll/pe5373006.mp4, from: 12, move: push, reuse: "London again, for the UK"}
+  - {at: "and even the new global minimum tax", src: broll/px349087.mp4, from: 2, move: push}   # files and records
+  - {at: "Ships can move almost anywhere", src: broll/pe39246716.mp4, from: 1, move: none}
+  - {at: "But it isn’t a free pass", src: broll/pe38045859.mp4, from: 16, move: none, reuse: "the Greek flag on the Acropolis for the Greek state"}
+  - {at: "and the European Commission reviewed", src: broll/pe34900372.mp4, from: 8, move: push, reuse: "the EU flag again, later in the clip"}
+  - {at: "In November 2024, Greece accepted", src: broll/pe28743038.mp4, from: 2, move: none}
+  - {at: "including on certain tax benefits", src: broll/px57657.mp4, from: 2, move: none}   # the EU flag
+  - {at: "Still, low taxes can’t explain", src: broll/pe8981893.mp4, from: 7, move: push, reuse: "later in the sunset-bay clip"}
+  - {at: "None of them built a fleet", src: broll/pe34657205.mp4, from: 3, move: push}
+  # ---------------------------------------------------------------- chapter 8: the hardest thing to copy
+  - {at: "So, what’s the advantage", page: chapter, n: 8, title: "The hardest thing to copy"}
+  - {at: "Knowledge. Over generations", src: broll/pe20577903.mp4, from: 3, move: push}
+  - {at: "captains, engineers, shipbrokers", src: broll/pe30295544.mp4, from: 3, move: push, quick: "a fast list"}
+  - {at: "ship managers, lawyers", src: broll/pe7659850.mp4, from: 2, move: push}
+  - {at: "Many are based in and around Piraeus", src: pd/yt_piraeus.mp4, from: 173, crop: [0, 0.03, 0.9, 0.94], move: none}   # Piraeus, Blue Star ferry at the quay
+  - {at: "with another important hub in London", src: broll/px287386.mp4, from: 1, move: push}   # the City of London at dusk
+  - {at: "Economists call this an industry", page: define, term: "Industry cluster", phon: "/ˈɪn.də.stri ˈklʌs.tər/", text: "A place where many firms and specialists in one business gather, and learn from each other."}
+  - {at: "and new companies have experienced", src: broll/pe5417154.mp4, from: 2, move: push}
+  - {at: "Let me give you one example", src: pd/1945-05-17_U-Boat_Menace_Ended.mp4, from: 34, box: "World War II · Universal Newsreel", reuse: "a second shot from the U-boat reel"}
+  - {at: "a young man from the island of Chios", src: pd/yt_chios.mp4, from: 92, move: none, hold: "the Chios label reads over it"}   # Chios town and harbour
+  - {at: "ship’s radio operator", src: broll/pe7543407.mp4, from: 2, move: push}                                # a ship's antenna mast
+  - at: "he started his own shipping business"
+    page: illus
+    name: p_chain
+    title: "Three generations"
+    bw: 300
+    size: 46
+    steps:
+      - {t: "Anthony · 1947", a: "he started his own shipping"}
+      - {t: "John · 1989", a: "His son John took over", img: archive/p_john.jpg, origin: "64% 28%"}
+      - {t: "Tankers & bulk", a: "expanded into giant oil"}
+      - {t: "LNG · 2000s", a: "in the 2000s, LNG"}
+      - {t: "Maria · 2021", a: "his daughter Maria became", img: archive/p_maria.jpg, origin: "50% 30%"}
+    own: [{i: 0, a: "he started his own shipping"}, {i: 4, a: "his daughter Maria became"}]
+    note: {t: "a family business, handed down", a: "In 2021, after John’s death"}
+  - {at: "She had trained as a doctor", page: photo, frame: true, src: archive/p_maria.jpg, zoom: 0.04, h: 700}   # Maria Angelicoussis (Angelicoussis Group)
+  - {at: "family business. Today, it’s one", src: broll/pe38369265.mp4, from: 1, move: push}
+  - {at: "of the largest privately owned", src: pd/yt_suez.mp4, from: 10, move: none}   # a very large tanker under way
+  - {at: "and it’s often described as Greece’s", src: broll/pe38475933.mp4, from: 3, move: push}
+  - {at: "Three generations", src: pd/yt_chios.mp4, from: 228, move: none}   # Chios town from above
+  - {at: "It was relationships, judgment", src: broll/pe13076550.mp4, from: 22, move: none}
+  - {at: "Other countries can buy ships", src: pd/yt_lng.mp4, from: 0.1, move: push}   # an LNG carrier
+  - {at: "Copying an entire maritime", src: pd/yt_piraeus.mp4, from: 326, move: none}   # Piraeus harbour, ferries coming and going
+  - {at: "is much harder. Of course, succession", src: broll/pe28801895.mp4, from: 7, move: push, reuse: "later in the Bosphorus clip"}
+  - {at: "Not every family business survives", src: broll/pe12842757.mp4, from: 22, move: push, reuse: "the wreck again, a later angle"}
+  - {at: "and not every heir wants", src: broll/pe8347240.mp4, from: 1, move: push}   # an empty office
+  # ---------------------------------------------------------------- chapter 9: rich owners, struggling country
+  - {at: "Which brings us to our big question", page: chapter, n: 9, title: "Rich owners, struggling country"}
+  - {at: "why did Greece go through", src: pd/yt_strike2011.mp4, from: 20, box: "Athens general strike · October 2011"}
+  - {at: "Why isn’t the country much richer?", src: broll/pe37903890.mp4, from: 6, move: push, reuse: "Athens at night again"}
+  - {at: "The answer is that three very", src: broll/pe31339170.mp4, from: 6, move: push, reuse: "Athens again"}
+  - {at: "The value of Greek-owned ships", src: broll/pe30900249.mp4, from: 14, move: push, reuse: "the bulk carrier again, later in the clip"}
+  - {at: "And the value those ships create", src: broll/pe37903890.mp4, from: 2, move: push, reuse: "Athens at night, an earlier stretch"}                     # Athens at night
+  - at: "Think back to our ship"
+    page: illus
+    name: p_case
+    known: true
+    centre: {src: archive/f_ship.jpg, tag: "VESSEL · OPEN SEA", bright: 1.35}
+    items:
+      - {src: archive/c_monrovia.jpg, tag: "FLAG · LIBERIA", a: 0, pos: tl, origin: "50% 40%"}
+      - {src: archive/f_cnflag.jpg, tag: "BUILT · CHINA", a: 0, pos: tr, origin: "50% 38%", color: true}
+      - {src: archive/f_crew.jpg, tag: "CREW · ASIA", a: 0, pos: bl, origin: "50% 30%"}
+      - {src: archive/f_bank.jpg, tag: "LOAN · EUROPE", a: 0, pos: br}
+    owner: {tag: "OWNER", ans: "GREECE", from: 3}
+  - {at: "It buys fuel and repairs", src: broll/pe15028667.mp4, from: 3, move: push}                            # shipyard cranes
+  - {at: "It earns its money carrying", src: broll/px141056.mp4, from: 10, move: push, reuse: "other countries' cargo: the container yard again"}
+  - {at: "often in US dollars", src: broll/pe5466780.mp4, from: 6, move: none, reuse: "the dollar bills again for 'often in US dollars'"}
+  - {at: "never touches the Greek economy", src: broll/pe13094062.mp4, from: 9, move: none, reuse: "the ship leaving port, later"}
+  - {at: "But a lot of it does", src: pd/yt_piraeus.mp4, from: 266, move: none}   # Piraeus harbour
+  - {at: "sea transport brought in an average", src: broll/px3819.mp4, from: 30, move: none, reuse: "euros again for receipts in euros", hold: "the €18bn card reads over it"}
+  - {at: "That’s more than 38%", src: broll/pe38043946.mp4, from: 2, move: push}
+  - {at: "And to be clear, that’s gross", src: broll/pe32209627.mp4, from: 9, move: push, reuse: "later in the calm-sea bulk carrier clip"}
+  - {at: "The Union of Greek Shipowners estimates", page: photo, frame: true, zoom: 0.03, h: 700, src: archive/n_ugs3.jpg, box: "Union of Greek Shipowners · May 2026"}
+  - {at: "jobs. Offices, salaries, insurance", src: broll/pe7659850.mp4, from: 8, move: push, reuse: "the office team again for 'offices, salaries'"}
+  - {at: "legal work, banks, and a lot", src: broll/pe5785428.mp4, from: 2, move: push}                          # a Greek island church square
+  - {at: "So shipping matters enormously", src: broll/pe20695988.mp4, from: 4, move: push}                      # Greek island town
+  - {at: "But it can’t fix everything", src: broll/pe37903918.mp4, from: 12, move: push, reuse: "Athens again"}
+  - {at: "solve a country’s public debt", src: pd/yt_strike2011.mp4, from: 181.5, box: "Athens · October 2011"}
+  - {at: "productivity or other economic", src: pd/yt_strike2011.mp4, from: 138, box: "Athens · October 2011"}
+  - {at: "And because Greek ships serve", src: broll/pe34657205.mp4, from: 12, move: push, reuse: "ships at sea, later in the clip"}
+  - {at: "their fortunes follow world trade", src: pd/yt_suez.mp4, from: 84, move: none}   # a tanker transiting the Suez Canal
+  - {at: "A Greek shipping company can have", src: broll/pe37903900.mp4, from: 8, move: push, reuse: "Athens again"}
+  - {at: "while the country around its head", src: pd/yt_strike2011.mp4, from: 49, box: "Athens · October 2011"}
+  - {at: "Owning a huge share", src: broll/pe38475933.mp4, from: 12, move: push, reuse: "the sunset fleet again"}
+  - {at: "But owning the ships isn’t the same", src: broll/pe13076550.mp4, from: 2, move: none, reuse: "an empty cargo hold: the cargo isn't the owner's"}
+  - {at: "the cargo, keeping all the profits", src: broll/pe7770853.mp4, from: 14, move: push, reuse: "later in the cargo-ship pass"}
+  - {at: "or controlling the economies", src: pd/yt_suez.mp4, from: 120, move: none}   # a tanker in the Suez Canal: other economies' trade
+  # ---------------------------------------------------------------- chapter 10: under pressure
+  - {at: "And now, Greece’s top spot", page: chapter, n: 10, title: "Under pressure"}
+  - at: "At the start of 2026"
+    page: illus
+    name: p_bars
+    title: "Ship-owning fleets, start of 2026"
+    unit: "million dwt · UNCTAD"
+    max: 440
+    items:
+      - {label: "Greece", value: 397, text: "397", color: blue, a: "put the Greek-owned fleet"}
+      - {label: "China", value: 377, text: "377", color: red, a: "China was right behind"}
+      - {label: "Japan", value: 243, text: "243", color: violet, a: "Japan was a distant third"}
+  - {at: "And China is already ahead", src: broll/pe41165815.mp4, from: 3, move: push}                         # Shanghai, the Huangpu
+  - {at: "and in the total value of its", src: broll/px198979.mp4, from: 2, move: push}   # Shanghai, Pudong towers
+  - {at: "The two countries have very", src: broll/pe32724830.mp4, from: 4, move: none}                        # Shanghai skyline, a freighter passing
+  - {at: "China has a gigantic manufacturing", src: broll/px198980.mp4, from: 3, move: push}
+  - {at: "huge shipyards and enormous", src: broll/px177032.mp4, from: 3, move: push}
+  - {at: "Greece has its expertise", src: pd/yt_piraeus.mp4, from: 374, move: none}   # Piraeus, ferries under way
+  - {at: "and its long history of serving", src: broll/pe38088460.mp4, from: 2, move: none}
+  - {at: "And the two aren’t only rivals", src: broll/px30289.mp4, from: 1, move: none}
+  - {at: "Xclusiv Shipbrokers estimated", src: broll/pe15028667.mp4, from: 12, move: push, reuse: "shipyard cranes again for China-built ships", hold: "the 43% card reads over it"}
+  - {at: "And Greek owners face some serious", src: broll/pe16223922.mp4, from: 8, move: none, reuse: "rough sea again"}
+  - {at: "Because they’re so heavily invested", src: broll/pe37186126.mp4, from: 2, move: push}
+  - {at: "any long-term shift away from oil", src: broll/pe34742972.mp4, from: 1, move: push}                      # offshore wind
+  - {at: "New environmental rules", src: broll/px112957.mp4, from: 2, move: none}
+  - {at: "and nobody knows yet which fuels", src: broll/pe13254365.mp4, from: 20, move: none, reuse: "the tanker passing a gas terminal's tanks"}
+  - {at: "Asian fleets keep growing", src: broll/pe33009755.mp4, from: 10, move: none}                          # Tokyo Bay
+  - {at: "Finding skilled crews", src: broll/pe5417154.mp4, from: 18, move: none, reuse: "the deckhand again for crews"}
+  - {at: "And renewing a fleet takes", src: broll/pe37075268.mp4, from: 4, move: push}   # a shipyard, ships building
+  - {at: "money. At the start of 2026, Greek owners", src: broll/pe6190784.mp4, from: 3, move: push, hold: "the 725 card reads over it"}              # shipyard with ships
+  - {at: "on order, worth about $60 billion", src: broll/pe18813905.mp4, from: 12, move: push, reuse: "the repair yard again", hold: "the 725 / $60bn card finishes over it"}
+  - {at: "But this is an industry that has adapted", src: broll/pe39677080.mp4, from: 2, move: push, reuse: "the port at sunset, an earlier stretch"}
+  - {at: "before. From sail to steam", page: photo, frame: true, src: archive/l_great_eastern.jpg, zoom: 0.05, reuse: "callback: the Vagliano-era steamship"}
+  - {at: "From grain to oil", src: broll/pe34432942.mp4, from: 14, move: push, reuse: "later in the Bosphorus tanker clip"}
+  - {at: "From local trade to the whole world", src: broll/pe40302723.mp4, from: 10, move: push, reuse: "the ship in the dawn ice, later"}
+  - {at: "Now it has to adapt again", src: pd/yt_suez.mp4, from: 200, move: none}   # a tanker leaving the canal for open sea
+  # ---------------------------------------------------------------- the lesson and the close
+  - {at: "So, what’s the big lesson here?", src: broll/pe31804471.mp4, from: 20, move: push, reuse: "the bulk carrier off the Greek coast, a middle stretch"}
+  - {at: "biggest manufacturer, oil producer", src: broll/px116105.mp4, from: 14, move: push, reuse: "the cargo ship at sunrise, later"}
+  - {at: "to build one of its most important", src: pd/yt_piraeus.mp4, from: 222, move: none}   # Piraeus: a Greek ferry line at the quay
+  - {at: "It found a service almost every", src: broll/pe38213264.mp4, from: 16, move: push, reuse: "the tanker and its tugs, later"}
+  - {at: "and became exceptionally good", src: pd/yt_chios.mp4, from: 32, move: none}   # Chios harbour entrance, a ship arriving
+  - {at: "From the Vagliano brothers in Taganrog", page: photo, frame: true, src: archive/l_steamers.jpg, zoom: 0.05, h: 760, reuse: "callback montage: the Vagliano-era steamer"}
+  - {at: "to the hundred blessed ships", page: photo, frame: true, src: archive/l_launch_ten.jpg, zoom: 0.05, reuse: "callback montage"}
+  - {at: "to Onassis and Niarchos racing", src: broll/px79147.mp4, from: 14, move: push, reuse: "a tanker bow again for the race to build tankers"}
+  - {at: "the principle stayed the same", src: broll/pe4687300.mp4, from: 14, move: push, reuse: "the golden-hour ship, later"}
+  - {at: "It built an industry around moving", src: broll/pe26893759.mp4, from: 2, move: none, reuse: "a ship coming toward us: moving the world's goods"}
+  - {at: "So, do you think another small", src: broll/pe37858027.mp4, from: 6, move: push, reuse: "a cargo ship in a Greek bay, later"}
+  - {at: "or is this the kind of advantage", src: pd/yt_suez.mp4, from: 250, move: none}   # a laden tanker under way
+  - {at: "Let me know in the comments", src: broll/px34508.mp4, from: 12, move: none, reuse: "the ship under a red sun: the closing shot", hold: "the closing ship under the like & subscribe end"}
+
+text:
+  - {at: "Let me introduce you to three brothers", dur: 2.8, kind: label, text: "*Kefalonia*", sub: "Ionian Sea, Greece"}
+  - {at: "So the US offered to sell", dur: 3.6, kind: label, text: "SS *Jeremiah O’Brien*", sub: "One of the last surviving Liberty ships"}
+  - {at: "Many are based in and around Piraeus", dur: 3.0, kind: label, text: "*Piraeus*", sub: "The port next to Athens"}
+  - {at: "a young man from the island of Chios", dur: 3.0, kind: label, text: "*Chios*", sub: "Aegean Sea, Greece"}
+  - {at: "an office in Athens", dur: 2.2, kind: label, text: "*Athens*", sub: "Greece"}
+  - {at: "Greece is a country", until: ">ten million people", kind: label, text: "*Greece*", sub: "Just over 10 million people"}
+  - {at: "It isn’t a manufacturing", dur: 2.2, kind: label, text: "Not a *manufacturing* superpower"}
+  - {at: "it isn’t a major oil", dur: 2.0, kind: label, text: "Not a major *oil* producer"}
+  - {at: "it doesn’t build most", dur: 2.6, kind: label, text: "Builds few of its *own ships*"}
+  - {at: "nearly a fifth", dur: 4.0, kind: big, pre: "Union of Greek Shipowners", text: "≈ 1/5", sub: "OF THE WORLD’S MERCHANT SHIPPING CAPACITY"}
+  - {at: "More than 98%", dur: 4.4, kind: big, text: "98%+", sub: "SERVES TRADE BETWEEN OTHER COUNTRIES"}
+  - {at: "5,800 ships", dur: 2.6, kind: big, text: "≈ 5,800", sub: "GREEK-CONTROLLED SHIPS"}
+  - {at: "representing 19.1%", dur: 3.4, kind: big, text: "19.1%", sub: "OF THE WORLD FLEET’S CAPACITY"}
+  - {at: "UNCTAD, the United Nations body", dur: 3.2, kind: label, text: "*UNCTAD*", sub: "UN Trade and Development"}
+  - {at: "just under 16%", dur: 3.4, kind: big, text: "≈ 16%", sub: "UNCTAD’S COUNT"}
+  - {at: "Greece is the world’s number one", dur: 3.6, kind: label, text: "World’s *No. 1*", sub: "Ship-owning country by carrying capacity"}
+  - {at: "in 1858, Panagis moved", dur: 3.2, kind: label, text: "*London* · 1858", sub: "Panagis Vagliano’s office in the City"}
+  - {at: "It helped other Greek shipowners", until: ">buying and selling ships", kind: chips, items: [{t: "Loans", a: "with loans"}, {t: "Chartering", a: "chartering"}, {t: "Insurance", a: "insurance"}, {t: "Buying & selling", a: "buying and selling"}]}
+  - {at: "The trade could be Russian", until: ">The ships just had to be theirs", kind: chips, items: [{t: "Trade · Russian", a: "The trade could be Russian"}, {t: "Money · British", a: "The money could be British"}, {t: "Customers · anywhere", a: "The customers could be anywhere"}, {t: "Ships · Greek", a: "The ships just had to be theirs"}]}
+  - {at: "the ninth largest", dur: 3.4, kind: big, text: "9th", sub: "LARGEST MERCHANT FLEET IN THE WORLD, 1939"}
+  - {at: "around two-thirds", dur: 3.2, kind: big, text: "≈ 2/3", sub: "OF THE GREEK FLEET LOST IN THE WAR"}
+  - {at: "more than 2,000", dur: 3.4, kind: big, text: "2,000+", sub: "GREEK SEAFARERS LOST"}
+  - {at: "Greek owners bought 100", dur: 3.6, kind: big, text: "100 ships", sub: "98 LIBERTY SHIPS + 2 SMALLER CARGO SHIPS"}
+  - {at: "The most famous of these", dur: 3.6, kind: label, text: "Aristotle *Onassis*", sub: "1906–1975"}
+  - {at: "He was born in Smyrna", dur: 3.0, kind: label, text: "*Smyrna*", sub: "Today İzmir, Turkey"}
+  - {at: "He made his first fortune", dur: 3.2, kind: label, text: "*Buenos Aires*", sub: "Argentina · tobacco trading"}
+  - {at: "detail: according to the historian", dur: 3.0, kind: label, text: "Gelina *Harlaftis*", sub: "Maritime historian"}
+  - {at: "She had trained as a doctor", dur: 3.2, kind: label, text: "Maria *Angelicoussis*", sub: "Chief executive since 2021"}
+  - {at: "His name was Stavros Niarchos", dur: 2.8, kind: label, text: "Stavros *Niarchos*", sub: "1909–1996"}
+  - {at: "the daughters of another Greek", dur: 3.6, kind: label, text: "Stavros *Livanos*", sub: "Father-in-law to both"}
+  - {at: "He signed a deal with Saudi", dur: 3.4, kind: label, text: "*Saudi Arabia* · 1954", sub: "A deal to ship Saudi oil"}
+  - {at: "he made $60 to $70 million", dur: 3.6, kind: big, text: "$60–70M", sub: "IN SIX MONTHS · BY HIS OWN COUNT"}
+  - {at: "The first is liner shipping", dur: 3.0, kind: label, text: "*Liner* shipping", sub: "Fixed routes, published schedules"}
+  - {at: "The second is tramp", dur: 3.2, kind: label, text: "*Tramp* shipping", sub: "Goes wherever the cargo is"}
+  - {at: "Greek shipping is mostly tramp", dur: 2.8, kind: label, text: "Greek fleet: mostly *tramp*", sub: "Tankers and bulk carriers for hire"}
+  - {at: "In a voyage charter", dur: 3.4, kind: label, text: "*Voyage* charter", sub: "One cargo, one trip"}
+  - {at: "In a time charter", dur: 3.4, kind: label, text: "*Time* charter", sub: "The ship, for a set period"}
+  - {at: "In 2021, for example, the Athens-based", dur: 4.0, kind: label, text: "*Costamare*", sub: "Four container ships on charter to MSC, until 2031"}
+  - {at: "Remember Onassis? In the early 1930s", dur: 3.4, kind: label, text: "The *Great Depression*", sub: "Early 1930s"}
+  - {at: "According to Britannica", dur: 3.0, kind: label, text: "Source: *Britannica*"}
+  - {at: "the very first ship ever registered", dur: 3.6, kind: label, text: "*World Peace* · 1949", sub: "The first ship ever registered in Liberia"}
+  - {at: "close to nine-tenths", dur: 3.6, kind: big, text: "≈ 9/10", sub: "OF GREEK-OWNED CAPACITY FLIES A FOREIGN FLAG"}
+  - {at: "Under its tonnage tax system", dur: 3.6, kind: label, text: "*Tonnage* tax", sub: "Based on a ship’s size and age, not its profit"}
+  - {at: "In November 2024, Greece accepted", dur: 3.4, kind: label, text: "*November 2024*", sub: "Greece accepts changes to match EU rules"}
+  - {at: "According to the Bank of Greece", dur: 3.0, kind: label, text: "Source: Bank of *Greece*"}
+  - {at: "about €18 billion", dur: 3.6, kind: big, text: "≈ €18bn", sub: "A YEAR FROM SEA TRANSPORT, 2021–2025"}
+  - {at: "That’s more than 38%", dur: 3.2, kind: big, text: "38%+", sub: "OF GREECE’S SERVICES EXPORTS"}
+  - {at: "around 43%", dur: 3.6, kind: big, text: "≈ 43%", sub: "OF THE GREEK-OWNED FLEET BUILT IN CHINA · XCLUSIV"}
+  - {at: "around 725 ships", dur: 3.6, kind: big, text: "≈ 725", sub: "SHIPS ON ORDER · ≈ $60 BILLION"}
+credits_extra:
+  - ""
+  - "ARCHIVE FILM"
+  - "Universal Newsreels, 1942–1956 (public domain), via the Internet Archive: https://archive.org/details/universal_newsreels"
+  - "“Twenty-Four Hours of Progress” (1950), Prelinger Archives (public domain): https://archive.org/details/TwentyFo1950"
+  - ""
+  - "VIDEO (CC BY)"
+  - "Piraeus port: Chronos Productions, CC BY https://www.youtube.com/watch?v=XAgzWva3iMY"
+  - "Chios town and port: Bachantouris, CC BY https://www.youtube.com/watch?v=nuY1bry37jM"
+  - "Kefalonia: LukasRebec, CC BY https://www.youtube.com/watch?v=qIqewoGPWr4"
+  - "Athens strike, October 2011: pczuid, CC BY https://www.youtube.com/watch?v=-K3V0ssN1_w"
+  - "LNG carrier: Mustapha Zehhaf, CC BY https://www.youtube.com/watch?v=N9CwsHn22yg"
+  - "SS Jeremiah O’Brien: SF Videos, CC BY https://www.youtube.com/watch?v=rmhuOEaesN0"
+  - "Suez Canal transit: Denis Demchenko, CC BY https://www.youtube.com/watch?v=f_oL7ri-1bU"
+  - ""
+  - "SOURCES"
+  - "Union of Greek Shipowners, press release, May 2026: https://ugs.gr/en/press-releases/2026/press-release-20260526/"
+  - "The American Scholar, “Launching the Greatest Fleet” (2018): https://theamericanscholar.org/launching-the-greatest-fleet/"
+  - "TIME, “Shipping: The New Argonauts” (1956): https://time.com/archive/6799796/shipping-the-new-argonauts"
+  - "Encyclopaedia Britannica, Aristotle Onassis: https://www.britannica.com/biography/Aristotle-Socrates-Onassis"
+  - "UNCTAD, Review of Maritime Transport: https://unctad.org/publication/review-maritime-transport-2025"
+  - "Bank of Greece, balance of payments statistics: https://www.bankofgreece.gr/en"
+  - "Xclusiv Shipbrokers: https://www.xclusiv.gr/"
