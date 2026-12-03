@@ -859,7 +859,7 @@ def scope(c, s, t0, t1):
     ang = math.radians(38)
     wedge = (f'M{cx} {cy} L{cx} {cy - R} A{R} {R} 0 0 1 {cx + R * math.sin(ang):.1f} {cy - R * math.cos(ang):.1f} Z')
     rings = "".join(f'<circle cx="{cx}" cy="{cy}" r="{R * f:.0f}" stroke="{p["c3"]}" stroke-opacity="{o}" stroke-width="2"'
-                    f'{" stroke-dasharray=\"6 10\"" if f < 1 else ""}/>' for f, o in ((1 / 3, .16), (2 / 3, .16), (1, .45)))
+                    f'{" stroke-dasharray=\"6 10\"" if f < 1 else ""} fill="none"/>' for f, o in ((1 / 3, .16), (2 / 3, .16), (1, .45)))
     ticks = "".join(f'<path d="M{cx + (R - 14) * math.sin(math.radians(a)):.1f} {cy - (R - 14) * math.cos(math.radians(a)):.1f} '
                     f'L{cx + R * math.sin(math.radians(a)):.1f} {cy - R * math.cos(math.radians(a)):.1f}" stroke="{p["c3"]}" '
                     f'stroke-opacity=".5" stroke-width="2"/>' for a in range(0, 360, 10))
@@ -884,7 +884,7 @@ def scope(c, s, t0, t1):
         cc = col(pa.get("color"), "c4")
         paths += (f'<svg id="{gid}p{k}" viewBox="0 0 1920 1080" width="1920" height="1080" style="position:absolute;inset:0;opacity:0">'
                   f'<path d="M{X(x0):.0f} {Y(y0):.0f} L{X(x1):.0f} {Y(y1):.0f}" stroke="{cc}" stroke-width="4" stroke-dasharray="14 12"/>'
-                  + (f'<circle cx="{X(x1):.0f}" cy="{Y(y1):.0f}" r="26" stroke="{cc}" stroke-width="4"/>' if pa.get("mark", True) else "")
+                  + (f'<circle cx="{X(x1):.0f}" cy="{Y(y1):.0f}" r="26" stroke="{cc}" stroke-width="4" fill="none"/>' if pa.get("mark", True) else "")
                   + '</svg>')
         if pa.get("label"):
             paths += (f'<div id="{gid}pl{k}" style="position:absolute;left:{X(x1) + 38:.0f}px;top:{Y(y1) - 24:.0f}px;opacity:0;'
@@ -965,7 +965,7 @@ def scope(c, s, t0, t1):
     c.add(gid, t0, t1, c.stage() + body + storms + paths + "".join(html_b) + notes + top, z=10, cls="page")
     # --- motion
     c.tw(f'tl.to("#{gid}S",{{opacity:1,duration:0.5}},{t0:.3f});')
-    c.tw(f'tl.fromTo("#{gid}sw",{{rotation:0}},{{rotation:{360 * dur / 4.0:.1f},duration:{dur:.3f},ease:"none"}},{t0:.3f});')
+    c.tw(f'tl.fromTo("#{gid}sw",{{rotation:0,svgOrigin:"{cx} {cy}"}},{{rotation:{360 * dur / 4.0:.1f},svgOrigin:"{cx} {cy}",duration:{dur:.3f},ease:"none"}},{t0:.3f});')
     if s.get("title"):
         c.rise(f"#{gid}T", t0, 0.5, 10, 0.1)
     if s.get("ask"):
@@ -1071,7 +1071,7 @@ def wake(c, s, t0, t1):
             pts.append(f"{cx_ + r * math.cos(a):.1f} {cy_ + r * math.sin(a) * 0.8:.1f}")
         op = 0.95 - k * 0.11
         spirals += (f'<g class="vx" style="transform-origin:{cx_}px {cy_}px"><path d="M{" L".join(pts)}" stroke="{p["c1"]}" '
-                    f'stroke-width="3.5" stroke-opacity="{op:.2f}" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></g>')
+                    f'stroke-width="3.5" stroke-opacity="{op:.2f}" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" fill="none"/></g>')
     gy = py + 150
     gap = (f'<g id="{gid}G" style="opacity:0"><path d="M{sx + 30} {gy} L{hx - 440} {gy}" stroke="{p["accent"]}" stroke-width="4"/>'
            f'<path d="M{sx + 30} {gy - 18} L{sx + 30} {gy + 18} M{hx - 440} {gy - 18} L{hx - 440} {gy + 18}" stroke="{p["accent"]}" stroke-width="4"/></g>')
@@ -1102,7 +1102,7 @@ def wake(c, s, t0, t1):
     tv = _at(c, s.get("wake_at", 1.2), t0)
     c.tw(f'tl.to("#{gid}V",{{opacity:1,duration:0.3}},{tv:.3f});')
     c.tw(f'tl.to("#{gid}V .vx path",{{strokeDashoffset:0,duration:1.4,ease:"power2.out",stagger:0.12}},{tv:.3f});')
-    c.tw(f'tl.to("#{gid}V .vx",{{rotation:-720,duration:{max(1, t1 - tv):.3f},ease:"none"}},{tv:.3f});')
+    c.tw(f'tl.to("#{gid}V .vx",{{rotation:-720,transformOrigin:"50% 50%",duration:{max(1, t1 - tv):.3f},ease:"none"}},{tv:.3f});')
     if s.get("small"):
         ts = _at(c, s["small"]["at"], t0)
         c.tw(f'tl.fromTo("#{gid}P",{{opacity:0,x:-160}},{{opacity:1,x:0,duration:1.0,ease:"power3.out"}},{ts:.3f});')
