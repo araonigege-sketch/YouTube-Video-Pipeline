@@ -306,8 +306,8 @@ def timeline(c, s, t0, t1):
     dots = "".join(f'<circle id="{gid}d{k}" cx="{xs[k]:.0f}" cy="{Y}" r="18" fill="{p.get(pt.get("color", "c1"), p["c1"])}" '
                    f'style="transform-origin:{xs[k]:.0f}px {Y}px" opacity="0"/>' for k, pt in enumerate(pts))
     labs = "".join(
-        f'<div id="{gid}l{k}" style="position:absolute;left:{xs[k] - 190:.0f}px;width:380px;top:{Y - 150}px;text-align:center;opacity:0">'
-        f'<div style="font-family:\'Inter Display\';font-weight:900;font-size:66px;color:{p.get(pt.get("color", "c1"), p["c1"])}">{esc(pt["t"])}</div></div>'
+        f'<div id="{gid}l{k}" style="position:absolute;left:{xs[k] - 210:.0f}px;width:420px;bottom:{1080 - Y + 44}px;text-align:center;opacity:0">'
+        f'<div style="font-family:\'Inter Display\';font-weight:900;font-size:66px;line-height:1.04;color:{p.get(pt.get("color", "c1"), p["c1"])}">{esc(pt["t"])}</div></div>'
         f'<div id="{gid}u{k}" style="position:absolute;left:{xs[k] - 190:.0f}px;width:380px;top:{Y + 46}px;text-align:center;opacity:0;'
         f'font-weight:600;font-size:26px;line-height:1.3;letter-spacing:.06em;color:#C9CCD1">{esc(pt.get("sub", ""))}</div>'
         for k, pt in enumerate(pts))

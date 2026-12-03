@@ -216,7 +216,8 @@ shots:
   - {at: "You can’t pause", src: yt/yt_YSc7q7PD9uI.mp4, from: 123.3, move: push}
   - {at: "The test isn’t whether", src: yt/yt_ryr3yp-i8Ys.mp4, from: 236, move: none}
   - {at: "It’s whether you can use them", src: yt/yt_arGCG51zZAM.mp4, from: 39.55, move: push}
-  - {at: "Some people are brilliant", src: yt/yt_ryr3yp-i8Ys.mp4, from: 144, move: push}
+  - {at: "Some people are brilliant", src: yt/yt_ryr3yp-i8Ys.mp4, from: 143, move: push}
+  - {at: "but struggle at sixteen", src: yt/yt_ryr3yp-i8Ys.mp4, from: 137.5, move: none}
   - {at: "And knowing the rules by heart", src: yt/yt_ryr3yp-i8Ys.mp4, from: 62.35, speed: 0.9, move: none}
   - {at: "Pass the Academy", src: yt/yt_ryr3yp-i8Ys.mp4, from: 92, move: none}
   - {at: "You’re sent to a real facility", src: yt/yt_arGCG51zZAM.mp4, from: 73, move: push}
@@ -355,7 +356,7 @@ shots:
   - {at: "But look at the word", src: yt/yt_ryr3yp-i8Ys.mp4, from: 117.8, move: push}
   - {at: "Trainees. You can hire", src: broll/px130645.mp4, from: 8, move: none}
   - {at: "You can’t hire their judgment", src: yt/yt_br-1Z8qb4Wc.mp4, from: 15.8, move: push}
-  - {at: "That takes the Academy", src: yt/yt_IZBOzB-zVRg.mp4, from: 207.5, move: none}
+  - {at: "That takes the Academy", src: yt/yt_IZBOzB-zVRg.mp4, from: 226.9, move: push}
   - {at: "and years of live traffic", src: yt/yt_6R5mMb7y9Tg.mp4, from: 87.1, move: push}
   - {at: "Getting more people to apply", src: broll/px30870.mp4, from: 8, move: none}
   - {at: "Getting more people ready", src: yt/yt_3f1jvnac03I.mp4, from: 35.5, move: none}
@@ -379,7 +380,7 @@ shots:
   - {at: "So, which would you rather", src: yt/yt_1R8AydYE5FM.mp4, from: 183, move: none}
   - {at: "or the person managing", src: yt/yt_Em23PYhuwQE.mp4, from: 73.5, move: none}
   - {at: "Tell me in the comments", src: yt/yt_DmpDa6x105M.mp4, from: 100, move: none}
-  - {at: "And if you like finding out", src: yt/yt_7NVixzJIW-E.mp4, from: 272, move: none}
+  - {at: "And if you like finding out", src: yt/yt_7NVixzJIW-E.mp4, from: 267.85, speed: 0.97, move: none}
   - {at: "hit like and subscribe", src: yt/yt_1R8AydYE5FM.mp4, from: 207, move: none}
 
 text:
