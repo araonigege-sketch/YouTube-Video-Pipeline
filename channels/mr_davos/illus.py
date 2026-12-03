@@ -10,6 +10,7 @@ first officer = c1 sky, pilot flying = c3 mint, pilot monitoring = c2 violet, wa
 """
 from __future__ import annotations
 
+import sys
 import html
 
 from channels.mr_davos.typo import esc
@@ -931,7 +932,7 @@ def scope(c, s, t0, t1):
         k = tries = 0
         while k < n and tries < 20000:
             tries += 1
-            x, y = rnd.uniform(-.85, .85), rnd.uniform(-.85, .6)
+            x, y = rnd.uniform(-.85, .85), rnd.uniform(-.85, .8)
             cand = {"x": x, "y": y, "cs": "XX000", "small": True, "side": "right"}
             for side in ("right", "left"):
                 cand["side"] = side
@@ -939,7 +940,7 @@ def scope(c, s, t0, t1):
                     break
             else:
                 continue
-            if x * x + y * y > .72:
+            if x * x + y * y > .76:
                 continue
             taken += _blip_rects(cand, R)
             alts = [f"{rnd.randint(8, 39) * 10:03d}" for _ in range(1 + len(sw.get("change", [])))]
@@ -948,6 +949,8 @@ def scope(c, s, t0, t1):
                           "at": sw["at"], "lag": k * sw.get("stagger", 0.12), "side": cand["side"],
                           "drift": [rnd.uniform(-.06, .06), rnd.uniform(-.06, .06)], "_sw": True})
             k += 1
+        if k < n:
+            print(f"scope swarm: only {k} of {n} extra blips fit; raise r, move blips or change seed", file=sys.stderr)
     html_b = []
     for k, b in enumerate(blips):
         cc = col(b.get("color"))
