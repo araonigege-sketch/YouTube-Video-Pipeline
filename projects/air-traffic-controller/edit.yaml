@@ -195,16 +195,16 @@ shots:
     name: scope
     title: "Academy simulator"
     blips:
-      - {x: -0.5, y: -0.3, cs: "AAL204", alt: "240", at: 0.5, drift: [0.14, 0.05]}
-      - {x: 0.45, y: 0.1, cs: "DAL88", alt: "310", side: left, at: 0.9, drift: [-0.1, -0.04]}
-      - {x: -0.12, y: 0.38, cs: "UAL17", alt: "180", at: 1.3, drift: [0.1, -0.08]}
-      - {x: 0.12, y: -0.58, cs: "SWA312", alt: "270", at: "Then holiday traffic", drift: [0.04, 0.04], chip: {t: "TURN?", at: "Two pilots want to turn", out: "One wants to climb"}}
-      - {x: 0.58, y: -0.3, cs: "JBU61", alt: "350", side: left, at: "Then holiday traffic", chip: {t: "TURN?", at: "Two pilots want to turn", out: "One wants to climb"}}
-      - {x: -0.66, y: 0.12, cs: "SKW540", alt: "160", at: "Then holiday traffic", chip: {t: "CLIMB?", at: "One wants to climb", color: c2, out: "Another is coming in"}}
+      - {x: 0.37, y: 0.48, cs: "AAL204", side: left, alt: "240", at: 0.5, drift: [0.14, 0.05]}
+      - {x: 0.06, y: 0.8, cs: "DAL88", side: left, alt: "310", side: left, at: 0.9, drift: [-0.1, -0.04]}
+      - {x: -0.33, y: -0.46, cs: "UAL17", alt: "180", at: 1.3, drift: [0.1, -0.08]}
+      - {x: -0.4, y: 0.12, cs: "SWA312", side: left, alt: "270", at: "Then holiday traffic", drift: [0.04, 0.04], chip: {t: "TURN?", at: "Two pilots want to turn", out: "One wants to climb"}}
+      - {x: 0.83, y: -0.1, cs: "JBU61", side: left, alt: "350", side: left, at: "Then holiday traffic", chip: {t: "TURN?", at: "Two pilots want to turn", out: "One wants to climb"}}
+      - {x: -0.46, y: 0.53, cs: "SKW540", side: left, alt: "160", at: "Then holiday traffic", chip: {t: "CLIMB?", at: "One wants to climb", color: c2, out: "Another is coming in"}}
       - {x: 0.97, y: 0.32, cs: "ASA9", alt: "230", side: left, color: c1, at: "Another is coming in", to: {x: 0.62, y: 0.24, at: "Another is coming in", d: 3}}
-      - {x: -0.32, y: -0.62, cs: "FFT80", alt: "290", at: "Then holiday traffic", hl: ["three more are calling"]}
-      - {x: 0.32, y: 0.45, cs: "NKS21", alt: "200", side: left, at: "Then holiday traffic", hl: ["three more are calling"]}
-      - {x: -0.72, y: -0.12, cs: "EJA9", alt: "410", at: "Then holiday traffic", hl: ["three more are calling"]}
+      - {x: 0.58, y: -0.58, cs: "FFT80", side: left, alt: "290", at: "Then holiday traffic", hl: ["three more are calling"]}
+      - {x: -0.81, y: -0.4, cs: "NKS21", alt: "200", side: left, at: "Then holiday traffic", hl: ["three more are calling"]}
+      - {x: 0.15, y: -0.04, cs: "EJA9", alt: "410", at: "Then holiday traffic", hl: ["three more are calling"]}
     swarm: {n: 6, at: "Then holiday traffic", seed: 11, stagger: 0.15, color: c3}
     storms:
       - {x: -0.18, y: -0.12, rx: 0.15, ry: 0.08, at: "a line of thunderstorms", rot: -35, dx: 25}
