@@ -160,3 +160,20 @@ only stay if the visuals match. **If a shot doesn't match its line and doesn't l
 - **Illustration holds follow the words.** Reveal each step on the first phrase that states it (the $0 bar on "don’t pay",
   not on the later "they get paid"); a still illustration over about 5 s needs a reason in the narration.
 - New illustrations: `funnel` (log-scaled selection stages), `tries` (n attempts, failures crossed, the win in gold).
+
+## Lessons from ep6 (Air Traffic Controller, 2026-12-03)
+- **YouTube footage via the owner's PC.** Pick videos and timestamps here (`pipeline.yt search`, licence checked), hand the
+  owner a paste-ready prompt (projects/air-traffic-controller/PC_DOWNLOAD_PROMPT.md) and fetch the files from Drive.
+  Record every file in `media/yt/credits.json` (title, channel, licence, url, credit) and run `pipeline.scenes` on it.
+- **Recruitment films from other countries' air navigation agencies** go in `page: news` with an explicit `credit:`
+  ("NAV CANADA · recruitment film"); burned-in subtitles are fine inside the box.
+- **FAA films dissolve between shots.** The scene detector merges a dissolve-cut film into one 75 s "scene", so the reuse
+  check overcounts. Find the real cuts (1-fps contact sheet or a 1 s frame-difference curve) and add them to shots.json
+  (`"refined": "dissolves, checked by eye"`). Agency films also hide title cards, lower thirds, info bubbles and end
+  cards mid-scene: review the middle frame of every shot against its line before rendering.
+- **Planespotting and cockpit channels burn in overlays** (ADS-B data bars, logos, airline labels, red ATC text cards).
+  Use `crop: [l, t, r, b]` on a shot to drop a bar or logo; skip cockpit clips with text cards.
+- **Stock with foreign signage** reads as the wrong country: crop below the signs or find another clip.
+- New illustrations: `scope` (radar scope: blips with data tags, prediction paths, storms, swarms of changing traffic),
+  `wake` (heavy jet, vortices, small plane, the gap), `radio` (controller/pilot exchange with readback marks).
+- YAML: write `-0.42`, never `-.42` (PyYAML reads a leading-dot negative as a string).

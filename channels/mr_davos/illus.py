@@ -851,8 +851,8 @@ def scope(c, s, t0, t1):
     p = c.p
     gid = c.nid("sc")
     cx, cy, R = 960, 540, s.get("r", 400)
-    X = lambda v: cx + v * R
-    Y = lambda v: cy + v * R
+    X = lambda v: cx + float(v) * R
+    Y = lambda v: cy + float(v) * R
     col = lambda k, d="c3": p.get(k or d, k or p[d])
     dur = max(0.5, t1 - t0)
     # --- scope body
