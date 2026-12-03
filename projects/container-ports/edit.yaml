@@ -170,7 +170,7 @@ shots:
     a_waste: "They’re pure waste"
     a_name: "they’re called rehandles"
   - {at: "So planners try to predict", src: pd/yt_pBewnay3cjQ.mp4, from: 49, box: "APM Terminals · Rotterdam"}
-  - {at: "If a box is likely to be collected", src: pd/yt_NiVlEZxBC6w.mp4, from: 129, move: none}
+  - {at: "If a box is likely to be collected", src: broll/pe10472331.mp4, from: 2, move: none}
   - {at: "somewhere easy to reach", src: pd/yt_359Uc8JD1gY.mp4, from: 49, move: none}
   - {at: "If it’s expected to sit", src: broll/pe30523149.mp4, from: 30, move: push, reuse: "the stacks again, a different stretch", hold: "deep stacks while the idea lands"}
   - {at: "Of course, collection plans change", src: pd/yt_gySOIsao8jA.mp4, from: 41, move: none, hold: "the yard at dusk, time-lapse"}
@@ -183,7 +183,7 @@ shots:
   - {at: "Every container has its own unique", src: broll/pe10472327.mp4, from: 3, move: push, reuse: "a box close by, its numbers on the side", hold: "the box and its markings"}
   - {at: "And behind the scenes", page: define, term: "Terminal operating system", phon: "TOS", text: "The software that tracks every box in the terminal and tells each crane and vehicle what to move next."}
   - {at: "It knows where every container is", src: pd/yt_pBewnay3cjQ.mp4, from: 65.5, box: "APM Terminals · Rotterdam", reuse: "the wall of screens, after the spreader shot in the same take", hold: "the screens that track every box"}
-  - {at: "Cameras can read those numbers", src: pd/yt_QQBcT0FqwFQ.mp4, from: 20.5, box: "Automatic gate · Belawan, Indonesia", hold: "the automatic gate at work"}
+  - {at: "Cameras can read those numbers", src: pd/yt_QQBcT0FqwFQ.mp4, from: 29.6, box: "Automatic gate · Belawan, Indonesia", hold: "the automatic gate at work"}
   - {at: "From the outside, a container port", src: broll/pe35908258.mp4, from: 9, move: none, reuse: "the whole port again, a later stretch", hold: "the machines from above"}
   - {at: "But underneath all that steel", src: broll/pe38779098.mp4, from: 5, move: push, reuse: "the screens again, later"}
   - {at: "And people still matter", src: pd/yt_359Uc8JD1gY.mp4, from: 32.2, move: none}       # a driver in a yard truck cab
@@ -192,10 +192,10 @@ shots:
   # ---------------------------------------------------------------- chapter 5: free to leave?
   - {at: "Now, our sofas are safely in the yard", page: chapter, n: 5, title: "Free to leave?"}
   - {at: "So, why can’t a truck just come", src: pd/yt_eFRuWt6uSYw.mp4, from: 8.5, move: none}
-  - {at: "Because being in the port", src: pd/yt_NiVlEZxBC6w.mp4, from: 39, move: none}
+  - {at: "Because being in the port", src: pd/yt_NiVlEZxBC6w.mp4, from: 36.4, speed: 0.9, move: none}
   - {at: "Customs has to be satisfied", src: pd/yt_eFRuWt6uSYw.mp4, from: 44.5, box: "U.S. Customs and Border Protection · Port of Savannah", hold: "customs officers at work, boxed"}
   - {at: "Most containers aren’t physically opened", src: pd/yt_eFRuWt6uSYw.mp4, from: 36.2, box: "U.S. Customs and Border Protection · Port of Savannah"}
-  - {at: "but some are picked for scanning", src: pd/yt_NiVlEZxBC6w.mp4, from: 118, move: none}
+  - {at: "but some are picked for scanning", src: pd/yt_NiVlEZxBC6w.mp4, from: 118.7, move: none}
   - {at: "or inspection", src: pd/yt_eFRuWt6uSYw.mp4, from: 40.2, box: "U.S. Customs and Border Protection · Port of Savannah"}
   - {at: "The shipping line also has to release", src: broll/pe6685045.mp4, from: 1, move: push}
   - {at: "usually once the paperwork", src: broll/pe6962707.mp4, from: 9, move: push, reuse: "the paperwork and charges, a later stretch than the fees shot"}
@@ -279,7 +279,7 @@ shots:
   - {at: "It’s in the business of moving them", src: pd/yt_gySOIsao8jA.mp4, from: 70, move: none, reuse: "the crane working a ship, from the opening's pass"}
   - {at: "You can have the fastest cranes", src: pd/yt__EtRxZkJDok.mp4, from: 4.5, move: none}
   - {at: "the biggest yard", src: broll/pe32747083.mp4, from: 12, move: push, reuse: "the yard again, later"}
-  - {at: "and the most advanced computers", src: pd/yt_NiVlEZxBC6w.mp4, from: 119, move: none, reuse: "the scanner screens again"}
+  - {at: "and the most advanced computers", src: pd/yt_NiVlEZxBC6w.mp4, from: 116.6, move: none, reuse: "the scanner control room again"}
   - {at: "But if those systems aren’t working", src: broll/px23008.mp4, from: 3, move: push, hold: "the whole port while the warning lands"}
   - {at: "And behind our one box", src: broll/pe7463960.mp4, from: 3, move: none}           # the sofa carried home
   - {at: "each with its own destination", src: broll/pe30261528.mp4, from: 40, move: push, reuse: "the stacks, a later stretch"}
