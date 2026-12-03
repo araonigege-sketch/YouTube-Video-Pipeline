@@ -1,0 +1,7 @@
+title: What It Really Takes to Be an Air Traffic Controller
+channel: mr_davos
+script_doc: https://docs.google.com/document/d/11cIyEhNdC8Sq9-cFTjOS7_GgwkSAC_Xse63kxKXPgA4
+voice:
+  - {file: vo/vo.wav, text: vo/vo.txt}   # owner-generated ElevenLabs read, voice Jake (AcYrexG3K1d89tOkdwW2), Eleven v4, 2026-12-03:
+                                         # 8 history items (vo/parts/jake_1..8.mp3, texts in jake_parts.json) joined with 0.5 s gaps
+tts: {voice: AcYrexG3K1d89tOkdwW2, model: eleven_v4}   # for any line that needs regenerating (pipeline.eleven)
