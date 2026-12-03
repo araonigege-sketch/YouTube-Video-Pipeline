@@ -1,0 +1,44 @@
+{
+ "harrison_cbs": {
+  "title": "Passenger without any flight experience lands plane after pilot suffers medical emergency - CBS News",
+  "page": "https://www.cbsnews.com/video/passenger-without-any-flight-experience-lands-plane-after-pilot-suffers-medical-emergency/",
+  "date": "2022-05-11",
+  "credit": "CBS News",
+  "use": "boxed news excerpt (a few seconds, framed)"
+ },
+ "harrison_ny": {
+  "title": "Passenger with no flying experience safely lands plane in Florida - CBS New York",
+  "page": "https://www.cbsnews.com/newyork/video/passenger-with-no-flying-experience-safely-lands-plane-in-florida/",
+  "date": "2022-05-11",
+  "credit": "CBS News",
+  "use": "boxed news excerpt (a few seconds, framed)"
+ },
+ "newark_facility": {
+  "title": "Video shows air traffic control facility during Newark Airport outage - CBS New York",
+  "page": "https://www.cbsnews.com/newyork/video/video-shows-air-traffic-control-facility-during-newark-airport-outage/",
+  "date": "2025-05-15",
+  "credit": "CBS News",
+  "use": "boxed news excerpt (a few seconds, framed)"
+ },
+ "newark_dark": {
+  "title": "Newark airport radar screens briefly go dark again after first incident caused chaos - CBS News",
+  "page": "https://www.cbsnews.com/video/newark-airport-radar-screens-briefly-go-dark-again-after-first-incident-caused-chaos/",
+  "date": "2025-05-09",
+  "credit": "CBS News",
+  "use": "boxed news excerpt (a few seconds, framed)"
+ },
+ "newark_trauma": {
+  "title": "Several Newark FAA traffic controllers take trauma leave and delays, cancellations continue - CBS News",
+  "page": "https://www.cbsnews.com/video/several-newark-faa-traffic-controllers-take-trauma-leave-and-delays-cancellations-continue/",
+  "date": "2025-05-06",
+  "credit": "CBS News",
+  "use": "boxed news excerpt (a few seconds, framed)"
+ },
+ "newark_audio": {
+  "title": "Audio between air traffic controllers and pilots obtained following Newark airport radar outage - CBS Philadelphia",
+  "page": "https://www.cbsnews.com/philadelphia/video/audio-between-air-traffic-controllers-and-pilots-obtained-following-newark-airport-radar-outage/",
+  "date": "2025-05-09",
+  "credit": "CBS News",
+  "use": "boxed news excerpt (a few seconds, framed)"
+ }
+}
