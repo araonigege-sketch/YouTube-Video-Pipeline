@@ -1,0 +1,352 @@
+# By Design With Joe ep5 — "In 15 Minutes, You’ll Understand How Container Ports Work"
+# Owner rules (STYLE.md): cinematic hook, every shot fits its line (named things = the real thing), one use per clip
+# unless `reuse:` says why, places as they are today, no AI imagery, no photo credits on screen, news/cited sources boxed.
+# Company footage (APM Terminals) is boxed with the company named; YouTube CC BY footage is credited in the description.
+# Pencil pages (ports.py): three zones, bay/row/tier, restow, rehandles, demurrage vs detention, plus two p_sum pages.
+range: [0, 814.39]
+
+nudges: ["And that order really matters", "At many busy terminals"]
+beat_snap: 0.18
+
+shots:
+  # ---------------------------------------------------------------- cold open: your first ship
+  - {at: 0, src: pd/yt_3xa7kN8MGRg.mp4, from: 34, move: push}                       # Edith Mærsk's bow under the London Gateway cranes
+  - {at: "You’ve just been put in charge", src: pd/yt_gySOIsao8jA.mp4, from: 67, move: none}   # aerial: a crane working a ship
+  - {at: "And your first ship arrives", src: pd/yt_3xa7kN8MGRg.mp4, from: 1, move: none}     # a giant ship arriving at night
+  - {at: "It’s 400 meters long", src: pd/yt_3xa7kN8MGRg.mp4, from: 60, move: none, hold: "the 400 m label reads over the whole ship"}
+  - {at: "carrying thousands of containers", src: broll/pe14807919.mp4, from: 2, move: push}
+  - {at: "Some need to come off", src: broll/pe37099184.mp4, from: 2, move: none}           # a crane lifting a box off
+  - {at: "Others need to stay on", src: broll/pe15187012.mp4, from: 1, move: push}
+  - {at: "And a thousand more", src: broll/pe32750430.mp4, from: 2, move: push}            # the export stacks waiting
+  - {at: "Meanwhile, trucks are lining up", src: broll/pe13742716.mp4, from: 2, move: none}
+  - {at: "a train is waiting", src: broll/pe856931.mp4, from: 3, move: none}
+  - {at: "and every extra hour", src: pd/yt_gySOIsao8jA.mp4, from: 54, move: none}         # cranes working a ship, time-lapse
+  - {at: "It can even throw off", src: pd/yt_rcuKON5iFzg.mp4, from: 153, crop: [0, 0, 1, 0.9], move: none}   # a giant ship heading out to its next port
+  - {at: "So, how do you organize", src: broll/pe30523149.mp4, from: 4, move: push}
+  - {at: "descending into complete chaos", src: pd/yt_gySOIsao8jA.mp4, from: 6, move: none}  # a port at night, everything moving
+  - {at: "Well, somewhere on that ship", src: broll/pe36838171.mp4, from: 3, move: push}
+  - {at: "a forty-foot container full of sofas", src: broll/pe10472327.mp4, from: 1, move: push}
+  - {at: "heading for a furniture store", src: broll/pe4824291.mp4, from: 2, move: push}
+  - {at: "Let’s follow it from the ship", src: pd/yt_3xa7kN8MGRg.mp4, from: 91, move: none}   # a box lifted off under the crane
+  - {at: "through the storage yard", src: broll/pe30899483.mp4, from: 3, move: push}
+  - {at: "and out through the gate", src: broll/pe10472290.mp4, from: 0.5, move: none, reuse: "the same truck-under-crane clip closes the episode: this is its first, earlier stretch"}
+  - {at: "And by the end", src: pd/yt_3xa7kN8MGRg.mp4, from: 76.2, move: none, hold: "the whole operation from above while the promise is made"}               # the whole operation from above
+  # ---------------------------------------------------------------- chapter 1: port vs terminal
+  - {at: "First, a quick bit of vocabulary", page: chapter, n: 1, title: "Port vs. terminal"}
+  - {at: "A port and a terminal", src: pd/yt_gySOIsao8jA.mp4, from: 89, move: none}
+  - {at: "A big port can contain", src: broll/pe35908258.mp4, from: 2, move: push}
+  - {at: "each built for different cargo", src: broll/pe31552133.mp4, from: 1, move: push}
+  - {at: "grain or cars", src: broll/pe9429841.mp4, from: 4, move: none}
+  - {at: "or cars", src: broll/pe28801586.mp4, from: 1, move: push}
+  - {at: "Container terminals, often run", src: pd/yt__EtRxZkJDok.mp4, from: 23.5, move: none}
+  - {at: "handle steel boxes like ours", src: broll/pe9702133.mp4, from: 2, move: none}
+  - at: "And every container terminal has three"
+    page: illus
+    name: p_zones
+    a_quay: "The quay, where ships"
+    a_yard: "The yard, where containers"
+    a_land: "And the landside"
+    a_path: "Keep those three in mind"
+  # ---------------------------------------------------------------- chapter 2: before the ship arrives
+  - {at: "Now, here’s the first surprise", page: chapter, n: 2, title: "Before the ship arrives"}
+  - {at: "A terminal doesn’t wait", src: broll/pe12132445.mp4, from: 1, move: none}
+  - {at: "and then figure out what to do", src: broll/pe34711282.mp4, from: 2, move: push}
+  - {at: "Most of the work starts on a computer", src: broll/pe38779095.mp4, from: 1, move: push}
+  - {at: "long before the ship is in sight", src: pd/yt_fzw-St4c5kY.mp4, from: 1, crop: [0.08, 0, 0.84, 0.84], move: none}  # a ship still far out at sea
+  - {at: "Big container ships usually run", src: pd/yt_rcuKON5iFzg.mp4, from: 86, move: none}
+  - {at: "So each one gets a berth", page: define, term: "Berth", phon: "/bɜːrθ/", text: "A ship’s reserved place along the quay, booked for a set window of time."}
+  - {at: "But unlike a car park", src: pd/yt_ANo6v524iOs.mp4, from: 42, move: push}
+  - {at: "The berth must be long enough", src: pd/yt_3xa7kN8MGRg.mp4, from: 46, move: none}
+  - {at: "the water deep enough", src: pd/yt_qOyCFhK8KRg.mp4, from: 4, move: none}
+  - {at: "and the cranes able to reach", src: broll/pe35053249.mp4, from: 2, move: push}
+  - {at: "Before arrival, the shipping line", src: broll/pe38779098.mp4, from: 1, move: push}
+  - {at: "It shows every container on board", src: pd/yt_wQbvLga36hI.mp4, from: 53, crop: [0.12, 0.15, 0.7, 0.7], move: none}
+  - {at: "where it sits", src: broll/pe30262134.mp4, from: 2, move: push, hold: "the four chips build over it"}
+  - {at: "Maybe it’s refrigerated", src: broll/pe10472326.mp4, from: 2, move: none}
+  - {at: "Maybe it’s carrying dangerous goods", src: broll/pe31522473.mp4, from: 1, move: push}
+  - {at: "So by the time our ship arrives", src: pd/yt_3xa7kN8MGRg.mp4, from: 24, move: none}
+  - {at: "your planners already know", src: pd/yt_pBewnay3cjQ.mp4, from: 44.4, box: "APM Terminals · Rotterdam"}
+  - {at: "and which cranes will work", src: pd/yt_gySOIsao8jA.mp4, from: 20, move: none}
+  - {at: "But what if the berth isn’t free", src: pd/yt_rcuKON5iFzg.mp4, from: 46, move: none}
+  - {at: "Maybe the ship before it ran late", src: pd/yt_rcuKON5iFzg.mp4, from: 63, move: none}
+  - {at: "or bad weather slowed", src: broll/pe34270425.mp4, from: 3, move: none}
+  - {at: "Then our ship waits outside", src: pd/yt_p__21zMEUPQ.mp4, from: 116, move: none}   # ships lying at anchor off the harbour
+  - {at: "And one delayed ship", src: pd/yt_wQbvLga36hI.mp4, from: 78, crop: [0.12, 0.15, 0.7, 0.7], move: none, hold: "the line of waiting ships, held for the knock-on"}   # a line of ships waiting offshore
+  - {at: "Luckily, ours is on time", src: pd/yt_fzw-St4c5kY.mp4, from: 58, crop: [0.08, 0, 0.84, 0.84], move: none}
+  - {at: "A local pilot helps guide it", src: pd/yt_p__21zMEUPQ.mp4, from: 44, move: none}   # the pilot boat alongside a container ship
+  - {at: "tugboats assist with the maneuver", src: broll/pe11336224.mp4, from: 2, move: none}
+  - {at: "and the ship’s crew and shore-based", src: broll/pe41329480.mp4, from: 1, move: push}   # mooring lines
+  - {at: "secure it alongside the dock", src: broll/pe36035565.mp4, from: 0.5, move: push}
+  - {at: "Now the clock really starts", src: pd/yt_qOyCFhK8KRg.mp4, from: 11.3, move: none}
+  # ---------------------------------------------------------------- chapter 3: the cranes
+  - {at: "Meet the stars of the show", page: chapter, n: 3, title: "The cranes"}
+  - {at: "These are the giant cranes", src: pd/yt_ANo6v524iOs.mp4, from: 6, move: push}
+  - {at: "lined up along the waterfront", src: pd/yt_gySOIsao8jA.mp4, from: 106, move: none}
+  - {at: "Some newer ones can lift", src: pd/yt__EtRxZkJDok.mp4, from: 11.4, speed: 0.62, move: none, hold: "the 50 m card reads over it"}
+  - {at: "and reach across ships", src: pd/yt_3xa7kN8MGRg.mp4, from: 35, move: none, hold: "the 24+ card reads over the ship's width", reuse: "Edith Mærsk again, from the opening shot's stretch: its beam is the point"}
+  - {at: "Up near the top, in a small cab", src: broll/pe34109533.mp4, from: 1, move: push}
+  - {at: "often looking straight down", src: pd/yt_rrLDODnocVo.mp4, from: 78, box: "The view from the crane cab"}
+  - {at: "Richard Callahan does this job", page: photo, frame: true, zoom: 0.03, h: 640, src: archive/n_globe.png, box: "The Boston Globe · July 2026"}
+  - {at: "when a really heavy load", src: pd/yt_rrLDODnocVo.mp4, from: 250, box: "The view from the crane cab"}
+  - {at: "flex like a diving board", src: broll/pe36694992.mp4, from: 1, move: push}
+  - {at: "and his cab moves with it", src: pd/yt_rrLDODnocVo.mp4, from: 140, box: "The view from the crane cab"}
+  - {at: "Before a box on deck", src: pd/yt_wQbvLga36hI.mp4, from: 67, crop: [0.12, 0.15, 0.7, 0.7], move: none}
+  - {at: "workers release the lashing rods", src: pd/yt_p__21zMEUPQ.mp4, from: 50, move: none, reuse: "the container ship's side again, now for the lashing on deck"}
+  - {at: "and to the containers below", src: broll/pe15187012.mp4, from: 5, move: push, reuse: "the stacked deck again, later in the clip"}
+  - {at: "Remember those twist locks", src: broll/pe41329480.mp4, from: 5, move: push, reuse: "the deck crew again, later in the clip"}
+  - {at: "Then a steel frame called a spreader", src: broll/pe6618331.mp4, from: 2, move: none}
+  - {at: "locks into its four top corners", src: pd/yt_rrLDODnocVo.mp4, from: 505, box: "The view from the crane cab"}
+  - {at: "Lift, carry it across", src: pd/yt_3xa7kN8MGRg.mp4, from: 79, move: none, reuse: "the time-lapse again: a later stretch of the same crane cycle"}
+  - {at: "set it down, unlock", src: pd/yt_uIIcQLWoPRc.mp4, from: 13, box: "PSA Singapore"}
+  - {at: "and go back for the next one", src: broll/pe35562082.mp4, from: 2, move: push}
+  - {at: "Each container handled counts", page: define, term: "Move", phon: "/muːv/", text: "One container lifted on or off the ship by a crane. Ports count their speed in moves per hour."}
+  - {at: "some modern cranes can even lift", src: pd/yt_pBewnay3cjQ.mp4, from: 61, box: "APM Terminals · Rotterdam"}
+  - at: "But how does the crane know"
+    page: illus
+    name: p_bay
+    a_bay: "The bay tells you"
+    a_row: "The row tells you"
+    a_tier: "And the tier tells you"
+    a_ours: "at one exact position"
+    address: "our sofas"
+  - {at: "And that order really matters", src: pd/yt_rcuKON5iFzg.mp4, from: 139, move: none}
+  - {at: "Some containers sit on deck", src: pd/yt_rcuKON5iFzg.mp4, from: 17, move: none}
+  - {at: "Others sit below deck", src: pd/yt_z5RfvC0e8Io.mp4, from: 20, box: "A hatch cover coming off", hold: "the hatch cover lifted off in one continuous action"}
+  - at: "If a box for this port"
+    page: illus
+    name: p_restow
+    a_hatch: 0.4
+    a_trap: "is trapped under"
+    a_move: "move those boxes"
+    a_ours: "out of the way"
+    a_back: "and put them back"
+    a_name: "That’s called a restow"
+  - {at: "That’s why stowage plans", src: broll/pe38779100.mp4, from: 2, move: push}
+  - {at: "The ship has to stay balanced", src: pd/yt_rcuKON5iFzg.mp4, from: 108, move: none}
+  - {at: "Take too many heavy boxes", src: pd/yt_3xa7kN8MGRg.mp4, from: 92, move: none, reuse: "the crane over the hull: boxes coming off one side"}
+  - {at: "So cargo operations follow", src: pd/yt_wQbvLga36hI.mp4, from: 32, crop: [0.12, 0.15, 0.7, 0.7], move: none}
+  - {at: "while the crew can pump water", src: broll/pe36838171.mp4, from: 20, move: none, reuse: "the big ship again, later in the clip", hold: "the ballast-tanks label reads over the ship"}
+  - {at: "So, how fast can a crane go", src: pd/yt_gySOIsao8jA.mp4, from: 121, move: none}
+  - {at: "It varies a lot", src: pd/yt_9-2-3bS6_RM.mp4, from: 1, move: none, hold: "a wide terminal while the caveat is given"}
+  - at: "Say our ship needs"
+    page: illus
+    name: p_sum
+    title: "Round numbers, for illustration"
+    rows:
+      - {t: "2,000 off + 1,000 on =", r: "3,000 moves", a: "Say our ship needs", ra: "That’s 3,000 moves"}
+      - {t: "5 cranes × 25 an hour =", r: "125 an hour", a: "Five cranes", ra: "gives you 125"}
+      - {t: "3,000 ÷ 125 =", r: "24 hours", color: blue, rcolor: blue, a: "Three thousand divided", ra: "is 24 hours"}
+      - {t: "at 20 an hour:", r: "30 hours", color: red, rcolor: red, a: "Drop to 20 moves", ra: "and it’s 30 hours"}
+    box: [2]
+  - {at: "And in real life, hatch covers", src: pd/yt_z5RfvC0e8Io.mp4, from: 140, box: "A hatch cover coming off"}
+  - {at: "weather and breakdowns", src: broll/pe34270428.mp4, from: 2, move: none}
+  - {at: "And by the way", src: pd/yt_rcuKON5iFzg.mp4, from: 100.3, move: none, hold: "the record ship's name reads under the label"}   # CSCL Globe's name on her hull: the 19,100 TEU record ship
+  - {at: "A TEU is a twenty-foot", page: illus, name: p_teu, a_box: 0.4, a_truck: 2.0, a_forty: "so our forty-foot box", a_two: "counts as two"}
+  - {at: "And at each port, a ship usually", src: pd/yt_fzw-St4c5kY.mp4, from: 38.5, hold: "a ship under way while the point lands", crop: [0.08, 0, 0.84, 0.84], move: none}
+  - {at: "Now, here’s something most people", src: broll/pe6618331.mp4, from: 12, move: none, reuse: "the same crane from above, now watching what waits beneath it"}
+  - {at: "A crane is only as fast", src: pd/yt_359Uc8JD1gY.mp4, from: 2, speed: 0.86, move: none}         # a yard truck racing under the cranes
+  - {at: "The moment our sofas touch", src: broll/pe37099184.mp4, from: 7, move: none, reuse: "the crane setting a box down, the end of its lift"}
+  - {at: "something has to carry them away", src: pd/yt_4IHHcRHIVvQ.mp4, from: 7, move: none}
+  - {at: "If nothing’s waiting", src: broll/pe34109533.mp4, from: 3, move: none, reuse: "the trolley again, a box hanging in the air", hold: "the box hangs in the air: that is the point"}
+  - {at: "a small truck called a terminal tractor", src: pd/yt_359Uc8JD1gY.mp4, from: 27, move: none}
+  - {at: "a tall straddle carrier", src: broll/px29021.mp4, from: 2, move: none, hold: "the straddle-carrier label reads over it"}
+  - {at: "or a self-driving vehicle", src: pd/yt_pBewnay3cjQ.mp4, from: 124.5, box: "APM Terminals · Rotterdam"}
+  # ---------------------------------------------------------------- chapter 4: the yard
+  - {at: "And where do they all go", page: chapter, n: 4, title: "The yard"}
+  - {at: "The yard is the huge storage", src: broll/pe30261521.mp4, from: 3, move: push}
+  - {at: "Containers are stacked several high", src: broll/pe8344448.mp4, from: 2, move: push}
+  - {at: "And this is where the real puzzle", src: broll/pe30262134.mp4, from: 12, move: none, reuse: "the yard grid from straight above, a later stretch"}
+  - {at: "Containers aren’t just dumped", src: broll/pe32750405.mp4, from: 2, move: push}
+  - {at: "Imports in one area", src: broll/pe32747083.mp4, from: 3, move: push, hold: "the five chips build over the yard"}
+  - {at: "Refrigerated boxes plugged", src: broll/pe10472326.mp4, from: 9, move: none, reuse: "the reefer again, later in the clip"}
+  - {at: "Dangerous goods kept separate", src: broll/pe30261526.mp4, from: 3, move: push}
+  - {at: "Empties somewhere else", src: broll/pe5584854.mp4, from: 2, move: none}
+  - at: "But stacking creates a problem"
+    page: illus
+    name: p_stack
+    a_bottom: "Imagine our sofas end up"
+    a_truck: "When the truck arrives"
+    a_move: "a yard crane first has to move"
+    a_waste: "They’re pure waste"
+    a_name: "they’re called rehandles"
+  - {at: "So planners try to predict", src: pd/yt_pBewnay3cjQ.mp4, from: 49, box: "APM Terminals · Rotterdam"}
+  - {at: "If a box is likely to be collected", src: pd/yt_NiVlEZxBC6w.mp4, from: 129, move: none}
+  - {at: "somewhere easy to reach", src: pd/yt_359Uc8JD1gY.mp4, from: 49, move: none}
+  - {at: "If it’s expected to sit", src: broll/pe30523149.mp4, from: 30, move: push, reuse: "the stacks again, a different stretch", hold: "deep stacks while the idea lands"}
+  - {at: "Of course, collection plans change", src: pd/yt_gySOIsao8jA.mp4, from: 41, move: none, hold: "the yard at dusk, time-lapse"}
+  - {at: "And here’s the counterintuitive part", src: broll/pe32750430.mp4, from: 14, move: push, reuse: "the packed yard again, a later stretch"}
+  - {at: "A yard packed to the absolute", src: broll/pe32750405.mp4, from: 12, move: push, reuse: "the dense yard again, later"}
+  - {at: "Just because another box", src: broll/pe9702133.mp4, from: 10, move: none, reuse: "the stacks from above again, later"}
+  - {at: "The fuller the yard", src: broll/pe30261526.mp4, from: 12, move: push, reuse: "the packed yard again, later"}
+  - {at: "and the more time machines", src: broll/pe8344448.mp4, from: 18, move: none, reuse: "the yard crane again, digging"}
+  - {at: "So, how does anyone keep track", src: broll/pe2943126.mp4, from: 2, move: push, hold: "thousands of identical boxes on one ship"}
+  - {at: "Every container has its own unique", src: broll/pe10472327.mp4, from: 3, move: push, reuse: "a box close by, its numbers on the side", hold: "the box and its markings"}
+  - {at: "And behind the scenes", page: define, term: "Terminal operating system", phon: "TOS", text: "The software that tracks every box in the terminal and tells each crane and vehicle what to move next."}
+  - {at: "It knows where every container is", src: pd/yt_pBewnay3cjQ.mp4, from: 65.5, box: "APM Terminals · Rotterdam", reuse: "the wall of screens, after the spreader shot in the same take", hold: "the screens that track every box"}
+  - {at: "Cameras can read those numbers", src: pd/yt_QQBcT0FqwFQ.mp4, from: 20.5, box: "Automatic gate · Belawan, Indonesia", hold: "the automatic gate at work"}
+  - {at: "From the outside, a container port", src: broll/pe35908258.mp4, from: 9, move: none, reuse: "the whole port again, a later stretch", hold: "the machines from above"}
+  - {at: "But underneath all that steel", src: broll/pe38779098.mp4, from: 5, move: push, reuse: "the screens again, later"}
+  - {at: "And people still matter", src: pd/yt_359Uc8JD1gY.mp4, from: 32.2, move: none}       # a driver in a yard truck cab
+  - {at: "Planners, supervisors and operators", src: pd/yt_pBewnay3cjQ.mp4, from: 84.75, speed: 0.8, box: "APM Terminals · Rotterdam"}
+  - {at: "and step in when things go wrong", src: pd/yt_pBewnay3cjQ.mp4, from: 90.86, box: "APM Terminals · Rotterdam"}
+  # ---------------------------------------------------------------- chapter 5: free to leave?
+  - {at: "Now, our sofas are safely in the yard", page: chapter, n: 5, title: "Free to leave?"}
+  - {at: "So, why can’t a truck just come", src: pd/yt_eFRuWt6uSYw.mp4, from: 8.5, move: none}
+  - {at: "Because being in the port", src: pd/yt_NiVlEZxBC6w.mp4, from: 39, move: none}
+  - {at: "Customs has to be satisfied", src: pd/yt_eFRuWt6uSYw.mp4, from: 44.5, box: "U.S. Customs and Border Protection · Port of Savannah", hold: "customs officers at work, boxed"}
+  - {at: "Most containers aren’t physically opened", src: pd/yt_eFRuWt6uSYw.mp4, from: 36.2, box: "U.S. Customs and Border Protection · Port of Savannah"}
+  - {at: "but some are picked for scanning", src: pd/yt_NiVlEZxBC6w.mp4, from: 118, move: none}
+  - {at: "or inspection", src: pd/yt_eFRuWt6uSYw.mp4, from: 40.2, box: "U.S. Customs and Border Protection · Port of Savannah"}
+  - {at: "The shipping line also has to release", src: broll/pe6685045.mp4, from: 1, move: push}
+  - {at: "usually once the paperwork", src: broll/pe6962707.mp4, from: 9, move: push, reuse: "the paperwork and charges, a later stretch than the fees shot"}
+  - {at: "And the terminal has to clear", src: broll/pe38779100.mp4, from: 9, move: none, reuse: "the control room again, later"}
+  - {at: "Only when all those requirements", src: pd/yt_4IHHcRHIVvQ.mp4, from: 12.2, move: none}
+  - {at: "At many busy terminals", src: broll/pe37329501.mp4, from: 2, move: push}
+  - {at: "so hundreds of them", src: broll/pe18749847.mp4, from: 10, move: none}
+  - {at: "And there’s a little money trap", src: broll/pe6962707.mp4, from: 1, move: push, reuse: "the bills again, the opening of the clip: the money trap"}
+  - at: "Shipping lines and terminals usually"
+    page: illus
+    name: p_fees
+    a_free: "some free time"
+    a_meter: "the meter starts running"
+    a_dem: "you may pay demurrage"
+    a_det: "you may pay detention"
+    a_day: "per container, per day"
+  # ---------------------------------------------------------------- chapter 6: exports and transshipment
+  - {at: "Our sofas, by the way", page: chapter, n: 6, title: "Exports & transshipment"}
+  - {at: "But not every box follows", src: pd/yt_3xa7kN8MGRg.mp4, from: 97.4, move: none}
+  - {at: "Exports do the journey", src: broll/pe27468745.mp4, from: 2, move: push}
+  - {at: "They arrive by truck or train", src: broll/pe32789353.mp4, from: 3, move: none}
+  - {at: "wait in the yard", src: pd/yt_gySOIsao8jA.mp4, from: 90, move: none, reuse: "the wide terminal again, later in its pass"}
+  - {at: "and get loaded onto the right ship", src: pd/yt__EtRxZkJDok.mp4, from: 15.8, move: none}
+  - {at: "And since 2016", page: photo, frame: true, zoom: 0.03, h: 620, src: archive/n_imo.png, box: "IMO · SOLAS container-weight rule, 2016"}
+  - {at: "Planners use that information", src: broll/pe38779095.mp4, from: 6, move: none, reuse: "the planners' screens again, later"}
+  - {at: "And then there’s transshipment", page: define, term: "Transshipment", text: "A container moved from one ship to another in the same port, without leaving by road or rail."}
+  - {at: "and then gets loaded onto another ship", src: pd/yt_uIIcQLWoPRc.mp4, from: 37, box: "PSA Singapore"}
+  - {at: "without ever leaving the port", src: pd/yt_fzw-St4c5kY.mp4, from: 51, crop: [0.08, 0, 0.84, 0.84], move: none}
+  - {at: "Singapore is the classic example", src: pd/yt_wQbvLga36hI.mp4, from: 17, crop: [0.12, 0.15, 0.7, 0.7], move: none}
+  - {at: "According to PSA Singapore", page: photo, frame: true, zoom: 0.03, h: 560, src: archive/n_psa.png, box: "PSA Singapore"}
+  - {at: "are transshipped to another port", src: pd/yt_9-2-3bS6_RM.mp4, from: 13, move: none, hold: "the 85% card reads over Singapore's terminal"}
+  - {at: "Smaller ships can feed", src: pd/yt_fzw-St4c5kY.mp4, from: 24, crop: [0.08, 0, 0.84, 0.84], move: none}   # a feeder ship
+  - {at: "and larger ships can pass them back", src: pd/yt_rcuKON5iFzg.mp4, from: 123, move: none}
+  - {at: "for regional destinations", src: pd/yt_fzw-St4c5kY.mp4, from: 74, crop: [0.08, 0, 0.84, 0.84], move: none}
+  # ---------------------------------------------------------------- chapter 7: when it breaks
+  - {at: "Now, let’s see what happens", page: chapter, n: 7, title: "When it breaks"}
+  - at: "Imagine your terminal receives"
+    page: illus
+    name: p_sum
+    title: "A yard filling up"
+    rows:
+      - {t: "6,000 in − 5,000 out =", r: "+1,000 a day", a: "Imagine your terminal receives", ra: "That’s an extra 1,000"}
+      - {t: "after a week:", r: "+7,000 boxes", color: red, rcolor: red, a: "After a week", ra: "you’ve got 7,000"}
+    box: [1]
+  - {at: "The stacks get higher", src: broll/pe30261528.mp4, from: 4, move: push}
+  - {at: "Rehandles go up", src: broll/pe5584854.mp4, from: 6, move: none, reuse: "the stacks from above again, later"}
+  - {at: "Trucks wait longer", src: broll/pe37329501.mp4, from: 14, move: none, reuse: "the queue again, later"}
+  - {at: "Then the cranes start waiting", src: pd/yt_gySOIsao8jA.mp4, from: 24, move: none, reuse: "the cranes at night, a later stretch"}
+  - {at: "and eventually ships start waiting", src: pd/yt_p__21zMEUPQ.mp4, from: 120, move: none, reuse: "the anchored ships again"}
+  - {at: "And notice something", src: broll/pe12132445.mp4, from: 5, move: none, reuse: "the cranes at night again, standing idle"}
+  - {at: "The problem started on the landside", src: broll/pe13742716.mp4, from: 10, move: none, reuse: "the truck lines again, later"}
+  - {at: "That’s why faster cranes", src: pd/yt_gySOIsao8jA.mp4, from: 57, move: none, reuse: "the crane close-up again, later"}
+  - {at: "A port is only as good", src: broll/pe30899483.mp4, from: 4, move: none, reuse: "the terminal from above: quay, yard and road in one frame", hold: "the three-zones label reads over it"}
+  - {at: "That’s a big part of what went wrong", src: pd/yt_wQbvLga36hI.mp4, from: 83, crop: [0.12, 0.15, 0.7, 0.7], move: none, reuse: "ships waiting offshore again", hold: "ships waiting offshore for the pandemic line"}
+  # ---------------------------------------------------------------- chapter 8: the future
+  - {at: "So, where is all this heading", page: chapter, n: 8, title: "Automation"}
+  - {at: "The world’s first automated", src: broll/pe32326463.mp4, from: 2, move: push, hold: "the Rotterdam · 1993 label reads over the city"}
+  - {at: "And in 2015, APM Terminals", src: pd/yt_pBewnay3cjQ.mp4, from: 132, box: "APM Terminals Maasvlakte II · Rotterdam", hold: "Maasvlakte II at sunset, named"}
+  - {at: "pioneering ship-to-shore cranes", src: pd/yt_pBewnay3cjQ.mp4, from: 31, box: "APM Terminals Maasvlakte II · Rotterdam"}
+  - {at: "Around 80% of crane", src: pd/yt_pBewnay3cjQ.mp4, from: 39, box: "APM Terminals Maasvlakte II · Rotterdam", hold: "the 80% card reads over it"}
+  - {at: "The rest are handled by operators", src: pd/yt_pBewnay3cjQ.mp4, from: 17, box: "APM Terminals Maasvlakte II · Rotterdam"}
+  - {at: "while battery-powered vehicles", src: pd/yt_pBewnay3cjQ.mp4, from: 123, box: "APM Terminals Maasvlakte II · Rotterdam", reuse: "the automated vehicle again, now named for what it is"}
+  - {at: "to automated stacking cranes", src: pd/yt_pBewnay3cjQ.mp4, from: 79.8, speed: 0.86, box: "APM Terminals Maasvlakte II · Rotterdam"}
+  - {at: "Supporters say automation", src: pd/yt_pBewnay3cjQ.mp4, from: 22.4, box: "APM Terminals Maasvlakte II · Rotterdam"}
+  - {at: "keeps people away from dangerous", src: pd/yt_pBewnay3cjQ.mp4, from: 106, box: "APM Terminals Maasvlakte II · Rotterdam"}
+  - {at: "But it’s expensive", src: pd/yt_gySOIsao8jA.mp4, from: 125, move: none, reuse: "the cranes under the moon, a later stretch"}
+  - {at: "it depends on reliable software", src: pd/yt_pBewnay3cjQ.mp4, from: 26.9, speed: 0.92, box: "APM Terminals Maasvlakte II · Rotterdam"}
+  - {at: "In October 2024", src: pd/yt_b1hmqElS2gE.mp4, from: 5.4, hold: "the strike news, boxed", box: "NBC News · Bayonne, N.J., October 2024"}
+  - {at: "with automation a major issue", src: pd/yt_b1hmqElS2gE.mp4, from: 17, box: "NBC News · Bayonne, N.J., October 2024"}
+  - {at: "So the future probably", src: pd/yt_pBewnay3cjQ.mp4, from: 95.9, speed: 0.7, box: "APM Terminals Maasvlakte II · Rotterdam"}
+  - {at: "It’s a port where people supervise", src: pd/yt_pBewnay3cjQ.mp4, from: 48.95, box: "APM Terminals Maasvlakte II · Rotterdam", reuse: "the operators again: people supervising machines", hold: "people at the controls for the closing thought"}
+  # ---------------------------------------------------------------- the sofas leave, the lesson, the close
+  - {at: "As for our sofas", src: broll/pe30261521.mp4, from: 20, move: push, reuse: "the yard where our box waited"}
+  - {at: "A truck rolls in", src: broll/pe17899033.mp4, from: 1, move: none}
+  - {at: "A yard crane lifts our container", src: broll/pe10472290.mp4, from: 5, move: none, reuse: "the payoff: the crane lowers our box onto the truck"}
+  - {at: "Cameras check the number", src: pd/yt_QQBcT0FqwFQ.mp4, from: 62, box: "Automatic gate · Belawan, Indonesia"}
+  - {at: "And just like that", src: broll/pe18749847.mp4, from: 40, move: none, reuse: "the trucks on the open road, later"}
+  - {at: "heading for the store", src: broll/pe7463963.mp4, from: 2, move: push}
+  - {at: "So, what’s the big lesson here", src: pd/yt_3xa7kN8MGRg.mp4, from: 66, move: none, reuse: "the hero ship and its cranes return for the lesson"}
+  - {at: "A container port isn’t really", src: broll/pe14807919.mp4, from: 8, move: push, reuse: "the loaded ship again, later"}
+  - {at: "It’s in the business of moving them", src: pd/yt_gySOIsao8jA.mp4, from: 70, move: none, reuse: "the crane working a ship, from the opening's pass"}
+  - {at: "You can have the fastest cranes", src: pd/yt__EtRxZkJDok.mp4, from: 4.5, move: none}
+  - {at: "the biggest yard", src: broll/pe32747083.mp4, from: 12, move: push, reuse: "the yard again, later"}
+  - {at: "and the most advanced computers", src: pd/yt_NiVlEZxBC6w.mp4, from: 119, move: none, reuse: "the scanner screens again"}
+  - {at: "But if those systems aren’t working", src: broll/px23008.mp4, from: 3, move: push, hold: "the whole port while the warning lands"}
+  - {at: "And behind our one box", src: broll/pe7463960.mp4, from: 3, move: none}           # the sofa carried home
+  - {at: "each with its own destination", src: broll/pe30261528.mp4, from: 40, move: push, reuse: "the stacks, a later stretch"}
+  - {at: "So, what surprised you more", src: pd/yt_rcuKON5iFzg.mp4, from: 146.2, move: none, hold: "CSCL Globe turning for the sea"}
+  - {at: "or how much still has to happen", src: pd/yt_rcuKON5iFzg.mp4, from: 168, move: none}
+  - {at: "Let me know in the comments", src: pd/yt_rcuKON5iFzg.mp4, from: 157, move: none, reuse: "the closing ship: CSCL Globe heading to sea", hold: "the closing ship under the like & subscribe end"}
+
+text:
+  - {at: "It’s 400 meters long", dur: 2.0, kind: big, text: "400 m", sub: "LONG"}
+  - {at: "And a thousand more", dur: 2.8, kind: label, text: "+ *1,000* to load"}
+  - {at: "costs money", dur: 2.4, kind: label, text: "Every hour at the dock = *money*"}
+  - {at: "like oil", dur: 1.6, kind: label, text: "*Oil*"}
+  - {at: "grain or cars", dur: 1.2, kind: label, text: "*Grain*"}
+  - {at: "or cars", dur: 1.8, kind: label, text: "*Cars*"}
+  - {at: "Container terminals, often run", dur: 3.2, kind: label, text: "Container *terminal*", sub: "Tacoma, Washington"}
+  - {at: "where it sits", until: ">whether it’s special", kind: chips, items: [{t: "Where it sits", a: "where it sits"}, {t: "How heavy", a: "how heavy it is"}, {t: "Where it’s going", a: "where it’s going"}, {t: "Special?", a: "whether it’s special"}]}
+  - {at: "Then our ship waits outside", dur: 2.8, kind: label, text: "Waiting *at anchor*"}
+  - {at: "A local pilot helps guide it", dur: 2.8, kind: label, text: "Harbor *pilot*", sub: "New York"}
+  - {at: "These are the giant cranes", dur: 3.0, kind: label, text: "*Ship-to-shore* cranes", sub: "Antwerp, Belgium"}
+  - {at: "Some newer ones can lift", dur: 3.6, kind: big, text: "50 m+", sub: "ABOVE THE DOCK"}
+  - {at: "and reach across ships", dur: 3.6, kind: big, text: "24+", sub: "CONTAINERS WIDE"}
+  - {at: "Richard Callahan does this job", dur: 3.2, kind: label, text: "Richard *Callahan*", sub: "Crane operator · Conley Terminal, Boston"}
+  - {at: "Then a steel frame called a spreader", dur: 2.6, kind: label, text: "The *spreader*"}
+  - {at: "called ballast tanks", dur: 3.0, kind: label, text: "*Ballast* tanks", sub: "Water in or out to keep her level"}
+  - {at: "a “20,000 TEU” ship", dur: 2.6, kind: label, text: "CSCL *Globe*", sub: "19,100 TEU · Felixstowe, 2015"}
+  - {at: "a small truck called a terminal tractor", dur: 2.6, kind: label, text: "Terminal *tractor*"}
+  - {at: "a tall straddle carrier", dur: 3.0, kind: label, text: "*Straddle* carrier"}
+  - {at: "or a self-driving vehicle", dur: 2.6, kind: label, text: "*Self-driving* vehicle"}
+  - {at: "Imports in one area", until: ">Empties somewhere else", kind: chips, items: [{t: "Imports", a: "Imports in one area"}, {t: "Exports", a: "Exports waiting"}, {t: "Reefers", a: "Refrigerated boxes"}, {t: "Dangerous goods", a: "Dangerous goods kept"}, {t: "Empties", a: "Empties somewhere else"}]}
+  - {at: "can actually get slower", dur: 3.0, kind: label, text: "A full yard is a *slow* yard"}
+  - {at: "The shipping line also has to release", dur: 2.6, kind: label, text: "Shipping line *release*"}
+  - {at: "And the terminal has to clear", dur: 2.4, kind: label, text: "Terminal *holds* cleared"}
+  - {at: "trucks also need a booked time slot", dur: 2.8, kind: label, text: "Booked *time slot*"}
+  - {at: "Singapore is the classic example", dur: 2.8, kind: label, text: "*Singapore*"}
+  - {at: "are transshipped to another port", dur: 3.8, kind: big, text: "≈ 85%", sub: "OF BOXES ARRIVING IN SINGAPORE LEAVE BY SHIP · PSA"}
+  - {at: "Smaller ships can feed", dur: 2.6, kind: label, text: "*Feeder* ship"}
+  - {at: "A port is only as good", dur: 3.6, kind: label, text: "Quay · Yard · *Landside*"}
+  - {at: "The world’s first automated", dur: 3.6, kind: label, text: "*Rotterdam* · 1993", sub: "The first automated container terminal"}
+  - {at: "Around 80% of crane", dur: 3.4, kind: big, text: "≈ 80%", sub: "OF CRANE MOVEMENTS AUTOMATED"}
+  - {at: "In October 2024", dur: 3.4, kind: label, text: "*October 2024*", sub: "East & Gulf Coast port strike · 3 days"}
+
+credits_extra:
+  - ""
+  - "VIDEO (CC BY, via YouTube)"
+  - "Edith Mærsk at London Gateway: DP World London Gateway, https://www.youtube.com/watch?v=3xa7kN8MGRg"
+  - "Container port time-lapse: Free Footage, https://www.youtube.com/watch?v=gySOIsao8jA"
+  - "CSCL Globe leaving Felixstowe: Webministries TV, https://www.youtube.com/watch?v=rcuKON5iFzg"
+  - "New York harbor pilots: Gothamist, https://www.youtube.com/watch?v=p__21zMEUPQ"
+  - "Container feeder Gerda, Rotterdam: shipclip, https://www.youtube.com/watch?v=fzw-St4c5kY"
+  - "Port of Singapore: Midtrans, https://www.youtube.com/watch?v=wQbvLga36hI"
+  - "Pasir Panjang time-lapse: Dickson Loh, https://www.youtube.com/watch?v=9-2-3bS6_RM"
+  - "Tacoma crane, Thalassa Axia, electric yard truck: The Northwest Seaport Alliance, https://www.youtube.com/@NWSeaportAlliance"
+  - "Top loader, Port Everglades: Crowley, https://www.youtube.com/watch?v=4IHHcRHIVvQ"
+  - "Antwerp container terminal: Yuriy N., https://www.youtube.com/watch?v=ANo6v524iOs"
+  - "Crane cab view: kyusi channel, https://www.youtube.com/watch?v=rrLDODnocVo and https://www.youtube.com/watch?v=z5RfvC0e8Io"
+  - "U.S. Customs and Border Protection, Port of Savannah (public domain): https://www.youtube.com/watch?v=eFRuWt6uSYw"
+  - "Customs scanning, Tanjung Priok: Bea Cukai Tanjung Priok, https://www.youtube.com/watch?v=NiVlEZxBC6w"
+  - "Automatic gate, Belawan: kopi dingin, https://www.youtube.com/watch?v=QQBcT0FqwFQ"
+  - "Port strike, October 2024: NBC News, https://www.youtube.com/watch?v=b1hmqElS2gE"
+  - ""
+  - "COMPANY FOOTAGE"
+  - "APM Terminals Maasvlakte II: APM Terminals, https://www.youtube.com/watch?v=pBewnay3cjQ"
+  - "Automated yard cranes: PSA Singapore, https://www.youtube.com/watch?v=uIIcQLWoPRc"
+  - ""
+  - "SOURCES"
+  - "The Boston Globe Magazine, Conley Terminal (July 2026): https://www.bostonglobe.com/2026/07/22/magazine/conley-terminal-south-boston/"
+  - "PSA Singapore, transhipment: https://singaporepsa.com/?p=50"
+  - "IMO, verification of the gross mass of a packed container: https://www.imo.org/en/OurWork/Safety/Pages/Verification-of-the-gross-mass.aspx"
+  - "APM Terminals, The World's Most Advanced STS Cranes: https://www.apmterminals.com/en/news/news-releases/2017/news/the-worlds-most-advanced"
+  - "ECT, 30 years since the first automated terminal: https://www.ect.nl/en/news/fast-forward/30-years-ago-ect-opened-very-first-automated-terminal-world"

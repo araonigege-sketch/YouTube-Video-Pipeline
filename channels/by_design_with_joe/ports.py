@@ -31,10 +31,10 @@ def _move(sh, ids, x, y, t, dur=1.0):
 
 def _zone_label(sh, text, sub, y0, y1, color, t):
     """A bracket down the right edge of a zone with its name and a short note."""
-    x = 1600
+    x = 1540
     sh.lines([[(x, y0), (x + 24, y0)], [(x + 24, y0), (x + 24, y1)], [(x + 24, y1), (x, y1)]], color, t, 0.5, w=4.4)
     ym = (y0 + y1) / 2
-    sh.text(text, x + 56, ym + 6, color, t + 0.4, size=64, weight=700)
+    sh.text(text, x + 50, ym + 6, color, t + 0.4, size=60, weight=700)
     if sub:
         sh.text(sub, x + 58, ym + 56, "graphite", t + 0.9, size=36, weight=600)
 
@@ -45,38 +45,38 @@ def p_zones(c, s, t0, t1):
     sh = Sheet(c, t0, t1, seed=s.get("seed", 501))
     tq, ty, tl_ = (_at(c, s.get(k, d), t0) for k, d in (("a_quay", 1.0), ("a_yard", 4.0), ("a_land", 7.0)))
     # water and the ship alongside
-    sh.hatch([(120, 150), (1560, 150), (1560, 330), (120, 330)], "blue", t0 + 0.2, 0.9, "right", op=0.35, solid=0.12)
+    sh.hatch([(120, 150), (1500, 150), (1500, 330), (120, 330)], "blue", t0 + 0.2, 0.9, "right", op=0.35, solid=0.12)
     hull = [(300, 210), (1330, 210), (1420, 250), (1330, 290), (300, 290), (300, 210)]
     sh.line(hull, "graphite", tq, 0.9, w=4.6)
     for k in range(14):
         x = 330 + k * 66
         colr = ("orange", "teal", "brown", "blue", "red")[k % 5]
         sh.hatch([(x, 282), (x, 218), (x + 58, 218), (x + 58, 282)], colr, tq + 0.6 + k * 0.05, 0.3, "up", op=0.5, solid=0.3, pen=False)
-    sh.line([(120, 345), (1560, 345)], "graphite", tq + 0.4, 0.6, w=6)        # the quay wall
+    sh.line([(120, 345), (1500, 345)], "graphite", tq + 0.4, 0.6, w=6)        # the quay wall
     for x in (430, 690, 950, 1210):                                                # ship-to-shore cranes, from above
         sh.rect(x - 16, 176, 32, 236, "red", tq + 1.2 + (x - 430) / 2600, 0.5, w=4)
     _zone_label(sh, "QUAY", "ships tie up", 150, 410, "red", tq + 0.2)
     # the yard: blocks of stacks
     for r, y in enumerate((470, 610)):
         for k in range(6):
-            x = 170 + k * 230
+            x = 150 + k * 225
             colr = ("orange", "teal", "brown", "blue", "ochre", "violet")[(k + r * 2) % 6]
             sh.rect(x, y, 200, 110, "graphite", ty + 0.1 + (k + r * 6) * 0.07, 0.35, w=3.2, pen=k % 2 == 0)
             sh.hatch([(x, y + 110), (x, y), (x + 200, y), (x + 200, y + 110)], colr, ty + 0.35 + (k + r * 6) * 0.07, 0.3, "up",
                      op=0.45, solid=0.25, pen=False)
     _zone_label(sh, "YARD", "containers wait", 460, 730, "orange", ty + 0.3)
     # the landside: gate, road and rail
-    sh.line([(120, 860), (1560, 860)], "graphite", tl_, 0.6, w=4)
-    sh.line([(120, 930), (1560, 930)], "graphite", tl_ + 0.3, 0.6, w=4)
+    sh.line([(120, 860), (1500, 860)], "graphite", tl_, 0.6, w=4)
+    sh.line([(120, 930), (1500, 930)], "graphite", tl_ + 0.3, 0.6, w=4)
     for k in range(5):                                                             # gate lanes
         x = 240 + k * 70
         sh.rect(x, 820, 18, 150, "teal", tl_ + 0.6 + k * 0.08, 0.3, w=3.4, pen=False)
     sh.text("gate", 330, 805, "teal", tl_ + 0.9, size=40, weight=700, anchor="middle")
     for x in (720, 980):                                                           # trucks on the road
         sh.rect(x, 872, 160, 46, "orange", tl_ + 1.0, 0.3, w=3.4, pen=False)
-    sh.lines([[(620, 990), (1560, 990)], [(620, 1012), (1560, 1012)]], "brown", tl_ + 0.8, 0.6, w=3)   # rail
+    sh.lines([[(620, 990), (1500, 990)], [(620, 1012), (1500, 1012)]], "brown", tl_ + 0.8, 0.6, w=3)   # rail
     for k in range(6):
-        x = 820 + k * 120
+        x = 800 + k * 112
         sh.rect(x, 978, 100, 26, "blue", tl_ + 1.2 + k * 0.05, 0.2, w=3, pen=False)
     sh.text("rail", 700, 1050, "brown", tl_ + 1.2, size=40, weight=700, anchor="middle")
     _zone_label(sh, "LANDSIDE", "trucks + trains", 790, 1030, "teal", tl_ + 0.3)
@@ -171,12 +171,13 @@ def p_restow(c, s, t0, t1):
     th = _at(c, s.get("a_hatch", 3.0), t0)
     _move(sh, hc, 620, -260, th, 1.2)
     tt = _at(c, s.get("a_trap", th + 3.0), t0)
-    sh.ring(960, bot - 10 - h / 2, w / 2 + 40, h / 2 + 30, "red", tt, 0.6, w=5)
+    trap = sh.ring(960, bot - 10 - h / 2, w / 2 + 40, h / 2 + 30, "red", tt, 0.6, w=5)
     tm = _at(c, s.get("a_move", tt + 3.0), t0)
     _move(sh, upp, -620, -220, tm, 1.1)
     _move(sh, mid, -620, -40, tm + 1.0, 1.1)
     to = _at(c, s.get("a_ours", tm + 2.4), t0)
     _move(sh, ours, 620, -280, to, 1.1)
+    sh.dim(f"#{trap}", to, 0, 0.3)
     tb = _at(c, s.get("a_back", to + 1.4), t0)
     _move(sh, mid, 0, 0, tb, 1.0)
     _move(sh, upp, 0, 2 * h + 20, tb + 0.9, 1.0)   # the top box ends up at the bottom
@@ -217,7 +218,7 @@ def p_stack(c, s, t0, t1):
         land_y = G - (k + 1) * h - k * 6          # landing slot k on the left
         orig_y = G - (4 - k) * h - (3 - k) * 6
         _move(sh, ids, -600, land_y - orig_y, ti, 1.0)
-        sh.text(str(k + 1), 180 + 0, land_y + h / 2 + 24, "red", ti + 1.0, size=72, weight=700, anchor="middle")
+        sh.text(str(k + 1), 120, land_y + h / 2 + 24, "red", ti + 1.0, size=72, weight=700, anchor="middle")
     tw = _at(c, s.get("a_waste", tm + 4.5), t0)
     sh.text("3 extra moves", 1290, 520, "red", tw, size=58, weight=700, rot=-2)
     sh.text("pure waste", 1300, 590, "red", tw + 0.6, size=58, weight=700, rot=-2)
