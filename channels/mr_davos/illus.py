@@ -838,6 +838,37 @@ def _mk(text, color):
     return re.sub(r"\*(.+?)\*", lambda m: f'<span style="color:{color}">{m.group(1)}</span>', esc(text))
 
 
+
+def _blip_rects(b, R):
+    """Radius-unit boxes (x0, y0, x1, y1) a scope blip covers with its symbol and data tag, at its start and end positions."""
+    sm = b.get("small")
+    fs = 22 if sm else 30
+    w = max(len(str(b.get("cs", ""))), 3) * fs * .62 / R
+    top, bot, off = (2.3 * fs + 26) / R, 22 / R, 40 / R
+    left = b.get("side", "right") == "left"
+    pts = [(b["x"], b["y"])]
+    if b.get("drift"):
+        pts.append((b["x"] + b["drift"][0], b["y"] + b["drift"][1]))
+    if b.get("to"):
+        pts.append((b["to"]["x"], b["to"]["y"]))
+    out = []
+    for x, y in pts:
+        out.append((x - 20 / R, y - 20 / R, x + 20 / R, y + 20 / R))
+        out.append((x - off - w, y - top, x - off, y - bot) if left else (x + off, y - top, x + off + w, y - bot))
+    if b.get("chip"):
+        cw = (len(b["chip"]["t"]) * 17 + 32) / R
+        ct, cb = (150 if not sm else 110) / R, (103 if not sm else 63) / R
+        for x, y in pts:
+            out.append((x - off - cw, y - ct, x - off, y - cb) if left else (x + off, y - ct, x + off + cw, y - cb))
+    if len(pts) > 1:  # the path between, as one loose box
+        xs, ys = [q[0] for q in pts], [q[1] for q in pts]
+        out.append((min(xs) - 20 / R, min(ys) - 20 / R, max(xs) + 20 / R, max(ys) + 20 / R))
+    return out
+
+
+def _hit(a, b, pad=.03):
+    return a[0] < b[2] + pad and b[0] < a[2] + pad and a[1] < b[3] + pad and b[1] < a[3] + pad
+
 def scope(c, s, t0, t1):
     """A radar scope seen the way a controller sees it: a sweep, range rings, blips with data tags.
     s.blips: [{x, y (-1..1 of the radius), cs, alt, color, at, side: left|right, drift: [dx, dy] (over the page),
@@ -894,16 +925,27 @@ def scope(c, s, t0, t1):
     sw = s.get("swarm")
     if sw:
         rnd = random.Random(sw.get("seed", 7))
+        taken = [r for b in blips for r in _blip_rects(b, R)] + [
+            (st["x"] - st["rx"], st["y"] - st["ry"], st["x"] + st["rx"], st["y"] + st["ry"]) for st in s.get("storms", [])]
         n = sw.get("n", 12)
-        k = 0
-        while k < n:
+        k = tries = 0
+        while k < n and tries < 20000:
+            tries += 1
             x, y = rnd.uniform(-.85, .85), rnd.uniform(-.85, .6)
-            if x * x + y * y > .72 or any((x - b["x"]) ** 2 + (y - b["y"]) ** 2 < .05 for b in blips):
+            cand = {"x": x, "y": y, "cs": "XX000", "small": True, "side": "right"}
+            for side in ("right", "left"):
+                cand["side"] = side
+                if not any(_hit(a, b2) for a in _blip_rects(cand, R) for b2 in taken):
+                    break
+            else:
                 continue
+            if x * x + y * y > .72:
+                continue
+            taken += _blip_rects(cand, R)
             alts = [f"{rnd.randint(8, 39) * 10:03d}" for _ in range(1 + len(sw.get("change", [])))]
             blips.append({"x": x, "y": y, "cs": f"{rnd.choice('ADJSU')}{rnd.choice('ALKWX')}{rnd.randint(11, 989)}",
                           "alt": alts[0], "alts": alts[1:], "color": sw.get("color", "c3"), "small": True,
-                          "at": sw["at"], "lag": k * sw.get("stagger", 0.12), "side": rnd.choice(["left", "right"]),
+                          "at": sw["at"], "lag": k * sw.get("stagger", 0.12), "side": cand["side"],
                           "drift": [rnd.uniform(-.06, .06), rnd.uniform(-.06, .06)], "_sw": True})
             k += 1
     html_b = []
@@ -1034,22 +1076,22 @@ def scope(c, s, t0, t1):
 
 def _jet(x, y, sc, color, gid):
     """Side profile of an airliner pointing right; (x, y) = nose-ish anchor, sc = scale (1 = 420 px long)."""
-    return (f'<g id="{gid}" transform="translate({x} {y}) scale({sc})" style="opacity:0">'
+    return (f'<g transform="translate({x} {y}) scale({sc})"><g id="{gid}" style="opacity:0">'
             f'<path d="M-420 -6 Q-418 -26 -386 -28 L-40 -32 Q20 -30 40 -8 Q22 10 -30 12 L-386 14 Q-418 14 -420 -6 Z" '
             f'fill="{color}" fill-opacity=".18" stroke="{color}" stroke-width="4"/>'
             f'<path d="M-392 -28 L-430 -118 L-380 -118 L-320 -30" fill="{color}" fill-opacity=".25" stroke="{color}" stroke-width="4"/>'
             f'<path d="M-170 4 L-230 44 L-196 44 L-110 6" fill="{color}" fill-opacity=".25" stroke="{color}" stroke-width="4"/>'
             f'<rect x="-205" y="8" width="62" height="22" rx="11" fill="{color}" fill-opacity=".35" stroke="{color}" stroke-width="3"/>'
-            f'<path d="M-6 -22 L18 -20" stroke="{color}" stroke-width="5"/></g>')
+            f'<path d="M-6 -22 L18 -20" stroke="{color}" stroke-width="5"/></g></g>')
 
 
 def _prop(x, y, sc, color, gid):
     """Side profile of a small high-wing propeller plane pointing right."""
-    return (f'<g id="{gid}" transform="translate({x} {y}) scale({sc})" style="opacity:0">'
+    return (f'<g transform="translate({x} {y}) scale({sc})"><g id="{gid}" style="opacity:0">'
             f'<path d="M-200 -4 L-60 -14 Q0 -20 18 -2 Q4 12 -60 12 L-200 4 Z" fill="{color}" fill-opacity=".2" stroke="{color}" stroke-width="5"/>'
             f'<path d="M-196 -2 L-222 -60 L-196 -60 L-160 -8" fill="{color}" fill-opacity=".25" stroke="{color}" stroke-width="5"/>'
             f'<path d="M-110 -20 L-20 -20" stroke="{color}" stroke-width="9"/><path d="M22 -26 L22 22" stroke="{color}" stroke-width="5"/>'
-            f'<path d="M-70 12 L-80 34 M-40 12 L-30 34" stroke="{color}" stroke-width="4"/></g>')
+            f'<path d="M-70 12 L-80 34 M-40 12 L-30 34" stroke="{color}" stroke-width="4"/></g></g>')
 
 
 def wake(c, s, t0, t1):
