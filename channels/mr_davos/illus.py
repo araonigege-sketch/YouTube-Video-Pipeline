@@ -830,3 +830,327 @@ def tries(c, s, t0, t1):
         c.tw(f'tl.to("#{gid}t{n - 1} div",{{color:"#0B0D10",duration:0.3}},{tw_:.3f});')
     if s.get("note"):
         c.rise(f"#{gid}N", _at(c, s["note"]["at"], t0), 0.6, 14)
+
+
+# ---------------------------------------------------------------- ep6: air traffic control
+def _mk(text, color):
+    import re
+    return re.sub(r"\*(.+?)\*", lambda m: f'<span style="color:{color}">{m.group(1)}</span>', esc(text))
+
+
+def scope(c, s, t0, t1):
+    """A radar scope seen the way a controller sees it: a sweep, range rings, blips with data tags.
+    s.blips: [{x, y (-1..1 of the radius), cs, alt, color, at, side: left|right, drift: [dx, dy] (over the page),
+               to: {x, y, at, d}, alt_to: [{t, at, color}], chip: {t, at, color}, ring: {r, t, at, color},
+               hl: [phrase, ...], out: phrase, small: bool}]
+    s.storms: [{x, y, rx, ry, at}]; s.paths: [{from: [x, y], to: [x, y], at, color, label}] (prediction lines);
+    s.swarm: {n, at, seed, stagger, change: [phrase|secs, ...]} (extra traffic with changing altitudes);
+    s.notes: [{t, sub, at, side, y, color}] callouts beside the scope; s.ask: {t, at}; s.title; s.dim: {at, keep: [k]}."""
+    import math
+    import random
+    p = c.p
+    gid = c.nid("sc")
+    cx, cy, R = 960, 540, s.get("r", 400)
+    X = lambda v: cx + v * R
+    Y = lambda v: cy + v * R
+    col = lambda k, d="c3": p.get(k or d, k or p[d])
+    dur = max(0.5, t1 - t0)
+    # --- scope body
+    ang = math.radians(38)
+    wedge = (f'M{cx} {cy} L{cx} {cy - R} A{R} {R} 0 0 1 {cx + R * math.sin(ang):.1f} {cy - R * math.cos(ang):.1f} Z')
+    rings = "".join(f'<circle cx="{cx}" cy="{cy}" r="{R * f:.0f}" stroke="{p["c3"]}" stroke-opacity="{o}" stroke-width="2"'
+                    f'{" stroke-dasharray=\"6 10\"" if f < 1 else ""}/>' for f, o in ((1 / 3, .16), (2 / 3, .16), (1, .45)))
+    ticks = "".join(f'<path d="M{cx + (R - 14) * math.sin(math.radians(a)):.1f} {cy - (R - 14) * math.cos(math.radians(a)):.1f} '
+                    f'L{cx + R * math.sin(math.radians(a)):.1f} {cy - R * math.cos(math.radians(a)):.1f}" stroke="{p["c3"]}" '
+                    f'stroke-opacity=".5" stroke-width="2"/>' for a in range(0, 360, 10))
+    body = (f'<svg id="{gid}S" viewBox="0 0 1920 1080" width="1920" height="1080" style="position:absolute;inset:0;opacity:0">'
+            f'<defs><radialGradient id="{gid}g" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="{p["c3"]}" stop-opacity=".10"/>'
+            f'<stop offset="1" stop-color="{p["c3"]}" stop-opacity=".02"/></radialGradient>'
+            f'<linearGradient id="{gid}w" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{p["c3"]}" stop-opacity=".0"/>'
+            f'<stop offset="1" stop-color="{p["c3"]}" stop-opacity=".22"/></linearGradient></defs>'
+            f'<circle cx="{cx}" cy="{cy}" r="{R}" fill="url(#{gid}g)"/>{rings}{ticks}'
+            f'<path d="M{cx - R} {cy} L{cx + R} {cy} M{cx} {cy - R} L{cx} {cy + R}" stroke="{p["c3"]}" stroke-opacity=".10" stroke-width="2"/>'
+            f'<g id="{gid}sw" style="transform-origin:{cx}px {cy}px"><path d="{wedge}" fill="url(#{gid}w)" transform="rotate(-38 {cx} {cy})"/>'
+            f'<path d="M{cx} {cy} L{cx} {cy - R}" stroke="{p["c3"]}" stroke-opacity=".7" stroke-width="3"/></g></svg>')
+    storms = ""
+    for k, st in enumerate(s.get("storms", [])):
+        rx, ry = st.get("rx", .22) * R, st.get("ry", .14) * R
+        storms += (f'<div id="{gid}st{k}" style="position:absolute;left:{X(st["x"]) - rx:.0f}px;top:{Y(st["y"]) - ry:.0f}px;'
+                   f'width:{2 * rx:.0f}px;height:{2 * ry:.0f}px;border-radius:50%;opacity:0;filter:blur(10px);transform:rotate({st.get("rot", -18)}deg);'
+                   f'background:radial-gradient(closest-side,{p["c4"]}cc,{p["c5"]}66 55%,transparent)"></div>')
+    paths = ""
+    for k, pa in enumerate(s.get("paths", [])):
+        (x0, y0), (x1, y1) = pa["from"], pa["to"]
+        cc = col(pa.get("color"), "c4")
+        paths += (f'<svg id="{gid}p{k}" viewBox="0 0 1920 1080" width="1920" height="1080" style="position:absolute;inset:0;opacity:0">'
+                  f'<path d="M{X(x0):.0f} {Y(y0):.0f} L{X(x1):.0f} {Y(y1):.0f}" stroke="{cc}" stroke-width="4" stroke-dasharray="14 12"/>'
+                  + (f'<circle cx="{X(x1):.0f}" cy="{Y(y1):.0f}" r="26" stroke="{cc}" stroke-width="4"/>' if pa.get("mark", True) else "")
+                  + '</svg>')
+        if pa.get("label"):
+            paths += (f'<div id="{gid}pl{k}" style="position:absolute;left:{X(x1) + 38:.0f}px;top:{Y(y1) - 24:.0f}px;opacity:0;'
+                      f'font-family:\'Inter Display\';font-weight:900;font-size:40px;color:{cc};white-space:nowrap">{esc(pa["label"])}</div>')
+    # --- blips
+    blips = list(s.get("blips", []))
+    sw = s.get("swarm")
+    if sw:
+        rnd = random.Random(sw.get("seed", 7))
+        n = sw.get("n", 12)
+        k = 0
+        while k < n:
+            x, y = rnd.uniform(-.85, .85), rnd.uniform(-.85, .6)
+            if x * x + y * y > .72 or any((x - b["x"]) ** 2 + (y - b["y"]) ** 2 < .05 for b in blips):
+                continue
+            alts = [f"{rnd.randint(8, 39) * 10:03d}" for _ in range(1 + len(sw.get("change", [])))]
+            blips.append({"x": x, "y": y, "cs": f"{rnd.choice('ADJSU')}{rnd.choice('ALKWX')}{rnd.randint(11, 989)}",
+                          "alt": alts[0], "alts": alts[1:], "color": sw.get("color", "c3"), "small": True,
+                          "at": sw["at"], "lag": k * sw.get("stagger", 0.12), "side": rnd.choice(["left", "right"]),
+                          "drift": [rnd.uniform(-.06, .06), rnd.uniform(-.06, .06)], "_sw": True})
+            k += 1
+    html_b = []
+    for k, b in enumerate(blips):
+        cc = col(b.get("color"))
+        sm = b.get("small")
+        fs, sz = (22, 14) if sm else (30, 22)
+        left = b.get("side", "right") == "left"
+        lx = -44 if left else 44
+        tag_pos = (f'right:{44}px;text-align:right' if left else f'left:{44}px')
+        leader = (f'<svg viewBox="-60 -60 120 120" width="120" height="120" style="position:absolute;left:-60px;top:-60px;overflow:visible">'
+                  f'<path d="M{-12 if left else 12} -12 L{lx * .8:.0f} {-34 if not sm else -26}" stroke="{cc}" stroke-width="2"/></svg>')
+        alts = "".join(f'<div class="a a{j + 1}" style="position:absolute;left:0;right:0;top:0;opacity:0">{esc(a)}</div>'
+                       for j, a in enumerate(b.get("alts", [])))
+        alt_to = "".join(f'<div class="t t{j}" style="position:absolute;{"right:0" if left else "left:0"};top:0;opacity:0;white-space:nowrap;'
+                         f'color:{col(a.get("color"), "accent")}">{_mk(a["t"], p["accent"])}</div>'
+                         for j, a in enumerate(b.get("alt_to", [])))
+        ring = ""
+        if b.get("ring"):
+            rg = b["ring"]
+            rr = rg["r"] * R
+            rc = col(rg.get("color"), "c1")
+            ring = (f'<svg class="ring" viewBox="0 0 10 10" style="position:absolute;left:{-rr:.0f}px;top:{-rr:.0f}px;width:{2 * rr:.0f}px;'
+                    f'height:{2 * rr:.0f}px;overflow:visible;opacity:0"><circle cx="5" cy="5" r="5" stroke="{rc}" stroke-width=".08" '
+                    f'stroke-dasharray=".35 .25" fill="{rc}" fill-opacity=".06"/></svg>'
+                    f'<div class="rl" style="position:absolute;left:{rr * .72 + 12:.0f}px;top:{rr * .72:.0f}px;opacity:0;white-space:nowrap;'
+                    f'font-family:\'Inter Display\';font-weight:900;font-size:36px;color:{rc}">{esc(rg.get("t", ""))}</div>')
+        chip = ""
+        if b.get("chip"):
+            ch = b["chip"]
+            chc = col(ch.get("color"), "accent")
+            chip = (f'<div class="chip" style="position:absolute;{tag_pos};top:{-150 if not sm else -110}px;opacity:0;white-space:nowrap;'
+                    f'padding:8px 16px;border-radius:10px;background:{chc};color:#0B0D10;font-weight:800;font-size:26px;letter-spacing:.04em">'
+                    f'{esc(ch["t"])}</div>')
+        html_b.append(
+            f'<div id="{gid}b{k}" style="position:absolute;left:{X(b["x"]):.0f}px;top:{Y(b["y"]):.0f}px;width:0;height:0;opacity:0">'
+            f'{ring}<div class="sym" style="position:absolute;left:{-sz / 2:.0f}px;top:{-sz / 2:.0f}px;width:{sz}px;height:{sz}px;'
+            f'border:3px solid {cc};border-radius:3px;background:{cc}33;box-shadow:0 0 16px {cc}"></div>{leader}'
+            f'<div class="tag" style="position:absolute;{tag_pos};top:{-(2.3 * fs) - 26:.0f}px;font-weight:700;font-size:{fs}px;'
+            f'line-height:1.15;color:{cc};white-space:nowrap;font-variant-numeric:tabular-nums;letter-spacing:.03em">'
+            f'<div>{esc(b.get("cs", ""))}</div><div style="position:relative"><div class="a a0">{esc(b.get("alt", ""))}</div>'
+            f'{alts}{alt_to}</div></div>{chip}</div>')
+    notes = ""
+    for k, nd in enumerate(s.get("notes", [])):
+        right = nd.get("side", "left") == "right"
+        nc = col(nd.get("color"), "accent")
+        notes += (f'<div id="{gid}n{k}" style="position:absolute;{"left:1420px;right:60px" if right else "left:60px;right:1420px"};'
+                  f'top:{nd.get("y", 380)}px;text-align:{"left" if right else "right"};opacity:0">'
+                  f'<div style="font-family:\'Inter Display\';font-weight:900;font-size:{nd.get("size", 72)}px;line-height:1;color:{nc}">'
+                  f'{_mk(nd["t"], p["accent"])}</div><div style="font-weight:600;font-size:24px;letter-spacing:.16em;'
+                  f'text-transform:uppercase;color:#E8E6E1;margin-top:14px;line-height:1.35">{esc(nd.get("sub", ""))}</div></div>')
+    top = ""
+    if s.get("title"):
+        top += (f'<div id="{gid}T" style="position:absolute;left:0;right:0;top:56px;text-align:center;font-weight:600;font-size:28px;'
+                f'letter-spacing:.28em;text-transform:uppercase;color:#C9CCD1;opacity:0">{esc(s["title"])}</div>')
+    if s.get("ask"):
+        top += (f'<div id="{gid}Q" style="position:absolute;left:0;right:0;top:40px;text-align:center;font-family:\'Inter Display\';'
+                f'font-weight:900;font-size:64px;color:#F4F2EE;opacity:0">{_mk(s["ask"]["t"], p["accent"])}</div>')
+    c.add(gid, t0, t1, c.stage() + body + storms + paths + "".join(html_b) + notes + top, z=10, cls="page")
+    # --- motion
+    c.tw(f'tl.to("#{gid}S",{{opacity:1,duration:0.5}},{t0:.3f});')
+    c.tw(f'tl.fromTo("#{gid}sw",{{rotation:0}},{{rotation:{360 * dur / 4.0:.1f},duration:{dur:.3f},ease:"none"}},{t0:.3f});')
+    if s.get("title"):
+        c.rise(f"#{gid}T", t0, 0.5, 10, 0.1)
+    if s.get("ask"):
+        c.rise(f"#{gid}Q", _at(c, s["ask"]["at"], t0), 0.5, 16)
+    for k, st in enumerate(s.get("storms", [])):
+        ta = _at(c, st["at"], t0)
+        c.tw(f'tl.fromTo("#{gid}st{k}",{{opacity:0,scale:.6}},{{opacity:.95,scale:1,duration:1.2,ease:"power2.out"}},{ta:.3f});')
+        c.tw(f'tl.to("#{gid}st{k}",{{x:{st.get("dx", 30)},duration:{max(0.5, t1 - ta):.3f},ease:"none"}},{ta:.3f});')
+    for k, pa in enumerate(s.get("paths", [])):
+        ta = _at(c, pa["at"], t0)
+        c.tw(f'tl.fromTo("#{gid}p{k}",{{opacity:0}},{{opacity:1,duration:0.6}},{ta:.3f});')
+        if pa.get("label"):
+            c.rise(f"#{gid}pl{k}", ta + 0.3, 0.4, 10)
+        if pa.get("out"):
+            c.tw(f'tl.to("#{gid}p{k},#{gid}pl{k}",{{opacity:0,duration:0.4}},{_at(c, pa["out"], t0):.3f});')
+    for k, b in enumerate(blips):
+        sel = f"#{gid}b{k}"
+        ta = _at(c, b["at"], t0) + b.get("lag", 0)
+        c.tw(f'tl.fromTo("{sel}",{{opacity:0,scale:.4}},{{opacity:1,scale:1,duration:0.35,ease:"back.out(2)"}},{ta:.3f});')
+        if b.get("drift"):
+            dx, dy = b["drift"]
+            c.tw(f'tl.to("{sel}",{{x:{dx * R:.0f},y:{dy * R:.0f},duration:{max(0.5, t1 - ta):.3f},ease:"none"}},{ta:.3f});')
+        if b.get("to"):
+            tt = b["to"]
+            tb = _at(c, tt["at"], t0)
+            c.tw(f'tl.to("{sel}",{{x:{(tt["x"] - b["x"]) * R:.0f},y:{(tt["y"] - b["y"]) * R:.0f},'
+                 f'duration:{tt.get("d", max(0.5, t1 - tb)):.3f},ease:"{tt.get("ease", "none")}"}},{tb:.3f});')
+        for j, at_ in enumerate(b.get("alts_at", [])):
+            pass
+        if b.get("_sw"):
+            for j, chg in enumerate(sw.get("change", [])):
+                tc = _at(c, chg, t0) + b.get("lag", 0) * 0.5
+                c.tw(f'tl.to("{sel} .a{j}",{{opacity:0,duration:0.15}},{tc:.3f});')
+                c.tw(f'tl.to("{sel} .a{j + 1}",{{opacity:1,duration:0.15}},{tc + 0.1:.3f});')
+        last = f"{sel} .a0"
+        for j, a in enumerate(b.get("alt_to", [])):
+            tc = _at(c, a["at"], t0)
+            c.tw(f'tl.to("{last}",{{opacity:0,duration:0.2}},{tc:.3f});')
+            c.tw(f'tl.fromTo("{sel} .t{j}",{{opacity:0,scale:1.3}},{{opacity:1,scale:1,duration:0.35,ease:"back.out(2)"}},{tc + 0.1:.3f});')
+            last = f"{sel} .t{j}"
+        if b.get("chip"):
+            tc = _at(c, b["chip"]["at"], t0)
+            c.tw(f'tl.fromTo("{sel} .chip",{{opacity:0,y:10}},{{opacity:1,y:0,duration:0.35,ease:"back.out(2)"}},{tc:.3f});')
+            if b["chip"].get("out"):
+                c.tw(f'tl.to("{sel} .chip",{{opacity:0,duration:0.3}},{_at(c, b["chip"]["out"], t0):.3f});')
+        if b.get("ring"):
+            tc = _at(c, b["ring"]["at"], t0)
+            c.tw(f'tl.fromTo("{sel} .ring",{{opacity:0,scale:.2}},{{opacity:1,scale:1,duration:0.7,ease:"power3.out"}},{tc:.3f});')
+            c.tw(f'tl.fromTo("{sel} .rl",{{opacity:0}},{{opacity:1,duration:0.4}},{tc + 0.4:.3f});')
+        for h in b.get("hl", []):
+            th = _at(c, h, t0)
+            c.tw(f'tl.fromTo("{sel} .sym",{{scale:1}},{{scale:1.8,duration:0.3,yoyo:true,repeat:3,ease:"sine.inOut"}},{th:.3f});')
+        if b.get("out"):
+            c.tw(f'tl.to("{sel}",{{opacity:0,duration:0.4}},{_at(c, b["out"], t0):.3f});')
+    if s.get("dim"):
+        td = _at(c, s["dim"]["at"], t0)
+        keep = set(s["dim"].get("keep", []))
+        ids = [f"#{gid}b{k}" for k in range(len(blips)) if k not in keep]
+        if ids:
+            c.tw(f'tl.to("{",".join(ids)}",{{opacity:0.25,duration:0.5}},{td:.3f});')
+    for k, nd in enumerate(s.get("notes", [])):
+        c.rise(f"#{gid}n{k}", _at(c, nd["at"], t0), 0.5, 16)
+        if nd.get("out"):
+            c.tw(f'tl.to("#{gid}n{k}",{{opacity:0,duration:0.35}},{_at(c, nd["out"], t0):.3f});')
+
+
+def _jet(x, y, sc, color, gid):
+    """Side profile of an airliner pointing right; (x, y) = nose-ish anchor, sc = scale (1 = 420 px long)."""
+    return (f'<g id="{gid}" transform="translate({x} {y}) scale({sc})" style="opacity:0">'
+            f'<path d="M-420 -6 Q-418 -26 -386 -28 L-40 -32 Q20 -30 40 -8 Q22 10 -30 12 L-386 14 Q-418 14 -420 -6 Z" '
+            f'fill="{color}" fill-opacity=".18" stroke="{color}" stroke-width="4"/>'
+            f'<path d="M-392 -28 L-430 -118 L-380 -118 L-320 -30" fill="{color}" fill-opacity=".25" stroke="{color}" stroke-width="4"/>'
+            f'<path d="M-170 4 L-230 44 L-196 44 L-110 6" fill="{color}" fill-opacity=".25" stroke="{color}" stroke-width="4"/>'
+            f'<rect x="-205" y="8" width="62" height="22" rx="11" fill="{color}" fill-opacity=".35" stroke="{color}" stroke-width="3"/>'
+            f'<path d="M-6 -22 L18 -20" stroke="{color}" stroke-width="5"/></g>')
+
+
+def _prop(x, y, sc, color, gid):
+    """Side profile of a small high-wing propeller plane pointing right."""
+    return (f'<g id="{gid}" transform="translate({x} {y}) scale({sc})" style="opacity:0">'
+            f'<path d="M-200 -4 L-60 -14 Q0 -20 18 -2 Q4 12 -60 12 L-200 4 Z" fill="{color}" fill-opacity=".2" stroke="{color}" stroke-width="5"/>'
+            f'<path d="M-196 -2 L-222 -60 L-196 -60 L-160 -8" fill="{color}" fill-opacity=".25" stroke="{color}" stroke-width="5"/>'
+            f'<path d="M-110 -20 L-20 -20" stroke="{color}" stroke-width="9"/><path d="M22 -26 L22 22" stroke="{color}" stroke-width="5"/>'
+            f'<path d="M-70 12 L-80 34 M-40 12 L-30 34" stroke="{color}" stroke-width="4"/></g>')
+
+
+def wake(c, s, t0, t1):
+    """Wake turbulence, side view: a heavy jet trailing twin vortices, a small plane held back by s.gap.
+    s.heavy {t, at}; s.wake_at; s.small {t, at}; s.gap {t, sub, at}; s.title."""
+    import math
+    p = c.p
+    gid = c.nid("wk")
+    hx, hy, py = 1640, 430, 520
+    sx = 470
+    spirals = ""
+    for k in range(7):
+        cx_, cy_ = hx - 470 - k * 120, hy + 30 + k * 10
+        r0 = 34 + k * 5
+        pts = []
+        for i in range(0, 200):
+            a = i / 200 * 2.6 * 2 * math.pi
+            r = r0 * (0.15 + 0.85 * i / 200)
+            pts.append(f"{cx_ + r * math.cos(a):.1f} {cy_ + r * math.sin(a) * 0.8:.1f}")
+        op = 0.95 - k * 0.11
+        spirals += (f'<g class="vx" style="transform-origin:{cx_}px {cy_}px"><path d="M{" L".join(pts)}" stroke="{p["c1"]}" '
+                    f'stroke-width="3.5" stroke-opacity="{op:.2f}" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></g>')
+    gy = py + 150
+    gap = (f'<g id="{gid}G" style="opacity:0"><path d="M{sx + 30} {gy} L{hx - 440} {gy}" stroke="{p["accent"]}" stroke-width="4"/>'
+           f'<path d="M{sx + 30} {gy - 18} L{sx + 30} {gy + 18} M{hx - 440} {gy - 18} L{hx - 440} {gy + 18}" stroke="{p["accent"]}" stroke-width="4"/></g>')
+    svg = (f'<svg viewBox="0 0 1920 1080" width="1920" height="1080" style="position:absolute;inset:0">'
+           f'<path id="{gid}H" d="M80 {hy + 2} L1840 {hy + 2}" stroke="rgba(244,242,238,.08)" stroke-width="2" stroke-dasharray="8 14"/>'
+           f'<g id="{gid}V" style="opacity:0">{spirals}</g>{gap}'
+           f'{_jet(hx, hy, 1.0, p["text"], gid + "J")}{_prop(sx, py, 0.9, p["c3"], gid + "P")}</svg>')
+    labs = ""
+    for key, x_, y_, colr in (("heavy", hx - 260, hy - 210, p["text"]), ("small", sx - 130, py - 150, p["c3"])):
+        if s.get(key):
+            labs += (f'<div id="{gid}{key}" style="position:absolute;left:{x_ - 200}px;width:400px;top:{y_}px;text-align:center;opacity:0;'
+                     f'font-weight:700;font-size:26px;letter-spacing:.18em;text-transform:uppercase;color:{colr}">{esc(s[key]["t"])}</div>')
+    if s.get("gap"):
+        g = s["gap"]
+        labs += (f'<div id="{gid}g" style="position:absolute;left:{sx + 30}px;width:{hx - 470 - sx}px;top:{gy + 28}px;text-align:center;opacity:0">'
+                 f'<span style="font-family:\'Inter Display\';font-weight:900;font-size:76px;color:{p["accent"]}">{esc(g["t"])}</span>'
+                 f'<div style="font-weight:600;font-size:24px;letter-spacing:.16em;text-transform:uppercase;color:#E8E6E1;margin-top:6px">'
+                 f'{esc(g.get("sub", ""))}</div></div>')
+    title = (f'<div id="{gid}T" style="position:absolute;left:0;right:0;top:96px;text-align:center;font-weight:600;font-size:30px;'
+             f'letter-spacing:.28em;text-transform:uppercase;color:#C9CCD1;opacity:0">{esc(s.get("title", ""))}</div>')
+    c.add(gid, t0, t1, c.stage() + svg + labs + title, z=10, cls="page")
+    c.rise(f"#{gid}T", t0, 0.5, 10, 0.1)
+    th = _at(c, s["heavy"]["at"], t0) if s.get("heavy") else t0 + 0.2
+    c.tw(f'tl.fromTo("#{gid}J",{{opacity:0,x:-120}},{{opacity:1,x:0,duration:1.0,ease:"power3.out"}},{th:.3f});')
+    c.tw(f'tl.to("#{gid}J",{{x:40,duration:{max(0.5, t1 - th - 1):.3f},ease:"none"}},{th + 1:.3f});')
+    if s.get("heavy"):
+        c.rise(f"#{gid}heavy", th + 0.3, 0.4, 10)
+    tv = _at(c, s.get("wake_at", 1.2), t0)
+    c.tw(f'tl.to("#{gid}V",{{opacity:1,duration:0.3}},{tv:.3f});')
+    c.tw(f'tl.to("#{gid}V .vx path",{{strokeDashoffset:0,duration:1.4,ease:"power2.out",stagger:0.12}},{tv:.3f});')
+    c.tw(f'tl.to("#{gid}V .vx",{{rotation:-720,duration:{max(1, t1 - tv):.3f},ease:"none"}},{tv:.3f});')
+    if s.get("small"):
+        ts = _at(c, s["small"]["at"], t0)
+        c.tw(f'tl.fromTo("#{gid}P",{{opacity:0,x:-160}},{{opacity:1,x:0,duration:1.0,ease:"power3.out"}},{ts:.3f});')
+        c.rise(f"#{gid}small", ts + 0.3, 0.4, 10)
+    if s.get("gap"):
+        tg = _at(c, s["gap"]["at"], t0)
+        c.tw(f'tl.fromTo("#{gid}G",{{opacity:0,scaleX:0,transformOrigin:"100% 50%"}},{{opacity:1,scaleX:1,duration:0.8,ease:"power3.out"}},{tg:.3f});')
+        c.rise(f"#{gid}g", tg + 0.4, 0.5, 14)
+
+
+def radio(c, s, t0, t1):
+    """A radio exchange as chat bubbles: controller on the left (c1), pilot on the right (c3).
+    s.lines: [{who: ctl|pilot, t: "…*accent*…", at, color, mark: ok|x, mark_at, dim_at}]; s.title; s.who: {ctl, pilot} labels."""
+    p = c.p
+    gid = c.nid("rd")
+    L = s["lines"]
+    who = s.get("who", {"ctl": "Controller", "pilot": "Pilot"})
+    y0, gap = s.get("y0", 210), s.get("gap", 175)
+    out = []
+    for k, ln in enumerate(L):
+        pilot = ln["who"] == "pilot"
+        cc = p.get(ln.get("color") or ("c3" if pilot else "c1"))
+        y = y0 + k * gap
+        side = "right:170px" if pilot else "left:170px"
+        mark = ""
+        if ln.get("mark"):
+            ok = ln["mark"] == "ok"
+            mc = p["c3"] if ok else p["c4"]
+            d = "M16 54 L40 78 L86 24" if ok else "M22 22 L78 78 M78 22 L22 78"
+            mark = (f'<svg class="mk" viewBox="0 0 100 100" style="position:absolute;{"left:-96px" if pilot else "right:-96px"};top:50%;'
+                    f'margin-top:-36px;width:72px;height:72px;opacity:0"><circle cx="50" cy="50" r="46" fill="{mc}"/>'
+                    f'<path d="{d}" stroke="#0B0D10" stroke-width="12" stroke-linecap="round" fill="none"/></svg>')
+        out.append(
+            f'<div id="{gid}l{k}" style="position:absolute;{side};top:{y}px;max-width:1240px;opacity:0">'
+            f'<div style="font-weight:700;font-size:22px;letter-spacing:.2em;text-transform:uppercase;color:{cc};'
+            f'text-align:{"right" if pilot else "left"};margin-bottom:10px">{esc(who["pilot" if pilot else "ctl"])}</div>'
+            f'<div style="position:relative;padding:24px 34px;border-radius:26px;{"border-top-right-radius:6px" if pilot else "border-top-left-radius:6px"};'
+            f'background:{cc}1f;border:3px solid {cc};font-weight:600;font-size:42px;line-height:1.25;color:#F4F2EE">'
+            f'{_mk(ln["t"], p["accent"])}{mark}</div></div>')
+    title = (f'<div id="{gid}T" style="position:absolute;left:0;right:0;top:96px;text-align:center;font-weight:600;font-size:30px;'
+             f'letter-spacing:.28em;text-transform:uppercase;color:#C9CCD1;opacity:0">{esc(s.get("title", ""))}</div>')
+    c.add(gid, t0, t1, c.stage() + title + "".join(out), z=10, cls="page")
+    c.rise(f"#{gid}T", t0, 0.5, 10, 0.1)
+    for k, ln in enumerate(L):
+        ta = _at(c, ln["at"], t0)
+        c.tw(f'tl.fromTo("#{gid}l{k}",{{opacity:0,y:24,scale:.96}},{{opacity:1,y:0,scale:1,duration:0.45,ease:"back.out(1.6)"}},{ta:.3f});')
+        if ln.get("mark"):
+            c.tw(f'tl.fromTo("#{gid}l{k} .mk",{{opacity:0,scale:.3}},{{opacity:1,scale:1,duration:0.4,ease:"back.out(2.4)"}},'
+                 f'{_at(c, ln.get("mark_at", ln["at"]), t0) + (0 if ln.get("mark_at") else 0.6):.3f});')
+        if ln.get("dim_at"):
+            c.tw(f'tl.to("#{gid}l{k}",{{opacity:0.35,duration:0.4}},{_at(c, ln["dim_at"], t0):.3f});')
