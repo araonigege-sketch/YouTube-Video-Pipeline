@@ -13,9 +13,9 @@ shots:
     page: illus
     name: scope
     blips:
-      - {x: -0.75, y: -0.05, cs: "AAL31", alt: "350", at: "Two passenger jets", to: {x: -0.3, y: -0.05, at: "Two passenger jets", d: 24},
+      - {x: -0.75, y: -0.05, cs: "AAL31", alt: "350", side: left, at: "Two passenger jets", to: {x: -0.3, y: -0.05, at: "Two passenger jets", d: 24},
          hl: ["at the same altitude"], chip: {t: "CLIMB ↑", at: "Tell one of them to climb"}}
-      - {x: 0.75, y: -0.05, cs: "UAL72", alt: "350", side: left, at: "Two passenger jets", to: {x: 0.3, y: -0.05, at: "Two passenger jets", d: 24},
+      - {x: 0.75, y: -0.05, cs: "UAL72", alt: "350", at: "Two passenger jets", to: {x: 0.3, y: -0.05, at: "Two passenger jets", d: 24},
          hl: ["at the same altitude"]}
       - {x: -0.4, y: -0.5, cs: "DAL5", alt: "370", color: c1, at: "another plane above it", drift: [0.12, 0]}
       - {x: -0.5, y: 0.35, cs: "SWA9", alt: "330", color: c1, at: "And one below it", drift: [0.1, -0.02]}
@@ -373,9 +373,9 @@ shots:
     page: illus
     name: scope
     blips:
-      - {x: -0.6, y: -0.05, cs: "AAL31", alt: "350", at: 0.2, to: {x: -0.2, y: -0.05, at: 0.2, d: 7},
+      - {x: -0.6, y: -0.05, cs: "AAL31", alt: "350", side: left, at: 0.2, to: {x: -0.2, y: -0.05, at: 0.2, d: 7},
          alt_to: [{t: "370", at: "Somewhere, someone", color: accent}], chip: {t: "CLIMB ↑", at: "Somewhere, someone"}}
-      - {x: 0.6, y: -0.05, cs: "UAL72", alt: "350", side: left, at: 0.2, to: {x: 0.2, y: -0.05, at: 0.2, d: 7}}
+      - {x: 0.6, y: -0.05, cs: "UAL72", alt: "350", at: 0.2, to: {x: 0.2, y: -0.05, at: 0.2, d: 7}}
   - {at: "So, which would you rather", src: yt/yt_1R8AydYE5FM.mp4, from: 183, move: none}
   - {at: "or the person managing", src: yt/yt_Em23PYhuwQE.mp4, from: 73.5, move: none}
   - {at: "Tell me in the comments", src: yt/yt_DmpDa6x105M.mp4, from: 100, move: none}
