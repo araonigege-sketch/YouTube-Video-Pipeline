@@ -877,7 +877,9 @@ def scope(c, s, t0, t1):
                hl: [phrase, ...], out: phrase, small: bool}]
     s.storms: [{x, y, rx, ry, at}]; s.paths: [{from: [x, y], to: [x, y], at, color, label}] (prediction lines);
     s.swarm: {n, at, seed, stagger, change: [phrase|secs, ...]} (extra traffic with changing altitudes);
-    s.notes: [{t, sub, at, side, y, color}] callouts beside the scope; s.ask: {t, at}; s.title; s.dim: {at, keep: [k]}."""
+    s.notes: [{t, sub, at, side, y, color}] callouts beside the scope; s.ask: {t, at}; s.title; s.dim: {at, keep: [k]}.
+    s.clock / s.clock_to (phrase or seconds): run this page on a longer clock, so one scope can be cut up between
+    footage and pick up where it was: every anchor and motion is timed from `clock` to `clock_to`, not from this page."""
     import math
     import random
     p = c.p
@@ -886,7 +888,9 @@ def scope(c, s, t0, t1):
     X = lambda v: cx + float(v) * R
     Y = lambda v: cy + float(v) * R
     col = lambda k, d="c3": p.get(k or d, k or p[d])
-    dur = max(0.5, t1 - t0)
+    T0 = _at(c, s["clock"], 0.0) if s.get("clock") is not None else t0   # the scope's own clock (see s.clock)
+    T1 = _at(c, s["clock_to"], T0) if s.get("clock_to") is not None else t1
+    dur = max(0.5, T1 - T0)
     # --- scope body
     ang = math.radians(38)
     wedge = (f'M{cx} {cy} L{cx} {cy - R} A{R} {R} 0 0 1 {cx + R * math.sin(ang):.1f} {cy - R * math.cos(ang):.1f} Z')
@@ -1009,72 +1013,72 @@ def scope(c, s, t0, t1):
                 f'font-weight:900;font-size:64px;color:#F4F2EE;opacity:0">{_mk(s["ask"]["t"], p["accent"])}</div>')
     c.add(gid, t0, t1, c.stage() + body + storms + paths + "".join(html_b) + notes + top, z=10, cls="page")
     # --- motion
-    c.tw(f'tl.to("#{gid}S",{{opacity:1,duration:0.5}},{t0:.3f});')
-    c.tw(f'tl.fromTo("#{gid}sw",{{rotation:0,svgOrigin:"{cx} {cy}"}},{{rotation:{360 * dur / 4.0:.1f},svgOrigin:"{cx} {cy}",duration:{dur:.3f},ease:"none"}},{t0:.3f});')
+    c.tw(f'tl.to("#{gid}S",{{opacity:1,duration:0.5}},{T0:.3f});')
+    c.tw(f'tl.fromTo("#{gid}sw",{{rotation:0,svgOrigin:"{cx} {cy}"}},{{rotation:{360 * dur / 4.0:.1f},svgOrigin:"{cx} {cy}",duration:{dur:.3f},ease:"none"}},{T0:.3f});')
     if s.get("title"):
-        c.rise(f"#{gid}T", t0, 0.5, 10, 0.1)
+        c.rise(f"#{gid}T", T0, 0.5, 10, 0.1)
     if s.get("ask"):
-        c.rise(f"#{gid}Q", _at(c, s["ask"]["at"], t0), 0.5, 16)
+        c.rise(f"#{gid}Q", _at(c, s["ask"]["at"], T0), 0.5, 16)
     for k, st in enumerate(s.get("storms", [])):
-        ta = _at(c, st["at"], t0)
+        ta = _at(c, st["at"], T0)
         c.tw(f'tl.fromTo("#{gid}st{k}",{{opacity:0,scale:.6}},{{opacity:.95,scale:1,duration:1.2,ease:"power2.out"}},{ta:.3f});')
-        c.tw(f'tl.to("#{gid}st{k}",{{x:{st.get("dx", 30)},duration:{max(0.5, t1 - ta):.3f},ease:"none"}},{ta:.3f});')
+        c.tw(f'tl.to("#{gid}st{k}",{{x:{st.get("dx", 30)},duration:{max(0.5, T1 - ta):.3f},ease:"none"}},{ta:.3f});')
     for k, pa in enumerate(s.get("paths", [])):
-        ta = _at(c, pa["at"], t0)
+        ta = _at(c, pa["at"], T0)
         c.tw(f'tl.fromTo("#{gid}p{k}",{{opacity:0}},{{opacity:1,duration:0.6}},{ta:.3f});')
         if pa.get("label"):
             c.rise(f"#{gid}pl{k}", ta + 0.3, 0.4, 10)
         if pa.get("out"):
-            c.tw(f'tl.to("#{gid}p{k},#{gid}pl{k}",{{opacity:0,duration:0.4}},{_at(c, pa["out"], t0):.3f});')
+            c.tw(f'tl.to("#{gid}p{k},#{gid}pl{k}",{{opacity:0,duration:0.4}},{_at(c, pa["out"], T0):.3f});')
     for k, b in enumerate(blips):
         sel = f"#{gid}b{k}"
-        ta = _at(c, b["at"], t0) + b.get("lag", 0)
+        ta = _at(c, b["at"], T0) + b.get("lag", 0)
         c.tw(f'tl.fromTo("{sel}",{{opacity:0,scale:.4}},{{opacity:1,scale:1,duration:0.35,ease:"back.out(2)"}},{ta:.3f});')
         if b.get("drift"):
             dx, dy = b["drift"]
-            c.tw(f'tl.to("{sel}",{{x:{dx * R:.0f},y:{dy * R:.0f},duration:{max(0.5, t1 - ta):.3f},ease:"none"}},{ta:.3f});')
+            c.tw(f'tl.to("{sel}",{{x:{dx * R:.0f},y:{dy * R:.0f},duration:{max(0.5, T1 - ta):.3f},ease:"none"}},{ta:.3f});')
         if b.get("to"):
             tt = b["to"]
-            tb = _at(c, tt["at"], t0)
+            tb = _at(c, tt["at"], T0)
             c.tw(f'tl.to("{sel}",{{x:{(tt["x"] - b["x"]) * R:.0f},y:{(tt["y"] - b["y"]) * R:.0f},'
-                 f'duration:{tt.get("d", max(0.5, t1 - tb)):.3f},ease:"{tt.get("ease", "none")}"}},{tb:.3f});')
+                 f'duration:{tt.get("d", max(0.5, T1 - tb)):.3f},ease:"{tt.get("ease", "none")}"}},{tb:.3f});')
         for j, at_ in enumerate(b.get("alts_at", [])):
             pass
         if b.get("_sw"):
             for j, chg in enumerate(sw.get("change", [])):
-                tc = _at(c, chg, t0) + b.get("lag", 0) * 0.5
+                tc = _at(c, chg, T0) + b.get("lag", 0) * 0.5
                 c.tw(f'tl.to("{sel} .a{j}",{{opacity:0,duration:0.15}},{tc:.3f});')
                 c.tw(f'tl.to("{sel} .a{j + 1}",{{opacity:1,duration:0.15}},{tc + 0.1:.3f});')
         last = f"{sel} .a0"
         for j, a in enumerate(b.get("alt_to", [])):
-            tc = _at(c, a["at"], t0)
+            tc = _at(c, a["at"], T0)
             c.tw(f'tl.to("{last}",{{opacity:0,duration:0.2}},{tc:.3f});')
             c.tw(f'tl.fromTo("{sel} .t{j}",{{opacity:0,scale:1.3}},{{opacity:1,scale:1,duration:0.35,ease:"back.out(2)"}},{tc + 0.1:.3f});')
             last = f"{sel} .t{j}"
         if b.get("chip"):
-            tc = _at(c, b["chip"]["at"], t0)
+            tc = _at(c, b["chip"]["at"], T0)
             c.tw(f'tl.fromTo("{sel} .chip",{{opacity:0,y:10}},{{opacity:1,y:0,duration:0.35,ease:"back.out(2)"}},{tc:.3f});')
             if b["chip"].get("out"):
-                c.tw(f'tl.to("{sel} .chip",{{opacity:0,duration:0.3}},{_at(c, b["chip"]["out"], t0):.3f});')
+                c.tw(f'tl.to("{sel} .chip",{{opacity:0,duration:0.3}},{_at(c, b["chip"]["out"], T0):.3f});')
         if b.get("ring"):
-            tc = _at(c, b["ring"]["at"], t0)
+            tc = _at(c, b["ring"]["at"], T0)
             c.tw(f'tl.fromTo("{sel} .ring",{{opacity:0,scale:.2}},{{opacity:1,scale:1,duration:0.7,ease:"power3.out"}},{tc:.3f});')
             c.tw(f'tl.fromTo("{sel} .rl",{{opacity:0}},{{opacity:1,duration:0.4}},{tc + 0.4:.3f});')
         for h in b.get("hl", []):
-            th = _at(c, h, t0)
+            th = _at(c, h, T0)
             c.tw(f'tl.fromTo("{sel} .sym",{{scale:1}},{{scale:1.8,duration:0.3,yoyo:true,repeat:3,ease:"sine.inOut"}},{th:.3f});')
         if b.get("out"):
-            c.tw(f'tl.to("{sel}",{{opacity:0,duration:0.4}},{_at(c, b["out"], t0):.3f});')
+            c.tw(f'tl.to("{sel}",{{opacity:0,duration:0.4}},{_at(c, b["out"], T0):.3f});')
     if s.get("dim"):
-        td = _at(c, s["dim"]["at"], t0)
+        td = _at(c, s["dim"]["at"], T0)
         keep = set(s["dim"].get("keep", []))
         ids = [f"#{gid}b{k}" for k in range(len(blips)) if k not in keep]
         if ids:
             c.tw(f'tl.to("{",".join(ids)}",{{opacity:0.25,duration:0.5}},{td:.3f});')
     for k, nd in enumerate(s.get("notes", [])):
-        c.rise(f"#{gid}n{k}", _at(c, nd["at"], t0), 0.5, 16)
+        c.rise(f"#{gid}n{k}", _at(c, nd["at"], T0), 0.5, 16)
         if nd.get("out"):
-            c.tw(f'tl.to("#{gid}n{k}",{{opacity:0,duration:0.35}},{_at(c, nd["out"], t0):.3f});')
+            c.tw(f'tl.to("#{gid}n{k}",{{opacity:0,duration:0.35}},{_at(c, nd["out"], T0):.3f});')
 
 
 def _jet(x, y, sc, color, gid):

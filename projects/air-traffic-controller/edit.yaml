@@ -9,9 +9,13 @@ range: [0, 770.5]         # full episode (narration ends ~768.9)
 shots:
   # ---- cold open
   - {at: 0, src: yt/yt_DmpDa6x105M.mp4, from: 10, move: none, hold: FR24 map opener}
-  - at: "Now zoom in on just two"
+  # the radar is cut up between real footage; every return runs on one clock (clock/clock_to), so it picks up where it was
+  - &coldscope
+    at: "Now zoom in on just two"
     page: illus
     name: scope
+    clock: "Now zoom in on just two"
+    clock_to: "Welcome to air traffic control"
     blips:
       - {x: -0.75, y: -0.05, cs: "AAL31", alt: "350", side: left, at: "Two passenger jets", to: {x: -0.3, y: -0.05, at: "Two passenger jets", d: 24},
          hl: ["at the same altitude"], chip: {t: "CLIMB ↑", at: "Tell one of them to climb"}}
@@ -26,6 +30,17 @@ shots:
     storms:
       - {x: -0.42, y: -0.3, rx: 0.26, ry: 0.15, at: "And a thunderstorm", rot: -12, dx: 30}
     ask: {t: "What do you *do*?", at: "What do you do?"}
+  - {at: "Two passenger jets", src: yt/yt_1R8AydYE5FM.mp4, from: 230, move: none}
+  - {<<: *coldscope, at: "flying toward each other"}
+  - {at: "Neither pilot can see", src: yt/yt_lVwy_K1Hkc0.mp4, from: 174, move: push}
+  - {at: "And you’re the controller", src: yt/yt_Em23PYhuwQE.mp4, from: 25.75, move: none}
+  - {<<: *coldscope, at: "do you do?"}
+  - {at: "Well, there’s another plane", src: yt/yt_XYipbjVhht0.mp4, from: 291, move: none}
+  - {<<: *coldscope, at: "And one below it"}
+  - {at: "And a thunderstorm is sitting", src: broll/px283428.mp4, from: 11.4, move: push}
+  - {<<: *coldscope, at: "the space you were going"}
+  - {at: "Oh, and none of these planes", src: yt/yt_-HVhc-KYLww.mp4, from: 55.2, move: none}
+  - {at: "stop and wait while", src: yt/yt_br-1Z8qb4Wc.mp4, from: 2.45, move: push}
   - {at: "Welcome to air traffic control", src: yt/yt_Em23PYhuwQE.mp4, from: 70.3, move: none}
   - {at: "Now, here’s the strange part", src: yt/yt_6R5mMb7y9Tg.mp4, from: 23.5, move: push}
   - {at: "this job pays", src: yt/yt_Em23PYhuwQE.mp4, from: 61.3, move: none}
