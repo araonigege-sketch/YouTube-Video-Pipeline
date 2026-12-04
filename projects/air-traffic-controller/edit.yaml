@@ -17,9 +17,9 @@ shots:
     clock: "Now zoom in on just two"
     clock_to: "Welcome to air traffic control"
     blips:
-      - {x: -0.75, y: -0.05, cs: "AAL31", alt: "350", side: left, at: "Two passenger jets", to: {x: -0.3, y: -0.05, at: "Two passenger jets", d: 24},
+      - {x: -0.75, y: -0.05, cs: "AAL31", alt: "350", side: left, at: "just two of them", to: {x: -0.3, y: -0.05, at: "Two passenger jets", d: 24},
          hl: ["at the same altitude"], chip: {t: "CLIMB ↑", at: "Tell one of them to climb"}}
-      - {x: 0.75, y: -0.05, cs: "UAL72", alt: "350", at: "Two passenger jets", to: {x: 0.3, y: -0.05, at: "Two passenger jets", d: 24},
+      - {x: 0.75, y: -0.05, cs: "UAL72", alt: "350", at: "just two of them", to: {x: 0.3, y: -0.05, at: "Two passenger jets", d: 24},
          hl: ["at the same altitude"]}
       - {x: -0.4, y: -0.5, cs: "DAL5", alt: "370", color: c1, at: "another plane above it", drift: [0.12, 0]}
       - {x: -0.5, y: 0.35, cs: "SWA9", alt: "330", color: c1, at: "And one below it", drift: [0.1, -0.02]}
