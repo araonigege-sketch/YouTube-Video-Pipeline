@@ -189,3 +189,12 @@ only stay if the visuals match. **If a shot doesn't match its line and doesn't l
   misses them. After the full render, tile a frame every 1.5 s (`fps=1/1.5,tile=8x8` with the time burned in) and look
   at every sheet; fix with an earlier in-point, a `speed` under 1, or a split shot, keeping inside the scene.
 - **Split pages:** long labels wrap and values never wrap (`.sp-t` shrinks, `.sp-v` doesn't); keep labels short anyway.
+- **The hook is footage-led (owner, ep6).** In the first 30–40 s, never run an illustration for long: no page longer
+  than ~4 s, real footage between every beat, and a real person on screen within the first ~15 s (pilots, a
+  controller). Keep the explanation, but cut it up: each line that names something visual (the jets, the pilots, the
+  controller, the plane above, the storm) gets the real thing; the diagram comes back for the lines that explain.
+  For a radar that's cut up this way, give every return the same `clock:` (its first phrase) and `clock_to:` (where
+  the sequence ends) so the blips, paths and storms pick up exactly where they were; reuse one definition with a YAML
+  anchor (`- &name` … `- {<<: *name, at: "…"}`). Make sure the first page already shows what its line names.
+- **Re-cutting part of a delivered episode:** render only that range (end it on an existing cut), then splice its
+  video into the master and keep the master's audio, so the mix doesn't change.
