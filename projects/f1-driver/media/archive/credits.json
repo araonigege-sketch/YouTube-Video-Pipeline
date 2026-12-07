@@ -418,5 +418,75 @@
   "page": "https://commons.wikimedia.org/wiki/File:F1_Academy_2023_Spielberg_Nr._6_Amna_Al_Qubaisi_(side_2).jpg",
   "license": "CC BY-SA 4.0",
   "size": "4592x2583"
+ },
+ "f1a_2023b": {
+  "title": "F1 Academy 2023 Spielberg Nr. 15 García",
+  "credit": "Lukas Raich (Wikimedia Commons), CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:F1_Academy_2023_Spielberg_Nr._15_Garc%C3%ADa.jpg",
+  "license": "CC BY-SA 4.0",
+  "size": "3768x2120"
+ },
+ "lombardi_1975": {
+  "title": "Lombardi at 1975 Dutch Grand Prix",
+  "credit": "Verhoeff, Bert / Anefo. / neg. stroken, 1945-1989, 2.24.01.05, item number 928-0039 (Wikimedia Commons), CC BY-SA 3.0 nl",
+  "page": "https://commons.wikimedia.org/wiki/File:Lombardi_at_1975_Dutch_Grand_Prix.jpg",
+  "license": "CC BY-SA 3.0 nl",
+  "size": "3603x2439"
+ },
+ "lombardi_1975roc": {
+  "title": "Lella Lombardi 1975 RoC",
+  "credit": "Martin Lee (Wikimedia Commons), CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lella_Lombardi_1975_RoC.jpg",
+  "license": "CC BY-SA 2.0",
+  "size": "2200x1526"
+ },
+ "sf_2018": {
+  "title": "2018 Super Formula Championship, Autopolis (43215032671)",
+  "credit": "https://www.flickr.com/photos/78475089@N02/ (Wikimedia Commons), CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2018_Super_Formula_Championship,_Autopolis_(43215032671).jpg",
+  "license": "CC BY-SA 2.0",
+  "size": "3000x2000"
+ },
+ "sf_start": {
+  "title": "2014 Super Formula Motegi race start",
+  "credit": "Morio (Wikimedia Commons), CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2014_Super_Formula_Motegi_race_start.jpg",
+  "license": "CC BY-SA 4.0",
+  "size": "1600x800"
+ },
+ "f4_vir": {
+  "title": "2017 Formula 4 United States Championship, Virginia International Raceway (36759831536)",
+  "credit": "https://www.flickr.com/photos/httpwwwflickrcombolt_the_demon_wolf/ (Wikimedia Commons), CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2017_Formula_4_United_States_Championship,_Virginia_International_Raceway_(36759831536).jpg",
+  "license": "CC BY-SA 2.0",
+  "size": "5152x3864"
+ },
+ "f4_aus": {
+  "title": "Australian Formula 4 2015 Sandown 500",
+  "credit": "Kytabu (Wikimedia Commons), CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Australian_Formula_4_2015_Sandown_500.JPG",
+  "license": "CC BY-SA 4.0",
+  "size": "3456x2304"
+ },
+ "f2_car": {
+  "title": "Dallara Formula 2 Car (49380125747)",
+  "credit": "David Merrett from Daventry, England (Wikimedia Commons), CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dallara_Formula_2_Car_(49380125747).jpg",
+  "license": "CC BY 2.0",
+  "size": "5813x3680"
+ },
+ "f3_car": {
+  "title": "Dallara F300 Formula 3 car",
+  "credit": "In Vitrio (Wikimedia Commons), CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dallara_F300_Formula_3_car.jpg",
+  "license": "CC BY-SA 4.0",
+  "size": "4048x3036"
+ },
+ "mex_gp26": {
+  "title": "Gran Premio de México 2026",
+  "credit": "PelucheEn ElEstuche (Wikimedia Commons), CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gran_Premio_de_M%C3%A9xico_2026.png",
+  "license": "CC BY 4.0",
+  "size": "1280x720"
  }
 }

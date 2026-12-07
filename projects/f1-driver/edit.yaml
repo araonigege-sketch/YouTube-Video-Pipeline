@@ -128,12 +128,12 @@ shots:
   - {at: "Many drivers then add", src: yt/yt_lZK_0Nz0sYs.mp4, from: 14.5, move: none}
   - {at: "a step between Formula 4", src: broll/pe40930930.mp4, from: 31.8, move: none}
   - {<<: *bill, at: "Another big bill", show: 2, lit: 1, total: {t: "$2.5M"}}
-  - {at: "Next comes Formula 3", page: photo, src: archive/f3_car.jpg}
+  - {at: "Next comes Formula 3", page: photo, src: archive/osu_f3_2021.jpg}
   - {at: "RaceFans puts that", src: yt/yt_isoF2KLy5L4.mp4, from: 20, move: none}
   - {<<: *bill, at: "Running total: around 3.5", show: 3, lit: 2, total: {t: "$3.5M", from: "$2.5M", at: "around 3.5 million"}}
   - {at: "Then there’s Formula 2", src: yt/yt_8JnQydD57zw.mp4, from: 30, move: none}
-  - {at: "Estimates for one season", page: photo, src: archive/pou_f2_bahrain.jpg}
-  - {at: "And most drivers need", page: photo, src: archive/osu_f3_2021.jpg}
+  - {at: "Estimates for one season", page: photo, src: archive/f2_car.jpg}
+  - {at: "And most drivers need", page: photo, src: archive/osu_f2spa24b.jpg}
   - {<<: *bill, at: "That puts us at around", show: 4, lit: 3, max: 11,
      total: {t: "$5.5–6.5M", from: "$3.5M", at: "5.5 to 6.5"},
      marks: [{v: 8, t: "$8M", at: "easily reach 8 million"}]}
@@ -171,7 +171,7 @@ shots:
   - {at: "They scout the fastest kids", src: yt/yt_iOn7r9FSFqo.mp4, from: 1063, move: none, crop: [0, 0, 0.1, 0.07]}
   - {at: "and, depending on the deal", src: broll/pe5638004.mp4, from: 12.5, move: none}
   - {at: "It’s not always a blank", src: yt/yt_AyCUXtNwYWU.mp4, from: 205.4, move: none}
-  - {at: "O’Sullivan was in one", page: photo, src: archive/osu_f2spa24b.jpg}
+  - {at: "O’Sullivan was in one", page: photo, src: archive/osu_2026.jpg, origin: "50% 15%"}
   - {at: "But this is where the real", src: broll/pe5638367.mp4, from: 9, move: none}
   - {at: "at a kart track, when", src: broll/pe11404109.mp4, from: 3, move: push}
   - {at: "and you don’t even know", src: broll/pe13372666.mp4, from: 10, move: none}
@@ -189,7 +189,7 @@ shots:
   - {at: "Job two", src: yt/yt_AyCUXtNwYWU.mp4, from: 228.2, move: none}
   - {at: "And you might need to do both", src: broll/pe11404109.mp4, from: 0.3, move: push, hold: "the punchline"}
   - {at: "Nothing in the rules stops", page: photo, src: archive/f1a_2023.jpg}
-  - {at: "but no woman has started", page: photo, src: archive/lombardi_1975.jpg}
+  - {at: "but no woman has started", page: photo, src: archive/lombardi_1975roc.jpg}
   - {at: "In 2023, F1 launched", page: photo, src: archive/f1a_2023b.jpg}
   - {at: "partly to get young women", src: broll/pe40930927.mp4, from: 40, move: push}
   - {at: "Now, back to Antonelli", page: photo, src: archive/ant_jpn25.jpg}
@@ -211,7 +211,7 @@ shots:
     page: illus
     name: versus
     a: {t: "McLaren", role: "Signed at 13", at: "So the boy McLaren", color: c4,
-        reveal: {name: "Lewis Hamilton", sub: "1998", img: archive/ham_2007_can.jpg, at: "signed at 13"}}
+        reveal: {name: "Lewis Hamilton", sub: "1998", img: archive/ham_2007_usa.jpg, at: "signed at 13"}}
     b: {t: "Mercedes", role: "Signed at 12", at: "by the boy Mercedes", color: c1,
         reveal: {name: "Kimi Antonelli", sub: "2018", img: archive/ant_imola25.jpg, at: "Mercedes signed at 12"}}
 
