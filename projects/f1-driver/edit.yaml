@@ -205,7 +205,7 @@ shots:
       - {t: "F3", sub: "Skipped", color: c4, a: "skipped Formula 3"}
       - {t: "2024", sub: "Straight to Formula 2", color: accent, a: "straight to Formula 2"}
   - {at: "And then came the twist", page: photo, src: archive/ham_fer_jpn25.jpg}
-  - {at: "Mercedes boss Toto Wolff", page: photo, src: archive/wolff_2022.jpg}
+  - {at: "Mercedes boss Toto Wolff", page: photo, src: archive/wolff_2022.jpg, origin: "50% 14%"}
   - {at: "within about five minutes", page: news, src: news/wolff.png}
   - {at: "It was Antonelli", page: photo, src: archive/ant_monza25.jpg}
   - at: "So the boy McLaren signed"

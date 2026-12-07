@@ -362,5 +362,26 @@
   "page": "https://commons.wikimedia.org/wiki/File:Toto_Wolff_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8422).jpg",
   "license": "CC BY-SA 4.0",
   "size": "4699x3133"
+ },
+ "ver_tr_2015": {
+  "title": "Max Verstappen-Toro Rosso 2015 (3)",
+  "credit": "Alberto-g-rovi (Wikimedia Commons), CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Max_Verstappen-Toro_Rosso_2015_(3).jpg",
+  "license": "CC BY-SA 4.0",
+  "size": "3952x2672"
+ },
+ "ver_tr_2015b": {
+  "title": "Max Verstappen-Toro Rosso 2015 (4)",
+  "credit": "Alberto-g-rovi (Wikimedia Commons), CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Max_Verstappen-Toro_Rosso_2015_(4).JPG",
+  "license": "CC BY-SA 4.0",
+  "size": "4022x2674"
+ },
+ "ver_mal15": {
+  "title": "Max Verstappen 2015 Malaysia FP3 2",
+  "credit": "Morio (Wikimedia Commons), CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Max_Verstappen_2015_Malaysia_FP3_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "size": "2560x1706"
  }
 }
