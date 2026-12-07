@@ -1,0 +1,389 @@
+# By Design With Joe ep6 — "Why Perfectly Good Ships Are Sent to the Scrapyard"
+# Owner rules (STYLE.md): cinematic hook, every shot fits its line (named things = the real thing), one use per clip
+# unless `reuse:` says why, places as they are today, no AI imagery, no photo credits on screen, news/cited sources boxed.
+# Stylised documentary footage (The Monkeylab, Chattogram) and low-resolution clips are boxed.
+range: [0, 1055.2]
+
+nudges: ["So let’s put you in the owner’s chair", "So, where does it go?"]
+beat_snap: 0.18
+
+shots:
+  # ---------------------------------------------------------------- cold open: a seven-year-old ship cut up
+  - {at: 0, src: pd/yt_dusuaWPgm6U.mp4, from: 3, move: none}                 # Gadani: tankers beached for breaking, aerial
+  - {at: "In 2009, a Chinese shipyard", src: pd/yt_MZkuJ-oRXvA.mp4, from: 192, box: "A Hanjin-chartered container ship · Antwerp", hold: "the ship itself while its origin is told"}
+  - {at: "built to carry thousands of containers", src: broll/pe35860979.mp4, from: 2, move: push}
+  - {at: "It was reportedly bought", src: broll/pe5466769.mp4, from: 2, move: push}
+  - {at: "Seven years later", src: broll/pe41376145.mp4, from: 3, move: push}  # a ship half cut away on a Bangladesh beach
+  - {at: "to be cut into pieces", src: pd/yt_i_fGpmhLFMA.mp4, from: 156, box: "Shipbreaking yard · Chattogram · The Monkeylab"}
+  - {at: "The ship was called the India Rickmers", src: pd/yt_MZkuJ-oRXvA.mp4, from: 305, box: "Hanjin Shipping’s colours · the ship’s first charterer", hold: "the India Rickmers label reads over it"}
+  - {at: "It hadn’t sunk", src: broll/pe12122306.mp4, from: 1, move: none}
+  - {at: "and its career hadn’t ended", src: broll/pe34840544.mp4, from: 5, move: none}
+  - {at: "What had changed was the business", src: broll/pe38395147.mp4, from: 4, move: push}
+  - {at: "So, how does destroying a ship", src: pd/yt_dusuaWPgm6U.mp4, from: 62, move: none}
+  - {at: "end up making more financial sense", src: broll/px148596.mp4, from: 2, move: push}
+  - {at: "Who buys a ship that nobody wants", src: pd/yt_i5RFiliqoOs.mp4, from: 35, box: "A cruise ship arriving at Gadani, Pakistan"}
+  - {at: "And where does all that steel end up", src: broll/pe31025292.mp4, from: 3, move: push}
+  - {at: "Let’s find out, starting where", src: broll/pe41387598.mp4, from: 2, move: push}
+  - {at: "Not at the scrapyard, but in the shipowner’s office", src: broll/pe8478745.mp4, from: 3, move: push}
+  # ---------------------------------------------------------------- chapter 1: two lifespans
+  - {at: "Here’s the first thing to understand", page: chapter, n: 1, title: "Two lifespans"}
+  - at: "The first is its physical life"
+    page: illus
+    name: p_lives
+    a_phys: "The first is its physical life"
+    a_econ: "The second is its economic life"
+    a_gap: "And those two don’t always end"
+  - {at: "A shipowner doesn’t just ask", src: pd/yt_tmBSiSdSNpU.mp4, from: 46, move: none}   # an engineer at the engine-room console
+  - {at: "The real questions are", src: pd/yt_TsHF2ctiwus.mp4, from: 160, move: none, hold: "the four questions build over a working ship"}
+  - {at: "A ship doesn’t stop being useful", src: broll/pe41387606.mp4, from: 2, move: push}
+  - {at: "Sometimes, it just stops being useful enough", src: pd/yt_H13s625Nc28.mp4, from: 4, move: none}
+  # ---------------------------------------------------------------- chapter 2: the owner's chair
+  - {at: "So let’s put you in the owner’s chair", page: chapter, n: 2, title: "The owner’s chair"}
+  - {at: "You own an aging cargo ship", src: pd/yt_Eez99ERzxIQ.mp4, from: 30, move: none}
+  - {at: "Its engine works", src: pd/yt_tmBSiSdSNpU.mp4, from: 232, move: none}
+  - {at: "But it’s coming up to a big", src: broll/pe35872096.mp4, from: 3, move: push}
+  - {at: "and you have to decide what happens next", src: broll/px137250.mp4, from: 1, move: push}
+  - {at: "On one side are the costs", src: broll/pe5743032.mp4, from: 1, move: push, hold: "the cost chips build over it"}
+  - {at: "Fuel, if you’re paying for it", src: broll/pe36839328.mp4, from: 4, move: none, hold: "the cost chips build over it"}
+  - {at: "And the repairs and upgrades", src: pd/yt_Ov59U1ZX0p0.mp4, from: 2, move: none}
+  - {at: "On the other side are your options", src: pd/yt_Eez99ERzxIQ.mp4, from: 60, move: none, hold: "the four options build over it"}
+  - {at: "You can tie it up somewhere", src: broll/pe10194437.mp4, from: 8, move: push, hold: "the four options build over it"}
+  - {at: "Or you can sell it for scrap", src: broll/pe41387599.mp4, from: 1, move: push}
+  - {at: "Let’s do some quick math", src: broll/pe7821807.mp4, from: 5, move: none, reuse: "the calculator again, later in the clip"}
+  - {at: "These are made-up numbers", src: broll/px137260.mp4, from: 1, move: push}
+  - at: "Say that after all its running costs"
+    page: illus
+    name: p_sum
+    title: "Made-up numbers"
+    lh: 128
+    size: 76
+    rows:
+      - {t: "3 more years × $1m =", r: "+ $3m", a: "about $1 million a year", ra: "That’s $3 million"}
+      - {t: "repairs and upgrades:", r: "− $2.5m", rcolor: red, a: "But first, you need", ra: "on repairs and upgrades"}
+      - {t: "scrap value after 3 years:", r: "+ $3m", a: "And at the end of those", ra: "for about $3 million"}
+      - {t: "keep it:", r: "$3.5m", rule: 900, a: "Add it up", ra: "That’s $3.5 million"}
+      - {t: "scrap it today:", r: "$4m", color: green, rcolor: green, a: "Now, what if selling it", ra: "put $4 million"}
+    box: [4]
+  - {at: "Even before thinking about risk", src: broll/pe5466769.mp4, from: 9, move: none, reuse: "the money again: money today"}
+  - {at: "or the fact that money today", src: broll/px50628.mp4, from: 1, move: push}
+  - {at: "scrapping now comes out ahead", src: broll/pe41382269.mp4, from: 2, move: push}
+  - {at: "But wait. You paid $50 million", src: broll/pe5743048.mp4, from: 1, move: none}
+  - {at: "Doesn’t scrapping it mean throwing", src: broll/pe33880941.mp4, from: 3, move: none}
+  - {at: "That’s a trap called the sunk cost fallacy", page: define, term: "Sunk cost fallacy", text: "Letting money you’ve already spent, and can’t get back, drive a decision about the future."}
+  - {at: "The ocean doesn’t care", src: pd/yt_H13s625Nc28.mp4, from: 56, move: none}
+  - {at: "And neither does the freight market", src: broll/pe38484636.mp4, from: 3, move: push}
+  - {at: "That money has already been spent", src: broll/pe8426050.mp4, from: 2, move: none}
+  - {at: "Your decision today is about", src: pd/yt_TsHF2ctiwus.mp4, from: 200, move: none}
+  - {at: "how much more money the ship can make tomorrow", src: broll/pe34533819.mp4, from: 2, move: none}
+  # ---------------------------------------------------------------- chapter 3: the big survey
+  - {at: "And that expensive round of maintenance", page: chapter, n: 3, title: "The big survey"}
+  - {at: "Ships are checked by organizations", src: pd/yt_1fiTzJ5ydaA.mp4, from: 42.2, box: "A dry-dock inspection · U.S. Navy, Yokosuka", hold: "the classification-society label reads over it"}
+  - {at: "which assess whether they meet", src: pd/yt_1fiTzJ5ydaA.mp4, from: 50.5, box: "A dry-dock inspection · U.S. Navy, Yokosuka"}
+  - {at: "There are annual inspections", src: pd/yt_9I10aFoQl3c.mp4, from: 42.5, box: "U.S. Navy · dry-dock maintenance"}
+  - {at: "a major one called a special survey", src: pd/yt_E-psh8vwRv8.mp4, from: 62, box: "Symphony of the Seas in dry dock", hold: "the special-survey label reads over it"}
+  - {at: "That usually means a trip to a dry dock", src: broll/pe39527935.mp4, from: 1, move: push}
+  - {at: "The ship floats into a huge basin", src: pd/yt_wNxdq754B-g.mp4, from: 19, move: none, crop: [0, 0.14, 0.86, 0.86]}
+  - {at: "the water is pumped out", src: pd/yt_1fiTzJ5ydaA.mp4, from: 24.5, box: "Dry dock · U.S. Navy, Yokosuka"}
+  - {at: "and the ship settles onto supports", src: pd/yt_1fiTzJ5ydaA.mp4, from: 133, box: "Dry dock · U.S. Navy, Yokosuka"}
+  - {at: "so workers can inspect everything", src: pd/yt_9I10aFoQl3c.mp4, from: 14.0, speed: 0.9, box: "U.S. Navy · dry-dock maintenance"}
+  - {at: "They check the hull for rust", src: broll/pe35872096.mp4, from: 15, move: push, reuse: "the rusty hull again, later in the clip"}
+  - {at: "replace worn steel", src: pd/yt_Ov59U1ZX0p0.mp4, from: 20, move: none}
+  - {at: "inspect the machinery and service the propeller", src: pd/yt_E-psh8vwRv8.mp4, from: 120, box: "Symphony of the Seas in dry dock"}
+  - {at: "For a young ship, that’s routine", src: pd/yt_TsHF2ctiwus.mp4, from: 245, move: none}
+  - {at: "But as a ship gets older", src: broll/pe6046358.mp4, from: 2, move: push}
+  - {at: "and the bill usually grows", src: broll/pe5981289.mp4, from: 2, move: push}
+  - {at: "The big ones come at around", src: pd/yt_E-psh8vwRv8.mp4, from: 252, box: "Symphony of the Seas in dry dock", hold: "the 15 / 20 / 25 label reads over it"}
+  - {at: "And there’s a hidden cost", src: pd/yt_jkjM9hRQ89A.mp4, from: 63, crop: [0, 0.15, 0.85, 0.85], move: none}
+  - {at: "While a ship is sitting in dry dock", src: pd/yt_wNxdq754B-g.mp4, from: 27, crop: [0, 0.14, 0.86, 0.86], move: none}
+  - {at: "it generally isn’t earning money", src: broll/pe10472275.mp4, from: 1, move: push}
+  - {at: "So when an owner is staring at that bill", src: broll/pe8478745.mp4, from: 15, move: none, reuse: "the owner at his desk, later"}
+  - {at: "the question isn’t just", src: broll/px349091.mp4, from: 2, move: push}
+  - {at: "It’s “Will it earn enough", src: pd/yt_TsHF2ctiwus.mp4, from: 295, move: none}
+  - {at: "In 2016, for example, the consultancy MSI", src: pd/yt_TsHF2ctiwus.mp4, from: 345, move: none, hold: "the Capesize label reads over it"}
+  - at: "Imagine a ship earning just"
+    page: illus
+    name: p_sum
+    title: "MSI, 2016: a 15-year-old Capesize"
+    lh: 128
+    size: 76
+    rows:
+      - {t: "earning:", r: "$7,100 a day", a: "Imagine a ship earning", ra: "$7,100 a day"}
+      - {t: "worth:", r: "$8.2m", a: "and worth about", ra: "$8.2 million"}
+      - {t: "next major survey:", r: "$1m+", rcolor: red, a: "Its next major survey", ra: "more than $1 million"}
+      - {t: "ballast water system:", r: "$1.5m", rcolor: red, a: "and a new ballast water", ra: "another $1.5 million"}
+      - {t: "scrap value:", r: "$6.7m", color: green, rcolor: green, a: "But the owner could sell", ra: "around $6.7 million"}
+    box: [4]
+  - {at: "Suddenly, spending millions", src: pd/yt_dusuaWPgm6U.mp4, from: 188, move: none, hold: "the beached tanker deck while the point lands"}   # a big tanker deck, beached at Gadani
+  - {at: "Age also matters to customers", src: broll/pe12122306.mp4, from: 4, move: none, reuse: "the bulk carrier again, later"}
+  - {at: "Some major oil companies", src: broll/pe41329487.mp4, from: 30, move: none}
+  - {at: "while banks can become more cautious", src: pd/yt_cP7RPJ-3_ZY.mp4, from: 1, move: none}
+  - {at: "about financing ships", src: broll/pe7732810.mp4, from: 2, move: push}
+  - {at: "So an older ship can find", src: pd/yt_Eez99ERzxIQ.mp4, from: 86, move: none}
+  - {at: "even when it’s still technically capable", src: pd/yt_H13s625Nc28.mp4, from: 91, move: none}
+  - {at: "But sometimes, a ship doesn’t even need", src: broll/pe35860979.mp4, from: 12, move: push, reuse: "the container ship again, later"}
+  - {at: "before the numbers turn against it", src: broll/pe39525867.mp4, from: 2, move: none}
+  - {at: "Sometimes, the whole industry", src: broll/pe38440689.mp4, from: 2, move: none}
+  # ---------------------------------------------------------------- chapter 4: the India Rickmers
+  - {at: "Which brings us back to the India Rickmers", page: chapter, n: 4, title: "The India Rickmers"}
+  - {at: "Remember the Panama Canal", src: broll/pe41329481.mp4, from: 2, move: none}
+  - {at: "For decades, many ships were designed", src: pd/yt_VfpGcjPumFo.mp4, from: 2, crop: [0, 0.12, 1, 0.75], move: none}
+  - {at: "squeeze through the canal’s original locks", src: pd/yt_VfpGcjPumFo.mp4, from: 35, crop: [0, 0.12, 1, 0.75], move: none}
+  - {at: "They were called Panamaxes", page: define, term: "Panamax", text: "A ship built to the largest size that fitted the Panama Canal’s original locks."}
+  - {at: "And the India Rickmers was one of them", src: pd/yt_MZkuJ-oRXvA.mp4, from: 205, box: "A Hanjin-chartered container ship · Antwerp"}
+  - {at: "built to carry the equivalent", src: pd/yt_MZkuJ-oRXvA.mp4, from: 470, box: "A Hanjin-chartered container ship · Antwerp", hold: "the 4,250 TEU label reads over it"}
+  - {at: "In June 2016, the expanded Panama Canal", src: pd/yt_3dmvcy_TgHQ.mp4, from: 34, box: "Cocoli locks · opening day, June 26, 2016 · Notimex"}
+  - {at: "with new, much larger locks", src: pd/yt_3dmvcy_TgHQ.mp4, from: 10, box: "COSCO Shipping Panama, the first ship through · Notimex"}
+  - {at: "Now far bigger ships could make the trip", src: pd/yt_Hvfc0KGI5Ps.mp4, from: 33, crop: [0, 0, 1, 0.86], move: none}
+  - {at: "carrying each container more cheaply", src: pd/yt_M7I_aHae4tI.mp4, from: 70, move: none}
+  - {at: "The old Panamaxes could still use", src: pd/yt_VfpGcjPumFo.mp4, from: 62, crop: [0, 0.12, 1, 0.75], move: none}
+  - {at: "They just lost one of their biggest", src: pd/yt_M7I_aHae4tI.mp4, from: 190, move: none}
+  - {at: "And the timing couldn’t have been worse", src: broll/pe38484636.mp4, from: 30, move: none, reuse: "the falling charts again, later"}
+  - {at: "Container shipping was going through", src: broll/pe11396124.mp4, from: 2, move: none}
+  - {at: "with too many ships and weak charter rates", src: broll/pe10472275.mp4, from: 4, move: none, reuse: "the idle ships again"}
+  - {at: "The India Rickmers had been called the Hanjin Newport", src: pd/yt_MZkuJ-oRXvA.mp4, from: 310, box: "Hanjin Shipping’s colours · Antwerp", reuse: "the HANJIN letters again: the name it sailed under"}
+  - {at: "and it had previously been chartered", src: pd/yt_MZkuJ-oRXvA.mp4, from: 350, box: "Hanjin Shipping’s colours · Antwerp", reuse: "the same Hanjin ship, its stern and name"}
+  - {at: "which collapsed in 2016", page: photo, frame: true, zoom: 0.03, h: 560, src: archive/n_hanjin.png, box: "FreightWaves · December 2016"}
+  - {at: "Its owner, Rickmers Maritime", src: pd/yt_cP7RPJ-3_ZY.mp4, from: 17, move: none, reuse: "a skyline of banks: Rickmers' lenders", hold: "the Rickmers Maritime label reads over it"}
+  - {at: "was struggling with heavy debts", src: broll/pe5743048.mp4, from: 5, move: none, reuse: "the papers again: the debts"}
+  - {at: "The ship’s value fell fast", src: broll/pe38395147.mp4, from: 50, move: none, reuse: "the chart falling, the last stretch", hold: "the 62% card reads over it"}
+  - {at: "By November, it was valued", src: broll/pe41387607.mp4, from: 3, move: push, hold: "the $5.87m card reads over it"}
+  - {at: "When reports first said", page: photo, frame: true, zoom: 0.03, h: 520, src: archive/n_rick_deny.png, box: "gCaptain / The Loadstar · November 25, 2016"}
+  - {at: "But on December 9, 2016", page: photo, frame: true, zoom: 0.03, h: 600, src: archive/n_rick_confirm.png, box: "gCaptain · December 12, 2016"}
+  - {at: "The India Rickmers would be sold", src: pd/yt_cP7RPJ-3_ZY.mp4, from: 8, move: none, reuse: "Frankfurt again: Commerzbank's home", hold: "Frankfurt while the deal is told"}
+  - {at: "and the bank agreed", src: broll/pe8426050.mp4, from: 8, move: none, reuse: "the deal: the handshake, its second half"}
+  - {at: "to write off a large chunk", src: broll/px4853.mp4, from: 1, move: push}
+  - {at: "The sale was reportedly worth", src: broll/pe41387606.mp4, from: 9, move: none, reuse: "the breakers' beach again", hold: "the $5.6m card reads over it"}
+  - {at: "So the canal alone didn’t kill", src: pd/yt_M7I_aHae4tI.mp4, from: 250, move: none}
+  - {at: "Panamaxes kept working", src: pd/yt_Eez99ERzxIQ.mp4, from: 2, move: none}
+  - {at: "It was the combination", src: broll/pe41387599.mp4, from: 6, move: push, reuse: "the beach again, later", hold: "the three chips build over it"}
+  # ---------------------------------------------------------------- newer ships, new rules
+  - {at: "And it isn’t just canals", src: broll/pe41067923.mp4, from: 1, move: none}
+  - {at: "A ship can also be beaten", src: pd/yt_Hvfc0KGI5Ps.mp4, from: 41.5, crop: [0, 0, 1, 0.86], move: none}
+  - at: "Let’s imagine two ships"
+    page: illus
+    name: p_sum
+    title: "Two ships, same job (made-up numbers)"
+    lh: 140
+    rows:
+      - {t: "60 t − 45 t =", r: "15 t of fuel a day", a: "The older one burns", ra: "The newer one burns 45"}
+      - {t: "15 t × $600 =", r: "$9,000 a day", a: "If fuel costs", ra: "a saving of $9,000"}
+      - {t: "× 250 days =", r: "$2.25m a year", color: green, rcolor: green, a: "Over 250 days", ra: "that’s $2.25 million"}
+    box: [2]
+  - {at: "So even if the older ship runs perfectly", src: broll/pe36839328.mp4, from: 20, move: none, reuse: "the boat's wake again, later"}
+  - {at: "a customer can get the same job done", src: broll/pe40327708.mp4, from: 2, move: none, hold: "a ship doing the job"}
+  - {at: "Then there are new rules", src: broll/pe39525867.mp4, from: 6, move: none, reuse: "the lone ship at sea again, later in the clip"}
+  - {at: "Since 2023, under International", src: broll/px199788.mp4, from: 2, move: none}
+  - {at: "many large commercial ships have received", page: photo, frame: true, zoom: 0.03, h: 480, src: archive/n_imo_cii.png, box: "IMO · Carbon Intensity Indicator (CII)", hold: "the A–E rating builds over the IMO page"}
+  - {at: "That doesn’t mean it gets scrapped", src: pd/yt_Eez99ERzxIQ.mp4, from: 40, move: none, reuse: "the bulk carrier again, a later stretch"}
+  - {at: "Owners can slow down", src: pd/yt_M7I_aHae4tI.mp4, from: 125, move: none}
+  - {at: "upgrade equipment", src: broll/pe11914077.mp4, from: 30, move: none}
+  - {at: "But every upgrade costs money", src: broll/px174007.mp4, from: 1, move: push}
+  - {at: "and for an older ship", src: broll/px12751.mp4, from: 1, move: none}
+  - {at: "Of course, building a new ship", src: broll/pe6997856.mp4, from: 0, move: none}
+  - {at: "and it has its own environmental footprint", src: broll/px10447.mp4, from: 2, move: none}
+  - {at: "So newer isn’t automatically better", src: pd/yt_Eez99ERzxIQ.mp4, from: 95, move: none, reuse: "the bulk carrier again: old or new", hold: "an older ship while the verdict lands"}
+  # ---------------------------------------------------------------- chapter 5: what scrap is worth
+  - {at: "Now, here’s where our story changes perspective", page: chapter, n: 5, title: "What scrap is worth"}
+  - {at: "Because even a ship that nobody wants", src: pd/yt_dusuaWPgm6U.mp4, from: 222, move: none}
+  - {at: "is still worth millions", src: broll/px50622.mp4, from: 2, move: push}
+  - {at: "Shipbreakers buy ships by weight", src: pd/yt_dusuaWPgm6U.mp4, from: 248, move: none}
+  - {at: "But not by how much cargo", src: broll/pe29904000.mp4, from: 3, move: none}
+  - {at: "Instead, they use something called", page: define, term: "Light displacement tonnage", phon: "LDT", text: "The weight of the ship itself: its steel, engines and permanent equipment, without cargo, fuel or supplies."}
+  - {at: "Prices are quoted in dollars per LDT", src: broll/pe31025292.mp4, from: 14, move: none, reuse: "the scrap pile again, later"}
+  - at: "Let’s say a ship weighs"
+    page: illus
+    name: p_sum
+    title: "Made-up numbers"
+    rows:
+      - {t: "15,000 LDT × $400 =", r: "$6 million", a: "Let’s say a ship weighs", ra: "That’s about $6 million"}
+    box: [0]
+  - {at: "And real prices can go higher", page: photo, frame: true, zoom: 0.03, h: 420, src: archive/n_gms_price.png, box: "GMS / Best Oasis weekly report · 21–27 November 2026"}
+  - {at: "And that scrap value creates", src: broll/pe41387607.mp4, from: 10, move: push, reuse: "the beach from above, later"}
+  - {at: "A kind of floor beneath the price", src: broll/pe3945008.mp4, from: 5, move: none}
+  - {at: "If a recycler is willing to pay you", src: broll/pe41376145.mp4, from: 14, move: none, reuse: "the half-cut ship again, later"}
+  - {at: "another shipping company will usually", src: pd/yt_TsHF2ctiwus.mp4, from: 152, move: none, reuse: "the Capesize arriving, an earlier stretch"}
+  - {at: "to keep that ship at sea", src: broll/pe5563401.mp4, from: 2, move: none}
+  - {at: "That helps explain why the India Rickmers’ value", src: broll/pe39368743.mp4, from: 3, move: none}
+  - {at: "just above its scrap price", src: broll/px223170.mp4, from: 2, move: push}
+  - {at: "That money doesn’t all go", src: broll/pe5743032.mp4, from: 6, move: none, reuse: "the accounts again, later"}
+  - {at: "There are delivery costs", src: broll/pe37858028.mp4, from: 3, move: none, hold: "the three chips build over it"}
+  - {at: "And the recycler has to make it worth", src: pd/yt_i_fGpmhLFMA.mp4, from: 149, box: "Shipbreaking yard · Chattogram · The Monkeylab"}
+  - {at: "They need to get enough out of the steel", src: broll/pe5846597.mp4, from: 2, move: push}
+  - {at: "and other metals", src: pd/yt_A9L9O73FJl0.mp4, from: 17, move: none}
+  - {at: "plus the cost of taking the ship apart", src: pd/yt_E4h1oRkQdTc.mp4, from: 78, box: "Dismantling the River Princess · Goa, India"}
+  - {at: "handling the waste", src: pd/yt_i_fGpmhLFMA.mp4, from: 111.5, box: "Shipbreaking yard · Chattogram · The Monkeylab"}
+  - {at: "Think about that for a moment", src: pd/yt_i5RFiliqoOs.mp4, from: 103, box: "A cruise ship at Gadani, Pakistan"}
+  - {at: "The shipping company spent years", src: pd/yt_vLKb1Zsm_ak.mp4, from: 1, move: none}
+  - {at: "The recycler is going to make money", src: broll/pe41382269.mp4, from: 10, move: none, reuse: "the beach again: the recycler's side"}
+  # ---------------------------------------------------------------- chapter 6: where ships go
+  - {at: "So, where does it go", page: chapter, n: 6, title: "Where ships go"}
+  - {at: "According to the NGO Shipbreaking Platform", page: photo, frame: true, zoom: 0.03, h: 420, src: archive/n_ngo2025.png, box: "NGO Shipbreaking Platform · February 2026"}
+  - at: "Of those, 214 went to South Asia"
+    page: illus
+    name: p_map
+    topo: world-atlas/land-50m.json
+    projection: mercator
+    fit: [[58, 6], [98, 32]]
+    title: "Where 214 of 321 ships went, 2025"
+    places:
+      - {name: Alang, ll: [72.2, 21.4], label: "Alang, India", a: "Alang in India", color: orange, dx: -20, dy: 46, anchor: end}
+      - {name: Chattogram, ll: [91.7, 22.5], label: "Chattogram, Bangladesh", a: "Chattogram in Bangladesh", color: green, dx: -20, dy: -24, anchor: end}
+      - {name: Gadani, ll: [66.7, 25.1], label: "Gadani, Pakistan", a: "and Gadani in Pakistan", color: teal, dx: 18, dy: -20}
+    rings: [{place: Alang, r: 40, color: red, a: "Alang in India"}, {place: Chattogram, r: 40, color: red, a: "Chattogram in Bangladesh"}, {place: Gadani, r: 40, color: red, a: "and Gadani in Pakistan"}]
+    notes:
+      - {t: "≈ 85% of the tonnage", x: 980, y: 930, color: red, a: "about 85%", size: 64}
+  - {at: "Why there? Because they can usually pay", src: broll/pe35163627.mp4, from: 2, move: push}
+  - {at: "These countries have strong demand for steel", src: pd/yt_A9L9O73FJl0.mp4, from: 2, move: none}
+  - {at: "established industries that use recycled metal", src: pd/yt_Z7JOzw2H0sg.mp4, from: 2, move: none}
+  - {at: "lots of low-cost labor", src: pd/yt_i_fGpmhLFMA.mp4, from: 207, box: "Shipbreakers · Chattogram · The Monkeylab"}
+  - {at: "and long coastlines with big tides", src: broll/pe40799623.mp4, from: 1, move: push}
+  - {at: "And, historically, their environmental", src: broll/pe40799626.mp4, from: 1, move: none}
+  - {at: "have been less strict", src: broll/pe39181392.mp4, from: 2, move: none}
+  - {at: "In Bangladesh, for example", src: pd/yt_-jJA9d2kVUg.mp4, from: 2, move: none}
+  - {at: "has long been a key raw material", src: pd/yt_Z7JOzw2H0sg.mp4, from: 33, move: none}
+  - {at: "So a ship that has lost its purpose", src: broll/pe41387598.mp4, from: 10, move: none, reuse: "the Bangladesh beach, a later stretch"}
+  - {at: "becomes a valuable source", src: broll/pe41376336.mp4, from: 2, move: push}
+  - {at: "Usually, the owner doesn’t sell directly", src: broll/pe8298289.mp4, from: 2, move: push}
+  - {at: "Instead, a middleman called a cash buyer", src: broll/pe7732822.mp4, from: 1, move: push}
+  - {at: "handles the paperwork", src: broll/pe5778854.mp4, from: 1, move: none}
+  - {at: "and arranges its final voyage", src: pd/yt_i5RFiliqoOs.mp4, from: 62, box: "A cruise ship on its last voyage · Gadani, Pakistan"}
+  - {at: "Depending on its condition", src: pd/yt_i5RFiliqoOs.mp4, from: 78, box: "A cruise ship on its last voyage · Gadani, Pakistan"}
+  - {at: "or be towed", src: broll/pe37858028.mp4, from: 12, move: none, reuse: "the tugs again, later"}
+  - {at: "Ships can be taken apart in dry docks", src: broll/pe39527935.mp4, from: 5, move: none, reuse: "the dry dock again: one way to break a ship"}
+  - {at: "alongside a quay, or on a beach", src: pd/yt_E4h1oRkQdTc.mp4, from: 26, box: "Dismantling the River Princess · Goa, India"}
+  - {at: "In South Asia, many are beached", src: pd/yt_dusuaWPgm6U.mp4, from: 44, move: none}
+  - {at: "At high tide, the ship is driven", src: pd/yt_i_fGpmhLFMA.mp4, from: 141, box: "A ship driven onto the beach · Chattogram · The Monkeylab"}
+  - {at: "When the tide goes out", src: pd/yt_dusuaWPgm6U.mp4, from: 82, move: none}
+  - {at: "Then the work begins", src: pd/yt_i_fGpmhLFMA.mp4, from: 67, box: "Shipbreaking yard · Chattogram · The Monkeylab"}
+  - {at: "First, any remaining fuel", src: pd/yt_i_fGpmhLFMA.mp4, from: 60.2, box: "Shipbreaking yard · Chattogram · The Monkeylab"}
+  - {at: "Anything reusable comes off", src: pd/yt_i_fGpmhLFMA.mp4, from: 133, box: "Anchor chain from a broken ship · The Monkeylab", hold: "the anchor chain coming off"}
+  - {at: "furniture, even kitchen equipment", src: pd/yt_E4h1oRkQdTc.mp4, from: 5, box: "Dismantling the River Princess · Goa, India"}
+  - {at: "Then the steel structure is cut", src: pd/yt_i_fGpmhLFMA.mp4, from: 98, box: "Cutting steel · Chattogram · The Monkeylab"}
+  - {at: "smaller and smaller sections", src: pd/yt_i_fGpmhLFMA.mp4, from: 193, box: "A section of hull · Chattogram · The Monkeylab"}
+  - {at: "And a lot of it gets a second life", src: broll/pe5846309.mp4, from: 2, move: none}
+  - {at: "Most of a large cargo ship’s structure", src: pd/yt_i_fGpmhLFMA.mp4, from: 171, box: "A ship’s steel hull · Chattogram · The Monkeylab"}
+  - {at: "and much of that steel can be recovered", src: pd/yt_Z7JOzw2H0sg.mp4, from: 18, move: none}
+  - {at: "like the steel bars used in concrete", src: broll/pe39924246.mp4, from: 1, move: push}
+  - {at: "So the next time you pass a building", src: broll/pe35672605.mp4, from: 4, move: push, hold: "the building site while the thought lands"}
+  - {at: "whether some of its steel", src: broll/pe41276945.mp4, from: 0, move: none}
+  - {at: "But it’s entirely possible", src: broll/pe35631532.mp4, from: 4, move: none}
+  # ---------------------------------------------------------------- chapter 7: the hidden costs
+  - {at: "But there are costs that never show up", page: chapter, n: 7, title: "The hidden costs"}
+  - {at: "Old ships can contain dangerous materials", src: pd/yt_i_fGpmhLFMA.mp4, from: 76, box: "Shipbreaking yard · Chattogram · The Monkeylab"}
+  - {at: "oil residues and other toxic", src: pd/yt_dusuaWPgm6U.mp4, from: 171, move: none}
+  - {at: "And the work itself is extremely risky", src: pd/yt_i_fGpmhLFMA.mp4, from: 179, box: "Shipbreakers · Chattogram · The Monkeylab"}
+  - {at: "fires, explosions and long falls", src: broll/pe20706788.mp4, from: 5, move: none}
+  - {at: "Human Rights Watch documented", page: photo, frame: true, zoom: 0.03, h: 760, src: archive/n_hrw.png, box: "Human Rights Watch · “Trading Lives for Profit”, 2023", hold: "the report reads while the case is told"}
+  - {at: "The blast threw him against a wall", src: pd/yt_i_fGpmhLFMA.mp4, from: 90, box: "Shipbreaker · Chattogram · The Monkeylab"}
+  - {at: "and broke his back", src: pd/yt_i_fGpmhLFMA.mp4, from: 104.2, box: "Chattogram · The Monkeylab"}
+  - {at: "According to the report, the yard paid", src: pd/yt_i_fGpmhLFMA.mp4, from: 46, box: "Shipbreaker · Chattogram · The Monkeylab"}
+  - {at: "and around $160 in compensation", src: broll/px172891.mp4, from: 1, move: push}
+  - {at: "His family sold their land", src: pd/yt_i_fGpmhLFMA.mp4, from: 213, box: "Chattogram · The Monkeylab"}
+  - {at: "And he wasn’t alone", src: pd/yt_i_fGpmhLFMA.mp4, from: 221, box: "Chattogram · The Monkeylab"}
+  - {at: "11 workers died", src: pd/yt_i_fGpmhLFMA.mp4, from: 24.2, box: "Chattogram · The Monkeylab", hold: "the 11 card reads over it"}
+  - {at: "So what’s being done about it", page: photo, frame: true, zoom: 0.03, h: 600, src: archive/n_imo_hkc.png, box: "IMO · the Hong Kong Convention", hold: "the convention's page while it is explained"}
+  - {at: "recycling yards must be authorized", src: pd/yt_dusuaWPgm6U.mp4, from: 52, move: none, reuse: "the Gadani yards again, a later stretch"}
+  - {at: "and each ship needs its own recycling plan", src: broll/pe5311423.mp4, from: 2, move: push}
+  - {at: "with rules on worker safety", src: pd/yt_i_fGpmhLFMA.mp4, from: 228.2, box: "Shipbreakers · Chattogram · The Monkeylab"}
+  - {at: "The European Union goes further", src: broll/pe14566689.mp4, from: 1, move: push, hold: "Strasbourg while the EU rule is explained"}
+  - {at: "In November 2026, the European Parliament", page: photo, frame: true, zoom: 0.03, h: 560, src: archive/n_gms_eu.png, box: "GMS / Best Oasis weekly report · 21–27 November 2026"}
+  - {at: "To be fair, conditions vary a lot", src: pd/yt_nWFQJM0TYtU.mp4, from: 16, box: "Alang, India"}
+  - {at: "and some have invested heavily", src: broll/pe41376336.mp4, from: 12, move: none, reuse: "the yards from the air, a later stretch"}
+  - {at: "Ship recycling also provides jobs", src: pd/yt_i_fGpmhLFMA.mp4, from: 184, box: "Shipbreakers · Chattogram · The Monkeylab"}
+  - {at: "The question isn’t whether ships", src: pd/yt_nWFQJM0TYtU.mp4, from: 1, box: "Ships arriving to be broken · Alang, India"}
+  - {at: "It’s how responsibly it’s done", src: pd/yt_i_fGpmhLFMA.mp4, from: 199.2, box: "Chattogram · The Monkeylab"}
+  # ---------------------------------------------------------------- chapter 8: when the math flips
+  - {at: "Now, you might ask", page: chapter, n: 8, title: "When the math flips"}
+  - {at: "Because the same math can flip", src: pd/yt_TsHF2ctiwus.mp4, from: 300, move: none, reuse: "the Capesize under way again"}
+  - {at: "When freight rates are high", src: broll/pe7578632.mp4, from: 1, move: push}
+  - {at: "A ship that wasn’t worth keeping", src: pd/yt_H13s625Nc28.mp4, from: 15, move: none, reuse: "the bulk carrier at dusk, earlier stretch"}
+  - {at: "can suddenly be worth a lot", src: pd/yt_TsHF2ctiwus.mp4, from: 30, move: none}
+  - at: "In 2016, the year the India Rickmers was sold"
+    page: illus
+    name: p_bars
+    title: "Ships dismantled worldwide"
+    unit: "NGO Shipbreaking Platform"
+    max: 950
+    items:
+      - {label: "2016", value: 862, text: "862", color: red, a: "862 ships were dismantled"}
+      - {label: "2025", value: 321, text: "321", color: blue, a: "By 2025, that number"}
+  - {at: "Strong earnings were a big part", src: broll/pe38736274.mp4, from: 2, move: none, hold: "the charts while the reasons are listed"}
+  - {at: "Container ship scrapping was exceptionally low", src: pd/yt_3dmvcy_TgHQ.mp4, from: 54, box: "COSCO Shipping Panama · Notimex"}
+  - {at: "longer voyages around Africa", src: broll/pe5664985.mp4, from: 2, move: push, hold: "Cape Town while the route is described"}
+  - {at: "Remember MSC, from our earlier episode", src: broll/pe12845283.mp4, from: 3, move: push}
+  - {at: "It bought hundreds of second-hand ships", src: broll/pe34533819.mp4, from: 7, move: none, reuse: "ships at sea again, a later stretch", hold: "ships at sea"}
+  - {at: "One owner’s old ship", src: pd/yt_Eez99ERzxIQ.mp4, from: 4, move: none, reuse: "the bulk carrier: someone's old ship"}
+  - {at: "The same ship can be worth keeping", src: pd/yt_TsHF2ctiwus.mp4, from: 100, move: none, reuse: "the Capesize from afar, a later stretch", hold: "a ship from afar while the point lands"}
+  - {at: "Nothing about its engine needs to change", src: pd/yt_tmBSiSdSNpU.mp4, from: 497, move: none}
+  - {at: "Sometimes, all that changes is the price", src: pd/yt_TsHF2ctiwus.mp4, from: 248, move: none, reuse: "the Capesize, a later stretch"}
+  # ---------------------------------------------------------------- the lesson and the close
+  - {at: "So, what’s the big lesson here", src: pd/yt_dusuaWPgm6U.mp4, from: 276, move: none}
+  - {at: "A ship doesn’t have to stop working", src: pd/yt_dusuaWPgm6U.mp4, from: 103, move: none, hold: "the breakers’ beach for the lesson"}
+  - {at: "The India Rickmers was only seven years old", src: pd/yt_MZkuJ-oRXvA.mp4, from: 475, box: "A Hanjin-chartered container ship · Antwerp", reuse: "the Hanjin ship again for the callback"}
+  - {at: "Other ships stay profitable", src: pd/yt_TsHF2ctiwus.mp4, from: 195, move: none, reuse: "the Capesize again, a later stretch"}
+  - {at: "The difference isn’t always age", src: pd/yt_H13s625Nc28.mp4, from: 92, move: none, reuse: "the bulk carrier at dusk, last stretch", hold: "a working ship at dusk for the lesson"}
+  - {at: "And when that job is no longer worth doing", src: pd/yt_dusuaWPgm6U.mp4, from: 306, move: none, hold: "the beach for the lesson"}
+  - {at: "Thousands of tonnes of steel", src: pd/yt_i_fGpmhLFMA.mp4, from: 155.2, box: "Chattogram · The Monkeylab", reuse: "the hull section again, its other half"}
+  - {at: "So, imagine you owned a ship", src: pd/yt_TsHF2ctiwus.mp4, from: 342, move: none, reuse: "the Capesize sailing off", hold: "a working ship while the question is asked"}
+  - {at: "Would you take the millions", src: pd/yt_dusuaWPgm6U.mp4, from: 125, move: none, hold: "the beach while the question is asked"}
+  - {at: "And if you want more breakdowns", src: broll/pe28575665.mp4, from: 4, move: none, hold: "the closing ship at sunset under the like & subscribe end"}
+
+text:
+  - {at: "In 2009, a Chinese shipyard", dur: 2.4, kind: label, text: "*2009*", sub: "Built in China"}
+  - {at: "It was reportedly bought", dur: 3.0, kind: big, text: "≈ $60M", sub: "REPORTED PRICE"}
+  - {at: "The ship was called the India Rickmers", dur: 3.4, kind: label, text: "*India Rickmers*", sub: "Panamax container ship · 2009–2016"}
+  - {at: "The real questions are", until: ">if I sell it for recycling", kind: chips, items: [{t: "Can it earn enough?", a: "Can this ship still earn"}, {t: "What will it cost?", a: "How much will it cost"}, {t: "Would someone buy it?", a: "Would someone else pay"}, {t: "What’s it worth as scrap?", a: "And what is it worth"}]}
+  - {at: "On one side are the costs", until: ">needs right now", kind: chips, items: [{t: "Crew", a: "Crew wages"}, {t: "Insurance", a: "Insurance"}, {t: "Maintenance", a: "Routine maintenance"}, {t: "Fuel", a: "Fuel, if you’re"}, {t: "Loan repayments", a: "Loan repayments"}, {t: "Repairs", a: "And the repairs"}]}
+  - {at: "On the other side are your options", until: ">sell it for scrap", kind: chips, items: [{t: "Keep it working", a: "You can keep it working"}, {t: "Sell it on", a: "You can sell it to another"}, {t: "Lay it up", a: "You can tie it up"}, {t: "Scrap it", a: "Or you can sell it for scrap"}]}
+  - {at: "Ships are checked by organizations", dur: 3.4, kind: label, text: "*Classification* societies", sub: "Check structure and machinery"}
+  - {at: "a major one called a special survey", dur: 3.0, kind: label, text: "*Special* survey", sub: "Roughly every five years"}
+  - {at: "The big ones come at around", dur: 3.4, kind: label, text: "15 · 20 · *25* years", sub: "The expensive surveys"}
+  - {at: "In 2016, for example, the consultancy MSI", dur: 3.6, kind: label, text: "*Capesize* bulk carrier", sub: "One of the biggest cargo ships"}
+  - {at: "built to carry the equivalent", dur: 3.4, kind: big, text: "4,250 TEU", sub: "THE INDIA RICKMERS’ CAPACITY"}
+  - {at: "The India Rickmers had been called the Hanjin Newport", dur: 3.4, kind: label, text: "ex-*Hanjin Newport*", sub: "Chartered to Hanjin Shipping"}
+  - {at: "Its owner, Rickmers Maritime", dur: 3.4, kind: label, text: "*Rickmers Maritime*", sub: "Singapore-listed shipping trust"}
+  - {at: "it lost 62%", dur: 3.4, kind: big, pre: "VesselsValue", text: "−62%", sub: "OF ITS VALUE IN 2016"}
+  - {at: "By November, it was valued", dur: 3.6, kind: big, text: "$5.87M", sub: "BARELY ABOVE SCRAP VALUE"}
+  - {at: "with its lender, Commerzbank", dur: 3.0, kind: label, text: "*Commerzbank*", sub: "Frankfurt"}
+  - {at: "The sale was reportedly worth", dur: 3.2, kind: big, text: "≈ $5.6M", sub: "THE REPORTED SALE"}
+  - {at: "It was the combination", until: ">under heavy debts", kind: chips, items: [{t: "Weaker design edge", a: "a weaker design advantage"}, {t: "Terrible charter market", a: "a terrible charter market"}, {t: "Heavy debts", a: "and an owner struggling"}]}
+  - {at: "many large commercial ships have received", until: ">has to come up with a plan", kind: chips, items: [{t: "A", a: "from A to E"}, {t: "B", a: "from A to E"}, {t: "C", a: "from A to E"}, {t: "D", a: "A ship rated D"}, {t: "E", a: "or E for one year"}]}
+  - {at: "There are delivery costs", until: ">debts to pay off", kind: chips, items: [{t: "Delivery", a: "There are delivery costs"}, {t: "Brokers’ fees", a: "brokers’ fees"}, {t: "Debts", a: "debts to pay off"}]}
+  - {at: "Usually, the owner doesn’t sell directly", dur: 3.4, kind: label, text: "The *cash buyer*", sub: "Buys the ship, arranges the last voyage"}
+  - {at: "11 workers died", dur: 3.6, kind: big, text: "11", sub: "WORKERS KILLED IN SOUTH ASIAN YARDS, 2025"}
+  - {at: "In June 2025, an international treaty", dur: 3.2, kind: label, text: "*Hong Kong* Convention", sub: "In force since June 2025"}
+  - {at: "The European Union goes further", dur: 3.0, kind: label, text: "*Strasbourg*", sub: "European Parliament"}
+  - {at: "longer voyages around Africa", dur: 3.0, kind: label, text: "*Cape Town*", sub: "The long way round, avoiding the Red Sea"}
+  - {at: "Remember MSC, from our earlier episode", dur: 2.8, kind: label, text: "*MSC*", sub: "Built its fleet on second-hand ships"}
+
+credits_extra:
+  - ""
+  - "VIDEO (CC BY, via YouTube)"
+  - "Gadani ship-breaking yard: Shayhaq Baloch, https://www.youtube.com/watch?v=dusuaWPgm6U"
+  - "Cruise ship at Gadani: Ghumte Phirte, https://www.youtube.com/watch?v=i5RFiliqoOs"
+  - "The shipbreakers of Chittagong: The Monkeylab, https://www.youtube.com/watch?v=i_fGpmhLFMA"
+  - "River Princess dismantling: TheMarcosparco, https://www.youtube.com/watch?v=E4h1oRkQdTc"
+  - "Hanjin Chongqing at Antwerp: 1965gallery, https://www.youtube.com/watch?v=MZkuJ-oRXvA"
+  - "Capesize NSU Inspire: 火車柏, https://www.youtube.com/watch?v=TsHF2ctiwus"
+  - "Bulk carrier RBD Italia: 火車柏, https://www.youtube.com/watch?v=Eez99ERzxIQ"
+  - "Life at sea on a bulk carrier: Red Fox Media, https://www.youtube.com/watch?v=H13s625Nc28"
+  - "Engine room tour: Mustapha Zehhaf, https://www.youtube.com/watch?v=tmBSiSdSNpU"
+  - "Dry docks: U.S. Navy, https://www.youtube.com/watch?v=1fiTzJ5ydaA, https://www.youtube.com/watch?v=9I10aFoQl3c, https://www.youtube.com/watch?v=jkjM9hRQ89A, https://www.youtube.com/watch?v=wNxdq754B-g"
+  - "Symphony of the Seas in dry dock: Best Internet Dose, https://www.youtube.com/watch?v=E-psh8vwRv8"
+  - "Welding in a dry dock: Sounds of Changes, https://www.youtube.com/watch?v=Ov59U1ZX0p0"
+  - "Panama Canal: Notimex, https://www.youtube.com/watch?v=3dmvcy_TgHQ · AeroVisual, https://www.youtube.com/watch?v=Hvfc0KGI5Ps · MZ MegaZone, https://www.youtube.com/watch?v=M7I_aHae4tI · Kevin Wilson, https://www.youtube.com/watch?v=VfpGcjPumFo"
+  - "Steel mills: Shandong Mingtong Metal, https://www.youtube.com/watch?v=A9L9O73FJl0 · Rahul, https://www.youtube.com/watch?v=Z7JOzw2H0sg and https://www.youtube.com/watch?v=-jJA9d2kVUg"
+  - "Frankfurt skyline: die und der, https://www.youtube.com/watch?v=cP7RPJ-3_ZY"
+  - ""
+  - "SOURCES"
+  - "gCaptain, Rickmers confirms sale of 7-year-old containership (Dec 2016): https://gcaptain.com/rickmers-confirms-sale-of-7-year-old-containership"
+  - "gCaptain / The Loadstar, Rickmers Maritime denies reports (Nov 2016): https://gcaptain.com/rickmers-maritime-denies-reports-sold-7-year-old-containership-scrap"
+  - "Maritime Executive, Seven-year-old container ship sent to scrap (VesselsValue figures): https://www.maritime-executive.com/article/seven-year-old-container-ship-sent-to-scrap"
+  - "Baltic Exchange, To scrap or not to scrap (MSI, 2016): https://www.balticexchange.com/en/news-and-events/news/baltic-magazine/2016/to-scrap-or-not-toscrap.html"
+  - "FreightWaves, Hanjin’s bankruptcy (Dec 2016): https://www.freightwaves.com/news/hanjins-bankruptcy-was-the-largest-for-container-shipping-in-30-years"
+  - "IMO, EEXI and CII: https://www.imo.org/en/MediaCentre/HotTopics/Pages/EEXI-CII-FAQ.aspx"
+  - "IMO, Ship recycling and the Hong Kong Convention: https://www.imo.org/en/ourwork/environment/pages/ship-recycling.aspx"
+  - "NGO Shipbreaking Platform, list of ships dismantled in 2025: https://shipbreakingplatform.org/platform-publishes-list-2025/"
+  - "Human Rights Watch, Trading Lives for Profit (2023): https://www.hrw.org/report/2023/09/28/trading-lives-profit/how-shipping-industry-circumvents-regulations-scrap-toxic"
+  - "GMS / Best Oasis weekly ship recycling report, 21–27 Nov 2026: https://www.hellenicshippingnews.com/wp-content/uploads/2026/11/Weekly-Ship-Recycling-Report-21-November-27-November-2026.pdf"
+  - "Maritime Executive, EU votes to reject Indian scrap yards (Nov 2026): https://maritime-executive.com/article/eu-votes-to-reject-indian-scrap-yards-despite-last-minute-industry-push"

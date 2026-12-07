@@ -259,3 +259,40 @@ def p_fees(c, s, t0, t1):
         sh.line([(x, ys[0] + 42), (x, ys[0] + 62)], "red", ty + k * 0.06, 0.1, w=3, pen=False)
     sh.text("per container, per day", 1100, 960, "graphite", ty + 0.3, size=56, weight=700, anchor="middle", rot=-1.5)
     sh.finish()
+
+
+def p_lives(c, s, t0, t1):
+    """Ep6: a ship's two lifespans on one age axis (0-30 years). Physical life: a long blue bar that fades out between
+    20 and 30 years. Economic life: a green bar that can stop earlier, ended by a red 'scrapped' mark.
+    Anchors: a_phys, a_econ, a_gap; s.econ_end (years, default 16)."""
+    sh = Sheet(c, t0, t1, seed=s.get("seed", 601))
+    X0, X1, Y = 360, 1720, 860
+    yr = (X1 - X0) / 30
+    sh.text("A ship’s two lifespans", 160, 170, "graphite", t0 + 0.2, size=76, weight=700)
+    sh.line([(X0, Y), (X1, Y)], "graphite", t0 + 0.8, 0.7, w=4)
+    for k in range(0, 31, 5):
+        x = X0 + k * yr
+        sh.line([(x, Y - 12), (x, Y + 12)], "graphite", t0 + 1.0 + k * 0.02, 0.1, w=3, pen=False)
+        sh.text(str(k), x, Y + 66, "grey", t0 + 1.1 + k * 0.02, size=44, weight=600, anchor="middle", pen=False)
+    sh.text("years", X1 + 20, Y + 66, "grey", t0 + 1.8, size=40, weight=600)
+    tp = _at(c, s.get("a_phys", 1.5), t0)
+    yp = 420
+    sh.text("Physical life", 160, yp - 70, "blue", tp, size=58, weight=700)
+    sh.hatch([(X0, yp + 50), (X0, yp - 50), (X0 + 20 * yr, yp - 50), (X0 + 20 * yr, yp + 50)], "blue", tp + 0.3, 1.6, "right", op=0.55, solid=0.3)
+    sh.hatch([(X0 + 20 * yr, yp + 50), (X0 + 20 * yr, yp - 50), (X0 + 30 * yr, yp - 50), (X0 + 30 * yr, yp + 50)], "blue", tp + 1.9, 1.0, "right",
+             op=0.25, solid=0.1, spacing=16)
+    sh.text("floating, sailing, carrying cargo", X0 + 10, yp + 110, "graphite", tp + 1.2, size=40, weight=600)
+    sh.text("~20–30 yrs", X0 + 25 * yr, yp - 70, "blue", tp + 2.6, size=46, weight=700, anchor="middle")
+    te = _at(c, s.get("a_econ", tp + 5), t0)
+    ye = 650
+    end = s.get("econ_end", 16)
+    sh.text("Economic life", 160, ye - 70, "green", te, size=58, weight=700)
+    sh.hatch([(X0, ye + 50), (X0, ye - 50), (X0 + end * yr, ye - 50), (X0 + end * yr, ye + 50)], "green", te + 0.3, 1.3, "right", op=0.55, solid=0.3)
+    sh.text("making money", X0 + 10, ye + 110, "graphite", te + 1.0, size=40, weight=600)
+    tg = _at(c, s.get("a_gap", te + 4), t0)
+    xe = X0 + end * yr
+    sh.line([(xe, ye - 90), (xe, ye + 90)], "red", tg, 0.4, w=6)
+    sh.text("?", xe + 30, ye + 20, "red", tg + 0.4, size=90, weight=700)
+    sh.arrow((xe + 20, ye - 120), (X0 + 26 * yr, yp + 70), "red", tg + 0.8, 0.7, bend=-0.15, w=4)
+    sh.text("they don’t always end together", 980, 1010, "red", tg + 1.4, size=52, weight=700, anchor="middle", rot=-1.5)
+    sh.finish()
