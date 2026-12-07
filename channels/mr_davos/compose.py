@@ -389,7 +389,8 @@ class Davos(Composition):
         self.add(gid, t0, t1, inner, z=10, cls="page")
         s0 = float(s.get("scale", 1.0))           # >1 opens already cropped toward `origin` (e.g. one person in a two-shot)
         self.tw(f'tl.fromTo("#{gid} {target}",{{scale:{s0}}},{{scale:{s0 + z},duration:{t1 - t0:.3f},ease:"none"}},{t0:.3f});')
-        self.tw(f'tl.fromTo("#{gid} {target}",{{opacity:0}},{{opacity:1,duration:0.35}},{t0:.3f});')
+        if target == ".ph-frame":   # framed photo settles over its blurred copy; full-bleed hard-cuts (a fade there dips to black)
+            self.tw(f'tl.fromTo("#{gid} {target}",{{opacity:0}},{{opacity:1,duration:0.35}},{t0:.3f});')
         if cap:
             self.rise(f"#{gid} .ph-cap", t0, 0.5, 12, 0.3)
 
