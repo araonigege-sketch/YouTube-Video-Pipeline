@@ -12,13 +12,13 @@ shots:
   - {at: "crossed the finish line", src: broll/pe14212050.mp4, from: 1, move: none}
   - {at: "And it made him", page: photo, src: archive/ant_chn26_cele.jpg}
   - {at: "world champion in history", page: news, src: news/champion.png}
-  - {at: "His name is Kimi", page: photo, src: archive/ant_chn26_q.jpg}
+  - {at: "His name is Kimi", page: photo, src: archive/ant_melb26b.jpg}
   - {at: "Mercedes signed him", src: broll/pe5638358.mp4, from: 0.3, move: none}
   - {at: "Now, a very different story", src: yt/yt_AyCUXtNwYWU.mp4, from: 353.2, move: none}
-  - {at: "a 20-year-old Australian", page: photo, src: archive/pia_spa.jpg}
-  - {at: "won Formula 2", src: yt/yt_LB64FXLFORU.mp4, from: 20, move: none, crop: [0.125, 0, 0.125, 0]}
+  - {at: "a 20-year-old Australian", page: photo, src: archive/pia_spa.jpg, origin: "50% 0%"}
+  - {at: "won Formula 2", src: yt/yt_8JnQydD57zw.mp4, from: 10, move: none}
   - {at: "designed to prepare drivers", src: broll/pe40930929.mp4, from: 4.6, move: none}
-  - {at: "It was his third junior", page: photo, src: archive/pia_f4_podium.jpg}
+  - {at: "It was his third junior", page: photo, src: archive/pia_f4_podium.jpg, origin: "50% 12%"}
   - {at: "So how many Formula 1", src: broll/pe40897369.mp4, from: 12.5, move: push}
   - {at: "Zero. Not one", src: broll/pe9737980.mp4, from: 3, move: push}
   - {at: "Two exceptional young drivers", src: yt/yt_AyCUXtNwYWU.mp4, from: 391.2, move: none}
@@ -76,8 +76,8 @@ shots:
   - {at: "And when I say karting", src: broll/pe11404107.mp4, from: 0.5, move: push}
   - {at: "on a Saturday afternoon", src: broll/pe37114392.mp4, from: 5, move: none}
   - {at: "Competitive karting is serious", src: broll/pe8089877.mp4, from: 1.5, move: none}
-  - {at: "These kids travel", src: yt/yt_iOn7r9FSFqo.mp4, from: 60, move: none}
-  - {at: "and race wheel to wheel", src: yt/yt_iOn7r9FSFqo.mp4, from: 120, move: none}
+  - {at: "These kids travel", src: yt/yt_iOn7r9FSFqo.mp4, from: 2280, move: none, crop: [0, 0, 0.1, 0.07]}
+  - {at: "and race wheel to wheel", src: yt/yt_iOn7r9FSFqo.mp4, from: 2442.5, move: none, crop: [0, 0, 0.1, 0.07]}
   - {at: "who’ve all been told", src: broll/pe8155683.mp4, from: 2, move: push}
   - {at: "Meanwhile, most children", src: broll/pe8798790.mp4, from: 4, move: push}
 
@@ -89,7 +89,7 @@ shots:
   - {at: "can run into six figures", src: broll/pe6266262.mp4, from: 0.5, move: push}
   - {at: "And once kids move up", src: broll/pe5638443.mp4, from: 0.3, move: none}
   - {at: "the bills grow fast", src: broll/pe8479050.mp4, from: 1, move: push}
-  - {at: "A few years back", src: yt/yt_iOn7r9FSFqo.mp4, from: 260, move: none}
+  - {at: "A few years back", src: yt/yt_iOn7r9FSFqo.mp4, from: 260, move: none, crop: [0, 0, 0.1, 0.07]}
   - {at: "six years of karting alone", src: broll/pe5637997.mp4, from: 1, move: push, hold: "RaceFans figure on screen"}
   - &bill
     at: "Running total: up to 2 million"
@@ -116,14 +116,14 @@ shots:
       - {t: "Formula 2", sub: "The last step", color: c4, a: "open-wheel car"}
       - {t: "Formula 1", sub: "22 seats", color: accent, a: "like an F1 car"}
   - {at: "Think of it as a school", src: broll/pe40930923.mp4, from: 16, move: push}
-  - {at: "except you don’t move up", src: yt/yt_T569IhunN80.mp4, from: 300, move: none}
+  - {at: "except you don’t move up", src: yt/yt_T569IhunN80.mp4, from: 300, move: none, crop: [0, 0.09, 0, 0]}
   - {at: "You need results", src: broll/pe16605636.mp4, from: 0.3, move: none}
   - {at: "Because in the junior categories", page: photo, src: archive/f4_vir.jpg}
   - {at: "For the car", src: broll/pe3583018.mp4, from: 5, move: none}
   - {at: "the tyres, testing", src: broll/pe9737976.mp4, from: 10, move: none}
   - {at: "and sometimes the repair bill", src: broll/pe5637826.mp4, from: 10, move: none}
   - {at: "First rung, usually", page: photo, src: archive/f4_aus.jpg}
-  - {at: "A season can cost", src: yt/yt_T569IhunN80.mp4, from: 600, move: none}
+  - {at: "A season can cost", src: yt/yt_T569IhunN80.mp4, from: 600, move: none, crop: [0, 0.09, 0, 0]}
   - {<<: *bill, at: "Running total: about 2.5", show: 1, lit: 0, total: {t: "$2.5M", from: "$2M", at: "about 2.5 million"}}
   - {at: "Many drivers then add", src: yt/yt_lZK_0Nz0sYs.mp4, from: 14.5, move: none}
   - {at: "a step between Formula 4", src: broll/pe40930930.mp4, from: 31.8, move: none}
@@ -139,7 +139,7 @@ shots:
      marks: [{v: 8, t: "$8M", at: "easily reach 8 million"}]}
   - {at: "And in April 2026", page: photo, src: archive/coul_1995.jpg}
   - {at: "put it even higher", page: news, src: news/coulthard.png}
-  - {at: "“If you’re lucky,” he said", page: photo, src: archive/coul_2025.jpg}
+  - {at: "“If you’re lucky,” he said", page: photo, src: archive/coul_2025.jpg, origin: "50% 22%"}
   - {at: "That’s more than 10 million", src: broll/pe6266262.mp4, from: 6, move: push}
   - {at: "For a shot", src: yt/yt_AyCUXtNwYWU.mp4, from: 444.3, move: none, crop: [0, 0, 0, 0.12]}
 
@@ -150,13 +150,13 @@ shots:
   - {at: "and part of the Williams", src: yt/yt_jgd9IkPIeuQ.mp4, from: 14, move: none}
   - {at: "In May, he won", src: yt/yt_LB64FXLFORU.mp4, from: 41, move: none, crop: [0.125, 0, 0.125, 0]}
   - {at: "Monaco!", src: yt/yt_LB64FXLFORU.mp4, from: 8, move: push, crop: [0.125, 0, 0.125, 0]}
-  - {at: "That summer, he won again", src: yt/yt_H8GJ0RZXaZ0.mp4, from: 30, move: none}
+  - {at: "That summer, he won again", src: yt/yt_T569IhunN80.mp4, from: 180, move: none, crop: [0, 0.09, 0, 0]}
   - {at: "Then, in September", src: yt/yt_AyCUXtNwYWU.mp4, from: 361.8, move: none}
   - {at: "he announced he couldn’t", page: news, src: news/osullivan.png}
   - {at: "In his words", src: broll/pe18447524.mp4, from: 2, move: push}
   - {at: "The issue, he said", src: broll/pe8479058.mp4, from: 15, move: push}
   - {at: "A few months earlier", src: yt/yt_LB64FXLFORU.mp4, from: 69, move: push, crop: [0.125, 0, 0.125, 0]}
-  - {at: "He didn’t suddenly forget", src: yt/yt_H8GJ0RZXaZ0.mp4, from: 120, move: none}
+  - {at: "He didn’t suddenly forget", src: yt/yt_T569IhunN80.mp4, from: 1350, move: none, crop: [0, 0.09, 0, 0]}
   - {at: "By his own account", src: broll/pe40930926.mp4, from: 6.5, move: push}
   - {at: "His career didn’t end there", page: photo, src: archive/osu_sf_grid26.jpg}
   - {at: "to race in Super Formula", page: photo, src: archive/sf_start.jpg}
@@ -168,7 +168,7 @@ shots:
   - {at: "Mostly, someone else pays", src: broll/pe16605635.mp4, from: 0.3, move: none}
   - {at: "Every top team runs", src: yt/yt_AyCUXtNwYWU.mp4, from: 365.9, move: push}
   - {at: "Mercedes, Red Bull", src: yt/yt_AyCUXtNwYWU.mp4, from: 309.6, move: none, crop: [0, 0, 0, 0.12]}
-  - {at: "They scout the fastest kids", src: yt/yt_iOn7r9FSFqo.mp4, from: 140, move: none}
+  - {at: "They scout the fastest kids", src: yt/yt_iOn7r9FSFqo.mp4, from: 1063, move: none, crop: [0, 0, 0.1, 0.07]}
   - {at: "and, depending on the deal", src: broll/pe5638004.mp4, from: 12.5, move: none}
   - {at: "It’s not always a blank", src: yt/yt_AyCUXtNwYWU.mp4, from: 205.4, move: none}
   - {at: "O’Sullivan was in one", page: photo, src: archive/osu_2026.jpg}
@@ -185,7 +185,7 @@ shots:
   - {at: "Hamilton went on to win", page: photo, src: archive/ham_fer_monza25.jpg}
   - {at: "Then there’s sponsorship", src: yt/yt_AyCUXtNwYWU.mp4, from: 174.4, move: push}
   - {at: "So an aspiring F1 driver", src: yt/yt_AyCUXtNwYWU.mp4, from: 168.0, move: none}
-  - {at: "Job one", src: yt/yt_T569IhunN80.mp4, from: 900, move: none}
+  - {at: "Job one", src: yt/yt_T569IhunN80.mp4, from: 900, move: none, crop: [0, 0.09, 0, 0]}
   - {at: "Job two", src: yt/yt_AyCUXtNwYWU.mp4, from: 228.2, move: none}
   - {at: "And you might need to do both", src: broll/pe11404109.mp4, from: 0.3, move: push, hold: "the punchline"}
   - {at: "Nothing in the rules stops", page: photo, src: archive/f1a_2026.jpg}
@@ -268,14 +268,14 @@ shots:
   - {at: "Which F1 driver are you", src: yt/yt_AyCUXtNwYWU.mp4, from: 313.1, move: none, crop: [0, 0, 0, 0.12]}
   - {at: "Somebody has to give", src: broll/pe16605636.mp4, from: 5, move: none}
   - {at: "And sometimes, that means", src: yt/yt_AyCUXtNwYWU.mp4, from: 401.5, move: none}
-  - {at: "Piastri’s chance finally", page: photo, src: archive/pia_2025.jpg}
+  - {at: "Piastri’s chance finally", page: photo, src: archive/pia_2025.jpg, origin: "50% 30%"}
   - {at: "Alpine and McLaren both", page: photo, src: archive/pia_f4_2017.jpg}
   - {at: "and a special FIA panel", page: define, term: "Contract Recognition Board", phon: "FIA",
      text: "An independent FIA panel that decides which team a driver’s contract really belongs to."}
   - {at: "It ruled in McLaren’s favour", page: photo, src: archive/pia_monza25.jpg}
-  - {at: "Since then, Piastri has won", page: photo, src: archive/pia_chn26.jpg}
+  - {at: "Since then, Piastri has won", page: photo, src: archive/pia_chn26.jpg, origin: "50% 0%"}
   - {at: "and in 2025 he led", page: photo, src: archive/pia_sgp25.jpg}
-  - {at: "And the drivers who won Formula 2", src: yt/yt_8JnQydD57zw.mp4, from: 50, move: none}
+  - {at: "And the drivers who won Formula 2", src: yt/yt_8JnQydD57zw.mp4, from: 62, move: none}
   - {at: "The 2022 champion", page: photo, src: archive/f2_car.jpg}
   - {at: "Neither did the 2023", page: photo, src: archive/pou_f4_2018.jpg}
   - {at: "who later said he was the third", page: news, src: news/pourchaire.png}
@@ -286,13 +286,13 @@ shots:
   # ---- 07 the job
   - {at: "Now, say you finally get", page: chapter, n: 7, title: "THE JOB"}
   - {at: "How hard can the driving", src: broll/pe36062880.mp4, from: 5, move: none, hold: "the setup"}
-  - {at: "Nope. Under heavy braking", src: yt/yt_T569IhunN80.mp4, from: 1200, move: none}
+  - {at: "Nope. Under heavy braking", src: yt/yt_T569IhunN80.mp4, from: 1200, move: none, crop: [0, 0.09, 0, 0]}
   - {at: "F1 drivers can experience", src: yt/yt_AyCUXtNwYWU.mp4, from: 450.4, move: none, crop: [0, 0, 0, 0.12]}
   - {at: "and press the brake pedal", src: yt/yt_AyCUXtNwYWU.mp4, from: 460.3, move: none}
   - {at: "the weight of around 160", src: broll/pe9823146.mp4, from: 0.3, move: push}
   - {at: "Through fast corners", src: broll/pe40897369.mp4, from: 16, move: none, hold: "the corner fills it"}
   - {at: "Imagine your head", src: broll/pe18446505.mp4, from: 1.5, move: push}
-  - {at: "corner after corner", src: yt/yt_H8GJ0RZXaZ0.mp4, from: 90, move: none}
+  - {at: "corner after corner", src: yt/yt_T569IhunN80.mp4, from: 420, move: none, crop: [0, 0.09, 0, 0]}
   - {at: "That’s why F1 drivers train", src: broll/pe4367756.mp4, from: 9, move: none, hold: "the neck stretch plays out"}
   - {at: "Then there’s the heat", src: yt/yt_vrsrEy6v6O0.mp4, from: 20, move: none}
   - {at: "Cockpit temperatures can", src: yt/yt_H8GJ0RZXaZ0.mp4, from: 200, move: none}
@@ -308,7 +308,7 @@ shots:
     a: {t: "Driver A", sub: "Flat out, every lap", at: "Driver A pushes"}
     b: {t: "Driver B", sub: "Looks after the tyres", at: "Driver B backs off"}
     mark: {lap: 22, t: "Twenty laps later", a: "Worn out", b: "Still has grip", at: "twenty laps later"}
-  - {at: "In F1, you’re not chasing", src: yt/yt_T569IhunN80.mp4, from: 1500, move: none}
+  - {at: "In F1, you’re not chasing", src: yt/yt_T569IhunN80.mp4, from: 1500, move: none, crop: [0, 0.09, 0, 0]}
   - {<<: *stint, at: "You’re chasing the shortest", mark: null,
      a: {t: "Driver A", sub: "Flat out, every lap", at: 0.05, draw: 0.6},
      b: {t: "Driver B", sub: "Looks after the tyres", at: 0.15, draw: 0.6},
@@ -319,7 +319,7 @@ shots:
   - {at: "And the job doesn’t end", src: yt/yt_AyCUXtNwYWU.mp4, from: 369.3, move: none, hold: "drivers off the car"}
   - {at: "Between races, drivers spend", src: broll/pe6498763.mp4, from: 2, move: push}
   - {at: "and with engineers", src: yt/yt_jgd9IkPIeuQ.mp4, from: 55, move: none}
-  - {at: "Where did they brake", src: yt/yt_T569IhunN80.mp4, from: 1650, move: none}
+  - {at: "Where did they brake", src: yt/yt_T569IhunN80.mp4, from: 1650, move: none, crop: [0, 0.09, 0, 0]}
   - {at: "Where did they lose", src: broll/pe36062879.mp4, from: 1, move: none}
   - {at: "At this level, a tenth", src: yt/yt_AyCUXtNwYWU.mp4, from: 315.4, move: none, crop: [0, 0, 0, 0.12]}
   - {at: "between starting first", src: yt/yt_AyCUXtNwYWU.mp4, from: 319.9, move: none, crop: [0, 0, 0, 0.12]}
@@ -350,7 +350,7 @@ shots:
   - {at: "endurance racing", src: yt/yt_U_uX3b7t_hI.mp4, from: 21, move: none}
   - {at: "IndyCar, and Super", src: broll/pe39904068.mp4, from: 7, move: none}
   - {at: "in Japan, where Zak", page: photo, src: archive/sf_2018.jpg}
-  - {at: "These aren’t consolation", src: yt/yt_Ta5I9UHUBjM.mp4, from: 40, move: none}
+  - {at: "These aren’t consolation", src: yt/yt_Ta5I9UHUBjM.mp4, from: 458, move: none}
   - {at: "They’re serious careers", src: broll/pe18447524.mp4, from: 4, move: push}
 
   # ---- final stretch
@@ -361,7 +361,7 @@ shots:
       - {t: "Money", sub: "Millions", at: "It takes money", color: accent}
       - {t: "Opportunity", sub: "A seat, on time", at: "And it takes opportunity", color: c1}
   - {at: "O’Sullivan had speed", page: photo, src: archive/osu_sf_pits26.jpg}
-  - {at: "Piastri had speed and backing", page: photo, src: archive/pia_chn26.jpg}
+  - {at: "Piastri had speed and backing", page: photo, src: archive/pia_chn26.jpg, origin: "50% 0%"}
   - {at: "Antonelli had all three", page: photo, src: archive/ant_chn26_cele.jpg, scale: 1.15}
   - {at: "And even then, a seat only", page: photo, src: archive/ham_fer_monza25.jpg, scale: 1.15}
   - {at: "Kimi Antonelli didn’t become", page: photo, src: archive/ant_w17_suzuka.jpg}
