@@ -1496,7 +1496,7 @@ def stint(c, s, t0, t1):
     c.add(gid, t0, t1, c.stage() + f'<div id="{gid}CH">' + _svg(axes + lines + mk) + legend + mlab + '</div>' + total + title,
           z=10, cls="page")
     c.rise(f"#{gid}T", t0, 0.5, 10, 0.05)
-    c.tw(f'tl.fromTo("#{gid}CH svg line, #{gid}CH svg text",{{opacity:0}},{{opacity:1,duration:0.5}},{t0 + 0.1:.3f});')
+    c.tw(f'tl.fromTo("#{gid}CH svg line:not(#{gid}M), #{gid}CH svg text",{{opacity:0}},{{opacity:1,duration:0.5}},{t0 + 0.1:.3f});')
     ta = _at(c, s["a"].get("at", 0.5), t0)
     c.rise(f"#{gid}L0", ta, 0.5, 12)
     c.draw(f"#{gid}la", ta + 0.2, s["a"].get("draw", 2.2), 1)
