@@ -30,7 +30,7 @@ shots:
   - at: "In this video,"
     page: roadmap
     items:
-      - {t: "The real job interview", a: "the real F1 job interview"}
+      - {t: "The real job interview", a: "In this video,"}
       - {t: "The running bill", a: "keep a running bill"}
       - {t: "When the money ran out", a: "meet a race winner"}
       - {t: "What happened to Piastri", a: "find out what happened"}
