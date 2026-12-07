@@ -1,0 +1,149 @@
+Hey there! In 2009, a Chinese shipyard delivered a brand-new container ship, built to carry thousands of containers across the world’s oceans for decades. It was reportedly bought for around $60 million.
+
+Seven years later, its owner sold it to be cut into pieces.
+
+The ship was called the India Rickmers. It hadn’t sunk, and its career hadn’t ended in some spectacular disaster. What had changed was the business around it.
+
+So, how does destroying a ship end up making more financial sense than keeping it? Who buys a ship that nobody wants to operate? And where does all that steel end up?
+
+Let’s find out, starting where the decision is really made. Not at the scrapyard, but in the shipowner’s office.
+
+Here’s the first thing to understand. Every ship has two different lifespans.
+
+The first is its physical life. How long it can keep floating, sailing and carrying cargo, as long as someone keeps repairing it. Large merchant ships commonly work for somewhere around 20 to 30 years, although that varies a lot by ship type, maintenance and market conditions.
+
+The second is its economic life. How long it can keep making money.
+
+And those two don’t always end at the same time.
+
+A shipowner doesn’t just ask, “Does the engine still work?” The real questions are: Can this ship still earn enough? How much will it cost to keep it going? Would someone else pay more to buy it? And what is it worth if I sell it for recycling?
+
+A ship doesn’t stop being useful on the day its owner sends it to the scrapyard. Sometimes, it just stops being useful enough.
+
+So let’s put you in the owner’s chair.
+
+You own an aging cargo ship. Its engine works. It can still carry cargo. But it’s coming up to a big, expensive round of maintenance, and you have to decide what happens next.
+
+On one side are the costs of keeping it. Crew wages. Insurance. Routine maintenance. Fuel, if you’re paying for it. Loan repayments. And the repairs and upgrades it needs right now.
+
+On the other side are your options. You can keep it working. You can sell it to another owner. You can tie it up somewhere and wait for the market to improve. Or you can sell it for scrap.
+
+Let’s do some quick math. These are made-up numbers, just to show how the decision works.
+
+Say that after all its running costs, the ship would make you about $1 million a year. You’re thinking about keeping it for three more years. That’s $3 million. But first, you need to spend $2.5 million on repairs and upgrades. And at the end of those three years, you could still sell it for scrap for about $3 million, after selling costs.
+
+Add it up: $3 million, minus $2.5 million, plus $3 million. That’s $3.5 million.
+
+Now, what if selling it for scrap would put $4 million in your hands, after selling costs, today?
+
+Even before thinking about risk, or the fact that money today is worth more than money later, scrapping now comes out ahead.
+
+But wait. You paid $50 million for this ship! Doesn’t scrapping it mean throwing all that money away?
+
+That’s a trap called the sunk cost fallacy. The ocean doesn’t care how much you paid for your ship. And neither does the freight market. That money has already been spent. Your decision today is about how much more money the ship can make tomorrow.
+
+And that expensive round of maintenance? It’s often the moment the decision gets made.
+
+Ships are checked by organizations called classification societies, which assess whether they meet technical standards for their structure and machinery. There are annual inspections, and roughly every five years, a major one called a special survey.
+
+That usually means a trip to a dry dock. The ship floats into a huge basin, the water is pumped out, and the ship settles onto supports, so workers can inspect everything normally hidden below the waterline. They check the hull for rust, replace worn steel, inspect the machinery and service the propeller.
+
+For a young ship, that’s routine. But as a ship gets older, there’s more worn steel to replace, and the bill usually grows. The big ones come at around 15, 20 and 25 years.
+
+And there’s a hidden cost people often forget. While a ship is sitting in dry dock, it generally isn’t earning money from carrying cargo.
+
+So when an owner is staring at that bill, the question isn’t just “Can I fix it?” It’s “Will it earn enough over the next five years to be worth fixing?” In 2016, for example, the consultancy MSI ran the numbers for a typical 15-year-old Capesize bulk carrier, one of the biggest cargo ships in the world. Imagine a ship earning just $7,100 a day and worth about $8.2 million. Its next major survey could cost more than $1 million, and a new ballast water treatment system, needed under new environmental rules, could add another $1.5 million. But the owner could sell that same ship for scrap for around $6.7 million. Suddenly, spending millions to keep it working didn’t look quite so attractive.
+
+Age also matters to customers and lenders. Some major oil companies are reluctant to charter older tankers, while banks can become more cautious about financing ships as they approach their fifteenth year. So an older ship can find its commercial opportunities shrinking, even when it’s still technically capable of doing the job.
+
+But sometimes, a ship doesn’t even need to get old before the numbers turn against it. Sometimes, the whole industry changes around it.
+
+Which brings us back to the India Rickmers.
+
+Remember the Panama Canal from our very first episode? For decades, many ships were designed to be just small enough to squeeze through the canal’s original locks. They were called Panamaxes. And the India Rickmers was one of them, built to carry the equivalent of 4,250 standard twenty-foot containers.
+
+In June 2016, the expanded Panama Canal opened, with new, much larger locks. Now far bigger ships could make the trip, carrying each container more cheaply on routes with enough cargo. The old Panamaxes could still use the canal. They just lost one of their biggest selling points.
+
+And the timing couldn’t have been worse. Container shipping was going through a brutal downturn, with too many ships and weak charter rates. The India Rickmers had been called the Hanjin Newport, and it had previously been chartered to the Korean line Hanjin Shipping, which collapsed in 2016. Its owner, Rickmers Maritime, a Singapore-listed shipping trust, was struggling with heavy debts.
+
+The ship’s value fell fast. According to VesselsValue, it lost 62% of its value during 2016 alone. By November, it was valued at about $5.87 million, barely above what it was worth as scrap.
+
+When reports first said the ship was being sold for demolition, Rickmers denied it. But on December 9, 2016, the company announced a debt settlement with its lender, Commerzbank. The India Rickmers would be sold, the money would go toward repaying part of the loan, and the bank agreed, under certain conditions, to write off a large chunk of the rest. The sale was reportedly worth around $5.6 million.
+
+So the canal alone didn’t kill this ship. Panamaxes kept working on plenty of other routes. It was the combination: a weaker design advantage, a terrible charter market and an owner struggling under heavy debts.
+
+And it isn’t just canals. A ship can also be beaten by a newer, more efficient ship.
+
+Let’s imagine two ships doing the same job, on the same route, at the same speed. Again, these are made-up numbers. The older one burns 60 tonnes of fuel a day. The newer one burns 45. If fuel costs $600 a tonne, that’s a saving of $9,000 a day. Over 250 days at sea, that’s $2.25 million a year.
+
+So even if the older ship runs perfectly, a customer can get the same job done far more cheaply with the newer one.
+
+Then there are new rules. Since 2023, under International Maritime Organization rules, many large commercial ships have received an annual carbon intensity rating from A to E, reflecting how efficiently they operate in terms of carbon emissions. A ship rated D for three years in a row, or E for one year, has to come up with a plan to improve. That doesn’t mean it gets scrapped. Owners can slow down, upgrade equipment or change how the ship operates. But every upgrade costs money, and for an older ship, it’s one more reason to do the math again.
+
+Of course, building a new ship costs a fortune too, and it has its own environmental footprint. So newer isn’t automatically better. It depends on the numbers.
+
+Now, here’s where our story changes perspective.
+
+Because even a ship that nobody wants to operate is still worth millions.
+
+Shipbreakers buy ships by weight. But not by how much cargo they can carry. Instead, they use something called light displacement tonnage, or LDT. That’s the weight of the ship itself, including its steel structure, engines and permanent equipment, but without cargo, fuel or supplies.
+
+Prices are quoted in dollars per LDT. Let’s say a ship weighs 15,000 LDT, and a recycler offers $400 a tonne. That’s about $6 million. And real prices can go higher. In late November 2026, yards in Bangladesh were offering around $565 per LDT for tankers.
+
+And that scrap value creates something interesting. A kind of floor beneath the price of a second-hand ship. If a recycler is willing to pay you $6 million for the materials alone, another shipping company will usually need to offer something competitive to keep that ship at sea. That helps explain why the India Rickmers’ value bottomed out just above its scrap price.
+
+That money doesn’t all go into the owner’s pocket, though. There are delivery costs, brokers’ fees and, often, debts to pay off, just like with the India Rickmers.
+
+And the recycler has to make it worth their while too. They need to get enough out of the steel, machinery and other metals to cover what they paid, plus the cost of taking the ship apart safely, handling the waste, and still make a profit.
+
+Think about that for a moment. The shipping company spent years making money from what was inside the ship. The recycler is going to make money from the ship itself.
+
+So, where does it go?
+
+According to the NGO Shipbreaking Platform, 321 large commercial ships were dismantled worldwide in 2025. Of those, 214 went to South Asia, mostly to three stretches of coast: Alang in India, Chattogram in Bangladesh, and Gadani in Pakistan. And because many of those ships were enormous, the region accounted for about 85% of the total vessel volume dismantled worldwide.
+
+Why there? Because they can usually pay the most. These countries have strong demand for steel, established industries that use recycled metal, lots of low-cost labor, and long coastlines with big tides. And, historically, their environmental and safety rules have been less strict than in many other places.
+
+In Bangladesh, for example, recycled ship steel has long been a key raw material for the country’s steel mills.
+
+So a ship that has lost its purpose in one part of the world becomes a valuable source of raw materials in another.
+
+Usually, the owner doesn’t sell directly to the yard. Instead, a middleman called a cash buyer buys the ship, handles the paperwork, and arranges its final voyage. Depending on its condition, the ship may sail there under its own power, or be towed.
+
+Ships can be taken apart in dry docks, alongside a quay, or on a beach. In South Asia, many are beached. At high tide, the ship is driven straight onto the shore. When the tide goes out, it sits on the sand.
+
+Then the work begins. First, any remaining fuel and loose equipment are dealt with. Anything reusable comes off: engines, generators, cranes, furniture, even kitchen equipment. Then the steel structure is cut into smaller and smaller sections.
+
+And a lot of it gets a second life. Most of a large cargo ship’s structure is made of steel, and much of that steel can be recovered and turned into construction materials, like the steel bars used in concrete. So the next time you pass a building under construction, you probably won’t stop to wonder whether some of its steel once crossed the Indian Ocean. But it’s entirely possible.
+
+But there are costs that never show up on the shipowner’s balance sheet.
+
+Old ships can contain dangerous materials, like asbestos, oil residues and other toxic substances. And the work itself is extremely risky: falling steel, fires, explosions and long falls.
+
+Human Rights Watch documented the case of Mohammed Biplob, a worker at a shipbreaking yard in Chattogram. In August 2021, he was cutting through a pipe in the engine room of a 24-year-old bulk carrier when the pipe exploded. According to the report, nobody had checked whether it was safe to cut. The blast threw him against a wall, burned his face and broke his back. According to the report, the yard paid for about eight days of treatment and around $160 in compensation. His family sold their land to pay for the rest.
+
+And he wasn’t alone. According to the NGO Shipbreaking Platform, 11 workers died in South Asian shipbreaking yards in 2025.
+
+So what’s being done about it? In June 2025, an international treaty called the Hong Kong Convention finally came into force. Under the convention, qualifying ships must keep an inventory of their hazardous materials, recycling yards must be authorized, and each ship needs its own recycling plan, with rules on worker safety and environmental protection. The European Union goes further, with its own list of approved yards for EU-flagged ships. As of late 2026, no South Asian recycling yards were on that list.
+
+To be fair, conditions vary a lot from yard to yard, and some have invested heavily in better standards. Ship recycling also provides jobs and valuable materials. The question isn’t whether ships should be recycled. It’s how responsibly it’s done.
+
+Now, you might ask, “Okay, Joe, if keeping old ships is so expensive, why are there so many still at sea?”
+
+Because the same math can flip.
+
+When freight rates are high, even old, inefficient ships can make good money. A ship that wasn’t worth keeping in a downturn can suddenly be worth a lot in a boom. In 2016, the year the India Rickmers was sold, 862 ships were dismantled worldwide. By 2025, that number was just 321. Strong earnings were a big part of that, along with scrap prices, the age of the fleet and demand for ships. Container ship scrapping was exceptionally low. And in recent years, longer voyages around Africa, to avoid the Red Sea, have kept even more ships busy.
+
+Remember MSC, from our earlier episode? It bought hundreds of second-hand ships that other owners were happy to sell. One owner’s old ship can be another owner’s opportunity.
+
+The same ship can be worth keeping in one market and worth cutting apart in another. Nothing about its engine needs to change. Sometimes, all that changes is the price of moving cargo.
+
+So, what’s the big lesson here? A ship doesn’t have to stop working before it stops making economic sense.
+
+The India Rickmers was only seven years old when its career ended. Other ships stay profitable well into their twenties and beyond. The difference isn’t always age. It’s what the world is willing to pay for the job they do.
+
+And when that job is no longer worth doing, the ship itself becomes the cargo. Thousands of tonnes of steel, ready for a different life.
+
+So, imagine you owned a ship that could still work, but was barely making money. Would you take the millions a scrap buyer was offering, or risk waiting for the market to recover? Let me know in the comments.
+
+And if you want more breakdowns of the hidden systems that move the world, please like and subscribe. Thanks for watching.

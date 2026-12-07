@@ -1,0 +1,7 @@
+title: Why Perfectly Good Ships Are Sent to the Scrapyard
+hashtags: ["#shipping", "#shipbreaking", "#economics"]
+channel: by_design_with_joe
+script_doc: https://docs.google.com/document/d/1cGgwvbD-vevq66kDqweyVO4fxRpzBFi9PfDfTajOiyI
+tts: {voice: XA3P1cj7XJexe6Zq0ATX, voice_name: "Dan - Friendly, Relaxed & Real", model: eleven_v4}
+voice:
+  - {file: vo/vo.wav, text: vo/vo.txt}
