@@ -179,8 +179,8 @@ shots:
   - {at: "McLaren’s boss, Ron Dennis", page: photo, src: archive/dennis_1990.jpg, origin: "50% 20%"}
   - {at: "He told Dennis", page: photo, src: archive/dennis_1991.jpg, origin: "50% 8%"}
   - {at: "Dennis wrote in his autograph", src: broll/pe11137423.mp4, from: 4, move: push}
-  - {at: "He didn’t have to wait", page: photo, src: archive/ham_2007_usa.jpg}
-  - {at: "His name? Lewis Hamilton", page: photo, src: archive/ham_2007_gb.jpg}
+  - {at: "He didn’t have to wait", page: photo, src: archive/ham_2007_gb.jpg}
+  - {at: "His name? Lewis Hamilton", page: photo, src: archive/ham_2007_usa.jpg, origin: "50% 20%"}
   - {at: "His father had sometimes", src: broll/pe5637832.mp4, from: 7, move: push}
   - {at: "Hamilton went on to win", page: photo, src: archive/ham_fer_monza25.jpg}
   - {at: "Then there’s sponsorship", src: yt/yt_AyCUXtNwYWU.mp4, from: 174.4, move: push}

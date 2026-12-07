@@ -299,5 +299,68 @@
   "page": "https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2007_Britain.jpg",
   "license": "CC BY 2.0",
   "size": "1600x1071"
+ },
+ "ham_2007_can": {
+  "title": "Lewis Hamilton 2007 Canada",
+  "credit": "Mark McArdle from Canada (Wikimedia Commons), CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2007_Canada.jpg",
+  "license": "CC BY-SA 2.0",
+  "size": "1620x1217"
+ },
+ "ham_2007_usa": {
+  "title": "Lewis Hamilton 2007 USGP greets fans",
+  "credit": "Rick Dikeman (Wikimedia Commons), CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2007_USGP_greets_fans.jpg",
+  "license": "CC BY-SA 3.0",
+  "size": "1800x1200"
+ },
+ "ham_fer_jpn25": {
+  "title": "2025 Japan GP - Ferrari - Lewis Hamilton - FP1",
+  "credit": "Liauzh (Wikimedia Commons), CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Ferrari_-_Lewis_Hamilton_-_FP1.jpg",
+  "license": "CC BY-SA 4.0",
+  "size": "4915x2765"
+ },
+ "ham_fer_monza25": {
+  "title": "Lewis Hamilton 2025 Italian Grand Prix qualifying",
+  "credit": "Eustace Bagge (Wikimedia Commons), CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2025_Italian_Grand_Prix_qualifying.jpg",
+  "license": "CC BY 4.0",
+  "size": "5184x3456"
+ },
+ "ham_kart_replica": {
+  "title": "Lewis Hamilton 1996 Kart Replica Silverstone Museum 1-7-2026",
+  "credit": "BWard 1997 (Wikimedia Commons), CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_1996_Kart_Replica_Silverstone_Museum_1-7-2026.jpg",
+  "license": "CC BY 4.0",
+  "size": "4032x2440"
+ },
+ "ham_kart_display": {
+  "title": "Lewis Hamilton Karting Display at Formula 1 Exhibition, London",
+  "credit": "Hullian111 (Wikimedia Commons), CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_Karting_Display_at_Formula_1_Exhibition,_London.jpg",
+  "license": "CC BY-SA 4.0",
+  "size": "2784x4176"
+ },
+ "wolff_melb26": {
+  "title": "Toto Wolff at the Melbourne Walk during the 2026 Australian Grand Prix (028A8425)",
+  "credit": "Yu Chu Chin (Wikimedia Commons), CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Toto_Wolff_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8425).jpg",
+  "license": "CC BY-SA 4.0",
+  "size": "6960x4640"
+ },
+ "wolff_2022": {
+  "title": "Toto Wolff 2022 (52474843183) (cropped)",
+  "credit": "Web Summit (Wikimedia Commons), CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Toto_Wolff_2022_(52474843183)_(cropped).jpg",
+  "license": "CC BY 2.0",
+  "size": "1337x1783"
+ },
+ "wolff_melb26b": {
+  "title": "Toto Wolff at the Melbourne Walk during the 2026 Australian Grand Prix (028A8422)",
+  "credit": "Yu Chu Chin (Wikimedia Commons), CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Toto_Wolff_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8422).jpg",
+  "license": "CC BY-SA 4.0",
+  "size": "4699x3133"
  }
 }
