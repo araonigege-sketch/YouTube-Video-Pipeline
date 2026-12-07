@@ -153,9 +153,9 @@ shots:
   - {at: "That summer, he won again", src: yt/yt_H8GJ0RZXaZ0.mp4, from: 30, move: none}
   - {at: "Then, in September", src: yt/yt_AyCUXtNwYWU.mp4, from: 361.8, move: none}
   - {at: "he announced he couldn’t", page: news, src: news/osullivan.png}
-  - {at: "In his words", src: yt/yt_0gMaeyK8r2o.mp4, from: 40, move: none}
+  - {at: "In his words", src: broll/pe18447524.mp4, from: 2, move: push}
   - {at: "The issue, he said", src: broll/pe8479058.mp4, from: 15, move: push}
-  - {at: "A few months earlier", src: yt/yt_0gMaeyK8r2o.mp4, from: 20, move: none}
+  - {at: "A few months earlier", src: yt/yt_LB64FXLFORU.mp4, from: 69, move: push, crop: [0.125, 0, 0.125, 0]}
   - {at: "He didn’t suddenly forget", src: yt/yt_H8GJ0RZXaZ0.mp4, from: 120, move: none}
   - {at: "By his own account", src: broll/pe40930926.mp4, from: 6.5, move: push}
   - {at: "His career didn’t end there", page: photo, src: archive/osu_sf_grid26.jpg}
@@ -347,7 +347,7 @@ shots:
   - {at: "And if you don’t make it", src: broll/pe5638230.mp4, from: 0.5, move: push}
   - {at: "Not at all", src: broll/pe3818936.mp4, from: 1, move: none}
   - {at: "outside those 22 seats", src: broll/pe3818936.mp4, from: 7, move: push}
-  - {at: "endurance racing", src: yt/yt_U_uX3b7t_hI.mp4, from: 30, move: none}
+  - {at: "endurance racing", src: yt/yt_U_uX3b7t_hI.mp4, from: 21, move: none}
   - {at: "IndyCar, and Super", src: broll/pe39904068.mp4, from: 7, move: none}
   - {at: "in Japan, where Zak", page: photo, src: archive/sf_2018.jpg}
   - {at: "These aren’t consolation", src: yt/yt_Ta5I9UHUBjM.mp4, from: 40, move: none}
