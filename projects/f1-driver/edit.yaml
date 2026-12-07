@@ -188,10 +188,9 @@ shots:
   - {at: "Job one", src: yt/yt_T569IhunN80.mp4, from: 900, move: none, crop: [0, 0.09, 0, 0]}
   - {at: "Job two", src: yt/yt_AyCUXtNwYWU.mp4, from: 228.2, move: none}
   - {at: "And you might need to do both", src: broll/pe11404109.mp4, from: 0.3, move: push, hold: "the punchline"}
-  - {at: "Nothing in the rules stops", page: photo, src: archive/f1a_2026.jpg}
+  - {at: "Nothing in the rules stops", page: photo, src: archive/f1a_2023.jpg}
   - {at: "but no woman has started", page: photo, src: archive/lombardi_1975.jpg}
-  - {at: "In 2023, F1 launched", page: photo, src: archive/f1a_2023.jpg}
-  - {at: "an all-female series", page: photo, src: archive/f1a_2023b.jpg}
+  - {at: "In 2023, F1 launched", page: photo, src: archive/f1a_2023b.jpg}
   - {at: "partly to get young women", src: broll/pe40930927.mp4, from: 40, move: push}
   - {at: "Now, back to Antonelli", page: photo, src: archive/ant_jpn25.jpg}
   - {at: "he won two Formula 4", src: yt/yt_lZK_0Nz0sYs.mp4, from: 25, move: none}

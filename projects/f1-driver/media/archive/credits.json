@@ -383,5 +383,40 @@
   "page": "https://commons.wikimedia.org/wiki/File:Max_Verstappen_2015_Malaysia_FP3_2.jpg",
   "license": "CC BY-SA 4.0",
   "size": "2560x1706"
+ },
+ "ver_monza25": {
+  "title": "Max Verstappen 2025 Italian Grand Prix FP3",
+  "credit": "Eustace Bagge (Wikimedia Commons), CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Max_Verstappen_2025_Italian_Grand_Prix_FP3.jpg",
+  "license": "CC BY 4.0",
+  "size": "4016x2678"
+ },
+ "ver_jpn25": {
+  "title": "2025 Japan GP - Red Bull - Max Verstappen - Race",
+  "credit": "Liauzh (Wikimedia Commons), CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Red_Bull_-_Max_Verstappen_-_Race.jpg",
+  "license": "CC BY-SA 4.0",
+  "size": "2704x1521"
+ },
+ "pou_f4_2018": {
+  "title": "Pourchaire FFSA F4 Bleus 2 2018",
+  "credit": "LoupDragon42 (Wikimedia Commons), CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pourchaire_FFSA_F4_Bleus_2_2018.jpg",
+  "license": "CC BY-SA 4.0",
+  "size": "4032x3024"
+ },
+ "f1a_2026": {
+  "title": "2026-08-23 Motorsport, Großer Preis der Niederlande 2026, F1 Academy STP 2719",
+  "credit": "Steffen Prößdorf (Wikimedia Commons), CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Gro%C3%9Fer_Preis_der_Niederlande_2026,_F1_Academy_STP_2719.jpg",
+  "license": "CC BY-SA 4.0",
+  "size": "2645x2645"
+ },
+ "f1a_2023": {
+  "title": "F1 Academy 2023 Spielberg Nr. 6 Amna Al Qubaisi (side 2)",
+  "credit": "Lukas Raich (Wikimedia Commons), CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:F1_Academy_2023_Spielberg_Nr._6_Amna_Al_Qubaisi_(side_2).jpg",
+  "license": "CC BY-SA 4.0",
+  "size": "4592x2583"
  }
 }
