@@ -222,5 +222,82 @@
   "page": "https://commons.wikimedia.org/wiki/File:David_Coulthard_at_the_1995_British_GP,_Silverstone_(49713882947).jpg",
   "license": "CC BY-SA 2.0",
   "size": "1605x1514"
+ },
+ "coul_2008": {
+  "title": "David Coulthard 2008 Canada",
+  "credit": "Mark McArdle from Canada (Wikimedia Commons), CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:David_Coulthard_2008_Canada.jpg",
+  "license": "CC BY-SA 2.0",
+  "size": "1745x1400"
+ },
+ "osu_f2spa24": {
+  "title": "2024-07-28 054 Spa, Formel 2 Hauptrennen; Zak O'Sullivan (53890032627)",
+  "credit": "Joachim_Hofmann (Wikimedia Commons), CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2024-07-28_054_Spa,_Formel_2_Hauptrennen;_Zak_O%27Sullivan_(53890032627).jpg",
+  "license": "CC BY-SA 2.0",
+  "size": "4912x3264"
+ },
+ "osu_f2spa24b": {
+  "title": "2024-07-28 009 Spa, Formel 2 Hauptrennen; Zak O'Sullivan (53891285724)",
+  "credit": "Joachim_Hofmann (Wikimedia Commons), CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2024-07-28_009_Spa,_Formel_2_Hauptrennen;_Zak_O%27Sullivan_(53891285724).jpg",
+  "license": "CC BY-SA 2.0",
+  "size": "4912x3264"
+ },
+ "osu_sf_grid26": {
+  "title": "Zak O'Sullivan Super Formula Round 5 Suzuka Grid 2026",
+  "credit": "BWard 1997 (Wikimedia Commons), CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Zak_O%27Sullivan_Super_Formula_Round_5_Suzuka_Grid_2026.jpg",
+  "license": "CC BY 4.0",
+  "size": "3648x2052"
+ },
+ "osu_sf_pits26": {
+  "title": "Zak O'Sullivan Super Formula Suzuka Pits 2026 - 1",
+  "credit": "BWard 1997 (Wikimedia Commons), CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Zak_O%27Sullivan_Super_Formula_Suzuka_Pits_2026_-_1.jpg",
+  "license": "CC BY 4.0",
+  "size": "3648x2052"
+ },
+ "osu_2026": {
+  "title": "Zak O'Sullivan 2026 FSW",
+  "credit": "Banhada (Wikimedia Commons), CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Zak_O%27Sullivan_2026_FSW.jpg",
+  "license": "CC BY 4.0",
+  "size": "1800x2400"
+ },
+ "osu_f3_2021": {
+  "title": "Zak O'Sullivan F3 Silverstone 2021 (51278078135)",
+  "credit": "tje23acf (Wikimedia Commons), CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Zak_O%27Sullivan_F3_Silverstone_2021_(51278078135).jpg",
+  "license": "CC BY-SA 2.0",
+  "size": "2006x1348"
+ },
+ "dennis_1991": {
+  "title": "Ron Dennis 1991",
+  "credit": "StuSeeger (Wikimedia Commons), CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ron_Dennis_1991.jpg",
+  "license": "CC BY 2.0",
+  "size": "1228x1818"
+ },
+ "dennis_2016": {
+  "title": "Ron Dennis 2016 Goodwood Festival of Speed",
+  "credit": "Matthew Lamb (Wikimedia Commons), CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ron_Dennis_2016_Goodwood_Festival_of_Speed.jpg",
+  "license": "CC BY-SA 2.0",
+  "size": "2592x3872"
+ },
+ "dennis_1990": {
+  "title": "Ron Dennis 1990 USA",
+  "credit": "Stuart Seeger from College Station, Texas, USA (Wikimedia Commons), CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ron_Dennis_1990_USA.jpg",
+  "license": "CC BY 2.0",
+  "size": "2992x4288"
+ },
+ "ham_2007_gb": {
+  "title": "Lewis Hamilton 2007 Britain",
+  "credit": "Martin Pettitt from Bury St Edmunds, UK (Wikimedia Commons), CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2007_Britain.jpg",
+  "license": "CC BY 2.0",
+  "size": "1600x1071"
  }
 }
