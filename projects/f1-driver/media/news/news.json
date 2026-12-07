@@ -3,48 +3,56 @@
   "credit": "FORMULA1.COM",
   "date": "2026-11-01",
   "url": "https://www.formula1.com/en/latest/article/antonelli-crowned-youngest-ever-f1-champion-as-verstappen-wins-eventful-mexico-city-grand-prix.xpMMeef0KmRURs9IDs3LH",
-  "via": "web.archive.org/web/20261119154331"
+  "via": "web.archive.org/web/20261119154331",
+  "outlet": "Formula1.com"
  },
  "coulthard": {
   "credit": "MOTORSPORT.COM",
   "date": "2026-04-23",
   "url": "https://www.motorsport.com/f1/news/david-coulthard-lifts-lid-on-soaring-junior-racing-costs-with-8million-claim/10814756/",
-  "via": "web.archive.org/web/20260515042946"
+  "via": "web.archive.org/web/20260515042946",
+  "outlet": "Motorsport.com"
  },
  "osullivan": {
   "credit": "FORMULA SCOUT",
   "date": "2024-09-09",
   "url": "https://formulascout.com/williams-junior-zak-osullivans-f2-season-ended-early-by-funding-issue/123615",
-  "via": "web.archive.org/web/20260606143252"
+  "via": "web.archive.org/web/20260606143252",
+  "outlet": "Formula Scout"
  },
  "wolff": {
   "credit": "MOTORSPORT.COM",
   "date": "2024-08-31",
   "url": "https://www.motorsport.com/f1/news/wolff-decided-on-antonelli-five-minutes-after-hamiltons-ferrari-move/10649626/",
-  "via": "web.archive.org/web/20250724150424"
+  "via": "web.archive.org/web/20250724150424",
+  "outlet": "Motorsport.com"
  },
  "paid": {
   "credit": "MOTORSPORT.COM",
   "date": "2025-12-10",
   "url": "https://www.motorsport.com/f1/news/highest-paid-f1-drivers-in-2025-max-verstappen-still-leads-as-lando-norris-chases/10783754/",
-  "via": "web.archive.org/web/20260610061023"
+  "via": "web.archive.org/web/20260610061023",
+  "outlet": "Motorsport.com"
  },
  "pourchaire": {
   "credit": "RACEFANS",
   "date": "2023-12-09",
   "url": "https://www.racefans.net/2023/12/09/pourchaire-disappointed-to-be-third-formula-2-champion-to-miss-f1-promotion/",
-  "via": "web.archive.org/web/20250419180331"
+  "via": "web.archive.org/web/20250419180331",
+  "outlet": "RaceFans"
  },
  "lindblad": {
   "credit": "PLANETF1",
   "url": "https://www.planetf1.com/news/racing-bulls-arvid-lindblad-driving-licence-first-lesson",
   "via": "web.archive.org/web/20260811225801",
-  "date": "2026-07-15"
+  "date": "2026-07-15",
+  "outlet": "PlanetF1"
  },
  "f2champ": {
   "credit": "THE RACE",
   "url": "https://www.the-race.com/formula-1/why-another-f2-champion-isnt-getting-an-f1-seat/",
   "via": "web.archive.org/web/20260715184730",
-  "date": "2023-11-26"
+  "date": "2023-11-26",
+  "outlet": "The Race"
  }
 }
