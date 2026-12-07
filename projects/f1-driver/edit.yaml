@@ -280,7 +280,7 @@ shots:
   - {at: "who later said he was the third", page: news, src: news/pourchaire.png}
   - {at: "The first of those three", page: photo, src: archive/pia_chn26_q.jpg, scale: 1.25, origin: "50% 35%"}
   - {at: "And when the 2026 grid", page: news, src: news/f2champ.png}
-  - {<<: *doors, at: "That’s the opportunity problem", opened: [0, 1], open: {door: 2, at: "Being fast gets you"}}
+  - {<<: *doors, at: "That’s the opportunity problem", opened: [0, 1, 2], open: {door: 2, at: "Being fast gets you"}}
 
   # ---- 07 the job
   - {at: "Now, say you finally get", page: chapter, n: 7, title: "THE JOB"}
