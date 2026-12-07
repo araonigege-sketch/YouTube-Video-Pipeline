@@ -1203,3 +1203,315 @@ def radio(c, s, t0, t1):
                  f'{_at(c, ln.get("mark_at", ln["at"]), t0) + (0 if ln.get("mark_at") else 0.6):.3f});')
         if ln.get("dim_at"):
             c.tw(f'tl.to("#{gid}l{k}",{{opacity:0.35,duration:0.4}},{_at(c, ln["dim_at"], t0):.3f});')
+
+
+# ---------------------------------------------------------------- ep7 (F1 driver)
+def seats(c, s, t0, t1):
+    """The whole F1 grid as seats: one column per team, two seats each.
+    s.teams: [names] left to right; s.seats_at: when the seats fill (staggered); s.count {t, sub, at};
+    s.rookie {team, seat, t, sub, at}: that seat glows gold and the rest step back;
+    s.new {team, t, sub, at}: that team's two seats light violet; s.lit: everything already drawn on entry."""
+    p = c.p
+    gid = c.nid("st")
+    teams = s["teams"]
+    n = len(teams)
+    step, sw, sh = 150, 108, 132
+    xs = [960 + (k - (n - 1) / 2) * step for k in range(n)]
+    ys = (380, 540)
+    seats_svg, labs = [], []
+    for k, x in enumerate(xs):
+        for r, y in enumerate(ys):
+            seats_svg.append(
+                f'<g id="{gid}s{k}_{r}" style="transform-origin:{x:.0f}px {y + sh / 2:.0f}px">'
+                f'<rect x="{x - sw / 2:.0f}" y="{y}" width="{sw}" height="{sh}" rx="26" fill="rgba(255,255,255,.05)" '
+                f'stroke="rgba(244,242,238,.55)" stroke-width="2.5"/>'
+                f'<circle cx="{x:.0f}" cy="{y + 52}" r="22" fill="rgba(244,242,238,.16)" stroke="rgba(244,242,238,.55)" stroke-width="2"/>'
+                f'<rect x="{x - 26:.0f}" y="{y + 84}" width="52" height="22" rx="9" fill="rgba(244,242,238,.10)"/></g>')
+        labs.append(f'<div class="{gid}tn" style="position:absolute;left:{x - 72:.0f}px;width:144px;top:{ys[1] + sh + 26}px;text-align:center;'
+                    f'opacity:0;font-weight:700;font-size:17px;line-height:1.25;letter-spacing:.08em;text-transform:uppercase;color:#AEB3B9">'
+                    f'{esc(teams[k])}</div>')
+    title = (f'<div id="{gid}T" style="position:absolute;left:0;right:0;top:96px;text-align:center;font-weight:600;font-size:30px;'
+             f'letter-spacing:.3em;text-transform:uppercase;color:#C9CCD1;opacity:0">{esc(s.get("title", "THE FORMULA 1 GRID"))}</div>')
+    count = ""
+    if s.get("count"):
+        ct = s["count"]
+        count = (f'<div id="{gid}C" style="position:absolute;left:0;right:0;top:800px;text-align:center;opacity:0">'
+                 f'<div style="font-family:\'Inter Display\';font-weight:900;font-size:118px;line-height:1;color:{p["accent"]}">{esc(ct["t"])}</div>'
+                 f'<div style="font-weight:600;font-size:26px;letter-spacing:.22em;text-transform:uppercase;color:#E8E6E1;margin-top:12px">'
+                 f'{esc(ct.get("sub", ""))}</div></div>')
+    calls = ""
+    for key, colr in (("rookie", p["accent"]), ("new", p["c2"])):
+        if s.get(key):
+            d = s[key]
+            x = xs[d["team"]]
+            pos = f"left:{x - 300:.0f}px;width:600px;text-align:center" if x + 300 < 1880 else f"right:{1920 - x - 80:.0f}px;width:640px;text-align:right"
+            calls += (f'<div id="{gid}{key}" style="position:absolute;{pos};top:232px;opacity:0">'
+                      f'<div style="font-family:\'Inter Display\';font-weight:800;font-size:50px;color:{colr}">{esc(d["t"])}</div>'
+                      f'<div style="font-weight:600;font-size:22px;letter-spacing:.16em;text-transform:uppercase;color:#E8E6E1;margin-top:6px">'
+                      f'{esc(d.get("sub", ""))}</div></div>')
+    c.add(gid, t0, t1, c.stage() + _svg("".join(seats_svg)) + "".join(labs) + title + count + calls, z=10, cls="page")
+    lit = s.get("lit", False)
+    c.rise(f"#{gid}T", t0, 0.5, 10, 0.1)
+    tt = t0 + 0.15 if lit else _at(c, s.get("teams_at", 0.3), t0)
+    c.tw(f'tl.fromTo("#{gid} .{gid}tn",{{opacity:0,y:10}},{{opacity:1,y:0,duration:0.4,stagger:{0.02 if lit else 0.07}}},{tt:.3f});')
+    ts = t0 + 0.2 if lit else _at(c, s.get("seats_at", 1.2), t0)
+    order = ",".join(f"#{gid}s{k}_{r}" for k in range(n) for r in range(2))
+    c.tw(f'tl.fromTo("{order}",{{opacity:0,scale:0.6}},{{opacity:1,scale:1,duration:0.4,ease:"back.out(1.8)",'
+         f'stagger:{0.015 if lit else 0.06}}},{ts:.3f});')
+    if s.get("count"):
+        c.rise(f"#{gid}C", t0 + 0.4 if lit else _at(c, s["count"]["at"], t0), 0.6, 18)
+    if s.get("rookie"):
+        d = s["rookie"]
+        ta = _at(c, d["at"], t0)
+        me = f"#{gid}s{d['team']}_{d.get('seat', 0)}"
+        others = ",".join(f"#{gid}s{k}_{r}" for k in range(n) for r in range(2) if f"#{gid}s{k}_{r}" != me)
+        c.tw(f'tl.to("{others}",{{opacity:0.28,duration:0.5}},{ta:.3f});')
+        c.tw(f'tl.to("{me} rect:first-child, {me} circle",{{attr:{{stroke:"{p["accent"]}"}},fill:"{p["accent"]}",fillOpacity:0.3,duration:0.5}},{ta:.3f});')
+        c.tw(f'tl.to("{me}",{{scale:1.12,duration:0.6,ease:"back.out(2)"}},{ta:.3f});')
+        c.rise(f"#{gid}rookie", ta, 0.5, 14, 0.2)
+    if s.get("new"):
+        d = s["new"]
+        ta = _at(c, d["at"], t0)
+        pair = f"#{gid}s{d['team']}_0,#{gid}s{d['team']}_1"
+        mine = f"#{gid}s{d['team']}_0 rect:first-child,#{gid}s{d['team']}_0 circle,#{gid}s{d['team']}_1 rect:first-child,#{gid}s{d['team']}_1 circle"
+        c.tw(f'tl.to("{mine}",{{attr:{{stroke:"{p["c2"]}"}},fill:"{p["c2"]}",fillOpacity:0.3,duration:0.5}},{ta:.3f});')
+        c.tw(f'tl.to("{pair}",{{scale:1.1,duration:0.6,ease:"back.out(2)"}},{ta:.3f});')
+        c.rise(f"#{gid}new", ta, 0.5, 14, 0.2)
+
+
+def bill(c, s, t0, t1):
+    """The running bill: cost items list on the left, a column fills on the right, the running total ticks over.
+    s.items: [{t, sub, v, add, hi, off, a, color}] in order (off = shown but left out of the total, struck through;
+    hi = upper end of a range, drawn hatched above add); s.show: last item shown in this appearance;
+    s.lit: last item already shown when the page opens (re-entering); s.total {t, sub, from, at};
+    s.max: column scale ($M, default 11); s.marks [{v, t, at}]: dashed levels on the column; s.title."""
+    p = c.p
+    gid = c.nid("bl")
+    items = s["items"]
+    show, lit = s.get("show", len(items) - 1), s.get("lit", -1)
+    vmax = s.get("max", 11)
+    X0, X1, Y0, Y1 = 1330, 1470, 900, 300
+    per = (Y0 - Y1) / vmax
+    col = lambda it: p.get(it.get("color", "c1"), it.get("color", p["c1"]))
+    rows, segs = [], []
+    acc = 0.0
+    for k, it in enumerate(items[:show + 1]):
+        y = 230 + k * 124
+        cl = "#7C8188" if it.get("off") else col(it)
+        rows.append(f'<div id="{gid}r{k}" style="position:absolute;left:190px;width:880px;top:{y}px;opacity:0">'
+                    f'<div style="display:flex;justify-content:space-between;align-items:baseline">'
+                    f'<div style="font-family:\'Inter Display\';font-weight:800;font-size:46px;color:{cl}">{esc(it["t"])}</div>'
+                    f'<div style="font-family:\'Inter Display\';font-weight:800;font-size:44px;color:{cl}">{esc(it.get("v", ""))}</div></div>'
+                    f'<div style="font-weight:600;font-size:21px;letter-spacing:.16em;text-transform:uppercase;color:#9AA0A6;margin-top:6px">'
+                    f'{esc(it.get("sub", ""))}</div>'
+                    + (f'<div id="{gid}x{k}" style="position:absolute;left:-10px;right:-10px;top:30px;height:4px;border-radius:2px;'
+                       f'background:{p["c4"]};transform-origin:0 50%;transform:scaleX(0)"></div>' if it.get("off") else "")
+                    + '</div>')
+        if it.get("off") or not it.get("add"):
+            continue
+        h = it["add"] * per
+        top = Y0 - (acc + it["add"]) * per
+        segs.append(f'<rect id="{gid}g{k}" x="{X0}" y="{top:.1f}" width="{X1 - X0}" height="{h - 3:.1f}" rx="8" fill="{col(it)}" '
+                    f'fill-opacity=".9" style="transform-origin:{(X0 + X1) / 2}px {top + h:.1f}px"/>')
+        if it.get("hi"):
+            hh = (it["hi"] - it["add"]) * per
+            segs.append(f'<rect id="{gid}h{k}" x="{X0}" y="{top - hh:.1f}" width="{X1 - X0}" height="{hh - 3:.1f}" rx="8" fill="{col(it)}" '
+                        f'fill-opacity=".25" stroke="{col(it)}" stroke-width="2" stroke-dasharray="8 6" '
+                        f'style="transform-origin:{(X0 + X1) / 2}px {top:.1f}px"/>')
+        acc += it["add"]
+    frame = (f'<rect x="{X0 - 8}" y="{Y1 - 8}" width="{X1 - X0 + 16}" height="{Y0 - Y1 + 16}" rx="14" fill="rgba(255,255,255,.03)" '
+             f'stroke="rgba(244,242,238,.25)" stroke-width="2"/>'
+             f'<line x1="{X0 - 60}" y1="{Y0 + 8}" x2="{X1 + 60}" y2="{Y0 + 8}" stroke="rgba(244,242,238,.45)" stroke-width="2"/>')
+    marks, mlabs = [], []
+    for j, m in enumerate(s.get("marks", [])):
+        y = Y0 - m["v"] * per
+        marks.append(f'<line id="{gid}m{j}" x1="{X0 - 40}" y1="{y:.1f}" x2="{X1 + 40}" y2="{y:.1f}" stroke="{p["accent"]}" '
+                     f'stroke-width="3" stroke-dasharray="12 8" opacity="0"/>')
+        mlabs.append(f'<div id="{gid}ml{j}" style="position:absolute;left:{X1 + 56}px;top:{y - 30:.0f}px;opacity:0;white-space:nowrap;'
+                     f'font-family:\'Inter Display\';font-weight:800;font-size:44px;color:{p["accent"]}">{esc(m["t"])}</div>')
+    tot = s.get("total", {})
+    totals = ""
+    if tot:
+        def blk(i, txt, op):
+            return (f'<div id="{gid}{i}" style="position:absolute;left:{(X0 + X1) / 2 - 330:.0f}px;width:660px;top:150px;text-align:center;opacity:{op}">'
+                    f'<div style="font-family:\'Inter Display\';font-weight:900;font-size:92px;line-height:1;color:{p["accent"]}">{esc(txt)}</div></div>')
+        totals = (f'<div style="position:absolute;left:{(X0 + X1) / 2 - 330:.0f}px;width:660px;top:108px;text-align:center;font-weight:600;'
+                  f'font-size:22px;letter-spacing:.26em;text-transform:uppercase;color:#C9CCD1">{esc(tot.get("sub", "Running total"))}</div>'
+                  + (blk("P", tot["from"], 1) if tot.get("from") else "") + blk("N", tot["t"], 0))
+    title = (f'<div id="{gid}T" style="position:absolute;left:190px;top:110px;font-weight:600;font-size:28px;letter-spacing:.3em;'
+             f'text-transform:uppercase;color:#C9CCD1;opacity:0">{esc(s.get("title", "THE BILL"))}</div>')
+    c.add(gid, t0, t1, c.stage() + _svg(frame + "".join(segs) + "".join(marks)) + "".join(rows) + "".join(mlabs) + totals + title,
+          z=10, cls="page")
+    c.rise(f"#{gid}T", t0, 0.5, 10, 0.05)
+    nxt = t0 + 0.5
+    for k, it in enumerate(items[:show + 1]):
+        if k <= lit:
+            ta, quick = t0 + 0.1, True
+        else:
+            ta, quick = (_at(c, it["a"], t0) if "a" in it else nxt), False
+            nxt = ta + 0.7
+        c.rise(f"#{gid}r{k}", ta, 0.3 if quick else 0.5, 6 if quick else 16)
+        if it.get("off"):
+            c.tw(f'tl.to("#{gid}x{k}",{{scaleX:1,duration:{0.01 if quick else 0.5},ease:"power2.out"}},{ta + (0 if quick else 0.6):.3f});')
+        elif it.get("add"):
+            c.tw(f'tl.fromTo("#{gid}g{k}",{{scaleY:0}},{{scaleY:1,duration:{0.3 if quick else 0.8},ease:"power3.out"}},{ta:.3f});')
+            if it.get("hi"):
+                c.tw(f'tl.fromTo("#{gid}h{k}",{{scaleY:0,opacity:0}},{{scaleY:1,opacity:1,duration:0.6,ease:"power2.out"}},'
+                     f'{ta + (0.1 if quick else 0.8):.3f});')
+    if tot:
+        tn = _at(c, tot["at"], t0) if "at" in tot else t0 + 0.6
+        if tot.get("from"):
+            c.tw(f'tl.to("#{gid}P",{{opacity:0,y:-30,duration:0.35,ease:"power2.in"}},{tn:.3f});')
+        c.tw(f'tl.fromTo("#{gid}N",{{opacity:0,y:30}},{{opacity:1,y:0,duration:0.5,ease:"power3.out"}},{tn + 0.25:.3f});')
+    for j, m in enumerate(s.get("marks", [])):
+        tm = _at(c, m["at"], t0)
+        c.tw(f'tl.to("#{gid}m{j}",{{opacity:1,duration:0.4}},{tm:.3f});')
+        c.rise(f"#{gid}ml{j}", tm, 0.5, 12)
+
+
+def points(c, s, t0, t1):
+    """Super Licence points: a track to s.need (40) with a target flag (s.need_at); s.chunks [{v, t, at, color}] fill it
+    (results over three years); s.jump {t, sub, at}: the chunks step back and one gold bar fills all of it at once;
+    s.checks [{t, at}]: the other requirements tick in below; s.title."""
+    p = c.p
+    gid = c.nid("pt")
+    need = s.get("need", 40)
+    X0, X1, Y, H = 260, 1660, 470, 72
+    W = X1 - X0
+    track = (f'<rect x="{X0}" y="{Y}" width="{W}" height="{H}" rx="18" fill="rgba(255,255,255,.04)" stroke="rgba(244,242,238,.3)" stroke-width="2"/>'
+             + "".join(f'<line x1="{X0 + W * v / need:.0f}" y1="{Y + H + 10}" x2="{X0 + W * v / need:.0f}" y2="{Y + H + 24}" '
+                       f'stroke="rgba(244,242,238,.4)" stroke-width="2"/>'
+                       f'<text x="{X0 + W * v / need:.0f}" y="{Y + H + 58}" fill="#9AA0A6" font-family="Inter" font-weight="600" font-size="24" '
+                       f'text-anchor="middle">{v}</text>' for v in range(0, need + 1, 10)))
+    acc, chunks, clabs = 0, [], []
+    for k, ch in enumerate(s.get("chunks", [])):
+        cl = p.get(ch.get("color", "c1"), ch.get("color", p["c1"]))
+        x, w = X0 + W * acc / need, W * ch["v"] / need
+        chunks.append(f'<rect id="{gid}c{k}" x="{x + 3:.0f}" y="{Y + 6}" width="{w - 6:.0f}" height="{H - 12}" rx="12" fill="{cl}" '
+                      f'fill-opacity=".85" style="transform-origin:{x:.0f}px {Y + H / 2}px"/>')
+        clabs.append(f'<div id="{gid}cl{k}" style="position:absolute;left:{x:.0f}px;width:{w:.0f}px;top:{Y - 62}px;text-align:center;opacity:0;'
+                     f'font-weight:700;font-size:24px;letter-spacing:.12em;text-transform:uppercase;color:{cl}">{esc(ch["t"])}</div>')
+        acc += ch["v"]
+    jump = ""
+    if s.get("jump"):
+        jump = (f'<rect id="{gid}J" x="{X0 + 3}" y="{Y + 6}" width="{W - 6}" height="{H - 12}" rx="12" fill="{p["accent"]}" '
+                f'style="transform-origin:{X0}px {Y + H / 2}px;transform:scaleX(0)"/>')
+    flag = (f'<div id="{gid}F" style="position:absolute;left:{X1 - 260}px;width:520px;top:{Y - 210}px;text-align:center;opacity:0">'
+            f'<div style="font-family:\'Inter Display\';font-weight:900;font-size:96px;line-height:1;color:#F4F2EE">{need}</div>'
+            f'<div style="font-weight:600;font-size:22px;letter-spacing:.2em;text-transform:uppercase;color:#C9CCD1;margin-top:8px">'
+            f'{esc(s.get("need_sub", "Points minimum"))}</div></div>')
+    jl = ""
+    if s.get("jump"):
+        j = s["jump"]
+        jl = (f'<div id="{gid}JL" style="position:absolute;left:{X0}px;width:{W - 300}px;top:{Y - 150}px;opacity:0">'
+              f'<div style="font-family:\'Inter Display\';font-weight:800;font-size:58px;color:{p["accent"]}">{esc(j["t"])}</div>'
+              f'<div style="font-weight:600;font-size:22px;letter-spacing:.18em;text-transform:uppercase;color:#E8E6E1;margin-top:6px">'
+              f'{esc(j.get("sub", ""))}</div></div>')
+    checks = "".join(f'<div id="{gid}k{k}" style="display:inline-flex;align-items:center;gap:18px;margin:0 26px;opacity:0;'
+                     f'padding:18px 32px;border-radius:999px;border:2px solid {p["c3"]};background:{p["c3"]}1F">'
+                     f'<span style="font-family:\'Inter Display\';font-weight:900;font-size:34px;color:{p["c3"]}">✓</span>'
+                     f'<span style="font-weight:700;font-size:30px;color:#F4F2EE">{esc(ck["t"])}</span></div>'
+                     for k, ck in enumerate(s.get("checks", [])))
+    checks = f'<div style="position:absolute;left:0;right:0;top:770px;text-align:center">{checks}</div>' if checks else ""
+    title = (f'<div id="{gid}T" style="position:absolute;left:0;right:0;top:96px;text-align:center;font-weight:600;font-size:30px;'
+             f'letter-spacing:.3em;text-transform:uppercase;color:#C9CCD1;opacity:0">{esc(s.get("title", "SUPER LICENCE"))}</div>')
+    c.add(gid, t0, t1, c.stage() + _svg(track + "".join(chunks) + jump) + "".join(clabs) + flag + jl + checks + title, z=10, cls="page")
+    c.rise(f"#{gid}T", t0, 0.5, 10, 0.05)
+    c.tw(f'tl.fromTo("#{gid} svg",{{opacity:0}},{{opacity:1,duration:0.4}},{t0:.3f});')
+    c.rise(f"#{gid}F", _at(c, s.get("need_at", 0.4), t0), 0.6, 16)
+    nxt = t0 + 1.0
+    for k, ch in enumerate(s.get("chunks", [])):
+        ta = _at(c, ch["at"], t0) if "at" in ch else nxt
+        nxt = ta + 0.6
+        c.tw(f'tl.fromTo("#{gid}c{k}",{{scaleX:0}},{{scaleX:1,duration:0.6,ease:"power3.out"}},{ta:.3f});')
+        c.rise(f"#{gid}cl{k}", ta, 0.4, 10, 0.2)
+    if s.get("jump"):
+        tj = _at(c, s["jump"]["at"], t0)
+        c.tw(f'tl.to("#{gid} [id^={gid}c]",{{opacity:0.15,duration:0.4}},{tj:.3f});')
+        c.tw(f'tl.to("#{gid}J",{{scaleX:1,duration:0.9,ease:"power3.inOut"}},{tj + 0.2:.3f});')
+        c.rise(f"#{gid}JL", tj, 0.5, 14, 0.4)
+    for k, ck in enumerate(s.get("checks", [])):
+        c.tw(f'tl.fromTo("#{gid}k{k}",{{opacity:0,scale:0.85}},{{opacity:1,scale:1,duration:0.45,ease:"back.out(2)"}},{_at(c, ck["at"], t0):.3f});')
+
+
+def stint(c, s, t0, t1):
+    """Two drivers, identical cars: tyre grip over the laps, then the total race time.
+    s.a / s.b: {t, sub, at, color} (a = flat out, its grip falls off a cliff; b = saves the tyres);
+    s.mark {lap, t, at}: a dashed lap marker with each car's state; s.total {at, a, b}: bars of total race time
+    (b shorter, gold), texts a / b beside them; s.laps (40); s.title."""
+    p = c.p
+    gid = c.nid("si")
+    laps = s.get("laps", 40)
+    X0, X1, YT, YB = 330, 1600, 260, 780
+    gx = lambda l: X0 + (X1 - X0) * l / laps
+    gy = lambda g: YB - (YB - YT) * g / 100
+    ga = lambda l: 100 - 1.0 * l - 0.055 * max(0, l - 8) ** 2          # flat out: wear speeds up
+    gb = lambda l: 97 - 0.55 * l                                      # backs off a touch: slower, steady
+    path = lambda f: "M" + " L".join(f"{gx(l):.1f} {gy(max(5, f(l))):.1f}" for l in [i * 0.5 for i in range(2 * laps + 1)])
+    ca = p.get(s["a"].get("color", "c4"), p["c4"])
+    cb = p.get(s["b"].get("color", "c1"), p["c1"])
+    axes = (f'<line x1="{X0}" y1="{YB}" x2="{X1 + 20}" y2="{YB}" stroke="rgba(244,242,238,.4)" stroke-width="2"/>'
+            f'<line x1="{X0}" y1="{YB}" x2="{X0}" y2="{YT - 30}" stroke="rgba(244,242,238,.4)" stroke-width="2"/>'
+            f'<text x="{X0 - 24}" y="{YT + 8}" fill="#9AA0A6" font-family="Inter" font-weight="700" font-size="22" text-anchor="end">MORE</text>'
+            f'<text x="{X0 - 24}" y="{YB}" fill="#9AA0A6" font-family="Inter" font-weight="700" font-size="22" text-anchor="end">LESS</text>'
+            f'<text x="{X0 - 70}" y="{(YT + YB) / 2:.0f}" fill="#C9CCD1" font-family="Inter" font-weight="700" font-size="24" letter-spacing="4" '
+            f'text-anchor="middle" transform="rotate(-90 {X0 - 70} {(YT + YB) / 2:.0f})">TYRE GRIP</text>'
+            f'<text x="{X1}" y="{YB + 50}" fill="#C9CCD1" font-family="Inter" font-weight="700" font-size="24" letter-spacing="4" text-anchor="end">LAPS →</text>')
+    lines = _line(f"{gid}la", path(ga), ca, 7) + _line(f"{gid}lb", path(gb), cb, 7)
+    mk, mlab = "", ""
+    if s.get("mark"):
+        m = s["mark"]
+        x = gx(m["lap"])
+        mk = (f'<line id="{gid}M" x1="{x:.0f}" y1="{YT - 20}" x2="{x:.0f}" y2="{YB}" stroke="#F4F2EE" stroke-width="2.5" stroke-dasharray="10 8" opacity="0"/>'
+              f'<circle id="{gid}da" cx="{x:.0f}" cy="{gy(ga(m["lap"])):.0f}" r="14" fill="{ca}" opacity="0"/>'
+              f'<circle id="{gid}db" cx="{x:.0f}" cy="{gy(gb(m["lap"])):.0f}" r="14" fill="{cb}" opacity="0"/>')
+        mlab = (f'<div id="{gid}ML" style="position:absolute;left:{x - 200:.0f}px;width:400px;top:{YT - 72}px;text-align:center;opacity:0;'
+                f'font-weight:700;font-size:24px;letter-spacing:.18em;text-transform:uppercase;color:#F4F2EE">{esc(m.get("t", ""))}</div>'
+                f'<div id="{gid}Ma" style="position:absolute;left:{x + 30:.0f}px;top:{gy(ga(m["lap"])) - 22:.0f}px;opacity:0;white-space:nowrap;'
+                f'font-weight:800;font-size:30px;color:{ca}">{esc(m.get("a", "Worn out"))}</div>'
+                f'<div id="{gid}Mb" style="position:absolute;left:{x + 30:.0f}px;top:{gy(gb(m["lap"])) - 64:.0f}px;opacity:0;white-space:nowrap;'
+                f'font-weight:800;font-size:30px;color:{cb}">{esc(m.get("b", "Still has grip"))}</div>')
+    legend = "".join(f'<div id="{gid}L{k}" style="position:absolute;left:{X1 - 560}px;width:600px;top:{YT - 10 + k * 82}px;opacity:0">'
+                     f'<div style="font-family:\'Inter Display\';font-weight:800;font-size:40px;color:{cl}">{esc(d["t"])}</div>'
+                     f'<div style="font-weight:600;font-size:20px;letter-spacing:.16em;text-transform:uppercase;color:#C9CCD1;margin-top:2px">'
+                     f'{esc(d.get("sub", ""))}</div></div>' for k, (d, cl) in enumerate(((s["a"], ca), (s["b"], cb))))
+    total = ""
+    if s.get("total"):
+        tt = s["total"]
+        rows = ""
+        for k, (key, cl, w, d) in enumerate((("a", ca, 1180, s["a"]), ("b", p["accent"], 1080, s["b"]))):
+            rows += (f'<div style="position:absolute;left:300px;top:{430 + k * 170}px;width:1400px">'
+                     f'<div style="font-family:\'Inter Display\';font-weight:800;font-size:36px;color:{cl};margin-bottom:12px">{esc(d["t"])}</div>'
+                     f'<div id="{gid}tb{k}" style="height:58px;width:{w}px;border-radius:14px;background:{cl};transform-origin:0 50%;transform:scaleX(0)"></div>'
+                     f'<div id="{gid}tt{k}" style="position:absolute;left:{w + 30}px;top:60px;opacity:0;white-space:nowrap;'
+                     f'font-family:\'Inter Display\';font-weight:900;font-size:44px;color:{cl}">{esc(tt.get(key, ""))}</div></div>')
+        total = (f'<div id="{gid}TT" style="position:absolute;inset:0;opacity:0">'
+                 f'<div style="position:absolute;left:0;right:0;top:300px;text-align:center;font-weight:600;font-size:28px;letter-spacing:.3em;'
+                 f'text-transform:uppercase;color:#C9CCD1">{esc(tt.get("title", "Total race time"))}</div>{rows}</div>')
+    title = (f'<div id="{gid}T" style="position:absolute;left:0;right:0;top:96px;text-align:center;font-weight:600;font-size:30px;'
+             f'letter-spacing:.3em;text-transform:uppercase;color:#C9CCD1;opacity:0">{esc(s.get("title", "SAME CAR, TWO DRIVERS"))}</div>')
+    c.add(gid, t0, t1, c.stage() + f'<div id="{gid}CH">' + _svg(axes + lines + mk) + legend + mlab + '</div>' + total + title,
+          z=10, cls="page")
+    c.rise(f"#{gid}T", t0, 0.5, 10, 0.05)
+    c.tw(f'tl.fromTo("#{gid}CH svg line, #{gid}CH svg text",{{opacity:0}},{{opacity:1,duration:0.5}},{t0 + 0.1:.3f});')
+    ta = _at(c, s["a"].get("at", 0.5), t0)
+    c.rise(f"#{gid}L0", ta, 0.5, 12)
+    c.draw(f"#{gid}la", ta + 0.2, s["a"].get("draw", 2.2), 1)
+    tb = _at(c, s["b"].get("at", ta - t0 + 2.0), t0)
+    c.rise(f"#{gid}L1", tb, 0.5, 12)
+    c.draw(f"#{gid}lb", tb + 0.2, s["b"].get("draw", 2.2), 1)
+    if s.get("mark"):
+        tm = _at(c, s["mark"]["at"], t0)
+        c.tw(f'tl.to("#{gid}M",{{opacity:1,duration:0.4}},{tm:.3f});')
+        c.rise(f"#{gid}ML", tm, 0.4, 10)
+        for k in "ab":
+            c.tw(f'tl.fromTo("#{gid}d{k}",{{opacity:0,scale:0.3,transformOrigin:"50% 50%"}},{{opacity:1,scale:1,duration:0.4,ease:"back.out(2)"}},'
+                 f'{tm + (0.3 if k == "a" else 1.2):.3f});')
+            c.rise(f"#{gid}M{k}", tm + (0.4 if k == "a" else 1.3), 0.4, 10)
+    if s.get("total"):
+        tt = _at(c, s["total"]["at"], t0)
+        c.tw(f'tl.to("#{gid}CH",{{opacity:0.08,duration:0.5}},{tt:.3f});')
+        c.tw(f'tl.to("#{gid}TT",{{opacity:1,duration:0.4}},{tt + 0.2:.3f});')
+        for k in range(2):
+            c.tw(f'tl.to("#{gid}tb{k}",{{scaleX:1,duration:0.9,ease:"power3.out"}},{tt + 0.4 + 0.5 * k:.3f});')
+            c.rise(f"#{gid}tt{k}", tt + 1.2 + 0.5 * k, 0.4, 10)
