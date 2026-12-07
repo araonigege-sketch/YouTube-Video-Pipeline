@@ -91,6 +91,8 @@ def plan_shots(edit, words, fps) -> list[dict]:
         s["t1"] = out[i + 1]["t0"] if i + 1 < len(out) else b
         s["f0"], s["f1"] = round((s["t0"] - a) * fps), round((s["t1"] - a) * fps)
         s.pop("_t", None)
+    for s in out:   # pages switch on the same frame as the base cut (a word time between frames left a one-frame gap)
+        s["t0"], s["t1"] = a + s["f0"] / fps - 0.0005, a + s["f1"] / fps - 0.0005
     return out
 
 
