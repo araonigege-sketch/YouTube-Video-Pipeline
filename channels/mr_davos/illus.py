@@ -603,7 +603,11 @@ def doors(c, s, t0, t1):
     opened = set(s.get("opened", []))
     for k, d in enumerate(D):
         ta = t0 + 0.3 + 0.25 * k if (k in opened or "at" not in d) else _at(c, d["at"], t0)
-        c.draw(f"#{gid}d{k}", ta, 0.8, 1)
+        if ta > t0 + 1.2:                 # named later: its outline waits faintly so the page is never empty
+            c.draw(f"#{gid}d{k}", t0 + 0.3 + 0.2 * k, 0.8, 1)
+            c.tw(f'tl.fromTo("#{gid}d{k}",{{opacity:0.22}},{{opacity:1,duration:0.4}},{ta:.3f});')
+        else:
+            c.draw(f"#{gid}d{k}", ta, 0.8, 1)
         c.tw(f'tl.fromTo("#{gid}l{k}",{{opacity:0}},{{opacity:1,duration:0.5}},{ta + 0.3:.3f});')
         c.tw(f'tl.fromTo("#{gid}n{k}",{{opacity:0,scale:0.8}},{{opacity:1,scale:1,duration:0.5,ease:"back.out(2)"}},{ta + 0.45:.3f});')
         c.rise(f"#{gid}t{k}", ta + 0.3, 0.5, 12)
@@ -1394,8 +1398,7 @@ def points(c, s, t0, t1):
         acc += ch["v"]
     jump = ""
     if s.get("jump"):
-        jump = (f'<rect id="{gid}J" x="{X0 + 3}" y="{Y + 6}" width="{W - 6}" height="{H - 12}" rx="12" fill="{p["accent"]}" '
-                f'style="transform-origin:{X0}px {Y + H / 2}px;transform:scaleX(0)"/>')
+        jump = (f'<rect id="{gid}J" x="{X0 + 3}" y="{Y + 6}" width="{W - 6}" height="{H - 12}" rx="12" fill="{p["accent"]}"/>')
     flag = (f'<div id="{gid}F" style="position:absolute;left:{X1 - 260}px;width:520px;top:{Y - 210}px;text-align:center;opacity:0">'
             f'<div style="font-family:\'Inter Display\';font-weight:900;font-size:96px;line-height:1;color:#F4F2EE">{need}</div>'
             f'<div style="font-weight:600;font-size:22px;letter-spacing:.2em;text-transform:uppercase;color:#C9CCD1;margin-top:8px">'
@@ -1428,7 +1431,7 @@ def points(c, s, t0, t1):
     if s.get("jump"):
         tj = _at(c, s["jump"]["at"], t0)
         c.tw(f'tl.to("#{gid} [id^={gid}c]",{{opacity:0.15,duration:0.4}},{tj:.3f});')
-        c.tw(f'tl.to("#{gid}J",{{scaleX:1,duration:0.9,ease:"power3.inOut"}},{tj + 0.2:.3f});')
+        c.tw(f'tl.fromTo("#{gid}J",{{scaleX:0,transformOrigin:"0% 50%"}},{{scaleX:1,duration:0.9,ease:"power3.inOut"}},{tj + 0.2:.3f});')
         c.rise(f"#{gid}JL", tj, 0.5, 14, 0.4)
     for k, ck in enumerate(s.get("checks", [])):
         c.tw(f'tl.fromTo("#{gid}k{k}",{{opacity:0,scale:0.85}},{{opacity:1,scale:1,duration:0.45,ease:"back.out(2)"}},{_at(c, ck["at"], t0):.3f});')
@@ -1471,7 +1474,7 @@ def stint(c, s, t0, t1):
                 f'font-weight:800;font-size:30px;color:{ca}">{esc(m.get("a", "Worn out"))}</div>'
                 f'<div id="{gid}Mb" style="position:absolute;left:{x + 30:.0f}px;top:{gy(gb(m["lap"])) - 64:.0f}px;opacity:0;white-space:nowrap;'
                 f'font-weight:800;font-size:30px;color:{cb}">{esc(m.get("b", "Still has grip"))}</div>')
-    legend = "".join(f'<div id="{gid}L{k}" style="position:absolute;left:{X1 - 560}px;width:600px;top:{YT - 10 + k * 82}px;opacity:0">'
+    legend = "".join(f'<div id="{gid}L{k}" style="position:absolute;left:{X0 + 50}px;width:600px;top:{YB - 190 + k * 82}px;opacity:0">'
                      f'<div style="font-family:\'Inter Display\';font-weight:800;font-size:40px;color:{cl}">{esc(d["t"])}</div>'
                      f'<div style="font-weight:600;font-size:20px;letter-spacing:.16em;text-transform:uppercase;color:#C9CCD1;margin-top:2px">'
                      f'{esc(d.get("sub", ""))}</div></div>' for k, (d, cl) in enumerate(((s["a"], ca), (s["b"], cb))))
