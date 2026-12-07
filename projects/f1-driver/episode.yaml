@@ -1,0 +1,8 @@
+title: So You Want to Be an F1 Driver
+channel: mr_davos
+script_doc: https://docs.google.com/document/d/1Qre7jtE9iMC9eD7miqrIy2ks_syLoDK15UHoxEWXWgo
+hashtags: ["#F1", "#Formula1", "#KimiAntonelli"]
+# Owner, 2026-12-07: generate the read ourselves with Jake (owner's clone) on Eleven v4.
+tts: {voice: AcYrexG3K1d89tOkdwW2, voice_name: Jake, model: eleven_v4}
+voice:
+  - {file: vo/vo.wav, text: vo/vo.txt}
