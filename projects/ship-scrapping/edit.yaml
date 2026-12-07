@@ -187,7 +187,7 @@ shots:
   - {at: "Because even a ship that nobody wants", src: pd/yt_dusuaWPgm6U.mp4, from: 222, move: none}
   - {at: "is still worth millions", src: broll/px50622.mp4, from: 2, move: push}
   - {at: "Shipbreakers buy ships by weight", src: pd/yt_dusuaWPgm6U.mp4, from: 248, move: none}
-  - {at: "But not by how much cargo", src: broll/pe29904000.mp4, from: 3, move: none}
+  - {at: "But not by how much cargo", src: pd/yt_vLKb1Zsm_ak.mp4, from: 9, move: none}
   - {at: "Instead, they use something called", page: define, term: "Light displacement tonnage", phon: "LDT", text: "The weight of the ship itself: its steel, engines and permanent equipment, without cargo, fuel or supplies."}
   - {at: "Prices are quoted in dollars per LDT", src: broll/pe31025292.mp4, from: 14, move: none, reuse: "the scrap pile again, later"}
   - at: "Let’s say a ship weighs"
@@ -310,7 +310,7 @@ shots:
   - {at: "Strong earnings were a big part", src: broll/pe38736274.mp4, from: 2, move: none, hold: "the charts while the reasons are listed"}
   - {at: "Container ship scrapping was exceptionally low", src: pd/yt_3dmvcy_TgHQ.mp4, from: 54, box: "COSCO Shipping Panama · Notimex"}
   - {at: "longer voyages around Africa", src: broll/pe5664985.mp4, from: 2, move: push, hold: "Cape Town while the route is described"}
-  - {at: "Remember MSC, from our earlier episode", src: broll/pe12845283.mp4, from: 3, move: push}
+  - {at: "Remember MSC, from our earlier episode", src: broll/pe11396124.mp4, from: 6, move: none, reuse: "ships on the horizon again, a later stretch"}
   - {at: "It bought hundreds of second-hand ships", src: broll/pe34533819.mp4, from: 7, move: none, reuse: "ships at sea again, a later stretch", hold: "ships at sea"}
   - {at: "One owner’s old ship", src: pd/yt_Eez99ERzxIQ.mp4, from: 4, move: none, reuse: "the bulk carrier: someone's old ship"}
   - {at: "The same ship can be worth keeping", src: pd/yt_TsHF2ctiwus.mp4, from: 100, move: none, reuse: "the Capesize from afar, a later stretch", hold: "a ship from afar while the point lands"}
@@ -326,7 +326,7 @@ shots:
   - {at: "Thousands of tonnes of steel", src: pd/yt_i_fGpmhLFMA.mp4, from: 155.2, box: "Chattogram · The Monkeylab", reuse: "the hull section again, its other half"}
   - {at: "So, imagine you owned a ship", src: pd/yt_TsHF2ctiwus.mp4, from: 342, move: none, reuse: "the Capesize sailing off", hold: "a working ship while the question is asked"}
   - {at: "Would you take the millions", src: pd/yt_dusuaWPgm6U.mp4, from: 125, move: none, hold: "the beach while the question is asked"}
-  - {at: "And if you want more breakdowns", src: broll/pe28575665.mp4, from: 4, move: none, hold: "the closing ship at sunset under the like & subscribe end"}
+  - {at: "And if you want more breakdowns", src: broll/pe34840544.mp4, from: 25, move: none, reuse: "the lone ship on a wide sea: the closing shot", hold: "the closing ship under the like & subscribe end"}
 
 text:
   - {at: "In 2009, a Chinese shipyard", dur: 2.4, kind: label, text: "*2009*", sub: "Built in China"}
@@ -344,7 +344,7 @@ text:
   - {at: "Its owner, Rickmers Maritime", dur: 3.4, kind: label, text: "*Rickmers Maritime*", sub: "Singapore-listed shipping trust"}
   - {at: "it lost 62%", dur: 3.4, kind: big, pre: "VesselsValue", text: "−62%", sub: "OF ITS VALUE IN 2016"}
   - {at: "By November, it was valued", dur: 3.6, kind: big, text: "$5.87M", sub: "BARELY ABOVE SCRAP VALUE"}
-  - {at: "with its lender, Commerzbank", dur: 3.0, kind: label, text: "*Commerzbank*", sub: "Frankfurt"}
+  - {at: "The India Rickmers would be sold", dur: 3.0, kind: label, text: "*Commerzbank*", sub: "Frankfurt"}
   - {at: "The sale was reportedly worth", dur: 3.2, kind: big, text: "≈ $5.6M", sub: "THE REPORTED SALE"}
   - {at: "It was the combination", until: ">under heavy debts", kind: chips, items: [{t: "Weaker design edge", a: "a weaker design advantage"}, {t: "Terrible charter market", a: "a terrible charter market"}, {t: "Heavy debts", a: "and an owner struggling"}]}
   - {at: "many large commercial ships have received", until: ">has to come up with a plan", kind: chips, items: [{t: "A", a: "from A to E"}, {t: "B", a: "from A to E"}, {t: "C", a: "from A to E"}, {t: "D", a: "A ship rated D"}, {t: "E", a: "or E for one year"}]}

@@ -276,7 +276,7 @@ def p_lives(c, s, t0, t1):
         sh.text(str(k), x, Y + 66, "grey", t0 + 1.1 + k * 0.02, size=44, weight=600, anchor="middle", pen=False)
     sh.text("years", X1 + 20, Y + 66, "grey", t0 + 1.8, size=40, weight=600)
     tp = _at(c, s.get("a_phys", 1.5), t0)
-    yp = 420
+    yp = 390
     sh.text("Physical life", 160, yp - 70, "blue", tp, size=58, weight=700)
     sh.hatch([(X0, yp + 50), (X0, yp - 50), (X0 + 20 * yr, yp - 50), (X0 + 20 * yr, yp + 50)], "blue", tp + 0.3, 1.6, "right", op=0.55, solid=0.3)
     sh.hatch([(X0 + 20 * yr, yp + 50), (X0 + 20 * yr, yp - 50), (X0 + 30 * yr, yp - 50), (X0 + 30 * yr, yp + 50)], "blue", tp + 1.9, 1.0, "right",
@@ -284,7 +284,7 @@ def p_lives(c, s, t0, t1):
     sh.text("floating, sailing, carrying cargo", X0 + 10, yp + 110, "graphite", tp + 1.2, size=40, weight=600)
     sh.text("~20–30 yrs", X0 + 25 * yr, yp - 70, "blue", tp + 2.6, size=46, weight=700, anchor="middle")
     te = _at(c, s.get("a_econ", tp + 5), t0)
-    ye = 650
+    ye = 690
     end = s.get("econ_end", 16)
     sh.text("Economic life", 160, ye - 70, "green", te, size=58, weight=700)
     sh.hatch([(X0, ye + 50), (X0, ye - 50), (X0 + end * yr, ye - 50), (X0 + end * yr, ye + 50)], "green", te + 0.3, 1.3, "right", op=0.55, solid=0.3)
