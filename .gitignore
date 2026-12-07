@@ -26,3 +26,5 @@ projects/*/vo/*.mp3
 projects/*/music/*.mp3
 projects/*/media/ai/*.mp4
 projects/*/media/ai/*.jpg
+projects/*/media/news/*.png
+projects/*/media/news/*.jpg
