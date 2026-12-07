@@ -12,7 +12,7 @@
    "license_url": "https://creativecommons.org/licenses/by/3.0/",
    "album": "Action Cuts",
    "audio_from": "https://archive.org/details/Kevin-Macleod_Action-Cuts_2014_FullAlbum",
-   "verified": "PENDING: Commons/Openverse rate-limited this sandbox",
+   "verified": "Openverse wikimedia_audio 2026-12-07: CC BY 3.0, https://commons.wikimedia.org/w/index.php?curid=64738892 (ISRC USUAN1100778)",
    "credit": "\"Movement Proposition\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/"
   },
   {
@@ -62,18 +62,18 @@
   },
   {
    "section": "ch5 super licence, ch6 no seat",
-   "file": "music/The_Complex.mp3",
+   "file": "music/Hitman.mp3",
    "start": 494.8,
    "end": 684.4,
    "offset": 0.0,
-   "title": "The Complex",
+   "title": "Hitman",
    "artist": "Kevin MacLeod",
    "license": "CC BY 3.0",
    "license_url": "https://creativecommons.org/licenses/by/3.0/",
    "album": "Action Cuts",
-   "audio_from": "https://archive.org/details/Kevin-Macleod_Action-Cuts_2014_FullAlbum",
-   "verified": "PENDING: Commons/Openverse rate-limited this sandbox",
-   "credit": "\"The Complex\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/"
+   "audio_from": "https://archive.org/details/Kevin-Macleod_Action-Cuts_2014_FullAlbum (track 13, 200.8 s = Commons file length)",
+   "verified": "Openverse wikimedia_audio 2026-12-07: CC BY 3.0, https://commons.wikimedia.org/w/index.php?curid=64736120 (Hitman, ISRC USUAN1300013)",
+   "credit": "\"Hitman\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/"
   },
   {
    "section": "ch7 the job",
@@ -102,7 +102,7 @@
    "license_url": "https://creativecommons.org/licenses/by/3.0/",
    "album": "Action Cuts",
    "audio_from": "https://archive.org/details/Kevin-Macleod_Action-Cuts_2014_FullAlbum",
-   "verified": "PENDING: Commons/Openverse rate-limited this sandbox",
+   "verified": "Openverse wikimedia_audio 2026-12-07: CC BY 3.0, https://commons.wikimedia.org/w/index.php?curid=88985440",
    "credit": "\"Unity\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/"
   }
  ]
