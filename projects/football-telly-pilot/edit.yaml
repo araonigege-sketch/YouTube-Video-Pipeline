@@ -1,0 +1,63 @@
+# Football Telly pilot: "The Gambler Who Outsmarted Football", opening 90 s on the owner's read.
+# Club footage first (Brighton, Chelsea official channels); poker TV only where no club footage exists.
+# cut/bloom*.png come from frames of Brighton's own Tony Bloom interview (yt_9w3R6-CoToU).
+range: [0, 88.73]
+tail: 1.8
+shots:
+  - {at: 0, page: number, prefix: "£", value: 4000000, land: "£4 million", sub: "one transfer fee"}
+  - {at: "That's what a small", page: map, focus: [United Kingdom], show: [Ireland, France, Belgium, Netherlands],
+     center: [-3.6, 54.0], scale: 3300, pin: [-0.1372, 50.8225], label: brighton, pin_at: "Brighton paid", zoom: 1.15}
+  - {at: "teenage midfielder", page: box, src: yt/yt_5QmEZUQBG8w.mp4, from: 4, tag: "Brighton & Hove Albion",
+     pos: left, side: {text: "ecuador, *2021*", at: "Ecuador"}}
+  - {at: "Two years later", page: flip, from: "2021", to: "2023", to_at: "later"}
+  - {at: "Chelsea paid", page: box, src: yt/yt_AAJXAQZPv4A.mp4, from: 6, tag: "Chelsea FC", pos: left,
+     side: {text: "*£115m*", at: "£115 million"}}
+  - {at: "for that same kid", page: pair, left: {src: cut/caicedo_bha.png, label: "brighton paid", value: "£4m"},
+     right: {src: cut/caicedo_che.png, label: "chelsea paid", value: "£115m", at: "same kid"}}
+  - {at: "Brighton's profit", page: ledger, title: "moisés caicedo",
+     rows: [{t: bought, y: "2021", v: "£4m"}, {t: sold, y: "2023", v: "£115m"}],
+     total: {t: profit, value: 111000000, prefix: "£", a: "over £100 million"}}
+  - {at: "And here's the part", page: box, src: yt/yt_CEzVHpSxLMw.mp4, from: 10, tag: "Brighton & Hove Albion"}
+  - {at: "Brighton didn't get lucky", page: strike, word: "lucky", strike_at: ">lucky"}
+  - {at: "They have been doing", page: years, start: 2009, end: 2024, label: "15 years", fill_at: "fifteen"}
+  - {at: "Selling players", page: box, src: yt/yt_qdQwu9ExxmE.mp4, from: 20, tag: "Brighton & Hove Albion", pos: left,
+     side: {text: "*10×* · *20×*", at: "ten and twenty"}}
+  - {at: "Beating the biggest", page: box, src: yt/yt_Qvai6AQc9ec.mp4, from: 30, tag: "Albion 4–0 Man United · 2022"}
+  - {at: "a game nobody", page: grid, word: "nobody *understands*", word_at: "nobody"}
+  - {at: "The man behind it", src: broll/pe6665613.mp4, from: 1, move: push}
+  - {at: "and this is how", page: sting}
+  - {at: "His name is", page: box, src: yt/yt_9w3R6-CoToU.mp4, from: 30, tag: "Brighton & Hove Albion", pos: left,
+     side: {text: "tony *bloom*", at: "Tony Bloom"}}
+  - {at: "Most football fans", page: silhouette, src: cut/bloom.png, q_at: "never seen"}
+  - {at: "He doesn't go on television", page: icons, items: [{icon: tv, t: television, a: "television"},
+     {icon: phone, t: "social media", a: "social media"}, {icon: mic, t: interviews, a: "interviews"}]}
+  - {at: "If you walked", src: broll/pe5743581.mp4, from: 2, move: push}
+  - {at: "one of the most", page: cutout, src: cut/bloom.png, side: right, ring: true,
+     word: "one of the most *influential*", word_at: "influential"}
+  - {at: "But inside", src: broll/pe35728857.mp4, from: 1, move: left}
+  - {at: "they have a name", page: dossier, title: "industry file", field: "name", name: "Tony Bloom",
+     field2: "known as", answer: "the lizard"}
+  - {at: "They call him", src: broll/pe2631159.mp4, from: 1, move: push}
+  - {at: "The nickname", page: box, src: yt/yt_hgtJggMmudM.mp4, from: 60, tag: "WSOP Europe · 2010", pos: left,
+     side: {text: "poker *face*", at: "poker face"}}
+  - {at: "Bloom played", page: box, src: yt/yt_2ozXUqYT7AA.mp4, from: 40, tag: "World Open II · 2006", pos: right,
+     side: {text: "*pro* poker", at: "professional"}}
+  - {at: "by any reasonable", src: broll/pe7331383.mp4, from: 1, move: push}
+  - {at: "He won over", src: broll/pe6665530.mp4, from: 2, move: right}
+  - {at: "He came first", page: stat, rank: "1st", t: "poker masters", sub: "the tournament he won"}
+  - {at: "He appeared on", page: tv, src: yt/yt_2ozXUqYT7AA.mp4, from: 140, word: "early *2000s*", word_at: "early 2000s"}
+  - {at: "The thing other", src: broll/pe7608214.mp4, from: 1, move: push}
+  - {at: "he just did not move", page: list, src: cut/bloom.png,
+     items: [{t: "didn't *move*", a: "not move"}, {t: "didn't *blink*", a: "blink"}, {t: "didn't *sweat*", a: "sweat"}]}
+  - {at: "Whatever cards", src: broll/pe35728857.mp4, from: 7, move: right}
+  - {at: "his face stayed", page: triple, src: cut/bloom.png, word: "exactly the *same*", word_at: "exactly"}
+  - {at: "Bluff or", page: cards, src: cut/bloom.png, src_at: "Same Tony",
+     hands: [{cards: [7c, 2d], t: bluff}, {cards: [As, Ah, Ad, Ac], t: "quad aces", a: "quad aces"}],
+     word: "same *tony*.", word_at: "Same Tony"}
+text:                                    # each leaves with the footage under it
+  - {at: "a gambler", dur: 5, kind: glow, text: "a *gambler*"}
+  - {at: "gambling industry", dur: 5, kind: glow, text: "the gambling *industry*", pos: low}
+  - {at: "The Lizard", dur: 5, kind: glow, text: "the *lizard*"}
+  - {at: "extremely good", dur: 5, kind: glow, text: "extremely *good*"}
+  - {at: "over three million", dur: 5, kind: big, prefix: "$", value: 3000000, suffix: "+", sub: "won on the tour"}
+  - {at: "players noticed", dur: 5, kind: glow, text: "what players *noticed*", pos: low}

@@ -1,0 +1,42 @@
+# Football Telly: sports-business video essays. Rules and reasoning: STYLE.md (same folder).
+name: Football Telly
+composer: football_telly
+
+fps: 30
+
+palette:                  # from the channel logo: black + brass + pitch green + cream
+  bg: "#0D0B09"           # warm near-black behind cut-outs and cards (grain added in the base)
+  cream: "#F3EAD7"        # keywords and labels
+  gold: "#D9A845"         # signature: box frames, glow, money figures (replaces Athletic Interest's red/orange)
+  gold_hi: "#F2CB72"      # highlight edge of the gold
+  green: "#4FBF73"        # pitch green: profit, positive, "in"
+  red: "#E0533D"          # used sparingly: strike-throughs, losses
+  muted: "#8E8578"
+  ink: "#15120F"
+
+grade:                    # full-frame footage
+  contrast: 1.10
+  saturation: 1.10
+  gamma: 0.96
+  vignette: 0.50
+  sharpen: 0.35
+  grain: 7                # film grain on footage (Athletic Interest look)
+
+motion:
+  push: 0.06
+  pan: 0.07
+
+retention:
+  min_shot: 0.8
+  max_shot: 4.2           # owner: ~3 s average cut; pages exempt when something new appears inside them
+  max_uses: 2
+
+audio:
+  voice_lufs: -16
+  music_lufs: -31
+  duck_ratio: 4
+  dip_db: -16
+  sfx_db: -17             # pops, whooshes, shutters, hits under the voice
+  master_lufs: -14
+
+end_cta: true

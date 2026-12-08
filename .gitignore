@@ -28,3 +28,6 @@ projects/*/media/ai/*.mp4
 projects/*/media/ai/*.jpg
 projects/*/media/news/*.png
 projects/*/media/news/*.jpg
+projects/*/media/cut/
+projects/*/media/brand/
+projects/*/edit.look.yaml

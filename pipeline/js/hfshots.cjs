@@ -18,8 +18,10 @@ const path = require('path');
         const s = +el.dataset.start, d = +el.dataset.duration;
         el.style.visibility = (t >= s && t < s + d) ? 'visible' : 'hidden';
       });
-      const v = document.getElementById('base');
-      if (v && v.readyState >= 1) { v.currentTime = t; await new Promise(r => { v.onseeked = r; setTimeout(r, 2000); }); }
+      for (const v of document.querySelectorAll('video.clip')) {   // base and any boxed clip, each from its own start
+        const s = +(v.dataset.start || 0), d = +(v.dataset.duration || 1e9);
+        if (v.readyState >= 1 && t >= s && t < s + d) { v.currentTime = t - s; await new Promise(r => { v.onseeked = r; setTimeout(r, 2000); }); }
+      }
     }, t);
     await pg.screenshot({ path: path.join(outDir, `f_${t.toFixed(2)}.jpg`), type: 'jpeg', quality: 85 });
   }

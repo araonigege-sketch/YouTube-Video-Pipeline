@@ -1,0 +1,9 @@
+title: The Gambler Who Outsmarted Football
+channel: football_telly
+script_doc: https://docs.google.com/document/d/12ZSE0oXbPi2Tu1e22xXAvBoDy_rAayt9ay1uF6NmIEk
+hashtags: ["#TonyBloom", "#PremierLeague", "#FootballAnalytics"]
+# Pilot (owner, 2026-12-08): the owner's ready-made read of the opening, Drive "Football Telly/Generated Audio
+# December 07, 2026 - 1_48PM.wav" (Akin). Full episodes: Akin on Eleven v4, generated here with pipeline.eleven.
+tts: {voice: syEzl3QJ014uvq0iastJ, voice_name: Akin, model: eleven_v4}
+voice:
+  - {file: vo/vo.wav, text: vo/vo.txt}

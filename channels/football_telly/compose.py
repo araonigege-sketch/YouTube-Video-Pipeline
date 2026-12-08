@@ -1,0 +1,1003 @@
+"""Football Telly composer: Athletic Interest-style sports-business essay, in the channel's own brass-and-pitch colours.
+
+Most of the picture is graphics on a warm, grainy near-black: cut-out photos, glowing lowercase keywords, giant
+numbers, maps, ledgers and lists. Footage is either full-frame (stock, cinematic) or, for club / broadcast clips,
+inside the premium box (rounded, thin gold stroke with a soft glow, source tag). Something new lands every 1.5-2 s,
+each with a small sound (pop, whoosh, shutter, low hit). No continuous subtitles; the bottom-centre stays clear.
+
+projects/<slug>/episode.yaml   title, channel: football_telly, voice
+projects/<slug>/words.json     word timings
+projects/<slug>/edit.yaml      the edit as data:
+
+  range: [a, b]
+  tail: 1.5                         seconds of picture + music after b (end hold)
+  shots:                            picture track; each runs until the next one starts
+    - {at: "phrase" | seconds, src: broll/<id>.mp4, from: 2.0, move: push|pull|left|right|none, crop: [l,t,r,b]}
+    - {at: ..., page: box, src: yt/<id>.mp4, from: 12.0, tag: "Brighton & Hove Albion", pos: center|left|right,
+       zoom: 0.04, crop: [l,t,r,b], side: {text: "...", at: "phrase"}}     club / broadcast clip in the box
+    - {at: ..., page: boxphoto, src: archive/<key>.jpg, tag: "...", pos: ...}
+    - {at: ..., page: number, prefix: "£", value: 4000000, land: "phrase", sub: "..."}
+    - {at: ..., page: map, focus: [...], show: [...], center: [lon, lat], scale: 4200, pin: [lon, lat], label: "brighton",
+       pin_at: "phrase"}
+    - {at: ..., page: cutout, src: cut/<key>.png, side: left|right|center, back: "£115m", word: "...", word_at: "...",
+       tag: "...", sticker: true, ring: true, flag: "EC"}
+    - {at: ..., page: pair, left: {src, label, value}, right: {src, label, value}}
+    - {at: ..., page: ledger, rows: [{t: "bought", y: "2021", v: "£4m", a: "phrase"}], total: {t: "profit",
+       value: 111000000, prefix: "£", a: "phrase"}}
+    - {at: ..., page: strike, word: "lucky", strike_at: "phrase"}
+    - {at: ..., page: years, start: 2009, end: 2024, label: "15 years", fill_at: "phrase"}
+    - {at: ..., page: grid}                                          numbers ticking: the model nobody understands
+    - {at: ..., page: sting}                                         Football Telly logo, TV power-on
+    - {at: ..., page: silhouette, src: cut/<key>.png}
+    - {at: ..., page: icons, items: [{icon: tv|phone|mic, t: "television", a: "phrase"}]}
+    - {at: ..., page: dossier, title: "...", field: "known as", answer: "the lizard"}
+    - {at: ..., page: stat, rank: "1st", t: "poker masters", sub: "..."}
+    - {at: ..., page: tv, src: yt/<id>.mp4, from: 30, word: "2000s", word_at: "phrase"}
+    - {at: ..., page: list, src: cut/<key>.png, items: [{t: "...", a: "phrase"}]}
+    - {at: ..., page: triple, src: cut/<key>.png, word: "..."}
+    - {at: ..., page: cards, hands: [{cards: ["7c", "2d"], t: "bluff"}, {cards: ["As","Ah","Ad","Ac"], t: "quad aces",
+       a: "phrase"}], word: "same tony.", word_at: "phrase", src: cut/<key>.png}
+  text:                             over full-frame footage
+    - {at: "phrase", until: ">phrase" | dur: 2.5, kind: glow, text: "the lizard", pos: center|low|top}
+    - {at: ..., kind: big, prefix: "$", value: 3000000, suffix: "+", sub: "won on the tour"}
+    - {at: ..., kind: tag, text: "Tony Bloom", sub: "Owner, Brighton"}
+  sfx: [{at: "phrase", kind: pop|whoosh|shutter|hit}]   extra cues (pages add their own)
+
+  python -m channels.football_telly.compose <project_dir> [--check | --no-render | --frames t1,t2,...]
+"""
+from __future__ import annotations
+
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+import yaml
+
+from channels.mr_davos.typo import esc
+from pipeline.hf import Composition, render
+from pipeline.util import PipelineError, duration, ffmpeg, short_hash
+from pipeline.words import Words
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent.parent
+FONTS = {f"sora-latin-{w}-normal.woff2": ("Sora", w) for w in (400, 600, 700, 800)}
+FONTS.update({f"roboto-slab-latin-{w}-normal.woff2": ("Slab", w) for w in (700, 800)})
+FONT_SRC = {n: ROOT / "node_modules/@fontsource" / ("sora" if n.startswith("sora") else "roboto-slab") / "files" / n
+            for n in FONTS}
+PAGES = ("flip", "box", "boxphoto", "number", "map", "cutout", "pair", "ledger", "strike", "years", "grid", "sting",
+         "silhouette", "icons", "dossier", "stat", "tv", "list", "triple", "cards", "blank")
+VIDEO_PAGES = ("box", "tv")          # pages that carry their own <video> element
+BOX = {"center": (280, 150, 1360, 765), "left": (100, 200, 1200, 675), "right": (620, 200, 1200, 675)}
+
+
+def load(P: Path, edit_name: str | None = None):
+    P = Path(P)
+    ep = yaml.safe_load((P / "episode.yaml").read_text())
+    edit = yaml.safe_load((P / (edit_name or ep.get("edit", "edit.yaml"))).read_text())
+    ch = yaml.safe_load((HERE / "channel.yaml").read_text())
+    words = Words.load(P / "words.json")
+    return ep, edit, ch, words
+
+
+def resolve(words: Words, at, after=0.0, lead=0.0) -> float:
+    if isinstance(at, (int, float)):
+        return float(at)
+    end = at.startswith(">")
+    return words.T(at[1:] if end else at, after=max(0.0, after - 1.0), end=end) - lead
+
+
+def span(edit) -> tuple[float, float, float]:
+    a, b = edit["range"]
+    return a, b, b + float(edit.get("tail", 0.0))
+
+
+# ---------------------------------------------------------------- picture track
+def plan_shots(edit, words, fps) -> list[dict]:
+    a, _, b = span(edit)
+    shots, prev = [], 0.0
+    for s in edit["shots"]:
+        t = resolve(words, s["at"], prev, lead=0.04)
+        shots.append({**s, "_t": t})
+        prev = t
+    for i in range(1, len(shots)):
+        if shots[i]["_t"] <= shots[i - 1]["_t"]:
+            raise PipelineError(f"shot {i} ({shots[i]['at']!r}) starts before shot {i - 1} ({shots[i - 1]['at']!r})")
+    first = max((i for i, s in enumerate(shots) if s["_t"] <= a + 1e-6), default=0)
+    out = []
+    for i, s in enumerate(shots):
+        if i < first or s["_t"] >= b - 0.01:
+            continue
+        out.append({**s, "t0": max(a, s["_t"])})
+    for i, s in enumerate(out):
+        s["t1"] = out[i + 1]["t0"] if i + 1 < len(out) else b
+        s["f0"], s["f1"] = round((s["t0"] - a) * fps), round((s["t1"] - a) * fps)
+        s.pop("_t", None)
+    for s in out:
+        s["t0"], s["t1"] = a + s["f0"] / fps - 0.0005, a + s["f1"] / fps - 0.0005
+    return out
+
+
+def _grade(ch) -> str:
+    g = ch["grade"]
+    vf = f"eq=contrast={g['contrast']}:saturation={g['saturation']}:gamma={g['gamma']}"
+    if g.get("sharpen"):
+        vf += f",unsharp=5:5:{g['sharpen']}:5:5:0"
+    if g.get("vignette"):
+        vf += f",vignette=angle={g['vignette']}"
+    if g.get("grain"):
+        vf += f",noise=alls={g['grain']}:allf=t"
+    return vf
+
+
+def _motion(move: str, ch, secs: float) -> str:
+    z, p = ch["motion"]["push"], ch["motion"]["pan"]
+    T = f"(t/{secs:.3f})"
+    if move == "push":
+        return f"scale=w='trunc(1920*(1+{z}*{T})/2)*2':h=-2:eval=frame,crop=1920:1080"
+    if move == "pull":
+        return f"scale=w='trunc(1920*(1+{z}-{z}*{T})/2)*2':h=-2:eval=frame,crop=1920:1080"
+    if move in ("left", "right"):
+        W = int(1920 * (1 + p)) // 2 * 2
+        dx = f"({W - 1920})*{T}" if move == "left" else f"({W - 1920})*(1-{T})"
+        return f"scale={W}:-2,crop=1920:1080:x='{dx}':y='(ih-1080)/2'"
+    return "null"
+
+
+def _src(P: Path, s: dict) -> Path:
+    src = P / "media" / s["src"]
+    if not src.exists():
+        raise PipelineError(f"missing media {src}")
+    return src
+
+
+def _crop(s) -> str:
+    if not s.get("crop"):
+        return ""
+    l, t, r, b = (float(v) for v in s["crop"])
+    return f"crop=trunc(iw*{1 - l - r:.4f}/2)*2:trunc(ih*{1 - t - b:.4f}/2)*2:trunc(iw*{l:.4f}):trunc(ih*{t:.4f}),"
+
+
+def _footage(P: Path, s: dict, n: int, fps: int, ch, clip: Path, w=1920, h=1080, move=None, grade=True):
+    """A clip trimmed to n frames, cover-fit to w x h, graded. Never loops: starts earlier or slows slightly."""
+    src = _src(P, s)
+    speed = float(s.get("speed", 1.0))
+    secs = n / fps
+    need = secs * speed
+    start = float(s.get("from", 0.0))
+    d = duration(src)
+    if start + need > d - 0.05:
+        start = max(0.0, d - need - 0.05)
+        if d - 0.05 < need:
+            speed = max(0.6, (d - 0.1) / secs)
+    pts = f"setpts={1 / speed:.4f}*PTS," if abs(speed - 1) > 0.01 else ""
+    fit = f"scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h}"
+    mv = _motion(move or s.get("move", "push"), ch, secs) if w == 1920 else "null"
+    g = _grade(ch) if grade else "eq=contrast=1.06:saturation=1.06"
+    vf = f"{pts}{_crop(s)}fps={fps},{fit},{mv},{g},tpad=stop_mode=clone:stop_duration=30,setsar=1,format=yuv420p"
+    ffmpeg(["-ss", f"{start:.3f}", "-i", src, "-vf", vf, "-frames:v", n, "-an", "-c:v", "libx264", "-preset",
+            "veryfast", "-crf", "14", "-r", fps, clip])
+
+
+def _grain(P: Path, ch, fps) -> Path:
+    """A 6 s loop of warm near-black with moving film grain and a soft vignette: the stage under every page."""
+    out = P / "build/grain.mp4"
+    if not out.exists():
+        bg = ch["palette"]["bg"].lstrip("#")
+        ffmpeg(["-f", "lavfi", "-i", f"color=c=0x{bg}:s=1920x1080:r={fps}:d=6",
+                "-vf", "noise=alls=9:allf=t+u,vignette=angle=0.75,eq=brightness=0.012,format=yuv420p",
+                "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", out])
+    return out
+
+
+def build_base(P: Path, edit, ch, words, log=print) -> tuple[Path, list[dict]]:
+    fps = ch["fps"]
+    shots = plan_shots(edit, words, fps)
+    out = P / "build/base"
+    out.mkdir(parents=True, exist_ok=True)
+    grain = _grain(P, ch, fps)
+    lines = []
+    for i, s in enumerate(shots):
+        n = s["f1"] - s["f0"]
+        if n <= 0:
+            raise PipelineError(f"shot {i} ({s['at']!r}) has no duration")
+        clip = out / f"s{i:03d}.mp4"
+        key = short_hash(s.get("src") if not s.get("page") else s.get("page"), s.get("from"), s.get("move"),
+                         s.get("speed"), n, ch["grade"], ch["motion"], s.get("crop"), "ft1", i % 5)
+        kf = clip.with_suffix(".key")
+        if not (clip.exists() and kf.exists() and kf.read_text() == key):
+            if s.get("page"):
+                off = (i * 1.37) % 4.0           # vary the grain so consecutive pages don't repeat it
+                ffmpeg(["-stream_loop", "-1", "-ss", f"{off:.2f}", "-i", grain, "-frames:v", n, "-c:v", "libx264",
+                        "-preset", "veryfast", "-crf", "16", "-r", fps, "-pix_fmt", "yuv420p", clip])
+            else:
+                _footage(P, s, n, fps, ch, clip)
+            kf.write_text(key)
+        lines.append(f"file '{clip.name}'")
+        if s.get("page") in VIDEO_PAGES:        # the boxed clip itself: trimmed, lightly graded, played in the page
+            w, h = (1600, 900) if s["page"] == "box" else (960, 720)
+            vc = P / "build/hf/assets/vid" / f"v{i:03d}.mp4"
+            vc.parent.mkdir(parents=True, exist_ok=True)
+            vk = vc.with_suffix(".key")
+            k2 = short_hash(s["src"], s.get("from"), n, s.get("crop"), w, "v1")
+            if not (vc.exists() and vk.exists() and vk.read_text() == k2):
+                _footage(P, s, n, fps, ch, vc, w=w, h=h, grade=False)
+                vk.write_text(k2)
+            s["_vid"] = f"assets/vid/{vc.name}"
+    (out / "list.txt").write_text("\n".join(lines) + "\n")
+    base = P / "build/hf/assets/base.mp4"
+    base.parent.mkdir(parents=True, exist_ok=True)
+    ffmpeg(["-f", "concat", "-safe", "0", "-i", out / "list.txt", "-c", "copy", base])
+    log(f"base: {len(shots)} shots, {duration(base):.2f}s")
+    return base, shots
+
+
+# ---------------------------------------------------------------- overlay
+def _mark(text: str, color: str) -> str:
+    """*word* -> gold."""
+    return re.sub(r"\*(.+?)\*", lambda m: f'<span style="color:{color}">{m.group(1)}</span>', esc(text))
+
+
+def _fmt(prefix, value, suffix="") -> str:
+    return f"{prefix}{value:,}{suffix}"
+
+
+CARD_SUIT = {"s": ("♠", "#15120F"), "c": ("♣", "#15120F"), "h": ("♥", "#C8322B"), "d": ("♦", "#C8322B")}
+ICONS = {
+    "tv": '<rect x="14" y="30" width="92" height="66" rx="10"/><path d="M44 12l16 16 16-16M40 106h40"/>',
+    "phone": '<rect x="36" y="10" width="48" height="100" rx="10"/><circle cx="60" cy="94" r="4"/>'
+             '<path d="M48 30h24M48 44h24M48 58h14"/>',
+    "mic": '<rect x="44" y="10" width="32" height="56" rx="16"/><path d="M30 52a30 30 0 0 0 60 0M60 82v24M44 106h32"/>',
+}
+
+
+class Telly(Composition):
+    def __init__(self, words, out, ch, offset, proj):
+        super().__init__(words, out)
+        self.W, self.H, self.FPS = 1920, 1080, ch["fps"]
+        self.ch, self.p, self.off, self.proj = ch, ch["palette"], offset, proj
+        self.dips: list[float] = []
+        self.sfx: list[tuple[float, str]] = []
+
+    # ---- helpers
+    def t(self, at, after=0.0, lead=0.0) -> float:
+        return resolve(self.words, at, after + self.off, lead) - self.off
+
+    def cue(self, t, kind):
+        self.sfx.append((t, kind))
+
+    def add(self, gid, t0, t1, inner, style="position:absolute;inset:0", z=20, cls="gfx"):
+        self.els.append(self.clip_div(gid, t0, t1, inner, f"{style};z-index:{z}", cls))
+
+    def rise(self, sel, t, d=0.45, y=24, delay=0.0):
+        self.tw(f'tl.fromTo("{sel}",{{opacity:0,y:{y}}},{{opacity:1,y:0,duration:{d},ease:"power3.out"}},{t + delay:.3f});')
+
+    def popin(self, sel, t, d=0.42, s0=0.6):
+        self.tw(f'tl.fromTo("{sel}",{{opacity:0,scale:{s0}}},{{opacity:1,scale:1,duration:{d},ease:"back.out(1.8)"}},{t:.3f});')
+
+    def slide(self, sel, t, x=-160, d=0.55):
+        self.tw(f'tl.fromTo("{sel}",{{opacity:0,x:{x}}},{{opacity:1,x:0,duration:{d},ease:"power3.out"}},{t:.3f});')
+
+    def drift(self, sel, t0, t1, s0=1.0, s1=1.05, y0=0, y1=-10):
+        self.tw(f'tl.fromTo("{sel}",{{scale:{s0},y:{y0}}},{{scale:{s1},y:{y1},duration:{max(0.1, t1 - t0):.3f},ease:"none"}},{t0:.3f});')
+
+    def counter(self, sel, t, d, v0, v1, prefix="", suffix="", ease="power2.out"):
+        self.tw(f'(function(){{var o={{v:{v0}}},el=document.querySelector("{sel}");tl.fromTo(o,{{v:{v0}}},{{v:{v1},duration:{d:.3f},'
+                f'ease:"{ease}",onUpdate:function(){{el.textContent="{prefix}"+Math.round(o.v).toLocaleString("en-GB")+"{suffix}";}}}},{t:.3f});}})();')
+
+    def word(self, gid, text, t, cls="kw", style=""):
+        """Glowing lowercase keyword, popped in with a sound."""
+        self.add(gid, t, self._end, f'<div class="{cls}" style="{style}">{_mark(text, self.p["gold"])}</div>', z=30)
+        self.popin(f"#{gid} .{cls}", t, 0.4, 0.82)
+        self.cue(t, "pop")
+
+    def cut(self, src) -> str:
+        return self.asset(self.proj / "media" / src)
+
+    # ---- text over full-frame footage
+    def glow(self, g, t0, t1):
+        gid = self.nid("gl")
+        pos = {"center": "top:50%;transform:translateY(-50%)", "low": "bottom:190px", "top": "top:150px"}[g.get("pos", "center")]
+        self.add(gid, t0, t1, f'<div class="scrim"></div><div class="kw-wrap" style="{pos}"><div class="kw">{_mark(g["text"], self.p["gold"])}</div></div>')
+        self.tw(f'tl.fromTo("#{gid} .scrim",{{opacity:0}},{{opacity:1,duration:0.4}},{t0:.3f});')
+        self.popin(f"#{gid} .kw", t0, 0.42, 0.82)
+        self.cue(t0, "pop")
+
+    def big(self, g, t0, t1):
+        gid = self.nid("bg")
+        v, pre, suf = int(g["value"]), g.get("prefix", ""), g.get("suffix", "")
+        sub = f'<div class="big-sub">{_mark(g["sub"], self.p["gold"])}</div>' if g.get("sub") else ""
+        self.add(gid, t0, t1, f'<div class="scrim"></div><div class="big-wrap"><div class="big num">{_fmt(pre, v, suf)}</div>{sub}</div>')
+        self.tw(f'tl.fromTo("#{gid} .scrim",{{opacity:0}},{{opacity:1,duration:0.4}},{t0:.3f});')
+        self.popin(f"#{gid} .big", t0, 0.45, 0.85)
+        self.counter(f"#{gid} .big", t0, min(1.1, (t1 - t0) * 0.5), 0, v, pre, suf)
+        if sub:
+            self.rise(f"#{gid} .big-sub", t0, 0.4, 14, 0.35)
+        self.cue(t0, "hit")
+
+    def tag(self, g, t0, t1):
+        gid = self.nid("tg")
+        sub = f'<div class="tag-sub">{esc(g["sub"])}</div>' if g.get("sub") else ""
+        self.add(gid, t0, t1, f'<div class="tag"><div class="tag-bar"></div><div class="tag-t">{esc(g["text"])}</div>{sub}</div>')
+        self.tw(f'tl.fromTo("#{gid} .tag-bar",{{scaleY:0}},{{scaleY:1,duration:0.35,ease:"power3.out"}},{t0:.3f});')
+        self.slide(f"#{gid} .tag-t", t0 + 0.05, -40, 0.45)
+        if sub:
+            self.slide(f"#{gid} .tag-sub", t0 + 0.18, -30, 0.45)
+        self.cue(t0, "pop")
+
+    # ---- the box
+    def _frame(self, gid, x, y, w, h, t0, tag):
+        """Thin gold stroke drawing on around the box, soft glow, source tag above its top-left corner."""
+        per = 2 * (w + h)
+        svg = (f'<svg class="bx-svg" width="{w + 40}" height="{h + 40}" style="left:{x - 20}px;top:{y - 20}px">'
+               f'<rect x="20" y="20" width="{w}" height="{h}" rx="16" ry="16" pathLength="{per}" '
+               f'stroke-dasharray="{per}" stroke-dashoffset="{per}"/></svg>')
+        tg = (f'<div class="bx-tag" style="left:{x}px;top:{y - 46}px"><i></i>{esc(tag)}</div>') if tag else ""
+        self.add(gid + "f", t0, self._end_of[gid], svg + tg, z=26)
+        self.tw(f'tl.to("#{gid}f rect",{{strokeDashoffset:0,duration:0.55,ease:"power2.inOut"}},{t0 + 0.05:.3f});')
+        if tag:
+            self.slide(f"#{gid}f .bx-tag", t0 + 0.25, -24, 0.4)
+
+    def box(self, s, t0, t1):
+        gid = self.nid("bx")
+        x, y, w, h = BOX[s.get("pos", "center")]
+        self._end_of[gid] = t1
+        self.els.append(f'<video id="{gid}" class="clip bx-vid" src="{s["_vid"]}" muted data-start="{t0:.3f}" '
+                        f'data-duration="{t1 - t0:.3f}" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px"></video>')
+        self.tw(f'tl.fromTo("#{gid}",{{opacity:0,scale:0.94}},{{opacity:1,scale:1,duration:0.45,ease:"power3.out"}},{t0:.3f});')
+        self._frame(gid, x, y, w, h, t0, s.get("tag"))
+        self.cue(t0, "whoosh")
+        if s.get("side"):
+            sd = s["side"]
+            ta = self.t(sd["at"], t0, 0.05) if "at" in sd else t0 + 0.5
+            sx = x + w + 50 if s.get("pos") == "left" else 70
+            self.add(gid + "s", ta, t1, f'<div class="side kw" style="left:{sx}px">{_mark(sd["text"], self.p["gold"])}</div>', z=30)
+            self.popin(f"#{gid}s .side", ta, 0.4, 0.8)
+            self.cue(ta, "pop")
+
+    def boxphoto(self, s, t0, t1):
+        gid = self.nid("bp")
+        x, y, w, h = BOX[s.get("pos", "center")]
+        self._end_of[gid] = t1
+        src = self.cut(s["src"])
+        self.add(gid, t0, t1, f'<div class="bx-ph" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px">'
+                              f'<img src="{src}" style="object-position:{s.get("origin", "50% 50%")}"/></div>', z=22)
+        self.tw(f'tl.fromTo("#{gid} .bx-ph",{{opacity:0,scale:0.94}},{{opacity:1,scale:1,duration:0.45,ease:"power3.out"}},{t0:.3f});')
+        self.drift(f"#{gid} .bx-ph img", t0, t1, 1.0, 1.06, 0, 0)
+        self._frame(gid, x, y, w, h, t0, s.get("tag"))
+        self.cue(t0, "shutter")
+
+    def tv(self, s, t0, t1):
+        """The channel's own device: the logo's retro telly, playing the clip."""
+        gid = self.nid("tv")
+        self._end_of[gid] = t1
+        self.els.append(f'<video id="{gid}" class="clip tv-vid" src="{s["_vid"]}" muted data-start="{t0:.3f}" '
+                        f'data-duration="{t1 - t0:.3f}"></video>')
+        set_ = (f'<div class="tv-set"><div class="tv-ant"></div><div class="tv-knobs"><i></i><i></i><b></b></div></div>'
+                f'<div class="tv-glass"></div>')
+        self.add(gid + "s", t0, t1, set_, z=21)
+        self.add(gid + "g", t0, t1, '<div class="tv-scan"></div>', z=24)
+        for sel in (f"#{gid}s .tv-set", f"#{gid}"):
+            self.tw(f'tl.fromTo("{sel}",{{opacity:0,y:40}},{{opacity:1,y:0,duration:0.5,ease:"power3.out"}},{t0:.3f});')
+        self.tw(f'tl.fromTo("#{gid}",{{filter:"brightness(3) contrast(0.6)"}},{{filter:"brightness(1) contrast(1)",duration:0.5}},{t0 + 0.15:.3f});')
+        self.cue(t0, "whoosh")
+        if s.get("word"):
+            ta = self.t(s["word_at"], t0, 0.05) if s.get("word_at") else t0 + 0.6
+            self.word(gid + "w", s["word"], ta, "kw tv-word")
+
+    # ---- full-frame graphic pages (over the grain base)
+    def number(self, s, t0, t1):
+        gid = self.nid("nm")
+        tl_ = self.t(s["land"], t0, 0.0) if s.get("land") else t0 + 1.0
+        pre, v = s.get("prefix", ""), int(s["value"])
+        sub = f'<div class="big-sub">{_mark(s["sub"], self.p["gold"])}</div>' if s.get("sub") else ""
+        self.add(gid, t0, t1, f'<div class="halo"></div><div class="big-wrap"><div class="big num">{pre}0</div>{sub}</div>', z=10, cls="page")
+        self.tw(f'tl.fromTo("#{gid} .big",{{opacity:0,filter:"blur(12px)"}},{{opacity:1,filter:"blur(0px)",duration:0.5}},{t0 + 0.1:.3f});')
+        self.counter(f"#{gid} .big", t0 + 0.1, max(0.4, tl_ - t0 - 0.05), 0, v, pre, ease="power3.in")
+        self.tw(f'tl.fromTo("#{gid} .big",{{scale:1.12}},{{scale:1,duration:0.5,ease:"back.out(2)"}},{tl_:.3f});')
+        self.tw(f'tl.fromTo("#{gid} .halo",{{opacity:0,scale:0.6}},{{opacity:1,scale:1,duration:0.6}},{tl_:.3f});')
+        if sub:
+            self.rise(f"#{gid} .big-sub", tl_, 0.4, 14, 0.25)
+        self.cue(tl_, "hit")
+        self.drift(f"#{gid} .big-wrap", t0, t1, 1.0, 1.04, 0, 0)
+
+    def map(self, s, t0, t1):
+        gid = self.nid("mp")
+        arg = {k: s[k] for k in ("focus", "show", "center", "scale") if k in s}
+        arg["pins"] = [s["pin"]] if s.get("pin") else []
+        geo = json.loads(subprocess.run(["node", str(HERE / "geo.cjs"), json.dumps(arg)], capture_output=True,
+                                        text=True, check=True).stdout)
+        paths = "".join(f'<path class="{"mp-f" if g["focus"] else "mp-o"}" d="{g["d"]}"/>' for g in geo["paths"])
+        pin = ""
+        if geo["pins"]:
+            px, py = geo["pins"][0]
+            pin = (f'<g class="mp-pin" transform="translate({px},{py})"><circle class="mp-ring" r="34"/><circle class="mp-dot" r="11"/></g>')
+            label = (f'<div class="mp-label kw" style="left:{px + 50}px;top:{py - 70}px">{esc(s.get("label", ""))}</div>')
+        svg = f'<svg class="mp-svg" viewBox="0 0 1920 1080" width="1920" height="1080">{paths}{pin}</svg>'
+        self.add(gid, t0, t1, f'<div class="mp-zoom">{svg}{label if geo["pins"] else ""}</div>', z=10, cls="page")
+        self.tw(f'tl.fromTo("#{gid} .mp-f",{{strokeDashoffset:9000,fillOpacity:0}},{{strokeDashoffset:0,fillOpacity:1,duration:1.2,ease:"power2.inOut"}},{t0:.3f});')
+        self.tw(f'tl.fromTo("#{gid} .mp-o",{{opacity:0}},{{opacity:1,duration:0.8}},{t0:.3f});')
+        self.cue(t0, "whoosh")
+        if geo["pins"]:
+            tp = self.t(s["pin_at"], t0, 0.05) if s.get("pin_at") else t0 + 1.0
+            px, py = geo["pins"][0]
+            self.tw(f'tl.fromTo("#{gid} .mp-zoom",{{scale:1}},{{scale:{s.get("zoom", 1.35)},duration:{t1 - t0:.3f},ease:"power1.inOut",'
+                    f'transformOrigin:"{px}px {py}px"}},{t0:.3f});')
+            self.popin(f"#{gid} .mp-dot", tp, 0.35, 0.1)
+            self.tw(f'tl.fromTo("#{gid} .mp-ring",{{scale:0.3,opacity:1}},{{scale:1.6,opacity:0,duration:1.1,repeat:1,ease:"power1.out"}},{tp:.3f});')
+            self.popin(f"#{gid} .mp-label", tp + 0.1, 0.4, 0.8)
+            self.cue(tp, "pop")
+
+    def _cutimg(self, src, cls="co", sticker=False, extra=""):
+        return f'<img class="{cls}{" sticker" if sticker else ""}" src="{self.cut(src)}" style="{extra}"/>'
+
+    def cutout(self, s, t0, t1):
+        gid = self.nid("co")
+        side = s.get("side", "right")
+        pos = {"right": "right:120px", "left": "left:120px", "center": "left:50%;margin-left:-480px"}[side]
+        back = f'<div class="back num" style="{"left:90px" if side == "right" else "right:90px"}">{esc(s["back"])}</div>' if s.get("back") else ""
+        ring = '<div class="ring"></div>' if s.get("ring") else ""
+        img = self._cutimg(s["src"], sticker=s.get("sticker", False))
+        self.add(gid, t0, t1, f'<div class="halo"></div>{back}<div class="co-wrap" style="{pos}">{ring}{img}</div>', z=10, cls="page")
+        self.slide(f"#{gid} .co-wrap", t0, 140 if side == "right" else -140, 0.55)
+        self.drift(f"#{gid} .co", t0, t1, 1.0, 1.04, 0, -8)
+        self.cue(t0, "whoosh")
+        if back:
+            tb = self.t(s["back_at"], t0, 0.05) if s.get("back_at") else t0 + 0.15
+            self.tw(f'tl.fromTo("#{gid} .back",{{opacity:0,scale:1.15}},{{opacity:1,scale:1,duration:0.6,ease:"power3.out"}},{tb:.3f});')
+            self.cue(tb, "hit")
+        if ring:
+            self.tw(f'tl.fromTo("#{gid} .ring",{{scale:0.7,opacity:0}},{{scale:1,opacity:1,duration:0.6,ease:"back.out(1.6)"}},{t0 + 0.2:.3f});')
+        if s.get("word"):
+            ta = self.t(s["word_at"], t0, 0.05) if s.get("word_at") else t0 + 0.5
+            left = side == "right"
+            self.word(gid + "w", s["word"], ta, "kw co-word", f'{"left:150px" if left else "right:150px;text-align:right"}')
+        if s.get("tag"):
+            tt = self.t(s["tag_at"], t0, 0.05) if s.get("tag_at") else t0 + 0.35
+            self.tag({"text": s["tag"], "sub": s.get("tag_sub")}, tt, t1)
+
+    def pair(self, s, t0, t1):
+        gid = self.nid("pr")
+        cols = []
+        for k, sd in enumerate(("left", "right")):
+            it = s[sd]
+            cols.append(f'<div class="pr-col pr-{sd}">{self._cutimg(it["src"], "pr-img")}'
+                        f'<div class="pr-v num">{esc(it.get("value", ""))}</div><div class="pr-l">{esc(it.get("label", ""))}</div></div>')
+        arrow = '<svg class="pr-arrow" width="200" height="60" viewBox="0 0 200 60"><path d="M10 30h170M150 8l30 22-30 22"/></svg>'
+        self.add(gid, t0, t1, f'<div class="halo"></div><div class="pr-row">{cols[0]}{arrow}{cols[1]}</div>', z=10, cls="page")
+        tr = self.t(s["right"]["at"], t0, 0.05) if s["right"].get("at") else t0 + 0.8
+        self.slide(f"#{gid} .pr-left", t0, -120, 0.5)
+        self.cue(t0, "whoosh")
+        self.tw(f'tl.fromTo("#{gid} .pr-arrow path",{{strokeDashoffset:400}},{{strokeDashoffset:0,duration:0.5}},{tr - 0.2:.3f});')
+        self.slide(f"#{gid} .pr-right", tr, 120, 0.5)
+        self.cue(tr, "whoosh")
+        self.drift(f"#{gid} .pr-row", t0, t1, 1.0, 1.035, 0, 0)
+
+    def ledger(self, s, t0, t1):
+        gid = self.nid("lg")
+        rows = "".join(f'<div class="lg-row" id="{gid}r{k}"><span class="lg-t">{esc(r["t"])}</span><span class="lg-y">{esc(r.get("y", ""))}</span>'
+                       f'<span class="lg-v num">{esc(r["v"])}</span></div>' for k, r in enumerate(s["rows"]))
+        tot = s["total"]
+        inner = (f'<div class="halo"></div><div class="lg-card"><div class="lg-head">{esc(s.get("title", "the deal"))}</div>{rows}'
+                 f'<div class="lg-rule"></div><div class="lg-row lg-tot"><span class="lg-t">{esc(tot["t"])}</span><span class="lg-y"></span>'
+                 f'<span class="lg-v num lg-big">{tot.get("prefix", "")}0</span></div></div>')
+        self.add(gid, t0, t1, inner, z=10, cls="page")
+        self.rise(f"#{gid} .lg-card", t0, 0.5, 30)
+        self.cue(t0, "whoosh")
+        for k, r in enumerate(s["rows"]):
+            ta = self.t(r["a"], t0, 0.05) if r.get("a") else t0 + 0.3 + 0.4 * k
+            self.slide(f"#{gid}r{k}", ta, -40, 0.4)
+            self.cue(ta, "pop")
+        ta = self.t(tot["a"], t0, 0.0) if tot.get("a") else t0 + 1.2
+        self.tw(f'tl.fromTo("#{gid} .lg-rule",{{scaleX:0}},{{scaleX:1,duration:0.4,ease:"power2.out"}},{ta - 0.5:.3f});')
+        self.rise(f"#{gid} .lg-tot", ta - 0.35, 0.35, 10)
+        self.counter(f"#{gid} .lg-big", ta - 0.35, 1.0, 0, int(tot["value"]), tot.get("prefix", ""), tot.get("suffix", ""))
+        self.tw(f'tl.fromTo("#{gid} .lg-big",{{textShadow:"0 0 0px rgba(79,191,115,0)"}},{{textShadow:"0 0 46px rgba(79,191,115,.75)",duration:0.5}},{ta + 0.6:.3f});')
+        self.cue(ta + 0.6, "hit")
+
+    def strike(self, s, t0, t1):
+        gid = self.nid("st")
+        self.add(gid, t0, t1, f'<div class="halo"></div><div class="st-wrap"><div class="kw st-w">{esc(s["word"])}</div>'
+                              f'<svg class="st-line" width="760" height="60"><path d="M10 34 C200 18, 520 46, 750 26"/></svg></div>', z=10, cls="page")
+        self.popin(f"#{gid} .st-w", t0 + 0.05, 0.4, 0.8)
+        self.cue(t0 + 0.05, "pop")
+        ts = self.t(s["strike_at"], t0, 0.0) if s.get("strike_at") else t0 + 0.6
+        self.tw(f'tl.fromTo("#{gid} .st-line path",{{strokeDashoffset:900}},{{strokeDashoffset:0,duration:0.3,ease:"power2.in"}},{ts:.3f});')
+        self.tw(f'tl.to("#{gid} .st-w",{{opacity:0.45,duration:0.3}},{ts + 0.25:.3f});')
+        self.cue(ts, "whoosh")
+
+    def years(self, s, t0, t1):
+        gid = self.nid("yr")
+        a, b = int(s["start"]), int(s["end"])
+        ticks = "".join(f'<div class="yr-tick" style="left:{100 * (y - a) / (b - a):.2f}%"><span>{y}</span></div>'
+                        for y in range(a, b + 1) if y in (a, b) or (y - a) % 3 == 0)
+        self.add(gid, t0, t1, f'<div class="halo"></div><div class="yr-wrap"><div class="yr-label kw">{esc(s["label"])}</div>'
+                              f'<div class="yr-track"><div class="yr-fill"></div>{ticks}</div></div>', z=10, cls="page")
+        tf = self.t(s["fill_at"], t0, 0.05) if s.get("fill_at") else t0 + 0.3
+        self.rise(f"#{gid} .yr-track", t0, 0.4, 16)
+        self.tw(f'tl.fromTo("#{gid} .yr-fill",{{scaleX:0}},{{scaleX:1,duration:{max(0.8, t1 - tf - 0.4):.2f},ease:"power1.inOut"}},{tf:.3f});')
+        self.tw(f'tl.fromTo("#{gid} .yr-tick",{{opacity:0,y:10}},{{opacity:1,y:0,duration:0.3,stagger:0.12}},{tf:.3f});')
+        self.popin(f"#{gid} .yr-label", tf + 0.2, 0.4, 0.8)
+        self.cue(tf + 0.2, "pop")
+
+    def grid(self, s, t0, t1):
+        """A wall of match odds re-pricing itself: the model nobody understands."""
+        gid = self.nid("gd")
+        import random
+        r = random.Random(7)
+        cells = []
+        for row in range(9):
+            for col in range(8):
+                v = f"{r.uniform(1.2, 9.5):.2f}"
+                hot = r.random() < 0.08
+                cells.append(f'<span class="gd-c{" gd-hot" if hot else ""}" style="--d:{r.random():.2f}">{v}</span>')
+        self.add(gid, t0, t1, f'<div class="gd">{"".join(cells)}</div><div class="gd-fade"></div>', z=10, cls="page")
+        self.tw(f'tl.fromTo("#{gid} .gd-c",{{opacity:0}},{{opacity:1,duration:0.25,stagger:{{each:0.012,from:"random"}}}},{t0:.3f});')
+        self.tw(f'tl.fromTo("#{gid} .gd-hot",{{color:"#8E8578",textShadow:"0 0 0 rgba(0,0,0,0)"}},'
+                f'{{color:"{self.p["gold"]}",textShadow:"0 0 24px rgba(217,168,69,.8)",duration:0.3,stagger:0.25}},{t0 + 0.6:.3f});')
+        self.drift(f"#{gid} .gd", t0, t1, 1.08, 1.0, 0, 0)
+        if s.get("word"):
+            ta = self.t(s["word_at"], t0, 0.05) if s.get("word_at") else t0 + 0.5
+            self.tw(f'tl.to("#{gid} .gd",{{opacity:0.28,filter:"blur(3px)",duration:0.35}},{ta - 0.1:.3f});')
+            self.word(gid + "w", s["word"], ta, "kw gd-word")
+
+    def sting(self, s, t0, t1):
+        """Logo ident: a CRT line opens into the Football Telly badge, then settles."""
+        gid = self.nid("sg")
+        logo = self.asset(self.proj / "media" / s.get("src", "brand/logo.png"))
+        self.add(gid, t0, t1, f'<div class="halo sg-halo"></div><div class="sg-line"></div><img class="sg-logo" src="{logo}"/>', z=10, cls="page")
+        self.tw(f'tl.fromTo("#{gid} .sg-line",{{scaleX:0,opacity:1}},{{scaleX:1,duration:0.22,ease:"power2.out"}},{t0:.3f});')
+        self.tw(f'tl.to("#{gid} .sg-line",{{scaleY:60,opacity:0,duration:0.25,ease:"power2.in"}},{t0 + 0.22:.3f});')
+        self.tw(f'tl.fromTo("#{gid} .sg-logo",{{opacity:0,scaleY:0.02,scaleX:1.1,filter:"brightness(3)"}},'
+                f'{{opacity:1,scaleY:1,scaleX:1,filter:"brightness(1)",duration:0.45,ease:"expo.out"}},{t0 + 0.28:.3f});')
+        self.drift(f"#{gid} .sg-logo", t0 + 0.7, t1, 1.0, 1.04, 0, 0)
+        self.tw(f'tl.fromTo("#{gid} .sg-halo",{{opacity:0}},{{opacity:1,duration:0.6}},{t0 + 0.3:.3f});')
+        self.cue(t0 + 0.25, "hit")
+        self.dips.append(t0 + 0.2)
+
+    def silhouette(self, s, t0, t1):
+        gid = self.nid("sl")
+        img = self._cutimg(s["src"], "co sl-img")
+        self.add(gid, t0, t1, f'<div class="halo"></div><div class="co-wrap" style="left:50%;margin-left:-480px">{img}'
+                              f'<div class="sl-q">?</div></div>', z=10, cls="page")
+        self.rise(f"#{gid} .co-wrap", t0, 0.6, 40)
+        self.cue(t0, "whoosh")
+        self.drift(f"#{gid} .sl-img", t0, t1, 1.0, 1.05, 0, 0)
+        tq = self.t(s["q_at"], t0, 0.05) if s.get("q_at") else t0 + 0.5
+        self.popin(f"#{gid} .sl-q", tq, 0.45, 0.5)
+        self.cue(tq, "pop")
+
+    def icons(self, s, t0, t1):
+        gid = self.nid("ic")
+        tiles = "".join(f'<div class="ic-tile" id="{gid}i{k}"><svg viewBox="0 0 120 120" width="200" height="200">{ICONS[it["icon"]]}</svg>'
+                        f'<svg class="ic-x" viewBox="0 0 220 220" width="220" height="220"><path d="M30 30L190 190M190 30L30 190"/></svg>'
+                        f'<div class="ic-t">{esc(it["t"])}</div></div>' for k, it in enumerate(s["items"]))
+        self.add(gid, t0, t1, f'<div class="halo"></div><div class="ic-row">{tiles}</div>', z=10, cls="page")
+        for k, it in enumerate(s["items"]):
+            ta = self.t(it["a"], t0, 0.05) if it.get("a") else t0 + 0.2 + k
+            self.rise(f"#{gid}i{k}", ta - 0.25, 0.4, 30)
+            self.cue(ta - 0.25, "pop")
+            self.tw(f'tl.fromTo("#{gid}i{k} .ic-x path",{{strokeDashoffset:460}},{{strokeDashoffset:0,duration:0.35,ease:"power2.in"}},{ta + 0.35:.3f});')
+            self.tw(f'tl.to("#{gid}i{k} svg:first-child,#{gid}i{k} .ic-t",{{opacity:0.35,duration:0.3}},{ta + 0.6:.3f});')
+            self.cue(ta + 0.35, "whoosh")
+
+    def dossier(self, s, t0, t1):
+        gid = self.nid("ds")
+        inner = (f'<div class="halo"></div><div class="ds-card"><div class="ds-head">{esc(s.get("title", "industry file"))}</div>'
+                 f'<div class="ds-row"><span>{esc(s.get("field", "name"))}</span><b>{esc(s.get("name", "Tony Bloom"))}</b></div>'
+                 f'<div class="ds-row"><span>{esc(s.get("field2", "known as"))}</span><b class="ds-red"><i>{esc(s["answer"])}</i></b></div></div>')
+        self.add(gid, t0, t1, inner, z=10, cls="page")
+        self.tw(f'tl.fromTo("#{gid} .ds-card",{{opacity:0,rotation:-3,y:40}},{{opacity:1,rotation:-1.2,y:0,duration:0.55,ease:"power3.out"}},{t0:.3f});')
+        self.cue(t0, "shutter")
+        self.drift(f"#{gid} .ds-card", t0, t1, 1.0, 1.04, 0, 0)
+
+    def stat(self, s, t0, t1):
+        gid = self.nid("sa")
+        trophy = ('<svg viewBox="0 0 120 120" width="150" height="150"><path d="M36 18h48v26a24 24 0 0 1-48 0zM36 26H18v8a18 18 0 0 0 18 18'
+                  'M84 26h18v8a18 18 0 0 1-18 18M60 68v18M42 102h36M48 86h24v16H48z"/></svg>')
+        self.add(gid, t0, t1, f'<div class="halo"></div><div class="sa-card">{trophy}<div class="sa-rank num">{esc(s["rank"])}</div>'
+                              f'<div class="sa-t">{esc(s["t"])}</div><div class="sa-sub">{esc(s.get("sub", ""))}</div></div>', z=10, cls="page")
+        self.popin(f"#{gid} .sa-card", t0, 0.5, 0.85)
+        self.tw(f'tl.fromTo("#{gid} svg path",{{strokeDashoffset:700}},{{strokeDashoffset:0,duration:0.9,ease:"power2.inOut"}},{t0 + 0.1:.3f});')
+        self.cue(t0, "hit")
+
+    def list(self, s, t0, t1):
+        gid = self.nid("ls")
+        img = self._cutimg(s["src"]) if s.get("src") else ""
+        rows = "".join(f'<div class="ls-row" id="{gid}r{k}"><span class="ls-n num">{k + 1}</span><span class="ls-t">{_mark(it["t"], self.p["gold"])}</span></div>'
+                       for k, it in enumerate(s["items"]))
+        self.add(gid, t0, t1, f'<div class="halo"></div><div class="co-wrap" style="right:80px">{img}</div><div class="ls">{rows}</div>', z=10, cls="page")
+        self.slide(f"#{gid} .co-wrap", t0, 140, 0.55)
+        self.drift(f"#{gid} .co", t0, t1, 1.0, 1.04, 0, -6)
+        self.cue(t0, "whoosh")
+        prev = None
+        for k, it in enumerate(s["items"]):
+            ta = self.t(it["a"], t0, 0.05) if it.get("a") else t0 + 0.4 + 0.7 * k
+            self.slide(f"#{gid}r{k}", ta, -50, 0.4)
+            self.cue(ta, "pop")
+            if prev is not None:
+                self.tw(f'tl.to("#{gid}r{prev}",{{opacity:0.4,duration:0.3}},{ta:.3f});')
+            prev = k
+
+    def triple(self, s, t0, t1):
+        gid = self.nid("tr")
+        imgs = "".join(f'<div class="tr-cell" id="{gid}c{k}">{self._cutimg(s["src"], "tr-img")}<div class="tr-l">{esc(lab)}</div></div>'
+                       for k, lab in enumerate(s.get("labels", ["", "", ""])))
+        self.add(gid, t0, t1, f'<div class="halo"></div><div class="tr-row">{imgs}</div>', z=10, cls="page")
+        for k in range(3):
+            self.rise(f"#{gid}c{k}", t0 + 0.25 * k, 0.45, 30)
+            self.cue(t0 + 0.25 * k, "pop")
+        if s.get("word"):
+            ta = self.t(s["word_at"], t0, 0.05) if s.get("word_at") else t0 + 1.0
+            self.word(gid + "w", s["word"], ta, "kw tr-word")
+
+    def cards(self, s, t0, t1):
+        gid = self.nid("cd")
+        hands = []
+        for k, h in enumerate(s["hands"]):
+            cs = "".join(f'<div class="card" style="--r:{(j - (len(h["cards"]) - 1) / 2) * 7:.1f}deg;color:{CARD_SUIT[c[1]][1]}">'
+                         f'<b>{c[0].replace("T", "10")}</b><i>{CARD_SUIT[c[1]][0]}</i></div>' for j, c in enumerate(h["cards"]))
+            hands.append(f'<div class="hand" id="{gid}h{k}"><div class="fan">{cs}</div><div class="hand-t kw">{esc(h["t"])}</div></div>')
+        mid = f'<div class="cd-mid">{self._cutimg(s["src"], "cd-img")}</div>' if s.get("src") else '<div class="cd-or">or</div>'
+        self.add(gid, t0, t1, f'<div class="halo"></div><div class="cd-row">{hands[0]}{mid}{hands[1]}</div>', z=10, cls="page")
+        for k, h in enumerate(s["hands"]):
+            ta = self.t(h["a"], t0, 0.05) if h.get("a") else t0 + 0.1 + 0.55 * k
+            m = len(h["cards"])
+            for j in range(m):
+                r = (j - (m - 1) / 2) * 7
+                self.tw(f'tl.fromTo("#{gid}h{k} .card:nth-child({j + 1})",{{opacity:0,y:80,rotation:0}},'
+                        f'{{opacity:1,y:0,rotation:{r:.1f},duration:0.4,ease:"back.out(1.5)"}},{ta + 0.07 * j:.3f});')
+            self.rise(f"#{gid}h{k} .hand-t", ta + 0.25, 0.35, 12)
+            self.cue(ta, "whoosh")
+        if s.get("src"):
+            tm = self.t(s["src_at"], t0, 0.05) if s.get("src_at") else t0 + 0.8
+            self.rise(f"#{gid} .cd-mid", tm, 0.5, 40)
+        if s.get("word"):
+            ta = self.t(s["word_at"], t0, 0.05) if s.get("word_at") else t0 + 1.2
+            self.word(gid + "w", s["word"], ta, "kw cd-word")
+
+    def flip(self, s, t0, t1):
+        """One year (or word) turning into the next, split-flap style."""
+        gid = self.nid("fl")
+        tt = self.t(s["to_at"], t0, 0.05) if s.get("to_at") else t0 + 0.45
+        self.add(gid, t0, t1, f'<div class="halo"></div><div class="fl"><div class="fl-a num">{esc(s["from"])}</div>'
+                              f'<div class="fl-b num">{esc(s["to"])}</div></div>', z=10, cls="page")
+        self.popin(f"#{gid} .fl-a", t0, 0.35, 0.85)
+        self.tw(f'tl.to("#{gid} .fl-a",{{rotationX:90,opacity:0,duration:0.22,ease:"power2.in"}},{tt - 0.22:.3f});')
+        self.tw(f'tl.fromTo("#{gid} .fl-b",{{rotationX:-90,opacity:0}},{{rotationX:0,opacity:1,duration:0.3,ease:"back.out(1.6)"}},{tt:.3f});')
+        self.cue(t0, "pop")
+        self.cue(tt, "whoosh")
+        if s.get("sub"):
+            self.word(gid + "w", s["sub"], tt + 0.15, "kw fl-sub")
+
+    def blank(self, s, t0, t1):
+        pass
+
+    # ---- like & subscribe, in channel style
+    def subscribe(self, t0, t1):
+        gid = self.nid("cta")
+        inner = (f'<div class="cta"><div class="cta-btn cta-like">👍 like</div><div class="cta-btn cta-sub">subscribe</div></div>')
+        self.add(gid, t0, t1, inner, z=40)
+        self.rise(f"#{gid} .cta-like", t0, 0.45, 20)
+        self.rise(f"#{gid} .cta-sub", t0, 0.45, 20, 0.15)
+        self.tw(f'tl.to("#{gid} .cta-sub",{{backgroundColor:"{self.p["gold"]}",color:"{self.p["ink"]}",duration:0.3}},{t0 + 1.4:.3f});')
+        self.cue(t0, "pop")
+        self.cue(t0 + 1.4, "pop")
+
+    def css(self) -> str:
+        p = self.p
+        faces = "".join(f'@font-face{{font-family:"{fam}";src:url(assets/fonts/{n});font-weight:{w};}}' for n, (fam, w) in FONTS.items())
+        glow = "0 0 18px rgba(217,168,69,.55),0 0 46px rgba(217,168,69,.28),0 4px 24px rgba(0,0,0,.6)"
+        return faces + f"""
+*{{margin:0;padding:0;box-sizing:border-box}}
+body{{background:#000;width:1920px;height:1080px;overflow:hidden;font-family:Sora,sans-serif;color:{p['cream']}}}
+#root{{position:relative;width:1920px;height:1080px;overflow:hidden}}
+#base{{position:absolute;inset:0;width:1920px;height:1080px;object-fit:cover;z-index:1}}
+.gfx,.page{{position:absolute;inset:0}}
+.num{{font-family:Sora;font-weight:800;letter-spacing:-0.03em;font-variant-numeric:tabular-nums}}
+.halo{{position:absolute;left:50%;top:46%;width:1500px;height:1100px;margin:-550px 0 0 -750px;border-radius:50%;
+  background:radial-gradient(ellipse at center,rgba(217,168,69,.10) 0%,rgba(217,168,69,.04) 38%,rgba(0,0,0,0) 68%)}}
+.scrim{{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(8,6,4,.6) 0%,rgba(8,6,4,.38) 60%,rgba(8,6,4,.25) 100%)}}
+.kw{{font-family:Sora;font-weight:800;font-size:112px;line-height:1.02;letter-spacing:-0.035em;text-transform:lowercase;color:{p['cream']};text-shadow:{glow}}}
+.kw-wrap{{position:absolute;left:0;right:0;text-align:center}}
+.kw span{{color:{p['gold']}}}
+.big-wrap{{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}}
+.big{{font-size:230px;line-height:1;color:{p['gold']};text-shadow:0 0 40px rgba(217,168,69,.45),0 0 90px rgba(217,168,69,.18),0 8px 40px rgba(0,0,0,.6)}}
+.big-sub{{font-weight:600;font-size:40px;letter-spacing:.02em;text-transform:lowercase;margin-top:24px;color:{p['cream']};opacity:.92}}
+.tag{{position:absolute;left:110px;top:120px;padding-left:26px}}
+.tag-bar{{position:absolute;left:0;top:4px;bottom:4px;width:6px;border-radius:3px;background:{p['gold']};box-shadow:0 0 16px rgba(217,168,69,.7);transform-origin:top}}
+.tag-t{{font-weight:800;font-size:62px;letter-spacing:-0.02em;text-shadow:0 3px 24px rgba(0,0,0,.6)}}
+.tag-sub{{font-weight:600;font-size:28px;color:{p['gold']};margin-top:6px;text-transform:lowercase}}
+.bx-vid,.tv-vid{{position:absolute;object-fit:cover;z-index:22}}
+.bx-vid{{border-radius:16px;box-shadow:0 30px 90px rgba(0,0,0,.7),0 0 60px rgba(217,168,69,.16)}}
+.bx-ph{{position:absolute;overflow:hidden;border-radius:16px;box-shadow:0 30px 90px rgba(0,0,0,.7),0 0 60px rgba(217,168,69,.16)}}
+.bx-ph img{{width:100%;height:100%;object-fit:cover}}
+.bx-svg{{position:absolute;overflow:visible}}
+.bx-svg rect{{fill:none;stroke:{p['gold_hi']};stroke-width:3;filter:drop-shadow(0 0 8px rgba(217,168,69,.9)) drop-shadow(0 0 22px rgba(217,168,69,.45))}}
+.bx-tag{{position:absolute;display:flex;align-items:center;gap:12px;font-weight:600;font-size:24px;letter-spacing:.04em;color:rgba(243,234,215,.86)}}
+.bx-tag i{{width:10px;height:10px;border-radius:50%;background:{p['gold']};box-shadow:0 0 12px {p['gold']}}}
+.side{{position:absolute;top:50%;transform:translateY(-50%);font-size:92px;max-width:520px}}
+.co-wrap{{position:absolute;bottom:0;width:960px;height:1000px;display:flex;align-items:flex-end;justify-content:center}}
+.co{{max-width:960px;max-height:1000px;object-fit:contain;transform-origin:50% 100%;filter:drop-shadow(0 24px 40px rgba(0,0,0,.75)) drop-shadow(0 0 2px rgba(0,0,0,.6))}}
+.sticker{{filter:drop-shadow(3px 0 0 #F3EAD7) drop-shadow(-3px 0 0 #F3EAD7) drop-shadow(0 3px 0 #F3EAD7) drop-shadow(0 -3px 0 #F3EAD7) drop-shadow(0 24px 40px rgba(0,0,0,.75))}}
+.ring{{position:absolute;left:50%;top:44%;width:720px;height:720px;margin:-360px 0 0 -360px;border-radius:50%;border:3px solid {p['gold_hi']};
+  box-shadow:0 0 30px rgba(217,168,69,.6),inset 0 0 30px rgba(217,168,69,.35)}}
+.back{{position:absolute;top:50%;transform:translateY(-50%);font-size:300px;line-height:1;color:transparent;-webkit-text-stroke:3px rgba(217,168,69,.85);
+  text-shadow:0 0 40px rgba(217,168,69,.25)}}
+.co-word{{position:absolute;top:44%;max-width:820px}}
+.mp-svg{{position:absolute;inset:0}}
+.mp-zoom{{position:absolute;inset:0}}
+.mp-f{{fill:#1A1612;stroke:{p['gold_hi']};stroke-width:2.2;stroke-dasharray:9000;filter:drop-shadow(0 0 10px rgba(217,168,69,.8))}}
+.mp-o{{fill:#120F0C;stroke:rgba(243,234,215,.18);stroke-width:1.2}}
+.mp-dot{{fill:{p['gold_hi']};filter:drop-shadow(0 0 10px {p['gold']})}}
+.mp-ring{{fill:none;stroke:{p['gold_hi']};stroke-width:3}}
+.mp-label{{position:absolute;font-size:84px}}
+.pr-row{{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;gap:40px}}
+.pr-col{{position:relative;width:700px;height:1000px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end}}
+.pr-img{{max-width:700px;max-height:700px;object-fit:contain;filter:drop-shadow(0 24px 40px rgba(0,0,0,.75))}}
+.pr-v{{position:absolute;top:60px;font-size:150px;color:{p['gold']};text-shadow:0 0 40px rgba(217,168,69,.5),0 6px 30px rgba(0,0,0,.7)}}
+.pr-l{{position:absolute;top:235px;font-weight:600;font-size:36px;text-transform:lowercase}}
+.pr-arrow{{align-self:center;margin-bottom:380px}}
+.pr-arrow path{{fill:none;stroke:{p['gold_hi']};stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:400;filter:drop-shadow(0 0 8px {p['gold']})}}
+.lg-card{{position:absolute;left:50%;top:50%;width:1300px;margin-left:-650px;transform:translateY(-50%);padding:56px 70px;border-radius:22px;
+  background:linear-gradient(180deg,rgba(243,234,215,.06),rgba(243,234,215,.02));border:1px solid rgba(217,168,69,.45);box-shadow:0 0 50px rgba(217,168,69,.14),0 40px 90px rgba(0,0,0,.6)}}
+.lg-head{{font-weight:600;font-size:28px;letter-spacing:.24em;text-transform:uppercase;color:{p['gold']};margin-bottom:34px}}
+.lg-row{{display:flex;align-items:baseline;gap:30px;padding:16px 0}}
+.lg-t{{font-weight:700;font-size:56px;text-transform:lowercase;flex:0 0 300px}}
+.lg-y{{font-weight:600;font-size:36px;color:{p['muted']};flex:1}}
+.lg-v{{font-size:84px;color:{p['cream']}}}
+.lg-rule{{height:2px;background:rgba(217,168,69,.7);margin:16px 0 6px;transform-origin:left}}
+.lg-big{{font-size:112px;color:{p['green']}}}
+.st-wrap{{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center}}
+.st-w{{font-size:190px}}
+.st-line{{position:absolute;left:50%;top:50%;margin:-30px 0 0 -380px;overflow:visible}}
+.st-line path{{fill:none;stroke:{p['red']};stroke-width:16;stroke-linecap:round;stroke-dasharray:900;filter:drop-shadow(0 0 10px rgba(224,83,61,.7))}}
+.yr-wrap{{position:absolute;left:220px;right:220px;top:50%;transform:translateY(-50%)}}
+.yr-label{{text-align:center;margin-bottom:90px;font-size:150px}}
+.yr-track{{position:relative;height:14px;border-radius:7px;background:rgba(243,234,215,.12)}}
+.yr-fill{{position:absolute;inset:0;border-radius:7px;background:linear-gradient(90deg,{p['gold']},{p['gold_hi']});box-shadow:0 0 22px rgba(217,168,69,.7);transform-origin:left}}
+.yr-tick{{position:absolute;top:-10px;width:2px;height:34px;background:rgba(243,234,215,.5)}}
+.yr-tick span{{position:absolute;top:50px;left:-40px;width:80px;text-align:center;font-weight:600;font-size:28px;color:{p['muted']}}}
+.gd{{position:absolute;left:80px;right:80px;top:70px;bottom:70px;display:grid;grid-template-columns:repeat(8,1fr);align-items:center;justify-items:center;
+  font-family:Sora;font-weight:600;font-size:52px;font-variant-numeric:tabular-nums;color:{p['muted']}}}
+.gd-fade{{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(13,11,9,0) 40%,rgba(13,11,9,.85) 100%)}}
+.gd-word{{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;font-size:124px}}
+.sg-line{{position:absolute;left:0;right:0;top:539px;height:2px;background:#fff;box-shadow:0 0 30px #fff}}
+.sg-logo{{position:absolute;left:50%;top:50%;width:760px;height:760px;margin:-380px 0 0 -380px}}
+.sg-halo{{background:radial-gradient(ellipse at center,rgba(217,168,69,.16) 0%,rgba(0,0,0,0) 60%)}}
+.sl-img{{filter:brightness(0) drop-shadow(0 0 2px rgba(217,168,69,.95)) drop-shadow(0 0 18px rgba(217,168,69,.5))}}
+.sl-q{{position:absolute;left:50%;top:22%;transform:translateX(-50%);font-family:Sora;font-weight:800;font-size:260px;color:{p['gold']};text-shadow:{glow}}}
+.ic-row{{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:120px}}
+.ic-tile{{position:relative;width:300px;display:flex;flex-direction:column;align-items:center;opacity:0}}
+.ic-tile svg:first-child{{fill:none;stroke:{p['cream']};stroke-width:5;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 10px rgba(217,168,69,.45))}}
+.ic-x{{position:absolute;top:-10px}}
+.ic-x path{{fill:none;stroke:{p['red']};stroke-width:12;stroke-linecap:round;stroke-dasharray:460;stroke-dashoffset:460;filter:drop-shadow(0 0 8px rgba(224,83,61,.7))}}
+.ic-t{{margin-top:34px;font-weight:700;font-size:40px;text-transform:lowercase}}
+.ds-card{{position:absolute;left:50%;top:50%;width:1100px;margin:-260px 0 0 -550px;padding:56px 64px;background:#EFE5CF;color:{p['ink']};border-radius:6px;
+  box-shadow:0 40px 90px rgba(0,0,0,.7)}}
+.ds-head{{font-family:Slab;font-weight:800;font-size:40px;letter-spacing:.12em;text-transform:uppercase;border-bottom:3px solid {p['ink']};padding-bottom:20px;margin-bottom:34px}}
+.ds-row{{display:flex;gap:40px;align-items:baseline;padding:14px 0;font-size:34px}}
+.ds-row span{{flex:0 0 260px;font-weight:600;color:#6B5F4E;text-transform:uppercase;letter-spacing:.08em;font-size:28px}}
+.ds-row b{{font-family:Slab;font-weight:800;font-size:58px}}
+.ds-red{{position:relative}}
+.ds-red i{{font-style:normal;color:transparent;background:{p['ink']};border-radius:4px;padding:0 10px}}
+.sa-card{{position:absolute;left:50%;top:50%;width:760px;margin:-330px 0 0 -380px;height:660px;border-radius:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  background:linear-gradient(180deg,rgba(243,234,215,.06),rgba(243,234,215,.015));border:1px solid rgba(217,168,69,.5);box-shadow:0 0 60px rgba(217,168,69,.18),0 40px 90px rgba(0,0,0,.6)}}
+.sa-card svg path{{fill:none;stroke:{p['gold_hi']};stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:700;filter:drop-shadow(0 0 8px {p['gold']})}}
+.sa-rank{{font-size:200px;line-height:1;color:{p['gold']};text-shadow:0 0 40px rgba(217,168,69,.5)}}
+.sa-t{{font-weight:800;font-size:64px;text-transform:lowercase;margin-top:10px}}
+.sa-sub{{font-weight:600;font-size:30px;color:{p['muted']};margin-top:10px;text-transform:lowercase}}
+.tv-set{{position:absolute;left:180px;top:150px;width:1080px;height:800px;border-radius:44px;background:linear-gradient(160deg,#2A2219,#120E0A 60%);
+  border:6px solid #B98B3A;box-shadow:0 0 0 2px #3A2C18,0 40px 100px rgba(0,0,0,.8),0 0 50px rgba(217,168,69,.18)}}
+.tv-ant{{position:absolute;left:50%;top:-4px;width:2px;height:2px}}
+.tv-ant::before,.tv-ant::after{{content:"";position:absolute;bottom:0;width:6px;height:135px;background:linear-gradient(#E6BE6A,#8A6428);border-radius:3px;transform-origin:bottom}}
+.tv-ant::before{{transform:rotate(-32deg)}}.tv-ant::after{{transform:rotate(32deg)}}
+.tv-knobs{{position:absolute;right:34px;top:70px;width:90px;display:flex;flex-direction:column;align-items:center;gap:40px}}
+.tv-knobs i{{width:70px;height:70px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#F2CB72,#8A6428);box-shadow:0 4px 10px rgba(0,0,0,.6)}}
+.tv-knobs b{{width:64px;height:220px;border-radius:10px;background:repeating-linear-gradient(0deg,#2B231A 0 6px,#18130E 6px 12px);border:2px solid #6A4E24}}
+.tv-vid{{left:230px;top:200px;width:860px;height:645px;border-radius:40px;z-index:22}}
+.tv-glass{{position:absolute;left:230px;top:200px;width:860px;height:645px;border-radius:40px;box-shadow:inset 0 0 80px rgba(0,0,0,.85);z-index:23}}
+.tv-scan{{position:absolute;left:230px;top:200px;width:860px;height:645px;border-radius:40px;
+  background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 2px,rgba(0,0,0,0) 2px 5px),radial-gradient(ellipse at 30% 20%,rgba(255,255,255,.10),rgba(255,255,255,0) 50%)}}
+.tv-word{{position:absolute;left:1340px;top:50%;transform:translateY(-50%);font-size:110px;max-width:540px}}
+.ls{{position:absolute;left:140px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:40px}}
+.ls-row{{display:flex;align-items:center;gap:34px;opacity:0}}
+.ls-n{{width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:52px;color:{p['ink']};background:{p['gold']};box-shadow:0 0 26px rgba(217,168,69,.7)}}
+.ls-t{{font-weight:800;font-size:86px;letter-spacing:-0.03em;text-transform:lowercase;text-shadow:{glow}}}
+.tr-row{{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;gap:10px}}
+.tr-cell{{width:600px;height:860px;display:flex;align-items:flex-end;justify-content:center;position:relative}}
+.tr-img{{max-width:600px;max-height:820px;object-fit:contain;filter:drop-shadow(0 20px 36px rgba(0,0,0,.75))}}
+.tr-l{{position:absolute;top:-20px;font-weight:700;font-size:44px;text-transform:lowercase;color:{p['gold']}}}
+.tr-word{{position:absolute;left:0;right:0;top:120px;text-align:center}}
+.cd-row{{position:absolute;inset:0;display:flex;align-items:center;justify-content:space-between;padding:0 120px}}
+.hand{{width:560px;display:flex;flex-direction:column;align-items:center}}
+.fan{{position:relative;height:340px;width:560px;display:flex;justify-content:center}}
+.card{{width:190px;height:270px;margin:0 -46px;border-radius:16px;background:#F6F0E2;box-shadow:0 16px 40px rgba(0,0,0,.6);transform-origin:50% 120%;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Slab;opacity:0}}
+.card b{{font-size:96px;line-height:1;font-weight:800}}.card i{{font-style:normal;font-size:84px;line-height:1}}
+.hand-t{{font-size:84px;margin-top:40px}}
+.cd-mid{{width:640px;height:1000px;align-self:flex-end;display:flex;align-items:flex-end;justify-content:center}}
+.cd-img{{max-width:640px;max-height:760px;object-fit:contain;filter:drop-shadow(0 20px 36px rgba(0,0,0,.75))}}
+.cd-or{{font-weight:800;font-size:80px;color:{p['muted']}}}
+.cd-word{{position:absolute;left:0;right:0;top:90px;text-align:center}}
+.fl{{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;perspective:1400px}}
+.fl-a,.fl-b{{position:absolute;font-size:300px;line-height:1;color:{p['gold']};text-shadow:0 0 50px rgba(217,168,69,.45),0 10px 40px rgba(0,0,0,.6)}}
+.fl-sub{{position:absolute;left:0;right:0;top:730px;text-align:center;font-size:72px}}
+.cta{{position:absolute;right:120px;bottom:120px;display:flex;gap:24px}}
+.cta-btn{{padding:20px 40px;border-radius:999px;font-weight:700;font-size:38px;background:rgba(21,18,15,.85);color:{p['cream']};border:2px solid {p['gold']};box-shadow:0 0 24px rgba(217,168,69,.4)}}
+"""
+
+
+TEXT_KINDS = ("glow", "big", "tag")
+
+
+def build_overlay(P, edit, ch, words, shots, log=print):
+    a, _, b = span(edit)
+    end = b - a
+    c = Telly(words, P / "build/hf", ch, a, P)
+    c._end, c._end_of = end, {}
+    for s in shots:
+        if s.get("page"):
+            if s["page"] not in PAGES:
+                raise PipelineError(f"unknown page {s['page']}")
+            c._end = s["t1"] - a                    # words placed on a page leave with it
+            getattr(c, s["page"])(s, s["t0"] - a, s["t1"] - a)
+    c._end = end
+    for g in edit.get("text", []):
+        if g["kind"] not in TEXT_KINDS:
+            raise PipelineError(f"unknown text kind {g['kind']}")
+        t0 = resolve(words, g["at"], 0.0, 0.05) - a
+        t1 = (resolve(words, g["until"], t0 + a, 0.0) - a + 0.25) if "until" in g else t0 + g.get("dur", 2.5)
+        nxt = [x["t0"] - a for x in shots if x["t0"] - a > t0 + 0.05]
+        t1 = min(t1, end, nxt[0] if nxt else end)          # text leaves with the footage under it
+        if t0 >= end or t1 <= max(t0, 0):
+            continue
+        getattr(c, g["kind"])(g, max(0.0, t0), t1)
+    for x in edit.get("sfx", []):
+        c.cue(resolve(words, x["at"], 0.0) - a, x["kind"])
+    if ch.get("end_cta", True) and not edit.get("no_cta"):
+        mention = [w for w in words.words if a <= w["s"] < b and "subscrib" in w["w"].lower()]
+        if mention:
+            ts = float(mention[-1]["s"]) - 1.2 - a
+            c.subscribe(ts, min(end, ts + 5.0))
+    c.els.insert(0, f'<video id="base" class="clip" src="assets/base.mp4" muted data-start="0" data-duration="{end:.3f}"></video>')
+    fonts = {n: FONT_SRC[n] for n in FONTS}
+    path = c.write(c.css(), end, fonts=fonts)
+    log(f"overlay: {sum(1 for s in shots if s.get('page'))} pages, {len(edit.get('text', []))} text, {len(c.sfx)} sfx, {len(c.js)} tweens")
+    return path, c.dips, c.sfx
+
+
+# ---------------------------------------------------------------- audio
+def _sfx_files(d: Path) -> dict[str, Path]:
+    """Sound design made here from scratch (no licence questions): soft pop, air whoosh, shutter, low hit."""
+    d.mkdir(parents=True, exist_ok=True)
+    spec = {
+        "pop": ["-f", "lavfi", "-i", "aevalsrc='0.5*sin(2*PI*(1100-700*t/0.07)*t)*exp(-t*48)':s=48000:d=0.12"],
+        "whoosh": ["-f", "lavfi", "-i", "anoisesrc=color=pink:duration=0.5:amplitude=0.55:seed=11",
+                   "-af", "highpass=f=400,lowpass=f=4200,afade=t=in:d=0.22,afade=t=out:st=0.24:d=0.26,volume=0.8"],
+        "shutter": ["-f", "lavfi", "-i", "anoisesrc=color=white:duration=0.16:amplitude=0.7:seed=3",
+                    "-af", "highpass=f=1800,volume='if(lt(t,0.02),1,if(lt(t,0.07),0.15,if(lt(t,0.09),0.9,0.1)))':eval=frame,afade=t=out:st=0.1:d=0.06"],
+        "hit": ["-f", "lavfi", "-i", "aevalsrc='0.9*sin(2*PI*(62-22*t)*t)*exp(-t*5.5)+0.25*sin(2*PI*124*t)*exp(-t*14)':s=48000:d=0.9"],
+    }
+    out = {}
+    for k, args in spec.items():
+        f = d / f"{k}.wav"
+        if not f.exists():
+            ffmpeg([*args, "-ar", "48000", "-ac", "2", f])
+        out[k] = f
+    return out
+
+
+def build_audio(P, ep, edit, ch, dips, sfx, log=print) -> Path:
+    a, b, bt = span(edit)
+    end = bt - a
+    au = ch["audio"]
+    parts = P / "build/audio_parts"
+    parts.mkdir(parents=True, exist_ok=True)
+    vo = P / ep["voice"][0]["file"]
+    voice = parts / "voice.wav"
+    ffmpeg(["-i", vo, "-ac", "2", "-ar", "48000", "-af", f"loudnorm=I={au['voice_lufs']}:TP=-1.5:LRA=11", parts / "voice_full.wav"])
+    ffmpeg(["-ss", f"{a:.3f}", "-t", f"{min(end, b - a + 0.2):.3f}", "-i", parts / "voice_full.wav", "-af", "apad", "-t", f"{end:.3f}", voice])
+    out = P / "build/hf/assets/audio.wav"
+    mj = P / "music.json"
+    tracks = [t for t in json.loads(mj.read_text())["tracks"] if t["end"] > a and t["start"] < bt] if mj.exists() else []
+    args, f, labs = [], [], []
+    for i, t in enumerate(tracks):
+        st, en = max(t["start"], a) - a, min(t["end"], bt) - a
+        d = en - st
+        off = float(t.get("offset", 0)) + (max(a, t["start"]) - t["start"])
+        ms = int(st * 1000)
+        args += ["-i", P / t["file"]]
+        fi = float(t.get("fade_in", 0.8 if i == 0 else 2.5))
+        fo = float(t.get("fade_out", 2.5))
+        f.append(f"[{i}]atrim={off:.3f}:{off + d + fo:.3f},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,"
+                 f"volume={t.get('gain_db', 0)}dB,loudnorm=I={au['music_lufs']}:TP=-6,afade=t=in:d={fi},afade=t=out:st={max(0, d):.3f}:d={fo},"
+                 f"adelay={ms}|{ms}[m{i}]")
+        labs.append(f"[m{i}]")
+    n = len(tracks)
+    vol = "1"
+    for t in dips:
+        g = 10 ** (au["dip_db"] / 20)
+        vol = (f"if(between(t,{t - 0.7:.2f},{t + 0.5:.2f}),"
+               f"{g:.3f}+(1-{g:.3f})*max(0,min(1,abs(t-{t - 0.1:.2f})/0.6)),{vol})")
+    files = _sfx_files(P / "build/sfx")
+    sx = []
+    k = n + 1
+    seen = set()
+    for t, kind in sorted(sfx):
+        key = (round(t, 1), kind)
+        if key in seen or t < 0 or t > end:
+            continue
+        seen.add(key)
+        args += ["-i", files[kind]]
+        ms = int(t * 1000)
+        db = au["sfx_db"] + {"hit": 2, "whoosh": -3, "pop": 0, "shutter": -2}[kind]
+        f.append(f"[{k}]volume={db}dB,adelay={ms}|{ms},apad[x{k}]")
+        sx.append(f"[x{k}]")
+        k += 1
+    if labs:
+        f.append(f"{''.join(labs)}amix=inputs={len(labs)}:duration=longest:normalize=0,apad,atrim=0:{end:.3f},volume='{vol}':eval=frame[bed]")
+        f.append(f"[{n}]asplit=2[v][sc];[bed][sc]sidechaincompress=threshold=0.04:ratio={au['duck_ratio']}:attack=40:release=600[duck]")
+        mixin = ["[v]", "[duck]"]
+    else:
+        f.append(f"[{n}]anull[v]")
+        mixin = ["[v]"]
+    f.append(f"{''.join(mixin + sx)}amix=inputs={len(mixin) + len(sx)}:duration=first:normalize=0,"
+             f"loudnorm=I={au['master_lufs']}:TP=-1.5:LRA=11[o]")
+    args = args[:2 * n] + ["-i", voice] + args[2 * n:]
+    ffmpeg([*args, "-filter_complex", ";".join(f), "-map", "[o]", "-t", f"{end:.3f}", "-ar", "48000", out])
+    log(f"audio: voice + {n} music section(s) + {len(sx)} sfx, {len(dips)} dip(s)")
+    return out
+
+
+# ---------------------------------------------------------------- checks
+def check(P: Path, log=print, edit_name=None) -> int:
+    ep, edit, ch, words = load(P, edit_name)
+    shots = plan_shots(edit, words, ch["fps"])
+    r = ch["retention"]
+    warn, uses = 0, {}
+    for s in shots:
+        if s.get("src"):
+            uses[s["src"]] = uses.get(s["src"], 0) + 1
+    for src, n in uses.items():
+        if n > r["max_uses"] and not src.startswith("cut/"):
+            log(f"!! {src} used {n}x (max {r['max_uses']})")
+            warn += 1
+    for s in shots:
+        d = s["t1"] - s["t0"]
+        kind = s.get("page", "footage")
+        log(f"   {s['t0']:6.2f}s {d:4.1f}s  {kind:10} {s.get('src', '')}")
+        if not s.get("page") and d > r["max_shot"] and not s.get("hold"):
+            log(f"!  {s['t0']:6.2f}s {d:4.1f}s footage longer than {r['max_shot']}s")
+            warn += 1
+        if d < r["min_shot"]:
+            log(f"!  {s['t0']:6.2f}s {d:4.1f}s very short")
+            warn += 1
+    a, b, bt = span(edit)
+    log(f"{len(shots)} shots over {bt - a:.1f}s (average {(bt - a) / max(1, len(shots)):.1f}s); {warn} warning(s)")
+    return warn
+
+
+def run(P: Path, do_render=True, log=print, edit_name=None) -> Path:
+    P = Path(P)
+    ep, edit, ch, words = load(P, edit_name)
+    _, shots = build_base(P, edit, ch, words, log)
+    _, dips, sfx = build_overlay(P, edit, ch, words, shots, log)
+    build_audio(P, ep, edit, ch, dips, sfx, log)
+    if not do_render:
+        return P / "build/hf/index.html"
+    a, b, _ = span(edit)
+    out = P / "out" / f"{P.name}_{int(a)}-{int(b)}s.mp4"
+    out.parent.mkdir(exist_ok=True)
+    render(P / "build/hf", out, fps=ch["fps"], quality="high", log=log)
+    log(f"rendered {out}")
+    return out
+
+
+if __name__ == "__main__":
+    proj = Path(sys.argv[1])
+    en = sys.argv[sys.argv.index("--edit") + 1] if "--edit" in sys.argv else None
+    if "--check" in sys.argv:
+        sys.exit(1 if check(proj, edit_name=en) else 0)
+    run(proj, do_render="--no-render" not in sys.argv, edit_name=en)

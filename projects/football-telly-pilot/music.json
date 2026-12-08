@@ -1,0 +1,37 @@
+{
+ "tracks": [
+  {
+   "section": "cold open: the Caicedo deal",
+   "file": "music/Cognitive_Dissonance.mp3",
+   "start": 0.0,
+   "end": 37.2,
+   "offset": 30.0,
+   "fade_out": 1.4,
+   "title": "Cognitive Dissonance",
+   "artist": "Kevin MacLeod",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/",
+   "source": "https://commons.wikimedia.org/?curid=64751852",
+   "audio_from": "https://archive.org/details/kevin-macleod_medium-electronic_2014_fullalbum",
+   "verified": "2026-12-08 (Openverse wikimedia_audio index: CC BY 3.0)",
+   "credit": "\"Cognitive Dissonance\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+   "section": "after the ident: The Lizard",
+   "file": "music/Thinking_Out_Loud.mp3",
+   "start": 38.6,
+   "end": 90.6,
+   "offset": 0.0,
+   "fade_in": 1.2,
+   "fade_out": 1.6,
+   "title": "Thinking Out Loud",
+   "artist": "Kevin MacLeod",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/",
+   "source": "https://commons.wikimedia.org/?curid=64757169",
+   "audio_from": "https://archive.org/details/kevin-macleod_medium-electronic_2014_fullalbum",
+   "verified": "2026-12-08 (Openverse wikimedia_audio index: CC BY 3.0)",
+   "credit": "\"Thinking Out Loud\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/"
+  }
+ ]
+}
