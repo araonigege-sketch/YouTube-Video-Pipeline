@@ -7,7 +7,7 @@ shots:
   - {at: 0, page: number, prefix: "£", value: 4000000, land: "£4 million", sub: "one transfer fee"}
   - {at: "That's what a small", page: map, focus: [United Kingdom], show: [Ireland, France, Belgium, Netherlands],
      center: [-3.6, 54.0], scale: 3300, pin: [-0.1372, 50.8225], label: brighton, pin_at: "Brighton paid", zoom: 1.15}
-  - {at: "teenage midfielder", page: box, src: yt/yt_5QmEZUQBG8w.mp4, from: 7.6, crop: [0.07, 0.13, 0.07, 0.03],
+  - {at: "teenage midfielder", page: box, src: yt/yt_5QmEZUQBG8w.mp4, from: 7.6, crop: [0.07, 0.165, 0.07, 0.0],
      tag: "Brighton & Hove Albion",
      pos: left, side: {text: "ecuador, *2021*", at: "Ecuador"}}
   - {at: "Two years later", page: flip, from: "2021", to: "2023", to_at: "later"}

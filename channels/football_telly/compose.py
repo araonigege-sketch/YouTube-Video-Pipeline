@@ -735,7 +735,7 @@ body{{background:#000;width:1920px;height:1080px;overflow:hidden;font-family:Sor
 .mp-label{{position:absolute;font-size:84px}}
 .pr-row{{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;gap:40px}}
 .pr-col{{position:relative;width:700px;height:1000px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end}}
-.pr-img{{max-width:700px;max-height:700px;object-fit:contain;filter:drop-shadow(0 24px 40px rgba(0,0,0,.75))}}
+.pr-img{{max-width:700px;max-height:590px;object-fit:contain;filter:drop-shadow(0 24px 40px rgba(0,0,0,.75))}}
 .pr-v{{position:absolute;top:150px;font-size:150px;color:{p['gold']};text-shadow:0 0 40px rgba(217,168,69,.5),0 6px 30px rgba(0,0,0,.7)}}
 .pr-l{{position:absolute;top:322px;font-weight:600;font-size:36px;text-transform:lowercase}}
 .pr-arrow{{align-self:center;margin-bottom:380px}}
