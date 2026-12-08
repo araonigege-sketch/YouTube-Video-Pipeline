@@ -7,7 +7,8 @@ shots:
   - {at: 0, page: number, prefix: "£", value: 4000000, land: "£4 million", sub: "one transfer fee"}
   - {at: "That's what a small", page: map, focus: [United Kingdom], show: [Ireland, France, Belgium, Netherlands],
      center: [-3.6, 54.0], scale: 3300, pin: [-0.1372, 50.8225], label: brighton, pin_at: "Brighton paid", zoom: 1.15}
-  - {at: "teenage midfielder", page: box, src: yt/yt_5QmEZUQBG8w.mp4, from: 4, tag: "Brighton & Hove Albion",
+  - {at: "teenage midfielder", page: box, src: yt/yt_5QmEZUQBG8w.mp4, from: 7.6, crop: [0.06, 0.04, 0.06, 0.17],
+     tag: "Brighton & Hove Albion",
      pos: left, side: {text: "ecuador, *2021*", at: "Ecuador"}}
   - {at: "Two years later", page: flip, from: "2021", to: "2023", to_at: "later"}
   - {at: "Chelsea paid", page: box, src: yt/yt_AAJXAQZPv4A.mp4, from: 6, tag: "Chelsea FC", pos: left,
@@ -45,7 +46,7 @@ shots:
   - {at: "by any reasonable", src: broll/pe7331383.mp4, from: 1, move: push}
   - {at: "He won over", src: broll/pe6665530.mp4, from: 2, move: right}
   - {at: "He came first", page: stat, rank: "1st", t: "poker masters", sub: "the tournament he won"}
-  - {at: "He appeared on", page: tv, src: yt/yt_2ozXUqYT7AA.mp4, from: 140, word: "early *2000s*", word_at: "early 2000s"}
+  - {at: "He appeared on", page: tv, src: yt/yt_2ozXUqYT7AA.mp4, from: 206, word: "early *2000s*", word_at: "early 2000s"}
   - {at: "The thing other", src: broll/pe7608214.mp4, from: 1, move: push}
   - {at: "he just did not move", page: list, src: cut/bloom.png,
      items: [{t: "didn't *move*", a: "not move"}, {t: "didn't *blink*", a: "blink"}, {t: "didn't *sweat*", a: "sweat"}]}
