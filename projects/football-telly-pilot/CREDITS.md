@@ -30,3 +30,12 @@ Shown beside the publication's own headline, to identify the source quoted (nomi
 - Racing Post wordmark: `media/logos/racing_post_light.png`, the black lettering recoloured cream for a dark card (Peter Thomas, Masters of Betting).
 - PokerGO logo: `media/logos/pokergo.png` (downloaded, not used yet).
 - The Sunday Times: no logo found; the profile card cites it in text.
+
+## Satellite imagery (v2 map shot)
+- Sentinel-2 cloudless 2017 by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2017),
+  https://s2maps.eu, licensed CC BY 4.0. Credited on screen during the shot. Brighton geocoded with OpenStreetMap Nominatim.
+  One flat fill rectangle in EOX's mosaic (Strait of Dover, zoom 9) is repainted from the surrounding water.
+
+## Headline checks
+- Sky Sports headline and date checked against the article (published 14 August 2023, 18:30 UTC).
+- Racing Post headline matches the article's title and URL; its page refuses automated access, so no date is shown.

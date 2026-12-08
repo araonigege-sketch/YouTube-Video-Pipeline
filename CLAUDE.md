@@ -80,6 +80,11 @@ projects/<slug>/
 - Google Drive connector downloads stop at 10 MB; for bigger owner files use `curl "https://drive.usercontent.google.com/download?id=<id>&export=download&confirm=t"` (link-shared files).
 - Beat-synced cuts: edit.yaml `beat_snap: 0.18` moves a cut onto a music beat within that window (pipeline/beats.py, librosa; `python -m pipeline.beats <project>`).
 - Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar, clone read-only to /home/user/lemomo-ai/lemo-opuscar): 99 code-drawn film styles; follow a style's STYLE.md when building a new device (our films are ours, no credit needed; don't redistribute its docs).
+- Satellite maps: Football Telly's `sat` page (channels/football_telly/sat.py) stitches EOX Sentinel-2 cloudless 2017 tiles
+  (tiles.maps.eox.at, CC BY 4.0; the 2018+ years are non-commercial, don't use them) and repairs EOX's flat fill rectangles.
+  Geocode with nominatim.openstreetmap.org (one request per second, descriptive User-Agent).
+- News sources: skysports.com article pages fetch fine (JSON-LD has headline + datePublished). racingpost.com articles and
+  thehendonmob.com search answer 406/403 to this sandbox; quote their headlines from search results instead.
 - fal.ai: NOT used. The owner decided (2026-11-30) no AI-generated images or footage in any video.
 - ElevenLabs voiceovers: `python -m pipeline.eleven <project> [--verify] [--redo N]` (voice + model in episode.yaml `tts:`). Word times come from ElevenLabs alignment, so no `align` step.
 

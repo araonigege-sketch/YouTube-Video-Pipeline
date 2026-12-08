@@ -20,6 +20,8 @@ projects/<slug>/edit.yaml      the edit as data:
     - {at: ..., page: number, prefix: "£", value: 4000000, land: "phrase", sub: "..."}
     - {at: ..., page: map, focus: [...], show: [...], center: [lon, lat], scale: 4200, pin: [lon, lat], label: "brighton",
        pin_at: "phrase"}
+    - {at: ..., page: sat, pin: [lon, lat], start: [lon, lat], z: [6.0, 12.2], layers: [6, 9, 12], label: "Brighton",
+       pin_at: "phrase", land: 0.85}   real satellite fly-in (Sentinel-2 cloudless 2017, CC BY 4.0; credit is drawn on screen)
     - {at: ..., page: cutout, src: cut/<key>.png, side: left|right|center, back: "£115m", word: "...", word_at: "...",
        tag: "...", sticker: true, ring: true, flag: "EC"}
     - {at: ..., page: pair, left: {src, label, value}, right: {src, label, value}}
@@ -69,7 +71,7 @@ FONT_SRC = {n: ROOT / "node_modules/@fontsource" / ("sora" if n.startswith("sora
             for n in FONTS}
 PAGES = ("flip", "box", "boxphoto", "number", "map", "cutout", "pair", "ledger", "strike", "years", "grid", "sting",
          "silhouette", "icons", "dossier", "stat", "tv", "list", "triple", "cards", "blank",
-         "hero", "headline", "profile", "table", "chart")
+         "hero", "headline", "profile", "table", "chart", "sat")
 VIDEO_PAGES = ("box", "tv")          # pages that carry their own <video> element
 BOX = {"center": (280, 150, 1360, 765), "left": (100, 200, 1200, 675), "right": (620, 200, 1200, 675)}
 
@@ -437,6 +439,88 @@ class Telly(Composition):
             self.tw(f'tl.fromTo("#{gid} .mp-ring",{{scale:0.3,opacity:1}},{{scale:1.6,opacity:0,duration:1.1,repeat:1,ease:"power1.out"}},{tp:.3f});')
             self.popin(f"#{gid} .mp-label", tp + 0.1, 0.4, 0.8)
             self.cue(tp, "pop")
+
+    def sat(self, s, t0, t1):
+        """Satellite fly-in: real Sentinel-2 imagery, wide view easing down onto a gold pin (see sat.py for the licence)."""
+        from . import sat as S
+        gid = self.nid("sp")
+        lon, lat = s["pin"]
+        slon, slat = s.get("start", s["pin"])
+        v0, v1 = s.get("z", [6.0, 12.3])
+        layers = s.get("layers", [6, 9, 12])
+        zb = layers[0]
+        land = float(s.get("land", 0.85))                 # share of the shot the fly-in takes; the rest holds and drifts
+        px0, py0 = S.px(lon, lat, zb)
+        sx, sy = S.px(slon, slat, zb)
+        cx0, cy0 = sx - px0, sy - py0                     # start view centre, base-zoom pixels from the pin
+
+        def ease(u):                                      # power2.inOut over the landing part, then a slow creep to the end
+            a = min(1.0, u / land)
+            e = 2 * a * a if a < 0.5 else 1 - (-2 * a + 2) ** 2 / 2
+            return 0.97 * e + 0.03 * max(0.0, u - land) / max(1e-6, 1 - land)
+
+        def alpha(i, v):
+            if i == 0:
+                return 1.0
+            return min(1.0, max(0.0, (v - (layers[i] - 1.2)) / 0.7))
+
+        n = max(8, int((t1 - t0) * 15))
+        frames = []
+        for k in range(n + 1):
+            u = k / n
+            e = ease(u)
+            v = v0 + (v1 - v0) * e
+            sc = 2 ** (v - zb)
+            w = min(1.0, e / 0.55)
+            w = w * w * (3 - 2 * w)
+            cx, cy = cx0 * (1 - w), cy0 * (1 - w)
+            frames.append((t0 + u * (t1 - t0), 960 - sc * cx, 540 - sc * cy, sc, [alpha(i, v) for i in range(len(layers))]))
+        # each layer's size: enough to cover the screen whenever it can be seen
+        imgs = []
+        for i, z in enumerate(layers):
+            hw = hh = 0.0
+            for k, (_, X, Y, sc, al) in enumerate(frames):
+                covered = i + 1 < len(layers) and al[i + 1] >= 1.0
+                if al[i] <= 0 or covered:
+                    continue
+                k_ = 2 ** (z - zb) / sc                   # screen px -> layer-i px
+                hw = max(hw, max(abs(X), abs(1920 - X)) * k_)
+                hh = max(hh, max(abs(Y), abs(1080 - Y)) * k_)
+            w_, h_ = min(4096, int(hw * 2) + 96), min(4096, int(hh * 2) + 96)
+            name = f"sat_{lon:.4f}_{lat:.4f}_z{z}_{w_}x{h_}.jpg"
+            path = S.still(self.proj / "media" / "sat" / name, lon, lat, z, w_, h_, cache=self.proj / "media" / "sat" / "tiles")
+            f = 2 ** (zb - z)
+            imgs.append(f'<img class="sp-img sp-l{i}" src="{self.asset(path)}" style="left:{-w_ * f / 2:.2f}px;top:{-h_ * f / 2:.2f}px;'
+                        f'width:{w_ * f:.3f}px;height:{h_ * f:.3f}px"/>')
+        pin = ('<div class="sp-pin"><svg width="240" height="240" viewBox="-120 -120 240 240" style="position:absolute;left:-120px;top:-120px">'
+               '<circle class="mp-ring" r="34"/><circle class="mp-dot" r="11"/></svg>'
+               f'<div class="mp-label kw sp-label">{esc(s.get("label", ""))}</div></div>')
+        credit = f'<div class="sp-credit">{esc(S.CREDIT)}</div>'
+        self.add(gid, t0, t1, f'<div class="sp-world">{"".join(imgs)}</div><div class="sp-grade"></div>{pin}{credit}', z=10, cls="page")
+        for (ta, xa, ya, sa, aa), (tb, xb, yb, sb, ab) in zip(frames, frames[1:]):
+            d = tb - ta
+            self.tw(f'tl.fromTo("#{gid} .sp-world",{{x:{xa:.2f},y:{ya:.2f},scale:{sa:.5f}}},{{x:{xb:.2f},y:{yb:.2f},scale:{sb:.5f},'
+                    f'duration:{d:.4f},ease:"none",force3D:false,immediateRender:false}},{ta:.4f});')
+            self.tw(f'tl.fromTo("#{gid} .sp-pin",{{x:{xa:.2f},y:{ya:.2f}}},{{x:{xb:.2f},y:{yb:.2f},duration:{d:.4f},ease:"none",'
+                    f'force3D:false,immediateRender:false}},{ta:.4f});')
+            for i in range(1, len(layers)):
+                if aa[i] != ab[i]:
+                    self.tw(f'tl.fromTo("#{gid} .sp-l{i}",{{opacity:{aa[i]:.3f}}},{{opacity:{ab[i]:.3f},duration:{d:.4f},ease:"none",'
+                            f'immediateRender:false}},{ta:.4f});')
+        _, X0, Y0, S0, A0 = frames[0]
+        self.tw(f'gsap.set("#{gid} .sp-world",{{x:{X0:.2f},y:{Y0:.2f},scale:{S0:.5f},transformOrigin:"0 0",force3D:false}});')
+        self.tw(f'gsap.set("#{gid} .sp-pin",{{x:{X0:.2f},y:{Y0:.2f},force3D:false}});')
+        for i in range(1, len(layers)):
+            self.tw(f'gsap.set("#{gid} .sp-l{i}",{{opacity:{A0[i]:.3f}}});')
+        self.tw(f'tl.fromTo("#{gid} .sp-world",{{opacity:0}},{{opacity:1,duration:0.35}},{t0:.3f});')
+        self.cue(t0, "whoosh")
+        tp = self.t(s["pin_at"], t0, 0.05) if s.get("pin_at") else t0 + (t1 - t0) * land
+        tp = min(tp, t1 - 0.6)
+        self.popin(f"#{gid} .mp-dot", tp, 0.35, 0.1)
+        self.tw(f'tl.fromTo("#{gid} .mp-ring",{{scale:0.3,opacity:1}},{{scale:1.6,opacity:0,duration:1.1,repeat:1,ease:"power1.out",'
+                f'immediateRender:false}},{tp:.3f});')
+        self.popin(f"#{gid} .sp-label", tp + 0.1, 0.4, 0.8)
+        self.cue(tp, "pop")
 
     def _cutimg(self, src, cls="co", sticker=False, extra=""):
         return f'<img class="{cls}{" sticker" if sticker else ""}" src="{self.cut(src)}" style="{extra}"/>'
@@ -914,6 +998,14 @@ body{{background:#000;width:1920px;height:1080px;overflow:hidden;font-family:Sor
 .back{{position:absolute;top:50%;transform:translateY(-50%);font-size:300px;line-height:1;color:transparent;-webkit-text-stroke:3px rgba(217,168,69,.85);
   text-shadow:0 0 40px rgba(217,168,69,.25)}}
 .co-word{{position:absolute;top:44%;max-width:820px}}
+.sp-world{{position:absolute;left:0;top:0;width:0;height:0;transform-origin:0 0}}
+.sp-img{{position:absolute;max-width:none;filter:saturate(.82) contrast(1.08) brightness(.8)}}
+.sp-grade{{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 42%,rgba(8,6,4,.78) 100%),
+  linear-gradient(180deg,rgba(217,168,69,.06),rgba(0,0,0,0) 40%,rgba(0,0,0,.25))}}
+.sp-pin{{position:absolute;left:0;top:0;width:0;height:0}}
+.sp-label{{left:52px;top:-122px;white-space:nowrap}}
+.sp-pin .mp-ring{{opacity:0}}
+.sp-credit{{position:absolute;left:64px;bottom:40px;font-weight:600;font-size:20px;letter-spacing:.02em;color:rgba(243,234,215,.55)}}
 .mp-svg{{position:absolute;inset:0}}
 .mp-zoom{{position:absolute;inset:0}}
 .mp-f{{fill:#1A1612;stroke:{p['gold_hi']};stroke-width:2.2;stroke-dasharray:9000;filter:drop-shadow(0 0 10px rgba(217,168,69,.8))}}
