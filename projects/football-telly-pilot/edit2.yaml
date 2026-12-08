@@ -53,7 +53,7 @@ shots:
   - {at: "The nickname", src: yt/yt_hgtJggMmudM.mp4, from: 108, crop: [0.0, 0.14, 0.2, 0.0], move: push}
   - {at: "Bloom played", page: box, src: yt/yt_2ozXUqYT7AA.mp4, from: 170, tag: "World Open II · 2006", pos: center}
   - {at: "extremely good", page: table, title: "Tony Bloom · live tournament record",
-     cols: [{t: Year, w: "150px"}, {t: Event, w: "1fr"}, {t: Finish, w: "170px"}, {t: Prize, w: "300px", align: right, num: true}],
+     cols: [{t: Year, w: "150px"}, {t: Event, w: "1fr"}, {t: Finish, w: "150px"}, {t: Prize, w: "400px", align: right, num: true}],
      rows: [{c: ["2004", "Australasian Poker Championship", "1st", "A$420,000"]},
             {c: ["2010", "Poker Million IX, London", "2nd", ""]},
             {c: ["2022", "Poker Masters, Event #8", "1st", "$360,000"], hl_at: "Poker Masters"},
