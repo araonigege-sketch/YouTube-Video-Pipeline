@@ -1,0 +1,80 @@
+# Football Telly pilot v2: modelled frame-for-frame on Athletic Interest's Müller / Como videos.
+# Big real people with a gold rim, numbers beside people, real headlines and tables as proof, full-frame club footage.
+# Proper nouns capitalised; sentence case elsewhere. cut/bloom*.png: Brighton's own interviews (and WSOPE 2010).
+range: [0, 88.73]
+tail: 1.8
+shots:
+  - {at: 0, page: number, prefix: "£", value: 4000000, land: "£4 million", sub: "One transfer fee",
+     under: {src: yt/yt_a9pbKXyZZC4.mp4, from: 0.3, crop: [0.12, 0.0, 0.0, 0.12], dim: 0.7}}
+  - {at: "That's what a small", page: map, focus: [United Kingdom], show: [Ireland, France, Belgium, Netherlands],
+     center: [-3.6, 54.0], scale: 3300, pin: [-0.1372, 50.8225], label: "Brighton", pin_at: "Brighton paid", zoom: 1.15}
+  - {at: "teenage midfielder", src: yt/yt_OQtwJuJxjXc.mp4, from: 0.4, crop: [0.05, 0.07, 0.05, 0.13], move: push}
+  - {at: "Two years later", page: flip, from: "2021", to: "2023", to_at: "later"}
+  - {at: "Chelsea paid", page: headline, outlet: "Sky Sports", date: "14 August 2023", src: cut/caicedo_che_kit.png, side: left,
+     headline: "Moises Caicedo: Chelsea sign Brighton midfielder for *British-record fee of £115m*", mark_at: "£115 million"}
+  - {at: "for that same kid", page: pair, left: {src: cut/caicedo_bha.png, label: "Brighton paid", value: "£4m"},
+     right: {src: cut/caicedo_che_kit.png, label: "Chelsea paid", value: "£115m", at: "same kid"}}
+  - {at: "Brighton's profit", page: table, title: "Moisés Caicedo · transfer history",
+     cols: [{t: Date, w: "230px"}, {t: Move, w: "1fr"}, {t: Fee, w: "470px", align: right, num: true}],
+     rows: [{c: ["Feb 2021", "Independiente del Valle → Brighton", "£4m"]},
+            {c: ["Aug 2023", "Brighton → Chelsea", "£115m"]},
+            {c: ["", "Brighton's profit", "£111,000,000"], tone: green, total: true, hl_at: "over £100 million",
+             count: {value: 111000000, prefix: "£"}}],
+     source: "Fees as reported by Sky Sports, rounded"}
+  - {at: "And here's the part", src: yt/yt_a9pbKXyZZC4.mp4, from: 4.2, crop: [0.1, 0.0, 0.0, 0.1], move: push}
+  - {at: "Brighton didn't get lucky", page: strike, word: "Lucky", strike_at: ">lucky",
+     under: {src: yt/yt_Qvai6AQc9ec.mp4, from: 22, dim: 0.75}}
+  - {at: "They have been doing", page: chart, title: "Brighton, *season by season*", draw_at: "this for", draw: 2.6,
+     seasons: ["09/10", "10/11", "11/12", "12/13", "13/14", "14/15", "15/16", "16/17", "17/18", "18/19", "19/20", "20/21", "21/22", "22/23", "23/24"],
+     pos: [57, 45, 30, 24, 26, 40, 23, 22, 15, 17, 15, 16, 9, 6, 11],
+     bands: [{t: "Premier League", from: 1, to: 20}, {t: "Championship", from: 21, to: 44}, {t: "League One", from: 45, to: 68}]}
+  - {at: "Selling players", src: yt/yt_OQtwJuJxjXc.mp4, from: 64.5, move: push}
+  - {at: "Beating the biggest", src: yt/yt_Qvai6AQc9ec.mp4, from: 15, move: push}
+  - {at: "a game nobody", page: grid, word: "Nobody *understands*", word_at: "nobody",
+     under: {src: yt/yt_Qvai6AQc9ec.mp4, from: 19, dim: 0.85}}
+  - {at: "The man behind it", page: silhouette, src: cut/bloom.png, word: "A *gambler*", word_at: "gambler"}
+  - {at: "and this is how", page: sting}
+  - {at: "His name is", page: hero, src: cut/bloom.png, side: right, title: "Tony *Bloom*", text_at: "Tony Bloom",
+     sub: "Chairman, Brighton & Hove Albion"}
+  - {at: "Most football fans", src: yt/yt_a9pbKXyZZC4.mp4, from: 0.6, crop: [0.12, 0.0, 0.0, 0.12], move: pull}
+  - {at: "He doesn't go on television", page: icons, src: cut/bloom.png,
+     items: [{icon: tv, t: "Television", a: "television"}, {icon: phone, t: "Social media", a: "social media"},
+             {icon: mic, t: "Interviews", a: "interviews"}]}
+  - {at: "If you walked", src: broll/pe5743581.mp4, from: 2, move: push}
+  - {at: "one of the most", page: hero, src: cut/bloom.png, side: right, title: "One of the most *influential*",
+     text_at: "influential", sub: "men in modern football"}
+  - {at: "But inside", page: headline, outlet: "Racing Post", byline: "Peter Thomas · Masters of Betting", src: cut/bloom_2010.png, side: left,
+     headline: "Poker genius, visionary football chairman and pioneering data-led punter - *the many (profitable) faces of Tony Bloom*",
+     mark_at: "gambling industry"}
+  - {at: "They call him", page: profile, name: "Tony Bloom", photo: archive/bloom_frame.jpg, photo_pos: "50% 30%",
+     rows: [{k: "Chairman", v: "Brighton & Hove Albion, since 2009"}, {k: "Betting syndicate", v: "Starlizard"},
+            {k: "Rich List 2026", v: "£779m"}, {k: "Nickname", v: "*The Lizard*", mark_at: "The Lizard"}],
+     source: "Sources: Wikipedia; The Sunday Times Rich List 2026"}
+  - {at: "The nickname", src: yt/yt_hgtJggMmudM.mp4, from: 108, crop: [0.0, 0.14, 0.2, 0.0], move: push}
+  - {at: "Bloom played", page: box, src: yt/yt_2ozXUqYT7AA.mp4, from: 170, tag: "World Open II · 2006", pos: center}
+  - {at: "extremely good", page: table, title: "Tony Bloom · live tournament record",
+     cols: [{t: Year, w: "150px"}, {t: Event, w: "1fr"}, {t: Finish, w: "170px"}, {t: Prize, w: "300px", align: right, num: true}],
+     rows: [{c: ["2004", "Australasian Poker Championship", "1st", "A$420,000"]},
+            {c: ["2010", "Poker Million IX, London", "2nd", ""]},
+            {c: ["2022", "Poker Masters, Event #8", "1st", "$360,000"], hl_at: "Poker Masters"},
+            {c: ["", "Total live winnings", "", "$3,800,000+"], tone: gold, total: true, hl_at: "three million dollars",
+             count: {value: 3800000, prefix: "$", suffix: "+"}}],
+     source: "Sources: Wikipedia; PokerGO (as of October 2022)"}
+  - {at: "He appeared on", page: tv, src: yt/yt_2ozXUqYT7AA.mp4, from: 206, word: "Early *2000s*", word_at: "early 2000s"}
+  - {at: "The thing other", src: yt/yt_hgtJggMmudM.mp4, from: 140, crop: [0.0, 0.14, 0.2, 0.0], move: push}
+  - {at: "he just did not move", page: list, src: cut/bloom_2010.png,
+     items: [{t: "Didn't *move*", a: "not move"}, {t: "Didn't *blink*", a: "blink"}, {t: "Didn't *sweat*", a: "sweat"}],
+     under: {src: yt/yt_2ozXUqYT7AA.mp4, from: 180, dim: 0.8, blur: 10}}
+  - {at: "Whatever cards", src: broll/pe35728857.mp4, from: 7, move: right}
+  - {at: "his face stayed", page: triple, srcs: [cut/bloom_2010.png, cut/bloom.png, cut/bloom.png],
+     labels: ["2010", "", ""], word: "Exactly the *same*", word_at: "exactly"}
+  - {at: "Bluff or", page: cards, src: cut/bloom.png, src_at: "Same Tony",
+     hands: [{cards: [7c, 2d], t: "Bluff"}, {cards: [As, Ah, Ad, Ac], t: "Quad aces", a: "quad aces"}],
+     word: "Same *Tony*.", word_at: "Same Tony"}
+text:
+  - {at: "teenage midfielder", dur: 3.6, kind: tag, text: "Moisés Caicedo", sub: "Independiente del Valle → Brighton, 2021"}
+  - {at: "Selling players", dur: 3.2, kind: glow, text: "*10×* · *20×*", pos: low}
+  - {at: "Beating the biggest", dur: 2.3, kind: tag, text: "Brighton 4–0 Manchester United", sub: "Premier League, May 2022"}
+  - {at: "Most football fans", dur: 2.3, kind: glow, text: "Never seen his *face*"}
+  - {at: "The nickname", dur: 2.2, kind: tag, text: "Tony Bloom", sub: "WSOP Europe, 2010"}
+  - {at: "The thing other", dur: 2.0, kind: glow, text: "What players *noticed*", pos: low}

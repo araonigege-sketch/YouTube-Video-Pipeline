@@ -1,7 +1,8 @@
 """Football Telly composer: Athletic Interest-style sports-business essay, in the channel's own brass-and-pitch colours.
 
-Most of the picture is graphics on a warm, grainy near-black: cut-out photos, glowing lowercase keywords, giant
-numbers, maps, ledgers and lists. Footage is either full-frame (stock, cinematic) or, for club / broadcast clips,
+Most of the picture is graphics on a warm, grainy near-black (or on dimmed, blurred footage: `under:`): large cut-outs
+of the real people with a gold rim glow, glowing keywords, giant numbers beside people, headline and profile cards,
+highlighted tables, charts and maps. Proper nouns keep their capitals; nothing is forced to lower case. Footage is either full-frame (stock, cinematic) or, for club / broadcast clips,
 inside the premium box (rounded, thin gold stroke with a soft glow, source tag). Something new lands every 1.5-2 s,
 each with a small sound (pop, whoosh, shutter, low hit). No continuous subtitles; the bottom-centre stays clear.
 
@@ -67,7 +68,8 @@ FONTS.update({f"roboto-slab-latin-{w}-normal.woff2": ("Slab", w) for w in (700, 
 FONT_SRC = {n: ROOT / "node_modules/@fontsource" / ("sora" if n.startswith("sora") else "roboto-slab") / "files" / n
             for n in FONTS}
 PAGES = ("flip", "box", "boxphoto", "number", "map", "cutout", "pair", "ledger", "strike", "years", "grid", "sting",
-         "silhouette", "icons", "dossier", "stat", "tv", "list", "triple", "cards", "blank")
+         "silhouette", "icons", "dossier", "stat", "tv", "list", "triple", "cards", "blank",
+         "hero", "headline", "profile", "table", "chart")
 VIDEO_PAGES = ("box", "tv")          # pages that carry their own <video> element
 BOX = {"center": (280, 150, 1360, 765), "left": (100, 200, 1200, 675), "right": (620, 200, 1200, 675)}
 
@@ -159,7 +161,7 @@ def _crop(s) -> str:
     return f"crop=trunc(iw*{1 - l - r:.4f}/2)*2:trunc(ih*{1 - t - b:.4f}/2)*2:trunc(iw*{l:.4f}):trunc(ih*{t:.4f}),"
 
 
-def _footage(P: Path, s: dict, n: int, fps: int, ch, clip: Path, w=1920, h=1080, move=None, grade=True):
+def _footage(P: Path, s: dict, n: int, fps: int, ch, clip: Path, w=1920, h=1080, move=None, grade=True, extra=""):
     """A clip trimmed to n frames, cover-fit to w x h, graded. Never loops: starts earlier or slows slightly."""
     src = _src(P, s)
     speed = float(s.get("speed", 1.0))
@@ -175,7 +177,7 @@ def _footage(P: Path, s: dict, n: int, fps: int, ch, clip: Path, w=1920, h=1080,
     fit = f"scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h}"
     mv = _motion(move or s.get("move", "push"), ch, secs) if w == 1920 else "null"
     g = _grade(ch) if grade else "eq=contrast=1.06:saturation=1.06"
-    vf = f"{pts}{_crop(s)}fps={fps},{fit},{mv},{g},tpad=stop_mode=clone:stop_duration=30,setsar=1,format=yuv420p"
+    vf = f"{pts}{_crop(s)}fps={fps},{fit},{mv},{g}{extra},tpad=stop_mode=clone:stop_duration=30,setsar=1,format=yuv420p"
     ffmpeg(["-ss", f"{start:.3f}", "-i", src, "-vf", vf, "-frames:v", n, "-an", "-c:v", "libx264", "-preset",
             "veryfast", "-crf", "14", "-r", fps, clip])
 
@@ -204,10 +206,17 @@ def build_base(P: Path, edit, ch, words, log=print) -> tuple[Path, list[dict]]:
             raise PipelineError(f"shot {i} ({s['at']!r}) has no duration")
         clip = out / f"s{i:03d}.mp4"
         key = short_hash(s.get("src") if not s.get("page") else s.get("page"), s.get("from"), s.get("move"),
-                         s.get("speed"), n, ch["grade"], ch["motion"], s.get("crop"), "ft1", i % 5)
+                         s.get("speed"), n, ch["grade"], ch["motion"], s.get("crop"), "ft1", i % 5, s.get("under"))
         kf = clip.with_suffix(".key")
         if not (clip.exists() and kf.exists() and kf.read_text() == key):
-            if s.get("page"):
+            if s.get("page") and s.get("under"):     # the page sits on dimmed, softened footage
+                u = s["under"]
+                dim = float(u.get("dim", 0.55))
+                blur = float(u.get("blur", 6))
+                ex = f",gblur=sigma={blur}" if blur else ""
+                ex += f",eq=brightness={-0.32 * dim:.3f}:saturation={1 - 0.5 * dim:.2f},vignette=angle=0.9"
+                _footage(P, u, n, fps, ch, clip, move=u.get("move", "push"), extra=ex)
+            elif s.get("page"):
                 off = (i * 1.37) % 4.0           # vary the grain so consecutive pages don't repeat it
                 ffmpeg(["-stream_loop", "-1", "-ss", f"{off:.2f}", "-i", grain, "-frames:v", n, "-c:v", "libx264",
                         "-preset", "veryfast", "-crf", "16", "-r", fps, "-pix_fmt", "yuv420p", clip])
@@ -287,7 +296,7 @@ class Telly(Composition):
                 f'ease:"{ease}",onUpdate:function(){{el.textContent="{prefix}"+Math.round(o.v).toLocaleString("en-GB")+"{suffix}";}}}},{t:.3f});}})();')
 
     def word(self, gid, text, t, cls="kw", style=""):
-        """Glowing lowercase keyword, popped in with a sound."""
+        """Glowing keyword, popped in with a sound."""
         self.add(gid, t, self._end, f'<div class="{cls}" style="{style}">{_mark(text, self.p["gold"])}</div>', z=30)
         self.popin(f"#{gid} .{cls}", t, 0.4, 0.82)
         self.cue(t, "pop")
@@ -564,16 +573,25 @@ class Telly(Composition):
         self.rise(f"#{gid} .co-wrap", t0, 0.6, 40)
         self.cue(t0, "whoosh")
         self.drift(f"#{gid} .sl-img", t0, t1, 1.0, 1.05, 0, 0)
-        tq = self.t(s["q_at"], t0, 0.05) if s.get("q_at") else t0 + 0.5
-        self.popin(f"#{gid} .sl-q", tq, 0.45, 0.5)
-        self.cue(tq, "pop")
+        if s.get("word"):
+            self.els[-1] = self.els[-1].replace('<div class="sl-q">?</div>', "").replace("left:50%;margin-left:-480px", "right:100px")
+            ta = self.t(s["word_at"], t0, 0.05) if s.get("word_at") else t0 + 0.5
+            self.word(gid + "w", s["word"], ta, "kw sl-word")
+        else:
+            tq = self.t(s["q_at"], t0, 0.05) if s.get("q_at") else t0 + 0.5
+            self.popin(f"#{gid} .sl-q", tq, 0.45, 0.5)
+            self.cue(tq, "pop")
 
     def icons(self, s, t0, t1):
         gid = self.nid("ic")
         tiles = "".join(f'<div class="ic-tile" id="{gid}i{k}"><svg viewBox="0 0 120 120" width="200" height="200">{ICONS[it["icon"]]}</svg>'
                         f'<svg class="ic-x" viewBox="0 0 220 220" width="220" height="220"><path d="M30 30L190 190M190 30L30 190"/></svg>'
                         f'<div class="ic-t">{esc(it["t"])}</div></div>' for k, it in enumerate(s["items"]))
-        self.add(gid, t0, t1, f'<div class="halo"></div><div class="ic-row">{tiles}</div>', z=10, cls="page")
+        person = f'<div class="co-wrap ic-person">{self._cutimg(s["src"], "co ic-img")}</div>' if s.get("src") else ""
+        self.add(gid, t0, t1, f'<div class="halo"></div>{person}<div class="ic-row{" ic-orbit" if person else ""}">{tiles}</div>', z=10, cls="page")
+        if person:
+            self.rise(f"#{gid} .ic-person", t0, 0.55, 40)
+            self.drift(f"#{gid} .ic-img", t0, t1, 1.0, 1.04, 0, -6)
         for k, it in enumerate(s["items"]):
             ta = self.t(it["a"], t0, 0.05) if it.get("a") else t0 + 0.2 + k
             self.rise(f"#{gid}i{k}", ta - 0.25, 0.4, 30)
@@ -622,10 +640,12 @@ class Telly(Composition):
 
     def triple(self, s, t0, t1):
         gid = self.nid("tr")
-        imgs = "".join(f'<div class="tr-cell" id="{gid}c{k}">{self._cutimg(s["src"], "tr-img")}<div class="tr-l">{esc(lab)}</div></div>'
-                       for k, lab in enumerate(s.get("labels", ["", "", ""])))
+        srcs = s.get("srcs") or [s["src"]] * 3
+        labs = s.get("labels", [""] * len(srcs))
+        imgs = "".join(f'<div class="tr-cell" id="{gid}c{k}">{self._cutimg(src, "tr-img")}<div class="tr-l">{esc(lab)}</div></div>'
+                       for k, (src, lab) in enumerate(zip(srcs, labs)))
         self.add(gid, t0, t1, f'<div class="halo"></div><div class="tr-row">{imgs}</div>', z=10, cls="page")
-        for k in range(3):
+        for k in range(len(srcs)):
             self.rise(f"#{gid}c{k}", t0 + 0.25 * k, 0.45, 30)
             self.cue(t0 + 0.25 * k, "pop")
         if s.get("word"):
@@ -674,6 +694,174 @@ class Telly(Composition):
     def blank(self, s, t0, t1):
         pass
 
+    # ---- the reference's signature frames: big person + number, headlines, profiles, receipts, charts
+    def hero(self, s, t0, t1):
+        """A big cut-out of the person (gold rim) with a glowing number or title beside them."""
+        gid = self.nid("hr")
+        side = s.get("side", "right")
+        g = self.p["gold"]
+        img = self._cutimg(s["src"], "co hr-img")
+        pos = f'{"right" if side == "right" else "left"}:{s.get("inset", 40)}px'
+        tpos = ("left:130px;text-align:left;align-items:flex-start" if side == "right"
+                else "right:130px;text-align:right;align-items:flex-end")
+        pre, suf = s.get("prefix", ""), s.get("suffix", "")
+        parts = []
+        if s.get("label"):
+            parts.append(f'<div class="hr-lab">{_mark(s["label"], g)}</div>')
+        if "value" in s:
+            parts.append(f'<div class="hr-v num">{esc(pre)}0{esc(suf)}</div>')
+        elif s.get("big"):
+            parts.append(f'<div class="hr-v num">{esc(s["big"])}</div>')
+        if s.get("title"):
+            parts.append(f'<div class="hr-t">{_mark(s["title"], g)}</div>')
+        if s.get("sub"):
+            parts.append(f'<div class="hr-sub">{_mark(s["sub"], g)}</div>')
+        self.add(gid, t0, t1, f'<div class="halo"></div><div class="co-wrap hr-person" style="{pos}">{img}</div>'
+                              f'<div class="hr-txt" style="{tpos}">{"".join(parts)}</div>', z=10, cls="page")
+        self.tw(f'tl.fromTo("#{gid} .hr-person",{{opacity:0,x:{90 if side == "right" else -90}}},{{opacity:1,x:0,duration:0.6,ease:"power3.out"}},{t0:.3f});')
+        self.drift(f"#{gid} .hr-img", t0, t1, 1.0, 1.05, 0, -6)
+        self.cue(t0, "whoosh")
+        tt = self.t(s["text_at"], t0, 0.05) if s.get("text_at") else t0 + 0.3
+        k = 0
+        for cls in ("hr-lab", "hr-v", "hr-t", "hr-sub"):
+            if f'class="{cls}' in "".join(parts):
+                self.rise(f"#{gid} .{cls}", tt + 0.12 * k, 0.45, 26)
+                k += 1
+        if "value" in s:
+            tl_ = self.t(s["land"], t0, 0.0) if s.get("land") else tt + 1.0
+            self.counter(f"#{gid} .hr-v", tt, max(0.4, tl_ - tt), 0, int(s["value"]), pre, suf, ease="power3.in")
+            self.tw(f'tl.fromTo("#{gid} .hr-v",{{scale:1.1}},{{scale:1,duration:0.5,ease:"back.out(2)"}},{tl_:.3f});')
+            self.cue(tl_, "hit")
+        else:
+            self.cue(tt, "pop")
+
+    def headline(self, s, t0, t1):
+        """A news headline as the outlet ran it: masthead, gold rule, byline/date, headline with a marker sweep."""
+        gid = self.nid("hl")
+        side = s.get("side", "left")                      # where the person stands; the headline takes the other side
+        if s.get("logo"):
+            mast = f'<img class="hl-logo" src="{self.cut(s["logo"])}"/>'
+        else:
+            mast = f'<div class="hl-name">{esc(s["outlet"])}</div>'
+        head = re.sub(r"\*(.+?)\*", lambda m: f'<span class="hl-mark">{m.group(1)}</span>', esc(s["headline"]))
+        meta = " · ".join(esc(x) for x in (s.get("byline"), s.get("date")) if x)
+        person = ""
+        if s.get("src"):
+            pos = f'{side}:{s.get("inset", 0)}px'
+            person = f'<div class="co-wrap hl-person" style="{pos}">{self._cutimg(s["src"], "co hl-img")}</div>'
+        cpos = "right:110px" if (s.get("src") and side == "left") else ("left:110px" if s.get("src") else "left:50%;margin-left:-640px")
+        card = (f'<div class="hl" style="{cpos}"><div class="hl-mast">{mast}</div><div class="hl-rule"></div>'
+                f'<div class="hl-meta">{meta}</div><div class="hl-h">{head}</div></div>')
+        self.add(gid, t0, t1, f'<div class="halo"></div>{person}{card}', z=10, cls="page")
+        if person:
+            self.tw(f'tl.fromTo("#{gid} .hl-person",{{opacity:0,x:{-90 if side == "left" else 90}}},{{opacity:1,x:0,duration:0.6,ease:"power3.out"}},{t0:.3f});')
+            self.drift(f"#{gid} .hl-img", t0, t1, 1.0, 1.04, 0, -6)
+        self.rise(f"#{gid} .hl-mast", t0 + 0.1, 0.45, 20)
+        self.tw(f'tl.fromTo("#{gid} .hl-rule",{{scaleX:0}},{{scaleX:1,duration:0.5,ease:"power2.out"}},{t0 + 0.25:.3f});')
+        self.rise(f"#{gid} .hl-meta", t0 + 0.35, 0.4, 12)
+        self.rise(f"#{gid} .hl-h", t0 + 0.45, 0.5, 24)
+        self.cue(t0, "shutter")
+        if "hl-mark" in head:
+            th = self.t(s["mark_at"], t0, 0.05) if s.get("mark_at") else t0 + 1.0
+            self.tw(f'tl.fromTo("#{gid} .hl-mark",{{backgroundSize:"0% 100%",color:"{self.p["cream"]}"}},'
+                    f'{{backgroundSize:"100% 100%",color:"{self.p["ink"]}",duration:0.45,ease:"power2.inOut"}},{th:.3f});')
+            self.cue(th, "whoosh")
+        self.drift(f"#{gid} .hl", t0, t1, 1.0, 1.025, 0, 0)
+
+    def profile(self, s, t0, t1):
+        """A rich-list style profile card: photo, name, facts; one fact gets the marker."""
+        gid = self.nid("pf")
+        rows = []
+        for k, r in enumerate(s["rows"]):
+            v = re.sub(r"\*(.+?)\*", lambda m: f'<span class="pf-mark">{m.group(1)}</span>', esc(r["v"]))
+            rows.append(f'<div class="pf-row" id="{gid}r{k}"><span class="pf-k">{esc(r["k"])}</span><span class="pf-v">{v}</span></div>')
+        photo = f'<div class="pf-ph"><img src="{self.cut(s["photo"])}" style="object-position:{s.get("photo_pos", "50% 30%")}"/></div>' if s.get("photo") else ""
+        inner = (f'<div class="halo"></div><div class="pf"><div class="pf-body"><div class="pf-lab"><i></i>{esc(s.get("label", "Profile"))}</div>'
+                 f'<div class="pf-name">{esc(s["name"])}</div>{"".join(rows)}'
+                 f'<div class="pf-src">{esc(s.get("source", ""))}</div></div>{photo}</div>')
+        self.add(gid, t0, t1, inner, z=10, cls="page")
+        self.tw(f'tl.fromTo("#{gid} .pf",{{opacity:0,y:50,scale:0.96}},{{opacity:1,y:0,scale:1,duration:0.55,ease:"power3.out"}},{t0:.3f});')
+        self.cue(t0, "shutter")
+        for k, r in enumerate(s["rows"]):
+            ta = self.t(r["a"], t0, 0.05) if r.get("a") else t0 + 0.35 + 0.18 * k
+            self.slide(f"#{gid}r{k}", ta, -30, 0.4)
+            if "pf-mark" in rows[k]:
+                tm = self.t(r["mark_at"], t0, 0.05) if r.get("mark_at") else ta + 0.4
+                self.tw(f'tl.fromTo("#{gid}r{k} .pf-mark",{{backgroundSize:"0% 100%",color:"{self.p["ink"]}"}},'
+                        f'{{backgroundSize:"100% 100%",color:"#FFF8EA",duration:0.45,ease:"power2.inOut"}},{tm:.3f});')
+                self.cue(tm, "whoosh")
+        self.drift(f"#{gid} .pf", t0, t1, 1.0, 1.03, 0, 0)
+
+    def table(self, s, t0, t1):
+        """A record table (transfer history, tournament results) with the key row boxed in glowing gold."""
+        gid = self.nid("tb")
+        cols = s["cols"]
+        widths = " ".join(c.get("w", "1fr") for c in cols)
+        head = "".join(f'<span style="text-align:{c.get("align", "left")}">{esc(c["t"])}</span>' for c in cols)
+        rows = []
+        for k, r in enumerate(s["rows"]):
+            cells = "".join(f'<span class="{"num " if cols[j].get("num") else ""}{r.get("tone", "") if j == len(cols) - 1 else ""}" '
+                            f'style="text-align:{cols[j].get("align", "left")}">{_mark(str(c), self.p["gold"])}</span>'
+                            for j, c in enumerate(r["c"]))
+            rows.append(f'<div class="tb-row{" tb-tot" if r.get("total") else ""}" id="{gid}r{k}" style="grid-template-columns:{widths}">{cells}'
+                        f'<div class="tb-box"></div></div>')
+        inner = (f'<div class="halo"></div><div class="tb"><div class="tb-title">{esc(s.get("title", ""))}</div>'
+                 f'<div class="tb-head" style="grid-template-columns:{widths}">{head}</div>{"".join(rows)}'
+                 f'<div class="tb-src">{esc(s.get("source", ""))}</div></div>')
+        self.add(gid, t0, t1, inner, z=10, cls="page")
+        self.rise(f"#{gid} .tb", t0, 0.5, 30)
+        self.cue(t0, "whoosh")
+        for k, r in enumerate(s["rows"]):
+            ta = self.t(r["a"], t0, 0.05) if r.get("a") else t0 + 0.3 + 0.12 * k
+            self.slide(f"#{gid}r{k}", ta, -30, 0.35)
+            if r.get("a"):
+                self.cue(ta, "pop")
+            if r.get("hl_at") or r.get("hl"):
+                th = self.t(r["hl_at"], t0, 0.05) if r.get("hl_at") else ta + 0.5
+                self.tw(f'tl.fromTo("#{gid}r{k} .tb-box",{{opacity:0,scale:1.08}},{{opacity:1,scale:1,duration:0.35,ease:"power3.out"}},{th:.3f});')
+                others = ",".join(f"#{gid}r{j}" for j in range(len(s["rows"])) if j != k)
+                if others:
+                    self.tw(f'tl.to("{others}",{{opacity:0.38,duration:0.35}},{th:.3f});')
+                self.cue(th, "hit" if r.get("total") else "pop")
+                if r.get("count"):
+                    c = r["count"]
+                    sel = f"#{gid}r{k} span:nth-child({len(cols)})"
+                    self.counter(sel, th - 0.3, 0.9, 0, int(c["value"]), c.get("prefix", ""), c.get("suffix", ""))
+        self.drift(f"#{gid} .tb", t0, t1, 1.0, 1.025, 0, 0)
+
+    def chart(self, s, t0, t1):
+        """League position season by season; the line climbs through the divisions."""
+        gid = self.nid("ch")
+        X0, X1, Y0, Y1 = 450, 1770, 190, 900
+        pts, labs = s["pos"], s["seasons"]
+        lo = max(b["to"] for b in s["bands"])
+        n = len(pts)
+        X = lambda i: X0 + (X1 - X0) * i / (n - 1)
+        Y = lambda v: Y0 + (Y1 - Y0) * (v - 1) / (lo - 1)
+        bands = ""
+        for b in s["bands"]:
+            ya, yb = Y(b["from"]) - 14, Y(b["to"]) + 14
+            bands += (f'<line class="ch-sep" x1="{X0 - 40}" x2="{X1 + 30}" y1="{yb:.1f}" y2="{yb:.1f}"/>'
+                      f'<text class="ch-band" x="{X0 - 70}" y="{(ya + yb) / 2 + 12:.1f}" text-anchor="end">{esc(b["t"])}</text>')
+        xs = "".join(f'<text class="ch-x" x="{X(i):.1f}" y="{Y1 + 70}" text-anchor="middle">{esc(l)}</text>' for i, l in enumerate(labs))
+        d = "M" + " L".join(f"{X(i):.1f} {Y(v):.1f}" for i, v in enumerate(pts))
+        dots = "".join(f'<circle class="ch-dot" cx="{X(i):.1f}" cy="{Y(v):.1f}" r="9"/>' for i, v in enumerate(pts))
+        end = f'<circle class="ch-end" cx="{X(n - 1):.1f}" cy="{Y(pts[-1]):.1f}" r="20"/>'
+        svg = (f'<svg class="ch-svg" viewBox="0 0 1920 1080" width="1920" height="1080">{bands}{xs}'
+               f'<path class="ch-line" d="{d}" pathLength="1000"/>{dots}{end}</svg>')
+        title = f'<div class="ch-title">{_mark(s.get("title", ""), self.p["gold"])}</div>' if s.get("title") else ""
+        self.add(gid, t0, t1, f'<div class="halo"></div>{svg}{title}', z=10, cls="page")
+        self.tw(f'tl.fromTo("#{gid} .ch-sep,#{gid} .ch-band,#{gid} .ch-x",{{opacity:0}},{{opacity:1,duration:0.4,stagger:0.02}},{t0:.3f});')
+        td = self.t(s["draw_at"], t0, 0.05) if s.get("draw_at") else t0 + 0.4
+        dur = max(1.0, min(float(s.get("draw", 2.6)), t1 - td - 0.4))
+        self.tw(f'tl.fromTo("#{gid} .ch-line",{{strokeDashoffset:1000}},{{strokeDashoffset:0,duration:{dur:.2f},ease:"none"}},{td:.3f});')
+        self.tw(f'tl.fromTo("#{gid} .ch-dot",{{opacity:0,scale:0}},{{opacity:1,scale:1,duration:0.2,stagger:{dur / n:.3f},transformOrigin:"50% 50%"}},{td:.3f});')
+        self.tw(f'tl.fromTo("#{gid} .ch-end",{{opacity:0,scale:0.2}},{{opacity:1,scale:1,duration:0.4,ease:"back.out(2)",transformOrigin:"50% 50%"}},{td + dur:.3f});')
+        if title:
+            self.rise(f"#{gid} .ch-title", t0 + 0.1, 0.45, 20)
+        self.cue(td, "whoosh")
+        self.cue(td + dur, "hit")
+
     # ---- like & subscribe, in channel style
     def subscribe(self, t0, t1):
         gid = self.nid("cta")
@@ -699,16 +887,16 @@ body{{background:#000;width:1920px;height:1080px;overflow:hidden;font-family:Sor
 .halo{{position:absolute;left:50%;top:46%;width:1500px;height:1100px;margin:-550px 0 0 -750px;border-radius:50%;
   background:radial-gradient(ellipse at center,rgba(217,168,69,.10) 0%,rgba(217,168,69,.04) 38%,rgba(0,0,0,0) 68%)}}
 .scrim{{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(8,6,4,.6) 0%,rgba(8,6,4,.38) 60%,rgba(8,6,4,.25) 100%)}}
-.kw{{font-family:Sora;font-weight:800;font-size:112px;line-height:1.02;letter-spacing:-0.035em;text-transform:lowercase;color:{p['cream']};text-shadow:{glow}}}
+.kw{{font-family:Sora;font-weight:800;font-size:112px;line-height:1.02;letter-spacing:-0.035em;color:{p['cream']};text-shadow:{glow}}}
 .kw-wrap{{position:absolute;left:0;right:0;text-align:center}}
 .kw span{{color:{p['gold']}}}
 .big-wrap{{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}}
 .big{{font-size:230px;line-height:1;color:{p['gold']};text-shadow:0 0 40px rgba(217,168,69,.45),0 0 90px rgba(217,168,69,.18),0 8px 40px rgba(0,0,0,.6)}}
-.big-sub{{font-weight:600;font-size:40px;letter-spacing:.02em;text-transform:lowercase;margin-top:24px;color:{p['cream']};opacity:.92}}
-.tag{{position:absolute;left:110px;top:120px;padding-left:26px}}
-.tag-bar{{position:absolute;left:0;top:4px;bottom:4px;width:6px;border-radius:3px;background:{p['gold']};box-shadow:0 0 16px rgba(217,168,69,.7);transform-origin:top}}
+.big-sub{{font-weight:600;font-size:40px;letter-spacing:.02em;margin-top:24px;color:{p['cream']};opacity:.92}}
+.tag{{position:absolute;left:110px;top:120px;padding:18px 34px 22px 32px;border-radius:12px;background:linear-gradient(90deg,rgba(13,11,9,.78),rgba(13,11,9,.5) 70%,rgba(13,11,9,0))}}
+.tag-bar{{position:absolute;left:0;top:18px;bottom:18px;width:6px;border-radius:3px;background:{p['gold']};box-shadow:0 0 16px rgba(217,168,69,.7);transform-origin:top}}
 .tag-t{{font-weight:800;font-size:62px;letter-spacing:-0.02em;text-shadow:0 3px 24px rgba(0,0,0,.6)}}
-.tag-sub{{font-weight:600;font-size:28px;color:{p['gold']};margin-top:6px;text-transform:lowercase}}
+.tag-sub{{font-weight:600;font-size:34px;color:{p['gold']};margin-top:6px}}
 .bx-vid,.tv-vid{{position:absolute;object-fit:cover;z-index:22}}
 .bx-vid{{border-radius:16px;box-shadow:0 30px 90px rgba(0,0,0,.7),0 0 60px rgba(217,168,69,.16)}}
 .bx-ph{{position:absolute;overflow:hidden;border-radius:16px;box-shadow:0 30px 90px rgba(0,0,0,.7),0 0 60px rgba(217,168,69,.16)}}
@@ -719,7 +907,7 @@ body{{background:#000;width:1920px;height:1080px;overflow:hidden;font-family:Sor
 .bx-tag i{{width:10px;height:10px;border-radius:50%;background:{p['gold']};box-shadow:0 0 12px {p['gold']}}}
 .side{{position:absolute;top:50%;transform:translateY(-50%);font-size:92px;max-width:520px}}
 .co-wrap{{position:absolute;bottom:0;width:960px;height:1000px;display:flex;align-items:flex-end;justify-content:center}}
-.co{{max-width:960px;max-height:1000px;object-fit:contain;transform-origin:50% 100%;filter:drop-shadow(0 24px 40px rgba(0,0,0,.75)) drop-shadow(0 0 2px rgba(0,0,0,.6))}}
+.co{{max-width:960px;max-height:1000px;object-fit:contain;transform-origin:50% 100%;filter:drop-shadow(0 0 1.5px rgba(242,203,114,.95)) drop-shadow(0 0 12px rgba(217,168,69,.7)) drop-shadow(0 0 40px rgba(217,168,69,.32)) drop-shadow(0 30px 40px rgba(0,0,0,.65))}}
 .sticker{{filter:drop-shadow(3px 0 0 #F3EAD7) drop-shadow(-3px 0 0 #F3EAD7) drop-shadow(0 3px 0 #F3EAD7) drop-shadow(0 -3px 0 #F3EAD7) drop-shadow(0 24px 40px rgba(0,0,0,.75))}}
 .ring{{position:absolute;left:50%;top:44%;width:720px;height:720px;margin:-360px 0 0 -360px;border-radius:50%;border:3px solid {p['gold_hi']};
   box-shadow:0 0 30px rgba(217,168,69,.6),inset 0 0 30px rgba(217,168,69,.35)}}
@@ -735,16 +923,16 @@ body{{background:#000;width:1920px;height:1080px;overflow:hidden;font-family:Sor
 .mp-label{{position:absolute;font-size:84px}}
 .pr-row{{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;gap:40px}}
 .pr-col{{position:relative;width:700px;height:1000px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end}}
-.pr-img{{max-width:700px;max-height:590px;object-fit:contain;filter:drop-shadow(0 24px 40px rgba(0,0,0,.75))}}
-.pr-v{{position:absolute;top:150px;font-size:150px;color:{p['gold']};text-shadow:0 0 40px rgba(217,168,69,.5),0 6px 30px rgba(0,0,0,.7)}}
-.pr-l{{position:absolute;top:322px;font-weight:600;font-size:36px;text-transform:lowercase}}
+.pr-img{{max-width:760px;max-height:690px;object-fit:contain;filter:drop-shadow(0 0 1.5px rgba(242,203,114,.95)) drop-shadow(0 0 12px rgba(217,168,69,.7)) drop-shadow(0 0 40px rgba(217,168,69,.32)) drop-shadow(0 30px 40px rgba(0,0,0,.65))}}
+.pr-v{{position:absolute;top:112px;font-size:150px;color:{p['gold']};text-shadow:0 0 40px rgba(217,168,69,.5),0 6px 30px rgba(0,0,0,.7)}}
+.pr-l{{position:absolute;top:62px;font-weight:600;font-size:36px}}
 .pr-arrow{{align-self:center;margin-bottom:380px}}
 .pr-arrow path{{fill:none;stroke:{p['gold_hi']};stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:400;filter:drop-shadow(0 0 8px {p['gold']})}}
 .lg-card{{position:absolute;left:50%;top:50%;width:1300px;margin-left:-650px;transform:translateY(-50%);padding:56px 70px;border-radius:22px;
   background:linear-gradient(180deg,rgba(243,234,215,.06),rgba(243,234,215,.02));border:1px solid rgba(217,168,69,.45);box-shadow:0 0 50px rgba(217,168,69,.14),0 40px 90px rgba(0,0,0,.6)}}
 .lg-head{{font-weight:600;font-size:28px;letter-spacing:.24em;text-transform:uppercase;color:{p['gold']};margin-bottom:34px}}
 .lg-row{{display:flex;align-items:baseline;gap:30px;padding:16px 0}}
-.lg-t{{font-weight:700;font-size:56px;text-transform:lowercase;flex:0 0 300px}}
+.lg-t{{font-weight:700;font-size:56px;flex:0 0 300px}}
 .lg-y{{font-weight:600;font-size:36px;color:{p['muted']};flex:1}}
 .lg-v{{font-size:84px;color:{p['cream']}}}
 .lg-rule{{height:2px;background:rgba(217,168,69,.7);margin:16px 0 6px;transform-origin:left}}
@@ -773,7 +961,7 @@ body{{background:#000;width:1920px;height:1080px;overflow:hidden;font-family:Sor
 .ic-tile svg:first-child{{fill:none;stroke:{p['cream']};stroke-width:5;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 10px rgba(217,168,69,.45))}}
 .ic-x{{position:absolute;top:-10px}}
 .ic-x path{{fill:none;stroke:{p['red']};stroke-width:12;stroke-linecap:round;stroke-dasharray:460;stroke-dashoffset:460;filter:drop-shadow(0 0 8px rgba(224,83,61,.7))}}
-.ic-t{{margin-top:34px;font-weight:700;font-size:40px;text-transform:lowercase}}
+.ic-t{{margin-top:34px;font-weight:700;font-size:40px}}
 .ds-card{{position:absolute;left:50%;top:50%;width:1100px;margin:-260px 0 0 -550px;padding:56px 64px;background:#EFE5CF;color:{p['ink']};border-radius:6px;
   box-shadow:0 40px 90px rgba(0,0,0,.7)}}
 .ds-head{{font-family:Slab;font-weight:800;font-size:40px;letter-spacing:.12em;text-transform:uppercase;border-bottom:3px solid {p['ink']};padding-bottom:20px;margin-bottom:34px}}
@@ -786,8 +974,8 @@ body{{background:#000;width:1920px;height:1080px;overflow:hidden;font-family:Sor
   background:linear-gradient(180deg,rgba(243,234,215,.06),rgba(243,234,215,.015));border:1px solid rgba(217,168,69,.5);box-shadow:0 0 60px rgba(217,168,69,.18),0 40px 90px rgba(0,0,0,.6)}}
 .sa-card svg path{{fill:none;stroke:{p['gold_hi']};stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:700;filter:drop-shadow(0 0 8px {p['gold']})}}
 .sa-rank{{font-size:200px;line-height:1;color:{p['gold']};text-shadow:0 0 40px rgba(217,168,69,.5)}}
-.sa-t{{font-weight:800;font-size:64px;text-transform:lowercase;margin-top:10px}}
-.sa-sub{{font-weight:600;font-size:30px;color:{p['muted']};margin-top:10px;text-transform:lowercase}}
+.sa-t{{font-weight:800;font-size:64px;margin-top:10px}}
+.sa-sub{{font-weight:600;font-size:30px;color:{p['muted']};margin-top:10px}}
 .tv-set{{position:absolute;left:180px;top:150px;width:1080px;height:800px;border-radius:44px;background:linear-gradient(160deg,#2A2219,#120E0A 60%);
   border:6px solid #B98B3A;box-shadow:0 0 0 2px #3A2C18,0 40px 100px rgba(0,0,0,.8),0 0 50px rgba(217,168,69,.18)}}
 .tv-ant{{position:absolute;left:50%;top:-4px;width:2px;height:2px}}
@@ -804,11 +992,11 @@ body{{background:#000;width:1920px;height:1080px;overflow:hidden;font-family:Sor
 .ls{{position:absolute;left:140px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:40px}}
 .ls-row{{display:flex;align-items:center;gap:34px;opacity:0}}
 .ls-n{{width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:52px;color:{p['ink']};background:{p['gold']};box-shadow:0 0 26px rgba(217,168,69,.7)}}
-.ls-t{{font-weight:800;font-size:86px;letter-spacing:-0.03em;text-transform:lowercase;text-shadow:{glow}}}
+.ls-t{{font-weight:800;font-size:86px;letter-spacing:-0.03em;text-shadow:{glow}}}
 .tr-row{{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;gap:10px}}
 .tr-cell{{width:600px;height:860px;display:flex;align-items:flex-end;justify-content:center;position:relative}}
-.tr-img{{max-width:600px;max-height:820px;object-fit:contain;filter:drop-shadow(0 20px 36px rgba(0,0,0,.75))}}
-.tr-l{{position:absolute;top:-20px;font-weight:700;font-size:44px;text-transform:lowercase;color:{p['gold']}}}
+.tr-img{{max-width:600px;max-height:820px;object-fit:contain;filter:drop-shadow(0 0 1.5px rgba(242,203,114,.95)) drop-shadow(0 0 12px rgba(217,168,69,.7)) drop-shadow(0 0 40px rgba(217,168,69,.32)) drop-shadow(0 30px 40px rgba(0,0,0,.65))}}
+.tr-l{{position:absolute;top:-20px;font-weight:700;font-size:44px;color:{p['gold']}}}
 .tr-word{{position:absolute;left:0;right:0;top:120px;text-align:center}}
 .cd-row{{position:absolute;inset:0;display:flex;align-items:center;justify-content:space-between;padding:0 120px}}
 .hand{{width:560px;display:flex;flex-direction:column;align-items:center}}
@@ -818,7 +1006,7 @@ body{{background:#000;width:1920px;height:1080px;overflow:hidden;font-family:Sor
 .card b{{font-size:96px;line-height:1;font-weight:800}}.card i{{font-style:normal;font-size:84px;line-height:1}}
 .hand-t{{font-size:84px;margin-top:40px}}
 .cd-mid{{width:640px;height:1000px;align-self:flex-end;display:flex;align-items:flex-end;justify-content:center}}
-.cd-img{{max-width:640px;max-height:760px;object-fit:contain;filter:drop-shadow(0 20px 36px rgba(0,0,0,.75))}}
+.cd-img{{max-width:640px;max-height:760px;object-fit:contain;filter:drop-shadow(0 0 1.5px rgba(242,203,114,.95)) drop-shadow(0 0 12px rgba(217,168,69,.7)) drop-shadow(0 0 40px rgba(217,168,69,.32)) drop-shadow(0 30px 40px rgba(0,0,0,.65))}}
 .cd-or{{font-weight:800;font-size:80px;color:{p['muted']}}}
 .cd-word{{position:absolute;left:0;right:0;top:90px;text-align:center}}
 .fl{{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;perspective:1400px}}
@@ -826,6 +1014,69 @@ body{{background:#000;width:1920px;height:1080px;overflow:hidden;font-family:Sor
 .fl-sub{{position:absolute;left:0;right:0;top:730px;text-align:center;font-size:72px}}
 .cta{{position:absolute;right:120px;bottom:120px;display:flex;gap:24px}}
 .cta-btn{{padding:20px 40px;border-radius:999px;font-weight:700;font-size:38px;background:rgba(21,18,15,.85);color:{p['cream']};border:2px solid {p['gold']};box-shadow:0 0 24px rgba(217,168,69,.4)}}
+.hr-person{{width:1000px;height:1060px}}
+.hr-img{{max-width:1000px;max-height:1050px}}
+.hr-txt{{position:absolute;top:0;bottom:0;width:860px;display:flex;flex-direction:column;justify-content:center}}
+.hr-lab{{font-weight:700;font-size:46px;color:{p['gold']};letter-spacing:.01em;text-shadow:0 0 18px rgba(217,168,69,.5);margin-bottom:6px}}
+.hr-v{{font-size:220px;line-height:.95;color:{p['gold']};text-shadow:0 0 40px rgba(217,168,69,.55),0 0 100px rgba(217,168,69,.2),0 8px 40px rgba(0,0,0,.6)}}
+.hr-t{{font-weight:800;font-size:118px;line-height:1.0;letter-spacing:-0.035em;color:{p['cream']};text-shadow:{glow}}}
+.hr-sub{{font-weight:600;font-size:40px;color:rgba(243,234,215,.86);margin-top:18px}}
+.hl-person{{width:820px;height:1040px}}
+.hl-img{{max-width:820px;max-height:980px}}
+.hl{{position:absolute;top:50%;width:960px;transform:translateY(-50%)}}
+.hl-mast{{height:96px;display:flex;align-items:flex-end}}
+.hl-logo{{max-height:88px;max-width:520px;object-fit:contain;filter:drop-shadow(0 4px 20px rgba(0,0,0,.6))}}
+.hl-name{{font-family:Slab;font-weight:800;font-size:96px;letter-spacing:-0.01em;color:#fff;line-height:1}}
+.hl-rule{{height:4px;margin:26px 0 22px;background:linear-gradient(90deg,{p['gold_hi']},{p['gold']} 60%,rgba(217,168,69,0));box-shadow:0 0 18px rgba(217,168,69,.7);transform-origin:left}}
+.hl-meta{{font-weight:600;font-size:26px;letter-spacing:.04em;color:rgba(243,234,215,.62);margin-bottom:26px}}
+.hl-h{{font-weight:800;font-size:66px;line-height:1.16;letter-spacing:-0.02em;color:{p['cream']};text-shadow:0 4px 30px rgba(0,0,0,.7)}}
+.hl-mark{{background-image:linear-gradient({p['gold']},{p['gold']});background-repeat:no-repeat;background-position:0 55%;background-size:0% 100%;
+  padding:0 8px;margin:0 -2px;border-radius:6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}}
+.pf{{position:absolute;left:50%;top:50%;width:1460px;height:640px;margin:-320px 0 0 -730px;display:flex;border-radius:18px;overflow:hidden;background:#F6EFE0;
+  box-shadow:0 0 0 2px rgba(242,203,114,.9),0 0 50px rgba(217,168,69,.45),0 40px 100px rgba(0,0,0,.7)}}
+.pf-body{{flex:1;padding:54px 64px;color:{p['ink']};display:flex;flex-direction:column}}
+.pf-lab{{display:flex;align-items:center;gap:12px;font-weight:700;font-size:24px;letter-spacing:.18em;text-transform:uppercase;color:#7A6A50}}
+.pf-lab i{{width:12px;height:12px;border-radius:2px;background:{p['gold']}}}
+.pf-name{{font-family:Slab;font-weight:800;font-size:92px;line-height:1.05;margin:18px 0 26px;letter-spacing:-0.01em}}
+.pf-row{{display:flex;gap:30px;align-items:baseline;padding:11px 0;border-top:1px solid rgba(21,18,15,.12)}}
+.pf-k{{flex:0 0 250px;font-weight:600;font-size:26px;color:#7A6A50}}
+.pf-v{{font-weight:700;font-size:38px}}
+.pf-mark{{background-image:linear-gradient(#B8862E,#B8862E);background-repeat:no-repeat;background-size:0% 100%;padding:0 10px;border-radius:6px}}
+.pf-src{{margin-top:auto;font-weight:600;font-size:20px;color:#9A8A70}}
+.pf-ph{{flex:0 0 520px;position:relative;overflow:hidden}}
+.pf-ph img{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}}
+.tb{{position:absolute;left:50%;top:50%;width:1560px;margin-left:-780px;transform:translateY(-50%);padding:44px 56px 34px;border-radius:20px;
+  background:linear-gradient(180deg,rgba(28,24,19,.92),rgba(18,15,12,.92));border:1px solid rgba(217,168,69,.35);box-shadow:0 40px 100px rgba(0,0,0,.65)}}
+.tb-title{{font-weight:800;font-size:54px;margin-bottom:24px;letter-spacing:-0.01em}}
+.tb-head{{display:grid;gap:24px;padding:0 24px 14px;font-weight:700;font-size:24px;letter-spacing:.14em;text-transform:uppercase;color:{p['muted']};
+  border-bottom:1px solid rgba(243,234,215,.15)}}
+.tb-row{{position:relative;display:grid;gap:24px;align-items:center;padding:24px 24px;font-weight:600;font-size:46px;border-bottom:1px solid rgba(243,234,215,.08)}}
+.tb-row .num{{font-weight:800}}
+.tb-row .green{{color:{p['green']};text-shadow:0 0 30px rgba(79,191,115,.55)}}
+.tb-row .gold{{color:{p['gold']};text-shadow:0 0 30px rgba(217,168,69,.55)}}
+.tb-tot{{font-size:58px}}
+.tb-box{{position:absolute;inset:-4px -10px;border:4px solid {p['gold_hi']};border-radius:12px;opacity:0;
+  box-shadow:0 0 22px rgba(217,168,69,.8),inset 0 0 18px rgba(217,168,69,.25);background:rgba(217,168,69,.06)}}
+.tb-src{{margin-top:22px;font-weight:600;font-size:24px;color:{p['muted']}}}
+.ch-svg{{position:absolute;inset:0}}
+.ch-sep{{stroke:rgba(243,234,215,.22);stroke-width:2;stroke-dasharray:6 10}}
+.ch-band{{font-family:Sora;font-weight:700;font-size:36px;fill:rgba(243,234,215,.8)}}
+.ch-x{{font-family:Sora;font-weight:600;font-size:27px;fill:{p['muted']}}}
+.ch-line{{fill:none;stroke:{p['gold_hi']};stroke-width:7;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1000;filter:drop-shadow(0 0 10px rgba(217,168,69,.9))}}
+.ch-dot{{fill:#15120F;stroke:{p['gold_hi']};stroke-width:4}}
+.ch-end{{fill:{p['gold_hi']};filter:drop-shadow(0 0 16px {p['gold']})}}
+.ch-title{{position:absolute;left:450px;top:60px;font-weight:800;font-size:64px;letter-spacing:-0.02em;text-shadow:{glow}}}
+.ic-person{{right:60px}}
+.sl-word{{position:absolute;left:150px;top:44%;max-width:820px}}
+.ic-orbit{{display:block}}
+.ic-orbit .ic-tile{{position:absolute;left:150px;width:900px;flex-direction:row;gap:44px}}
+.ic-orbit .ic-tile:nth-child(1){{top:170px}}
+.ic-orbit .ic-tile:nth-child(2){{top:430px}}
+.ic-orbit .ic-tile:nth-child(3){{top:690px}}
+.ic-orbit .ic-tile svg:first-child{{width:200px;height:200px;padding:36px;border-radius:50%;border:3px solid {p['gold_hi']};background:rgba(21,18,15,.85);
+  box-shadow:0 0 30px rgba(217,168,69,.55),inset 0 0 24px rgba(217,168,69,.25)}}
+.ic-orbit .ic-x{{left:-10px;top:-10px}}
+.ic-orbit .ic-t{{margin-top:0;font-size:72px;font-weight:800;letter-spacing:-0.02em;text-shadow:{glow}}}
 """
 
 
