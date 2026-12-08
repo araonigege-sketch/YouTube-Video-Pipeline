@@ -21,6 +21,21 @@ def frame(video: Path, at: float) -> Image.Image:
     return Image.open(io.BytesIO(png)).convert("RGB")
 
 
+def _main_figure(out: Image.Image) -> Image.Image:
+    """Keep only the largest solid shape (the person); drop stray limbs, logos and faint ghosts."""
+    import numpy as np
+    from scipy import ndimage
+    a = np.array(out.getchannel("A")).astype(np.float32)
+    lab, n = ndimage.label(a > 128)
+    if n > 1:
+        sizes = ndimage.sum(np.ones_like(a), lab, range(1, n + 1))
+        keep = ndimage.binary_dilation(lab == (1 + int(np.argmax(sizes))), iterations=4)
+        a = np.where(keep, a, 0)
+    a = np.where(a < 60, 0, a)                     # faint halo of background the matte half-kept
+    out.putalpha(Image.fromarray(a.astype(np.uint8)))
+    return out
+
+
 def cut(im: Image.Image, crop=None, height=1000) -> Image.Image:
     from rembg import new_session, remove
     if crop:
@@ -29,6 +44,7 @@ def cut(im: Image.Image, crop=None, height=1000) -> Image.Image:
         im = im.crop((int(W * l), int(H * t), int(W * (1 - r)), int(H * (1 - b))))
     out = remove(im, session=new_session("isnet-general-use"), alpha_matting=True,
                  alpha_matting_foreground_threshold=235, alpha_matting_background_threshold=20)
+    out = _main_figure(out)
     box = out.getchannel("A").point(lambda v: 255 if v > 24 else 0).getbbox()
     if box:
         out = out.crop(box)

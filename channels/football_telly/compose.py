@@ -736,8 +736,8 @@ body{{background:#000;width:1920px;height:1080px;overflow:hidden;font-family:Sor
 .pr-row{{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;gap:40px}}
 .pr-col{{position:relative;width:700px;height:1000px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end}}
 .pr-img{{max-width:700px;max-height:700px;object-fit:contain;filter:drop-shadow(0 24px 40px rgba(0,0,0,.75))}}
-.pr-v{{position:absolute;top:60px;font-size:150px;color:{p['gold']};text-shadow:0 0 40px rgba(217,168,69,.5),0 6px 30px rgba(0,0,0,.7)}}
-.pr-l{{position:absolute;top:235px;font-weight:600;font-size:36px;text-transform:lowercase}}
+.pr-v{{position:absolute;top:150px;font-size:150px;color:{p['gold']};text-shadow:0 0 40px rgba(217,168,69,.5),0 6px 30px rgba(0,0,0,.7)}}
+.pr-l{{position:absolute;top:322px;font-weight:600;font-size:36px;text-transform:lowercase}}
 .pr-arrow{{align-self:center;margin-bottom:380px}}
 .pr-arrow path{{fill:none;stroke:{p['gold_hi']};stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:400;filter:drop-shadow(0 0 8px {p['gold']})}}
 .lg-card{{position:absolute;left:50%;top:50%;width:1300px;margin-left:-650px;transform:translateY(-50%);padding:56px 70px;border-radius:22px;

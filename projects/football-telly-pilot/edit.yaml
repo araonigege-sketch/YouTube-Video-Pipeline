@@ -7,27 +7,27 @@ shots:
   - {at: 0, page: number, prefix: "£", value: 4000000, land: "£4 million", sub: "one transfer fee"}
   - {at: "That's what a small", page: map, focus: [United Kingdom], show: [Ireland, France, Belgium, Netherlands],
      center: [-3.6, 54.0], scale: 3300, pin: [-0.1372, 50.8225], label: brighton, pin_at: "Brighton paid", zoom: 1.15}
-  - {at: "teenage midfielder", page: box, src: yt/yt_5QmEZUQBG8w.mp4, from: 7.6, crop: [0.06, 0.04, 0.06, 0.17],
+  - {at: "teenage midfielder", page: box, src: yt/yt_5QmEZUQBG8w.mp4, from: 7.6, crop: [0.07, 0.13, 0.07, 0.03],
      tag: "Brighton & Hove Albion",
      pos: left, side: {text: "ecuador, *2021*", at: "Ecuador"}}
   - {at: "Two years later", page: flip, from: "2021", to: "2023", to_at: "later"}
-  - {at: "Chelsea paid", page: box, src: yt/yt_AAJXAQZPv4A.mp4, from: 6, tag: "Chelsea FC", pos: left,
+  - {at: "Chelsea paid", page: box, src: yt/yt_AAJXAQZPv4A.mp4, from: 128.7, speed: 0.9, crop: [0.03, 0.0, 0.03, 0.13], tag: "Chelsea FC", pos: left,
      side: {text: "*£115m*", at: "£115 million"}}
   - {at: "for that same kid", page: pair, left: {src: cut/caicedo_bha.png, label: "brighton paid", value: "£4m"},
      right: {src: cut/caicedo_che.png, label: "chelsea paid", value: "£115m", at: "same kid"}}
   - {at: "Brighton's profit", page: ledger, title: "moisés caicedo",
      rows: [{t: bought, y: "2021", v: "£4m"}, {t: sold, y: "2023", v: "£115m"}],
      total: {t: profit, value: 111000000, prefix: "£", a: "over £100 million"}}
-  - {at: "And here's the part", page: box, src: yt/yt_CEzVHpSxLMw.mp4, from: 10, tag: "Brighton & Hove Albion"}
+  - {at: "And here's the part", page: box, src: yt/yt_CEzVHpSxLMw.mp4, from: 9, tag: "Brighton & Hove Albion"}
   - {at: "Brighton didn't get lucky", page: strike, word: "lucky", strike_at: ">lucky"}
   - {at: "They have been doing", page: years, start: 2009, end: 2024, label: "15 years", fill_at: "fifteen"}
-  - {at: "Selling players", page: box, src: yt/yt_qdQwu9ExxmE.mp4, from: 20, tag: "Brighton & Hove Albion", pos: left,
+  - {at: "Selling players", page: box, src: yt/yt_qdQwu9ExxmE.mp4, from: 129.9, tag: "Brighton & Hove Albion", pos: left,
      side: {text: "*10×* · *20×*", at: "ten and twenty"}}
-  - {at: "Beating the biggest", page: box, src: yt/yt_Qvai6AQc9ec.mp4, from: 30, tag: "Albion 4–0 Man United · 2022"}
+  - {at: "Beating the biggest", page: box, src: yt/yt_Qvai6AQc9ec.mp4, from: 15, tag: "Albion 4–0 Man United · 2022"}
   - {at: "a game nobody", page: grid, word: "nobody *understands*", word_at: "nobody"}
   - {at: "The man behind it", src: broll/pe6665613.mp4, from: 1, move: push}
   - {at: "and this is how", page: sting}
-  - {at: "His name is", page: box, src: yt/yt_9w3R6-CoToU.mp4, from: 30, tag: "Brighton & Hove Albion", pos: left,
+  - {at: "His name is", page: box, src: yt/yt_9w3R6-CoToU.mp4, from: 24.0, tag: "Brighton & Hove Albion", pos: left,
      side: {text: "tony *bloom*", at: "Tony Bloom"}}
   - {at: "Most football fans", page: silhouette, src: cut/bloom.png, q_at: "never seen"}
   - {at: "He doesn't go on television", page: icons, items: [{icon: tv, t: television, a: "television"},
@@ -39,9 +39,9 @@ shots:
   - {at: "they have a name", page: dossier, title: "industry file", field: "name", name: "Tony Bloom",
      field2: "known as", answer: "the lizard"}
   - {at: "They call him", src: broll/pe2631159.mp4, from: 1, move: push}
-  - {at: "The nickname", page: box, src: yt/yt_hgtJggMmudM.mp4, from: 60, tag: "WSOP Europe · 2010", pos: left,
+  - {at: "The nickname", page: box, src: yt/yt_hgtJggMmudM.mp4, from: 88, crop: [0.0, 0.16, 0.19, 0.0], tag: "WSOP Europe · 2010", pos: left,
      side: {text: "poker *face*", at: "poker face"}}
-  - {at: "Bloom played", page: box, src: yt/yt_2ozXUqYT7AA.mp4, from: 40, tag: "World Open II · 2006", pos: right,
+  - {at: "Bloom played", page: box, src: yt/yt_2ozXUqYT7AA.mp4, from: 170, tag: "World Open II · 2006", pos: right,
      side: {text: "*pro* poker", at: "professional"}}
   - {at: "by any reasonable", src: broll/pe7331383.mp4, from: 1, move: push}
   - {at: "He won over", src: broll/pe6665530.mp4, from: 2, move: right}
