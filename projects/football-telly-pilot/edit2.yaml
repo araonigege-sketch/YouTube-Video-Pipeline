@@ -10,7 +10,7 @@ shots:
      center: [-3.6, 54.0], scale: 3300, pin: [-0.1372, 50.8225], label: "Brighton", pin_at: "Brighton paid", zoom: 1.15}
   - {at: "teenage midfielder", src: yt/yt_OQtwJuJxjXc.mp4, from: 0.4, crop: [0.05, 0.07, 0.05, 0.13], move: push}
   - {at: "Two years later", page: flip, from: "2021", to: "2023", to_at: "later"}
-  - {at: "Chelsea paid", page: headline, outlet: "Sky Sports", date: "14 August 2023", src: cut/caicedo_che_kit.png, side: left,
+  - {at: "Chelsea paid", page: headline, outlet: "Sky Sports", logo: logos/sky_sports.png, date: "14 August 2023", src: cut/caicedo_che_kit.png, side: left,
      headline: "Moises Caicedo: Chelsea sign Brighton midfielder for *British-record fee of £115m*", mark_at: "£115 million"}
   - {at: "for that same kid", page: pair, left: {src: cut/caicedo_bha.png, label: "Brighton paid", value: "£4m"},
      right: {src: cut/caicedo_che_kit.png, label: "Chelsea paid", value: "£115m", at: "same kid"}}
@@ -43,7 +43,7 @@ shots:
   - {at: "If you walked", src: broll/pe5743581.mp4, from: 2, move: push}
   - {at: "one of the most", page: hero, src: cut/bloom.png, side: right, title: "One of the most *influential*",
      text_at: "influential", sub: "men in modern football"}
-  - {at: "But inside", page: headline, outlet: "Racing Post", byline: "Peter Thomas · Masters of Betting", src: cut/bloom_2010.png, side: left,
+  - {at: "But inside", page: headline, outlet: "Racing Post", logo: logos/racing_post_light.png, byline: "Peter Thomas · Masters of Betting", src: cut/bloom_2010.png, side: left,
      headline: "Poker genius, visionary football chairman and pioneering data-led punter - *the many (profitable) faces of Tony Bloom*",
      mark_at: "gambling industry"}
   - {at: "They call him", page: profile, name: "Tony Bloom", photo: archive/bloom_frame.jpg, photo_pos: "50% 30%",

@@ -23,3 +23,10 @@
 - PokerStars / ThePlayersTV — WSOP Europe 2010 broadcast excerpt
 
 Footage used briefly, boxed, under commentary, for commentary and criticism.
+
+## Publication logos (v2 headline cards)
+Shown beside the publication's own headline, to identify the source quoted (nominative use).
+- Sky Sports wordmark: `media/logos/sky_sports.png` (headline of 14 August 2023).
+- Racing Post wordmark: `media/logos/racing_post_light.png`, the black lettering recoloured cream for a dark card (Peter Thomas, Masters of Betting).
+- PokerGO logo: `media/logos/pokergo.png` (downloaded, not used yet).
+- The Sunday Times: no logo found; the profile card cites it in text.
