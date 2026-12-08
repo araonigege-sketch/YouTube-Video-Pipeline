@@ -30,4 +30,5 @@ projects/*/media/news/*.png
 projects/*/media/news/*.jpg
 projects/*/media/cut/
 projects/*/media/brand/
+projects/*/media/logos/
 projects/*/edit.look.yaml
