@@ -1,0 +1,31 @@
+title: "Ligue 1’s Worst Nightmare Just Came True (and It’s Their Own Fault)"
+channel: football_telly
+script_doc: https://docs.google.com/document/d/1hz6S-12D7qp66dhgT2t838xSydvzh1c0MXgv_w-ZQ8Y
+hashtags: ["#Ligue1", "#PSG", "#FootballBusiness"]
+# Narrator (owner, 2026-12-09): Just Pretend, the owner's cloned voice, on Eleven v4. `say` respells names the
+# way French football is said (checked by IPA with pipeline.pronounce); currency amounts are spelled out by
+# pipeline.eleven.money (v4 drops € and £). vo.txt keeps the real spelling.
+tts:
+  voice: llBfzmG1FrMXvEvhzbRI
+  voice_name: Just Pretend
+  model: eleven_v4
+  say:
+    Premier League: Premmier League
+    Ligue 1+: Leeg Uhn Plus
+    Ligue 1: Leeg Uhn
+    PSG: P-S-G
+    al-Khelaïfi: al-Kuh-LYE-fee
+    beIN: Bee In
+    Canal+: Ka-nahl Plus
+    Mediapro: Medd-ya-pro
+    Téléfoot: Tay-lay-foot
+    Mbappé: Em-bap-pay
+    Serie A: Seh-ree Ah
+    Labrune: Lah-broon
+    Vincent: Van-sahn
+    DAZN: Da Zone
+    Montpellier: Mon-pell-yay
+    Tavernost: Tah-vair-no
+    Lens: Lonce
+voice:
+  - {file: vo/vo.wav, text: vo/vo.txt}

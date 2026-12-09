@@ -69,8 +69,32 @@ def decode(mp3: Path):
     return np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
 
 
-def build(P: Path, voice, model, gap=0.45, lead=0.25, redo=(), settings=None):
+def money(text: str) -> str:
+    """Eleven v4 drops currency signs ("€332 million" is read "three hundred thirty-two million"): spell the unit
+    out after the amount. Prices with cents ("€14.99") are left alone; v4 reads them as euros and cents."""
+    cur = {"€": "euros", "£": "pounds", "$": "dollars"}
+    def unit(m):
+        return cur[m.group(1)]
+    text = re.sub(r"([€£$])(\d[\d,.]*) and \1(\d[\d,.]*) (million|billion)\b",
+                  lambda m: f"{m.group(2)} and {m.group(3)} {m.group(4)} {unit(m)}", text)
+    text = re.sub(r"([€£$])(\d[\d,.]*)\s+(million|billion)\b", lambda m: f"{m.group(2)} {m.group(3)} {unit(m)}", text)
+    text = re.sub(r"([€£$])(\d[\d,]*)(?![\d.])", lambda m: f"{m.group(2)} {unit(m)}", text)
+    return text
+
+
+def say(text: str, rules: dict | None) -> str:
+    """Apply the episode's pronunciation respellings (tts.say: {written: spoken}) to the text sent for speech.
+    Longest phrases first, whole words only; the script itself (vo.txt) keeps the real spelling, and the word
+    timings are mapped back onto it, so shots still anchor on "Ligue 1", not on its respelling."""
+    text = money(text)
+    for k in sorted(rules or {}, key=len, reverse=True):
+        text = re.sub(rf"(?<![\w]){re.escape(k)}(?![\w])", rules[k], text)
+    return text
+
+
+def build(P: Path, voice, model, gap=0.45, lead=0.25, redo=(), settings=None, rules=None):
     paras = [re.sub(r"\s+", " ", p).strip() for p in (P / "vo/vo.txt").read_text().split("\n\n") if p.strip()]
+    paras = [say(p, rules) for p in paras]
     parts = P / "vo/parts"
     parts.mkdir(parents=True, exist_ok=True)
     out = [np.zeros(int(lead * SR), np.float32)]
@@ -134,6 +158,6 @@ if __name__ == "__main__":
     ep = yaml.safe_load((P / "episode.yaml").read_text())
     tv = ep.get("tts", {})
     build(P, a.voice or tv["voice"], a.model or tv.get("model", "eleven_v4"), a.gap,
-          redo={int(x) for x in a.redo.split(",") if x}, settings=tv.get("settings"))
+          redo={int(x) for x in a.redo.split(",") if x}, settings=tv.get("settings"), rules=tv.get("say"))
     if a.verify:
         verify(P)

@@ -40,7 +40,7 @@ Field reference: `compose.py` docstring.
   No AI images. A wrong person is worse than no person: if a portrait is weak, ask the owner.
 
 ## Voice and music
-- Narration: Akin on ElevenLabs, **Eleven v4 only** (`tts:` in episode.yaml), each take tuned for emotion,
+- Narration: Just Pretend (llBfzmG1FrMXvEvhzbRI) on ElevenLabs, with `tts.say` respellings for names, **Eleven v4 only** (`tts:` in episode.yaml), each take tuned for emotion,
   weight and pronunciation. Pilot used the owner's own read.
 - Music per `docs/music.md`, recorded in `music.json`; ducked under the voice, dipped at the ident.
 - Ends with like & subscribe when the narration asks for it.
