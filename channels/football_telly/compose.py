@@ -30,7 +30,10 @@ projects/<slug>/edit.yaml      the edit as data:
     - {at: ..., page: strike, word: "lucky", strike_at: "phrase"}
     - {at: ..., page: years, start: 2009, end: 2024, label: "15 years", fill_at: "phrase"}
     - {at: ..., page: grid}                                          numbers ticking: the model nobody understands
-    - {at: ..., page: sting}                                         Football Telly logo, TV power-on
+    - {at: ..., page: sting}              opening ident after the hook (~4 s): the telly (logo.py SVG) switches on to the
+                                          Telly Ident (ident.py); the music bed is cut dead under it
+    - {at: ..., page: chapter, n: "Chapter 1", title: "..."}   ~1.4 s diagonal gold/black shutter on the chapter stinger
+    - {at: ..., page: outro}              closing ident (~9 s+): logo, then end-screen frames for YouTube's elements
     - {at: ..., page: silhouette, src: cut/<key>.png}
     - {at: ..., page: icons, items: [{icon: tv|phone|mic, t: "television", a: "phrase"}]}
     - {at: ..., page: dossier, title: "...", field: "known as", answer: "the lizard"}
@@ -45,6 +48,7 @@ projects/<slug>/edit.yaml      the edit as data:
     - {at: ..., kind: big, prefix: "$", value: 3000000, suffix: "+", sub: "won on the tour"}
     - {at: ..., kind: tag, text: "Tony Bloom", sub: "Owner, Brighton"}
   sfx: [{at: "phrase", kind: pop|whoosh|shutter|hit}]   extra cues (pages add their own)
+  silence: [{at: "phrase", until: "phrase" | dur: 2.0}]   the music drops out (a dramatic beat); back in over 0.6 s
 
   python -m channels.football_telly.compose <project_dir> [--check | --no-render | --frames t1,t2,...]
 """
@@ -63,6 +67,8 @@ from pipeline.hf import Composition, render
 from pipeline.util import PipelineError, duration, ffmpeg, short_hash
 from pipeline.words import Words
 
+from channels.football_telly.logo import svg as logo_svg
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 FONTS = {f"sora-latin-{w}-normal.woff2": ("Sora", w) for w in (400, 600, 700, 800)}
@@ -71,7 +77,7 @@ FONT_SRC = {n: ROOT / "node_modules/@fontsource" / ("sora" if n.startswith("sora
             for n in FONTS}
 PAGES = ("flip", "box", "boxphoto", "number", "map", "cutout", "pair", "ledger", "strike", "years", "grid", "sting",
          "silhouette", "icons", "dossier", "stat", "tv", "list", "triple", "cards", "blank",
-         "hero", "headline", "profile", "table", "chart", "sat")
+         "hero", "headline", "profile", "table", "chart", "sat", "outro", "chapter")
 VIDEO_PAGES = ("box", "tv")          # pages that carry their own <video> element
 BOX = {"center": (280, 150, 1360, 765), "left": (100, 200, 1200, 675), "right": (620, 200, 1200, 675)}
 
@@ -270,6 +276,8 @@ class Telly(Composition):
         self.ch, self.p, self.off, self.proj = ch, ch["palette"], offset, proj
         self.dips: list[float] = []
         self.sfx: list[tuple[float, str]] = []
+        self.idents: list[tuple[float, str]] = []           # (t, intro|outro|sting): the Telly Ident cues
+        self.silence: list[tuple[float, float]] = []        # windows where the music bed is cut dead
 
     # ---- helpers
     def t(self, at, after=0.0, lead=0.0) -> float:
@@ -635,19 +643,93 @@ class Telly(Composition):
             self.tw(f'tl.to("#{gid} .gd",{{opacity:0.28,filter:"blur(3px)",duration:0.35}},{ta - 0.1:.3f});')
             self.word(gid + "w", s["word"], ta, "kw gd-word")
 
+    def _logo(self, gid, t0, hit, mark=True, pickups=True):
+        """The Telly switching on, timed to the ident: CRT line, glass lights up, floodlights, pitch lines draw,
+        the three pickup notes light the speaker slats and knobs, and on `hit` the badge punches, a gold sweep
+        crosses the body and the wordmark slams in."""
+        G = f"#{gid}"
+        tw = self.tw
+        tw(f'tl.fromTo("{G} .sg-line",{{immediateRender:false,scaleX:0,opacity:1}},{{scaleX:1,duration:0.16,ease:"power2.out"}},{t0 + 0.02:.3f});')
+        tw(f'tl.to("{G} .sg-line",{{scaleY:40,opacity:0,duration:0.22,ease:"power2.in"}},{t0 + 0.18:.3f});')
+        tw(f'tl.fromTo("{G} .lg",{{immediateRender:false,opacity:0,scaleY:0.02,scaleX:1.08,filter:"brightness(2.6)"}},'
+           f'{{opacity:1,scaleY:1,scaleX:1,filter:"brightness(1)",duration:0.42,ease:"expo.out"}},{t0 + 0.2:.3f});')
+        tw(f'tl.fromTo("{G} .lg-screen",{{immediateRender:false,opacity:0.06}},{{keyframes:[{{opacity:0.7,duration:0.05}},{{opacity:0.25,duration:0.06}},'
+           f'{{opacity:1,duration:0.12}}]}},{t0 + 0.42:.3f});')
+        tw(f'tl.fromTo("{G} .lg-flood",{{immediateRender:false,opacity:0}},{{opacity:1,duration:0.08,stagger:0.07}},{t0 + 0.62:.3f});')
+        tw(f'tl.fromTo("{G} .lg-line",{{immediateRender:false,strokeDashoffset:1}},{{strokeDashoffset:0,duration:0.75,ease:"power2.inOut",stagger:0.1}},{t0 + 0.72:.3f});')
+        tw(f'tl.fromTo("{G} .lg-spot",{{immediateRender:false,scale:0,transformOrigin:"50% 50%"}},{{scale:1,duration:0.3,ease:"back.out(3)"}},{hit - 0.55:.3f});')
+        if pickups:
+            for i in range(3):
+                tp = hit - (3 - i) * 0.5 / 3
+                tw(f'tl.to("{G} .lg-slat:nth-child({i + 1}),{G} .lg-slat:nth-child({5 - i})",{{fill:"#FFD873",duration:0.05}},{tp:.3f});')
+                tw(f'tl.to("{G} .lg-knob",{{keyframes:[{{scale:1.12,transformOrigin:"50% 50%",duration:0.001}},{{scale:1,duration:0.15}}]}},{tp:.3f});')
+                tw(f'tl.to("{G} .lg-dial",{{rotation:"+=40",svgOrigin:"709 443",duration:0.12}},{tp:.3f});')
+        tw(f'tl.to("{G} .lg-slat",{{fill:"#FFD873",duration:0.05}},{hit:.3f});')
+        tw(f'tl.to("{G} .lg-slat",{{fill:"#8C6A28",duration:0.8}},{hit + 0.35:.3f});')
+        tw(f'tl.to("{G} .sg-badge",{{keyframes:[{{scale:1.09,duration:0.001}},{{scale:1,duration:0.6,ease:"expo.out"}}]}},{hit:.3f});')
+        tw(f'tl.fromTo("{G} .lg-shine",{{immediateRender:false,x:0,opacity:1}},{{x:1250,opacity:1,duration:0.85,ease:"power2.inOut"}},{hit + 0.02:.3f});')
+        tw(f'tl.to("{G} .lg-ball",{{keyframes:[{{scale:1.6,transformOrigin:"50% 50%",filter:"brightness(1.8)",duration:0.001}},'
+           f'{{scale:1,filter:"brightness(1)",duration:0.5}}]}},{hit:.3f});')
+        tw(f'tl.to("{G} .sg-flash",{{keyframes:[{{opacity:0.42,duration:0.001}},{{opacity:0,duration:0.5,ease:"power2.out"}}]}},{hit:.3f});')
+        tw(f'tl.to("{G} .sg-halo",{{keyframes:[{{opacity:0.2,scale:0.8,duration:0.001}},{{opacity:1,scale:1,duration:0.7,ease:"expo.out"}}]}},{hit:.3f});')
+        tw(f'tl.fromTo("{G} .sg-stage",{{immediateRender:false,x:0,y:0}},{{keyframes:[{{x:-7,y:4,duration:0.04}},{{x:6,y:-5,duration:0.04}},'
+           f'{{x:-3,y:2,duration:0.05}},{{x:0,y:0,duration:0.08}}]}},{hit:.3f});')
+        if mark:
+            tw(f'tl.fromTo("{G} .sg-mark span",{{immediateRender:false,opacity:0,scale:1.7,filter:"blur(8px)"}},{{opacity:1,scale:1,filter:"blur(0px)",'
+               f'duration:0.38,ease:"expo.out",stagger:0.022}},{hit - 0.03:.3f});')
+            tw(f'tl.fromTo("{G} .sg-rule",{{immediateRender:false,scaleX:0}},{{scaleX:1,duration:0.6,ease:"expo.out"}},{hit + 0.15:.3f});')
+
+    def _logo_html(self, gid, mark=True, extra=""):
+        letters = "".join(f"<span>{c if c != ' ' else '&nbsp;'}</span>" for c in "FOOTBALL TELLY")
+        wm = f'<div class="sg-mark">{letters}</div><div class="sg-rule"></div>' if mark else ""
+        return (f'<div class="halo sg-halo"></div><div class="sg-line"></div><div class="sg-stage">'
+                f'<div class="sg-badge">{logo_svg(gid)}</div>{wm}</div>{extra}<div class="sg-flash"></div>')
+
+    def _ident(self, kind, t, until):
+        """Play an ident cue (channels/football_telly/media/ident_*.wav) and cut the music bed dead under it."""
+        self.idents.append((t, kind))
+        self.silence.append((t - 0.04, until))
+
     def sting(self, s, t0, t1):
-        """Logo ident: a CRT line opens into the Football Telly badge, then settles."""
+        """Opening ident (after the hook): the telly switches on to the Telly Ident; the logo locks on the brass hit."""
+        from channels.football_telly.ident import IDENT_INTRO_HIT
         gid = self.nid("sg")
-        logo = self.asset(self.proj / "media" / s.get("src", "brand/logo.png"))
-        self.add(gid, t0, t1, f'<div class="halo sg-halo"></div><div class="sg-line"></div><img class="sg-logo" src="{logo}"/>', z=10, cls="page")
-        self.tw(f'tl.fromTo("#{gid} .sg-line",{{scaleX:0,opacity:1}},{{scaleX:1,duration:0.22,ease:"power2.out"}},{t0:.3f});')
-        self.tw(f'tl.to("#{gid} .sg-line",{{scaleY:60,opacity:0,duration:0.25,ease:"power2.in"}},{t0 + 0.22:.3f});')
-        self.tw(f'tl.fromTo("#{gid} .sg-logo",{{opacity:0,scaleY:0.02,scaleX:1.1,filter:"brightness(3)"}},'
-                f'{{opacity:1,scaleY:1,scaleX:1,filter:"brightness(1)",duration:0.45,ease:"expo.out"}},{t0 + 0.28:.3f});')
-        self.drift(f"#{gid} .sg-logo", t0 + 0.7, t1, 1.0, 1.04, 0, 0)
-        self.tw(f'tl.fromTo("#{gid} .sg-halo",{{opacity:0}},{{opacity:1,duration:0.6}},{t0 + 0.3:.3f});')
-        self.cue(t0 + 0.25, "hit")
-        self.dips.append(t0 + 0.2)
+        self.add(gid, t0, t1, self._logo_html(gid), z=10, cls="page")
+        hit = t0 + IDENT_INTRO_HIT
+        self._logo(gid, t0, hit)
+        self.drift(f"#{gid} .sg-stage", hit + 0.6, t1, 1.0, 1.03, 0, 0)
+        self._ident("intro", t0, t1 - 0.2)
+
+    def outro(self, s, t0, t1):
+        """Closing ident under the end screen: the theme twice; the logo lands on the first hit, the end-screen
+        frames (where YouTube puts its video and subscribe elements) on the second."""
+        from channels.football_telly.ident import IDENT_OUTRO_HITS
+        gid = self.nid("eo")
+        h1, h2 = (t0 + h for h in IDENT_OUTRO_HITS)
+        boxes = ('<div class="eo-box eo-a"><span>Watch next</span></div><div class="eo-box eo-b"><span>Recommended</span></div>'
+                 '<div class="eo-sub"></div>')
+        self.add(gid, t0, t1, f'<div class="eo">{self._logo_html(gid, extra=boxes)}</div>', z=10, cls="page")
+        self._logo(gid, t0, h1)
+        self.tw(f'tl.to("#{gid} .sg-stage",{{scale:0.42,y:-330,duration:0.9,ease:"expo.inOut"}},{h2 - 1.4:.3f});')
+        self.tw(f'tl.fromTo("#{gid} .eo-box",{{immediateRender:false,opacity:0,y:40,scale:0.94}},{{opacity:1,y:0,scale:1,duration:0.55,ease:"expo.out",stagger:0.09}},{h2 - 0.05:.3f});')
+        self.tw(f'tl.fromTo("#{gid} .eo-sub",{{immediateRender:false,opacity:0,scale:0.6}},{{opacity:1,scale:1,duration:0.5,ease:"back.out(2)"}},{h2 + 0.1:.3f});')
+        self.tw(f'tl.to("#{gid} .sg-flash",{{keyframes:[{{opacity:0.3,duration:0.001}},{{opacity:0,duration:0.5}}]}},{h2:.3f});')
+        self._ident("outro", t0, t1 + 1)
+
+    def chapter(self, s, t0, t1):
+        """Chapter stinger: a diagonal gold/black shutter wipes across, the chapter title lands on the hit."""
+        from channels.football_telly.ident import IDENT_STING_HIT
+        gid = self.nid("chp")
+        hit = t0 + IDENT_STING_HIT
+        num = f'<div class="chp-n">{esc(str(s["n"]))}</div>' if s.get("n") else ""
+        self.add(gid, t0, t1, f'<div class="chp-bar chp-gold"></div><div class="chp-bar chp-ink"></div>'
+                              f'<div class="chp-t">{num}<div class="chp-title">{esc(s["title"])}</div></div>', z=45, cls="page")
+        self.tw(f'tl.fromTo("#{gid} .chp-gold",{{xPercent:-130}},{{xPercent:0,duration:0.38,ease:"expo.inOut"}},{t0:.3f});')
+        self.tw(f'tl.fromTo("#{gid} .chp-ink",{{xPercent:-130}},{{xPercent:0,duration:0.38,ease:"expo.inOut"}},{t0 + 0.07:.3f});')
+        self.tw(f'tl.fromTo("#{gid} .chp-t",{{opacity:0,x:-80}},{{opacity:1,x:0,duration:0.5,ease:"expo.out"}},{hit - 0.05:.3f});')
+        self.tw(f'tl.fromTo("#{gid} .chp-title",{{letterSpacing:"0.12em"}},{{letterSpacing:"-0.01em",duration:1.2,ease:"expo.out"}},{hit:.3f});')
+        self.tw(f'tl.to("#{gid} .chp-ink,#{gid} .chp-gold,#{gid} .chp-t",{{xPercent:130,duration:0.4,ease:"expo.in",stagger:0.05}},{t1 - 0.4:.3f});')
+        self.idents.append((t0, "sting"))
 
     def silhouette(self, s, t0, t1):
         gid = self.nid("sl")
@@ -1044,7 +1126,29 @@ body{{background:#000;width:1920px;height:1080px;overflow:hidden;font-family:Sor
 .gd-fade{{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(13,11,9,0) 40%,rgba(13,11,9,.85) 100%)}}
 .gd-word{{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;font-size:124px}}
 .sg-line{{position:absolute;left:0;right:0;top:539px;height:2px;background:#fff;box-shadow:0 0 30px #fff}}
-.sg-logo{{position:absolute;left:50%;top:50%;width:760px;height:760px;margin:-380px 0 0 -380px}}
+.sg-stage{{position:absolute;inset:0}}
+.sg-badge{{position:absolute;left:50%;top:92px;width:740px;margin-left:-370px;transform-origin:50% 60%}}
+.lg{{width:100%;height:auto;display:block;overflow:visible;filter:drop-shadow(0 0 46px rgba(217,168,69,.45)) drop-shadow(0 18px 40px rgba(0,0,0,.6))}}
+.lg-line{{stroke-dasharray:1;stroke-dashoffset:1}}
+.sg-mark{{position:absolute;left:0;right:0;top:812px;text-align:center;font-family:Sora;font-weight:800;font-size:92px;
+  letter-spacing:0.16em;color:{p['gold']};text-shadow:0 0 34px rgba(217,168,69,.55),0 4px 0 rgba(0,0,0,.35);white-space:nowrap}}
+.sg-mark span{{display:inline-block;background:linear-gradient(180deg,#FFE29A,#E0A532 55%,#B97E1C);-webkit-background-clip:text;color:transparent}}
+.sg-rule{{position:absolute;left:50%;top:944px;width:520px;margin-left:-260px;height:3px;border-radius:2px;
+  background:linear-gradient(90deg,transparent,{p['gold']},transparent);box-shadow:0 0 18px rgba(217,168,69,.8)}}
+.sg-flash{{position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,rgba(255,236,180,.9),rgba(217,168,69,.25) 45%,transparent 75%);opacity:0;pointer-events:none}}
+.eo .sg-halo{{opacity:.6}}
+.eo-box{{position:absolute;top:470px;width:700px;height:394px;border-radius:26px;border:2px solid rgba(217,168,69,.75);
+  background:rgba(14,13,11,.7);box-shadow:0 0 30px rgba(217,168,69,.3),inset 0 0 40px rgba(217,168,69,.08)}}
+.eo-box span{{position:absolute;left:28px;top:-58px;font-family:Sora;font-weight:700;font-size:34px;color:{p['gold']}}}
+.eo-a{{left:150px}}.eo-b{{right:150px}}
+.eo-sub{{position:absolute;left:50%;top:640px;width:170px;height:170px;margin-left:-85px;border-radius:50%;
+  border:2px solid rgba(217,168,69,.75);box-shadow:0 0 30px rgba(217,168,69,.35)}}
+.chp-bar{{position:absolute;top:-20%;bottom:-20%;left:-15%;width:130%;transform:skewX(-18deg)}}
+.chp-gold{{background:linear-gradient(90deg,#B97E1C,{p['gold']} 40%,#FFE29A 50%,{p['gold']} 60%,#B97E1C)}}
+.chp-ink{{left:-12%;width:112%;background:#0F0E0C;box-shadow:-30px 0 60px rgba(0,0,0,.6)}}
+.chp-t{{position:absolute;left:160px;top:50%;transform:translateY(-50%);font-family:Sora}}
+.chp-n{{font-weight:700;font-size:40px;color:{p['gold']};letter-spacing:.2em;margin-bottom:10px}}
+.chp-title{{font-weight:800;font-size:110px;color:#F4EEDF;text-shadow:0 0 40px rgba(217,168,69,.45);max-width:1500px;line-height:1.02}}
 .sg-halo{{background:radial-gradient(ellipse at center,rgba(217,168,69,.16) 0%,rgba(0,0,0,0) 60%)}}
 .sl-img{{filter:brightness(0) drop-shadow(0 0 2px rgba(217,168,69,.95)) drop-shadow(0 0 18px rgba(217,168,69,.5))}}
 .sl-q{{position:absolute;left:50%;top:22%;transform:translateX(-50%);font-family:Sora;font-weight:800;font-size:260px;color:{p['gold']};text-shadow:{glow}}}
@@ -1199,6 +1303,10 @@ def build_overlay(P, edit, ch, words, shots, log=print):
         getattr(c, g["kind"])(g, max(0.0, t0), t1)
     for x in edit.get("sfx", []):
         c.cue(resolve(words, x["at"], 0.0) - a, x["kind"])
+    for x in edit.get("silence", []):                      # the music drops out for a beat (Athletic Interest's pause)
+        t0 = resolve(words, x["at"], 0.0, 0.05) - a
+        t1 = (resolve(words, x["until"], t0 + a, 0.0) - a) if "until" in x else t0 + x.get("dur", 2.0)
+        c.silence.append((t0, t1))
     if ch.get("end_cta", True) and not edit.get("no_cta"):
         mention = [w for w in words.words if a <= w["s"] < b and "subscrib" in w["w"].lower()]
         if mention:
@@ -1208,7 +1316,7 @@ def build_overlay(P, edit, ch, words, shots, log=print):
     fonts = {n: FONT_SRC[n] for n in FONTS}
     path = c.write(c.css(), end, fonts=fonts)
     log(f"overlay: {sum(1 for s in shots if s.get('page'))} pages, {len(edit.get('text', []))} text, {len(c.sfx)} sfx, {len(c.js)} tweens")
-    return path, c.dips, c.sfx
+    return path, c.dips, c.sfx, c.idents, c.silence
 
 
 # ---------------------------------------------------------------- audio
@@ -1232,7 +1340,14 @@ def _sfx_files(d: Path) -> dict[str, Path]:
     return out
 
 
-def build_audio(P, ep, edit, ch, dips, sfx, log=print) -> Path:
+def _ident_file(kind: str) -> Path:
+    f = HERE / "media" / f"ident_{kind}.wav"
+    if not f.exists():
+        raise PipelineError(f"{f} missing: run python -m channels.football_telly.ident")
+    return f
+
+
+def build_audio(P, ep, edit, ch, dips, sfx, log=print, idents=(), silence=()) -> Path:
     a, b, bt = span(edit)
     end = bt - a
     au = ch["audio"]
@@ -1264,6 +1379,9 @@ def build_audio(P, ep, edit, ch, dips, sfx, log=print) -> Path:
         g = 10 ** (au["dip_db"] / 20)
         vol = (f"if(between(t,{t - 0.7:.2f},{t + 0.5:.2f}),"
                f"{g:.3f}+(1-{g:.3f})*max(0,min(1,abs(t-{t - 0.1:.2f})/0.6)),{vol})")
+    for s0, s1 in silence:                                 # cut dead (30 ms), back in over 0.6 s
+        vol = (f"if(between(t,{s0 - 0.03:.3f},{s1 + 0.6:.3f}),"
+               f"min(max(0,({s0:.3f}-t)/0.03),1)+max(0,min(1,(t-{s1:.3f})/0.6)),{vol})")
     files = _sfx_files(P / "build/sfx")
     sx = []
     k = n + 1
@@ -1277,6 +1395,15 @@ def build_audio(P, ep, edit, ch, dips, sfx, log=print) -> Path:
         ms = int(t * 1000)
         db = au["sfx_db"] + {"hit": 2, "whoosh": -3, "pop": 0, "shutter": -2}[kind]
         f.append(f"[{k}]volume={db}dB,adelay={ms}|{ms},apad[x{k}]")
+        sx.append(f"[x{k}]")
+        k += 1
+    for t, kind in idents:
+        if t < -0.25 or t > end:
+            continue
+        t = max(0.0, t)
+        args += ["-i", _ident_file(kind)]
+        ms = int(t * 1000)
+        f.append(f"[{k}]aresample=48000,volume={au.get('ident_db', -3)}dB,adelay={ms}|{ms},apad[x{k}]")
         sx.append(f"[x{k}]")
         k += 1
     if labs:
@@ -1326,8 +1453,8 @@ def run(P: Path, do_render=True, log=print, edit_name=None) -> Path:
     P = Path(P)
     ep, edit, ch, words = load(P, edit_name)
     _, shots = build_base(P, edit, ch, words, log)
-    _, dips, sfx = build_overlay(P, edit, ch, words, shots, log)
-    build_audio(P, ep, edit, ch, dips, sfx, log)
+    _, dips, sfx, idents, silence = build_overlay(P, edit, ch, words, shots, log)
+    build_audio(P, ep, edit, ch, dips, sfx, log, idents, silence)
     if not do_render:
         return P / "build/hf/index.html"
     a, b, _ = span(edit)
