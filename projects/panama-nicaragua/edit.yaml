@@ -2,7 +2,7 @@
 # Owner rules (STYLE.md): cinematic hook, every shot fits its line (named things = the real thing), one use per clip
 # unless `reuse:` says why, places as they are today, no AI imagery, no photo credits on screen, news/cited sources boxed.
 # History is told with public-domain archive film (Library of Congress) and photos; archive film is boxed.
-range: [0, 90]
+range: [0, 1136.0]
 
 nudges: ["So, what happened to Nicaragua", "Now, you might ask"]
 beat_snap: 0.18
@@ -21,7 +21,7 @@ shots:
   - {at: "to build it in Nicaragua", src: pd/yt_X5-bJ7-jMUQ.mp4, from: 242, crop: [0.12, 0, 0.76, 0.76], move: none}   # Lake Nicaragua
   - {at: "But Nicaragua didn’t get the canal", src: pd/yt_r0Hjwka5hmA.mp4, from: 30, move: none}   # Nicaragua's Pacific coast
   - {at: "Panama did", src: pd/yt_-5JNTIO6Ycw.mp4, from: 102, move: none}             # Miraflores Locks
-  - {at: "So, how did Nicaragua lose a canal", src: pd/yt_X5-bJ7-jMUQ.mp4, from: 172, crop: [0.12, 0, 0.76, 0.76], move: none, reuse: "Lake Nicaragua again, a different shot", hold: "the question lands over Lake Nicaragua"}
+  - {at: "So, how did Nicaragua lose a canal", src: pd/yt_X5-bJ7-jMUQ.mp4, from: 66.0, crop: [0.12, 0, 0.76, 0.76], move: none, reuse: "Lake Nicaragua again, a different shot", hold: "the question lands over Lake Nicaragua"}
   - {at: "How did a strip of land belonging to Colombia", src: pd/loc_story.mp4, from: 199.7, box: "The Isthmus of Panama · archive film"}
   - {at: "end up as a brand-new country", src: broll/pe3845561.mp4, from: 2, box: "Panama's flag over Panama City"}
   - {at: "And why has Nicaragua’s own canal dream", src: pd/yt_B18j6RylcgI.mp4, from: 417.55, speed: 0.71, box: "“No to the canal” · Nicaragua · Confidencial", hold: "the protest banner reads"}
@@ -46,6 +46,9 @@ shots:
       - {legs: [NY, [-76, 26], [-79.9, 9.4], [-79.5, 8.9], [-90, 10], [-112, 22], SF], color: teal, a: "So people dreamed of cutting", dur: 2.4, w: 7}
     notes:
       - {t: "thousands of extra miles", x: 1060, y: 640, color: red, a: "thousands of extra miles", size: 58}
+      - {t: "a skinny bridge of land", x: 420, y: 560, color: graphite, a: "a long, skinny bridge of land", size: 52}
+      - {t: "Atlantic", x: 1080, y: 380, color: blue, a: "between the Atlantic", size: 46}
+      - {t: "Pacific", x: 300, y: 760, color: blue, a: "and the Pacific", size: 46}
     rings: [{place: Pan, r: 36, color: teal, a: "And two spots stood out"}, {place: Nic, r: 36, color: green, a: "And two spots stood out"}]
   - {at: "Panama was the narrowest", src: pd/yt_Hvfc0KGI5Ps.mp4, from: 52.42, crop: [0.05, 0.08, 0.82, 0.82], box: "The Panama Canal from above · AeroVisual"}
   - {at: "The distance from sea to sea", src: broll/pe17897477.mp4, from: 2, move: none, hold: "the 50-mile label reads over the Pacific entrance"}   # Bridge of the Americas
