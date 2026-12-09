@@ -68,6 +68,7 @@ from pipeline.util import PipelineError, duration, ffmpeg, short_hash
 from pipeline.words import Words
 
 from channels.football_telly.logo import svg as logo_svg
+from channels.football_telly.pages2 import Pages2
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
@@ -77,7 +78,7 @@ FONT_SRC = {n: ROOT / "node_modules/@fontsource" / ("sora" if n.startswith("sora
             for n in FONTS}
 PAGES = ("flip", "box", "boxphoto", "number", "map", "cutout", "pair", "ledger", "strike", "years", "grid", "sting",
          "silhouette", "icons", "dossier", "stat", "tv", "list", "triple", "cards", "blank",
-         "hero", "headline", "profile", "table", "chart", "sat", "outro", "chapter")
+         "hero", "headline", "profile", "table", "chart", "sat", "outro", "chapter", "wop", "lineup", "bars", "pie", "stack")
 VIDEO_PAGES = ("box", "tv")          # pages that carry their own <video> element
 BOX = {"center": (280, 150, 1360, 765), "left": (100, 200, 1200, 675), "right": (620, 200, 1200, 675)}
 
@@ -269,7 +270,7 @@ ICONS = {
 }
 
 
-class Telly(Composition):
+class Telly(Pages2, Composition):
     def __init__(self, words, out, ch, offset, proj):
         super().__init__(words, out)
         self.W, self.H, self.FPS = 1920, 1080, ch["fps"]
@@ -289,7 +290,7 @@ class Telly(Composition):
 
     def add(self, gid, t0, t1, inner, style="position:absolute;inset:0", z=20, cls="gfx"):
         self.els.append(self.clip_div(gid, t0, t1, inner, f"{style};z-index:{z}", cls))
-        if cls == "page":
+        if "page" in cls.split():
             self.pages.append((gid, t0, t1))
 
     # ---- motion system (LEVEL_UP.md 1): applied to every page after it is built
@@ -987,7 +988,9 @@ class Telly(Composition):
             mast = f'<img class="hl-logo" src="{self.cut(s["logo"])}"/>'
         else:
             mast = f'<div class="hl-name">{esc(s["outlet"])}</div>'
-        head = re.sub(r"\*(.+?)\*", lambda m: f'<span class="hl-mark">{m.group(1)}</span>', esc(s["headline"]))
+        paper = s.get("paper", False)
+        box = '<i class="hl-box"></i>' if paper else ""
+        head = re.sub(r"\*(.+?)\*", lambda m: f'<span class="hl-mark">{m.group(1)}{box}</span>', esc(s["headline"]))
         meta = " · ".join(esc(x) for x in (s.get("byline"), s.get("date")) if x)
         person = ""
         if s.get("src"):
@@ -996,7 +999,10 @@ class Telly(Composition):
         cpos = "right:110px" if (s.get("src") and side == "left") else ("left:110px" if s.get("src") else "left:50%;margin-left:-640px")
         card = (f'<div class="hl" style="{cpos}"><div class="hl-mast">{mast}</div><div class="hl-rule"></div>'
                 f'<div class="hl-meta">{meta}</div><div class="hl-h">{head}</div></div>')
-        self.add(gid, t0, t1, f'<div class="halo"></div>{person}{card}', z=10, cls="page")
+        self.add(gid, t0, t1, f'<div class="halo"></div>{person}{card}', z=10, cls="page hl-paper" if paper else "page")
+        if paper:
+            self.tw(f'tl.fromTo("#{gid} .hl",{{rotationY:-28,x:160,opacity:0}},{{rotationY:0,x:0,opacity:1,duration:0.55,ease:"expo.out",'
+                    f'immediateRender:false}},{t0:.3f});')
         if person:
             self.tw(f'tl.fromTo("#{gid} .hl-person",{{opacity:0,x:{-90 if side == "left" else 90}}},{{opacity:1,x:0,duration:0.6,ease:"power3.out"}},{t0:.3f});')
             self.drift(f"#{gid} .hl-img", t0, t1, 1.0, 1.04, 0, -6)
@@ -1005,7 +1011,12 @@ class Telly(Composition):
         self.rise(f"#{gid} .hl-meta", t0 + 0.35, 0.4, 12)
         self.rise(f"#{gid} .hl-h", t0 + 0.45, 0.5, 24)
         self.cue(t0, "paper")
-        if "hl-mark" in head:
+        if "hl-mark" in head and paper:
+            th = self.t(s["mark_at"], t0, 0.05) if s.get("mark_at") else t0 + 1.0
+            self.tw(f'tl.fromTo("#{gid} .hl-box",{{clipPath:"inset(0% 100% 0% 0%)"}},{{clipPath:"inset(0% 0% 0% 0%)",duration:0.45,'
+                    f'ease:"power2.inOut"}},{th:.3f});')
+            self.cue(th, "ding")
+        elif "hl-mark" in head:
             th = self.t(s["mark_at"], t0, 0.05) if s.get("mark_at") else t0 + 1.0
             self.tw(f'tl.fromTo("#{gid} .hl-mark",{{backgroundSize:"0% 100%",color:"{self.p["cream"]}"}},'
                     f'{{backgroundSize:"100% 100%",color:"{self.p["ink"]}",duration:0.45,ease:"power2.inOut"}},{th:.3f});')
@@ -1121,7 +1132,7 @@ class Telly(Composition):
         p = self.p
         faces = "".join(f'@font-face{{font-family:"{fam}";src:url(assets/fonts/{n});font-weight:{w};}}' for n, (fam, w) in FONTS.items())
         glow = "0 0 18px rgba(217,168,69,.55),0 0 46px rgba(217,168,69,.28),0 4px 24px rgba(0,0,0,.6)"
-        return faces + f"""
+        return Pages2.css2(p, glow) + faces + f"""
 *{{margin:0;padding:0;box-sizing:border-box}}
 body{{background:#000;width:1920px;height:1080px;overflow:hidden;font-family:Sora,sans-serif;color:{p['cream']}}}
 #root{{position:relative;width:1920px;height:1080px;overflow:hidden}}
