@@ -15,7 +15,7 @@ Google Drive folder "Football Telly/ligue1-footage" (videos) and "Football Telly
    A standard YouTube licence is expected; download them anyway.
 3. Download each as MP4, video only (we don't use their sound), best quality up to 1080p, named by its id:
    `yt-dlp -f "bv*[height<=1080][ext=mp4]/bv*[height<=1080]" -o "<folder>/yt_%(id)s.%(ext)s" <url>`
-   For the two long Senate hearings, download only the part shown:
+   For the two long Senate hearings, download only the part shown (and the same with `*0:00-08:00` for the clips marked in F):
    `yt-dlp --download-sections "*0:00-25:00" -f "bv*[height<=1080][ext=mp4]/bv*[height<=1080]" -o "<folder>/yt_%(id)s.%(ext)s" <url>`
 4. One at a time (no parallel downloads). If one fails, retry once, then move on.
 5. When finished, give me a table: id, title, channel, height, size, and any that failed.
@@ -64,6 +64,23 @@ Téléfoot launch advert (Aug 2020): https://www.youtube.com/watch?v=JuTXwBpYlMk
 Europe 1, DAZN arrives: https://www.youtube.com/watch?v=kcw2Uuc8KXc
 Europa Press, LaLiga–CVC deal: https://www.youtube.com/watch?v=BEO7rNiW-gA
 Le Parisien, IPTV codes sold in Paris: https://www.youtube.com/watch?v=nOE4XKxfKj0
+
+F. More official footage (for variety). The three round-ups and the Mbappé interview (marked "first 8 min"): download only
+the first 8 minutes, with `--download-sections "*0:00-08:00"` as in step 3.
+Ligue 1, PSG 5-0 OM at the Parc (Feb 2026): https://www.youtube.com/watch?v=tPuXveQ8Sa0
+Ligue 1, round 1 of 2026-27 (first 8 min): https://www.youtube.com/watch?v=7DZpZGYJq1M
+Ligue 1, round 1 of 2025-26 (first 8 min): https://www.youtube.com/watch?v=2zYYrbpzLhs
+Ligue 1, round 32 of 2025-26 (first 8 min): https://www.youtube.com/watch?v=JtX2Xo8dgZQ
+Ligue 1, opening titles 2020-21: https://www.youtube.com/watch?v=t3Ddkk_ratY
+Ligue 1, Ligue 1 Conforama launch (2017): https://www.youtube.com/watch?v=ZkQMvbvWWE0
+PSG, Inside PSG–Dortmund behind closed doors (2020): https://www.youtube.com/watch?v=F3VURFTLs4c
+Olympique de Marseille, OM 3-2 Lyon: https://www.youtube.com/watch?v=Vr3Vs6mUr28
+Prime Video Sport France, OL–PSG advert: https://www.youtube.com/watch?v=e1Jx5WlpOxE
+Prime Video Sport France, Messi interview: https://www.youtube.com/watch?v=crXBmWtWYkU
+Prime Video Sport France, Mbappé interview (first 8 min): https://www.youtube.com/watch?v=3eQDaIzKMRk
+Contrechamp (the studio that made it), Canal Football Club titles: https://www.youtube.com/watch?v=1WUvNpfTfMw
+Yannis Dumoutiers (its arranger), Ligue 1 on beIN Sports & Canal+ titles 2016: https://www.youtube.com/watch?v=y1dD43t2Pwo
+BFM Business, Ligue 1+ second season: https://www.youtube.com/watch?v=aRrja8yAPBs
 
 ## Part 2: Wikimedia Commons photos
 
@@ -170,4 +187,117 @@ for key, want in WANT.items():
     if not n: missing.append(key)
     time.sleep(2)
 print("done:", len(credits), "photos; no result for:", ", ".join(missing) or "none")
+```
+
+## Part 3: logos (Wikipedia / Wikidata)
+
+1. Save the script below as `logo_find.py` (same temp folder) and run
+   `python logo_find.py "<Drive>/Football Telly/ligue1-footage/logos"`.
+   For each organisation it looks up the article's current logo (Wikidata "logo image", else the logo file used on
+   the English or French Wikipedia article), asks Wikimedia for a 2000 px PNG rendering (SVG logos come out sharp),
+   and saves it as `<key>.png`, with the file page and licence in `logo_credits.json`. Same manners as Part 2:
+   descriptive User-Agent, waits when asked, one request at a time, skips what's done.
+2. When finished, list any keys with no logo. For those, search Wikipedia/Commons by hand for the organisation's
+   current logo and save it as `<key>.png` (2000 px wide or the largest there is); tell me where each came from.
+
+logo_find.py
+```python
+import json, re, sys, time, urllib.parse, urllib.request
+from io import BytesIO
+from pathlib import Path
+from PIL import Image
+
+OUT = Path(sys.argv[1]); OUT.mkdir(parents=True, exist_ok=True)
+UA = "FootballTellyLogoFetcher/1.0 (personal video editing; one request at a time)"
+WANT = {  # key: articles to try, in order
+    "bein": [("en", "BeIN Sports"), ("fr", "BeIN Sports")],
+    "brest": [("en", "Stade Brestois 29")],
+    "bundesliga": [("en", "Bundesliga")],
+    "canal": [("fr", "Canal+"), ("en", "Canal+ (French TV channel)")],
+    "cvc": [("en", "CVC Capital Partners")],
+    "dazn": [("en", "DAZN")],
+    "disney_plus": [("en", "Disney+")],
+    "fifa": [("en", "FIFA")],
+    "laliga": [("en", "La Liga")],
+    "lens": [("en", "RC Lens")],
+    "lfp": [("fr", "Ligue de football professionnel"), ("en", "Ligue de Football Professionnel")],
+    "lfp_media": [("fr", "LFP Media"), ("fr", "Ligue de football professionnel")],
+    "ligue1": [("en", "Ligue 1"), ("fr", "Championnat de France de football")],
+    "ligue1plus": [("fr", "Ligue 1+"), ("en", "Ligue 1+")],
+    "marseille": [("en", "Olympique de Marseille")],
+    "mediapro": [("en", "Mediapro"), ("es", "Mediapro")],
+    "nantes": [("en", "FC Nantes")],
+    "premier_league": [("en", "Premier League")],
+    "prime_video": [("en", "Amazon Prime Video")],
+    "psg": [("en", "Paris Saint-Germain FC")],
+    "serie_a": [("en", "Serie A")],
+    "telefoot": [("fr", "Téléfoot (chaîne de télévision)"), ("en", "Téléfoot (TV channel)")],
+}
+
+def get(url, params):
+    url += "?" + urllib.parse.urlencode({**params, "format": "json", "formatversion": 2})
+    for wait in (5, 15, 45, 90):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=60) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503): raise
+            time.sleep(int(e.headers.get("retry-after") or wait))
+    raise RuntimeError("gave up: " + url)
+
+def fetch(url):
+    for wait in (5, 15, 45, 90):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=120) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503): raise
+            time.sleep(int(e.headers.get("retry-after") or wait))
+    raise RuntimeError("gave up: " + url)
+
+strip = lambda s: re.sub("<[^>]+>", "", s or "").strip()
+
+def wikidata_logo(lang, title):
+    q = get(f"https://{lang}.wikipedia.org/w/api.php", {"action": "query", "prop": "pageprops", "titles": title, "redirects": 1})
+    pages = q["query"]["pages"]
+    qid = pages and pages[0].get("pageprops", {}).get("wikibase_item")
+    if not qid: return None
+    claims = get("https://www.wikidata.org/w/api.php", {"action": "wbgetclaims", "entity": qid, "property": "P154"}).get("claims", {}).get("P154", [])
+    claims = [c for c in claims if c["mainsnak"].get("datavalue")]
+    if not claims: return None
+    best = [c for c in claims if c["rank"] == "preferred"] or [c for c in claims if "P582" not in c.get("qualifiers", {})] or claims
+    return "https://commons.wikimedia.org/w/api.php", "File:" + best[-1]["mainsnak"]["datavalue"]["value"]
+
+def article_logo(lang, title):
+    q = get(f"https://{lang}.wikipedia.org/w/api.php", {"action": "query", "prop": "images", "titles": title, "redirects": 1, "imlimit": 100})
+    pages = q["query"]["pages"]
+    names = [i["title"] for i in (pages[0].get("images") or [])] if pages else []
+    names = [n for n in names if "logo" in n.lower() and n.lower().endswith((".svg", ".png"))]
+    names.sort(key=lambda n: (not n.lower().endswith(".svg"), len(n)))
+    return (f"https://{lang}.wikipedia.org/w/api.php", names[0]) if names else None
+
+cf = OUT / "logo_credits.json"
+credits = json.loads(cf.read_text()) if cf.exists() else {}
+missing = []
+for key, tries in WANT.items():
+    if (OUT / f"{key}.png").exists(): continue
+    found = None
+    for lang, title in tries:
+        found = wikidata_logo(lang, title) or article_logo(lang, title)
+        time.sleep(1)
+        if found: break
+    if not found: missing.append(key); continue
+    api, name = found
+    q = get(api, {"action": "query", "prop": "imageinfo", "titles": name, "iiprop": "url|mime|size|extmetadata", "iiurlwidth": 2000})
+    ii = (q["query"]["pages"][0].get("imageinfo") or [{}])[0]
+    url = ii.get("thumburl") or ii.get("url")
+    if not url: missing.append(key); continue
+    img = Image.open(BytesIO(fetch(url))).convert("RGBA")
+    img.save(OUT / f"{key}.png")
+    md = ii.get("extmetadata", {})
+    credits[key] = {"file": name, "page": ii.get("descriptionurl", ""), "license": strip(md.get("LicenseShortName", {}).get("value")),
+                    "size": f"{img.width}x{img.height}"}
+    cf.write_text(json.dumps(credits, indent=1, ensure_ascii=False))
+    print(key, name, img.size); time.sleep(2)
+print("done:", len(credits), "logos; no logo for:", ", ".join(missing) or "none")
 ```
