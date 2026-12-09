@@ -1,0 +1,7 @@
+title: "Two Countries, One Canal: How Panama Won and Nicaragua Lost"
+hashtags: ["#panamacanal", "#nicaragua", "#history"]
+channel: by_design_with_joe
+script_doc: https://docs.google.com/document/d/1b3UDFxn9hU2AHSudcfQ-Vx0rYBLlO2uuoPYHu4O_oOY
+tts: {voice: XA3P1cj7XJexe6Zq0ATX, voice_name: "Dan - Friendly, Relaxed & Real", model: eleven_v4}
+voice:
+  - {file: vo/vo.wav, text: vo/vo.txt}
