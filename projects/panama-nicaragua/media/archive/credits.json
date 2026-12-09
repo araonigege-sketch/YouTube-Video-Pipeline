@@ -60,10 +60,10 @@
   "licence": "No known restrictions on publication."
  },
  "delesseps": {
-  "title": "[Ferdinand de Lesseps, bust portrait]",
-  "credit": "Library of Congress",
-  "page": "https://www.loc.gov/item/2017647259/",
-  "licence": "Rights status not evaluated. For general information see \"Copyright and Other Restrictions...,\" https://www.loc.gov/rr/print/195_copr.html"
+  "title": "Portret van Ferdinand de Lesseps",
+  "credit": "Rijksmuseum",
+  "page": "https://id.rijksmuseum.nl/200407836",
+  "licence": "CC0 / public domain"
  },
  "delesseps_mansion": {
   "title": "De Lessep's mansion, Colon, Isthmus of Panama",
@@ -72,19 +72,19 @@
   "licence": "No known restrictions on publication."
  },
  "pelee_eruption": {
-  "title": "A terrible volcanic explosion, Mont Pelée in eruption, May, 1902, Martinique",
+  "title": "A terrible volcanic explosion, Mont Pel\u00e9e in eruption, May, 1902, Martinique",
   "credit": "Library of Congress",
   "page": "https://www.loc.gov/item/2022648088/",
   "licence": "No known restrictions on publication."
  },
  "pelee_column": {
-  "title": "Enormous smoke column three miles high, mushrooming above terrible Mont Pelée, eruption, June, 1902, Martinique",
+  "title": "Enormous smoke column three miles high, mushrooming above terrible Mont Pel\u00e9e, eruption, June, 1902, Martinique",
   "credit": "Library of Congress",
   "page": "https://www.loc.gov/item/91705270/",
   "licence": "No known restrictions on publication."
  },
  "stpierre_before": {
-  "title": "St. Pierre, its roadstead and Mont Pelée, before the terrible eruption of May 8, 1902 - Martinique",
+  "title": "St. Pierre, its roadstead and Mont Pel\u00e9e, before the terrible eruption of May 8, 1902 - Martinique",
   "credit": "Library of Congress",
   "page": "https://www.loc.gov/item/98504788/",
   "licence": "No known restrictions on publication."
@@ -108,10 +108,10 @@
   "licence": "No known restrictions on publication."
  },
  "bunau_varilla": {
-  "title": "[Philippe Bunau-Varilla, 1859-1940; head and shoulders, facing right]",
-  "credit": "Library of Congress",
-  "page": "https://www.loc.gov/item/2006690216/",
-  "licence": "Rights status not evaluated. For general information see \"Copyright and Other Restrictions...,\" https://www.loc.gov/rr/print/195_copr.html"
+  "title": "Philippe Bunau-Varilla, as Minister Plenipotentiary of Panama (frontispiece, 1913)",
+  "credit": "Internet Archive",
+  "page": "https://archive.org/details/india.history.resource.94429",
+  "licence": "Public domain (published 1913)"
  },
  "bunau_varilla2": {
   "title": "[Philippe Bunau-Varilla, 1859-1940; half length, seated, facing left; in uniform]",
@@ -190,5 +190,197 @@
   "credit": "Library of Congress",
   "page": "https://www.loc.gov/item/2013650928/",
   "licence": "No known restrictions on publication."
+ },
+ "stamp": {
+  "title": "The Nicaraguan stamp (1900 issue), reproduced in Bunau-Varilla, \"Panama: the Creation, Destruction and Resurrection\" (1913)",
+  "credit": "Internet Archive",
+  "page": "https://archive.org/details/india.history.resource.94429",
+  "licence": "Public domain (published 1913)"
+ },
+ "stamp_page": {
+  "title": "Bunau-Varilla, \"Panama: the Creation, Destruction and Resurrection\" (1913), plate facing p. 247",
+  "credit": "Internet Archive",
+  "page": "https://archive.org/details/india.history.resource.94429",
+  "licence": "Public domain (published 1913)"
+ },
+ "n_acp2026": {
+  "title": "n_acp2026",
+  "credit": "screenshot of cited source",
+  "page": "",
+  "licence": "quoted source"
+ },
+ "n_treasury": {
+  "title": "n_treasury",
+  "credit": "screenshot of cited source",
+  "page": "",
+  "licence": "quoted source"
+ },
+ "n_acp_pr": {
+  "title": "n_acp_pr",
+  "credit": "screenshot of cited source",
+  "page": "",
+  "licence": "quoted source"
+ },
+ "n_merco": {
+  "title": "n_merco",
+  "credit": "screenshot of cited source",
+  "page": "",
+  "licence": "quoted source"
+ },
+ "n_confid": {
+  "title": "n_confid",
+  "credit": "screenshot of cited source",
+  "page": "",
+  "licence": "quoted source"
+ },
+ "n_wang": {
+  "title": "n_wang",
+  "credit": "screenshot of cited source",
+  "page": "",
+  "licence": "quoted source"
+ },
+ "n_fred_ni": {
+  "title": "n_fred_ni",
+  "credit": "screenshot of cited source",
+  "page": "",
+  "licence": "quoted source"
+ },
+ "n_fred_pa": {
+  "title": "n_fred_pa",
+  "credit": "screenshot of cited source",
+  "page": "",
+  "licence": "quoted source"
+ },
+ "stamp_only": {
+  "title": "The Nicaraguan stamp (1900 issue), reproduced in Bunau-Varilla, \"Panama: the Creation, Destruction and Resurrection\" (1913)",
+  "credit": "Internet Archive",
+  "page": "https://archive.org/details/india.history.resource.94429",
+  "licence": "Public domain (published 1913)"
+ },
+ "french_machinery": {
+  "title": "Abandoned French machinery, Panama Canal",
+  "credit": "Library of Congress",
+  "page": "https://www.loc.gov/item/2016814024/",
+  "licence": "No known restrictions on publication."
+ },
+ "french_machinery2": {
+  "title": "Abandoned French machinery on bank of Panama Canal near Cristobal",
+  "credit": "Library of Congress",
+  "page": "https://www.loc.gov/item/96522671/",
+  "licence": "No known restrictions on publication."
+ },
+ "french_boneyard": {
+  "title": "An old French bone yard",
+  "credit": "Library of Congress",
+  "page": "https://www.loc.gov/item/99471651/",
+  "licence": "No known restrictions on publication"
+ },
+ "greytown_dredges": {
+  "title": "Sad monuments of a fallen project--dilapidated dredges, Greytown, Nicaragua, C. A.",
+  "credit": "Library of Congress",
+  "page": "https://www.loc.gov/item/91480285/",
+  "licence": "No known restrictions on publication."
+ },
+ "greytown_dredge1885": {
+  "title": "[Dredge clearing channel in Greytown harbor, in attempt by private American firm to build a canal across Nicaragua]",
+  "credit": "Library of Congress",
+  "page": "https://www.loc.gov/item/96509186/",
+  "licence": "No known restrictions on publication"
+ },
+ "greytown_1898": {
+  "title": "Greytown, Nicaragua",
+  "credit": "Library of Congress",
+  "page": "https://www.loc.gov/item/2024665668/",
+  "licence": "Rights status not evaluated. For general information see \"Copyright and Other Restrictions ...,\" https://hdl.loc.gov/loc.pnp/res.195.copr"
+ },
+ "caravan_1850": {
+  "title": "Caravan of emigrants for California (Crossing the great American desert in Nebraska)",
+  "credit": "Library of Congress",
+  "page": "https://www.loc.gov/item/93506241/",
+  "licence": "No known restrictions on publication."
+ },
+ "emigrants_plains": {
+  "title": "Emigrants crossing the plains / F.O.C. Darley, fecit ; H.B. Hall, Jr. sc.",
+  "credit": "Library of Congress",
+  "page": "https://www.loc.gov/item/93506240/",
+  "licence": "No known restrictions on publication."
+ },
+ "stamp_train": {
+  "title": "The Nicaraguan stamp (1900 issue), reproduced in Bunau-Varilla, \"Panama: the Creation, Destruction and Resurrection\" (1913)",
+  "credit": "Internet Archive",
+  "page": "https://archive.org/details/india.history.resource.94429",
+  "licence": "Public domain (published 1913)"
+ },
+ "stamp_volcano": {
+  "title": "The Nicaraguan stamp (1900 issue), reproduced in Bunau-Varilla, \"Panama: the Creation, Destruction and Resurrection\" (1913)",
+  "credit": "Internet Archive",
+  "page": "https://archive.org/details/india.history.resource.94429",
+  "licence": "Public domain (published 1913)"
+ },
+ "john_hay": {
+  "title": "John Hay",
+  "credit": "Library of Congress",
+  "page": "https://www.loc.gov/item/2002737354/",
+  "licence": "No known restrictions on publication."
+ },
+ "john_hay2": {
+  "title": "John Hay",
+  "credit": "Library of Congress",
+  "page": "https://www.loc.gov/item/2016695331/",
+  "licence": "No known restrictions on publication."
+ },
+ "nic_rivas1898": {
+  "title": "Moliano House, Rivas, Nicaragua, occupied by Nicaragua Canal Commission during the Battle of Rivas",
+  "credit": "Library of Congress",
+  "page": "https://www.loc.gov/item/89714786/",
+  "licence": "No known restrictions on publication"
+ },
+ "greytown_1900": {
+  "title": "Greytown, Nicaragua, 1900 - right side of palazza looking north, 1st building on right is headquarters of Canal Commissi",
+  "credit": "Library of Congress",
+  "page": "https://www.loc.gov/item/2024665667/",
+  "licence": "Rights status not evaluated. For general information see \"Copyright and Other Restrictions ...,\" https://hdl.loc.gov/loc.pnp/res.195.copr"
+ },
+ "bryan": {
+  "title": "BRYAN, WILLIAM JENNINGS. REP. FROM NEBRASKA, 1891-1895; SECRETARY OF STATE, 1913-1915",
+  "credit": "Library of Congress",
+  "page": "https://www.loc.gov/item/2016864418/",
+  "licence": "No known restrictions on publication. For more information, see Harris & Ewing Photographs - Rights and Restrictions Information https://www.loc.gov/rr/print/re"
+ },
+ "chamorro": {
+  "title": "[Emiliano Chamorro, three-quarter length portrait, standing, facing front]",
+  "credit": "Library of Congress",
+  "page": "https://www.loc.gov/item/93511613/",
+  "licence": "No known restrictions on publication"
+ },
+ "senate_chamber": {
+  "title": "Senate Chamber in U.S. Capitol",
+  "credit": "Library of Congress",
+  "page": "https://www.loc.gov/item/2017646889/",
+  "licence": "No known restrictions on publication."
+ },
+ "senate_chamber2": {
+  "title": "The Capitol - Senate chamber",
+  "credit": "Library of Congress",
+  "page": "https://www.loc.gov/item/2017646885/",
+  "licence": "No known restrictions on publication."
+ },
+ "walker": {
+  "title": "John Grimes Walker, 1835-1907",
+  "credit": "Library of Congress",
+  "page": "https://www.loc.gov/item/2002697551/",
+  "licence": "No known restrictions on publication."
+ },
+ "delesseps_statue": {
+  "title": "Statue of De Lesseps on the Suez Canal, his great creation, Port Said, Egypt",
+  "credit": "Library of Congress",
+  "page": "https://www.loc.gov/item/91727913/",
+  "licence": "No known restrictions on publication."
+ },
+ "bv_title": {
+  "title": "Title page, Bunau-Varilla, \"Panama: the Creation, Destruction and Resurrection\" (1913)",
+  "credit": "Internet Archive",
+  "page": "https://archive.org/details/india.history.resource.94429",
+  "licence": "Public domain (published 1913)"
  }
 }

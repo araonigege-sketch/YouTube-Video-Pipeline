@@ -1,0 +1,474 @@
+# By Design With Joe ep7 — "Two Countries, One Canal: How Panama Won and Nicaragua Lost"
+# Owner rules (STYLE.md): cinematic hook, every shot fits its line (named things = the real thing), one use per clip
+# unless `reuse:` says why, places as they are today, no AI imagery, no photo credits on screen, news/cited sources boxed.
+# History is told with public-domain archive film (Library of Congress) and photos; archive film is boxed.
+range: [0, 90]
+
+nudges: ["So, what happened to Nicaragua", "Now, you might ask"]
+beat_snap: 0.18
+
+shots:
+  # ---------------------------------------------------------------- cold open: the volcano stamp
+  - {at: 0, src: broll/pe4961476.mp4, from: 2, move: push}                            # the US Capitol
+  - {at: "received a strange little piece of mail", src: broll/pe6657743.mp4, from: 3, move: none}
+  - {at: "A postage stamp from Nicaragua", page: photo, src: archive/stamp_only.jpg, frame: true, h: 820, zoom: 0.05}
+  - {at: "And printed on it was a volcano", page: photo, src: archive/stamp_volcano.jpg, frame: true, h: 860, zoom: 0.06}
+  - {at: "with smoke pouring out of the top", src: pd/yt_o-HM11UE8N0.mp4, from: 9, box: "Concepción volcano smoking · Lake Nicaragua"}
+  - {at: "That tiny stamp arrived at a huge moment", src: pd/loc_tr_field.mp4, from: 15, box: "President Theodore Roosevelt · 1902"}
+  - {at: "America was about to decide", page: photo, src: archive/cartoon_canal_situation.jpg, frame: true, h: 900, zoom: 0.04}
+  - {at: "the most important shipping shortcut", src: pd/yt_7BiUOB1lHCM.mp4, from: 30.5, box: "Agua Clara locks today · Panama Canal Authority"}
+  - {at: "And just months earlier, the House", src: broll/pe11765182.mp4, from: 2, move: none, hold: "the 308–2 vote reads over the old record books"}
+  - {at: "to build it in Nicaragua", src: pd/yt_X5-bJ7-jMUQ.mp4, from: 242, crop: [0.12, 0, 0.76, 0.76], move: none}   # Lake Nicaragua
+  - {at: "But Nicaragua didn’t get the canal", src: pd/yt_r0Hjwka5hmA.mp4, from: 30, move: none}   # Nicaragua's Pacific coast
+  - {at: "Panama did", src: pd/yt_-5JNTIO6Ycw.mp4, from: 102, move: none}             # Miraflores Locks
+  - {at: "So, how did Nicaragua lose a canal", src: pd/yt_X5-bJ7-jMUQ.mp4, from: 172, crop: [0.12, 0, 0.76, 0.76], move: none, reuse: "Lake Nicaragua again, a different shot", hold: "the question lands over Lake Nicaragua"}
+  - {at: "How did a strip of land belonging to Colombia", src: pd/loc_story.mp4, from: 199.7, box: "The Isthmus of Panama · archive film"}
+  - {at: "end up as a brand-new country", src: broll/pe3845561.mp4, from: 2, box: "Panama's flag over Panama City"}
+  - {at: "And why has Nicaragua’s own canal dream", src: pd/yt_B18j6RylcgI.mp4, from: 417.55, speed: 0.71, box: "“No to the canal” · Nicaragua · Confidencial", hold: "the protest banner reads"}
+  - {at: "Let’s find out", src: pd/yt_285D9n4dA04.mp4, from: 150, move: none}         # a cruise ship crossing Gatún Lake
+  # ---------------------------------------------------------------- chapter 1: two shortcuts
+  - {at: "First, why did these two places matter", page: chapter, n: 1, title: "Two shortcuts"}
+  - at: "Look at a map of the Americas"
+    page: illus
+    name: p_map
+    topo: world-atlas/land-110m.json
+    projection: mercator
+    fit: [[-128, -58], [-28, 46]]
+    wipe: 0.9
+    places:
+      - {name: NY, ll: [-74.0, 40.7], label: "New York", a: "from New York", color: orange, dx: 18, dy: -10}
+      - {name: SF, ll: [-122.4, 37.8], label: "San Francisco", a: "to San Francisco", color: orange, dx: 18, dy: -14}
+      - {name: Horn, ll: [-67.3, -55.9], label: "Cape Horn", a: "the bottom of South America", color: red, dx: -22, dy: 10, anchor: end, size: 46}
+      - {name: Pan, ll: [-79.6, 9.1], label: "Panama", a: "And two spots stood out", color: teal, dx: 44, dy: 30}
+      - {name: Nic, ll: [-85.0, 11.6], label: "Nicaragua", a: "And two spots stood out", color: green, dx: -44, dy: -10, anchor: end}
+    routes:
+      - {legs: [NY, [-62, 22], [-36, -6], [-48, -38], [-66, -57.5], [-77, -50], [-80, -18], [-96, 6], [-118, 24], SF], color: red, a: "had to go all the way around", dur: 4.0, w: 7}
+      - {legs: [NY, [-76, 26], [-79.9, 9.4], [-79.5, 8.9], [-90, 10], [-112, 22], SF], color: teal, a: "So people dreamed of cutting", dur: 2.4, w: 7}
+    notes:
+      - {t: "thousands of extra miles", x: 1060, y: 640, color: red, a: "thousands of extra miles", size: 58}
+    rings: [{place: Pan, r: 36, color: teal, a: "And two spots stood out"}, {place: Nic, r: 36, color: green, a: "And two spots stood out"}]
+  - {at: "Panama was the narrowest", src: pd/yt_Hvfc0KGI5Ps.mp4, from: 52.42, crop: [0.05, 0.08, 0.82, 0.82], box: "The Panama Canal from above · AeroVisual"}
+  - {at: "The distance from sea to sea", src: broll/pe17897477.mp4, from: 2, move: none, hold: "the 50-mile label reads over the Pacific entrance"}   # Bridge of the Americas
+  - {at: "But in the middle sits a ridge of hills", src: pd/yt_-5JNTIO6Ycw.mp4, from: 64, move: none}   # Culebra Cut through the hills
+  - {at: "and a river that floods", src: broll/pe29721230.mp4, from: 4, move: none}
+  - at: "Nicaragua was much wider"
+    page: illus
+    name: p_map
+    topo: world-atlas/countries-50m.json
+    object: countries
+    projection: mercator
+    fit: [[-87.8, 7.2], [-77.0, 13.6]]
+    wipe: 0.8
+    places:
+      - {name: Colon, ll: [-79.9, 9.35], label: "Colón", a: 0.6, color: teal, dx: 14, dy: -18, size: 44}
+      - {name: PanCity, ll: [-79.52, 8.97], label: "Panama City", a: 0.6, color: teal, dx: 14, dy: 34, size: 44}
+      - {name: Greytown, ll: [-83.70, 10.93], label: "Caribbean coast", a: "runs from the Caribbean coast", color: green, dx: 16, dy: 4, size: 44}
+      - {name: Brito, ll: [-86.0, 11.30], label: "Pacific", a: "the biggest lake in Central America", color: green, dx: -16, dy: 34, anchor: end, size: 44}
+      - {name: LakeLbl, ll: [-85.3, 12.05], label: "Lake Nicaragua", a: "up to Lake Nicaragua", color: blue, dot: false, dx: 0, dy: -30, size: 44}
+      - {name: RiverLbl, ll: [-84.25, 10.95], label: "San Juan River", a: "A river, the San Juan", color: blue, dot: false, dx: 0, dy: 50, size: 42}
+    routes:
+      - {legs: [Colon, [-79.75, 9.2], PanCity], color: teal, a: 0.9, dur: 1.0, w: 9, arrow: false, label: "≈ 50 mi", lx: 1500, ly: 760, la: 1.2, size: 54}
+      - {legs: [Greytown, [-84.0, 10.85], [-84.40, 11.02], [-84.77, 11.13]], color: blue, a: "A river, the San Juan", dur: 1.8, w: 8, arrow: false}
+      - {legs: [[-85.98, 11.95], [-85.90, 12.10], [-85.75, 12.12], [-85.45, 11.88], [-85.10, 11.75], [-84.85, 11.40], [-84.75, 11.15], [-84.80, 11.10], [-85.10, 11.12], [-85.50, 11.18], [-85.80, 11.43], [-85.95, 11.70], [-85.98, 11.95]], color: blue, a: "up to Lake Nicaragua", dur: 1.6, w: 6, arrow: false}
+      - {legs: [[-85.85, 11.40], Brito], color: green, a: "the biggest lake in Central America", dur: 0.8, w: 7, arrow: false}
+  - {at: "It’s so big it even has sharks", src: pd/yt_X5-bJ7-jMUQ.mp4, from: 60, crop: [0.12, 0, 0.76, 0.76], move: none, reuse: "Lake Nicaragua's shore, a third angle"}
+  - {at: "Freshwater bull sharks", src: pd/yt_jtdrmrnGinA.mp4, from: 517, box: "Río San Juan · the sharks' way in from the sea"}
+  - {at: "And from the far side of that lake", src: pd/yt_r0Hjwka5hmA.mp4, from: 186, move: none, reuse: "the same Pacific coast, the bay at San Juan del Sur", hold: "the line lands"}
+  - {at: "Nicaragua was also closer to the United States", src: broll/px30978.mp4, from: 2, move: none}   # New York
+  - {at: "so for American ships", src: pd/yt_V58j-xIeqDs.mp4, from: 32, crop: [0, 0.12, 0.88, 0.88], move: none}
+  - {at: "So it was a classic trade-off", src: pd/yt_-5JNTIO6Ycw.mp4, from: 65, move: none, reuse: "the cut through the hills again: Panama, short but hard", hold: "the trade-off labels read over it"}
+  - {at: "Nicaragua was long", src: pd/yt_X5-bJ7-jMUQ.mp4, from: 248, crop: [0.12, 0, 0.76, 0.76], move: none, reuse: "Lake Nicaragua: the route already water"}
+  - {at: "Think of it like getting across town", src: broll/pe40416436.mp4, from: 6, move: none}
+  - {at: "One way is a short shortcut over a steep hill", src: broll/pe40686506.mp4, from: 1, move: none}
+  - {at: "The other is a longer drive", src: broll/pe40416436.mp4, from: 1, move: none, reuse: "the same traffic from a second angle: the long drive"}
+  - {at: "on a highway someone else already built", src: pd/yt_TuKxeE5r8ho.mp4, from: 17, move: none}
+  # ---------------------------------------------------------------- chapter 2: the race begins
+  - {at: "And for most of the 1800s", page: chapter, n: 2, title: "The race begins"}
+  - {at: "When gold was discovered in California", src: broll/pe40458553.mp4, from: 1, move: none}
+  - {at: "thousands of people in the eastern United States", page: photo, src: archive/caravan_1850.jpg, frame: true, h: 900, zoom: 0.05}
+  - {at: "Crossing the continent by wagon took months", page: photo, src: archive/emigrants_plains.jpg, zoom: 0.06}
+  - {at: "So many took a ship south", page: photo, src: archive/colon_1905.jpg, zoom: 0.05}
+  - {at: "caught another ship north to San Francisco", src: broll/px30084.mp4, from: 3, move: none}
+  - {at: "Both countries became shortcuts", src: pd/yt_jtdrmrnGinA.mp4, from: 250.29, box: "Río San Juan, Nicaragua"}
+  - {at: "the businessman Cornelius Vanderbilt", page: photo, src: archive/vanderbilt.jpg, frame: true, h: 760, zoom: 0.04}
+  - {at: "ran a route with steamboats", src: pd/yt_B18j6RylcgI.mp4, from: 793.7, box: "Boats on the Río San Juan · Confidencial"}
+  - {at: "across the lake, and a short road", src: pd/yt_X5-bJ7-jMUQ.mp4, from: 6, crop: [0.12, 0, 0.76, 0.76], move: none, reuse: "the lake crossing itself, by ferry"}
+  - {at: "By the middle of 1852", src: broll/pe40458552.mp4, from: 1, move: none, hold: "the two distances read over it"}
+  - {at: "But Panama answered with steel", page: photo, src: archive/panama_rr_culebra.jpg, frame: true, h: 840, zoom: 0.05}
+  - {at: "the Panama Railroad opened", src: pd/loc_story.mp4, from: 179.7, box: "The Panama Railroad · archive film"}
+  - {at: "about 47 miles of track", src: pd/loc_story.mp4, from: 215.5, box: "The Panama Railroad · archive film"}
+  - {at: "It’s often called the first transcontinental", page: photo, src: archive/colon_1905.jpg, scale: 1.6, origin: "35% 60%", zoom: 0.05, reuse: "the Colón rail yard, pushed in"}
+  - {at: "14 years before the famous one", src: broll/pe4328886.mp4, from: 4, move: none}
+  - {at: "Keep that railroad in mind", page: photo, src: archive/panama_rr_culebra.jpg, scale: 1.5, origin: "50% 55%", zoom: 0.05, reuse: "the 1855 railroad engraving, closer"}
+  - {at: "Then came the first real attempt", page: photo, src: archive/delesseps_mansion.jpg, zoom: 0.05}
+  - {at: "a French company led by Ferdinand de Lesseps", page: photo, src: archive/delesseps.jpg, frame: true, h: 880, zoom: 0.04}
+  - {at: "the man behind the Suez Canal", page: photo, src: archive/delesseps_statue.jpg, zoom: 0.05}
+  - {at: "started digging in Panama", page: photo, src: archive/french_machinery2.jpg, zoom: 0.05}
+  - {at: "He wanted a canal at sea level", src: pd/loc_story.mp4, from: 1282.0, box: "The sea at Panama · archive film"}
+  - {at: "But Panama wasn’t the flat desert of Egypt", src: broll/pe9424782.mp4, from: 1, move: none}
+  - {at: "Landslides, floods", src: pd/loc_story.mp4, from: 1080.0, box: "Earth sliding into the cut · archive film", quick: "a rapid list of what wrecked the French"}
+  - {at: "malaria and yellow fever", src: broll/pe15598425.mp4, from: 1, move: none}
+  - {at: "After about nine years", page: photo, src: archive/french_machinery.jpg, zoom: 0.05}
+  - {at: "Roughly 20,000 people had died", page: photo, src: archive/french_boneyard.jpg, zoom: 0.05}
+  - {at: "To a lot of Americans", page: photo, src: archive/french_machinery.jpg, scale: 1.7, origin: "30% 45%", zoom: 0.05, reuse: "the abandoned French machine, pushed in"}
+  - {at: "Now, Nicaragua had its own false start", page: photo, src: archive/greytown_dredge1885.jpg, frame: true, h: 860, zoom: 0.05}
+  - {at: "near the Caribbean port of Greytown", page: photo, src: archive/greytown_1898.jpg, frame: true, h: 760, zoom: 0.04}
+  - {at: "It dredged the harbor", page: photo, src: archive/greytown_dredge1885.jpg, scale: 1.6, origin: "50% 40%", zoom: 0.05, reuse: "the 1880s dredge, pushed in"}
+  - {at: "cleared jungle", src: broll/pe38911394.mp4, from: 30, move: none, reuse: "the rainforest again, a later stretch"}
+  - {at: "Then a financial crisis hit in 1893", src: broll/px153458.mp4, from: 2, move: none}
+  - {at: "and the project collapsed", page: photo, src: archive/greytown_dredges.jpg, zoom: 0.05}
+  - {at: "So by the late 1890s", page: photo, src: archive/nic_proposed1899.jpg, frame: true, h: 900, zoom: 0.04}
+  - {at: "The French had left behind a railroad", src: pd/loc_story.mp4, from: 218.5, box: "The railroad and the French machinery · archive film", reuse: "the railroad past the rusting French machines"}
+  - {at: "a lot of digging", src: pd/loc_story.mp4, from: 786.4, box: "Culebra Cut · archive film", quick: "a list: railroad, digging, company"}
+  - {at: "and a company desperate to sell", page: photo, src: archive/delesseps_mansion.jpg, scale: 1.5, origin: "50% 45%", zoom: 0.05, reuse: "the French company's house in Colón"}
+  # ---------------------------------------------------------------- chapter 3: the price tag
+  - {at: "Around this time, the United States decided", page: chapter, n: 3, title: "The price tag"}
+  - {at: "built and controlled by Americans", src: broll/pe4961476.mp4, from: 14, move: none, reuse: "the Capitol: built and controlled by Congress"}
+  - {at: "for its trade and for its navy", src: pd/loc_story.mp4, from: 245.5, box: "US battleships · archive film"}
+  - {at: "So Congress set up a commission", page: photo, src: archive/walker.jpg, frame: true, h: 820, zoom: 0.04}
+  - {at: "to compare the routes", page: photo, src: archive/nic_ometepe1903.jpg, zoom: 0.05}
+  - {at: "In November 1901, the commission reported back", page: photo, src: archive/nic_proposed1899.jpg, scale: 1.7, origin: "50% 25%", zoom: 0.05, reuse: "the Nicaragua route map, pushed in"}
+  - {at: "And it picked Nicaragua", src: pd/yt_o-HM11UE8N0.mp4, from: 5.82, box: "Lake Nicaragua and Concepción volcano · Confidencial", reuse: "the lake and its volcano: the chosen route"}
+  - {at: "Why? Mostly because of the price tag", src: broll/px20857.mp4, from: 2, move: none}
+  - {at: "using the commission’s own estimates", src: broll/pe4393501.mp4, from: 5, move: none, reuse: "money close up: the estimates"}
+  - at: "Building a canal through Nicaragua"
+    page: illus
+    name: p_sum
+    title: "The commission’s estimates, 1901"
+    lh: 130
+    size: 74
+    rows:
+      - {t: "Nicaragua canal:", r: "$190m", color: green, rcolor: green, a: "through Nicaragua would cost", ra: "about $190 million"}
+      - {t: "Panama canal:", r: "$144m", a: "Building through Panama", ra: "about $144 million"}
+      - {t: "+ buy the French company:", r: "+ $109m", rcolor: red, a: "buy out the French company", ra: "about $109 million"}
+      - {t: "Panama total:", r: "$253m", rule: 900, color: teal, rcolor: teal, a: "So, $144 million plus", ra: "$253 million for Panama"}
+      - {t: "Panama costs more by", r: "$63m", rcolor: red, a: "That’s about $63 million more", ra: "$63 million more"}
+    box: [4]
+  - {at: "Case closed, right", page: photo, src: archive/senate_chamber2.jpg, zoom: 0.05}
+  - {at: "Remember that desperate French company", page: photo, src: archive/delesseps.jpg, frame: true, h: 880, zoom: 0.05}
+  - {at: "its Panama assets would be worth almost nothing", page: photo, src: archive/french_machinery2.jpg, scale: 2.0, origin: "60% 60%", zoom: 0.05, reuse: "the French machines rusting, closer still"}
+  - {at: "So in January 1902, it slashed its price", src: broll/pe855197.mp4, from: 1, move: none, hold: "the $40m label reads over it"}
+  - at: "Now do the math again"
+    page: illus
+    name: p_sum
+    title: "After the price cut, 1902"
+    lh: 130
+    size: 74
+    rows:
+      - {t: "Panama canal:", r: "$144m", a: "Now do the math again", ra: "$144 million plus"}
+      - {t: "+ the French company:", r: "+ $40m", rcolor: teal, a: "$144 million plus $40 million", ra: "plus $40 million"}
+      - {t: "Panama total:", r: "$184m", rule: 900, color: teal, rcolor: teal, a: "is $184 million", ra: "is $184 million"}
+      - {t: "Nicaragua:", r: "$190m", color: green, rcolor: green, a: "Suddenly, Panama was", ra: "cheaper than Nicaragua"}
+      - {t: "Sea to sea:", r: "49 mi  vs  184 mi", a: "About 49 miles", ra: "184 miles for the Nicaragua route"}
+    box: [2]
+  - {at: "Plus it came with a working railroad", src: pd/loc_story.mp4, from: 183.5, box: "The Panama Railroad · archive film", reuse: "the railroad: Panama’s bonus"}
+  - {at: "and years of French digging", src: pd/loc_story.mp4, from: 801.5, box: "Culebra Cut · archive film"}
+  - {at: "And Panama had two very effective salesmen", src: pd/loc_story.mp4, from: 253.6, box: "American politics, 1900s · archive film"}
+  - {at: "One was William Nelson Cromwell", page: photo, src: archive/cromwell.jpg, frame: true, h: 900, zoom: 0.04}
+  - {at: "The other was Philippe Bunau-Varilla", page: photo, src: archive/bunau_strait.jpg, frame: true, h: 900, zoom: 0.04}
+  - {at: "who had worked on the original canal", page: photo, src: archive/french_boneyard.jpg, scale: 1.3, origin: "40% 60%", zoom: 0.04}
+  - {at: "So both had a lot riding on Panama", src: pd/loc_story.mp4, from: 766.5, box: "The Panama route · archive film"}
+  - {at: "But they weren’t just selling hot air", src: pd/yt_mkxtTGygwMk.mp4, from: 403.72, crop: [0, 0, 0.86, 0.86], move: none}
+  - {at: "The Panama route had far fewer bends", src: pd/yt_-5JNTIO6Ycw.mp4, from: 44, move: none}
+  - at: "By one count at the time"
+    page: illus
+    name: p_bars
+    title: "Curves for ships to steer around"
+    unit: "a count from the time"
+    max: 95
+    items:
+      - {label: "Panama", value: 25, text: "25", color: teal, a: "25 curves in Panama"}
+      - {label: "Nicaragua", value: 82, text: "82", color: green, a: "curves in Panama"}
+  - {at: "And they argued that Panama had better harbors", src: pd/yt_Hvfc0KGI5Ps.mp4, from: 83, crop: [0.05, 0.08, 0.82, 0.82], box: "Ships at the Pacific entrance · AeroVisual", reuse: "the Pacific entrance, a later stretch"}
+  - {at: "Still, Congress didn’t switch that easily", src: pd/loc_tr_field.mp4, from: 20, box: "Washington crowds · 1902", reuse: "the 1902 film again, a later stretch"}
+  - {at: "Just days after the price cut", src: broll/pe6657747.mp4, from: 9, move: none, hold: "the 308–2 vote reads over it"}
+  - {at: "Nicaragua had powerful supporters", page: photo, src: archive/cartoon_canal_situation.jpg, scale: 1.6, origin: "50% 35%", zoom: 0.05, reuse: "the Nicaragua canal treaty cartoon, pushed in"}
+  - {at: "and many people had spent decades", page: photo, src: archive/nic_ometepe1903.jpg, scale: 1.5, origin: "55% 50%", zoom: 0.05, reuse: "the Nicaragua canal route, 1903"}
+  - {at: "Soon after, though, the commission changed", src: pd/loc_story.mp4, from: 549.4, box: "The Panama route · archive film"}
+  # ---------------------------------------------------------------- chapter 4: the volcano stamp
+  - {at: "So the fight moved to the Senate", page: chapter, n: 4, title: "The volcano stamp"}
+  - {at: "On May 8, 1902, a volcano called Mount Pelée", page: photo, src: archive/pelee_eruption.jpg, frame: true, h: 720, zoom: 0.05}
+  - {at: "on the Caribbean island of Martinique", src: pd/yt_JFjSRhNYKCo.mp4, from: 102, move: none}   # Mont Pelée under cloud today
+  - {at: "It destroyed the town of Saint-Pierre", page: photo, src: archive/stpierre_before.jpg, zoom: 0.05}
+  - {at: "in minutes", page: photo, src: archive/stpierre_streets.jpg, zoom: 0.05}
+  - {at: "and killed around 30,000 people", page: photo, src: archive/stpierre_cathedral.jpg, frame: true, h: 900, zoom: 0.04}
+  - {at: "Suddenly, everyone was thinking about volcanoes", page: photo, src: archive/pelee_column.jpg, frame: true, h: 720, zoom: 0.05}
+  - {at: "And Nicaragua has a lot of them", src: pd/yt_PqAgAC7e0qg.mp4, from: 7, box: "Masaya volcano, Nicaragua"}
+  - {at: "Supporters of the Nicaragua route insisted", src: pd/yt_o-HM11UE8N0.mp4, from: 28.21, box: "Concepción volcano · Lake Nicaragua", reuse: "the lake volcano again, a later stretch", hold: "the volcano smokes while they insist"}
+  - {at: "That’s when Bunau-Varilla remembered a stamp", page: photo, src: archive/bunau_strait.jpg, scale: 1.8, origin: "50% 28%", zoom: 0.05, reuse: "Bunau-Varilla's face"}
+  - {at: "Nicaragua had issued it in 1900", page: photo, src: archive/stamp_only.jpg, frame: true, h: 860, zoom: 0.04, reuse: "the stamp itself, the story's centre"}
+  - {at: "It showed a steam train", page: photo, src: archive/stamp_train.jpg, frame: true, h: 860, zoom: 0.05}
+  - {at: "the volcano Momotombo", page: photo, src: archive/stamp_volcano.jpg, frame: true, h: 860, zoom: 0.06}
+  - {at: "with smoke rising from the top", src: pd/yt_WKc-vxjaiqY.mp4, from: 2, move: push}   # Momotombo today
+  - {at: "According to his own account", page: photo, src: archive/bv_title.jpg, frame: true, h: 960, zoom: 0.03}
+  - {at: "he went to stamp dealers in Washington", src: broll/pe6657747.mp4, from: 1, move: none, reuse: "stamps under a magnifier: the dealers"}
+  - {at: "bought enough for every senator", src: broll/pe6657743.mp4, from: 14, move: none, reuse: "a stack of stamps: enough for every senator"}
+  - {at: "Then he mailed them out", src: broll/pe6306128.mp4, from: 1, move: none, quick: "a beat on the letters"}
+  - {at: "each with a little note", page: photo, src: archive/stamp_page.jpg, scale: 1.4, origin: "50% 75%", zoom: 0.04, reuse: "his caption under the stamp"}
+  - {at: "In other words", page: photo, src: archive/stamp.jpg, frame: true, h: 820, zoom: 0.04}
+  - {at: "On June 19, 1902, the Senate voted", page: photo, src: archive/senate_chamber.jpg, zoom: 0.05}
+  - {at: "Soon after, Congress agreed", src: pd/loc_story.mp4, from: 407.4, box: "The Spooner Act, 1902 · archive film"}
+  - {at: "and President Theodore Roosevelt signed the law", src: pd/loc_story.mp4, from: 395.8, box: "Theodore Roosevelt · archive film", speed: 0.9}
+  - {at: "There was a condition, though", src: pd/yt_B18j6RylcgI.mp4, from: 630.35, speed: 0.84, box: "Lake Nicaragua · Confidencial"}
+  - {at: "the canal would go to Nicaragua after all", page: photo, src: archive/greytown_1900.jpg, scale: 1.3, origin: "50% 50%", zoom: 0.05, reuse: "Nicaragua in 1900: the fallback"}
+  - {at: "So, did a postage stamp decide", page: photo, src: archive/stamp.jpg, scale: 1.3, origin: "50% 35%", zoom: 0.05}
+  - {at: "Historians still debate", src: broll/pe11765182.mp4, from: 9, move: none, reuse: "old books again: the historians"}
+  - {at: "The price cut, the shorter route", src: pd/loc_story.mp4, from: 228.85, box: "The Panama Railroad · archive film", reuse: "the railroad: one of the real arguments", hold: "the four reasons build over it"}
+  - {at: "The stamp was more like the last push", page: photo, src: archive/pelee_column.jpg, scale: 1.4, origin: "50% 40%", zoom: 0.05, reuse: "the eruption: the push"}
+  - {at: "But it’s a great reminder", src: broll/px198898.mp4, from: 3, move: none, hold: "the meeting while the lesson lands"}
+  - {at: "Timing and fear matter too", src: pd/yt_PqAgAC7e0qg.mp4, from: 13, box: "Masaya volcano, Nicaragua", reuse: "the lava lake: the fear"}
+  # ---------------------------------------------------------------- chapter 5: a country for a canal
+  - {at: "And Panama still wasn’t a done deal", page: chapter, n: 5, title: "A country for a canal"}
+  - {at: "It was a province of Colombia", src: pd/loc_story.mp4, from: 423.3, box: "Soldiers on the isthmus · archive film"}
+  - {at: "In January 1903, the United States signed a treaty", page: photo, src: archive/john_hay2.jpg, frame: true, h: 900, zoom: 0.04}
+  - {at: "Colombia would get $10 million", src: broll/px20857.mp4, from: 10, move: none, reuse: "the dollars again, a different moment", hold: "the offer reads over it"}
+  - {at: "But in August, Colombia’s Senate rejected it", page: photo, src: archive/cartoon_revolution.jpg, frame: true, h: 920, zoom: 0.03, reuse: "the whole cartoon: Colombia's refusal"}
+  - {at: "Many Colombians felt the money was too low", src: broll/pe19593286.mp4, from: 2, move: none}   # Bogotá
+  - {at: "giving up too much control", src: broll/pe19593286.mp4, from: 10, move: none, reuse: "Bogotá again: Colombia’s own land"}
+  - {at: "So, was it back to Nicaragua", src: pd/yt_r0Hjwka5hmA.mp4, from: 75, move: none, reuse: "Nicaragua's coast, the question"}
+  - {at: "In Panama, many people had wanted independence", src: pd/loc_tr_arrive.mp4, from: 20, box: "Panama City · 1906 film"}
+  - {at: "and they really didn’t want to lose the canal", src: pd/loc_story.mp4, from: 569.0, box: "Panama City crowds · archive film"}
+  - {at: "Bunau-Varilla helped connect them with Washington", page: photo, src: archive/cromwell.jpg, scale: 1.3, origin: "50% 30%", zoom: 0.05, reuse: "Cromwell, the other Panama lobbyist, at work in Washington"}
+  - {at: "On November 3, 1903, Panama declared independence", src: broll/pe3845561.mp4, from: 20, box: "Panama's flag over Panama City", reuse: "the flag again: the day of independence", hold: "the date reads over the flag"}
+  - {at: "American warships were waiting", src: pd/loc_story.mp4, from: 245.5, box: "US warships · archive film", reuse: "the warships themselves"}
+  - {at: "and Colombian troops couldn’t easily reach", src: broll/pe29721230.mp4, from: 40, move: none, reuse: "the roadless jungle river in the way"}
+  - {at: "Three days later, the United States recognized", page: photo, src: archive/cartoon_revolution.jpg, scale: 1.6, origin: "50% 30%", zoom: 0.05, reuse: "Uncle Sam and the new Panama, 1903"}
+  - {at: "And here’s the strangest part", page: photo, src: archive/bunau_varilla.jpg, frame: true, h: 900, zoom: 0.04}
+  - {at: "a treaty was signed giving the United States", page: photo, src: archive/john_hay.jpg, frame: true, h: 820, zoom: 0.04}
+  - {at: "Panama got $10 million", src: broll/pe856668.mp4, from: 2, move: none, hold: "the treaty terms read over it"}
+  - {at: "And the man who signed on Panama’s behalf", page: photo, src: archive/bunau_varilla.jpg, scale: 1.4, origin: "50% 30%", zoom: 0.05, reuse: "Bunau-Varilla, closer: the signer"}
+  - {at: "That strip became the Panama Canal Zone", src: pd/loc_story.mp4, from: 1379.9, box: "The Canal Zone · archive film", hold: "the Canal Zone named over it"}
+  - {at: "And many Panamanians resented it", src: pd/loc_story.mp4, from: 602.6, box: "Panama City, 1906 · archive film"}
+  - {at: "The United States started building in 1904", src: pd/loc_story.mp4, from: 731.1, box: "Canal workers, 1900s · archive film"}
+  - {at: "This time, it learned from the French", page: photo, src: archive/tr_shovel.jpg, zoom: 0.05}
+  - {at: "Instead of a sea-level canal, it built locks", page: photo, src: archive/gatun_gates.jpg, zoom: 0.05}
+  - {at: "giant water elevators", src: pd/loc_finished.mp4, from: 377.6, box: "Gatún Locks, 1919 · archive film"}
+  - {at: "Remember those from our very first episode", src: pd/yt_ehbwaovTblw.mp4, from: 86, move: none}   # water churning in a lock
+  - {at: "Their size went on to set the limit", src: pd/yt_ehbwaovTblw.mp4, from: 50, move: none, reuse: "a Panamax ship filling the lock: the size limit"}
+  - {at: "for about a hundred years", src: pd/yt_-5JNTIO6Ycw.mp4, from: 18, move: none}
+  - {at: "The builders also fought the mosquitoes", src: pd/loc_story.mp4, from: 477.9, box: "Anti-mosquito gangs · archive film"}
+  - {at: "which made a huge difference", src: pd/loc_story.mp4, from: 515.6, box: "Oiling breeding grounds · archive film"}
+  - {at: "On August 15, 1914, the Panama Canal opened", src: pd/loc_story.mp4, from: 1493.2, box: "The first boats through Miraflores · archive film", hold: "the opening date reads"}
+  - {at: "It cost the United States around $375 million", page: photo, src: archive/culebra_south.jpg, zoom: 0.05}
+  - {at: "And it came at a terrible human price", src: pd/loc_story.mp4, from: 1073.2, box: "Canal workers · archive film"}
+  - {at: "Officially, 5,609 workers died", src: pd/loc_story.mp4, from: 1004.6, box: "Digging Culebra Cut · archive film", hold: "the death toll reads over the dig"}
+  - {at: "about 4,500 of them from the Caribbean islands", src: pd/loc_story.mp4, from: 963.6, box: "West Indian canal workers · archive film"}
+  # ---------------------------------------------------------------- chapter 6: Nicaragua's consolation prize
+  - {at: "So, what happened to Nicaragua", src: pd/yt_X5-bJ7-jMUQ.mp4, from: 11.05, crop: [0.12, 0, 0.76, 0.76], move: none, reuse: "Lake Nicaragua: back to Nicaragua"}
+  - {at: "Here’s a twist most people have never heard of", page: chapter, n: 6, title: "The canal nobody built"}
+  - {at: "Just ten days before the Panama Canal opened", src: pd/loc_finished.mp4, from: 447.4, box: "The finished canal · archive film"}
+  - {at: "on August 5, 1914", page: photo, src: archive/bryan.jpg, frame: true, h: 920, zoom: 0.04}
+  - {at: "this time with Nicaragua", page: photo, src: archive/chamorro.jpg, frame: true, h: 920, zoom: 0.04}
+  - {at: "It paid Nicaragua $3 million", src: broll/pe8369983.mp4, from: 1, move: none, hold: "the $3m label reads over it"}
+  - {at: "But the United States had no plan to build it", src: pd/yt_jtdrmrnGinA.mp4, from: 495, box: "A Nicaragua canal route on the map · Confidencial"}
+  - {at: "It had just finished one in Panama", src: pd/loc_finished.mp4, from: 772.6, box: "A ship in the new locks · archive film"}
+  - {at: "The point was to make sure", src: pd/loc_finished.mp4, from: 549, box: "Gatún Lake · archive film"}
+  - {at: "It’s a bit like opening a coffee shop", src: broll/pe854110.mp4, from: 2, move: none}
+  - {at: "then buying the empty building", src: broll/pe38716469.mp4, from: 1, move: push}
+  - {at: "just so no other coffee shop can move in", src: broll/pe6683370.mp4, from: 2, move: none}
+  - {at: "And Nicaragua didn’t even get to keep", src: pd/yt_TuKxeE5r8ho.mp4, from: 60, move: none, reuse: "Nicaragua's streets again, further on"}
+  - {at: "Much of it went straight to paying off", src: broll/pe4393501.mp4, from: 1, move: none, reuse: "money counted out to creditors"}
+  - {at: "The treaty wasn’t cancelled until 1970", src: broll/pe5916730.mp4, from: 3, move: none}
+  - {at: "Meanwhile, Panama spent most of the twentieth century", src: pd/loc_finished.mp4, from: 634.1, box: "The Canal Zone town · archive film", hold: "the long fight told over the Zone town"}
+  - {at: "In 1977, US President Jimmy Carter", src: pd/yt_Jua1KhO-Awc.mp4, from: 11.86, crop: [0.1, 0, 0.78, 0.78], box: "Torrijos–Carter Treaties signed, 1977 · Panama Canal Authority"}
+  - {at: "General Omar Torrijos, signed treaties", page: photo, src: archive/torrijos_carter.jpg, zoom: 0.04}
+  - {at: "And at noon on December 31, 1999", src: pd/yt_Jua1KhO-Awc.mp4, from: 25, box: "The handover, 1999 · Panama Canal Authority", reuse: "a later part of the anniversary film: the handover"}
+  - {at: "Panama finally took full control", src: pd/yt_Jua1KhO-Awc.mp4, from: 31.26, box: "Panama celebrates, 31 December 1999 · Panama Canal Authority", reuse: "the celebration, a third moment of the film"}
+  # ---------------------------------------------------------------- chapter 7: the money machine
+  - {at: "Since then, the canal has been run by Panama’s own", page: chapter, n: 7, title: "The money machine"}
+  - {at: "In 2016, it opened a new, much bigger set of locks", src: pd/yt_iT3G5qmX6EI.mp4, from: 47, box: "The first transit of the new locks, 26 June 2016 · Panama Canal Authority"}
+  - {at: "And today, it’s a money machine", src: pd/yt_kWrLidIySO8.mp4, from: 45, box: "The new locks and their water-saving basins · Panama Canal Authority"}
+  - {at: "In the fiscal year that ended in September 2026", page: photo, frame: true, zoom: 0.03, h: 640, src: archive/n_acp_pr.png, box: "Panama Canal Authority · 21 October 2026"}
+  - {at: "and brought in about $6.6 billion", page: photo, frame: true, zoom: 0.03, h: 560, src: archive/n_acp2026.png, box: "gCaptain · 21 October 2026"}
+  - {at: "Now, revenue isn’t profit", src: pd/yt_ehbwaovTblw.mp4, from: 4, move: none}
+  - {at: "But the year before, the canal paid almost $3 billion", page: photo, frame: true, zoom: 0.03, h: 520, src: archive/n_treasury.png, box: "gCaptain · 17 December 2025"}
+  - {at: "That’s a little over 3%", src: pd/yt_Agc8Sm67REM.mp4, from: 2, move: none, hold: "the 3% label reads over Panama City"}
+  - {at: "And the canal pulled other businesses in", src: pd/yt_Hvfc0KGI5Ps.mp4, from: 33, crop: [0.05, 0.08, 0.82, 0.82], box: "Container yards beside the new locks · AeroVisual"}
+  - {at: "Ports, shipping services", src: broll/pe17897477.mp4, from: 12, move: none, reuse: "the Bridge of the Americas and the Balboa port side", quick: "a rapid list: ports, shipping"}
+  - {at: "logistics, banking", src: broll/pe33857389.mp4, from: 2, move: none}
+  - {at: "Remember how Greece built a whole cluster", src: broll/px32052.mp4, from: 3, move: none}
+  - {at: "Panama built one around being the place", src: pd/yt_-5JNTIO6Ycw.mp4, from: 118, move: none, hold: "ships passing through while the line lands", reuse: "Miraflores again: where the world’s ships pass"}
+  - at: "Now, let’s compare"
+    page: illus
+    name: p_bars
+    title: "Output per person, 2024"
+    unit: "World Bank, current US$"
+    max: 21000
+    items:
+      - {label: "Panama", value: 19100, text: "$19,100", color: teal, a: "in Panama was about"}
+      - {label: "Nicaragua", value: 2850, text: "$2,850", color: green, a: "In Nicaragua, it was about"}
+  - {at: "That’s almost seven times higher", page: photo, frame: true, zoom: 0.03, h: 600, src: archive/n_fred_pa.png, box: "World Bank data via FRED · GDP per capita, Panama"}
+  - {at: "But careful", page: photo, frame: true, zoom: 0.03, h: 600, src: archive/n_fred_ni.png, box: "World Bank data via FRED · GDP per capita, Nicaragua"}
+  - {at: "Nicaragua went through decades of foreign intervention", src: broll/pe3907787.mp4, from: 0.5, move: none, hold: "the four words build over Managua"}
+  - {at: "Panama had its own hard times too", src: broll/pe17897476.mp4, from: 1, move: none, hold: "the two labels read over Panama City"}
+  - {at: "Lots of things shaped both countries", src: pd/yt_dIFPg-IyPyU.mp4, from: 5, box: "A parade in Bluefields, Nicaragua"}
+  - {at: "But it’s hard to tell Panama’s story without the canal", src: broll/pe41329485.mp4, from: 3, move: none}   # a locomotive at Miraflores
+  # ---------------------------------------------------------------- chapter 8: Nicaragua tries again
+  - {at: "Now, you might ask", src: broll/pe15446203.mp4, from: 2, move: none, hold: "the question asked over Panama City"}
+  - {at: "and the biggest ships are too large for it anyway", src: pd/yt_V58j-xIeqDs.mp4, from: 80, crop: [0, 0.12, 0.88, 0.88], move: none, reuse: "a big ship from above, a later stretch"}
+  - {at: "why didn’t Nicaragua just build its own canal later", page: chapter, n: 8, title: "Nicaragua tries again"}
+  - {at: "Well, for most of the twentieth century, it couldn’t", src: pd/yt_B18j6RylcgI.mp4, from: 626.9, speed: 0.9, box: "Lake Nicaragua · Confidencial", reuse: "the lake again, a neighbouring shot"}
+  - {at: "Remember that 1914 treaty", page: photo, src: archive/bryan.jpg, scale: 1.4, origin: "45% 30%", zoom: 0.05, reuse: "Bryan again: the 1914 treaty"}
+  - {at: "Until 1970, the exclusive rights", src: pd/yt_jtdrmrnGinA.mp4, from: 297, box: "Possible canal routes · Confidencial", reuse: "a second route map from the same report"}
+  - {at: "And after that came the turmoil", src: pd/yt_aQWAOLLYYgQ.mp4, from: 38, box: "Protest in Nicaragua · Confidencial", reuse: "a later moment of the same protest"}
+  - {at: "But in June 2013, Nicaragua finally went for it", src: pd/yt_GGB7iV68YAk.mp4, from: 722, box: "HKND's canal route · Confidencial"}
+  - {at: "Its National Assembly gave", src: pd/yt_jtdrmrnGinA.mp4, from: 187, box: "Nicaragua’s National Assembly · Confidencial", reuse: "the assembly scene from the same report", quick: "a beat on the assembly"}
+  - {at: "a Hong Kong company called HKND", src: broll/pe37760048.mp4, from: 2, move: none}
+  - {at: "a 50-year concession", src: broll/pe40449672.mp4, from: 1, move: none, hold: "the 50 + 50 years label reads"}
+  - {at: "The company was led by Wang Jing", page: photo, frame: true, zoom: 0.03, h: 560, src: archive/n_wang.png, box: "Financial Advisor / Bloomberg News · October 2015"}
+  - at: "The plan was huge"
+    page: illus
+    name: p_map
+    topo: world-atlas/countries-50m.json
+    object: countries
+    projection: mercator
+    fit: [[-87.8, 10.3], [-83.0, 13.3]]
+    wipe: 0.8
+    places:
+      - {name: PuntaGorda, ll: [-83.80, 11.50], label: "Caribbean", a: "The plan was huge", color: green, dx: 14, dy: -16, size: 44}
+      - {name: Brito, ll: [-86.0, 11.30], label: "Pacific", a: "The plan was huge", color: green, dx: -16, dy: 34, anchor: end, size: 44}
+    routes:
+      - {legs: [[-85.98, 11.95], [-85.90, 12.10], [-85.75, 12.12], [-85.45, 11.88], [-85.10, 11.75], [-84.85, 11.40], [-84.75, 11.15], [-84.80, 11.10], [-85.10, 11.12], [-85.50, 11.18], [-85.80, 11.43], [-85.95, 11.70], [-85.98, 11.95]], color: blue, a: 0.5, dur: 1.4, w: 5, arrow: false}
+      - {legs: [Brito, [-85.85, 11.45], [-85.30, 11.55], [-84.95, 11.70], [-84.40, 11.75], PuntaGorda], color: red, a: "About 173 miles long", dur: 2.6, w: 9, arrow: false, label: "≈ 173 mi", lx: 1300, ly: 360, la: "About 173 miles", size: 58}
+    notes:
+      - {t: "65 mi dredged through the lake", x: 640, y: 860, color: blue, a: "about 65 miles of it dredged", size: 52}
+      - {t: "3 × the Panama Canal", x: 1240, y: 430, color: red, a: "more than three times the length", size: 50}
+  - {at: "The company said it would take ships", src: pd/yt_V58j-xIeqDs.mp4, from: 44, crop: [0, 0.12, 0.88, 0.88], move: none, reuse: "a giant ship's deck from above", hold: "the line lands"}
+  - at: "A TEU is one standard twenty-foot container"
+    page: illus
+    name: p_teu
+  - {at: "That’s far bigger than the ships Panama’s new locks", src: pd/yt_7BiUOB1lHCM.mp4, from: 5, box: "A Neopanamax ship in the new locks · Panama Canal Authority", reuse: "a giant ship squeezing through the new locks"}
+  - {at: "Estimated cost", src: broll/px153458.mp4, from: 4, move: none, reuse: "a pile of money: $40–50 billion", hold: "the cost label reads"}
+  - {at: "On December 22, 2014, there was a groundbreaking", src: pd/yt_B18j6RylcgI.mp4, from: 718.55, speed: 0.92, box: "HKND’s canal launch · Confidencial", hold: "the date reads over the launch"}
+  - {at: "But digging on the canal itself never started", src: pd/yt_B18j6RylcgI.mp4, from: 164.2, box: "HKND’s planned route · Confidencial"}
+  - {at: "First, money", src: broll/pe855197.mp4, from: 6, move: none, reuse: "money falling: first, money", hold: "the line lands"}
+  - {at: "And in 2015, China’s stock market crashed", src: broll/pe41165818.mp4, from: 1, move: none, hold: "Shanghai while the crash is told"}
+  - at: "According to Bloomberg’s billionaires index"
+    page: illus
+    name: p_bars
+    title: "Wang Jing’s fortune"
+    unit: "Bloomberg Billionaires Index"
+    max: 11.5
+    items:
+      - {label: "peak, 2015", value: 10.2, text: "$10.2bn", color: teal, a: "from about $10.2 billion"}
+      - {label: "after the crash", value: 1.1, text: "$1.1bn", color: red, a: "to about $1.1 billion"}
+  - at: "Second, the math"
+    page: illus
+    name: p_sum
+    title: "Round numbers, for illustration"
+    lh: 140
+    size: 76
+    rows:
+      - {t: "borrow:", r: "$50bn", a: "Say you borrow", ra: "$50 billion"}
+      - {t: "× interest:", r: "6%", a: "at 6% interest", ra: "at 6% interest"}
+      - {t: "interest a year:", r: "$3bn", rule: 900, rcolor: red, a: "That’s $3 billion a year", ra: "That’s $3 billion a year"}
+      - {t: "all of Panama, 2026:", r: "$6.6bn", color: teal, rcolor: teal, a: "the entire Panama Canal brought in", ra: "about $6.6 billion in 2026"}
+    box: [2]
+  - {at: "A brand-new canal would have to steal", src: pd/yt_mkxtTGygwMk.mp4, from: 549, crop: [0, 0, 0.86, 0.86], move: none, hold: "ships streaming through Panama"}
+  - {at: "And third, the land and the lake", src: pd/yt_B18j6RylcgI.mp4, from: 818.0, box: "Lake Nicaragua · Confidencial"}
+  - {at: "Lake Nicaragua is the biggest freshwater lake", src: pd/yt_X5-bJ7-jMUQ.mp4, from: 164, crop: [0.12, 0, 0.76, 0.76], move: none, reuse: "the lake with its volcano"}
+  - {at: "Critics warned that dredging it could damage", src: pd/yt_o-HM11UE8N0.mp4, from: 47, box: "Lake Nicaragua's shore · Confidencial", reuse: "the lake's water and shore"}
+  - {at: "and farmers, Indigenous and Afro-descendant", src: pd/yt_B18j6RylcgI.mp4, from: 119.25, speed: 0.79, box: "Farmers march against the canal · Confidencial"}
+  - {at: "protested against losing their land", src: pd/yt_aQWAOLLYYgQ.mp4, from: 28, box: "Protest in Obrajuelo · Confidencial"}
+  - {at: "In 2018, the company closed its offices", src: broll/pe37760048.mp4, from: 7, move: none, reuse: "Hong Kong again: where HKND sat"}
+  - {at: "And in May 2024, Nicaragua cancelled the concession", src: pd/yt_B18j6RylcgI.mp4, from: 611.5, box: "Lake Nicaragua · Confidencial", hold: "the line lands"}
+  - {at: "Then, just six months later, President Daniel Ortega", page: photo, frame: true, zoom: 0.03, h: 760, src: archive/n_confid.png, box: "Confidencial · November 2024"}
+  - at: "About 275 miles long"
+    page: illus
+    name: p_map
+    topo: world-atlas/countries-50m.json
+    object: countries
+    projection: mercator
+    fit: [[-87.8, 10.3], [-83.0, 13.3]]
+    wipe: 0.7
+    places:
+      - {name: Corinto, ll: [-87.17, 12.48], label: "Corinto", a: "to the Pacific port of Corinto", color: orange, dx: 0, dy: -30, size: 46}
+      - {name: Managua, ll: [-86.40, 12.30], label: "Lake Managua", a: "through Lake Managua", color: blue, dot: false, dx: 0, dy: 70, size: 44}
+      - {name: LakeN, ll: [-85.3, 11.6], label: "Lake Nicaragua", a: 0.6, color: grey, dot: false, dx: 0, dy: 0, size: 38}
+      - {name: Bluefields, ll: [-83.77, 12.01], label: "Bluefields", a: "at Bluefields on the Caribbean", color: orange, dx: -18, dy: 44, anchor: end, size: 46}
+    routes:
+      - {legs: [[-86.78, 12.38], [-86.60, 12.48], [-86.35, 12.45], [-86.15, 12.30], [-86.25, 12.15], [-86.55, 12.13], [-86.75, 12.22], [-86.78, 12.38]], color: blue, a: 0.5, dur: 1.0, w: 5, arrow: false}
+      - {legs: [[-85.98, 11.95], [-85.90, 12.10], [-85.75, 12.12], [-85.45, 11.88], [-85.10, 11.75], [-84.85, 11.40], [-84.75, 11.15], [-84.80, 11.10], [-85.10, 11.12], [-85.50, 11.18], [-85.80, 11.43], [-85.95, 11.70], [-85.98, 11.95]], color: grey, a: 0.5, dur: 1.0, w: 4, arrow: false}
+      - {legs: [Bluefields, [-84.6, 12.25], [-85.5, 12.30], [-86.25, 12.30], [-86.6, 12.30], Corinto], color: orange, a: "from a planned deep-water port", dur: 3.4, w: 9, arrow: false, label: "≈ 275 mi", lx: 980, ly: 330, la: "About 275 miles", size: 58}
+    notes:
+      - {t: "the 2013 plan: ≈ 173 mi", x: 980, y: 880, color: grey, a: "half as long again", size: 46}
+  - {at: "The government has since signed deals", page: photo, frame: true, zoom: 0.03, h: 600, src: archive/n_merco.png, box: "MercoPress · 19 November 2024"}
+  - {at: "But as of late 2026", src: pd/yt_dIFPg-IyPyU.mp4, from: 10.23, box: "Bluefields, on Nicaragua's Caribbean coast", reuse: "Bluefields itself, still no canal", hold: "Bluefields while the status is told"}
+  - {at: "Critics say a route that long", src: pd/yt_UZ971FEJ1kw.mp4, from: 16.5, speed: 0.6, crop: [0, 0.14, 0.86, 0.86], box: "The port of Corinto, Nicaragua", reuse: "Corinto, the route’s Pacific end", hold: "the line lands"}
+  # ---------------------------------------------------------------- chapter 9: a permanent win?
+  - {at: "So, is Panama’s win permanent", page: chapter, n: 9, title: "A permanent win?"}
+  - {at: "Remember those locks", src: pd/yt_kWrLidIySO8.mp4, from: 9, box: "Water filling the new locks · Panama Canal Authority", reuse: "the locks filling: the water they need"}
+  - {at: "They run on fresh water from a rain-fed lake", src: pd/yt_285D9n4dA04.mp4, from: 175, move: none, reuse: "Gatún Lake from a ship, later in the crossing"}
+  - {at: "In 2023 and 2024, a severe drought", src: broll/pe37533724.mp4, from: 3, move: none}
+  - {at: "forced the canal to limit traffic", src: pd/yt_V58j-xIeqDs.mp4, from: 74, crop: [0, 0.12, 0.88, 0.88], move: none, reuse: "ships waiting at anchor"}
+  - at: "In the 2024 fiscal year"
+    page: illus
+    name: p_bars
+    title: "Ships through the canal per day"
+    unit: "Panama Canal Authority averages"
+    max: 38
+    items:
+      - {label: "FY2024 (drought)", value: 27, text: "27", color: red, a: "it averaged just 27"}
+      - {label: "FY2025", value: 33, text: "33", color: teal, a: "The next year"}
+  - {at: "Panama is now planning a new reservoir", src: pd/yt__gcisczyMB8.mp4, from: 19, box: "The Río Indio reservoir site · Panama Canal Authority", hold: "the reservoir site while it is explained"}
+  - {at: "So, what’s the big lesson here", src: pd/yt_285D9n4dA04.mp4, from: 231, move: none, reuse: "the crossing continues: the lesson"}
+  - {at: "Geography gets you into the race", src: pd/yt_r0Hjwka5hmA.mp4, from: 105, move: none, reuse: "Nicaragua’s coast from the air"}
+  - {at: "It doesn’t guarantee you win", src: pd/yt_r0Hjwka5hmA.mp4, from: 225, move: none, reuse: "Nicaragua's coast, one more view"}
+  - {at: "Nicaragua didn’t lose because its route was impossible", src: pd/yt_o-HM11UE8N0.mp4, from: 53, box: "Lake Nicaragua · Confidencial", reuse: "the lake and volcano, a final look"}
+  - {at: "For decades, it was the favorite", page: photo, src: archive/greytown_1900.jpg, frame: true, h: 820, zoom: 0.04}
+  - {at: "Panama won because it became cheaper", src: pd/loc_finished.mp4, from: 486, box: "A ship in the locks, 1919 · archive film", reuse: "a later ship in the same 1919 lock sequence"}
+  - {at: "at exactly the moment the decision was made", src: pd/yt_Hvfc0KGI5Ps.mp4, from: 67.1, crop: [0.05, 0.08, 0.82, 0.82], box: "The Panama Canal today · AeroVisual", reuse: "the canal the decision built"}
+  - {at: "And once a trade route is built", src: broll/px23544.mp4, from: 14, move: none, reuse: "the port from above again: things grow around a route"}
+  - {at: "banks and entire economies grow around it", src: broll/pe15446203.mp4, from: 14, move: none, reuse: "Panama City's skyline, later"}
+  - {at: "That makes it incredibly hard for a rival", src: pd/yt_mkxtTGygwMk.mp4, from: 153, crop: [0, 0, 0.86, 0.86], move: none}
+  - {at: "to start from zero a century later", src: broll/pe17897476.mp4, from: 4, move: none, reuse: "Panama City built around the canal"}
+  - {at: "One tiny stamp didn’t dig a canal", page: photo, src: archive/stamp_train.jpg, scale: 1.0, frame: true, h: 860, zoom: 0.05, reuse: "the stamp, one last time"}
+  - {at: "But it helped tip a decision", src: pd/loc_story.mp4, from: 1610.3, box: "Ships through the new canal · archive film"}
+  - {at: "that shaped two countries", src: pd/loc_finished.mp4, from: 549, box: "Gatún Lake · archive film", reuse: "Gatún Lake again"}
+  - {at: "So, imagine you’re a big investor today", src: broll/px198898.mp4, from: 14, move: none, reuse: "a pitch meeting"}
+  - {at: "and someone pitches you a brand-new canal", src: pd/yt_JjuJy7ckeBU.mp4, from: 62.96, box: "Nicaragua's new canal map · Confidencial"}
+  - {at: "for the world’s biggest ships", src: pd/yt_V58j-xIeqDs.mp4, from: 98, crop: [0, 0.12, 0.88, 0.88], move: none, reuse: "a giant tanker from above"}
+  - {at: "Would you put your money in, or stick with Panama", src: pd/yt_285D9n4dA04.mp4, from: 371, move: none, reuse: "the Panama locks from the deck"}
+  - {at: "Let me know in the comments", src: pd/yt_285D9n4dA04.mp4, from: 456, move: none, reuse: "the crossing ends at sunset", hold: "the closing ship at sunset"}
+  - {at: "please like and subscribe", src: pd/yt_V58j-xIeqDs.mp4, from: 117.42, crop: [0, 0.12, 0.88, 0.88], move: none, reuse: "a ship heads out to open sea: the end"}
+
+text:
+  - {at: "In 1902, every member", dur: 2.6, kind: label, text: "*1902*", sub: "Washington, D.C."}
+  - {at: "voted 308 to 2", dur: 3.2, kind: big, text: "308–2", sub: "HOUSE VOTE FOR NICARAGUA"}
+  - {at: "The distance from sea to sea", dur: 3.4, kind: big, text: "≈ 50 mi", sub: "SEA TO SEA ACROSS PANAMA"}
+  - {at: "So it was a classic trade-off", until: ">much of the route was already water", kind: chips, items: [{t: "Panama: short but hard", a: "Panama was short"}, {t: "Nicaragua: long, mostly water", a: "Nicaragua was long"}]}
+  - {at: "Freshwater bull sharks", dur: 3.0, kind: label, text: "*Bull sharks*", sub: "In a freshwater lake"}
+  - {at: "When gold was discovered in California", dur: 2.8, kind: label, text: "*1848*", sub: "Gold in California"}
+  - {at: "By the middle of 1852", until: ">The Panama route was nearly 5,000", kind: chips, items: [{t: "Nicaragua ≈ 4,500 mi", a: "about 4,500 miles"}, {t: "Panama ≈ 5,000 mi", a: "The Panama route was nearly"}]}
+  - {at: "On January 28, 1855", dur: 3.0, kind: label, text: "*28 January 1855*", sub: "The Panama Railroad opens"}
+  - {at: "He wanted a canal at sea level", dur: 3.0, kind: label, text: "*Sea level*", sub: "No locks at all"}
+  - {at: "Roughly 20,000 people had died", dur: 3.2, kind: big, text: "≈ 20,000", sub: "DEAD, 1881–1889"}
+  - {at: "near the Caribbean port of Greytown", dur: 3.0, kind: label, text: "*Greytown*", sub: "Nicaragua, 1889"}
+  - {at: "So Congress set up a commission", dur: 3.4, kind: label, text: "Rear Admiral *John Walker*", sub: "Isthmian Canal Commission"}
+  - {at: "So in January 1902, it slashed its price", dur: 3.6, kind: big, text: "$40M", sub: "THE FRENCH PRICE, CUT BY $69M"}
+  - {at: "One was William Nelson Cromwell", dur: 3.2, kind: label, text: "*William Nelson Cromwell*", sub: "Lawyer for the French company"}
+  - {at: "The other was Philippe Bunau-Varilla", dur: 3.4, kind: label, text: "*Philippe Bunau-Varilla*", sub: "French engineer and shareholder"}
+  - {at: "the House passed its Nicaragua bill", dur: 3.0, kind: big, text: "308–2", sub: "THE HOUSE PICKS NICARAGUA"}
+  - {at: "On May 8, 1902", dur: 3.0, kind: label, text: "*8 May 1902*", sub: "Mount Pelée, Martinique"}
+  - {at: "and killed around 30,000 people", dur: 3.0, kind: big, text: "≈ 30,000", sub: "KILLED IN SAINT-PIERRE"}
+  - {at: "the volcano Momotombo", dur: 3.0, kind: label, text: "*Momotombo*", sub: "Nicaragua"}
+  - {at: "calling it an official witness", dur: 4.0, kind: quote, text: "An official witness of the volcanic activity of Nicaragua", who: "Bunau-Varilla’s note to each senator"}
+  - {at: "the Senate voted 42 to 34", dur: 3.4, kind: big, text: "42–34", sub: "THE SENATE PICKS PANAMA"}
+  - {at: "The price cut, the shorter route", until: ">were the real arguments", kind: chips, items: [{t: "Price cut", a: "The price cut"}, {t: "Shorter route", a: "the shorter route"}, {t: "The railroad", a: "the railroad"}, {t: "French work", a: "the French work"}]}
+  - {at: "Colombia would get $10 million", dur: 3.6, kind: big, text: "$10M + $250K/yr", sub: "THE OFFER TO COLOMBIA"}
+  - {at: "On November 3, 1903", dur: 3.0, kind: label, text: "*3 November 1903*", sub: "Panama declares independence"}
+  - {at: "Panama got $10 million", dur: 3.4, kind: big, text: "10 mi wide", sub: "THE CANAL ZONE, FOREVER"}
+  - {at: "Bunau-Varilla. A Frenchman", dur: 2.6, kind: label, text: "*A Frenchman*", sub: "Signing for Panama"}
+  - {at: "On August 15, 1914", dur: 3.0, kind: label, text: "*15 August 1914*", sub: "The Panama Canal opens"}
+  - {at: "It cost the United States around $375 million", dur: 3.4, kind: big, text: "≈ $375M", sub: "THE AMERICAN COST"}
+  - {at: "Officially, 5,609 workers died", dur: 3.6, kind: big, text: "5,609", sub: "WORKERS KILLED, 1904–1914"}
+  - {at: "It paid Nicaragua $3 million", dur: 3.4, kind: big, text: "$3M", sub: "BRYAN–CHAMORRO TREATY, 1914"}
+  - {at: "And at noon on December 31, 1999", dur: 3.0, kind: label, text: "*31 December 1999*", sub: "Panama takes control"}
+  - {at: "That’s a little over 3%", dur: 3.4, kind: big, text: "> 3%", sub: "OF PANAMA’S ECONOMY"}
+  - {at: "Nicaragua went through decades of foreign intervention", until: ">and civil war", kind: chips, items: [{t: "Intervention", a: "foreign intervention"}, {t: "Dictatorship", a: "dictatorship"}, {t: "Revolution", a: "revolution"}, {t: "Civil war", a: "and civil war"}]}
+  - {at: "Panama had its own hard times too", until: ">a US invasion in 1989", kind: chips, items: [{t: "Military rule", a: "years of military rule"}, {t: "US invasion, 1989", a: "a US invasion"}]}
+  - {at: "a Hong Kong company called HKND", dur: 3.2, kind: label, text: "*HKND*", sub: "50-year concession, 2013"}
+  - {at: "Estimated cost", dur: 3.2, kind: big, text: "$40–50BN", sub: "ESTIMATED COST"}
+  - {at: "On December 22, 2014", dur: 3.0, kind: label, text: "*22 December 2014*", sub: "Groundbreaking"}
+  - {at: "Then, just six months later, President Daniel Ortega", dur: 3.4, kind: label, text: "*Daniel Ortega*", sub: "President of Nicaragua"}
+  - {at: "So, what’s the big lesson here", until: ">at exactly the moment", kind: chips, items: [{t: "Cheaper", a: "it became cheaper"}, {t: "Shorter", a: "shorter"}, {t: "Readier", a: "and readier"}]}
