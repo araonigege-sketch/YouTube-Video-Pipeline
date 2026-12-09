@@ -60,13 +60,13 @@ def midi(name: str) -> int:
     return NOTES[m[1]] + (1 if m[2] else 0) + 12 * (int(m[3]) + 1)
 
 
-def fetch(vsco: Path):
-    """Blobless clone of VSCO 2 CE, then check out only the folders the score uses."""
+def fetch(vsco: Path, need=None):
+    """Blobless clone of VSCO 2 CE, then check out only the folders the score (or `need`) uses."""
     if not (vsco / ".git").exists():
         subprocess.run(["git", "clone", "-q", "--filter=blob:none", "--no-checkout", VSCO_URL, str(vsco)], check=True)
     names = subprocess.run(["git", "-C", str(vsco), "ls-tree", "-r", "--name-only", "HEAD"], capture_output=True,
                            text=True, check=True).stdout.splitlines()
-    want = [n for n in names if any(n.startswith(p) for p in NEED) and not (vsco / n).exists()]
+    want = [n for n in names if any(n.startswith(p) for p in (need or NEED)) and not (vsco / n).exists()]
     for i in range(0, len(want), 200):
         subprocess.run(["git", "-C", str(vsco), "checkout", "HEAD", "--", *want[i:i + 200]], check=True)
 

@@ -34,3 +34,4 @@ projects/*/media/logos/
 projects/*/media/sat/
 projects/*/edit.look.yaml
 channels/*/media/
+projects/*/words.raw.json

@@ -278,6 +278,7 @@ class Telly(Composition):
         self.sfx: list[tuple[float, str]] = []
         self.idents: list[tuple[float, str]] = []           # (t, intro|outro|sting): the Telly Ident cues
         self.silence: list[tuple[float, float]] = []        # windows where the music bed is cut dead
+        self.pages: list[tuple[str, float, float]] = []
 
     # ---- helpers
     def t(self, at, after=0.0, lead=0.0) -> float:
@@ -288,20 +289,93 @@ class Telly(Composition):
 
     def add(self, gid, t0, t1, inner, style="position:absolute;inset:0", z=20, cls="gfx"):
         self.els.append(self.clip_div(gid, t0, t1, inner, f"{style};z-index:{z}", cls))
+        if cls == "page":
+            self.pages.append((gid, t0, t1))
+
+    # ---- motion system (LEVEL_UP.md 1): applied to every page after it is built
+    NO_PUSH = ("sp", "sg", "eo", "chp", "mp")           # pages that move their own camera
+
+    def motion(self, gid, t0, t1, push=0.085):
+        """Constant push with a slow Y-tilt on the page, the halo drifting the other way (parallax), cut-outs
+        floating in 3D."""
+        if gid.rstrip("0123456789") in self.NO_PUSH or t1 - t0 < 0.3:
+            return
+        d = t1 - t0
+        self.tw(f'tl.fromTo("#{gid}",{{scale:1,rotationY:-1.4,transformPerspective:1800}},{{scale:{1 + push:.3f},rotationY:1.4,'
+                f'duration:{d:.3f},ease:"sine.inOut",immediateRender:false}},{t0:.3f});')
+        self.tw(f'tl.fromTo("#{gid} .halo",{{scale:1.12,x:40}},{{scale:1,x:-40,duration:{d:.3f},ease:"none",immediateRender:false}},{t0:.3f});')
+        self.tw(f'tl.fromTo("#{gid} .co,#{gid} .lu-img",{{rotationY:-5,rotationX:1.5,transformPerspective:1400}},{{rotationY:4,rotationX:-1,'
+                f'duration:{d:.3f},ease:"sine.inOut",immediateRender:false}},{t0:.3f});')
+
+    def punch(self, t, big=False):
+        """Stressed word: the whole frame kicks (+6-9 %), a two-frame shake, a sub hit."""
+        k = 1.09 if big else 1.06
+        self.tw(f'tl.to("#root",{{keyframes:[{{scale:{k},x:-7,y:4,duration:0.001}},{{x:6,y:-4,duration:0.033}},{{x:-3,y:2,duration:0.033}},'
+                f'{{scale:1,x:0,y:0,duration:0.32,ease:"expo.out"}}]}},{t:.3f});')
+        self.cue(t, "sub")
+
+    def transition(self, kind, t):
+        """Into a shot: whip (geography jumps), zoom (through a map), glitch (internet things), leak (warm flash)."""
+        if kind == "whip":
+            self.tw(f'tl.to("#root",{{keyframes:[{{x:-140,scale:1.12,filter:"blur(18px)",duration:0.001}},{{x:0,scale:1,filter:"blur(0px)",duration:0.24,'
+                    f'ease:"expo.out"}}]}},{t:.3f});')
+            self.cue(t - 0.12, "swish")
+        elif kind == "zoom":
+            self.tw(f'tl.to("#root",{{keyframes:[{{scale:1.35,filter:"blur(12px)",duration:0.001}},{{scale:1,filter:"blur(0px)",'
+                    f'duration:0.4,ease:"expo.out"}}]}},{t:.3f});')
+            self.cue(t - 0.7, "riser")
+        elif kind == "glitch":
+            gid = self.nid("gx")
+            bars = "".join(f'<i style="top:{(k * 137) % 1000}px;height:{18 + (k * 53) % 70}px;--x:{((k * 71) % 120) - 60}px"></i>' for k in range(9))
+            self.add(gid, t - 0.02, t + 0.22, f'<div class="gx">{bars}</div>', z=60)
+            self.tw(f'tl.to("#root",{{keyframes:[{{x:12,filter:"hue-rotate(40deg) saturate(1.8)",duration:0.001}},{{x:-9,duration:0.05}},'
+                    f'{{x:4,duration:0.05}},{{x:0,filter:"none",duration:0.06}}]}},{t:.3f});')
+            self.cue(t, "glitch")
+        if kind in ("leak", "whip", "zoom"):
+            self.leak(t)
+
+    def leak(self, t):
+        gid = self.nid("lk")
+        self.add(gid, t - 0.05, t + 0.7, '<div class="leak"></div>', z=58)
+        self.tw(f'tl.fromTo("#{gid} .leak",{{opacity:0,xPercent:-30}},{{keyframes:[{{opacity:0.85,xPercent:0,duration:0.12}},'
+                f'{{opacity:0,xPercent:25,duration:0.55}}]}},{t - 0.05:.3f});')
+
+    def dust(self, end):
+        """Slow drifting dust over everything (texture, LEVEL_UP.md 12)."""
+        import random
+        r = random.Random(5)
+        motes = []
+        for k in range(34):
+            sz = r.uniform(2, 6.5)
+            motes.append(f'<i style="left:{r.uniform(0, 1920):.0f}px;top:{r.uniform(0, 1080):.0f}px;width:{sz:.1f}px;height:{sz:.1f}px;'
+                         f'opacity:{r.uniform(.12, .45):.2f};filter:blur({r.uniform(0, 2.2):.1f}px)"></i>')
+        self.add("dust", 0, end, f'<div class="dust">{"".join(motes)}</div>', z=55)
+        for k in range(34):
+            dx, dy, d = r.uniform(-160, 160), r.uniform(-260, -60), r.uniform(9, 16)
+            self.tw(f'tl.fromTo(".dust i:nth-child({k + 1})",{{x:0,y:0}},{{x:{dx:.0f},y:{dy:.0f},duration:{d:.1f},ease:"sine.inOut",'
+                    f'repeat:{int(end / d) + 1},yoyo:true}},0);')
 
     def rise(self, sel, t, d=0.45, y=24, delay=0.0):
-        self.tw(f'tl.fromTo("{sel}",{{opacity:0,y:{y}}},{{opacity:1,y:0,duration:{d},ease:"power3.out"}},{t + delay:.3f});')
+        """Snap up into place: a slight overshoot, motion blur while it moves."""
+        d = min(d, 0.42)
+        self.tw(f'tl.fromTo("{sel}",{{opacity:0,y:{y * 1.6:.0f},filter:"blur(6px)"}},{{opacity:1,y:0,filter:"blur(0px)",'
+                f'duration:{d},ease:"back.out(1.5)"}},{t + delay:.3f});')
 
     def popin(self, sel, t, d=0.42, s0=0.6):
         self.tw(f'tl.fromTo("{sel}",{{opacity:0,scale:{s0}}},{{opacity:1,scale:1,duration:{d},ease:"back.out(1.8)"}},{t:.3f});')
 
     def slide(self, sel, t, x=-160, d=0.55):
-        self.tw(f'tl.fromTo("{sel}",{{opacity:0,x:{x}}},{{opacity:1,x:0,duration:{d},ease:"power3.out"}},{t:.3f});')
+        """Snap in sideways: fast, a small overshoot, horizontal motion blur."""
+        d = min(d, 0.42)
+        self.tw(f'tl.fromTo("{sel}",{{opacity:0,x:{x * 1.5:.0f},filter:"blur(10px)"}},{{opacity:1,x:0,filter:"blur(0px)",'
+                f'duration:{d},ease:"back.out(1.3)"}},{t:.3f});')
 
     def drift(self, sel, t0, t1, s0=1.0, s1=1.05, y0=0, y1=-10):
         self.tw(f'tl.fromTo("{sel}",{{scale:{s0},y:{y0}}},{{scale:{s1},y:{y1},duration:{max(0.1, t1 - t0):.3f},ease:"none"}},{t0:.3f});')
 
     def counter(self, sel, t, d, v0, v1, prefix="", suffix="", ease="power2.out"):
+        if d > 0.35:
+            self.cue(t, "tick")
         self.tw(f'(function(){{var o={{v:{v0}}},el=document.querySelector("{sel}");tl.fromTo(o,{{v:{v0}}},{{v:{v1},duration:{d:.3f},'
                 f'ease:"{ease}",onUpdate:function(){{el.textContent="{prefix}"+Math.round(o.v).toLocaleString("en-GB")+"{suffix}";}}}},{t:.3f});}})();')
 
@@ -751,7 +825,8 @@ class Telly(Composition):
     def icons(self, s, t0, t1):
         gid = self.nid("ic")
         tiles = "".join(f'<div class="ic-tile" id="{gid}i{k}"><svg viewBox="0 0 120 120" width="200" height="200">{ICONS[it["icon"]]}</svg>'
-                        f'<svg class="ic-x" viewBox="0 0 220 220" width="220" height="220"><path d="M30 30L190 190M190 30L30 190"/></svg>'
+                        f'<svg class="ic-x" viewBox="0 0 220 220" width="220" height="220"><circle cx="110" cy="110" r="100" pathLength="1"/>'
+                        f'<path d="M181 39L39 181" pathLength="1"/></svg>'
                         f'<div class="ic-t">{esc(it["t"])}</div></div>' for k, it in enumerate(s["items"]))
         person = f'<div class="co-wrap ic-person">{self._cutimg(s["src"], "co ic-img")}</div>' if s.get("src") else ""
         self.add(gid, t0, t1, f'<div class="halo"></div>{person}<div class="ic-row{" ic-orbit" if person else ""}">{tiles}</div>', z=10, cls="page")
@@ -762,9 +837,12 @@ class Telly(Composition):
             ta = self.t(it["a"], t0, 0.05) if it.get("a") else t0 + 0.2 + k
             self.rise(f"#{gid}i{k}", ta - 0.25, 0.4, 30)
             self.cue(ta - 0.25, "pop")
-            self.tw(f'tl.fromTo("#{gid}i{k} .ic-x path",{{strokeDashoffset:460}},{{strokeDashoffset:0,duration:0.35,ease:"power2.in"}},{ta + 0.35:.3f});')
-            self.tw(f'tl.to("#{gid}i{k} svg:first-child,#{gid}i{k} .ic-t",{{opacity:0.35,duration:0.3}},{ta + 0.6:.3f});')
-            self.cue(ta + 0.35, "whoosh")
+            # "not any more": a gold ring closes round the icon, one thin slash crosses it, icon and label dim
+            self.tw(f'tl.fromTo("#{gid}i{k} .ic-x circle",{{strokeDashoffset:1}},{{strokeDashoffset:0,duration:0.4,ease:"power2.inOut"}},{ta + 0.2:.3f});')
+            self.tw(f'tl.fromTo("#{gid}i{k} .ic-x path",{{strokeDashoffset:1}},{{strokeDashoffset:0,duration:0.28,ease:"power3.in"}},{ta + 0.45:.3f});')
+            self.tw(f'tl.to("#{gid}i{k} svg:first-child",{{opacity:0.28,filter:"grayscale(1)",duration:0.35}},{ta + 0.6:.3f});')
+            self.tw(f'tl.to("#{gid}i{k} .ic-t",{{opacity:0.5,duration:0.35}},{ta + 0.6:.3f});')
+            self.cue(ta + 0.45, "swish")
 
     def dossier(self, s, t0, t1):
         gid = self.nid("ds")
@@ -773,7 +851,7 @@ class Telly(Composition):
                  f'<div class="ds-row"><span>{esc(s.get("field2", "known as"))}</span><b class="ds-red"><i>{esc(s["answer"])}</i></b></div></div>')
         self.add(gid, t0, t1, inner, z=10, cls="page")
         self.tw(f'tl.fromTo("#{gid} .ds-card",{{opacity:0,rotation:-3,y:40}},{{opacity:1,rotation:-1.2,y:0,duration:0.55,ease:"power3.out"}},{t0:.3f});')
-        self.cue(t0, "shutter")
+        self.cue(t0, "paper")
         self.drift(f"#{gid} .ds-card", t0, t1, 1.0, 1.04, 0, 0)
 
     def stat(self, s, t0, t1):
@@ -926,12 +1004,12 @@ class Telly(Composition):
         self.tw(f'tl.fromTo("#{gid} .hl-rule",{{scaleX:0}},{{scaleX:1,duration:0.5,ease:"power2.out"}},{t0 + 0.25:.3f});')
         self.rise(f"#{gid} .hl-meta", t0 + 0.35, 0.4, 12)
         self.rise(f"#{gid} .hl-h", t0 + 0.45, 0.5, 24)
-        self.cue(t0, "shutter")
+        self.cue(t0, "paper")
         if "hl-mark" in head:
             th = self.t(s["mark_at"], t0, 0.05) if s.get("mark_at") else t0 + 1.0
             self.tw(f'tl.fromTo("#{gid} .hl-mark",{{backgroundSize:"0% 100%",color:"{self.p["cream"]}"}},'
                     f'{{backgroundSize:"100% 100%",color:"{self.p["ink"]}",duration:0.45,ease:"power2.inOut"}},{th:.3f});')
-            self.cue(th, "whoosh")
+            self.cue(th, "ding")
         self.drift(f"#{gid} .hl", t0, t1, 1.0, 1.025, 0, 0)
 
     def profile(self, s, t0, t1):
@@ -947,7 +1025,7 @@ class Telly(Composition):
                  f'<div class="pf-src">{esc(s.get("source", ""))}</div></div>{photo}</div>')
         self.add(gid, t0, t1, inner, z=10, cls="page")
         self.tw(f'tl.fromTo("#{gid} .pf",{{opacity:0,y:50,scale:0.96}},{{opacity:1,y:0,scale:1,duration:0.55,ease:"power3.out"}},{t0:.3f});')
-        self.cue(t0, "shutter")
+        self.cue(t0, "paper")
         for k, r in enumerate(s["rows"]):
             ta = self.t(r["a"], t0, 0.05) if r.get("a") else t0 + 0.35 + 0.18 * k
             self.slide(f"#{gid}r{k}", ta, -30, 0.4)
@@ -955,7 +1033,7 @@ class Telly(Composition):
                 tm = self.t(r["mark_at"], t0, 0.05) if r.get("mark_at") else ta + 0.4
                 self.tw(f'tl.fromTo("#{gid}r{k} .pf-mark",{{backgroundSize:"0% 100%",color:"{self.p["ink"]}"}},'
                         f'{{backgroundSize:"100% 100%",color:"#FFF8EA",duration:0.45,ease:"power2.inOut"}},{tm:.3f});')
-                self.cue(tm, "whoosh")
+                self.cue(tm, "ding")
         self.drift(f"#{gid} .pf", t0, t1, 1.0, 1.03, 0, 0)
 
     def table(self, s, t0, t1):
@@ -1049,6 +1127,13 @@ body{{background:#000;width:1920px;height:1080px;overflow:hidden;font-family:Sor
 #root{{position:relative;width:1920px;height:1080px;overflow:hidden}}
 #base{{position:absolute;inset:0;width:1920px;height:1080px;object-fit:cover;z-index:1}}
 .gfx,.page{{position:absolute;inset:0}}
+#root{{transform-origin:50% 50%}}
+.dust{{position:absolute;inset:0;pointer-events:none}}
+.dust i{{position:absolute;border-radius:50%;background:#FFE9B8}}
+.leak{{position:absolute;inset:-10%;background:radial-gradient(ellipse at 20% 40%,rgba(255,170,70,.75),rgba(255,120,40,.35) 30%,transparent 60%),
+  radial-gradient(ellipse at 80% 70%,rgba(255,214,140,.5),transparent 50%);mix-blend-mode:screen}}
+.gx{{position:absolute;inset:0;mix-blend-mode:screen}}
+.gx i{{position:absolute;left:0;right:0;transform:translateX(var(--x));background:linear-gradient(90deg,rgba(255,0,80,.5),rgba(0,220,255,.45),rgba(217,168,69,.5))}}
 .num{{font-family:Sora;font-weight:800;letter-spacing:-0.03em;font-variant-numeric:tabular-nums}}
 .halo{{position:absolute;left:50%;top:46%;width:1500px;height:1100px;margin:-550px 0 0 -750px;border-radius:50%;
   background:radial-gradient(ellipse at center,rgba(217,168,69,.10) 0%,rgba(217,168,69,.04) 38%,rgba(0,0,0,0) 68%)}}
@@ -1156,7 +1241,9 @@ body{{background:#000;width:1920px;height:1080px;overflow:hidden;font-family:Sor
 .ic-tile{{position:relative;width:300px;display:flex;flex-direction:column;align-items:center;opacity:0}}
 .ic-tile svg:first-child{{fill:none;stroke:{p['cream']};stroke-width:5;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 10px rgba(217,168,69,.45))}}
 .ic-x{{position:absolute;top:-10px}}
-.ic-x path{{fill:none;stroke:{p['red']};stroke-width:12;stroke-linecap:round;stroke-dasharray:460;stroke-dashoffset:460;filter:drop-shadow(0 0 8px rgba(224,83,61,.7))}}
+.ic-x circle,.ic-x path{{fill:none;stroke:{p['gold_hi']};stroke-width:5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;
+  filter:drop-shadow(0 0 6px rgba(217,168,69,.75))}}
+.ic-x path{{stroke:{p['cream']};stroke-width:6}}
 .ic-t{{margin-top:34px;font-weight:700;font-size:40px}}
 .ds-card{{position:absolute;left:50%;top:50%;width:1100px;margin:-260px 0 0 -550px;padding:56px 64px;background:#EFE5CF;color:{p['ink']};border-radius:6px;
   box-shadow:0 40px 90px rgba(0,0,0,.7)}}
@@ -1291,6 +1378,15 @@ def build_overlay(P, edit, ch, words, shots, log=print):
             c._end = s["t1"] - a                    # words placed on a page leave with it
             getattr(c, s["page"])(s, s["t0"] - a, s["t1"] - a)
     c._end = end
+    for gid, t0, t1 in list(c.pages):
+        c.motion(gid, t0, t1)
+    for s in shots:
+        if s.get("in") and s["t0"] - a > 0.1:
+            c.transition(s["in"], s["t0"] - a)
+    for x in edit.get("punch", []):
+        c.punch(resolve(words, x["at"] if isinstance(x, dict) else x, 0.0, 0.02) - a, isinstance(x, dict) and x.get("big", False))
+    if edit.get("dust", True):
+        c.dust(end)
     for g in edit.get("text", []):
         if g["kind"] not in TEXT_KINDS:
             raise PipelineError(f"unknown text kind {g['kind']}")
@@ -1320,26 +1416,6 @@ def build_overlay(P, edit, ch, words, shots, log=print):
 
 
 # ---------------------------------------------------------------- audio
-def _sfx_files(d: Path) -> dict[str, Path]:
-    """Sound design made here from scratch (no licence questions): soft pop, air whoosh, shutter, low hit."""
-    d.mkdir(parents=True, exist_ok=True)
-    spec = {
-        "pop": ["-f", "lavfi", "-i", "aevalsrc='0.5*sin(2*PI*(1100-700*t/0.07)*t)*exp(-t*48)':s=48000:d=0.12"],
-        "whoosh": ["-f", "lavfi", "-i", "anoisesrc=color=pink:duration=0.5:amplitude=0.55:seed=11",
-                   "-af", "highpass=f=400,lowpass=f=4200,afade=t=in:d=0.22,afade=t=out:st=0.24:d=0.26,volume=0.8"],
-        "shutter": ["-f", "lavfi", "-i", "anoisesrc=color=white:duration=0.16:amplitude=0.7:seed=3",
-                    "-af", "highpass=f=1800,volume='if(lt(t,0.02),1,if(lt(t,0.07),0.15,if(lt(t,0.09),0.9,0.1)))':eval=frame,afade=t=out:st=0.1:d=0.06"],
-        "hit": ["-f", "lavfi", "-i", "aevalsrc='0.9*sin(2*PI*(62-22*t)*t)*exp(-t*5.5)+0.25*sin(2*PI*124*t)*exp(-t*14)':s=48000:d=0.9"],
-    }
-    out = {}
-    for k, args in spec.items():
-        f = d / f"{k}.wav"
-        if not f.exists():
-            ffmpeg([*args, "-ar", "48000", "-ac", "2", f])
-        out[k] = f
-    return out
-
-
 def _ident_file(kind: str) -> Path:
     f = HERE / "media" / f"ident_{kind}.wav"
     if not f.exists():
@@ -1382,7 +1458,9 @@ def build_audio(P, ep, edit, ch, dips, sfx, log=print, idents=(), silence=()) ->
     for s0, s1 in silence:                                 # cut dead (30 ms), back in over 0.6 s
         vol = (f"if(between(t,{s0 - 0.03:.3f},{s1 + 0.6:.3f}),"
                f"min(max(0,({s0:.3f}-t)/0.03),1)+max(0,min(1,(t-{s1:.3f})/0.6)),{vol})")
-    files = _sfx_files(P / "build/sfx")
+    from channels.football_telly import sfx as SFX
+    files = SFX.files()
+    used: dict[str, int] = {}
     sx = []
     k = n + 1
     seen = set()
@@ -1391,9 +1469,11 @@ def build_audio(P, ep, edit, ch, dips, sfx, log=print, idents=(), silence=()) ->
         if key in seen or t < 0 or t > end:
             continue
         seen.add(key)
-        args += ["-i", files[kind]]
+        n_ = used.get(kind, 0)
+        used[kind] = n_ + 1
+        args += ["-i", files[kind][n_ % len(files[kind])]]       # rotate the variants so repeats never sound copied
         ms = int(t * 1000)
-        db = au["sfx_db"] + {"hit": 2, "whoosh": -3, "pop": 0, "shutter": -2}[kind]
+        db = au["sfx_db"] + SFX.GAIN_DB[kind]
         f.append(f"[{k}]volume={db}dB,adelay={ms}|{ms},apad[x{k}]")
         sx.append(f"[x{k}]")
         k += 1
