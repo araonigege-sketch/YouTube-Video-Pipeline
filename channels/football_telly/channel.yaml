@@ -30,6 +30,7 @@ retention:
   min_shot: 0.8
   max_shot: 4.2           # owner: ~3 s average cut; pages exempt when something new appears inside them
   max_uses: 2
+  target_avg: 2.4         # LEVEL_UP: ~2.2 s average shot
 
 audio:
   voice_lufs: -16

@@ -117,3 +117,39 @@ def still(out: Path, lon: float, lat: float, z: int, w: int, h: int, cache: Path
 if __name__ == "__main__":
     o, lon, lat, z, w, h = sys.argv[1:7]
     print(still(Path(o), float(lon), float(lat), int(z), int(w), int(h)))
+
+
+def outline(query: str, cache: Path, simplify_px: float = 1.5, z: int = 12) -> list[list[tuple[float, float]]]:
+    """A place's boundary from OpenStreetMap (Nominatim, ODbL: "© OpenStreetMap contributors"), as rings of
+    (lon, lat). Cached as JSON; one request, with a descriptive User-Agent, as Nominatim's policy asks."""
+    import json
+    import urllib.parse
+    cache.mkdir(parents=True, exist_ok=True)
+    f = cache / ("osm_" + "".join(c if c.isalnum() else "_" for c in query.lower())[:60] + ".json")
+    if not f.exists():
+        q = urllib.parse.urlencode({"q": query, "format": "json", "polygon_geojson": 1, "limit": 1,
+                                    "polygon_threshold": 0.0005})
+        req = urllib.request.Request("https://nominatim.openstreetmap.org/search?" + q, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            hits = json.loads(r.read())
+        if not hits:
+            raise SystemExit(f"Nominatim found nothing for {query!r}")
+        f.write_text(json.dumps(hits[0]["geojson"]))
+    g = json.loads(f.read_text())
+    polys = [g["coordinates"]] if g["type"] == "Polygon" else g["coordinates"] if g["type"] == "MultiPolygon" else []
+    rings = []
+    for poly in polys:
+        ring = poly[0]                                      # outer ring only
+        out, last = [], None
+        for lon, lat in ring:                               # thin points closer than simplify_px at zoom z
+            p = px(lon, lat, z)
+            if last is None or abs(p[0] - last[0]) + abs(p[1] - last[1]) >= simplify_px:
+                out.append((lon, lat))
+                last = p
+        if len(out) > 3:
+            rings.append(out)
+    rings.sort(key=len, reverse=True)
+    return rings[:6]                                        # the main body and the larger islands
+
+
+OSM_CREDIT = "Boundary © OpenStreetMap contributors (ODbL)"

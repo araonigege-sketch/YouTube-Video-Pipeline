@@ -21,7 +21,9 @@ projects/<slug>/edit.yaml      the edit as data:
     - {at: ..., page: map, focus: [...], show: [...], center: [lon, lat], scale: 4200, pin: [lon, lat], label: "brighton",
        pin_at: "phrase"}
     - {at: ..., page: sat, pin: [lon, lat], start: [lon, lat], z: [6.0, 12.2], layers: [6, 9, 12], label: "Brighton",
-       pin_at: "phrase", land: 0.85}   real satellite fly-in (Sentinel-2 cloudless 2017, CC BY 4.0; credit is drawn on screen)
+       pin_at: "phrase", land: 0.85, outline: "Paris, France", outline_at: "phrase", route: [[lon, lat], ...]}
+                                    real satellite fly-in (Sentinel-2 cloudless 2017, CC BY 4.0; credit is drawn on screen);
+                                    outline: the place's OpenStreetMap boundary drawn in glowing gold (ODbL credit added)
     - {at: ..., page: cutout, src: cut/<key>.png, side: left|right|center, back: "£115m", word: "...", word_at: "...",
        tag: "...", sticker: true, ring: true, flag: "EC"}
     - {at: ..., page: pair, left: {src, label, value}, right: {src, label, value}}
@@ -49,6 +51,9 @@ projects/<slug>/edit.yaml      the edit as data:
     - {at: ..., kind: tag, text: "Tony Bloom", sub: "Owner, Brighton"}
   sfx: [{at: "phrase", kind: pop|whoosh|shutter|hit}]   extra cues (pages add their own)
   silence: [{at: "phrase", until: "phrase" | dur: 2.0}]   the music drops out (a dramatic beat); back in over 0.6 s
+  punch: [{at: "word", big: false}]   the frame kicks on a stressed word (+6 %, or +9 % big) with a sub hit
+  shots can carry  in: whip|zoom|glitch|leak  (transition into that shot); hard cuts are the default
+  New pages (pages2.py): wop, lineup, bars, pie, stack; headline paper: true. Sounds: sfx.py. Ident: ident.py.
 
   python -m channels.football_telly.compose <project_dir> [--check | --no-render | --frames t1,t2,...]
 """
@@ -578,8 +583,26 @@ class Telly(Pages2, Composition):
         pin = ('<div class="sp-pin"><svg width="240" height="240" viewBox="-120 -120 240 240" style="position:absolute;left:-120px;top:-120px">'
                '<circle class="mp-ring" r="34"/><circle class="mp-dot" r="11"/></svg>'
                f'<div class="mp-label kw sp-label">{esc(s.get("label", ""))}</div></div>')
-        credit = f'<div class="sp-credit">{esc(S.CREDIT)}</div>'
-        self.add(gid, t0, t1, f'<div class="sp-world">{"".join(imgs)}</div><div class="sp-grade"></div>{pin}{credit}', z=10, cls="page")
+        geo = ""                                          # maps v2: a glowing boundary outline and dashed routes
+        if s.get("outline") or s.get("route"):
+            def W(lo, la):
+                x_, y_ = S.px(lo, la, zb)
+                return x_ - px0, y_ - py0
+            ds = []
+            if s.get("outline"):
+                for ring in S.outline(s["outline"], self.proj / "media" / "sat"):
+                    ds.append(("sp-out", "M" + " L".join(f"{a:.1f} {b:.1f}" for a, b in (W(*p) for p in ring)) + " Z"))
+            if s.get("route"):
+                ds.append(("sp-route", "M" + " L".join(f"{a:.1f} {b:.1f}" for a, b in (W(*p) for p in s["route"]))))
+            k = 2 ** (v1 - zb)                            # the world layer is CSS-scaled: size lines for the landing zoom
+            sty = {"sp-out": f"stroke-width:{5 / k:.3f}px;filter:drop-shadow(0 0 {6 / k:.3f}px rgba(242,203,114,.95)) "
+                             f"drop-shadow(0 0 {20 / k:.3f}px rgba(217,168,69,.7))",
+                   "sp-route": f"stroke-width:{5 / k:.3f}px;filter:drop-shadow(0 0 {6 / k:.3f}px rgba(217,168,69,.8))"}
+            geo = ('<svg class="sp-geo" width="1" height="1">' +
+                   "".join(f'<path class="{c}" d="{d}" pathLength="1" style="{sty[c]}"/>' for c, d in ds) + '</svg>')
+        cred = S.CREDIT + (" · " + S.OSM_CREDIT if s.get("outline") else "")
+        credit = f'<div class="sp-credit">{esc(cred)}</div>'
+        self.add(gid, t0, t1, f'<div class="sp-world">{"".join(imgs)}{geo}</div><div class="sp-grade"></div>{pin}{credit}', z=10, cls="page")
         for (ta, xa, ya, sa, aa), (tb, xb, yb, sb, ab) in zip(frames, frames[1:]):
             d = tb - ta
             self.tw(f'tl.fromTo("#{gid} .sp-world",{{x:{xa:.2f},y:{ya:.2f},scale:{sa:.5f}}},{{x:{xb:.2f},y:{yb:.2f},scale:{sb:.5f},'
@@ -604,6 +627,16 @@ class Telly(Pages2, Composition):
                 f'immediateRender:false}},{tp:.3f});')
         self.popin(f"#{gid} .sp-label", tp + 0.1, 0.4, 0.8)
         self.cue(tp, "pop")
+        if s.get("outline"):
+            to = self.t(s["outline_at"], t0, 0.05) if s.get("outline_at") else max(t0 + 0.3, tp - 0.9)
+            self.tw(f'tl.fromTo("#{gid} .sp-out",{{strokeDashoffset:1,fillOpacity:0}},{{strokeDashoffset:0,fillOpacity:1,duration:1.1,'
+                    f'ease:"power2.inOut",immediateRender:false}},{to:.3f});')
+            self.cue(to, "riser")
+        if s.get("route"):
+            tr = self.t(s["route_at"], t0, 0.05) if s.get("route_at") else tp + 0.3
+            self.tw(f'tl.fromTo("#{gid} .sp-route",{{strokeDashoffset:1}},{{strokeDashoffset:0,duration:0.9,ease:"power2.inOut",'
+                    f'immediateRender:false}},{tr:.3f});')
+            self.cue(tr, "whoosh")
 
     def _cutimg(self, src, cls="co", sticker=False, extra=""):
         return f'<img class="{cls}{" sticker" if sticker else ""}" src="{self.cut(src)}" style="{extra}"/>'
@@ -1183,6 +1216,9 @@ body{{background:#000;width:1920px;height:1080px;overflow:hidden;font-family:Sor
 .sp-pin{{position:absolute;left:0;top:0;width:0;height:0}}
 .sp-label{{left:52px;top:-122px;white-space:nowrap}}
 .sp-pin .mp-ring{{opacity:0}}
+.sp-geo{{position:absolute;left:0;top:0;overflow:visible}}
+.sp-out{{fill:rgba(217,168,69,.14);stroke:{p['gold_hi']};stroke-dasharray:1;stroke-dashoffset:1;stroke-linejoin:round}}
+.sp-route{{fill:none;stroke:{p['cream']};stroke-dasharray:1;stroke-dashoffset:1;stroke-linecap:round}}
 .sp-credit{{position:absolute;left:64px;bottom:40px;font-weight:600;font-size:20px;letter-spacing:.02em;color:rgba(243,234,215,.55)}}
 .mp-svg{{position:absolute;inset:0}}
 .mp-zoom{{position:absolute;inset:0}}
@@ -1419,7 +1455,10 @@ def build_overlay(P, edit, ch, words, shots, log=print):
         if mention:
             ts = float(mention[-1]["s"]) - 1.2 - a
             c.subscribe(ts, min(end, ts + 5.0))
-    c.els.insert(0, f'<video id="base" class="clip" src="assets/base.mp4" muted data-start="0" data-duration="{end:.3f}"></video>')
+    # the renderer shows the base video 1-2 frames ahead of the overlay (measured at every cut in test renders,
+    # 2026-12-09): start it that much later so cuts land with the pages
+    lag = ch.get("base_lag_frames", 1) / ch["fps"]
+    c.els.insert(0, f'<video id="base" class="clip" src="assets/base.mp4" muted data-start="{lag:.4f}" data-duration="{end - lag:.3f}"></video>')
     fonts = {n: FONT_SRC[n] for n in FONTS}
     path = c.write(c.css(), end, fonts=fonts)
     log(f"overlay: {sum(1 for s in shots if s.get('page'))} pages, {len(edit.get('text', []))} text, {len(c.sfx)} sfx, {len(c.js)} tweens")
@@ -1536,7 +1575,11 @@ def check(P: Path, log=print, edit_name=None) -> int:
             log(f"!  {s['t0']:6.2f}s {d:4.1f}s very short")
             warn += 1
     a, b, bt = span(edit)
-    log(f"{len(shots)} shots over {bt - a:.1f}s (average {(bt - a) / max(1, len(shots)):.1f}s); {warn} warning(s)")
+    avg = (bt - a) / max(1, len(shots))
+    if avg > r.get("target_avg", 2.4):                 # LEVEL_UP.md 11: about 2.2 s a shot
+        log(f"!  average shot {avg:.2f}s is slower than the {r.get('target_avg', 2.4)}s target")
+        warn += 1
+    log(f"{len(shots)} shots over {bt - a:.1f}s (average {avg:.1f}s); {warn} warning(s)")
     return warn
 
 
