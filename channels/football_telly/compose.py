@@ -83,7 +83,8 @@ FONT_SRC = {n: ROOT / "node_modules/@fontsource" / ("sora" if n.startswith("sora
             for n in FONTS}
 PAGES = ("flip", "box", "boxphoto", "number", "map", "cutout", "pair", "ledger", "strike", "years", "grid", "sting",
          "silhouette", "icons", "dossier", "stat", "tv", "list", "triple", "cards", "blank",
-         "hero", "headline", "profile", "table", "chart", "sat", "outro", "chapter", "wop", "lineup", "bars", "pie", "stack")
+         "hero", "headline", "profile", "table", "chart", "sat", "outro", "chapter", "wop", "lineup", "bars", "pie", "stack",
+         "brand", "brands", "eras", "quote")
 VIDEO_PAGES = ("box", "tv")          # pages that carry their own <video> element
 BOX = {"center": (280, 150, 1360, 765), "left": (100, 200, 1200, 675), "right": (620, 200, 1200, 675)}
 
@@ -1557,12 +1558,13 @@ def check(P: Path, log=print, edit_name=None) -> int:
     shots = plan_shots(edit, words, ch["fps"])
     r = ch["retention"]
     warn, uses = 0, {}
-    for s in shots:
-        if s.get("src"):
-            uses[s["src"]] = uses.get(s["src"], 0) + 1
-    for src, n in uses.items():
-        if n > r["max_uses"] and not src.startswith("cut/"):
-            log(f"!! {src} used {n}x (max {r['max_uses']})")
+    for s in shots:                                    # the same moment of the same clip; graphics (cut-outs, logos) are free
+        if s.get("src") and not s["src"].startswith(("cut/", "logos/")):
+            k = (s["src"], round(float(s.get("from", 0)) / 3))
+            uses[k] = uses.get(k, 0) + 1
+    for (src, f), n in uses.items():
+        if n > r["max_uses"]:
+            log(f"!! {src} around {f * 3}s used {n}x (max {r['max_uses']})")
             warn += 1
     for s in shots:
         d = s["t1"] - s["t0"]

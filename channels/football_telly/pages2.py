@@ -11,10 +11,21 @@
         a donut, the slice sweeping in gold, a dashed ring turning; the number counts up in the middle
   - {at: ..., page: stack, value: 1500, prefix: "€", suffix: "m", t: "...", bricks: 12, land: "phrase"}
         a stack of gold money bricks dropping into a pile, the total counting up
+  - {at: ..., page: brand, src: logos/<key>.png, label: "...", value: 814, prefix: "€", suffix: "m", land: "phrase", sub: "..."}
+        one logo on a cream plate (readable whatever its colours), an optional counted number and line under it
+  - {at: ..., page: brands, items: [{src: logos/<key>.png, t: "Mediapro", a: "phrase", x_at: "phrase"}], word: "...", word_at: "..."}
+        2-5 logo plates in a row, each popping in; x_at closes a gold ring and a thin slash over it (gone / walked away)
+  - {at: ..., page: eras, start: 1984, end: 2032, title: "...", items: [{from: 1984, to: 2020, src: logos/<key>.png,
+       t: "Canal+", a: "phrase", tone: gold|muted|red}]}
+        a timeline of who held the rights: each era grows along the axis with its logo above it
+  - {at: ..., page: quote, src: cut/<key>.png, side: left|right, text: "...*marked*...", who: "Name, role", mark_at: "phrase", plain: true}
+        a big quotation (plain: no quote mark, for a summary of what someone said) beside the speaker; the marked words light up gold on mark_at
 Paper proof cards are a variant of the headline page (`paper: true`): a light card tilted in 3D, the *marked*
 phrase gets a gold box drawn round it.
 """
 from __future__ import annotations
+
+import re
 
 from channels.mr_davos.typo import esc
 
@@ -175,6 +186,109 @@ class Pages2:
             self.rise(f"#{gid} .sk-t", tl_, 0.4, 14)
         self.cue(tl_, "hit")
 
+    # ---- logos
+    def _plate(self, src, cls="bd-plate"):
+        return f'<div class="{cls}"><img src="{self.cut(src)}"/></div>'
+
+    def brand(self, s, t0, t1):
+        gid = self.nid("bd")
+        pre, suf = s.get("prefix", ""), s.get("suffix", "")
+        lab = f'<div class="bd-lab">{self._markup(s["label"])}</div>' if s.get("label") else ""
+        val = f'<div class="bd-v num">{esc(pre)}0{esc(suf)}</div>' if "value" in s else ""
+        sub = f'<div class="bd-sub">{self._markup(s["sub"])}</div>' if s.get("sub") else ""
+        self.add(gid, t0, t1, f'<div class="halo"></div><div class="bd">{lab}{self._plate(s["src"])}{val}{sub}</div>', z=10, cls="page")
+        self.tw(f'tl.fromTo("#{gid} .bd-plate",{{opacity:0,scale:0.7,rotationX:35,transformPerspective:1200,filter:"blur(10px)"}},'
+                f'{{opacity:1,scale:1,rotationX:0,filter:"blur(0px)",duration:0.5,ease:"back.out(1.6)"}},{t0:.3f});')
+        self.tw(f'tl.fromTo("#{gid} .bd-plate",{{y:0}},{{y:-14,duration:{max(0.5, t1 - t0 - 0.5):.3f},ease:"sine.inOut",immediateRender:false}},{t0 + 0.5:.3f});')
+        self.cue(t0, "whoosh")
+        if lab:
+            self.rise(f"#{gid} .bd-lab", t0 + 0.1, 0.4, 16)
+        tv = self.t(s["land"], t0, 0.0) if s.get("land") else t0 + 0.9
+        if val:
+            v = float(s["value"])
+            self._count(f"#{gid} .bd-v", t0 + 0.25, max(0.4, tv - t0 - 0.25), v, pre, suf, 0 if v == int(v) else 1)
+            self.tw(f'tl.fromTo("#{gid} .bd-v",{{opacity:0}},{{opacity:1,duration:0.2}},{t0 + 0.25:.3f});')
+            self.tw(f'tl.to("#{gid} .bd-v",{{keyframes:[{{scale:1.12,duration:0.001}},{{scale:1,duration:0.45,ease:"back.out(2)"}}]}},{tv:.3f});')
+            self.cue(tv, "hit")
+        if sub:
+            self.rise(f"#{gid} .bd-sub", (tv if val else t0 + 0.35) + 0.1, 0.4, 14)
+
+    def brands(self, s, t0, t1):
+        gid = self.nid("bs")
+        items = s["items"]
+        tiles = "".join(f'<div class="bs-tile" id="{gid}i{k}">{self._plate(it["src"], "bs-plate")}'
+                        f'<svg class="bs-x" viewBox="0 0 300 300" width="300" height="300"><circle cx="150" cy="150" r="138" pathLength="1"/>'
+                        f'<path d="M248 52L52 248" pathLength="1"/></svg>'
+                        f'<div class="bs-t">{esc(it.get("t", ""))}</div></div>' for k, it in enumerate(items))
+        self.add(gid, t0, t1, f'<div class="halo"></div><div class="bs-row">{tiles}</div>', z=10, cls="page")
+        for k, it in enumerate(items):
+            ta = self.t(it["a"], t0, 0.05) if it.get("a") else t0 + 0.15 * k
+            self.tw(f'tl.fromTo("#{gid}i{k}",{{opacity:0,y:90,scale:0.8}},{{opacity:1,y:0,scale:1,duration:0.42,ease:"back.out(1.7)"}},{ta:.3f});')
+            self.cue(ta, "pop")
+            if it.get("x_at"):
+                tx = self.t(it["x_at"], t0, 0.05)
+                self.tw(f'tl.fromTo("#{gid}i{k} .bs-x circle",{{strokeDashoffset:1}},{{strokeDashoffset:0,duration:0.38,ease:"power2.inOut",immediateRender:false}},{tx:.3f});')
+                self.tw(f'tl.fromTo("#{gid}i{k} .bs-x path",{{strokeDashoffset:1}},{{strokeDashoffset:0,duration:0.26,ease:"power3.in",immediateRender:false}},{tx + 0.25:.3f});')
+                self.tw(f'tl.to("#{gid}i{k} .bs-plate",{{opacity:0.35,filter:"grayscale(1)",duration:0.35}},{tx + 0.4:.3f});')
+                self.tw(f'tl.to("#{gid}i{k} .bs-t",{{opacity:0.45,duration:0.35}},{tx + 0.4:.3f});')
+                self.cue(tx + 0.25, "swish")
+        if s.get("word"):
+            ta = self.t(s["word_at"], t0, 0.05) if s.get("word_at") else t0 + 1.0
+            self.word(gid + "w", s["word"], ta, "kw bs-word")
+
+    def eras(self, s, t0, t1):
+        gid = self.nid("er")
+        a, b = float(s["start"]), float(s["end"])
+        X0, X1 = 170, 1750
+        X = lambda y: X0 + (X1 - X0) * (float(y) - a) / (b - a)
+        ticks = sorted({a, b} | {float(it["from"]) for it in s["items"]} | {float(it["to"]) for it in s["items"]})
+        tk = "".join(f'<div class="er-tick" style="left:{X(y):.0f}px"><span>{int(y)}</span></div>' for y in ticks)
+        segs = []
+        for k, it in enumerate(s["items"]):
+            x0, x1 = X(it["from"]), X(it["to"])
+            row = k % 2
+            segs.append(f'<div class="er-seg er-{it.get("tone", "gold")}" id="{gid}s{k}" style="left:{x0:.0f}px;width:{max(8, x1 - x0):.0f}px"></div>'
+                        f'<div class="er-lab" id="{gid}l{k}" style="left:{(x0 + x1) / 2:.0f}px;top:{250 + row * 200}px">'
+                        f'{self._plate(it["src"], "er-plate") if it.get("src") else ""}<div class="er-t">{esc(it.get("t", ""))}</div>'
+                        f'<i class="er-stem" style="height:{360 - row * 200}px"></i></div>')
+        title = f'<div class="er-title">{self._markup(s["title"])}</div>' if s.get("title") else ""
+        self.add(gid, t0, t1, f'<div class="halo"></div>{title}<div class="er-axis"></div>{tk}{"".join(segs)}', z=10, cls="page")
+        if title:
+            self.rise(f"#{gid} .er-title", t0, 0.4, 18)
+        self.tw(f'tl.fromTo("#{gid} .er-axis",{{scaleX:0}},{{scaleX:1,duration:0.5,ease:"expo.out"}},{t0:.3f});')
+        self.tw(f'tl.fromTo("#{gid} .er-tick",{{opacity:0}},{{opacity:1,duration:0.3,stagger:0.03}},{t0 + 0.2:.3f});')
+        self.cue(t0, "whoosh")
+        for k, it in enumerate(s["items"]):
+            ta = self.t(it["a"], t0, 0.05) if it.get("a") else t0 + 0.3 + 0.4 * k
+            self.tw(f'tl.fromTo("#{gid}s{k}",{{scaleX:0}},{{scaleX:1,duration:0.55,ease:"expo.out"}},{ta:.3f});')
+            self.tw(f'tl.fromTo("#{gid}l{k}",{{opacity:0,y:30}},{{opacity:1,y:0,duration:0.4,ease:"back.out(1.6)"}},{ta + 0.1:.3f});')
+            self.cue(ta, "sub" if it.get("tone") == "red" else "pop")
+
+    def quote(self, s, t0, t1):
+        gid = self.nid("qt")
+        side = s.get("side", "left")
+        person = ""
+        if s.get("src"):
+            person = f'<div class="co-wrap qt-person" style="{side}:40px">{self._cutimg(s["src"], "co qt-img")}</div>'
+        tpos = ("right:120px" if side == "left" else "left:120px") if person else "left:50%;margin-left:-720px"
+        qm = "" if s.get("plain") else '<div class="qt-q">“</div>'
+        txt = re.sub(r"\*(.+?)\*", lambda m: f'<span class="qt-mark">{m.group(1)}</span>', esc(s["text"]))
+        self.add(gid, t0, t1, f'<div class="halo"></div>{person}<div class="qt" style="{tpos}">{qm}'
+                              f'<div class="qt-t">{txt}</div><div class="qt-who">{esc(s.get("who", ""))}</div></div>', z=10, cls="page")
+        if person:
+            self.tw(f'tl.fromTo("#{gid} .qt-person",{{opacity:0,x:{-90 if side == "left" else 90}}},{{opacity:1,x:0,duration:0.55,ease:"power3.out"}},{t0:.3f});')
+            self.drift(f"#{gid} .qt-img", t0, t1, 1.0, 1.04, 0, -6)
+        if not s.get("plain"):
+            self.tw(f'tl.fromTo("#{gid} .qt-q",{{opacity:0,scale:0.4,rotation:-20}},{{opacity:1,scale:1,rotation:0,duration:0.45,ease:"back.out(2)"}},{t0 + 0.1:.3f});')
+        self.rise(f"#{gid} .qt-t", t0 + 0.2, 0.42, 24)
+        self.rise(f"#{gid} .qt-who", t0 + 0.45, 0.4, 14)
+        self.cue(t0, "paper")
+        if s.get("mark_at"):
+            tm = self.t(s["mark_at"], t0, 0.05)
+            self.tw(f'tl.fromTo("#{gid} .qt-mark",{{color:"{self.p["cream"]}",textShadow:"0 0 0 rgba(217,168,69,0)"}},'
+                    f'{{color:"{self.p["gold"]}",textShadow:"0 0 26px rgba(217,168,69,.7)",duration:0.35,immediateRender:false}},{tm:.3f});')
+            self.cue(tm, "ding")
+
     def _markup(self, text):
         import re
         return re.sub(r"\*(.+?)\*", lambda m: f'<span style="color:{self.p["gold"]}">{m.group(1)}</span>', esc(text))
@@ -236,4 +350,42 @@ class Pages2:
 .hl-paper .hl-mark{{background:none;color:#16130F;position:relative}}
 .hl-paper .hl-box{{position:absolute;left:-12px;right:-12px;top:-4px;bottom:-6px;border:5px solid {p['gold']};border-radius:10px;
   box-shadow:0 0 18px rgba(217,168,69,.6);clip-path:inset(0 100% 0 0)}}
+.bd{{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px}}
+.bd-plate{{width:760px;height:380px;border-radius:34px;background:#F4EEE2;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 0 0 3px {p['gold']},0 0 60px rgba(217,168,69,.45),0 30px 80px rgba(0,0,0,.6)}}
+.bd-plate img{{max-width:600px;max-height:250px;object-fit:contain}}
+.bd-lab{{font-weight:800;font-size:52px;color:rgba(243,234,215,.9);text-shadow:{glow}}}
+.bd-v{{font-size:170px;line-height:1;color:{p['gold']};text-shadow:0 0 40px rgba(217,168,69,.55)}}
+.bd-sub{{font-weight:700;font-size:46px;color:rgba(243,234,215,.86)}}
+.bs-row{{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);display:flex;justify-content:center;gap:60px}}
+.bs-tile{{position:relative;width:300px;display:flex;flex-direction:column;align-items:center}}
+.bs-plate{{width:300px;height:300px;border-radius:50%;background:#F4EEE2;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 0 0 3px {p['gold']},0 0 40px rgba(217,168,69,.4),0 20px 50px rgba(0,0,0,.55)}}
+.bs-plate img{{max-width:210px;max-height:150px;object-fit:contain}}
+.bs-x{{position:absolute;left:0;top:0;overflow:visible}}
+.bs-x circle,.bs-x path{{fill:none;stroke:{p['gold_hi']};stroke-width:7;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;
+  filter:drop-shadow(0 0 10px rgba(217,168,69,.8))}}
+.bs-x path{{stroke:{p['cream']};stroke-width:8}}
+.bs-t{{margin-top:30px;font-weight:800;font-size:40px;white-space:nowrap}}
+.bs-word{{position:absolute;left:0;right:0;top:110px;text-align:center}}
+.er-title{{position:absolute;left:0;right:0;top:80px;text-align:center;font-weight:800;font-size:62px;text-shadow:{glow}}}
+.er-axis{{position:absolute;left:150px;right:150px;top:820px;height:3px;background:rgba(243,234,215,.35);transform-origin:0 50%}}
+.er-tick{{position:absolute;top:812px;width:3px;height:20px;background:rgba(243,234,215,.5)}}
+.er-tick span{{position:absolute;top:34px;left:50%;transform:translateX(-50%);font-family:Sora;font-weight:700;font-size:30px;color:rgba(243,234,215,.75)}}
+.er-seg{{position:absolute;top:782px;height:34px;border-radius:6px;transform-origin:0 50%}}
+.er-gold{{background:linear-gradient(180deg,#FFE29A,{p['gold']} 50%,#9C6B18);box-shadow:0 0 26px rgba(217,168,69,.55)}}
+.er-muted{{background:linear-gradient(180deg,#9A9184,#5E574E)}}
+.er-red{{background:linear-gradient(180deg,#F39A8A,{p['red']} 50%,#7E2618);box-shadow:0 0 22px rgba(200,70,50,.45)}}
+.er-lab{{position:absolute;width:260px;margin-left:-130px;display:flex;flex-direction:column;align-items:center}}
+.er-plate{{width:190px;height:110px;border-radius:18px;background:#F4EEE2;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 0 0 2px {p['gold']},0 12px 30px rgba(0,0,0,.5)}}
+.er-plate img{{max-width:160px;max-height:80px;object-fit:contain}}
+.er-t{{margin-top:12px;font-weight:800;font-size:32px;white-space:nowrap}}
+.er-stem{{display:block;width:2px;margin-top:8px;background:linear-gradient(180deg,rgba(217,168,69,.8),rgba(217,168,69,.1))}}
+.qt-person{{position:absolute;bottom:0;width:860px;height:1040px;display:flex;align-items:flex-end;justify-content:center}}
+.qt-img{{max-width:860px;max-height:1020px}}
+.qt{{position:absolute;top:50%;transform:translateY(-50%);width:1000px}}
+.qt-q{{font-family:Sora;font-weight:800;font-size:300px;line-height:.6;height:150px;color:{p['gold']};text-shadow:0 0 40px rgba(217,168,69,.6)}}
+.qt-t{{font-weight:800;font-size:68px;line-height:1.14;letter-spacing:-0.01em;text-shadow:0 6px 30px rgba(0,0,0,.6)}}
+.qt-who{{margin-top:34px;font-weight:700;font-size:36px;color:rgba(243,234,215,.7)}}
 """

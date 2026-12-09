@@ -92,7 +92,9 @@ def say(text: str, rules: dict | None) -> str:
     return text
 
 
-def build(P: Path, voice, model, gap=0.45, lead=0.25, redo=(), settings=None, rules=None):
+def build(P: Path, voice, model, gap=0.45, lead=0.25, redo=(), settings=None, rules=None, pauses=None):
+    """pauses: {paragraph index: extra seconds of silence after it} (room for an ident or a chapter stinger)."""
+    pauses = {int(k): float(v) for k, v in (pauses or {}).items()}
     paras = [re.sub(r"\s+", " ", p).strip() for p in (P / "vo/vo.txt").read_text().split("\n\n") if p.strip()]
     paras = [say(p, rules) for p in paras]
     parts = P / "vo/parts"
@@ -114,8 +116,9 @@ def build(P: Path, voice, model, gap=0.45, lead=0.25, redo=(), settings=None, ru
             print(f"  p{i:02d} generated ({len(text)} chars)")
         x = decode(mp3)
         words += words_from_alignment(meta["alignment"], t)
-        out += [x, np.zeros(int(gap * SR), np.float32)]
-        t += len(x) / SR + gap
+        g = gap + pauses.get(i, 0.0)
+        out += [x, np.zeros(int(g * SR), np.float32)]
+        t += len(x) / SR + g
     y = np.concatenate(out)
     pcm = (np.clip(y, -1, 1) * 32767).astype(np.int16).tobytes()
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-",
@@ -158,6 +161,6 @@ if __name__ == "__main__":
     ep = yaml.safe_load((P / "episode.yaml").read_text())
     tv = ep.get("tts", {})
     build(P, a.voice or tv["voice"], a.model or tv.get("model", "eleven_v4"), a.gap,
-          redo={int(x) for x in a.redo.split(",") if x}, settings=tv.get("settings"), rules=tv.get("say"))
+          redo={int(x) for x in a.redo.split(",") if x}, settings=tv.get("settings"), rules=tv.get("say"), pauses=tv.get("pauses"))
     if a.verify:
         verify(P)
