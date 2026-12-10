@@ -844,7 +844,7 @@ class Telly(Pages2, Composition):
         self.tw(f'tl.fromTo("#{gid} .chp-t",{{opacity:0,x:-80}},{{opacity:1,x:0,duration:0.5,ease:"expo.out"}},{hit - 0.05:.3f});')
         self.tw(f'tl.fromTo("#{gid} .chp-title",{{letterSpacing:"0.12em"}},{{letterSpacing:"-0.01em",duration:1.2,ease:"expo.out"}},{hit:.3f});')
         self.tw(f'tl.to("#{gid} .chp-ink,#{gid} .chp-gold,#{gid} .chp-t",{{xPercent:130,duration:0.4,ease:"expo.in",stagger:0.05}},{t1 - 0.4:.3f});')
-        self.idents.append((t0, "sting"))
+        self.cue(t0, "whoosh")    # owner, 2026-12-10: the theme plays only after the hook and at the outro, never here
 
     def silhouette(self, s, t0, t1):
         gid = self.nid("sl")
