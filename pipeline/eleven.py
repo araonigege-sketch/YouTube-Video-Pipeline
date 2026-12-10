@@ -78,7 +78,9 @@ def money(text: str) -> str:
     text = re.sub(r"([€£$])(\d[\d,.]*) and \1(\d[\d,.]*) (million|billion)\b",
                   lambda m: f"{m.group(2)} and {m.group(3)} {m.group(4)} {unit(m)}", text)
     text = re.sub(r"([€£$])(\d[\d,.]*)\s+(million|billion)\b", lambda m: f"{m.group(2)} {m.group(3)} {unit(m)}", text)
-    text = re.sub(r"([€£$])(\d[\d,]*)(?![\d.])", lambda m: f"{m.group(2)} {unit(m)}", text)
+    # whole amounts only ("€14.99" is left alone); a full stop after the amount ends the sentence, so "€1,000." is
+    # "1,000 euros." (the old lookahead backtracked to "1" and v4 read "one euros, zero, zero, zero")
+    text = re.sub(r"([€£$])(\d{1,3}(?:,\d{3})+|\d+)(?!\d|[,.]\d)", lambda m: f"{m.group(2)} {unit(m)}", text)
     return text
 
 
