@@ -89,6 +89,12 @@ VIDEO_PAGES = ("box", "tv")          # pages that carry their own <video> elemen
 BOX = {"center": (280, 150, 1360, 765), "left": (100, 200, 1200, 675), "right": (620, 200, 1200, 675)}
 
 
+def _fit(pre, v, suf="") -> str:
+    """Shrink the 230 px big number when its longest form would run off the frame (€1,000,000,000 and up)."""
+    n = len(f"{pre}{int(v):,}{suf}")
+    return f' style="font-size:{int(230 * 11.5 / n)}px"' if n > 12 else ""
+
+
 def load(P: Path, edit_name: str | None = None):
     P = Path(P)
     ep = yaml.safe_load((P / "episode.yaml").read_text())
@@ -408,7 +414,7 @@ class Telly(Pages2, Composition):
         gid = self.nid("bg")
         v, pre, suf = int(g["value"]), g.get("prefix", ""), g.get("suffix", "")
         sub = f'<div class="big-sub">{_mark(g["sub"], self.p["gold"])}</div>' if g.get("sub") else ""
-        self.add(gid, t0, t1, f'<div class="scrim"></div><div class="big-wrap"><div class="big num">{_fmt(pre, v, suf)}</div>{sub}</div>')
+        self.add(gid, t0, t1, f'<div class="scrim"></div><div class="big-wrap"><div class="big num"{_fit(pre, v, suf)}>{_fmt(pre, v, suf)}</div>{sub}</div>')
         self.tw(f'tl.fromTo("#{gid} .scrim",{{opacity:0}},{{opacity:1,duration:0.4}},{t0:.3f});')
         self.popin(f"#{gid} .big", t0, 0.45, 0.85)
         self.counter(f"#{gid} .big", t0, min(1.1, (t1 - t0) * 0.5), 0, v, pre, suf)
@@ -492,7 +498,7 @@ class Telly(Pages2, Composition):
         tl_ = self.t(s["land"], t0, 0.0) if s.get("land") else t0 + 1.0
         pre, v = s.get("prefix", ""), int(s["value"])
         sub = f'<div class="big-sub">{_mark(s["sub"], self.p["gold"])}</div>' if s.get("sub") else ""
-        self.add(gid, t0, t1, f'<div class="halo"></div><div class="big-wrap"><div class="big num">{pre}0</div>{sub}</div>', z=10, cls="page")
+        self.add(gid, t0, t1, f'<div class="halo"></div><div class="big-wrap"><div class="big num"{_fit(pre, v)}>{pre}0</div>{sub}</div>', z=10, cls="page")
         self.tw(f'tl.fromTo("#{gid} .big",{{opacity:0,filter:"blur(12px)"}},{{opacity:1,filter:"blur(0px)",duration:0.5}},{t0 + 0.1:.3f});')
         self.counter(f"#{gid} .big", t0 + 0.1, max(0.4, tl_ - t0 - 0.05), 0, v, pre, ease="power3.in")
         self.tw(f'tl.fromTo("#{gid} .big",{{scale:1.12}},{{scale:1,duration:0.5,ease:"back.out(2)"}},{tl_:.3f});')

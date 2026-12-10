@@ -37,3 +37,4 @@ projects/*/edit.look.yaml
 channels/*/media/
 projects/*/words.raw.json
 projects/*/edit.90.yaml
+projects/*/edit.fix*.yaml
