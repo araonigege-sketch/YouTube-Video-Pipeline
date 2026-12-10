@@ -70,7 +70,7 @@ shots:
   - {at: "last one on", p: eras, start: 2016, end: 2021, title: "The season they *gave up*", items: [{from: 2016, to: 2020, logo: canal, t: "Canal+", tone: muted}, {from: 2020, to: 2021, logo: mediapro, t: "Mediapro", a: "contract"}]}
   # ---- Decision two
   - {at: "Decision two", p: chapter, n: 2, title: "Sacrifice the *old partner* to protect the new one"}
-  - {at: "And the new one", src: yt/yt_JuTXwBpYlMk.mp4, from: 8.0, tag: "Téléfoot"}
+  - {at: "And the new one", src: yt/yt_JuTXwBpYlMk.mp4, from: 29.0, tag: "Téléfoot"}
   - {at: "Mediapro paid its first", src: broll/pe33402648.mp4, from: 1.0}
   - {at: "August 2020", p: card, logo: mediapro, head: "Mediapro", value: "August 2020", sub: "First instalment *paid*"}
   - {at: "and that was more", p: word, text: "Paid", strike_at: "more or less", behind: {photo: photos/empty_stadium_1.jpg}}
@@ -80,18 +80,18 @@ shots:
   - {at: "152 million", p: card, logo: mediapro, head: "Missed  ·  December 2020", value: "€152 million", behind: {photo: photos/empty_stadium_2.jpg}}
   - {at: "it owed for that", src: yt/yt_LZBVfK_9P0s.mp4, from: 189.0, tag: "Ligue 1"}
   - {at: "Mediapro paid about", p: bars, title: "Mediapro, *2020-21*", prefix: "€", suffix: "m", items: [{t: "Owed", v: 814, tone: muted}, {t: "Paid", v: 244, a: "244 million"}]}
-  - {at: "The deal was cancelled", src: yt/yt_JuTXwBpYlMk.mp4, from: 4.0, tag: "Téléfoot", over: {text: "*Cancelled*", at: "cancelled before"}}
+  - {at: "The deal was cancelled", src: yt/yt_JuTXwBpYlMk.mp4, from: 15.4, tag: "Téléfoot", over: {text: "*Cancelled*", at: "cancelled before"}}
   - {at: "Téléfoot went dark", p: headline, outlet: "Advanced Television", date: "10 December 2020", headline: "*Téléfoot faces closure*", mark_at: "went dark", hero: {logo: telefoot}}
   - {at: "and French clubs were", src: yt/yt_LZBVfK_9P0s.mp4, from: 175.0, tag: "Ligue 1"}
   - {at: "staring at a hole", src: yt/yt_LZBVfK_9P0s.mp4, from: 116.0, tag: "Ligue 1"}
   - {at: "hundreds of millions", p: word, text: "Hundreds of *millions*", behind: {src: yt/yt_LZBVfK_9P0s.mp4, from: 144, dark: 0.45}}
   - {at: "middle of a pandemic", src: yt/yt_LZBVfK_9P0s.mp4, from: 144.0, tag: "Ligue 1"}
-  - {at: "with empty stadiums", p: photo, src: photos/empty_stadium_1.jpg}
+  - {at: "with empty stadiums", p: photo, src: photos/beaujoire_1.jpg, tag: "Stade de la Beaujoire, Nantes"}
   - {at: "Covid broke plenty", p: photo, src: photos/ultras_2.jpg, tag: "Virage Auteuil, Parc des Princes"}
   - {at: "of course", src: yt/yt_LZBVfK_9P0s.mp4, from: 150.0, tag: "Ligue 1"}
   - {at: "betting the house", p: badges, items: [{logo: telefoot}], word: "A *first-time* broadcaster", word_at: "first-time"}
   - {at: "needed four million", p: card, head: "Téléfoot needed", value: "4,000,000", sub: "paying fans", behind: {photo: photos/lens_fans_2.jpg}}
-  - {at: "That part was a choice", p: word, text: "A *choice*", at: "choice", behind: {src: yt/yt_BBErj605IGM.mp4, from: 600, crop: [0.04, 0.1, 0.04, 0.17]}}
+  - {at: "That part was a choice", p: word, text: "A *choice*", at: "choice", behind: {src: yt/yt_BBErj605IGM.mp4, from: 600, crop: [0.04, 0.135, 0.04, 0.17]}}
   - {at: "eight matches a week", p: tiles, label: "*8* matches a week, to sell again", fill_at: "eight matches", items: [{t: "1", sub: "Canal+", hot: false}, {t: "2", sub: "Canal+", hot: false}, "3", "4", "5", "6", "7", "8", "9", "10"]}
   - {at: "got personal", src: yt/yt_L7fq3qG3tgU.mp4, from: 34.0, box: true, tag: "Canal+"}
   - {at: "Canal+ was still", src: yt/yt_L7fq3qG3tgU.mp4, from: 46.0, box: true, tag: "Canal+"}
@@ -106,11 +106,11 @@ shots:
   - {at: "rented the penthouse", src: broll/pe18531410.mp4, from: 0.5}
   - {at: "to a stranger", p: card, head: "The penthouse next door", value: "€1,000", sub: "a month", hl_at: "1,000", behind: {src: broll/pe18531410.mp4, from: 5}}
   - {at: "Canal+ was furious", p: profile, cut: cut/saada.png, name: "Maxime *Saada*", role: "Chairman, Canal+", sub: "Furious", mark_at: "furious"}
-  - {at: "Even the league’s", src: yt/yt_BBErj605IGM.mp4, from: 380.0, crop: [0.04, 0.1, 0.04, 0.17], box: true, tag: "Sénat"}
+  - {at: "Even the league’s", src: yt/yt_BBErj605IGM.mp4, from: 380.0, crop: [0.04, 0.135, 0.04, 0.17], box: true, tag: "Sénat"}
   - {at: "Vincent Labrune, later", p: profile, cut: cut/labrune.png, side: left, name: "Vincent *Labrune*", role: "President, LFP", sub: "To French senators", mark_at: "Labrune"}
-  - {at: "admitted to French", src: yt/yt_BBErj605IGM.mp4, from: 100.0, crop: [0.04, 0.1, 0.04, 0.17], box: true, tag: "Sénat"}
+  - {at: "admitted to French", src: yt/yt_BBErj605IGM.mp4, from: 100.0, crop: [0.04, 0.135, 0.04, 0.17], box: true, tag: "Sénat"}
   - {at: "had been left feeling", p: quote, cut: cut/labrune.png, side: left, text: "Canal+ had been left feeling *betrayed*.", who: "Vincent Labrune to French senators, in summary", mark_at: "betrayed"}
-  - {at: "And here’s why", src: yt/yt_BBErj605IGM.mp4, from: 1380.0, crop: [0.04, 0.1, 0.04, 0.17], box: true, tag: "Sénat"}
+  - {at: "And here’s why", src: yt/yt_BBErj605IGM.mp4, from: 1380.0, crop: [0.04, 0.135, 0.04, 0.17], box: true, tag: "Sénat"}
   - {at: "matters. TV rights", src: yt/yt_1o_EsS0CCY4.mp4, from: 21.0, tag: "Ligue 1"}
   - {at: "at least two", p: badges, items: [{logo: canal, t: "Buyer one"}, {logo: bein, t: "Buyer two", a: "serious buyers"}], word: "*Two* serious buyers", word_at: "same thing"}
   - {at: "France had just turned", src: yt/yt_L7fq3qG3tgU.mp4, from: 12.0, box: true, tag: "Canal+"}
@@ -121,7 +121,7 @@ shots:
   - {at: "By 2022", src: yt/yt_au8ysufNVEk.mp4, from: 273.0, tag: "Ligue 1"}
   - {at: "clubs were desperate", src: yt/yt_-o2-zvD3cJc.mp4, from: 30.0, tag: "Stade Rennais F.C."}
   - {at: "Covid, Mediapro, empty", p: slips, items: [{t: "*Covid*"}, {t: "*Mediapro*", a: "Mediapro, empty"}, {t: "*Empty* stands", a: "empty stands"}], behind: {src: yt/yt_LZBVfK_9P0s.mp4, from: 182}}
-  - {at: "So the league did", src: yt/yt_BBErj605IGM.mp4, from: 0.0, crop: [0.04, 0.1, 0.04, 0.17], box: true, tag: "Sénat"}
+  - {at: "So the league did", src: yt/yt_BBErj605IGM.mp4, from: 0.0, crop: [0.04, 0.135, 0.04, 0.17], box: true, tag: "Sénat"}
   - {at: "never done before", src: yt/yt_-o2-zvD3cJc.mp4, from: 100.0, tag: "Stade Rennais F.C."}
   - {at: "media rights into", p: badges, items: [{logo: lfp_media, a: "LFP Media, and"}], word: "A *new* company", word_at: "new company"}
   - {at: "and sold 13%", p: ring, value: 13, logo: cvc, text: "of LFP Media, to *CVC*", text_at: "CVC for", count_at: "13%"}
@@ -134,7 +134,7 @@ shots:
   - {at: "around €11.5 billion", p: card, logo: lfp_media, head: "Value, 2022", value: "€11.5 billion", hl_at: "11.5 billion", behind: {photo: photos/parc_3.jpg}}
   - {at: "assumed French TV", src: yt/yt_au8ysufNVEk.mp4, from: 77.0, tag: "Ligue 1"}
   - {at: "about €1 billion a year", p: card, head: "The plan assumed TV rights of", value: "€1 billion", sub: "a *year*", behind: {src: yt/yt_7c6SnYEOzsk.mp4, from: 100}}
-  - {at: "Here’s the catch", src: yt/yt_BBErj605IGM.mp4, from: 960.0, crop: [0.04, 0.1, 0.04, 0.17], box: true, tag: "Sénat"}
+  - {at: "Here’s the catch", src: yt/yt_BBErj605IGM.mp4, from: 960.0, crop: [0.04, 0.135, 0.04, 0.17], box: true, tag: "Sénat"}
   - {at: "CVC’s slice has", p: ring, value: 13, logo: cvc, text: "CVC’s *slice*", stamp: "NO END DATE", stamp_at: "end date"}
   - {at: "preferred dividend", p: table, title: "LFP Media  ·  who gets paid first", cols: [{t: "Order", w: "200px"}, {t: "Who", w: "1fr"}, {t: "Share", w: "380px", align: right}], rows: [{c: ["1st", "CVC  ·  preferred dividend", "~13%"], tone: gold, hl_at: "preferred dividend"}, {c: ["2nd", "The clubs", "the rest"], a: "before the clubs"}], source: "Of distributable profit; as reported"}
   - {at: "A loan, you", p: slips, items: [{t: "A loan: *paid off*", a: "eventually"}, {t: "This: *never*", a: "you never"}]}
@@ -145,10 +145,10 @@ shots:
   - {at: "PSG alone", p: card, logo: psg, head: "PSG, as reported", value: "€200 million", sub: "of the first *€600m*", hl_at: "200 million", behind: {src: yt/yt_3QxaPgdPfuI.mp4, from: 112}}
   - {at: "biggest share by far", src: yt/yt_3QxaPgdPfuI.mp4, from: 150.0, tag: "Paris Saint-Germain"}
   - {at: "€37.5 million went", p: card, head: "Fees linked to the deal", value: "€37.5 million", behind: {src: broll/pe5778854.mp4, from: 1}}
-  - {at: "€3 million of that", p: card, head: "Bonus  ·  Vincent Labrune", value: "€3 million", behind: {src: yt/yt_BBErj605IGM.mp4, from: 700, crop: [0.04, 0.1, 0.04, 0.17]}}
+  - {at: "€3 million of that", p: card, head: "Bonus  ·  Vincent Labrune", value: "€3 million", behind: {src: yt/yt_BBErj605IGM.mp4, from: 700, crop: [0.04, 0.135, 0.04, 0.17]}}
   - {at: "on top of a salary", p: headline, outlet: "Foot01", date: "", headline: "« J’ai sauvé le football français », *Labrune justifie son salaire*", mark_at: "salary", hero: {cut: cut/labrune.png}}
   - {at: "from about €420,000", p: bars, title: "Vincent Labrune’s *salary*", prefix: "€", suffix: "k", items: [{t: "Before", v: 420, a: "420,000", tone: muted}, {t: "After CVC", v: 1200, a: "1.2 million"}]}
-  - {at: "France’s financial prosecutors", p: headline, outlet: "Capital FM · AFP", date: "7 November 2024", headline: "French league investigated over *alleged corruption*", mark_at: "investigation", hero: {photo: photos/labrune_1.jpg}}
+  - {at: "France’s financial prosecutors", p: headline, outlet: "Capital FM · AFP", date: "7 November 2024", headline: "French league investigated over *alleged corruption*", mark_at: "investigation", hero: {logo: lfp}}
   - {at: "Labrune denies", p: quote, cut: cut/labrune.png, side: left, text: "Labrune denies any wrongdoing and says *everything was legal*.", who: "Vincent Labrune’s position", mark_at: "everything was legal"}
   - {at: "Either way", p: photo, src: photos/lens_fans_2.jpg, tag: "RC Lens supporters"}
   - {at: "didn’t take out", src: broll/pe5778854.mp4, from: 2.0, over: {text: "Not a *mortgage*", at: "mortgage"}}
@@ -161,14 +161,14 @@ shots:
   - {at: "In 2024, Amazon’s", p: badges, items: [{logo: prime_video, a: "Amazon’s deal", x_at: "ran out"}], word: "Deal *ran out*", word_at: "ran out"}
   - {at: "and this was finally", src: yt/yt_JVgMkohAhOk.mp4, from: 15.0, tag: "Prime Video"}
   - {at: "meant to be payday", src: broll/pe32383883.mp4, from: 4.0, over: {text: "*Payday*", at: "payday"}}
-  - {at: "Labrune had promised", src: yt/yt_BBErj605IGM.mp4, from: 600.0, crop: [0.04, 0.1, 0.04, 0.17], box: true, tag: "Sénat"}
-  - {at: "domestic deal worth", p: card, head: "Promised by Vincent Labrune", value: "€1 billion+", sub: "a year, domestic", hl_at: "more than a billion", behind: {src: yt/yt_BBErj605IGM.mp4, from: 700, crop: [0.04, 0.1, 0.04, 0.17]}}
+  - {at: "Labrune had promised", src: yt/yt_BBErj605IGM.mp4, from: 600.0, crop: [0.04, 0.135, 0.04, 0.17], box: true, tag: "Sénat"}
+  - {at: "domestic deal worth", p: card, head: "Promised by Vincent Labrune", value: "€1 billion+", sub: "a year, domestic", hl_at: "more than a billion", behind: {src: yt/yt_BBErj605IGM.mp4, from: 700, crop: [0.04, 0.135, 0.04, 0.17]}}
   - {at: "Then, that summer", src: yt/yt_kpmNqDm15-k.mp4, from: 7.0, tag: "Real Madrid"}
   - {at: "Mbappé left PSG", p: wop, cut: cut/mbappe.png, word: "PSG → *Real Madrid*", word_at: "Real Madrid"}
   - {at: "The league’s biggest star", src: yt/yt_kpmNqDm15-k.mp4, from: 147.0, tag: "Real Madrid"}
-  - {at: "in the same summer", src: yt/yt_JVgMkohAhOk.mp4, from: 99.0, tag: "Prime Video"}
+  - {at: "in the same summer", src: yt/yt_JVgMkohAhOk.mp4, from: 99.0, crop: [0, 0, 0, 0.15], tag: "Prime Video"}
   - {at: "sell itself for", p: card, head: "The asking price", value: "€1 billion", sub: "a year", behind: {src: yt/yt_JVgMkohAhOk.mp4, from: 120}}
-  - {at: "The league held out", src: yt/yt_BBErj605IGM.mp4, from: 1450.0, crop: [0.04, 0.1, 0.04, 0.17], box: true, tag: "Sénat"}
+  - {at: "The league held out", src: yt/yt_BBErj605IGM.mp4, from: 1450.0, crop: [0.04, 0.135, 0.04, 0.17], box: true, tag: "Sénat"}
   - {at: "Canal+ stayed away", p: badges, items: [{logo: canal, t: "Canal+", x_at: "away. Amazon"}, {logo: prime_video, t: "Amazon", a: "Amazon walked", x_at: "walked. With"}]}
   - {at: "With less than a month", src: yt/yt_-o2-zvD3cJc.mp4, from: 329.0, tag: "Stade Rennais F.C."}
   - {at: "Ligue 1 still didn’t", p: word, text: "No *TV deal*", at: "TV deal", sub: "Less than a month before kick-off", behind: {src: yt/yt_-o2-zvD3cJc.mp4, from: 335}}
@@ -179,7 +179,7 @@ shots:
   - {at: "DAZN lasted one", p: badges, items: [{logo: dazn}], word: "Lasted *one* season", word_at: "one season"}
   - {at: "half a million", p: bars, title: "DAZN’s Ligue 1 *subscribers*", suffix: "m", items: [{t: "Had", v: 0.5}, {t: "Needed", v: 1.5, a: "one and a half", tone: muted}]}
   - {at: "DAZN blamed the league", src: yt/yt_nOE4XKxfKj0.mp4, from: 160.0, crop: [0, 0.12, 0.12, 0], tag: "Le Parisien", over: {text: "*Piracy*", at: "piracy"}}
-  - {at: "The league blamed", src: yt/yt_BBErj605IGM.mp4, from: 1300.0, crop: [0.04, 0.1, 0.04, 0.17], box: true, tag: "Sénat"}
+  - {at: "The league blamed", src: yt/yt_BBErj605IGM.mp4, from: 1300.0, crop: [0.04, 0.135, 0.04, 0.17], box: true, tag: "Sénat"}
   - {at: "By May 2025", p: headline, outlet: "Advanced Television", date: "2 May 2025", headline: "*DAZN, LFP end dispute*", mark_at: "agreed to split", hero: {logo: dazn}}
   - {at: "with DAZN paying", p: card, logo: dazn, head: "DAZN paid", value: "€100 million", sub: "to *walk away*", sub_at: "walk away", behind: {src: yt/yt_-o2-zvD3cJc.mp4, from: 161}}
   - {at: "That’s four main", p: eras, start: 2020, end: 2026, title: "*Four* broadcasters in five years", items: [{from: 2020, to: 2021, logo: mediapro, t: "Mediapro"}, {from: 2021, to: 2024, logo: prime_video, t: "Amazon", a: "broadcasters", tone: muted}, {from: 2024, to: 2025, logo: dazn, t: "DAZN", a: "in five"}, {from: 2025, to: 2026, logo: ligue1plus, t: "Ligue 1+", a: "years"}]}
@@ -193,7 +193,7 @@ shots:
   - {at: "With DAZN gone", p: badges, items: [{logo: dazn, x_at: "gone"}, {logo: ligue1plus, a: "built its own"}], word: "Its *own* channel", word_at: "own channel"}
   - {at: "Ligue 1+ launched", src: yt/yt_jNIIHKKumPE.mp4, from: 12.0, tag: "Ligue 1+"}
   - {at: "14.99", p: card, logo: ligue1plus, head: "August 2025", value: "€14.99", sub: "a month"}
-  - {at: "and signed up", src: yt/yt_jNIIHKKumPE.mp4, from: 24.0, tag: "Ligue 1+"}
+  - {at: "and signed up", src: yt/yt_jNIIHKKumPE.mp4, from: 24.0, crop: [0, 0, 0, 0.07], tag: "Ligue 1+"}
   - {at: "600,000", p: card, head: "Ligue 1+ subscribers", value: "600,000", sub: "on its opening *weekend*", sub_at: "opening weekend", behind: {photo: photos/velodrome_2.jpg}}
   - {at: "That’s about what", p: bars, title: "*Subscribers*", suffix: "k", items: [{t: "DAZN, a whole season", v: 500, a: "DAZN managed", tone: muted}, {t: "Ligue 1+, one weekend", v: 600, a: "whole season"}]}
   - {at: "Within a month", p: headline, outlet: "Advanced Television", date: "17 September 2025", headline: "France: *Ligue1+ exceeds 1m subs*", mark_at: "passed a million", hero: {logo: ligue1plus}}
@@ -208,15 +208,15 @@ shots:
   - {at: "In total", src: yt/yt_HKTGZkYpux8.mp4, from: 77.0, tag: "Stade Brestois 29"}
   - {at: "The champion was", src: yt/yt_3QxaPgdPfuI.mp4, from: 266.0, tag: "Paris Saint-Germain"}
   - {at: "4.67 million", p: bars, title: "Ligue 1 *TV money*", prefix: "€", suffix: "m", items: [{t: "Champion, 2025-26", v: 4.67}, {t: "Montpellier, bottom 2024-25", v: 5.18, a: "Montpellier", tone: muted}]}
-  - {at: "for finishing bottom", p: photo, src: photos/mosson_1.jpg, tag: "Stade de la Mosson, Montpellier"}
+  - {at: "for finishing bottom", p: photo, src: photos/mosson_2.jpg, tag: "Stade de la Mosson, Montpellier"}
   - {at: "In England that same", p: badges, items: [{logo: premier_league}], word: "Bottom of the *Premier League*", word_at: "bottom of the Premier"}
   - {at: "collected about", p: card, logo: premier_league, head: "Bottom club, 2024-25", value: "£109 million", sub: "roughly *€128 million*", sub_at: "roughly"}
   - {at: "One relegated club", p: bars, title: "One relegated club vs *a whole league*", prefix: "€", suffix: "m", items: [{t: "Bottom Premier League club", v: 128}, {t: "All of Ligue 1", v: 80.5, a: "whole of Ligue", tone: muted}]}
-  - {at: "Those projections", src: yt/yt_jNIIHKKumPE.mp4, from: 26.0, tag: "Ligue 1+"}
+  - {at: "Those projections", src: yt/yt_jNIIHKKumPE.mp4, from: 5.5, tag: "Ligue 1+"}
   - {at: "champion’s forecast", p: card, head: "The champion’s forecast, October", value: "€12 million", sub: "up from *€4.67m*", behind: {src: yt/yt_3QxaPgdPfuI.mp4, from: 196}}
   - {at: "Yet subscriptions stalled", p: card, logo: ligue1plus, head: "Subscribers", value: "1.1 million", sub: "*stalled*", sub_at: "stalled", behind: {src: broll/pe32606402.mp4, from: 14}}
   - {at: "turnover around", p: card, head: "Ligue 1+ turnover", value: "€150 million", sub: "a season, *before* running costs", sub_at: "before running", behind: {src: broll/pe38557069.mp4, from: 7}}
-  - {at: "running your own", src: yt/yt_jNIIHKKumPE.mp4, from: 4.0, tag: "Ligue 1+"}
+  - {at: "running your own", src: yt/yt_jNIIHKKumPE.mp4, from: 26.5, crop: [0, 0, 0, 0.07], tag: "Ligue 1+"}
   - {at: "tens of millions", p: word, text: "Tens of *millions*", sub: "before a single euro reaches the clubs", behind: {src: yt/yt_jNIIHKKumPE.mp4, from: 10, dark: 0.45}}
   - {at: "reaches the clubs", src: yt/yt_HKTGZkYpux8.mp4, from: 7.0, tag: "Stade Brestois 29"}
   # ---- the World Cup
@@ -231,7 +231,7 @@ shots:
   - {at: "beIN came back", src: yt/yt_OqnWXa7bPiA.mp4, from: 18.0, tag: "beIN SPORTS"}
   - {at: "rights to beIN instead", p: badges, items: [{logo: ligue1plus, x_at: "instead"}, {logo: bein, a: "beIN instead"}], word: "Rights to *beIN*", word_at: "instead"}
   - {at: "The man who had built", p: profile, cut: cut/tavernost.png, name: "Nicolas *de Tavernost*", role: "Chief executive, LFP Media", sub: "Built Ligue 1+", mark_at: "Nicolas de Tavernost"}
-  - {at: "told the league’s board", src: yt/yt_BBErj605IGM.mp4, from: 250.0, crop: [0.04, 0.1, 0.04, 0.17], box: true, tag: "Sénat"}
+  - {at: "told the league’s board", src: yt/yt_BBErj605IGM.mp4, from: 250.0, crop: [0.04, 0.135, 0.04, 0.17], box: true, tag: "Sénat"}
   - {at: "no longer in a position", p: headline, outlet: "Advanced Television", date: "12 February 2026", headline: "*LFP Media chief quits* as beIN swoops on World Cup rights", mark_at: "resigned", hero: {cut: cut/tavernost.png}}
   - {at: "He said the problem", p: quote, cut: cut/tavernost.png, side: left, text: "A problem of *ownership*. The interests around the table weren’t aligned.", who: "Nicolas de Tavernost, in summary", mark_at: "ownership"}
   - {at: "the interests around", p: lineup, title: "Around the *table*", title_at: "table", people: [{cut: cut/labrune.png, name: "Vincent Labrune"}, {cut: cut/khelaifi.png, name: "Nasser al-Khelaïfi", a: "table"}, {cut: cut/tavernost.png, name: "Nicolas de Tavernost", a: "aligned"}]}
@@ -248,7 +248,7 @@ shots:
   - {at: "from €2.6 billion", p: bars, title: "Ligue 1 clubs’ *revenue*", prefix: "€", suffix: "bn", items: [{t: "2023-24", v: 2.6, tone: muted}, {t: "2024-25", v: 2.2, a: "2.2 billion"}]}
   - {at: "It was the only league", p: badges, items: [{logo: premier_league}, {logo: laliga}, {logo: serie_a}, {logo: bundesliga}, {logo: ligue1, a: "went backwards"}], word: "*Backwards*", word_at: "backwards"}
   - {at: "When that’s your budget", src: yt/yt_7c6SnYEOzsk.mp4, from: 100.0, tag: "Paris Saint-Germain"}
-  - {at: "keep a good player", src: yt/yt_JVgMkohAhOk.mp4, from: 93.0, tag: "Prime Video"}
+  - {at: "keep a good player", src: yt/yt_JVgMkohAhOk.mp4, from: 93.0, crop: [0, 0, 0, 0.15], tag: "Prime Video"}
   - {at: "You can only sell", p: wop, cut: cut/mbappe.png, word: "*Sell* him", word_at: "sell him"}
   # ---- the 2026 tender
   - {at: "So in November 2026", src: yt/yt_au8ysufNVEk.mp4, from: 259.0, tag: "Ligue 1"}
@@ -261,14 +261,14 @@ shots:
   - {at: "In the first round", src: yt/yt_OqnWXa7bPiA.mp4, from: 10.0, tag: "beIN SPORTS"}
   - {at: "Disney+ offered", p: card, logo: disney_plus, head: "Disney+  ·  round one", value: "€280 million", sub: "a year", hl_at: "280 million"}
   - {at: "and beIN offered", p: bars, title: "The 2027-32 tender, *round one*", prefix: "€", suffix: "m", band: {from: 350, to: 400, t: "Reserve price", a: "Neither"}, items: [{t: "Disney+", v: 280, tone: muted}, {t: "beIN", v: 250, note: "€220–250m", a: "220", tone: muted}]}
-  - {at: "The board postponed", src: yt/yt_BBErj605IGM.mp4, from: 220.0, crop: [0.04, 0.1, 0.04, 0.17], box: true, tag: "Sénat"}
-  - {at: "still couldn’t decide", src: yt/yt_BBErj605IGM.mp4, from: 1400.0, crop: [0.04, 0.1, 0.04, 0.17], box: true, tag: "Sénat"}
+  - {at: "The board postponed", src: yt/yt_BBErj605IGM.mp4, from: 220.0, crop: [0.04, 0.135, 0.04, 0.17], box: true, tag: "Sénat"}
+  - {at: "still couldn’t decide", src: yt/yt_BBErj605IGM.mp4, from: 1400.0, crop: [0.04, 0.135, 0.04, 0.17], box: true, tag: "Sénat"}
   - {at: "Four days after", src: yt/yt_OqnWXa7bPiA.mp4, from: 26.0, tag: "beIN SPORTS"}
   - {at: "raised its offer", p: headline, outlet: "Broadband TV News", date: "9 December 2026", headline: "*beIN Sports beats Disney+* to secure Ligue 1 rights until 2032", mark_at: "and won", hero: {cut: cut/khelaifi.png}}
   - {at: "About €300 million", p: card, logo: bein, head: "2027 – 2032", value: "€300 million", sub: "a season, on *average*", sub_at: "on average"}
   - {at: "roughly €1.5 billion", p: tiles, label: "*€1.5 billion* over five years", fill_at: "five years", items: ["27/28", "28/29", "29/30", "30/31", "31/32"]}
   - {at: "Reports say even", p: badges, items: [{logo: cvc}], word: "Even CVC had *reservations*", word_at: "reservations"}
-  - {at: "Remember that billion", src: yt/yt_BBErj605IGM.mp4, from: 1200.0, crop: [0.04, 0.1, 0.04, 0.17], box: true, tag: "Sénat"}
+  - {at: "Remember that billion", src: yt/yt_BBErj605IGM.mp4, from: 1200.0, crop: [0.04, 0.135, 0.04, 0.17], box: true, tag: "Sénat"}
   - {at: "justified selling", p: bars, title: "The plan vs *the deal*", prefix: "€", suffix: "m", items: [{t: "The CVC plan, a year", v: 1000, tone: muted}, {t: "Locked in to 2032", v: 300, a: "less than a third"}]}
   - {at: "until 2032. And", src: broll/pe38557069.mp4, from: 3.0}
   - {at: "reportedly collapsed", p: headline, outlet: "Off The Pitch", date: "February 2026", headline: "Wednesday briefing: *CVC cuts LFP Media stake value by 73 per cent* to €200 million", mark_at: "collapsed", hero: {logo: cvc}}
@@ -306,12 +306,12 @@ shots:
   - {at: "In 2021, La Liga", p: profile, cut: cut/tebas.png, name: "La Liga × *CVC*", role: "Javier Tebas, President, La Liga", sub: "2021", mark_at: "sold CVC"}
   - {at: "media income", src: yt/yt_BEO7rNiW-gA.mp4, from: 80.0, tag: "Europa Press"}
   - {at: "fifty years", p: span, start: 2021, end: 2071, label: "*50* years", fill_at: "fifty years"}
-  - {at: "so contentious", p: lineup, title: "Taken to *court*", title_at: "took it to court", people: [{cut: cut/perez.png, name: "Florentino Pérez", a: "Real Madrid"}, {cut: cut/tebas.png, name: "Javier Tebas"}, {cut: cut/laporta.png, name: "Joan Laporta", a: "Barcelona"}]}
+  - {at: "so contentious", p: lineup, title: "Taken to *court*", title_at: "took it to court", people: [{cut: cut/perez.png, name: "Florentino Pérez", a: "Real Madrid"}, {cut: cut/tebas.png, name: "Javier Tebas", h: 840}, {cut: cut/laporta.png, name: "Joan Laporta", a: "Barcelona"}]}
   - {at: "France is simply", p: headline, outlet: "TimesLIVE · Reuters", date: "7 March 2022", headline: "Spanish court rejects *Real, Barca request to suspend La Liga, CVC deal*", mark_at: "further down", hero: {logo: laliga}, behind: {src: broll/pe28122932.mp4, from: 2}}
   - {at: "same road", src: yt/yt_au8ysufNVEk.mp4, from: 160.0, tag: "Ligue 1"}
   - {at: "Inflated TV bids", p: word, text: "Permanent", strike_at: "permanent", sub: "Inflated TV bids"}
   - {at: "Split fans across", src: broll/pe32606402.mp4, from: 12.0}
-  - {at: "go to the pir", src: yt/yt_nOE4XKxfKj0.mp4, from: 175.0, crop: [0, 0.12, 0.12, 0], tag: "Le Parisien", over: {text: "*Pirates*", at: "pirates"}}
+  - {at: "go to the pir", src: yt/yt_nOE4XKxfKj0.mp4, from: 175.0, crop: [0, 0.16, 0.12, 0], tag: "Le Parisien", over: {text: "*Pirates*", at: "pirates"}}
   - {at: "And a slice sold", p: ring, value: 13, logo: cvc, text: "Doesn’t *disappear*", text_at: "disappear"}
   # ---- conclusion
   - {at: "Ligue 1 didn’t lose", src: yt/yt_3QxaPgdPfuI.mp4, from: 196.0, tag: "Paris Saint-Germain"}

@@ -12,7 +12,7 @@ Page types (fields after the colon; `a`/`*_at` are narration anchors inside the 
   badges    items[{logo, t, a, x_at}], word, word_at, title                       neon wordmarks / glowing crests
   headline  outlet, date, headline, mark_at, hero{cut|photo|logo, colour}         editorial page + hero picture
   profile   cut, name, role, sub, mark_at, side, colour                           rim-lit cut-out + profile card
-  lineup    people[{cut, name, a, colour}], title, title_at                       overlapping rim-lit cut-outs
+  lineup    people[{cut, name, a, colour, h}], title, title_at                       overlapping rim-lit cut-outs
   bars      items[{t, v, a, tone, note}], title, prefix, suffix, band{v|from,to, t, a}
   tiles     items[str|{t, sub, hot}], label, fill_at                              season tiles light up
   span      start, end, label, fill_at                                            long timeline bar fills
@@ -33,6 +33,7 @@ from __future__ import annotations
 import html
 import json
 import math
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -79,8 +80,8 @@ def lufs(p: Path) -> float:
 
 
 class Episode(Hook):
-    def __init__(self, proj, edit="edit2.yaml", until=None):
-        super().__init__(proj, out="build3")
+    def __init__(self, proj, edit="edit2.yaml", until=None, out="build3"):
+        super().__init__(proj, out=out)
         self.spec = yaml.safe_load((self.proj / edit).read_text())
         self.pcred = json.loads((self.media / "photos/credits.json").read_text())
         self.bcred = json.loads((self.media / "broll/credits.json").read_text())
@@ -98,6 +99,8 @@ class Episode(Hook):
 
     def mark(self, text, k, cls="hl2"):
         out = ""
+        # punctuation right after a highlight goes inside it (the highlight's padding would push it off the word)
+        text = re.sub(r"\*([,.;:!?…]+)", r"\1*", str(text))
         for i, p in enumerate(str(text).split("*")):
             if p.strip():
                 ws = self.split(p.strip())
@@ -191,7 +194,7 @@ class Episode(Hook):
         src = self.media / f"logos/{name}.png"
         im = Image.open(src)
         w = int(min(box[0], box[1] * im.width / im.height))
-        pad = max(40, int(w * .18))
+        pad = max(170, int(w * .2))    # the glow fades out within ~150 px: a smaller pad clips it into a visible box
         out = self.out / "assets/img" / f"lg_{name}_{w}.png"
         if not out.exists():
             if name in GLOW:
@@ -307,7 +310,7 @@ class Episode(Hook):
         for i, it in enumerate(items):
             src, w, pad = self.logo(it["logo"], (bw, bh))
             lab = f'<span id="{k}{i}l">{esc(it["t"])}</span>' if it.get("t") else ""
-            row.append(f'<div id="{k}{i}" class="bdg"><div class="bdg-i"><img id="{k}{i}g" src="{src}" style="width:{w + 2 * pad}px;'
+            row.append(f'<div id="{k}{i}" class="bdg"><div class="bdg-i" style="height:{bh}px;align-items:center"><img id="{k}{i}g" src="{src}" style="width:{w + 2 * pad}px;'
                        f'margin:-{pad}px"><i id="{k}{i}x" class="slash"></i></div>{lab}</div>')
         title = f'<div id="{k}t" class="btitle">{self.mark(s["title"], k + "t")}</div>' if s.get("title") else ""
         inner = (title + f'<div class="brow" style="padding-bottom:{170 if word else 0}px;padding-top:{120 if title else 0}px">'
@@ -349,7 +352,7 @@ class Episode(Hook):
         n = len(hl.replace("*", ""))
         hero = s.get("hero")
         fs = (92 if n <= 34 else 80 if n <= 56 else 68 if n <= 80 else 58) - (6 if hero else 0)
-        inner = (f'<div id="{k}" class="hdl" style="width:{1080 if hero else 1540}px;left:{130 if hero else 190}px">'
+        inner = (f'<div id="{k}" class="hdl" style="width:{1020 if hero else 1540}px;left:{130 if hero else 190}px">'
                  f'<div class="hd-out">{esc(s["outlet"].upper())}</div><div id="{k}r" class="hd-rule" style="width:{820 if hero else 1100}px"></div>'
                  f'<div class="hd-date">{esc(s.get("date", ""))}</div><div class="hd-t" style="font-size:{fs}px">{self.mark(hl, k)}</div></div>'
                  + self.hero(hero, k))
@@ -397,7 +400,7 @@ class Episode(Hook):
         out = []
         for i, p in enumerate(ppl):
             src, asp = self.rimg(p["cut"], p.get("colour"))
-            h = heights[i]
+            h = p.get("h", heights[i])     # a close-cropped cut-out needs a smaller height to match the others
             cx = 960 - span / 2 + (span / (n - 1) * i if n > 1 else 0)
             w = h * asp
             out.append(f'<img id="{k}{i}" class="abs" src="{src}" style="left:{cx - w / 2:.0f}px;bottom:-90px;height:{h}px;z-index:{10 - abs(i - n // 2)}">')
@@ -497,7 +500,7 @@ class Episode(Hook):
         if s.get("logo"):
             src, w, pad = self.logo(s["logo"], (420, 200))
             side += f'<img src="{src}" style="width:{w + 2 * pad}px;margin:-{pad}px">'
-        side += f'<div class="rs-t">{self.mark(s.get("text", ""), k + "x")}</div>'
+        side += f'<div class="rs-t rs-t2">{self.mark(s.get("text", ""), k + "x")}</div>'
         stamp = f'<div id="{k}st" class="stamp">{esc(s["stamp"])}</div>' if s.get("stamp") else ""
         inner = (f'<svg class="abs" width="1920" height="1080"><circle cx="760" cy="540" r="{R}" class="ring-t"/>'
                  f'<circle id="{k}r" cx="760" cy="540" r="{R}" class="ring" transform="rotate(-90 760 540)" '
@@ -594,7 +597,7 @@ class Episode(Hook):
         k = self.id("d")
         n = int(s["n"])
         cards = "".join(f'<div class="dcard" id="{k}{i}"><b>0{i + 1}</b><span>Decision</span></div>' for i in range(5))
-        inner = f'<div class="dcards">{cards}</div><div id="{k}t" class="d-title">{self.mark(s["title"], k + "t")}</div>'
+        inner = f'<div class="dcards">{cards}</div><div id="{k}t" class="d-title" style="font-size:{76 if len(s["title"]) <= 46 else 64}px">{self.mark(s["title"], k + "t")}</div>'
         self.canvas(t0, t1, s, inner)
         self.tw(f'tl.fromTo("#{k}0,#{k}1,#{k}2,#{k}3,#{k}4",{{opacity:0,y:120}},{{opacity:1,y:0,duration:.4,stagger:.05,ease:"expo.out"}},{t0 + .02:.3f});')
         others = ",".join(f"#{k}{i}" for i in range(5) if i != n - 1)
@@ -661,7 +664,12 @@ class Episode(Hook):
                 lg = f'<img src="{src}" style="width:{w + 2 * pad}px;margin:-{pad}px">'
             segs.append(f'<div id="{k}{i}" class="era" style="left:{a:.0f}px;width:{b - a - 6:.0f}px;background:{tone}"></div>'
                         f'<div id="{k}{i}g" class="era-g" style="left:{a:.0f}px;width:{b - a:.0f}px">{lg}<span>{esc(it.get("t", ""))}</span></div>')
-        tk = "".join(f'<div class="era-y" style="left:{x(y) - 60:.0f}px">{int(y)}</div>' for y in sorted(ticks))
+        kept = []
+        for y in sorted(ticks):              # labels closer than 110 px would print over each other
+            if kept and x(y) - x(kept[-1]) < 110:
+                continue
+            kept.append(y)
+        tk = "".join(f'<div class="era-y" style="left:{x(y) - 60:.0f}px">{int(y)}</div>' for y in kept)
         inner = f'<div id="{k}t" class="ch-t">{self.mark(s["title"], k + "t")}</div><div class="era-track"></div>' + "".join(segs) + tk
         self.canvas(t0, t1, s, inner)
         self.words_in(f"#{k}t", t0 + .03, step=.04)
@@ -716,7 +724,7 @@ class Episode(Hook):
         sfx_dir = CH / "media/sfx2"
         ref = lufs(self.proj / "music/bed_a.mp3")
         ins = ["-i", self.proj / "vo/vo.wav", "-i", self.proj / "music/bed_a.mp3", "-i", CH / "media/theme/theme_short.mp3"]
-        fl = [f"[0:a]atrim=0:{end:.3f},aresample=48000,pan=stereo|c0=c0|c1=c0,asplit=2[vo][key]",
+        fl = [f"[0:a]atrim=0:{end:.3f},aresample=48000,pan=stereo|c0=c0|c1=c0,apad=whole_dur={end:.3f},asplit=2[vo][key]",
               f"[1:a]aresample=48000,volume=-17dB,afade=t=in:d=0.4,afade=t=out:st={tid - .5:.3f}:d=0.5,atrim=0:{tid:.3f}[b0]",
               f"[2:a]aresample=48000,volume=-6dB,adelay={int(tid * 1000)}|{int(tid * 1000)}[th1]"]
         beds, n = ["[b0]"], 3
@@ -754,7 +762,7 @@ class Episode(Hook):
             fl.append(f"[{n}:a]aresample=48000,{norm}volume={db - 6:.1f}dB,adelay={int(max(0, t) * 1000)}|{int(max(0, t) * 1000)}[s{i}]")
             labels.append(f"[s{i}]")
             n += 1
-        fl.append(f"{''.join(labels)}amix=inputs={len(labels)}:normalize=0:duration=longest,atrim=0:{end:.3f},"
+        fl.append(f"{''.join(labels)}amix=inputs={len(labels)}:normalize=0:duration=longest,apad,atrim=0:{end:.3f},"
                   f"afade=t=out:st={end - .6:.3f}:d=0.6[pre]")
         fl.append("[pre]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[out]")
         out = self.out / "assets/a/mix.wav"
@@ -778,6 +786,7 @@ video.full{{object-fit:cover}}
 video.vbox{{inset:auto;left:256px;top:144px;width:1408px;height:792px;border-radius:16px;box-shadow:0 40px 90px rgba(0,0,0,.65),0 0 0 2px rgba(217,168,69,.55)}}
 .cwrap{{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;perspective:1800px}}
 .mcard2{{position:relative;min-width:1080px;padding:56px 76px 60px}}
+.rs-t2{{margin-top:26px}}
 .ow{{position:absolute;left:0;right:0;top:0;bottom:0;display:flex;align-items:center;justify-content:center}}
 .ow-t{{position:relative;font:900 170px/1.05 "Inter Display";letter-spacing:-.035em;color:#f4f1ea;text-shadow:0 10px 60px rgba(0,0,0,.7);text-align:center;max-width:1600px}}
 .ow-t .w,.ww-t .w,.wp .w,.bword .w,.btitle .w,.ltitle .w,.d-title .w,.sp-l .w,.ch-t .w,.rs-t .w,.ss-t .w{{display:inline-block}}
