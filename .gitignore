@@ -29,9 +29,11 @@ projects/*/media/ai/*.jpg
 projects/*/media/news/*.png
 projects/*/media/news/*.jpg
 projects/*/media/cut/
+projects/*/media/photos/
 projects/*/media/brand/
 projects/*/media/logos/
 projects/*/media/sat/
 projects/*/edit.look.yaml
 channels/*/media/
 projects/*/words.raw.json
+projects/*/edit.90.yaml
