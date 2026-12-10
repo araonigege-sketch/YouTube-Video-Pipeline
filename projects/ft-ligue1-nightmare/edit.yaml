@@ -25,7 +25,7 @@ shots:
   - {at: fifth of it., src: yt/yt_au8ysufNVEk.mp4, from: 21.0, move: push, tag: Ligue 1}
   - {at: And it gets stranger, src: yt/yt_ok-6b4l2ucg.mp4, from: 180.0, move: push, crop: [0.1, 0.05, 0.1, 0.2], tag: Paris Saint-Germain}
   - {at: The man who runs, page: hero, src: cut/khelaifi.png, side: right, title: Nasser *al-Khelaïfi*, text_at: Nasser, sub: 'Chairman, beIN Media Group', in: leak}
-  - {at: He’s also the president, page: boxphoto, src: photos/khelaifi_s_3.jpg, tag: Nasser al-Khelaïfi}
+  - {at: He’s also the president, page: boxphoto, src: photos/khelaifi_s_3.jpg, tag: Nasser al-Khelaïfi, origin: 50% 80%}
   - {at: Paris Saint-Germain. And, page: brands, items: [{src: logos/bein.png, t: Runs beIN, a: Paris Saint-Germain. And}, {src: logos/psg.png, t: 'President, PSG', a: Paris Saint-Germain. And}, {src: logos/lfp.png, t: 'Board, LFP', a: on the board}]}
   - {at: sold him the rights, page: wop, src: cut/khelaifi.png, word: Buyer *and* seller, word_at: sold him}
   - {at: French club presidents, page: boxphoto, src: photos/beaujoire_1.jpg, tag: Stade de la Beaujoire}
@@ -387,10 +387,8 @@ text:
   - {at: "derby,", dur: 0.95, kind: glow, text: "Every *derby*", pos: low}
   - {at: "weekend,", dur: 0.85, kind: glow, text: "Every *weekend*", pos: low}
   - {at: "For two matches", dur: 2.2, kind: glow, text: "*2* matches a week", pos: low}
-  - {at: "French club presidents", dur: 1.8, kind: tag, text: "FC Nantes", sub: "Stade de la Beaujoire"}
   - {at: "Neymar had arrived", dur: 2.0, kind: glow, text: "Neymar, *2017*", pos: low}
   - {at: "France was weeks", dur: 2.4, kind: tag, text: "France, world champions", sub: "Moscow, July 2018"}
-  - {at: "Part of that", dur: 2.6, kind: tag, text: "Édouard Philippe", sub: "Prime Minister, April 2020"}
   - {at: "In a country", dur: 2.2, kind: glow, text: "*Piracy*", pos: low}
   - {at: "Mbappé left PSG", dur: 2.4, kind: tag, text: "Kylian Mbappé", sub: "Real Madrid, July 2024"}
 punch:
