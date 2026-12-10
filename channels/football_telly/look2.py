@@ -34,10 +34,10 @@ def run(cmd):
 
 
 class Hook:
-    def __init__(self, proj: Path):
+    def __init__(self, proj: Path, out: str = "build2"):
         self.proj = Path(proj)
         self.media = self.proj / "media"
-        self.out = self.proj / "build2"
+        self.out = self.proj / out
         if self.out.exists():
             shutil.rmtree(self.out)
         for d in ("assets/img", "assets/v", "assets/js", "assets/a", "assets/fonts"):
@@ -405,27 +405,28 @@ class Hook:
         self.ident(t_id)
         return self
 
-    def ident(self, t0, dur=3.65):
+    def ident(self, t0, dur=3.65, extra=""):
+        q = self.id("i")   # unique ids: the ident plays twice (after the hook, at the outro)
         # theme_short.mp3 (owner, 2026-12-10: the theme lasts no more than 3-4 s): hits at 0.03/0.53/1.04/1.54, final hit 2.02
         tv = self.img(CH / "brand_src/tv_cutout.png", "tv.png")
-        letters = "".join(f'<span class="L">{c}</span>' for c in "FOOTBALL")
-        letters2 = "".join(f'<span class="L2">{c}</span>' for c in "TELLY")
+        letters = "".join(f'<span class="L L{q}">{c}</span>' for c in "FOOTBALL")
+        letters2 = "".join(f'<span class="L2 L2{q}">{c}</span>' for c in "TELLY")
         inner = (f'<div class="id-card"></div><img class="gr" src="assets/img/ground.jpg" style="opacity:.35;mix-blend-mode:multiply">'
-                 f'<div id="idglow" class="id-glow"></div><img id="idtv" class="abs" src="{tv}" style="left:{960 - 230}px;top:170px;width:460px">'
-                 f'<div id="idscr" class="id-scr"></div>'
+                 f'<div id="idglow{q}" class="id-glow"></div><img id="idtv{q}" class="abs" src="{tv}" style="left:{960 - 230}px;top:170px;width:460px">'
+                 f'<div id="idscr{q}" class="id-scr"></div>'
                  f'<div class="id-word"><span class="w1">{letters}</span> <span class="w2">{letters2}</span></div>'
-                 f'<div id="idline" class="id-line"></div>')
+                 f'<div id="idline{q}" class="id-line"></div>{extra}')
         pid, cid = self.page(t0, t0 + dur, inner, ground=False)
         self.cam(cid, t0, t0 + dur, 1.0, 1.035)
         b = [t0 + x for x in (0.03, 0.53, 1.04, 1.54, 2.02)]
-        self.tw(f'tl.fromTo("#idtv",{{scale:.72,opacity:0,y:30}},{{scale:1,opacity:1,y:0,duration:.7,ease:"expo.out"}},{b[0]:.3f});')
-        self.tw(f'tl.fromTo("#idglow",{{opacity:0,scale:.6}},{{opacity:1,scale:1,duration:.9,ease:"power2.out"}},{b[0]:.3f});')
-        self.tw(f'tl.fromTo("#idscr",{{opacity:0}},{{keyframes:[{{opacity:.9,duration:.05}},{{opacity:0,duration:.5,ease:"power2.out"}}]}},{b[1]:.3f});')
-        self.tw(f'tl.fromTo(".L",{{opacity:0,y:24,filter:"blur(8px)"}},{{opacity:1,y:0,filter:"blur(0px)",duration:.3,stagger:.045,ease:"expo.out"}},{b[2]:.3f});')
-        self.tw(f'tl.fromTo(".L2",{{opacity:0,y:24,filter:"blur(8px)"}},{{opacity:1,y:0,filter:"blur(0px)",duration:.3,stagger:.06,ease:"expo.out"}},{b[3]:.3f});')
-        self.tw(f'tl.fromTo("#idline",{{scaleX:0}},{{scaleX:1,duration:.5,ease:"power3.out"}},{b[4]:.3f});')
-        self.els.append(f'<div class="clip page" data-start="{t0 + dur - .4:.3f}" data-duration=".4" style="z-index:{self.z};background:#000" id="idout"></div>')
-        self.tw(f'tl.fromTo("#idout",{{opacity:0}},{{opacity:1,duration:.4,ease:"power1.in"}},{t0 + dur - .4:.3f});')
+        self.tw(f'tl.fromTo("#idtv{q}",{{scale:.72,opacity:0,y:30}},{{scale:1,opacity:1,y:0,duration:.7,ease:"expo.out"}},{b[0]:.3f});')
+        self.tw(f'tl.fromTo("#idglow{q}",{{opacity:0,scale:.6}},{{opacity:1,scale:1,duration:.9,ease:"power2.out"}},{b[0]:.3f});')
+        self.tw(f'tl.fromTo("#idscr{q}",{{opacity:0}},{{keyframes:[{{opacity:.9,duration:.05}},{{opacity:0,duration:.5,ease:"power2.out"}}]}},{b[1]:.3f});')
+        self.tw(f'tl.fromTo(".L{q}",{{opacity:0,y:24,filter:"blur(8px)"}},{{opacity:1,y:0,filter:"blur(0px)",duration:.3,stagger:.045,ease:"expo.out"}},{b[2]:.3f});')
+        self.tw(f'tl.fromTo(".L2{q}",{{opacity:0,y:24,filter:"blur(8px)"}},{{opacity:1,y:0,filter:"blur(0px)",duration:.3,stagger:.06,ease:"expo.out"}},{b[3]:.3f});')
+        self.tw(f'tl.fromTo("#idline{q}",{{scaleX:0}},{{scaleX:1,duration:.5,ease:"power3.out"}},{b[4]:.3f});')
+        self.els.append(f'<div class="clip page" data-start="{t0 + dur - .4:.3f}" data-duration=".4" style="z-index:{self.z};background:#000" id="idout{q}"></div>')
+        self.tw(f'tl.fromTo("#idout{q}",{{opacity:0}},{{opacity:1,duration:.4,ease:"power1.in"}},{t0 + dur - .4:.3f});')
         self.end = t0 + dur
 
     # ---------- output ----------

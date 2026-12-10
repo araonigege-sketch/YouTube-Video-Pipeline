@@ -115,3 +115,18 @@ def plate(src: Path, out: Path, box=(640, 640), pad=70, radius=48):
 if __name__ == "__main__":
     import sys
     ground(Path(sys.argv[1]))
+
+
+def glowlogo(src: Path, out: Path, colour=GOLD, width=600, pad=140):
+    """Full-colour logo (crests, multi-colour marks) over a coloured back-glow: keeps the detail a neon silhouette loses."""
+    im = Image.open(src).convert("RGBA")
+    im = im.resize((width, round(im.height * width / im.width)), Image.LANCZOS)
+    W, H = im.width + 2 * pad, im.height + 2 * pad
+    a = Image.new("L", (W, H), 0)
+    a.paste(im.getchannel("A"), (pad, pad))
+    canvas = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    for r, s in ((70, 1.2), (24, 1.3)):
+        canvas = Image.alpha_composite(canvas, _glow(a, colour, r, s))
+    canvas.alpha_composite(im, (pad, pad))
+    canvas.save(out)
+    return out
