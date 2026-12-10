@@ -3,8 +3,8 @@
   python -m pipeline.eleven <project_dir> [--voice ID] [--model eleven_v4] [--redo 12,14] [--gap 0.45]
 
 Reads vo/vo.txt (paragraphs separated by blank lines). Each paragraph is generated with the paragraphs around it as
-`previous_text` / `next_text` so the read flows, and cached in vo/parts/pNN.{mp3,json} keyed by a hash of its text and
-settings: editing one paragraph (or `--redo N`) regenerates only that one. Word times come from ElevenLabs' own
+`previous_text` / `next_text` so the read flows, and cached in vo/parts/pNN.{mp3,json}; a paragraph whose text is already read (at any index) keeps that read, so
+editing, inserting or deleting a paragraph (or `--redo N`) regenerates only those. Word times come from ElevenLabs' own
 character alignment, so no transcription is needed; `--verify` also runs Whisper and lists words it heard differently
 (spot numbers and names read wrongly).
 The API key is injected by the sandbox proxy (ELEVENLABS_API_KEY secret); never put it in files.
@@ -99,6 +99,14 @@ def build(P: Path, voice, model, gap=0.45, lead=0.25, redo=(), settings=None, ru
     paras = [say(p, rules) for p in paras]
     parts = P / "vo/parts"
     parts.mkdir(parents=True, exist_ok=True)
+    # Parts already read, by their text: inserting or deleting a paragraph shifts every index after it, and a
+    # neighbour's edit changes a paragraph's context key. An unchanged paragraph keeps its read (already checked)
+    # instead of being billed and voiced again; only new or edited text is generated (or --redo N).
+    pool = {}
+    for jf in sorted(parts.glob("p*.json")):
+        m = json.loads(jf.read_text())
+        if m.get("text") and jf.with_suffix(".mp3").exists() and m.get("vm", [voice, model, settings]) == [voice, model, settings]:
+            pool.setdefault(m["text"], (jf.with_suffix(".mp3").read_bytes(), m, jf.stem))
     out = [np.zeros(int(lead * SR), np.float32)]
     t, words, used = lead, [], 0
     for i, text in enumerate(paras):
@@ -107,10 +115,18 @@ def build(P: Path, voice, model, gap=0.45, lead=0.25, redo=(), settings=None, ru
         key = hashlib.sha1(json.dumps([text, prev, nxt, voice, model, settings]).encode()).hexdigest()[:12]
         mp3, js = parts / f"p{i:02d}.mp3", parts / f"p{i:02d}.json"
         meta = json.loads(js.read_text()) if js.exists() else {}
-        if meta.get("key") != key or i in redo or not mp3.exists():
+        if meta.get("text") != text and i not in redo and text in pool:
+            b, m, src = pool[text]
+            mp3.write_bytes(b)
+            meta = dict(m, key=key, vm=[voice, model, settings])
+            js.write_text(json.dumps(meta))
+            print(f"  p{i:02d} reused ({src})")
+        elif meta.get("text") == text and i not in redo and mp3.exists():
+            pass
+        elif meta.get("key") != key or i in redo or not mp3.exists():
             d = tts(text, voice, model, prev, nxt, settings)
             mp3.write_bytes(base64.b64decode(d["audio_base64"]))
-            meta = {"key": key, "text": text, "alignment": d["alignment"]}
+            meta = {"key": key, "text": text, "vm": [voice, model, settings], "alignment": d["alignment"]}
             js.write_text(json.dumps(meta))
             used += len(text)
             print(f"  p{i:02d} generated ({len(text)} chars)")
