@@ -2,9 +2,13 @@
 
 Reuse these files in every Football Telly video. Do not regenerate them per episode.
 
-- `theme_a.mp3`: THE channel theme (owner backed it on 2026-12-10). 8.1 s, 117 bpm, four bars of drive with accents
-  at 0.07 / 0.81 / 1.81 / 2.81 / 3.81 s, then a clean ring-out. Plays ONLY twice per episode: straight after the hook,
-  under the logo ident, and at the outro. Never on chapter cards.
+- `theme_short.mp3`: **the cut to use** (owner, 2026-12-10: the theme must not run past 3-4 s, or viewers drift).
+  3.65 s: two bars of theme_a, then a jump on the beat to its final hit (2.02 s) and ring-out, faded out by 3.65 s.
+  Hits at 0.03 / 0.53 / 1.04 / 1.54 / 2.02 s: the ident lands the TV, screen flash, FOOTBALL, TELLY and the gold
+  line on them (`look2.py`, `ident()`). Plays ONLY twice per episode: straight after the hook, under the logo ident,
+  and at the outro. Never on chapter cards. Leave about 3.7 s of silence in the voice for it.
+- `theme_a.mp3`: the full take theme_short is cut from (8.1 s, 120 bpm feel, final hit at 4.05 s, ring-out to ~6 s).
+  Too long for an episode; keep it as the source.
 - `theme_b.mp3`: alternative take (123 bpm, brighter arpeggio). Not in use.
 - Both made with ElevenLabs Music (api.elevenlabs.io/v1/music, force_instrumental).
 
