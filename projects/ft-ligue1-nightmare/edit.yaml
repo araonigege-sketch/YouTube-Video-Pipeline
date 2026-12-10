@@ -244,7 +244,7 @@ shots:
   - {at: That August, src: yt/yt_HKTGZkYpux8.mp4, from: 21.0, move: push, tag: Stade Brestois 29}
   - {at: first payment guide, src: yt/yt_A3k19YnQuAA.mp4, from: 44.0, move: push, tag: Ligue 1}
   - {at: After CVC took, page: brand, src: logos/cvc.png, value: 54.5, prefix: €, suffix: m, land: 54.5 million, sub: off the top}
-  - {at: the eighteen Ligue 1, page: table, title: 'Ligue 1 TV money, 2025-26 (first guide)', cols: [{t: Line, w: 1fr}, {t: Amount, w: 420px, align: right, num: true}], rows: [{c: ['CVC, off the top', −€54.5m], tone: red, hl_at: the eighteen}, {c: [Other deductions, −], a: other deductions}, {c: [Left for 18 Ligue 1 clubs, €80.5m], tone: gold, total: true, hl_at: 80.5 million, count: {value: 80500000, prefix: €}}], source: 'LFP distribution guide, August 2025, as reported by L''Équipe'}
+  - {at: the eighteen Ligue 1, page: table, title: 'Ligue 1 TV money, 2025-26 (first guide)', cols: [{t: Line, w: 1fr}, {t: Amount, w: 420px, align: right, num: true}], rows: [{c: ['CVC, off the top', −€54.5m], tone: red, hl_at: the eighteen}, {c: [Other deductions, −], a: the eighteen}, {c: [Left for 18 Ligue 1 clubs, €80.5m], tone: gold, total: true, hl_at: 80.5 million, count: {value: 80500000, prefix: €}}], source: 'LFP distribution guide, August 2025, as reported by L''Équipe'}
   - {at: In total, src: yt/yt_HKTGZkYpux8.mp4, from: 28.0, move: push, tag: Stade Brestois 29}
   - {at: champion was in, src: yt/yt_HKTGZkYpux8.mp4, from: 42.0, move: push, tag: Stade Brestois 29}
   - {at: 4.67 million, page: bars, title: Ligue 1 TV money, prefix: €, suffix: m, items: [{t: 'Champion, 2025-26', v: 4.67, a: 4.67 million, tone: red}, {t: 'Montpellier, bottom 2024-25', v: 5.18, a: Montpellier, tone: muted}]}
