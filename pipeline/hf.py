@@ -19,6 +19,17 @@ from .words import Words
 NODE = ROOT / "node_modules"
 
 
+import re as _re
+
+_NEG_POS = _re.compile(r",(-\d+(?:\.\d+)?)\);\s*$")
+
+
+def _in_range(js: list[str]) -> list[str]:
+    """Drop tweens positioned before 0 s. A section render that starts mid-episode (range [a, b]) offsets every
+    time by -a; GSAP answers a negative position by shifting the whole timeline later, so every page went blank."""
+    return [c for c in js if not ((m := _NEG_POS.search(c)) and float(m.group(1)) < -0.001)]
+
+
 class Composition:
     W, H, FPS = 1920, 1080, 30
 
@@ -125,7 +136,7 @@ class Composition:
 </div>
 <script>
 const tl = gsap.timeline({{ paused: true }});
-{chr(10).join(self.js)}
+{chr(10).join(_in_range(self.js))}
 tl.to({{}},{{duration:{end:.3f}}},0);
 window.__timelines["main"] = tl;
 tl.seek(0);
