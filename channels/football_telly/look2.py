@@ -285,7 +285,7 @@ class Hook:
                  f'<path d="M0,0 L10,5 L0,10 z" fill="{GOLD}"/></marker></defs>'
                  f'<path id="ln1" class="gold-path thin" d="M 900 480 L 520 360"/><path id="ln2" class="gold-path thin" d="M 960 430 L 960 390"/>'
                  f'<path id="ln3" class="gold-path thin" d="M 1020 480 L 1400 360"/>'
-                 f'<path id="arc" class="gold-path" d="M 1440 230 C 1300 -10, 620 -10, 480 230" marker-end="url(#ah2)"/></svg>'
+                 f'<path id="arc" class="gold-path" d="M 1440 230 C 1300 -10, 620 -10, 480 230"/><path id="arch" d="M 468 192 L 482 236 L 512 202 z" fill="{GOLD}" style="opacity:0"/></svg>'
                  f'<img id="nk" class="abs" src="assets/img/khelaifi_rim.png" style="left:560px;bottom:-40px;height:760px">'
                  f'<div id="bd1" class="badge" style="left:180px;top:220px"><img src="{b}" style="width:560px"><span>Runs beIN Sports</span></div>'
                  f'<div id="bd2" class="badge" style="left:835px;top:170px"><img src="{psg}" class="crest"><span>President, PSG</span></div>'
@@ -301,6 +301,7 @@ class Hook:
         self.tw(f'tl.fromTo("#ln3",{{strokeDashoffset:600}},{{strokeDashoffset:0,duration:.4}},{tb + .1:.3f});')
         ts = T("sold him the rights")
         self.tw(f'tl.fromTo("#arc",{{strokeDashoffset:1600}},{{strokeDashoffset:0,duration:.6,ease:"power2.inOut"}},{ts - .1:.3f});')
+        self.tw(f'tl.fromTo("#arch",{{opacity:0}},{{opacity:1,duration:.08}},{ts + .48:.3f});')
         self.tw(f'tl.fromTo("#arcl",{{opacity:0,y:10}},{{opacity:1,y:0,duration:.3}},{ts + .3:.3f});')
         self.fx(t_and + .1, "pop_a", 2)
         self.fx(tb, "pop_a", 0)
@@ -321,7 +322,7 @@ class Hook:
 
         # 18  It's the final bill …
         t_5 = cut(T("five decisions"))
-        self.footage(t_bill, t_5, "yt/yt_BBErj605IGM.mp4", 160.0, crop=(0.085, 0, 0.085, 0.17), tag="Sénat")
+        self.footage(t_bill, t_5, "yt/yt_BBErj605IGM.mp4", 1100.0, crop=(0.18, 0, 0.14, 0.32), tag="Sénat")   # Vincent Labrune, LFP president
 
         # 19-20  five decisions the league made all by itself. One of them handed a private equity fund
         t_cut = cut(T("a cut of French"))
@@ -412,7 +413,7 @@ class Hook:
                  f'<div id="idglow" class="id-glow"></div><img id="idtv" class="abs" src="{tv}" style="left:{960 - 230}px;top:170px;width:460px">'
                  f'<div id="idscr" class="id-scr"></div>'
                  f'<div class="id-word"><span class="w1">{letters}</span> <span class="w2">{letters2}</span></div>'
-                 f'<div id="idline" class="id-line"></div><div id="idsweep" class="id-sweep"></div>')
+                 f'<div id="idline" class="id-line"></div>')
         pid, cid = self.page(t0, t0 + dur, inner, ground=False)
         self.cam(cid, t0, t0 + dur, 1.0, 1.035)
         b = [t0 + x for x in (0.07, 0.81, 1.81, 2.81, 3.81)]
@@ -422,7 +423,6 @@ class Hook:
         self.tw(f'tl.fromTo(".L",{{opacity:0,y:24,filter:"blur(8px)"}},{{opacity:1,y:0,filter:"blur(0px)",duration:.3,stagger:.045,ease:"expo.out"}},{b[2]:.3f});')
         self.tw(f'tl.fromTo(".L2",{{opacity:0,y:24,filter:"blur(8px)"}},{{opacity:1,y:0,filter:"blur(0px)",duration:.3,stagger:.06,ease:"expo.out"}},{b[3]:.3f});')
         self.tw(f'tl.fromTo("#idline",{{scaleX:0}},{{scaleX:1,duration:.5,ease:"power3.out"}},{b[4]:.3f});')
-        self.tw(f'tl.fromTo("#idsweep",{{x:-900,opacity:0}},{{keyframes:[{{opacity:1,duration:.05}},{{x:900,duration:.7,ease:"power2.inOut"}},{{opacity:0,duration:.05}}]}},{b[4]:.3f});')
         self.els.append(f'<div class="clip page" data-start="{t0 + dur - .6:.3f}" data-duration=".6" style="z-index:{self.z};background:#000" id="idout"></div>')
         self.tw(f'tl.fromTo("#idout",{{opacity:0}},{{opacity:1,duration:.6,ease:"power1.in"}},{t0 + dur - .6:.3f});')
         self.end = t0 + dur
