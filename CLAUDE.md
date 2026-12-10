@@ -85,6 +85,7 @@ projects/<slug>/
   Geocode with nominatim.openstreetmap.org (one request per second, descriptive User-Agent).
 - News sources: skysports.com article pages fetch fine (JSON-LD has headline + datePublished). racingpost.com articles and
   thehendonmob.com search answer 406/403 to this sandbox; quote their headlines from search results instead.
+- Channel sound is committed (owner, 2026-12-10): `channels/<channel>/media/theme/` and `sfx2/` are tracked despite the media rule; reuse them, never regenerate per video (Football Telly: theme/README.md).
 - fal.ai: NOT used. The owner decided (2026-11-30) no AI-generated images or footage in any video.
 - ElevenLabs voiceovers: `python -m pipeline.eleven <project> [--verify] [--redo N]` (voice + model in episode.yaml `tts:`). Word times come from ElevenLabs alignment, so no `align` step.
 

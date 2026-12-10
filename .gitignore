@@ -34,7 +34,10 @@ projects/*/media/brand/
 projects/*/media/logos/
 projects/*/media/sat/
 projects/*/edit.look.yaml
-channels/*/media/
+channels/*/media/*
+# owner, 2026-12-10: channel sound (theme, SFX) is committed so every session can reuse it
+!channels/*/media/theme/
+!channels/*/media/sfx2/
 projects/*/words.raw.json
 projects/*/edit.90.yaml
 projects/*/edit.fix*.yaml
