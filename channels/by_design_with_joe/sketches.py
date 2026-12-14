@@ -79,7 +79,7 @@ def p_sum(c, s, t0, t1):
         _, (l, b, w) = sh.text(r["t"], X, y, r.get("color", "graphite"), tr, size=size, weight=600)
         if r.get("r"):
             trr = _at(c, r["ra"], t0) if "ra" in r else tr + 0.15 + 0.055 * len(r["t"]) + 0.4
-            xr = X + w + 30
+            xr = X + w + (48 if k in [b if isinstance(b, int) else b["row"] for b in s.get("box", [])] else 30)   # room for the ring
             _, box = sh.text(r["r"], xr, y, r.get("rcolor", "blue"), trr, size=size + 6, weight=700)
             res[k] = (box, trr)
         if r.get("note"):
