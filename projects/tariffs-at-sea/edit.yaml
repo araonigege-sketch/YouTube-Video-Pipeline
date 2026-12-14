@@ -1,0 +1,477 @@
+# By Design With Joe ep8 — "What Happens When Tariffs Change While Your Goods Are at Sea?"
+# Owner rules (STYLE.md): cinematic hook, every shot fits its line, one use per clip unless `reuse:` says why,
+# no AI imagery, no source labels on footage (2026-12-14: `box: true` frames, credits live in the description),
+# shipping B-roll from earlier episodes only a few times and reshaped (pe34043280, pe26893767, pe37022665,
+# pe28100375, pe37287417, pe9702134, pe2943126: new in-points, crops and speeds).
+range: [0, 1071.92]
+
+nudges: ["Now, you might ask", "Now, imagine thousands of importers"]
+beat_snap: 0.18
+
+shots:
+  # ---------------------------------------------------------------- cold open: Molson Hart's toys
+  - {at: 0, src: broll/pe34043280.mp4, from: 3, move: push, crop: [0.1, 0.1, 0.8, 0.8], speed: 0.8}   # reshaped reuse
+  - {at: "a Texas businessman named Molson Hart", src: broll/pe27811282.mp4, from: 1, move: none}  # Austin, Texas
+  - {at: "ordered about $100,000 worth", src: pd/yt_3I38QyTR4fc.mp4, from: 20, move: none}       # a Chinese plush-toy wholesale market
+  - {at: "Dragons, pygmy goats, white tigers", src: broll/pe7351759.mp4, from: 4, move: none}
+  - {at: "By January, his toys were aboard ships", src: broll/pe26893767.mp4, from: 24, move: none, crop: [0.08, 0.08, 0.84, 0.84]}   # reshaped reuse
+  - {at: "But while they were crossing the ocean", src: broll/px31367.mp4, from: 3, move: none}
+  - {at: "the United States put a new tariff", src: broll/pe29188205.mp4, from: 2, move: push}   # the White House
+  - {at: "Then it doubled it", src: broll/pe41373674.mp4, from: 3, move: none}
+  - {at: "By early March 2025", src: broll/pe7710766.mp4, from: 4, move: none}
+  - {at: "an extra $20,000 in tariffs", src: broll/px109146.mp4, from: 3, move: none}
+  - {at: "Same toys", src: broll/pe41645113.mp4, from: 3, move: push, quick: true}
+  - {at: "Same order", src: broll/pe8298263.mp4, from: 3, move: none, quick: true}
+  - {at: "A $20,000 surprise", src: broll/pe5981296.mp4, from: 0, move: none}
+  - {at: "So, if your goods have already left the factory", src: broll/pe32386618.mp4, from: 1, move: none}
+  - {at: "shouldn’t the old rules still apply", src: broll/pe39631740.mp4, from: 2, move: none}
+  - {at: "Well, not necessarily", src: broll/pe6963635.mp4, from: 2, move: none}
+  - {at: "Let’s follow a shipment", src: broll/pe7568747.mp4, from: 1, move: push}
+  - {at: "to the moment customs lets it go", src: broll/pe6618038.mp4, from: 3, move: none}
+  - {at: "and find out what happens when the rules change", src: broll/pe28100375.mp4, from: 42, move: none, crop: [0.05, 0.05, 0.9, 0.9], hold: "the question lands over a busy port"}   # reshaped reuse
+  # ---------------------------------------------------------------- chapter 1
+  - {at: "First, a very quick refresher", page: chapter, n: 1, title: "Paid for, not yet in"}
+  - {at: "A tariff is a tax on goods", page: define, term: "Tariff", text: "A tax on goods coming into a country, paid to that country's own government."}
+  - {at: "usually by the company bringing the goods in", src: broll/pe5658160.mp4, from: 1, move: none}
+  - {at: "Now, put yourself in that company’s shoes", src: broll/pe10161763.mp4, from: 4, move: none}
+  - {at: "Let’s say you run a small toy business", src: broll/pe14561469.mp4, from: 1, move: none}
+  - {at: "You’ve ordered a container of toys", src: broll/pe7643848.mp4, from: 2, move: none}
+  - {at: "You’ve paid the supplier", src: broll/px174003.mp4, from: 2, move: none}
+  - {at: "Your container is already on a ship", src: pd/yt_sNd4nTmhjmg.mp4, from: 10, move: none}   # a Maersk ship, Port of Houston
+  - {at: "From where you’re sitting", src: broll/pe8426060.mp4, from: 3, move: none}
+  - {at: "But from the point of view of customs", src: broll/px141045.mp4, from: 4, move: none}
+  - {at: "the most important part hasn’t happened yet", src: broll/pe30899351.mp4, from: 1, move: none}
+  - {at: "You’ve bought the goods", src: broll/pe19896989.mp4, from: 3, move: none}
+  - {at: "But they haven’t officially entered", src: broll/pe40351870.mp4, from: 1, move: none}
+  - {at: "And that difference is the whole story", src: broll/pe32746862.mp4, from: 4, move: none}
+  - at: "Think about all the dates"
+    page: illus
+    name: p_chain
+    title: "A shipment's dates"
+    steps:
+      - {t: "Ordered", a: "The day you placed the order"}
+      - {t: "Paid", a: "The day you paid the supplier"}
+      - {t: "Loaded", a: "The day the container was loaded"}
+      - {t: "Arrived", a: "The day the ship arrived"}
+      - {t: "Entered", a: "And the day the goods were formally entered"}
+    own: [{i: 4, a: "the one in effect at the time of entry"}]
+    note: {t: "this date sets the rate", a: "the one in effect at the time of entry"}
+  - {at: "Entry is when the goods are formally declared", src: broll/pe8298007.mp4, from: 2, move: none}
+  - {at: "The importer, usually through a licensed customs broker", src: broll/pe6169094.mp4, from: 1, move: none}
+  - {at: "files paperwork saying what’s arriving", src: broll/px2340.mp4, from: 4, move: none}
+  - {at: "what it’s worth", src: broll/pe9594575.mp4, from: 2, move: none}
+  - {at: "and which tariff code it falls under", src: broll/pe6963482.mp4, from: 2, move: none}
+  - {at: "That usually happens around the time the goods arrive", src: pd/yt_wc5cvCABlAQ.mp4, from: 10, move: none}   # Houston Ship Channel
+  - {at: "but the exact legal moment", src: broll/px9085.mp4, from: 2, move: none}
+  - {at: "not by when the ship ties up", src: broll/pe7393912.mp4, from: 40, move: none}
+  - {at: "Think of customs entry as a checkout", src: broll/pe39240100.mp4, from: 2, move: none}
+  - {at: "You may have put the goods in your cart", src: broll/pe7568747.mp4, from: 6, move: none, reuse: "the cart again: the goods picked weeks ago"}
+  - {at: "But the tariff is generally worked out", src: broll/pe39240107.mp4, from: 2, move: none}
+  - {at: "not when you started shopping", src: broll/pe39221952.mp4, from: 3, move: none}
+  - {at: "And the United States isn’t unusual", src: broll/pe26986491.mp4, from: 2, move: none}
+  - {at: "In the European Union, for example", src: broll/px21846.mp4, from: 2, move: none}
+  - {at: "the customs debt is created", src: broll/px198888.mp4, from: 1, move: none}
+  - {at: "and the duty is worked out", src: broll/px172894.mp4, from: 2, move: none}
+  - {at: "The details differ from country to country", src: broll/px141044.mp4, from: 3, move: none}
+  - {at: "but the big idea is common", src: broll/pe30899484.mp4, from: 4, move: none}
+  - {at: "what usually matters is when the goods are declared", src: broll/pe6962695.mp4, from: 2, move: none}
+  - {at: "not when they were bought or shipped", src: broll/pe26893767.mp4, from: 4, move: none, reuse: "the ship's deck from above: shipped"}
+  - {at: "So your shipping company can deliver everything", src: pd/yt_t6VGQ5Au460.mp4, from: 10, move: none}   # Hapag-Lloyd
+  - {at: "your supplier can do everything right", src: broll/px271463.mp4, from: 3, move: none}
+  - {at: "and you can still end up with a bill", src: broll/pe7710754.mp4, from: 1, move: none}
+  - {at: "far bigger than the one you budgeted for", src: broll/pe5981296.mp4, from: 10, move: none, reuse: "the bill and the cash on the desk"}
+  # ---------------------------------------------------------------- chapter 2
+  - {at: "Now, governments know that can feel unfair", page: chapter, n: 2, title: "Goods on the water"}
+  - {at: "A ship can take weeks to cross an ocean", src: broll/px21528.mp4, from: 3, move: none}
+  - {at: "and businesses may have committed huge sums", src: broll/px198901.mp4, from: 2, move: none}
+  - {at: "long before a new tariff was even announced", src: broll/pe17907934.mp4, from: 2, move: none}
+  - {at: "So sometimes a new tariff comes with a grace period", src: broll/pe7033786.mp4, from: 2, move: none}
+  - {at: "for goods that are already on the water", src: broll/px26881.mp4, from: 3, move: none, hold: "the in-transit label reads over the wake"}
+  - {at: "Here’s a real one", src: broll/pe29188210.mp4, from: 2, move: push}
+  - {at: "the United States raised an additional tariff", src: broll/pe32244735.mp4, from: 1, move: none}
+  - {at: "on about $200 billion worth of Chinese goods", src: pd/yt_3I38QyTR4fc.mp4, from: 200, move: none, reuse: "Chinese goods: the toy market again"}
+  - {at: "from 10% to 25%", src: broll/pe32243765.mp4, from: 2, move: none}
+  - {at: "That was on top of any ordinary duties", src: broll/pe4145893.mp4, from: 3, move: none}
+  - {at: "But goods that had already been exported", src: broll/pe37287417.mp4, from: 6, move: none, crop: [0.1, 0.1, 0.8, 0.8]}   # reshaped reuse
+  - {at: "could keep the old 10% rate", src: broll/pe36839329.mp4, from: 3, move: none}
+  - {at: "as long as they were entered before a deadline", src: broll/pe39488470.mp4, from: 2, move: none}
+  - {at: "That deadline started as June 1", src: broll/pe9057559.mp4, from: 1, move: none}
+  - {at: "Then it was pushed back to June 15", src: broll/pe9057559.mp4, from: 6, move: none, reuse: "the calendar: the new date circled"}
+  - {at: "Now let’s imagine two shipments", src: broll/pe6170059.mp4, from: 2, move: none}
+  - {at: "each worth $100,000", src: broll/pe4292578.mp4, from: 1, move: none}
+  - {at: "These two are made up", src: broll/px141045.mp4, from: 30, move: none, reuse: "the container yard, a different corner"}
+  - at: "Both are exported from China on May 8"
+    page: illus
+    name: p_sum
+    title: "Two $100,000 shipments, exported May 8"
+    rows:
+      - {t: "Entered June 10 · 10% =", r: "$10,000", a: "The first is entered on June 10", ra: "That’s $10,000", rcolor: green}
+  - {at: "The second gets delayed", src: broll/pe7791984.mp4, from: 2, move: none}
+  - {at: "or the broker is swamped", src: broll/pe8298007.mp4, from: 18, move: none, quick: true, reuse: "the broker's desk, piled up"}
+  - at: "It’s entered on June 17"
+    page: illus
+    name: p_sum
+    seed: 6
+    title: "Two $100,000 shipments, exported May 8"
+    rows:
+      - {t: "Entered June 10 · 10% =", r: "$10,000", a: "It’s entered on June 17", ra: "It’s entered on June 17", rcolor: green}
+      - {t: "Entered June 17 · 25% =", r: "$25,000", a: "It’s entered on June 17", ra: "That’s $25,000", rcolor: red}
+      - {t: "One week apart:", r: "$15,000", a: "One week apart at the end", ra: "A $15,000 difference", rcolor: orange}
+    box: 2
+  - {at: "And this isn’t just an American thing", src: broll/pe38086137.mp4, from: 1, move: none}   # the Canadian flag on a ship
+  - {at: "When Canada hit back", src: broll/px137037.mp4, from: 4, move: none}                   # Vancouver harbour
+  - {at: "with a 25% surtax", src: broll/pe15825564.mp4, from: 2, move: none}
+  - {at: "it also said the surtax wouldn’t apply", src: broll/pe4262794.mp4, from: 4, move: none}
+  - {at: "to goods that were already in transit to Canada", src: broll/px137036.mp4, from: 3, move: none}
+  - {at: "on or before March 4", src: broll/pe38086137.mp4, from: 6, move: none, reuse: "the Canadian flag on a ship in transit"}
+  - {at: "But here’s the catch", src: broll/pe39488470.mp4, from: 7, move: none, quick: true, reuse: "the second hand again: time"}
+  - {at: "A grace period is a choice", src: broll/pe26986491.mp4, from: 10, move: none, reuse: "the government's flag: its choice"}
+  - {at: "It might be short", src: broll/pe4378032.mp4, from: 1, move: none, quick: true}
+  - {at: "It might not exist at all", src: broll/px11011.mp4, from: 3, move: none}
+  - {at: "Remember Molson Hart’s stuffed animals", src: broll/pe6157145.mp4, from: 2, move: push}
+  - {at: "That February tariff did have a grace period", src: broll/pe30734102.mp4, from: 2.76667, move: none}
+  - {at: "Qualifying goods shipped before February 1", src: broll/pe37022665.mp4, from: 19, move: none, crop: [0.1, 0.12, 0.8, 0.8]}   # reshaped reuse
+  - {at: "as long as they were formally entered", src: broll/pe6169094.mp4, from: 6, move: none, reuse: "the entry paperwork, by hand"}
+  - {at: "Hart said his toys had been shipped", src: broll/pe41645113.mp4, from: 10, move: none, reuse: "his bears in the window"}
+  - {at: "But in March, he reported paying", src: broll/px172894.mp4, from: 9, move: none, reuse: "the cash counted out: he paid"}
+  - {at: "Sometimes, the most valuable thing aboard a container ship", src: broll/px13047.mp4, from: 3, move: none}
+  - {at: "isn’t the cargo", src: broll/pe9702134.mp4, from: 3, move: none, crop: [0.1, 0.1, 0.8, 0.8], quick: true}   # reshaped reuse: the boxes
+  - {at: "It’s the date on the paperwork", src: broll/px2340.mp4, from: 24, move: none, reuse: "the pen on the paperwork", hold: "the line lands on the paper"}
+  # ---------------------------------------------------------------- chapter 3
+  - {at: "And those dates can get surprisingly tricky", page: chapter, n: 3, title: "The final vessel"}
+  - {at: "Remember transshipment", src: broll/pe32746862.mp4, from: 30, move: none, reuse: "the hub port where boxes change ships"}
+  - {at: "A container doesn’t always sail straight", src: broll/px197281.mp4, from: 3, move: none}
+  - at: "It might start on a smaller ship"
+    page: illus
+    name: p_chain
+    seed: 92
+    title: "One container, two ships"
+    steps:
+      - {t: "First port", a: "It might start on a smaller ship"}
+      - {t: "Feeder", a: "called a feeder"}
+      - {t: "Hub port", a: "to a big hub port"}
+      - {t: "Big ship", a: "onto a giant ship"}
+      - {t: "USA", a: "heading for America"}
+  - {at: "In April 2025, the United States announced", src: broll/pe29188205.mp4, from: 12, move: none, reuse: "the White House again: April 2025"}
+  - {at: "on imports from almost every country", src: broll/px141044.mp4, from: 12, move: none, reuse: "the port: imports from everywhere"}
+  - {at: "Again, there was an in-transit exception", src: broll/px2945.mp4, from: 3, move: none}
+  - {at: "for goods already loaded onto a ship", src: broll/pe41373674.mp4, from: 12, move: none, reuse: "the crane loading the ship"}
+  - {at: "before the new rates started", src: broll/pe34043280.mp4, from: 30, move: none, crop: [0.15, 0.1, 0.75, 0.75], reuse: "a ship heading out across open water"}
+  - {at: "But a few weeks later, US Customs clarified", src: broll/pe6618038.mp4, from: 18, move: none, reuse: "the customs yard from above"}
+  - at: "What counted was the date the cargo was loaded"
+    page: illus
+    name: p_chain
+    seed: 93
+    title: "One container, two ships"
+    steps:
+      - {t: "First port", a: "What counted was the date"}
+      - {t: "Feeder", a: "What counted was the date"}
+      - {t: "Hub port", a: "What counted was the date"}
+      - {t: "Big ship", a: "What counted was the date"}
+      - {t: "USA", a: "What counted was the date"}
+    own: [{i: 3, a: "its final ship to the United States"}]
+    note: {t: "not the feeder", a: "Not the feeder"}
+  - {at: "So imagine your container leaves its first port", src: broll/pe37022665.mp4, from: 2, move: none, reuse: "the small feeder ship itself"}
+  - {at: "on a feeder ship", src: broll/pe16992876.mp4, from: 3, move: none, quick: true}
+  - {at: "It’s been at sea for a week", src: broll/px31367.mp4, from: 12, move: none, reuse: "the ship on the horizon, a week out"}
+  - {at: "But it’s moved onto the big ship", src: broll/pe30899351.mp4, from: 6, move: none, reuse: "the hub's cranes and the big ship"}
+  - {at: "As far as that exception was concerned", src: broll/pe9702134.mp4, from: 10, move: none, reuse: "the stacked boxes, unprotected"}
+  - {at: "And you may not even have chosen that route", src: broll/pe5658160.mp4, from: 8, move: none, reuse: "the importer among the boxes"}
+  - {at: "Swapping ships at a hub", src: broll/pe30899484.mp4, from: 16, move: none, reuse: "the hub port"}
+  - {at: "made by the shipping line", src: pd/yt_t6VGQ5Au460.mp4, from: 40, move: none, reuse: "a shipping line at work"}
+  - {at: "That’s why the paperwork matters so much", src: broll/pe6963482.mp4, from: 9, move: none, reuse: "the forms again"}
+  - {at: "The bill of lading and the carrier’s loading records", src: broll/pe6079423.mp4, from: 2, move: none}
+  - {at: "can be the evidence of what happened", src: broll/px198888.mp4, from: 5, move: none, reuse: "the signed record"}
+  # ---------------------------------------------------------------- chapter 4
+  - {at: "Now, you might ask", src: broll/pe8343825.mp4, from: 3, move: none}
+  - {at: "why not just tell the ship to go faster", src: broll/px2945.mp4, from: 14, move: none, reuse: "the wake: faster"}
+  - {at: "Well, someone tried that", page: chapter, n: 4, title: "Racing the deadline"}
+  - {at: "In June 2018, a bulk carrier called the Peak Pegasus", src: broll/pe11709119.mp4, from: 1, move: none}
+  - {at: "left Seattle", src: broll/pe32971129.mp4, from: 6, move: none}
+  - {at: "of American soybeans", src: broll/pe31999665.mp4, from: 2, move: none, quick: true}
+  - {at: "bound for the Chinese port of Dalian", src: broll/pe6979846.mp4, from: 1, move: none}
+  - {at: "While it was at sea", src: broll/px21528.mp4, from: 16, move: none, quick: true, reuse: "the wake at sea"}
+  - {at: "China announced a 25% tariff on American soybeans", src: broll/pe31736354.mp4, from: 2, move: none}
+  - {at: "taking effect at noon on July 6", src: broll/pe31736353.mp4, from: 0, move: none}
+  - {at: "And missing that deadline", src: broll/pe4145893.mp4, from: 14, move: none, reuse: "the dollar bills, closer"}
+  - {at: "to add around $6 million", src: broll/pe7735915.mp4, from: 3, move: none}
+  - {at: "So it became a race", src: broll/px26881.mp4, from: 12, move: none, reuse: "the wake: a race"}
+  - {at: "Bloomberg reported the ship had been speeding up", src: broll/pe11709119.mp4, from: 6, move: none, reuse: "the bulk carrier again"}
+  - {at: "Its progress even became a trending topic", src: broll/pe10238038.mp4, from: 2, move: none}
+  - {at: "beating the World Cup", src: broll/pe10238038.mp4, from: 10, move: none, reuse: "the scrolling feed"}
+  - {at: "It didn’t work", src: broll/pe6979846.mp4, from: 6, move: none, quick: true, reuse: "the bulk carrier at the quay"}
+  - {at: "The ship arrived just hours after the deadline", src: broll/pe7033786.mp4, from: 10, move: none, reuse: "the clock: hours late"}
+  - {at: "and then spent more than a month waiting", src: broll/pe13897984.mp4, from: 3, move: none}
+  - {at: "before it finally docked", src: broll/pe34901073.mp4, from: 2, move: none}
+  - {at: "And for most cargo, speeding up isn’t even an option", src: broll/pe37287417.mp4, from: 30, move: none, crop: [0.12, 0.12, 0.76, 0.76], reuse: "a container ship holding its course"}
+  - {at: "A container ship carries boxes for thousands of companies", src: broll/pe39631740.mp4, from: 7, move: none, reuse: "a loaded container ship", hold: "the sentence runs a beat long"}
+  - {at: "Your one box doesn’t get to tell the captain", src: broll/pe2943126.mp4, from: 8, move: none, crop: [0.1, 0.1, 0.8, 0.8]}   # reshaped reuse
+  # ---------------------------------------------------------------- chapter 5
+  - {at: "So, when the bill does arrive", page: chapter, n: 5, title: "Who gets the bill?"}
+  - {at: "There are three main players here", src: broll/px46282.mp4, from: 0, move: none}
+  - {at: "The supplier makes and sells the goods", src: broll/pe4622327.mp4, from: 4, move: none}
+  - {at: "The shipping company moves them", src: broll/pe7393912.mp4, from: 3, move: none, reuse: "a different moment of the same clip"}
+  - {at: "And the importer of record", src: broll/pe8170487.mp4, from: 2, move: none}
+  - {at: "That’s usually the buyer", src: broll/pe7019227.mp4, from: 4, move: none}
+  - {at: "And hiring a customs broker", src: broll/pe5977258.mp4, from: 1, move: none}
+  - {at: "doesn’t hand over that legal responsibility", src: broll/pe6962695.mp4, from: 9, move: none, reuse: "the forms stay on your desk"}
+  - {at: "But who pays legally and who pays in the end", src: broll/px198901.mp4, from: 9, move: none, reuse: "the contract on the desk", hold: "the sentence runs a beat long"}
+  - {at: "That depends on the contract", src: broll/px21845.mp4, from: 0, move: none}
+  - {at: "Many international trade contracts", src: broll/pe8426060.mp4, from: 0, move: none, reuse: "signing a trade deal"}
+  - {at: "use a set of standard terms called Incoterms", src: broll/px46284.mp4, from: 0, move: none}
+  - {at: "They spell out who’s responsible", page: define, term: "Incoterms", text: "Standard trade terms that spell out who handles and pays for what along the journey."}
+  - {at: "Under a common one called DAP", src: broll/pe6637307.mp4, from: 2, move: none}
+  - {at: "the seller gets the goods to an agreed destination", src: broll/pe6170613.mp4, from: 2, move: none}
+  - {at: "and the buyer handles customs", src: broll/pe4294436.mp4, from: 2, move: none}
+  - {at: "Under DDP", src: broll/pe31529029.mp4, from: 15, move: none}
+  - {at: "the seller takes on the import duties too", src: broll/pe32268403.mp4, from: 3, move: none}
+  - {at: "So if a tariff suddenly jumps on a DDP deal", src: broll/pe8835714.mp4, from: 3, move: none, hold: "the sentence runs a beat long"}
+  - {at: "Under DDP, the seller normally bears that cost", src: broll/pe32244735.mp4, from: 4, move: none, reuse: "the seller's factory floor"}
+  - {at: "although the contract may contain clauses", src: broll/pe8523645.mp4, from: 2, move: none, hold: "the sentence runs a beat long"}
+  - {at: "That little detail in your purchase agreement", src: broll/pe6963635.mp4, from: 6, move: none, reuse: "reading the agreement"}
+  - {at: "your supplier having a very bad Tuesday", src: broll/pe7581273.mp4, from: 1, move: none}
+  - {at: "and you having a very bad Tuesday", src: broll/px272667.mp4, from: 3, move: none}
+  # ---------------------------------------------------------------- chapter 6
+  - {at: "So, let’s say it’s you", page: chapter, n: 6, title: "Four ways out"}
+  - {at: "Your container is arriving", src: broll/px174459.mp4, from: 3, move: none}
+  - {at: "What can you actually do", src: broll/pe8835714.mp4, from: 12, move: none, reuse: "working out the options"}
+  - {at: "Option one", src: broll/pe4121754.mp4, from: 2, move: none}
+  - {at: "It’s the simplest choice", src: broll/pe39240107.mp4, from: 6, move: none, reuse: "paying at the counter", quick: true}
+  - {at: "Then you decide whether to absorb the cost", src: broll/pe7710766.mp4, from: 20, move: none, reuse: "working out the cost"}
+  - {at: "or try to claw some of it back", src: broll/pe6964246.mp4, from: 3, move: none}
+  - {at: "But don’t leave the container sitting", src: broll/pe28100375.mp4, from: 90, move: none, reuse: "boxes sitting in the terminal"}
+  - {at: "Remember from our container ports episode", src: broll/px324295.mp4, from: 3, move: none, quick: true}
+  - {at: "once your free time runs out", src: broll/px15629.mp4, from: 3, move: none, hold: "the sentence runs a beat long"}
+  - {at: "known as demurrage", src: broll/pe7735915.mp4, from: 14, move: none, reuse: "money adding up"}
+  - {at: "Option two: a bonded warehouse", src: broll/pe19896989.mp4, from: 14, move: none, reuse: "inside the warehouse"}
+  - {at: "This is one of the most interesting hidden systems", src: broll/pe6194507.mp4, from: 2, move: none}
+  - {at: "A bonded warehouse is a storage facility", src: broll/pe4294436.mp4, from: 6, move: none, reuse: "the racks: a storage facility"}
+  - {at: "In the United States, goods can generally sit there", src: broll/pe7019227.mp4, from: 18, move: none, reuse: "the warehouse aisles"}
+  - {at: "without the duty being paid", src: broll/px144023.mp4, from: 1, move: none}
+  - {at: "And when you take them out to sell", src: broll/pe4292578.mp4, from: 4, move: none, reuse: "a box carried out", hold: "the sentence runs a beat long"}
+  - {at: "So it doesn’t make the tariff disappear", src: broll/px27095.mp4, from: 3, move: none}
+  - {at: "And if you think the tariff is about to come down", src: broll/pe8343825.mp4, from: 14, move: none, reuse: "the chart in the meeting", hold: "the sentence runs a beat long"}
+  - {at: "In 2025, a lot of companies made that bet", src: broll/pe32386618.mp4, from: 4, move: none, reuse: "goods boxed up, waiting"}
+  - {at: "According to Reuters", src: broll/pe20597684.mp4, from: 3, move: none}
+  - {at: "and the price of space in them shot up", src: broll/pe6194507.mp4, from: 11, move: none, reuse: "the stacked warehouse"}
+  - {at: "There are also foreign trade zones", src: broll/px230054.mp4, from: 3, move: none}
+  - {at: "which work in a similar spirit", src: broll/px262482.mp4, from: 1, move: none}
+  - {at: "so they’re not quite the same thing", src: broll/pe35908039.mp4, from: 3, move: none}
+  - {at: "Option three: send the goods somewhere else", src: broll/pe36383602.mp4, from: 4, move: none}
+  - {at: "One American business owner told The New York Times", src: broll/pe5321383.mp4, from: 2, move: none}
+  - {at: "an importer handling her scooters", src: broll/pe36383602.mp4, from: 20, move: none, reuse: "the scooters themselves"}
+  - {at: "had rerouted a shipment to Canada", src: broll/px137037.mp4, from: 20, move: none, reuse: "Vancouver: rerouted to Canada"}
+  - {at: "But that isn’t always practical", src: broll/pe6868706.mp4, from: 1, move: none}
+  - {at: "Products may be packaged, labeled or certified", src: broll/pe9594575.mp4, from: 10, move: none, reuse: "the label on the box"}
+  - {at: "and every extra leg costs money", src: broll/px109146.mp4, from: 9, move: none, reuse: "money counted out"}
+  - {at: "And here’s a key point", src: broll/pe6447469.mp4, from: 2, move: none}
+  - {at: "doesn’t change where they were made", src: broll/pe4622327.mp4, from: 20, move: none, reuse: "where the goods were made"}
+  - {at: "Taking a detour doesn’t change the country of origin", src: broll/pe32243650.mp4, from: 1, move: none}
+  - {at: "And option four: walk away", src: broll/pe39659615.mp4, from: 3, move: none}
+  - {at: "In extreme cases, an importer might decide", src: broll/pe7791984.mp4, from: 14, move: none, reuse: "the importer decides"}
+  - {at: "the goods just aren’t worth collecting", src: broll/pe12471593.mp4, from: 3, move: none}
+  - {at: "But abandoning cargo doesn’t make every bill disappear", src: broll/pe40974029.mp4, from: 3, move: none}
+  - {at: "Freight charges, storage fees", src: broll/px159024.mp4, from: 3, move: none}
+  - {at: "can still be waiting", src: broll/pe7710754.mp4, from: 6, move: none, reuse: "the invoices still there", quick: true}
+  - {at: "That’s a whole story in itself", src: broll/pe34901082.mp4, from: 3, move: none}
+  # ---------------------------------------------------------------- chapter 7
+  - {at: "Now, let’s look at that bonded warehouse bet", page: chapter, n: 7, title: "The bonded-warehouse bet"}
+  - at: "Say your goods are worth $100,000"
+    page: illus
+    name: p_sum
+    seed: 7
+    title: "$100,000 of goods, a 30% tariff"
+    lh: 128
+    size: 74
+    rows:
+      - {t: "Pay now: 30% =", r: "$30,000", a: "Pay now", ra: "the duty is $30,000", rcolor: red}
+      - {t: "Wait 3 months × $3,000 =", r: "$9,000", a: "Or you could store them", ra: "That’s $9,000", rcolor: orange}
+      - {t: "Tariff drops to 10% =", r: "$10,000", a: "And if the tariff drops to 10%", ra: "the duty is just $10,000", rcolor: orange}
+      - {t: "Waiting costs:", r: "$19,000", a: "So waiting costs you", ra: "That’s $19,000", rcolor: green}
+      - {t: "Saved:", r: "$11,000", a: "You’ve saved $11,000", ra: "You’ve saved $11,000", rcolor: green}
+    box: 4
+  - at: "But what if the tariff doesn’t come down"
+    page: illus
+    name: p_sum
+    seed: 8
+    title: "If the tariff stays at 30%"
+    rows:
+      - {t: "Duty, still:", r: "$30,000", a: "Then you still pay $30,000", ra: "Then you still pay $30,000", rcolor: red}
+      - {t: "Plus waiting:", r: "$9,000", a: "plus the $9,000 you spent waiting", ra: "plus the $9,000 you spent waiting", rcolor: orange}
+      - {t: "Worse off by:", r: "$9,000", a: "Now you’re $9,000 worse off", ra: "Now you’re $9,000 worse off", rcolor: red}
+    box: 2
+  - {at: "And that’s before counting the sales you missed", src: broll/pe34506445.mp4, from: 0, move: none}
+  - {at: "And this kind of swing really happened", src: broll/pe12471593.mp4, from: 3, move: none, reuse: "a different moment of the same clip"}
+  - at: "after rounds of retaliation"
+    page: illus
+    name: p_bars
+    title: "Extra US tariffs on many Chinese goods"
+    unit: "%"
+    max: 160
+    items:
+      - {label: "April 2025", value: 145, text: "145%", color: red, a: "reached 145%"}
+      - {label: "May 2025, for 90 days", value: 30, text: "30%", color: teal, a: "down to 30% for 90 days"}
+  - {at: "Importers holding goods in bonded warehouses", src: broll/pe20597684.mp4, from: 30, move: none, reuse: "the goods on the shelves, waiting"}
+  - {at: "could suddenly be looking at a very different bill", src: broll/px44509.mp4, from: 3, move: none}
+  - {at: "As long as that lower rate applied", src: broll/pe6169604.mp4, from: 1, move: none, hold: "the sentence runs a beat long"}
+  - {at: "You started out running a toy business", src: broll/pe14561469.mp4, from: 6, move: none, reuse: "the toy shelves: your business"}
+  - {at: "Now, without ever meaning to", src: broll/px44512.mp4, from: 3, move: none, hold: "the line lands over Lake Geneva, where the truce was struck"}
+  # ---------------------------------------------------------------- chapter 8
+  - {at: "And here’s why that bet matters so much", page: chapter, n: 8, title: "The squeeze"}
+  - {at: "A lot of people assume a business can just raise its prices", src: broll/pe34506445.mp4, from: 3, move: none, reuse: "store shelves and their prices", hold: "the sentence runs a beat long"}
+  - {at: "But it may have already agreed prices", src: broll/px24114.mp4, from: 3, move: none}
+  - at: "Let’s take one more made-up shipment"
+    page: illus
+    name: p_sum
+    seed: 9
+    title: "One shipment"
+    y: 300
+    lh: 112
+    size: 70
+    rows:
+      - {t: "Goods", r: "$100,000", a: "The goods cost $100,000", ra: "The goods cost $100,000"}
+      - {t: "+ Freight & logistics", r: "$10,000", a: "Freight and logistics", ra: "add $10,000"}
+      - {t: "+ Import duty", r: "$10,000", a: "The import duty is", ra: "The import duty is $10,000", rcolor: orange}
+      - {t: "= Landed cost", r: "$120,000", a: "So the total landed cost", ra: "is $120,000"}
+      - {t: "Sales", r: "$140,000", a: "The business sells everything", ra: "for $140,000", rcolor: green}
+      - {t: "Gross profit", r: "$20,000", a: "Its gross profit is", ra: "Its gross profit is $20,000", rcolor: green}
+    box: 5
+  - at: "Now the duty jumps to $25,000"
+    page: illus
+    name: p_sum
+    seed: 10
+    title: "Same shipment, bigger duty"
+    rows:
+      - {t: "Import duty", r: "$25,000", a: "Now the duty jumps to $25,000", ra: "Now the duty jumps to $25,000", rcolor: red}
+      - {t: "Landed cost", r: "$135,000", a: "The landed cost becomes", ra: "becomes $135,000"}
+      - {t: "Sales", r: "$140,000", a: "The sales are still", ra: "are still $140,000"}
+      - {t: "Gross profit", r: "$5,000", a: "Gross profit", ra: "Gross profit: $5,000", rcolor: red}
+    box: 3
+  - {at: "The tariff went up by 15 percentage points", src: broll/px3145.mp4, from: 3, move: none}
+  - {at: "But the gross profit on that shipment fell by 75%", src: broll/px349094.mp4, from: 3, move: none}
+  - {at: "That’s because gross profit is what’s left", src: broll/px174003.mp4, from: 7, move: none, reuse: "the payment on the phone"}
+  - {at: "the shipping and the duty", src: broll/pe6170059.mp4, from: 8, move: none, reuse: "the goods being shipped"}
+  - {at: "so a bigger duty bites straight into it", src: broll/pe7581273.mp4, from: 6, move: none, reuse: "the bad phone call"}
+  - {at: "And the business may need to find that extra money", src: broll/px120177.mp4, from: 3, move: none}
+  - {at: "before it has collected a dollar", src: broll/pe4121754.mp4, from: 8, move: none, reuse: "customers paying at the till"}
+  # ---------------------------------------------------------------- chapter 9
+  - {at: "Now, imagine thousands of importers", src: broll/px23796.mp4, from: 3, move: none}
+  - {at: "making these decisions at the same time", src: broll/px139809.mp4, from: 3, move: none}
+  - {at: "When a tariff is announced in advance", page: chapter, n: 9, title: "Ripples across the ocean"}
+  - {at: "companies rush to bring goods in", src: broll/px197281.mp4, from: 12, move: none, reuse: "a port at full tilt"}
+  - {at: "That’s called front-loading", src: broll/pe6169604.mp4, from: 4, move: none, reuse: "boxes loaded in a hurry"}
+  - {at: "After a big tariff hits", src: broll/px29504.mp4, from: 3, move: none, quick: true}
+  - {at: "many pause or cancel orders", src: broll/px202135.mp4, from: 3, move: none}
+  - {at: "That’s what happened in 2025", src: broll/px43628.mp4, from: 3, move: none, box: true}   # Port of LA cargo briefing
+  - {at: "At the Port of Los Angeles", src: pd/yt_AhFlsiZhvX0.mp4, from: 150, move: none, box: true}
+  - {at: "roughly 356,000 standard twenty-foot containers", src: broll/pe35908039.mp4, from: 3, move: none, reuse: "a different moment of the same clip", hold: "the sentence runs a beat long"}
+  - {at: "That was down 9%", src: broll/pe28801853.mp4, from: 5, move: none}
+  - {at: "The port’s executive director, Gene Seroka", src: pd/yt_AhFlsiZhvX0.mp4, from: 100, move: none, box: true, reuse: "a different moment of the same clip"}
+  - {at: "said May was its lowest month", src: broll/pe34901073.mp4, from: 6, move: none, reuse: "a different moment of the same clip", hold: "the sentence runs a beat long"}
+  - {at: "But even before May was over", src: broll/px44512.mp4, from: 12, move: none, reuse: "Geneva, before the truce"}
+  - {at: "After the tariff truce was announced on May 12", src: broll/px44509.mp4, from: 12, move: none, reuse: "Geneva: the truce"}
+  - {at: "the container-tracking company Vizion", src: broll/px144023.mp4, from: 4, move: none, quick: true, reuse: "a different moment of the same clip"}
+  - {at: "reported that average bookings", src: broll/pe8523645.mp4, from: 6, move: none, reuse: "a different moment of the same clip"}
+  - {at: "had jumped by 277%", src: broll/px324295.mp4, from: 3, move: none, reuse: "another shot of the same scene"}
+  - {at: "compared with the first week of May", src: broll/pe4378032.mp4, from: 4, move: none, reuse: "a different moment of the same clip"}
+  - {at: "Hapag-Lloyd, one of the biggest shipping lines", src: broll/pe36839329.mp4, from: 3, move: none, reuse: "a different moment of the same clip"}
+  - {at: "it had hardly enough space", src: broll/px13047.mp4, from: 3, move: none, reuse: "another shot of the same scene"}
+  - {at: "Ships running light one month", src: broll/px230054.mp4, from: 3, move: none, reuse: "another shot of the same scene"}
+  - {at: "Not enough space the next", src: broll/pe13897984.mp4, from: 3, move: none, reuse: "another shot of the same scene"}
+  - {at: "That’s how a decision made in a government office", src: broll/px46282.mp4, from: 3, move: none, reuse: "a different moment of the same clip"}
+  - {at: "can change how many ships are crossing an ocean", src: broll/pe39659615.mp4, from: 3, move: none, reuse: "another shot of the same scene"}
+  # ---------------------------------------------------------------- chapter 10
+  - {at: "And then came a twist", page: chapter, n: 10, title: "The twist"}
+  - {at: "Many of those 2025 tariffs were imposed", src: broll/pe17907934.mp4, from: 6, move: none, reuse: "the White House: where they were imposed"}
+  - {at: "International Emergency Economic Powers Act", src: broll/px21845.mp4, from: 10, move: none, reuse: "a different moment of the same clip"}
+  - {at: "On February 20, 2026, the US Supreme Court", src: broll/pe29188240.mp4, from: 3, move: push}
+  - {at: "ruled that this law did not give the president", src: broll/pe29188241.mp4, from: 4, move: none}
+  - {at: "the power to impose tariffs", src: broll/px215751.mp4, from: 3, move: none}
+  - {at: "Customs then built a system to process refunds", src: broll/pe5977258.mp4, from: 6, move: none, reuse: "a different moment of the same clip"}
+  - at: "Around $166 billion in duties"
+    page: illus
+    name: p_bars
+    title: "Tariffs struck down by the Supreme Court"
+    unit: "$ bn"
+    max: 190
+    items:
+      - {label: "Duties assessed", value: 166, text: "$166 bn", color: orange, a: "Around $166 billion in duties"}
+      - {label: "Refunds approved by Sept 2026", value: 120, text: "$120 bn+", color: teal, a: "more than $120 billion in refunds"}
+  - {at: "and sent to the Treasury for payment", src: broll/pe29188210.mp4, from: 10, move: none, reuse: "the Treasury building"}
+  - {at: "But those refunds generally go to the importers", src: broll/px215751.mp4, from: 3, move: none, reuse: "a different moment of the same clip"}
+  - {at: "not directly to the shoppers", src: broll/px21117.mp4, from: 1, move: none}
+  - {at: "And the rules didn’t stand still", src: broll/pe29188240.mp4, from: 14, move: none, reuse: "the court again: the rules"}
+  - {at: "Other tariffs, under different laws", src: broll/px273921.mp4, from: 2.16, move: none}
+  - {at: "So the risk of the rules changing", src: broll/px11011.mp4, from: 20, move: none, reuse: "ships at sea at dusk"}
+  - {at: "hasn’t gone away", src: broll/pe40974029.mp4, from: 3, move: none, reuse: "another shot of the same scene"}
+  # ---------------------------------------------------------------- chapter 11
+  - {at: "So, how do experienced importers live with that", page: chapter, n: 11, title: "Living with it"}
+  - {at: "They plan for more than one outcome", src: broll/px141481.mp4, from: 3, move: none}
+  - {at: "They watch customs notices closely", src: broll/px130652.mp4, from: 3, move: none}
+  - {at: "They keep cash in reserve", src: broll/px172888.mp4, from: 3, move: none}
+  - {at: "negotiate tariff clauses into their contracts", src: broll/pe7643848.mp4, from: 8, move: none, reuse: "negotiating with the supplier"}
+  - {at: "line up flexible warehousing", src: broll/pe6637307.mp4, from: 10, move: none, reuse: "a different moment of the same clip"}
+  - {at: "and spread their orders across different suppliers", src: broll/px262484.mp4, from: 2, move: none}
+  - {at: "But all of that takes time and money", src: broll/pe8170487.mp4, from: 6, move: none, reuse: "a different moment of the same clip"}
+  - {at: "Finding a new factory", src: broll/pe32268403.mp4, from: 10, move: none, reuse: "a different moment of the same clip", quick: true}
+  - {at: "testing its quality", src: broll/px197489.mp4, from: 3, move: none, quick: true}
+  - {at: "and getting products certified", src: broll/px262189.mp4, from: 3, move: none}
+  - {at: "And big companies usually have far more cash", src: broll/px27095.mp4, from: 3, move: none, reuse: "another shot of the same scene"}
+  - {at: "than small ones do", src: broll/pe10161763.mp4, from: 20, move: none, reuse: "the small shopkeeper", quick: true}
+  - {at: "The system rewards businesses that can adapt", src: broll/px262484.mp4, from: 8, move: none, reuse: "a different moment of the same clip"}
+  - {at: "But adapting isn’t free", src: broll/pe32243765.mp4, from: 8, move: none, reuse: "a different moment of the same clip"}
+  - {at: "So, what’s the big lesson here", src: broll/pe34901082.mp4, from: 3, move: none, reuse: "another shot of the same scene"}
+  - {at: "In global trade, buying something cheaply", src: broll/pe4622442.mp4, from: 2, move: none}
+  - {at: "isn’t necessarily the hard part", src: broll/pe6447469.mp4, from: 6, move: none, reuse: "a different moment of the same clip"}
+  - {at: "The hard part is knowing what it will actually cost", src: broll/px140595.mp4, from: 3, move: none}
+  - {at: "by the time you can sell it", src: broll/px23796.mp4, from: 3, move: none, reuse: "another shot of the same scene"}
+  - {at: "Molson Hart’s stuffed animals crossed an ocean", src: broll/pe16992876.mp4, from: 3, move: none, reuse: "a different moment of the same clip"}
+  - {at: "Nobody changed the toys", src: broll/pe6157145.mp4, from: 9, move: none, reuse: "a different moment of the same clip"}
+  - {at: "Nobody changed the order", src: broll/pe8298263.mp4, from: 12, move: none, quick: true, reuse: "a different moment of the same clip"}
+  - {at: "But by the time they arrived", src: pd/yt_wc5cvCABlAQ.mp4, from: 60, move: none, reuse: "a different moment of the same clip"}
+  - {at: "and so had the bill", src: broll/px46922.mp4, from: 3, move: none}
+  - {at: "So, what do you think", src: broll/pe7351759.mp4, from: 0, move: none, quick: true, reuse: "a different moment of the same clip"}
+  - {at: "Should goods that are already at sea be protected", src: broll/px174459.mp4, from: 12, move: none, reuse: "goods at sea, waiting to enter"}
+  - {at: "or should the rules in force when they enter", src: broll/pe40351870.mp4, from: 6, move: none, reuse: "a different moment of the same clip"}
+  - {at: "Let me know in the comments", src: broll/px137036.mp4, from: 14, move: none, reuse: "a different moment of the same clip"}
+  - {at: "And if you want more breakdowns", src: pd/yt_sNd4nTmhjmg.mp4, from: 140, move: none, hold: "end on a ship under the like & subscribe", reuse: "a different moment of the same clip"}   # end on a ship
+
+text:
+  - {at: "ordered about $100,000 worth", dur: 3.2, kind: big, text: "$100,000", sub: "OF STUFFED ANIMALS"}
+  - {at: "Then it doubled it", dur: 2.6, kind: big, text: "10% → 20%", sub: "NEW TARIFF ON CHINESE GOODS"}
+  - {at: "an extra $20,000 in tariffs", dur: 3.0, kind: big, text: "$20,000", sub: "IN EXTRA TARIFFS"}
+  - {at: "for goods that are already on the water", until: ">in-transit exception", kind: label, text: "The *in-transit* exception", sub: "A grace period for goods already shipped"}
+  - {at: "from 10% to 25%", dur: 3.0, kind: big, text: "10% → 25%", sub: "MAY 10, 2019"}
+  - {at: "That deadline started as June 1", dur: 2.6, kind: big, text: "JUNE 1", sub: "ENTRY DEADLINE"}
+  - {at: "Then it was pushed back to June 15", dur: 2.8, kind: big, text: "JUNE 15", sub: "EXTENDED"}
+  - {at: "with a 25% surtax", dur: 3.0, kind: big, text: "25%", sub: "CANADA'S SURTAX ON US GOODS"}
+  - {at: "on or before March 4", dur: 2.8, kind: big, text: "MARCH 4", sub: "ALREADY IN TRANSIT"}
+  - {at: "Qualifying goods shipped before February 1", dur: 3.0, kind: big, text: "FEB 1", sub: "SHIPPED BEFORE"}
+  - {at: "formally entered for consumption before March 7", dur: 3.0, kind: big, text: "MARCH 7", sub: "ENTERED BEFORE"}
+  - {at: "carrying about 70,000 tonnes", dur: 3.0, kind: big, text: "70,000", sub: "TONNES OF SOYBEANS"}
+  - {at: "China announced a 25% tariff", dur: 2.8, kind: big, text: "25%", sub: "CHINA'S TARIFF ON US SOYBEANS"}
+  - {at: "add around $6 million", dur: 3.0, kind: big, text: "$6 MILLION", sub: "AT STAKE"}
+  - {at: "The supplier makes and sells the goods", until: ">The shipping company moves them", kind: label, text: "The *supplier*", sub: "Makes and sells the goods"}
+  - {at: "The shipping company moves them", dur: 2.4, kind: label, text: "The *shipping company*", sub: "Moves them"}
+  - {at: "And the importer of record", dur: 3.2, kind: label, text: "The *importer of record*", sub: "Answers to customs"}
+  - {at: "Under a common one called DAP", dur: 4.0, kind: label, text: "*DAP* · Delivered at Place", sub: "The buyer pays the duty"}
+  - {at: "Under DDP", dur: 3.6, kind: label, text: "*DDP* · Delivered Duty Paid", sub: "The seller pays the duty"}
+  - {at: "Option one", dur: 3.0, kind: label, text: "*1* · Pay the duty", sub: "Get your goods"}
+  - {at: "Option two: a bonded warehouse", dur: 3.0, kind: label, text: "*2* · A bonded warehouse", sub: "Delay the duty"}
+  - {at: "for up to five years", dur: 2.8, kind: big, text: "5 YEARS", sub: "WITHOUT PAYING THE DUTY"}
+  - {at: "Option three: send the goods somewhere else", dur: 3.0, kind: label, text: "*3* · Send them elsewhere", sub: "Reroute the shipment"}
+  - {at: "And option four: walk away", dur: 3.0, kind: label, text: "*4* · Walk away", sub: "Abandon the cargo"}
+  - {at: "fell by 75%", dur: 3.0, kind: big, text: "−75%", sub: "GROSS PROFIT"}
+  - {at: "roughly 356,000 standard twenty-foot containers", dur: 3.2, kind: big, text: "356,000", sub: "TEU IMPORTED · MAY 2025"}
+  - {at: "That was down 9%", dur: 2.6, kind: big, text: "−9%", sub: "YEAR ON YEAR"}
+  - {at: "had jumped by 277%", dur: 3.0, kind: big, text: "+277%", sub: "CHINA → US BOOKINGS"}
+  - {at: "On February 20, 2026, the US Supreme Court", dur: 3.4, kind: label, text: "*February 20, 2026*", sub: "The US Supreme Court rules"}
+
+credits_extra:
+  - ""
+  - "CREATIVE COMMONS VIDEO (CC BY)"
+  - "Onboard a Large Maersk Container Ship in the Port of Houston, What The Ship: youtu.be/sNd4nTmhjmg"
+  - "UAL Bodewes Container Ship, Houston Ship Channel, Third Coast Drone: youtu.be/wc5cvCABlAQ"
+  - "Stuffed Toys Wholesale Market, Tony Sourcing: youtu.be/3I38QyTR4fc"
+  - "MORE Hapag-Lloyd, More Yours, Hapag-Lloyd AG: youtu.be/t6VGQ5Au460"
+  - "Port of Los Angeles May 2025 Cargo News Briefing, Port of Los Angeles: youtu.be/AhFlsiZhvX0"
