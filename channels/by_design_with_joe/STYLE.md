@@ -49,6 +49,7 @@ follows. Keep the two style guides in step: when the owner adds a rule for Mr. D
   (giant ships, storms, the event itself); no lingering on everyday shots (a hand on a phone, a sofa). People skim
   the opening before they commit.
 - **Pencil illustrations are a signature the owner loves (owner, 2026-11-30): use them where they add a premium detail footage can't (ep1's pages all qualify and stay).** CineCode can do more illustration styles and animation than the pages built so far; propose new ones when an idea calls for it.
+- **Draw step by step, one pencil (owner, 2026-12-14, after ep8).** Viewers follow the pencil as it writes each figure; nothing may pop in. Give every row, step, bar and result its own cue, spoken in turn; leave out a result's `ra` so it is written right after its label (an `ra` equal to the label's `a` writes both at once). A page that repeats an earlier one (the same chain with a ring added, a sum carried over) redraws its old items one after another with numeric offsets (0.2, 1.0, 1.8 …), never all on the page's first phrase. `--check` flags any page where marks start within 0.6 s of each other; fix every one before rendering, and watch a page's first seconds in the 90 s test.
 - **Pencil pages are earned, not filler.** Use one only where no footage can show the idea (a process, a mechanism, a
   sum that teaches: the ep1 canal lock, the ep2 salvage maths). Never two pencil pages back to back; never a page for
   a small detail. If a page can't make its point fast, use B-roll with on-screen text instead. Lists and definitions

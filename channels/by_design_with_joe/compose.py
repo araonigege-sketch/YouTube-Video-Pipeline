@@ -639,6 +639,35 @@ def check(P: Path, log=print) -> int:
         if n > r["max_uses"]:
             log(f"!! {src} used {n}× (max {r['max_uses']})")
             warn += 1
+    # owner (2026-12-14, ep8): pencil pages must draw step by step, one pencil, so viewers can follow. Items that share a
+    # cue (or a label and its result on the same phrase) draw in parallel and pop in without the pencil: give each its own.
+    def _cues(x, out):
+        if isinstance(x, dict):
+            for k, v in x.items():
+                if (k in ("a", "ra", "na") or k.startswith("a_")) and isinstance(v, (str, int, float)) and not isinstance(v, bool):
+                    out.append(v)
+                elif isinstance(v, (dict, list)):
+                    _cues(v, out)
+        elif isinstance(x, list):
+            for v in x:
+                _cues(v, out)
+    for s in shots:
+        if s.get("page") != "illus":
+            continue
+        cues = []
+        _cues({k: v for k, v in s.items() if k not in ("at", "_t")}, cues)
+        ts = []
+        for c in cues:
+            try:
+                ts.append((s["t0"] + float(c)) if isinstance(c, (int, float)) else words.T(c, after=max(0.0, s["t0"] - 1.0)))
+            except Exception:
+                continue
+        ts.sort()
+        clash = sum(1 for x, y in zip(ts, ts[1:]) if y - x < 0.6)
+        if clash:
+            log(f"!  {s['t0']:7.2f}s  page {s.get('name')}: {clash + 1} marks start within 0.6 s of each other — they pop in "
+                f"instead of being drawn; give each row/step/result its own cue")
+            warn += 1
     foot = 0.0
     for s in shots:
         d = s["t1"] - s["t0"]
