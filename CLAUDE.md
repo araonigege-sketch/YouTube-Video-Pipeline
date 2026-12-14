@@ -77,6 +77,7 @@ projects/<slug>/
   Don't hand the owner a list to download by hand: write a paste-ready prompt for a Claude Code session on their PC
   (template: projects/container-ports/PC_DOWNLOAD_PROMPT.md) that checks each licence and downloads into Drive.
   Hosts a task needs are proposed through the environment approval prompt, not listed for the owner.
+  Ask only for clips the edit needs (plan the shot list first; no speculative extras).
 - Google Drive connector downloads stop at 10 MB; for bigger owner files use `curl "https://drive.usercontent.google.com/download?id=<id>&export=download&confirm=t"` (link-shared files).
 - Beat-synced cuts: edit.yaml `beat_snap: 0.18` moves a cut onto a music beat within that window (pipeline/beats.py, librosa; `python -m pipeline.beats <project>`).
 - Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar, clone read-only to /home/user/lemomo-ai/lemo-opuscar): 99 code-drawn film styles; follow a style's STYLE.md when building a new device (our films are ours, no credit needed; don't redistribute its docs).

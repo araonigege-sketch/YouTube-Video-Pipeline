@@ -642,6 +642,11 @@ def check(P: Path, log=print) -> int:
     foot = 0.0
     for s in shots:
         d = s["t1"] - s["t0"]
+        # owner (2026-12-14): no source labels on footage; the frame breathes, credits live in the description.
+        # `box: true` still frames archive/low-res footage; a text tag stays only on cited news/source screenshots (pages).
+        if not s.get("page") and isinstance(s.get("box"), str):
+            log(f"!  {s['t0']:7.2f}s  {s.get('src')} has a source label on footage — use `box: true` (no tag)")
+            warn += 1
         if s.get("page"):
             continue
         foot += d
