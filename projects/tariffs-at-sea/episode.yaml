@@ -1,0 +1,7 @@
+title: "What Happens When Tariffs Change While Your Goods Are at Sea?"
+hashtags: ["#tariffs", "#shipping", "#trade"]
+channel: by_design_with_joe
+script_doc: https://docs.google.com/document/d/1L2F_-pjcn69LagdBh2397OcRRpxn392s2XJ9cRQMZLk
+tts: {voice: XA3P1cj7XJexe6Zq0ATX, voice_name: "Dan - Friendly, Relaxed & Real", model: eleven_v4}
+voice:
+  - {file: vo/vo.wav, text: vo/vo.txt}

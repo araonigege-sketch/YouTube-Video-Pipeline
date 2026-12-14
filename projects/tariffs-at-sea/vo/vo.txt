@@ -1,0 +1,149 @@
+Hey there. In late 2024, a Texas businessman named Molson Hart ordered about $100,000 worth of stuffed animals from China. Dragons, pygmy goats, white tigers.
+
+By January, his toys were aboard ships heading for America. But while they were crossing the ocean, the United States put a new tariff on Chinese goods. Then it doubled it.
+
+When the toys reached Houston on March 12, 2025, Hart faced an extra $20,000 in tariffs.
+
+Same toys. Same order. A $20,000 surprise.
+
+So, if your goods have already left the factory, shouldn’t the old rules still apply? Well, not necessarily.
+
+Let’s follow a shipment from the moment it’s bought to the moment customs lets it go, and find out what happens when the rules change in between.
+
+First, a very quick refresher. A tariff is a tax on goods coming into a country. It’s paid to the importing country’s own government, usually by the company bringing the goods in.
+
+Now, put yourself in that company’s shoes. Let’s say you run a small toy business. You’ve ordered a container of toys from a factory overseas. You’ve paid the supplier. You’ve booked the shipping. Your container is already on a ship.
+
+From where you’re sitting, the deal is basically done.
+
+But from the point of view of customs, the most important part hasn’t happened yet. You’ve bought the goods. You might even own them. But they haven’t officially entered your country’s market yet.
+
+And that difference is the whole story.
+
+Think about all the dates in a shipment’s life. The day you placed the order. The day you paid the supplier. The day the container was loaded onto the ship. The day the ship arrived. And the day the goods were formally entered with customs.
+
+They sound similar. But they are not interchangeable.
+
+In the United States, the tariff rate is generally the one in effect at the time of entry. Entry is when the goods are formally declared to customs. The importer, usually through a licensed customs broker, files paperwork saying what’s arriving, what it’s worth, where it was made and which tariff code it falls under. That usually happens around the time the goods arrive, but the exact legal moment is set by the customs rules, not by when the ship ties up.
+
+Think of customs entry as a checkout. You may have put the goods in your cart weeks ago. But the tariff is generally worked out when you reach the register, not when you started shopping.
+
+And the United States isn’t unusual. In the European Union, for example, the customs debt is created when the customs declaration is accepted, and the duty is worked out using the rules in force at that moment. The details differ from country to country, but the big idea is common: what usually matters is when the goods are declared, not when they were bought or shipped.
+
+So your shipping company can deliver everything exactly as promised, your supplier can do everything right, and you can still end up with a bill far bigger than the one you budgeted for.
+
+Now, governments know that can feel unfair. A ship can take weeks to cross an ocean, and businesses may have committed huge sums long before a new tariff was even announced. So sometimes a new tariff comes with a grace period for goods that are already on the water. It’s called an in-transit exception.
+
+Here’s a real one. In May 2019, the United States raised an additional tariff on about $200 billion worth of Chinese goods from 10% to 25%, starting May 10. That was on top of any ordinary duties. But goods that had already been exported before May 10 could keep the old 10% rate, as long as they were entered before a deadline. That deadline started as June 1. Then it was pushed back to June 15.
+
+Now let’s imagine two shipments covered by that rule, each worth $100,000. These two are made up, but the rule is real.
+
+Both are exported from China on May 8. The first is entered on June 10. It pays the old 10% additional rate. That’s $10,000.
+
+The second gets delayed. Maybe a document is missing, or the broker is swamped. It’s entered on June 17. Now it pays 25%. That’s $25,000.
+
+Same goods. Same export date. One week apart at the end. A $15,000 difference.
+
+And this isn’t just an American thing. When Canada hit back at US tariffs in March 2025 with a 25% surtax on many American goods, it also said the surtax wouldn’t apply to goods that were already in transit to Canada on or before March 4.
+
+But here’s the catch. A grace period is a choice, not a guarantee. It might be short. It might not exist at all. Remember Molson Hart’s stuffed animals? That February tariff did have a grace period. Qualifying goods loaded onto a ship before February 1 were protected, as long as they were entered into the United States before March 7. Hart’s toys were shipped in time. But they didn’t reach Houston until March 12. By then, the grace period had expired.
+
+Sometimes, the most valuable thing aboard a container ship isn’t the cargo. It’s the date on the paperwork.
+
+And those dates can get surprisingly tricky. Remember transshipment from our container ports episode? A container doesn’t always sail straight from its first port to its final one. It might start on a smaller ship called a feeder, which carries it to a big hub port, where it’s moved onto a giant ship heading for America.
+
+In April 2025, the United States announced sweeping new tariffs on imports from almost every country. Again, there was an in-transit exception for goods already loaded onto a ship and heading to the United States before the new rates started. But a few weeks later, US Customs clarified something important. What counted was the date the cargo was loaded onto its final ship to the United States. Not the feeder.
+
+So imagine your container leaves its first port before the deadline, on a feeder ship. It’s been at sea for a week. But it’s moved onto the big ship bound for America after the deadline. As far as that exception was concerned, it wasn’t protected.
+
+And you may not even have chosen that route. Swapping ships at a hub is often just a routine decision made by the shipping line. That’s why the paperwork matters so much. The bill of lading and the carrier’s loading records can be the evidence of what happened, and when.
+
+Now, you might ask, “Okay, Joe, if the deadline is that important, why not just tell the ship to go faster?”
+
+Well, someone tried that.
+
+In June 2018, a bulk carrier called the Peak Pegasus left Seattle carrying about 70,000 tonnes of American soybeans, bound for the Chinese port of Dalian. While it was at sea, China announced a 25% tariff on American soybeans, taking effect at noon on July 6. And missing that deadline was expected to add around $6 million to the cost of its cargo.
+
+So it became a race. Bloomberg reported the ship had been speeding up on its way in. Its progress even became a trending topic on Chinese social media, beating the World Cup. It didn’t work. The ship arrived just hours after the deadline, and then spent more than a month waiting off the Chinese coast before it finally docked.
+
+And for most cargo, speeding up isn’t even an option. A container ship carries boxes for thousands of companies, on a fixed schedule. Your one box doesn’t get to tell the captain to put his foot down.
+
+So, when the bill does arrive, who actually gets it?
+
+There are three main players here. The supplier makes and sells the goods. The shipping company moves them. And the importer of record is the one legally responsible to customs. That’s usually the buyer. And hiring a customs broker to do the paperwork doesn’t hand over that legal responsibility.
+
+But who pays legally and who pays in the end can be two different things. That depends on the contract.
+
+Many international trade contracts use a set of standard terms called Incoterms. They spell out who’s responsible for what along the journey. Under a common one called DAP, or “delivered at place,” the seller gets the goods to an agreed destination, and the buyer handles customs and pays the duty. Under DDP, or “delivered duty paid,” the seller takes on the import duties too.
+
+So if a tariff suddenly jumps on a DDP deal, who absorbs it? Under DDP, the seller normally bears that cost, although the contract may contain clauses that allow the price to be adjusted.
+
+That little detail in your purchase agreement might be the difference between your supplier having a very bad Tuesday, and you having a very bad Tuesday.
+
+So, let’s say it’s you. Your container is arriving, the tariff has jumped, and the bill is yours. What can you actually do?
+
+Option one: pay the duty and get your goods. It’s the simplest choice. Then you decide whether to absorb the cost, raise your prices or try to claw some of it back from somewhere else in your supply chain.
+
+But don’t leave the container sitting in the terminal while you think about it. Remember from our container ports episode, once your free time runs out, leaving a container in the terminal can trigger daily charges known as demurrage.
+
+Option two: a bonded warehouse. This is one of the most interesting hidden systems in trade. A bonded warehouse is a storage facility under customs control. In the United States, goods can generally sit there for up to five years without the duty being paid. And when you take them out to sell, you generally pay the rate in effect at that time.
+
+So it doesn’t make the tariff disappear. It delays it. And if you think the tariff is about to come down, waiting might pay off.
+
+In 2025, a lot of companies made that bet. According to Reuters, many US bonded warehouses filled up, and the price of space in them shot up. There are also foreign trade zones, which work in a similar spirit but follow their own rules, so they’re not quite the same thing.
+
+Option three: send the goods somewhere else. One American business owner told The New York Times in 2025 that an importer handling her scooters had rerouted a shipment to Canada to avoid US tariffs. But that isn’t always practical. Products may be packaged, labeled or certified for one country, and every extra leg costs money. And here’s a key point: sending goods through another country doesn’t change where they were made. Taking a detour doesn’t change the country of origin.
+
+And option four: walk away. In extreme cases, an importer might decide the goods just aren’t worth collecting. But abandoning cargo doesn’t make every bill disappear. Freight charges, storage fees and other obligations can still be waiting. That’s a whole story in itself, and we’ll save it for another episode.
+
+Now, let’s look at that bonded warehouse bet with some numbers. These are just for illustration.
+
+Say your goods are worth $100,000, and the tariff on them is 30%. Pay now, and the duty is $30,000.
+
+Or you could store them for three months, at about $3,000 a month for storage and other holding costs. That’s $9,000. And if the tariff drops to 10% in that time, the duty is just $10,000.
+
+So waiting costs you $9,000 plus $10,000. That’s $19,000, compared with $30,000. You’ve saved $11,000.
+
+But what if the tariff doesn’t come down? Then you still pay $30,000, plus the $9,000 you spent waiting. Now you’re $9,000 worse off. And that’s before counting the sales you missed while your goods sat in storage.
+
+And this kind of swing really happened. In April 2025, after rounds of retaliation, additional US tariffs on many Chinese goods reached 145%. Then in May, the two countries agreed to bring those additional tariffs down to 30% for 90 days. Importers holding goods in bonded warehouses could suddenly be looking at a very different bill. As long as that lower rate applied when the goods were released into the domestic market.
+
+You started out running a toy business. Now, without ever meaning to, you’re placing a bet on international trade policy.
+
+And here’s why that bet matters so much. A lot of people assume a business can just raise its prices to cover a tariff. But it may have already agreed prices with stores and customers.
+
+Let’s take one more made-up shipment. The goods cost $100,000. Freight and logistics add $10,000. The import duty is $10,000. So the total landed cost is $120,000. The business sells everything for $140,000. Its gross profit is $20,000.
+
+Now the duty jumps to $25,000. Everything else stays the same. The landed cost becomes $135,000. The sales are still $140,000. Gross profit: $5,000.
+
+The tariff went up by 15 percentage points. But the gross profit on that shipment fell by 75%. That’s because gross profit is what’s left after paying for the goods, the shipping and the duty, so a bigger duty bites straight into it. And the business may need to find that extra money before it has collected a dollar from its customers.
+
+Now, imagine thousands of importers making these decisions at the same time.
+
+When a tariff is announced in advance, companies rush to bring goods in before it starts. That’s called front-loading. After a big tariff hits, many pause or cancel orders.
+
+That’s what happened in 2025. At the Port of Los Angeles, loaded imports in May came to the equivalent of roughly 356,000 standard twenty-foot containers. That was down 9% from a year earlier. The port’s executive director, Gene Seroka, said May was its lowest month for cargo in more than two years.
+
+But even before May was over, things were changing again. After the tariff truce was announced on May 12, the container-tracking company Vizion reported that average bookings from China to the United States had jumped by 277% compared with the first week of May. Hapag-Lloyd, one of the biggest shipping lines, told Reuters it had hardly enough space for last-minute bookings.
+
+Ships running light one month. Not enough space the next. That’s how a decision made in a government office can change how many ships are crossing an ocean.
+
+And then came a twist nobody could have planned for while their goods were at sea.
+
+Many of those 2025 tariffs were imposed under a law called the International Emergency Economic Powers Act. On February 20, 2026, the US Supreme Court ruled that this law did not give the president the power to impose tariffs.
+
+Customs then built a system to process refunds. Around $166 billion in duties had been assessed under those measures, and by September 2026, more than $120 billion in refunds, including interest, had been approved and sent to the Treasury for payment. But those refunds generally go to the importers who paid the duties, not directly to the shoppers who may have paid higher prices.
+
+And the rules didn’t stand still. Other tariffs, under different laws, soon took their place. So the risk of the rules changing while your goods are at sea hasn’t gone away.
+
+So, how do experienced importers live with that? They plan for more than one outcome. They watch customs notices closely. They keep cash in reserve, negotiate tariff clauses into their contracts, line up flexible warehousing and spread their orders across different suppliers and countries.
+
+But all of that takes time and money. Finding a new factory, testing its quality and getting products certified can take months, even years. And big companies usually have far more cash to absorb a surprise bill than small ones do. The system rewards businesses that can adapt. But adapting isn’t free.
+
+So, what’s the big lesson here? In global trade, buying something cheaply isn’t necessarily the hard part. The hard part is knowing what it will actually cost by the time you can sell it.
+
+Molson Hart’s stuffed animals crossed an ocean. Nobody changed the toys. Nobody changed the order. But by the time they arrived, the rules had changed, and so had the bill.
+
+So, what do you think? Should goods that are already at sea be protected from new tariffs, or should the rules in force when they enter a country apply to everyone? Let me know in the comments.
+
+And if you want more breakdowns of the hidden systems that move the world, please like and subscribe. Thanks for watching.
