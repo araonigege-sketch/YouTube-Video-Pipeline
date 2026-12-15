@@ -1,0 +1,44 @@
+# Paper Explainer (working name): animated 2D explainer, code-drawn rigged characters on cream paper.
+# Rules and reasoning: STYLE.md (same folder). Composer: to be built for the first test.
+name: Paper Explainer
+composer: paper_explainer
+
+fps: 30
+
+palette:
+  paper: "#F2EAD3"
+  ink: "#165A5C"
+  ink_soft: "#3E7F80"
+  mustard: "#E3B14B"
+  money: "#5C9A57"
+  brick: "#C75D4D"
+  blush: "#E9A99A"
+  wood: "#9C6B45"
+
+texture:
+  grain: 0.06             # fine paper grain opacity
+  speckle: 0.04           # sparse dark specks
+
+captions: false           # sample has no subtitles; keyword pops only
+
+retention:
+  min_shot: 1.2
+  max_shot: 4.5           # new composition every 2–4 s
+  max_hold: 7.0           # host-to-camera beats only
+  max_static: 2.0         # something moves or appears inside a shot at least this often
+
+motion:
+  pop_ease: "back.out(2.2)"
+  drop_ease: "bounce.out"
+  blink_every: [2.5, 5.0] # random blink interval, seconds
+
+audio:
+  voice_lufs: -16
+  music_lufs: -27         # light bed, low under the voice
+  sfx_db: -20             # soft pops/whooshes/dings
+  master_lufs: -14
+
+voice:
+  default: JBFqnCBsd6RMkjVDRZzb   # vidIQ "George", approved by the owner
+
+end_cta: true             # owner rule: like & subscribe at the end, in this channel's style

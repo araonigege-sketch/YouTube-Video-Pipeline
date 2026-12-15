@@ -1,0 +1,79 @@
+# Paper Explainer: style rules (working name, channel not named yet)
+
+Animated 2D explainer for money, business and self-improvement topics. Modelled on the owner's sample,
+LITTLE BIT BETTER, "Once You Learn To Copy, You'll Never Lack Money Again [PART #4]"
+(https://youtu.be/KJSSvOY1UOk, 12:31). Broken down on 2026-12-15 from vidIQ `video_watch`, the transcript
+and YouTube's frames at 25/50/75 %.
+
+We copy the **genre and the craft**, never the sample's own characters, host or drawings. Our cast,
+palette values and props are our own designs.
+
+## What the sample does
+
+| | Sample |
+|---|---|
+| Format | Faceless narrated explainer, about 12.5 min. Cold open on the thesis ("The fastest way to get rich is to copy"), no logo intro. |
+| Arc | Hook with a famous person's result ($154M) → "I know why you clicked" → parable (two gas stations) → the person's story → why people don't do it (2 reasons) → a myth corrected → personal story (a friend's channel) → everyday analogy (barber) → practical steps → reflective question → "share it" sign-off. |
+| Cut rhythm | A new composition every 2–4 s (about 3 s on average). Longest holds 6–8 s, only while the host talks to camera. Mostly hard cuts; some camera pans, objects dropping in, page peels and wipes. |
+| Look | Cream parchment background with fine grain and speckles. Characters in one deep teal (outline and solid fill). Accents used sparingly: soft yellow, warm brown, money green, muted red/pink, mostly on props. Flat colour, at most a soft shadow. |
+| Characters | Vector puppets: big heads, blocky torsos, long thin stick legs, floating hands. Minimal faces (dot eyes, small mouth), but clear expressions. Real people (Buffett, Pabrai, Walton) are drawn as recognisable caricatures in the same teal. |
+| Animation | Snappy, rigid puppet motion: pose swaps, arm waves, head nods, blinks, scale bounces, pop-ins. Timed for comedy, not physics. |
+| Graphics | Visual metaphors for abstract ideas (ego = crown, cloning = CTRL+C keys, mastery = puzzle, money piles, light bulbs, gears, calendars, phone UI mock-ups). Close-ups for reactions and emphasis. |
+| Text | No subtitles. Sparse keyword pop-ups for numbers and key terms ($650,000, 31%, CTRL C): bold rounded sans-serif caps, centred above the subject, quick pop or drop with a bounce. |
+| Host | A recurring narrator avatar who addresses the viewer directly ("I have been there", "Let me show you"). |
+| Voice | Male, warm, confident, conversational, slightly wry; brisk, even pace. |
+| Music | Light, upbeat acoustic/quirky bed, low under the voice. |
+| SFX | Light pops, whooshes and dings on spawns, transitions and text pops. |
+| Ending | "Thanks for watching… share it with a friend… have a nice day", with a friendly wave. No like & subscribe. |
+
+## Our version: same genre, done better
+
+1. **Code-drawn, rigged characters (SVG in HyperFrames), not AI images or AI animation.** The style is
+   geometric enough to draw in code. Each character is a rig: head, torso, upper/lower arms, hands,
+   legs, face parts (eyes, brows, mouth shapes), with named poses and gestures (`idle`, `wave`, `point`,
+   `shrug`, `think`, `walk`, `celebrate`, `facepalm`). Benefits: the same character in every shot, real
+   limb motion with no warping, sharp at 4K, and every move can land on a narration word.
+2. **Every shot matches its line** (owner rule). Shots are anchored to words in `words.json`, like the
+   other channels. Keyword pops land on the word itself.
+3. **Retention:** a new composition every 2–4 s, and something moving or appearing at least every 2 s
+   inside a shot. Holds over 6 s only for host-to-camera beats, and those still get a gesture or a pop.
+   `compose --check` enforces this.
+4. **A prop and icon library** drawn in the same line style (money stack, coin, crown, book, magnifier,
+   light bulb, gears, puzzle, phone, laptop, keyboard keys, calendar, chart, gas station, shop, house,
+   briefcase, trophy), so metaphors are fast to build and always on-style.
+5. **Real people** become simple teal caricatures (hair, glasses, signature clothing), the same way the
+   sample does it. No photos.
+6. **Sound:** a light, licence-checked acoustic bed (`docs/music.md`) and a small set of soft pop,
+   whoosh and ding SFX, kept quiet. This channel uses SFX; Mr. Davos does not. Don't mix the two.
+7. **Ending:** the owner's rule, a like & subscribe prompt drawn in this style, with the host waving.
+   A "share it with a friend" line can stay in the script.
+
+## Palette (our values)
+
+| role | hex | use |
+|---|---|---|
+| paper | `#F2EAD3` | background, with grain and speckle texture |
+| ink | `#165A5C` | all characters, line work, main text |
+| ink-soft | `#3E7F80` | secondary fills, far objects |
+| mustard | `#E3B14B` | highlights, light bulbs, key numbers |
+| money | `#5C9A57` | money, growth, success |
+| brick | `#C75D4D` | warnings, losses, awnings, a few props |
+| blush | `#E9A99A` | cheeks, warm details |
+| wood | `#9C6B45` | furniture, books, floors |
+
+Teal does most of the work. At most two accent colours in one shot.
+
+## Type
+
+Bold rounded sans-serif caps for pops and numbers (font to be picked during the test from the fonts
+bundled locally or via `@fontsource`). Ink on paper, or paper on a mustard/ink pill. No captions.
+
+## Host (to be approved by the owner)
+
+Our own design, unlike the sample's host: a different silhouette, hair and outfit, in the same teal line
+style. Several options will be sketched in the test for the owner to pick from.
+
+## Voice
+
+Warm, confident male narrator at a brisk pace. Default: the approved vidIQ "George" voice
+(`JBFqnCBsd6RMkjVDRZzb`), unless the owner supplies a recording.
