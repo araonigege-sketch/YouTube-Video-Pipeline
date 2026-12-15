@@ -1,7 +1,7 @@
 # By Design With Joe ep9 — "Why Giant Cargo Ships Have Such Tiny Crews"
 # Owner rules (STYLE.md): cinematic hook, every shot fits its line, a second use of a shot needs `reuse:`, no AI imagery,
 # no source labels on footage (`box: true` frames low-res archive), pencil pages draw one mark per cue (2026-12-14).
-range: [0, 1139.37]
+range: [0, 90]
 
 nudges: ["Now, you might ask", "Here’s a real example of what can happen"]
 beat_snap: 0.18
