@@ -43,10 +43,12 @@ def credits(P: Path) -> str:
         seen = set()
         tracks = [t for t in json.loads((P / "music.json").read_text())["tracks"] if t["end"] > a and t["start"] < b]
         macleod = [t for t in tracks if "Kevin MacLeod" in t["credit"]]
-        if len(macleod) > 2:                  # one line keeps the description under YouTube's 5,000 characters
-            names = list(dict.fromkeys(f'"{t["title"]}"' for t in macleod))
-            lines.append(f'{", ".join(names)} by Kevin MacLeod (incompetech.com), licensed under Creative Commons: '
-                         'By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/')
+        if len(macleod) > 2:                  # one line per licence keeps the description under YouTube's 5,000 characters
+            for ver in dict.fromkeys(("4.0" if "4.0" in t.get("license", t["credit"]) else "3.0") for t in macleod):
+                group = [t for t in macleod if ("4.0" if "4.0" in t.get("license", t["credit"]) else "3.0") == ver]
+                names = list(dict.fromkeys(f'"{t["title"]}"' for t in group))
+                lines.append(f'{", ".join(names)} by Kevin MacLeod (incompetech.com), licensed under Creative Commons: '
+                             f'By Attribution {ver} http://creativecommons.org/licenses/by/{ver}/')
             seen.update(t["title"] for t in macleod)
         for t in tracks:
             if t["title"] not in seen:
