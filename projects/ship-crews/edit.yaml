@@ -66,7 +66,7 @@ shots:
   - {at: "A typical Liberty ship carried", page: "photo", src: "archive/liberty_meyer.jpg", frame: true, zoom: 0.05}
   - {at: "plus armed guards during the war", src: "pd/yt_yXl4qYvOYas.mp4", from: 45.86, box: true, move: "none"}
   - {at: "And it could carry only around 10,000 tonnes", page: "photo", src: "archive/liberty_obrien.jpg", bg: "stage", zoom: 0.04}
-  - {at: "And the drop kept going after the war", src: "pd/yt_SAIjO2Ztt3c.mp4", from: 8.4, box: true, move: "none"}
+  - {at: "And the drop kept going after the war", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 5.65, move: "none"}
   - {at: "In 1990, a major US study", src: "broll/pe7593780.mp4", from: 1, move: "none"}
   - {at: "by the National Research Council", src: "broll/pe8439245.mp4", from: 0.5, move: "none"}
   - at: noted that thirty years earlier
@@ -211,10 +211,10 @@ shots:
   - {at: "If something goes wrong, an alarm goes off", src: "broll/pe28886877.mp4", from: 1, move: "none"}
   - {at: "and the engineer on duty goes down to deal with it", src: "pd/yt_ZQ7aMR_rH1s.mp4", from: 44.17, speed: 0.83, crop: [0.08, 0, 0.84, 0.84], move: "none"}
   - {at: "On the Berlin Express, one of the electrical engineers", src: "pd/yt_1-TdaLpuOmE.mp4", from: 31.53, speed: 0.66, move: "none"}
-  - {at: "was Roque Mendoza", src: "pd/yt_1-TdaLpuOmE.mp4", from: 47.09, speed: 0.67, move: "none"}
-  - {at: "He said the ship has more sensors", src: "pd/yt_1-TdaLpuOmE.mp4", from: 67.57, move: "none"}
+  - {at: "was Roque Mendoza", src: "pd/yt_1-TdaLpuOmE.mp4", from: 47.09, speed: 0.67, crop: [0.08, 0, 0.84, 0.84], move: "none"}
+  - {at: "He said the ship has more sensors", src: "pd/yt_1-TdaLpuOmE.mp4", from: 88.25, speed: 0.76, move: "none"}
   - {at: "than any other ship he’d ever been on", src: "pd/yt_1-TdaLpuOmE.mp4", from: 112.8, move: "none"}
-  - {at: "But notice what that means", src: "pd/yt_1-TdaLpuOmE.mp4", from: 94.1, move: "none"}
+  - {at: "But notice what that means", src: "pd/yt_ZQ7aMR_rH1s.mp4", from: 82.35, crop: [0.08, 0, 0.84, 0.84], move: "none"}
   - {at: "The engine room hasn’t stopped needing engineers", src: "pd/yt_1-TdaLpuOmE.mp4", from: 99.3, reuse: "the engineers at work", move: "none"}
   - {at: "It has stopped needing someone standing beside every important machine", src: "pd/yt_ZQ7aMR_rH1s.mp4", from: 71.21, speed: 0.8, crop: [0.08, 0, 0.84, 0.84], move: "none"}
   - {at: "waiting for something to happen", src: "broll/px61621.mp4", from: 2, move: "none"}
@@ -505,7 +505,7 @@ shots:
   - {at: "And by 2024, its crew was down to three", src: "pd/yt_TYnOyRvfM_U.mp4", from: 46, reuse: "the ship sailing on", move: "none"}
   - {at: "with more of the monitoring moving to a control center", src: "pd/yt_gDqJF-ktSRQ.mp4", from: 18.49, speed: 0.57, move: "none"}
   - {at: "That’s real progress", src: "broll/px112237.mp4", from: 2, move: "none"}
-  - {at: "But remember, that’s an 80-meter ship", src: "pd/yt_TYnOyRvfM_U.mp4", from: 12.3, reuse: "the Yara Birkeland leaving the quay", move: "none"}
+  - {at: "But remember, that’s an 80-meter ship", src: "pd/yt_TYnOyRvfM_U.mp4", from: 30.2, reuse: "the small ship in the fjord", move: "none"}
   - {at: "on a short, familiar route", src: "broll/px48873.mp4", from: 5, move: "none"}
   - {at: "A 400-meter ship crossing oceans for weeks", src: "pd/yt_ZQ7aMR_rH1s.mp4", from: 8.45, speed: 0.72, crop: [0.08, 0, 0.84, 0.84], move: "none"}
   - {at: "is a very different challenge", src: "pd/yt_H13s625Nc28.mp4", from: 65, reuse: "a bulk carrier working at night", box: true, move: "none"}
@@ -545,7 +545,7 @@ shots:
   - {at: "People like Romil Lomoljo on the bridge", src: "pd/yt_QpUMZfdH5tM.mp4", from: 162, move: "none"}
   - {at: "and Roque Mendoza in the engine room", src: "pd/yt_1-TdaLpuOmE.mp4", from: 114, reuse: "Roque Mendoza", move: "none"}
   - {at: "Twenty-seven people", src: "pd/yt_QpUMZfdH5tM.mp4", from: 63, reuse: "the ship at dusk", quick: true, move: "none"}
-  - {at: "standing between a 400-meter ship and the open ocean", src: "pd/yt_1-TdaLpuOmE.mp4", from: 72.1, reuse: "the wake behind the ship", hold: "the closing image: the ship and the sea", move: "none"}
+  - {at: "standing between a 400-meter ship and the open ocean", src: "pd/yt_1-TdaLpuOmE.mp4", from: 72.8, reuse: "the wake behind the ship", hold: "the closing image: the ship and the sea", move: "none"}
   - {at: "So, imagine you were responsible", src: "pd/yt_9U79XmRUYHg.mp4", from: 115.45, speed: 0.57, move: "none"}
   - {at: "Which job would you insist on keeping", src: "pd/yt_QpUMZfdH5tM.mp4", from: 48.01, speed: 0.83, move: "none"}
   - {at: "no matter how advanced the technology became", src: "pd/yt_gKGUWgw5hvU.mp4", from: 298.35, reuse: "the bridge computers", crop: [0.08, 0, 0.84, 0.84], move: "none"}
