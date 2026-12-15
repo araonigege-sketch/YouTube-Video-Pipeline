@@ -1,0 +1,610 @@
+# By Design With Joe ep9 — "Why Giant Cargo Ships Have Such Tiny Crews"
+# Owner rules (STYLE.md): cinematic hook, every shot fits its line, a second use of a shot needs `reuse:`, no AI imagery,
+# no source labels on footage (`box: true` frames low-res archive), pencil pages draw one mark per cue (2026-12-14).
+range: [0, 1139.37]
+
+nudges: ["Now, you might ask", "Here’s a real example of what can happen"]
+beat_snap: 0.18
+
+shots:
+  - {at: 0, src: "pd/yt_1-TdaLpuOmE.mp4", from: 15.15, move: "push"}
+  - {at: "a brand-new container ship called the Berlin Express", src: "pd/yt_ko-jEUveNag.mp4", from: 131.33, speed: 0.93, move: "none"}
+  - {at: "set off on its maiden voyage", src: "pd/yt_1-TdaLpuOmE.mp4", from: 72, move: "none"}
+  - {at: "Almost 400 meters long", src: "pd/yt_9U79XmRUYHg.mp4", from: 14.15, move: "none"}
+  - {at: "it was built to carry the equivalent", src: "pd/yt_ko-jEUveNag.mp4", from: 88, move: "none"}
+  - {at: "more than 23,000 standard", src: "pd/yt_9U79XmRUYHg.mp4", from: 139.0, move: "none"}
+  - {at: "And how many people were on board", src: "pd/yt_9U79XmRUYHg.mp4", from: 32.01, speed: 0.55, move: "none"}
+  - {at: "Twenty-seven", src: "pd/yt_9U79XmRUYHg.mp4", from: 257.37, move: "none"}
+  - {at: "That includes the captain", src: "pd/yt_9U79XmRUYHg.mp4", from: 16.49, quick: true, speed: 0.94, move: "none"}
+  - {at: "and even the cook", src: "pd/yt_DZSFvFUaIF8.mp4", from: 292, move: "none"}
+  - {at: "Somehow, this little team", src: "pd/yt_9U79XmRUYHg.mp4", from: 159.54, move: "none"}
+  - {at: "keeps an enormous machine moving", src: "pd/yt_9U79XmRUYHg.mp4", from: 33.8, move: "none"}
+  - {at: "around the clock", src: "pd/yt_9U79XmRUYHg.mp4", from: 272.41, quick: true, move: "none"}
+  - {at: "often days away from the nearest port", src: "broll/px12181.mp4", from: 4, move: "none"}
+  - {at: "So, what are these people actually doing", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 53.33, speed: 0.91, move: "none"}
+  - {at: "How did shipping companies manage", src: "pd/yt_QpUMZfdH5tM.mp4", from: 102.93, move: "none"}
+  - {at: "to get crews this small", src: "pd/yt_9U79XmRUYHg.mp4", from: 267.2, move: "none"}
+  - {at: "And what’s stopping them", src: "pd/yt_TYnOyRvfM_U.mp4", from: 2, move: "none"}
+  - {at: "the last few altogether", src: "pd/yt_9U79XmRUYHg.mp4", from: 248.2, move: "none"}
+  - {at: "Well, let’s join one of these giants", src: "pd/yt_1-TdaLpuOmE.mp4", from: 138.81, hold: "the invitation lands over the ship at sea", speed: 0.76, move: "none"}
+  - {at: "First, let’s deal with the obvious assumption", page: "chapter", n: 1, title: "Bigger ship, same crew"}
+  - {at: "Surely, a ship twice as big", src: "pd/yt_ZQ7aMR_rH1s.mp4", from: 94.53, speed: 0.97, crop: [0.08, 0, 0.84, 0.84], move: "none"}
+  - {at: "needs twice as many people", src: "pd/yt_9U79XmRUYHg.mp4", from: 155.13, speed: 0.9, move: "none"}
+  - {at: "Not really", src: "pd/yt_1-TdaLpuOmE.mp4", from: 58.53, quick: true, speed: 0.9, move: "none"}
+  - {at: "Compare the Berlin Express", src: "pd/yt_1-TdaLpuOmE.mp4", from: 13.26, move: "none"}
+  - {at: "one of the biggest cruise ships in the world", src: "broll/px2849.mp4", from: 3, move: "none"}
+  - {at: "Icon of the Seas", page: "photo", src: "archive/icon_flickr.jpg", bg: "stage", zoom: 0.04}
+  - {at: "It’s actually a little shorter", src: "broll/px3713.mp4", from: 2, move: "none"}
+  - at: But it sails with around
+    page: illus
+    name: p_bars
+    title: People on board
+    max: 2600
+    items:
+    - {label: Berlin Express, value: 27, text: '27', color: blue, a: 0.3}
+    - {label: Icon of the Seas, value: 2350, text: '2,350', color: red, a: '2,350 crew', note: crew only}
+  - {at: "So, what’s the difference", src: "broll/px175923.mp4", from: 2, move: "none"}
+  - {at: "Most of a cruise ship’s crew", src: "broll/px110247.mp4", from: 2, quick: true, move: "none"}
+  - {at: "aren’t there to drive the ship", src: "pd/yt_gKGUWgw5hvU.mp4", from: 344.5, speed: 0.71, move: "none"}
+  - {at: "serving drinks and running the shows", src: "broll/px227134.mp4", from: 1, move: "none"}
+  - {at: "for thousands of passengers", src: "broll/px2849.mp4", from: 50, reuse: "the cruise ship again, all those cabins", move: "none"}
+  - {at: "A container ship’s passengers are steel boxes", src: "broll/pe40485324.mp4", from: 1, move: "none"}
+  - {at: "They don’t need breakfast", src: "pd/yt_gKGUWgw5hvU.mp4", from: 128, quick: true, move: "none"}
+  - {at: "They don’t need their sheets changed", src: "broll/pe9472830.mp4", from: 1, move: "none"}
+  - {at: "They just need to arrive", src: "pd/yt_QpUMZfdH5tM.mp4", from: 89.2, move: "none"}
+  - {at: "Think of it like this", src: "broll/px246526.mp4", from: 0, move: "none"}
+  - {at: "and you might need twice as many housekeepers", src: "broll/pe6466246.mp4", from: 14, reuse: "housekeepers at work in the hotel", move: "none"}
+  - {at: "Make a cargo ship twice as big", src: "pd/yt_9U79XmRUYHg.mp4", from: 127.36, move: "none"}
+  - {at: "you don’t suddenly need two captains", src: "pd/yt_9U79XmRUYHg.mp4", from: 62.55, move: "none"}
+  - {at: "twice as many people watching the radar", src: "pd/yt_gKGUWgw5hvU.mp4", from: 290, move: "none"}
+  - {at: "Most of that extra size", src: "pd/yt_1-TdaLpuOmE.mp4", from: 50.83, quick: true, move: "none"}
+  - {at: "is just space for cargo", src: "pd/yt_ZQ7aMR_rH1s.mp4", from: 90.21, speed: 0.98, crop: [0.08, 0, 0.84, 0.84], move: "none"}
+  - {at: "But cargo ships didn’t always have crews this small", src: "pd/yt_yXl4qYvOYas.mp4", from: 81.2, speed: 0.76, box: true, move: "none"}
+  - {at: "Remember the Liberty ships", page: "photo", src: "archive/liberty_obrien_cc0.jpg", zoom: 0.05}
+  - {at: "The cheap wartime cargo ships", src: "pd/yt_yXl4qYvOYas.mp4", from: 37.21, box: true, move: "none"}
+  - {at: "Greek owners bought after World War II", src: "pd/yt_yXl4qYvOYas.mp4", from: 77.9, box: true, move: "none"}
+  - {at: "A typical Liberty ship carried", page: "photo", src: "archive/liberty_meyer.jpg", frame: true, zoom: 0.05}
+  - {at: "plus armed guards during the war", src: "pd/yt_yXl4qYvOYas.mp4", from: 43.48, box: true, move: "none"}
+  - {at: "And it could carry only around 10,000 tonnes", page: "photo", src: "archive/liberty_obrien.jpg", bg: "stage", zoom: 0.04}
+  - {at: "And the drop kept going after the war", src: "pd/yt_SAIjO2Ztt3c.mp4", from: 8.4, box: true, move: "none"}
+  - {at: "In 1990, a major US study", src: "broll/pe7593780.mp4", from: 1, move: "none"}
+  - {at: "by the National Research Council", src: "broll/pe8439245.mp4", from: 0.5, move: "none"}
+  - at: noted that thirty years earlier
+    page: illus
+    name: p_bars
+    seed: 5
+    title: Crew on a typical cargo ship
+    max: 56
+    items:
+    - {label: 'Liberty, 1940s', value: 45, text: 40–50, color: brown, a: 0.3}
+    - {label: 'US, ~1960', value: 40, text: 40+, color: orange, a: American cargo ships typically}
+    - {label: '1990', value: 20, text: ~20, color: teal, a: much larger ships}
+    - {label: Today, value: 25, text: 20–30, color: blue, a: even the largest container}
+  - {at: "It varies from ship to ship", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 17.73, quick: true, speed: 0.91, move: "none"}
+  - {at: "and some sail with fewer", src: "pd/yt_9U79XmRUYHg.mp4", from: 69.97, speed: 0.84, move: "none"}
+  - {at: "So, what changed", page: "chapter", n: 2, title: "Meet the crew"}
+  - {at: "To find out, let’s head out to sea", src: "pd/yt_QpUMZfdH5tM.mp4", from: 60.61, speed: 0.76, move: "none"}
+  - {at: "But first, let’s meet the team", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 91.41, speed: 0.74, move: "none"}
+  - {at: "A big cargo ship is usually run by three departments", src: "pd/yt_ZQ7aMR_rH1s.mp4", from: 112.18, crop: [0.08, 0, 0.84, 0.84], move: "none"}
+  - {at: "There’s the deck department", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 27, move: "none"}
+  - {at: "It’s led by the captain", src: "pd/yt_9U79XmRUYHg.mp4", from: 36, move: "none"}
+  - {at: "officially called the master", src: "pd/yt_gKGUWgw5hvU.mp4", from: 168.0, speed: 0.6, quick: true, move: "none"}
+  - {at: "who’s in overall command", src: "pd/yt_9U79XmRUYHg.mp4", from: 71.8, move: "none"}
+  - {at: "Under the captain is the chief officer", src: "pd/yt_9U79XmRUYHg.mp4", from: 200.53, speed: 0.65, move: "none"}
+  - {at: "who looks after the cargo", src: "pd/yt_9U79XmRUYHg.mp4", from: 44.73, quick: true, speed: 0.79, move: "none"}
+  - {at: "and the work on deck", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 33.4, move: "none"}
+  - {at: "Then there are the second and third officers", src: "pd/yt_QpUMZfdH5tM.mp4", from: 28.01, speed: 0.64, move: "none"}
+  - {at: "who share the navigation", src: "pd/yt_gKGUWgw5hvU.mp4", from: 333, quick: true, move: "none"}
+  - {at: "And there’s a team of sailors", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 60.81, speed: 0.67, move: "none"}
+  - {at: "led by the boatswain, or bosun", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 21.1, move: "none"}
+  - {at: "who handle lookouts", src: "pd/yt_9U79XmRUYHg.mp4", from: 227.21, quick: true, speed: 0.9, move: "none"}
+  - {at: "and endless maintenance", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 103.25, speed: 0.92, move: "none"}
+  - {at: "There’s the engine department", src: "pd/yt_tmBSiSdSNpU.mp4", from: 495.46, move: "none"}
+  - {at: "It’s led by the chief engineer", src: "pd/yt_ZQ7aMR_rH1s.mp4", from: 21.1, crop: [0.08, 0, 0.84, 0.84], move: "none"}
+  - {at: "with a few more engineers", src: "pd/yt_1-TdaLpuOmE.mp4", from: 99.3, quick: true, move: "none"}
+  - {at: "an electrical engineer", src: "pd/yt_1-TdaLpuOmE.mp4", from: 60.15, quick: true, move: "none"}
+  - {at: "and some engine-room crew", src: "pd/yt_tmBSiSdSNpU.mp4", from: 373.28, move: "none"}
+  - {at: "And there’s the catering department", src: "pd/yt_DZSFvFUaIF8.mp4", from: 327.8, move: "none"}
+  - {at: "Often just a cook and an assistant", src: "pd/yt_DZSFvFUaIF8.mp4", from: 275, move: "none"}
+  - at: Let’s use an illustrative crew of 22
+    page: illus
+    name: p_list
+    title: An illustrative crew of 22
+    items:
+    - {t: 10 on deck, a: Maybe ten on deck}
+    - {t: 10 in the engine department, a: ten in the engine}
+    - {t: 2 in the galley, a: two in the galley}
+    end: {t: Real ships vary, a: Real ships vary}
+  - {at: "The captain might be the most important person", src: "pd/yt_9U79XmRUYHg.mp4", from: 93.7, move: "none"}
+  - {at: "in the middle of the ocean", src: "pd/yt_H13s625Nc28.mp4", from: 2, box: true, move: "none"}
+  - {at: "I suspect the cook", src: "pd/yt_DZSFvFUaIF8.mp4", from: 398.04, quick: true, move: "none"}
+  - {at: "some serious competition", src: "pd/yt_DZSFvFUaIF8.mp4", from: 410.24, quick: true, move: "none"}
+  - {at: "for the most popular", src: "pd/yt_DZSFvFUaIF8.mp4", from: 381.8, move: "none"}
+  - {at: "Alright. It’s midnight", page: "chapter", n: 3, title: "Midnight on the bridge"}
+  - {at: "Most of the crew are asleep", src: "broll/px134511.mp4", from: 3, move: "none"}
+  - {at: "But the ship keeps moving, day and night", src: "pd/yt_H13s625Nc28.mp4", from: 22, box: true, move: "none"}
+  - {at: "So, who’s driving", src: "pd/yt_gKGUWgw5hvU.mp4", from: 905, move: "none"}
+  - {at: "On many ocean-going ships", src: "pd/yt_QpUMZfdH5tM.mp4", from: 69.09, move: "none"}
+  - {at: "the navigation is shared by three officers", src: "pd/yt_gKGUWgw5hvU.mp4", from: 916, move: "none"}
+  - {at: "in shifts called watches", src: "pd/yt_QpUMZfdH5tM.mp4", from: 35.05, move: "none"}
+  - at: A common pattern is
+    page: illus
+    name: p_list
+    seed: 63
+    title: The watch system
+    items:
+    - {t: 4 hours on, a: four hours on}
+    - {t: 8 hours off, a: eight hours off}
+    - {t: twice a day, a: twice a day}
+    end: {t: 3 officers = 24 hours covered, a: That’s 24 hours covered}
+  - {at: "So at midnight, one officer is on the bridge", src: "pd/yt_gKGUWgw5hvU.mp4", from: 923.41, move: "none"}
+  - {at: "usually with a sailor keeping lookout", src: "pd/yt_9U79XmRUYHg.mp4", from: 146.61, speed: 0.71, move: "none"}
+  - {at: "On the Berlin Express, one of those officers", src: "pd/yt_QpUMZfdH5tM.mp4", from: 10.25, move: "none"}
+  - {at: "was Romil Lomoljo", src: "pd/yt_QpUMZfdH5tM.mp4", from: 22.2, move: "none"}
+  - at: from Palawan, in the Philippines
+    page: illus
+    name: p_map
+    title: The Philippines
+    fit:
+    - [115.5, 4.5]
+    - [127.5, 19.5]
+    places:
+    - name: Palawan
+      ll: [118.74, 9.74]
+      label: Palawan
+      color: red
+      a: 0.4
+      size: 56
+  - {at: "He comes from a fishing family", src: "broll/px42931.mp4", from: 2, move: "none"}
+  - {at: "His father and grandfather were fishermen", src: "broll/px169998.mp4", from: 2, move: "none"}
+  - {at: "Today, he plans the ship’s routes", src: "pd/yt_QpUMZfdH5tM.mp4", from: 31, move: "none"}
+  - {at: "on a digital planner", src: "pd/yt_gKGUWgw5hvU.mp4", from: 316, move: "none"}
+  - {at: "checking waypoints, winds", src: "pd/yt_gKGUWgw5hvU.mp4", from: 309, quick: true, move: "none"}
+  - {at: "currents and port schedules", src: "pd/yt_QpUMZfdH5tM.mp4", from: 120.08, move: "none"}
+  - {at: "He stands watch on the bridge", src: "pd/yt_gKGUWgw5hvU.mp4", from: 338.41, quick: true, move: "none"}
+  - {at: "and he helps when the ship is maneuvering", src: "pd/yt_QpUMZfdH5tM.mp4", from: 86.01, speed: 0.92, move: "none"}
+  - {at: "And this is where the first big change comes in", src: "pd/yt_gKGUWgw5hvU.mp4", from: 256.4, move: "none"}
+  - {at: "Decades ago, a ship’s bridge needed more hands", src: "pd/yt_9U79XmRUYHg.mp4", from: 255.94, reuse: "the bridge team: the hands a bridge needs", move: "none"}
+  - {at: "There was often a helmsman steering", src: "pd/yt_9U79XmRUYHg.mp4", from: 21.45, speed: 0.75, move: "none"}
+  - {at: "and many ships carried a dedicated radio officer", src: "pd/yt_9U79XmRUYHg.mp4", from: 252.72, move: "none"}
+  - {at: "sending and receiving messages in Morse code", page: "define", term: "Morse code", text: "Letters sent as short and long pulses. · · · — — — · · · is SOS."}
+  - {at: "Today, satellite navigation", src: "broll/pe8822536.mp4", from: 1, move: "none"}
+  - {at: "helps officers determine the ship’s position", src: "pd/yt_gKGUWgw5hvU.mp4", from: 926.37, move: "none"}
+  - {at: "Electronic charts show the route", src: "pd/yt_gKGUWgw5hvU.mp4", from: 248.69, move: "none"}
+  - {at: "Radar picks up other ships", src: "pd/yt_gKGUWgw5hvU.mp4", from: 300, move: "none"}
+  - {at: "A system called AIS", src: "pd/yt_9U79XmRUYHg.mp4", from: 51.17, speed: 0.73, move: "none"}
+  - {at: "shows the names and courses of many nearby ships", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 134.53, speed: 0.73, move: "none"}
+  - {at: "And the autopilot holds the course", src: "pd/yt_gKGUWgw5hvU.mp4", from: 670, move: "none"}
+  - {at: "But here’s the important part", src: "pd/yt_QpUMZfdH5tM.mp4", from: 110.49, speed: 0.76, move: "none"}
+  - {at: "All of that reduces the work", src: "pd/yt_gKGUWgw5hvU.mp4", from: 260, reuse: "the captain on the bridge, systems around him", move: "none"}
+  - {at: "It doesn’t replace the judgment", src: "pd/yt_QpUMZfdH5tM.mp4", from: 122.29, speed: 0.54, move: "none"}
+  - {at: "Not every boat sends out an AIS signal", src: "broll/px182083.mp4", from: 2, move: "none"}
+  - {at: "Radar can miss a small fishing boat", src: "pd/yt_QpUMZfdH5tM.mp4", from: 39.65, speed: 0.92, move: "none"}
+  - {at: "in rough seas", src: "broll/px197439.mp4", from: 3, quick: true, move: "none"}
+  - {at: "And the international collision rules", src: "broll/pe8439245.mp4", from: 3, reuse: "the rulebook, signed", move: "none"}
+  - {at: "to keep a proper lookout", src: "pd/yt_gKGUWgw5hvU.mp4", from: 363.85, move: "none"}
+  - {at: "by sight and hearing", src: "pd/yt_9U79XmRUYHg.mp4", from: 227.78, quick: true, reuse: "looking out over the bow", move: "none"}
+  - {at: "as well as by electronics", src: "pd/yt_gKGUWgw5hvU.mp4", from: 320, reuse: "the bridge screens", move: "none"}
+  - {at: "The computer can keep the ship pointed", src: "pd/yt_ZQ7aMR_rH1s.mp4", from: 124.65, speed: 0.77, crop: [0.08, 0, 0.84, 0.84], move: "none"}
+  - {at: "What it can’t be trusted to do", src: "pd/yt_gKGUWgw5hvU.mp4", from: 921.8, reuse: "the night watch, by hand", move: "none"}
+  - {at: "is decide that everything around it is safe", src: "pd/yt_H13s625Nc28.mp4", from: 42, hold: "the point lands over the dark sea", box: true, move: "none"}
+  - {at: "Now, let’s go downstairs", page: "chapter", n: 4, title: "The engine room"}
+  - {at: "Way downstairs", src: "pd/yt_gKGUWgw5hvU.mp4", from: 103.56, quick: true, move: "none"}
+  - {at: "To the engine room", src: "pd/yt_tmBSiSdSNpU.mp4", from: 459, move: "none"}
+  - {at: "This is where the second big change happened", src: "pd/yt_tmBSiSdSNpU.mp4", from: 247, move: "none"}
+  - {at: "Decades ago, steam-powered ships", src: "pd/yt_SAIjO2Ztt3c.mp4", from: 0.5, box: true, move: "none"}
+  - {at: "needed people to monitor boilers", src: "pd/yt_tmBSiSdSNpU.mp4", from: 196.45, speed: 0.66, move: "none"}
+  - {at: "and machinery around the clock", src: "pd/yt_tmBSiSdSNpU.mp4", from: 284.5, move: "none"}
+  - {at: "As diesel engines became more widespread", src: "pd/yt_1-TdaLpuOmE.mp4", from: 20.61, speed: 0.87, move: "none"}
+  - {at: "and automated monitoring systems improved", src: "pd/yt_tmBSiSdSNpU.mp4", from: 63, move: "none"}
+  - {at: "much of that constant hands-on watching", src: "pd/yt_tmBSiSdSNpU.mp4", from: 123, move: "none"}
+  - {at: "became unnecessary", src: "pd/yt_ZQ7aMR_rH1s.mp4", from: 48.85, speed: 0.88, crop: [0.08, 0, 0.84, 0.84], move: "none"}
+  - {at: "Today, a big container ship usually has one enormous main engine", src: "pd/yt_9U79XmRUYHg.mp4", from: 169.21, hold: "the main engine, a long walk", speed: 0.56, move: "none"}
+  - {at: "and a whole web of systems", src: "pd/yt_9U79XmRUYHg.mp4", from: 108.61, move: "none"}
+  - {at: "for fuel, cooling", src: "pd/yt_gKGUWgw5hvU.mp4", from: 938, quick: true, move: "none"}
+  - {at: "lubrication and electricity", src: "pd/yt_tmBSiSdSNpU.mp4", from: 254.59, reuse: "more of the machinery", move: "none"}
+  - {at: "And on ships that are equipped and approved for it", src: "pd/yt_gKGUWgw5hvU.mp4", from: 404, move: "none"}
+  - {at: "the engine room can be left unattended", src: "pd/yt_tmBSiSdSNpU.mp4", from: 479, move: "none"}
+  - {at: "often overnight", src: "broll/px21774.mp4", from: 2, quick: true, move: "none"}
+  - {at: "Sensors monitor temperatures", src: "pd/yt_gKGUWgw5hvU.mp4", from: 424, move: "none"}
+  - {at: "and how the machinery is running", src: "pd/yt_tmBSiSdSNpU.mp4", from: 286, reuse: "the machinery running", move: "none"}
+  - {at: "If something goes wrong, an alarm goes off", src: "broll/pe28886877.mp4", from: 1, move: "none"}
+  - {at: "and the engineer on duty goes down to deal with it", src: "pd/yt_ZQ7aMR_rH1s.mp4", from: 40.7, crop: [0.08, 0, 0.84, 0.84], move: "none"}
+  - {at: "On the Berlin Express, one of the electrical engineers", src: "pd/yt_1-TdaLpuOmE.mp4", from: 31.53, speed: 0.66, move: "none"}
+  - {at: "was Roque Mendoza", src: "pd/yt_1-TdaLpuOmE.mp4", from: 44.77, speed: 0.77, move: "none"}
+  - {at: "He said the ship has more sensors", src: "pd/yt_1-TdaLpuOmE.mp4", from: 65.61, move: "none"}
+  - {at: "than any other ship he’d ever been on", src: "pd/yt_1-TdaLpuOmE.mp4", from: 112.8, move: "none"}
+  - {at: "But notice what that means", src: "pd/yt_1-TdaLpuOmE.mp4", from: 94.1, move: "none"}
+  - {at: "The engine room hasn’t stopped needing engineers", src: "pd/yt_1-TdaLpuOmE.mp4", from: 99.3, reuse: "the engineers at work", move: "none"}
+  - {at: "It has stopped needing someone standing beside every important machine", src: "pd/yt_ZQ7aMR_rH1s.mp4", from: 71.21, speed: 0.8, crop: [0.08, 0, 0.84, 0.84], move: "none"}
+  - {at: "waiting for something to happen", src: "broll/px61621.mp4", from: 2, move: "none"}
+  - {at: "The engineers still inspect", src: "pd/yt_1-TdaLpuOmE.mp4", from: 41.85, speed: 0.79, move: "none"}
+  - {at: "The automation just changed the job", src: "pd/yt_ZQ7aMR_rH1s.mp4", from: 16.89, speed: 0.64, crop: [0.08, 0, 0.84, 0.84], move: "none"}
+  - {at: "Now it’s morning", page: "chapter", n: 5, title: "A town at sea"}
+  - {at: "The ship is hundreds of miles from land", src: "pd/yt_9U79XmRUYHg.mp4", from: 148.53, speed: 0.57, move: "none"}
+  - {at: "and the day crew gets to work", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 53.76, reuse: "the deck crew starting work", move: "none"}
+  - {at: "And there’s a lot of it", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 27.38, reuse: "the deck, a new angle", move: "none"}
+  - {at: "Checking how the containers are lashed down", src: "pd/yt_9U79XmRUYHg.mp4", from: 167.25, speed: 0.73, move: "none"}
+  - {at: "where it’s safe to reach them", src: "pd/yt_9U79XmRUYHg.mp4", from: 163, move: "none"}
+  - {at: "Keeping an eye on refrigerated containers", src: "broll/pe40485324.mp4", from: 7, reuse: "the reefer stacks themselves", move: "none"}
+  - {at: "the ones keeping fruit, meat and medicine cold", src: "pd/yt_DZSFvFUaIF8.mp4", from: 203, move: "none"}
+  - {at: "Inspecting lifeboats", src: "pd/yt_gKGUWgw5hvU.mp4", from: 619, quick: true, move: "none"}
+  - {at: "and other safety gear", src: "pd/yt_gKGUWgw5hvU.mp4", from: 735, move: "none"}
+  - {at: "Chipping rust and painting steel", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 103.25, reuse: "deck maintenance", speed: 0.86, move: "none"}
+  - {at: "because the sea is always trying to eat the ship", src: "broll/px99385.mp4", from: 5, move: "none"}
+  - {at: "Servicing pumps and generators", src: "pd/yt_tmBSiSdSNpU.mp4", from: 219, reuse: "the generator itself", move: "none"}
+  - {at: "Managing fuel, water and waste", src: "pd/yt_tmBSiSdSNpU.mp4", from: 489, reuse: "the engine room, another corner", move: "none"}
+  - {at: "And, of course, the paperwork for the next port", src: "pd/yt_gKGUWgw5hvU.mp4", from: 536, move: "none"}
+  - {at: "The ship is also a little town", src: "pd/yt_gKGUWgw5hvU.mp4", from: 117.45, speed: 0.77, move: "none"}
+  - {at: "Many cargo ships make their own fresh water", src: "broll/pe32711364.mp4", from: 0, move: "none"}
+  - {at: "They generate their own electricity", src: "pd/yt_tmBSiSdSNpU.mp4", from: 222, reuse: "the generator panel", move: "none"}
+  - {at: "They carry food for weeks", src: "pd/yt_DZSFvFUaIF8.mp4", from: 154, move: "none"}
+  - {at: "If the plumbing breaks in your house", src: "broll/pe7584762.mp4", from: 1, move: "none"}
+  - {at: "you call a plumber", src: "broll/pe7584762.mp4", from: 10, reuse: "the plumber at work", quick: true, move: "none"}
+  - {at: "If something breaks aboard a cargo ship", src: "pd/yt_tmBSiSdSNpU.mp4", from: 375.68, speed: 0.87, move: "none"}
+  - {at: "in the middle of the Pacific", src: "broll/px12181.mp4", from: 20, reuse: "open ocean, nobody else around", quick: true, move: "none"}
+  - {at: "the plumber is probably already on board", src: "pd/yt_gKGUWgw5hvU.mp4", from: 941, move: "none"}
+  - {at: "And he might also be your electrician", src: "pd/yt_1-TdaLpuOmE.mp4", from: 147.01, speed: 0.51, move: "none"}
+  - {at: "So, machines have taken over a lot of the watching", src: "pd/yt_tmBSiSdSNpU.mp4", from: 88, move: "none"}
+  - {at: "But repairs and maintenance still need human hands", src: "broll/px135851.mp4", from: 1, move: "none"}
+  - {at: "That’s a big reason crew numbers haven’t kept falling", src: "pd/yt_9U79XmRUYHg.mp4", from: 267.21, reuse: "the crew that's left", speed: 0.91, move: "none"}
+  - {at: "as fast as some people expected", src: "pd/yt_QpUMZfdH5tM.mp4", from: 106.5, reuse: "the ship at port", move: "none"}
+  - {at: "Now, a few days later", page: "chapter", n: 6, title: "The work that moved ashore"}
+  - {at: "our ship arrives at a port", src: "pd/yt_1-TdaLpuOmE.mp4", from: 52.6, reuse: "the ship coming in with a tug", move: "none"}
+  - {at: "And this is where we find the third big change", src: "pd/yt_1-TdaLpuOmE.mp4", from: 106.21, speed: 0.83, move: "none"}
+  - {at: "and maybe the biggest secret of all", src: "pd/yt_ZQ7aMR_rH1s.mp4", from: 19.13, speed: 0.61, crop: [0.08, 0, 0.84, 0.84], move: "none"}
+  - at: Before containers, cargo was loaded piece by piece
+    page: illus
+    name: p_list
+    seed: 65
+    title: Before containers
+    items:
+    - {t: Sacks, a: 'Sacks,'}
+    - {t: Crates, a: crates and}
+    - {t: Barrels, a: 'barrels, packed'}
+    end: {t: Handled by dockworkers, a: Dockworkers handled}
+  - {at: "while the ship’s crew prepared the hatches", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 64.61, speed: 0.72, move: "none"}
+  - {at: "and supervised the safe loading and stowage", src: "pd/yt_gKGUWgw5hvU.mp4", from: 356, move: "none"}
+  - {at: "Every time a ship reached port", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 73.05, reuse: "mooring in port", speed: 0.93, move: "none"}
+  - {at: "the deck crew was flat out", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 79.83, move: "none"}
+  - {at: "Then, in 1956, Malcom McLean", page: "photo", src: "archive/owner_mclean.jpg", frame: true, h: 840, zoom: 0.05}
+  - at: from New Jersey to Texas
+    page: illus
+    name: p_map
+    seed: 13
+    title: 'April 1956: 58 containers'
+    fit:
+    - [-100, 24]
+    - [-68, 45]
+    places:
+    - name: Newark
+      ll: [-74.17, 40.68]
+      label: Newark, New Jersey
+      a: 0.3
+      size: 44
+    - name: Houston
+      ll: [-95.3, 29.7]
+      label: Houston, Texas
+      a: Containerization changed
+      size: 44
+      dx: -20
+      dy: 50
+      anchor: end
+    routes:
+    - legs:
+      - Newark
+      - [-75.0, 35.0]
+      - [-80.0, 30.0]
+      - [-80.5, 25.0]
+      - [-83.0, 24.5]
+      - [-90.0, 28.5]
+      - Houston
+      color: orange
+      a: to Texas
+      dur: 2.4
+  - {at: "Goods could arrive already packed", src: "pd/yt_9U79XmRUYHg.mp4", from: 58.35, move: "none"}
+  - {at: "ready to be lifted aboard", src: "pd/yt_QpUMZfdH5tM.mp4", from: 108, reuse: "the boxes going aboard at port", move: "none"}
+  - {at: "Remember those ship-to-shore cranes", src: "pd/yt_9U79XmRUYHg.mp4", from: 86.89, speed: 0.62, move: "none"}
+  - {at: "With specialized terminals", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 40, quick: true, move: "none"}
+  - {at: "powerful cranes on the dock", src: "pd/yt_ko-jEUveNag.mp4", from: 18.73, move: "none"}
+  - {at: "and computerized cargo planning", src: "pd/yt_gKGUWgw5hvU.mp4", from: 452, move: "none"}
+  - {at: "a giant container ship can now move enormous amounts of cargo", src: "pd/yt_9U79XmRUYHg.mp4", from: 132.69, speed: 0.78, move: "none"}
+  - {at: "without needing a large team on board", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 74.95, speed: 0.66, move: "none"}
+  - {at: "And it isn’t just cargo", src: "pd/yt_9U79XmRUYHg.mp4", from: 282.89, speed: 0.75, move: "none"}
+  - {at: "Big shipping companies have teams on land", src: "broll/pe8631878.mp4", from: 1, move: "none"}
+  - {at: "that help plan the cargo", src: "pd/yt_gKGUWgw5hvU.mp4", from: 576.05, quick: true, move: "none"}
+  - {at: "schedule the voyages", src: "pd/yt_gKGUWgw5hvU.mp4", from: 556, quick: true, move: "none"}
+  - {at: "order spare parts", src: "pd/yt_tmBSiSdSNpU.mp4", from: 378.15, reuse: "spare tools and parts", quick: true, move: "none"}
+  - {at: "manage the technical side of the ship", src: "pd/yt_1-TdaLpuOmE.mp4", from: 89.77, speed: 0.7, move: "none"}
+  - {at: "and organize crew changes", src: "broll/px29806.mp4", from: 2, move: "none"}
+  - {at: "In port, local pilots", src: "pd/yt_d9ETd21Olvo.mp4", from: 24.47, speed: 0.5, box: true, move: "none"}
+  - {at: "and contractors add even more help", src: "pd/yt_1-TdaLpuOmE.mp4", from: 128.65, speed: 0.57, move: "none"}
+  - {at: "Now, the captain is still in command", src: "pd/yt_9U79XmRUYHg.mp4", from: 18.89, speed: 0.9, move: "none"}
+  - {at: "The officers are still responsible", src: "pd/yt_9U79XmRUYHg.mp4", from: 165.17, speed: 0.7, move: "none"}
+  - {at: "for the safety of the cargo on board", src: "pd/yt_9U79XmRUYHg.mp4", from: 32.01, reuse: "the cargo seen from the bridge", speed: 0.72, move: "none"}
+  - {at: "But a lot of the support has moved off the ship", src: "broll/pe6099374.mp4", from: 2, move: "none"}
+  - {at: "So, when you look at a cargo ship", src: "pd/yt_1-TdaLpuOmE.mp4", from: 110.89, speed: 0.95, move: "none"}
+  - {at: "and count the people on board", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 31.41, move: "none"}
+  - {at: "you’re not counting everyone", src: "broll/pe11977876.mp4", from: 3, move: "none"}
+  - {at: "You’re only counting the people who have to travel with it", src: "pd/yt_QpUMZfdH5tM.mp4", from: 89.21, reuse: "the ship sailing on", speed: 0.61, move: "none"}
+  - {at: "So, why do shipping companies care", page: "chapter", n: 7, title: "Why every job counts"}
+  - {at: "Because people are expensive", src: "broll/pe6326929.mp4", from: 1, move: "none"}
+  - {at: "And not just their wages", src: "broll/pe6326929.mp4", from: 12, reuse: "the money again, counted", move: "none"}
+  - {at: "Every seafarer also means travel to and from the ship", src: "broll/px29806.mp4", from: 12, reuse: "the airport: crew flying in and out", hold: "the airport: the trip to and from the ship", move: "none"}
+  - {at: "insurance, recruitment", src: "broll/pe7593780.mp4", from: 12, reuse: "the paperwork of hiring", quick: true, move: "none"}
+  - {at: "and relief crews to take over when they go home", src: "broll/pe6585555.mp4", from: 1, move: "none"}
+  - {at: "In a 2026 analysis, the Boston Consulting Group", src: "broll/pe3205402.mp4", from: 3, move: "none"}
+  - {at: "estimated that crew expenses made up", src: "pd/yt_gKGUWgw5hvU.mp4", from: 676, move: "none"}
+  - {at: "of a ship’s operating costs", src: "pd/yt_gKGUWgw5hvU.mp4", from: 442.05, move: "none"}
+  - {at: "That’s the day-to-day running budget", src: "pd/yt_gKGUWgw5hvU.mp4", from: 698, move: "none"}
+  - {at: "separate from big costs like fuel", src: "pd/yt_tmBSiSdSNpU.mp4", from: 196.45, speed: 0.95, reuse: "the boiler fire, burning fuel", move: "none"}
+  - {at: "and buying the ship in the first place", src: "pd/yt_9U79XmRUYHg.mp4", from: 280.97, speed: 0.76, move: "none"}
+  - at: Let’s use some round numbers
+    page: illus
+    name: p_sum
+    title: Round numbers, for illustration
+    rows:
+    - {t: 'Each position, per year', r: '$60,000', a: Say each position}
+    - {t: Ship with 40 positions, r: $2.4M, a: A ship with 40}
+    - {t: Ship with 22 positions, r: $1.32M, a: A ship with 22, rcolor: green}
+    - {t: 'Difference, one ship', r: $1.08M, a: That’s a difference, rcolor: orange}
+    - {t: × a fleet of 100, r: '> $100M', a: Now multiply that, rcolor: red}
+    box: [4]
+  - {at: "Not all of that becomes profit", src: "pd/yt_gKGUWgw5hvU.mp4", from: 715.05, move: "none"}
+  - {at: "Automation and extra support on shore", src: "broll/pe8631878.mp4", from: 4, reuse: "the shore team", move: "none"}
+  - {at: "But you can see why every position on board", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 96.22, move: "none"}
+  - {at: "gets looked at very carefully", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 98.81, speed: 0.9, move: "none"}
+  - {at: "And here’s where size comes in", src: "pd/yt_9U79XmRUYHg.mp4", from: 284.7, move: "none"}
+  - at: Put that same crew of 22
+    page: illus
+    name: p_sum
+    seed: 8
+    title: Crew cost per container slot
+    rows:
+    - {t: 'Small ship, 2,000 TEU', r: $660, a: on a small container ship, rcolor: orange}
+    - {t: 'Giant, 24,000 TEU', r: $55, a: Put them on a giant, rcolor: green}
+    box: [1]
+  - {at: "Same crew. Twelve", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 16.93, quick: true, speed: 0.55, move: "none"}
+  - {at: "Twelve times the cargo capacity", src: "pd/yt_ZQ7aMR_rH1s.mp4", from: 118.65, speed: 0.73, crop: [0.08, 0, 0.84, 0.84], move: "none"}
+  - {at: "And that’s one of the reasons", src: "pd/yt_ko-jEUveNag.mp4", from: 131.7, reuse: "the Berlin Express name on the hull", move: "none"}
+  - {at: "love building giants", src: "pd/yt_9U79XmRUYHg.mp4", from: 68.41, speed: 0.66, move: "none"}
+  - {at: "Now, you might ask", src: "pd/yt_9U79XmRUYHg.mp4", from: 27.09, move: "none"}
+  - {at: "if computers do so much of the work", src: "pd/yt_gKGUWgw5hvU.mp4", from: 950.05, move: "none"}
+  - {at: "why not cut the crew to five", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 93.37, move: "none"}
+  - {at: "Because the shipping company can’t simply decide", page: "chapter", n: 8, title: "Why not five?"}
+  - {at: "There’s a minimum number of qualified crew", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 46.33, speed: 0.54, move: "none"}
+  - {at: "Large commercial ships like ours", src: "pd/yt_9U79XmRUYHg.mp4", from: 136.27, move: "none"}
+  - {at: "a document called a minimum safe manning document", page: "define", term: "Minimum safe manning document", text: "Issued by the flag state: the smallest qualified crew a ship may sail with."}
+  - {at: "the country where it’s registered", src: "pd/yt_gKGUWgw5hvU.mp4", from: 782, move: "none"}
+  - {at: "That country looks at things like the ship’s size and type", src: "pd/yt_1-TdaLpuOmE.mp4", from: 56.49, speed: 0.6, move: "none"}
+  - {at: "its machinery", src: "pd/yt_9U79XmRUYHg.mp4", from: 179.95, quick: true, move: "none"}
+  - {at: "its level of automation", src: "pd/yt_ZQ7aMR_rH1s.mp4", from: 50.85, quick: true, crop: [0.08, 0, 0.84, 0.84], move: "none"}
+  - {at: "its emergency duties", src: "pd/yt_gKGUWgw5hvU.mp4", from: 746, quick: true, move: "none"}
+  - {at: "and the need to prevent fatigue", src: "broll/px44647.mp4", from: 1, move: "none"}
+  - {at: "Then it sets the minimum number", src: "pd/yt_gKGUWgw5hvU.mp4", from: 186.05, hold: "the document drawn up at the desk", move: "none"}
+  - {at: "And there’s no single magic number", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 40.01, speed: 0.85, reuse: "a different ship", move: "none"}
+  - {at: "It depends on the ship", src: "pd/yt_ZQ7aMR_rH1s.mp4", from: 117.13, quick: true, crop: [0.08, 0, 0.84, 0.84], move: "none"}
+  - {at: "And many ships carry more than the minimum", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 56.17, speed: 0.61, move: "none"}
+  - {at: "Because a crew isn’t sized for the days", src: "pd/yt_9U79XmRUYHg.mp4", from: 33.81, reuse: "the ship running smoothly", speed: 0.52, move: "none"}
+  - {at: "It’s sized for the day when things stop working", src: "broll/px197439.mp4", from: 12, reuse: "the sea turning rough", move: "none"}
+  - {at: "Think about what could happen", src: "pd/yt_H13s625Nc28.mp4", from: 62, box: true, move: "none"}
+  - {at: "A fire in the engine room", src: "broll/px125068.mp4", from: 0.5, move: "none"}
+  - {at: "A broken pump", src: "pd/yt_tmBSiSdSNpU.mp4", from: 94, quick: true, reuse: "the machinery that can break", move: "none"}
+  - {at: "Someone badly hurt", src: "broll/px86507.mp4", from: 3, move: "none"}
+  - {at: "Or all of those at once", src: "broll/pe28886877.mp4", from: 6, reuse: "the alarm lights", move: "none"}
+  - {at: "And through all of it, someone still has to manage the navigation", src: "pd/yt_9U79XmRUYHg.mp4", from: 274.5, reuse: "the bridge at night", move: "none"}
+  - {at: "and keep the ship’s essential systems under control", src: "pd/yt_ZQ7aMR_rH1s.mp4", from: 52.33, speed: 0.51, crop: [0.08, 0, 0.84, 0.84], move: "none"}
+  - {at: "In the middle of the ocean, there’s no fire brigade coming", src: "pd/yt_H13s625Nc28.mp4", from: 82, box: true, move: "none"}
+  - {at: "The crew is the fire brigade", src: "pd/yt_gKGUWgw5hvU.mp4", from: 750.29, speed: 0.79, move: "none"}
+  - {at: "And here’s a detail most people never think about", src: "pd/yt_9U79XmRUYHg.mp4", from: 153.01, speed: 0.6, move: "none"}
+  - {at: "Most cargo ships don’t carry a doctor", src: "broll/px6015.mp4", from: 2, move: "none"}
+  - {at: "Under the Maritime Labour Convention, the main international rulebook", page: "define", term: "Maritime Labour Convention", text: "The main international rulebook for seafarers' working conditions (2006)."}
+  - {at: "ships carrying 100 or more people", src: "broll/px3713.mp4", from: 8, reuse: "the cruise ships that carry a doctor", move: "none"}
+  - {at: "and normally making international voyages", src: "broll/px175923.mp4", from: 7, reuse: "a cruise ship at sea", move: "none"}
+  - {at: "lasting more than three days", src: "broll/px110247.mp4", from: 7, reuse: "a cruise ship on a long voyage", move: "none"}
+  - {at: "must carry a qualified doctor", src: "broll/px6015.mp4", from: 16, reuse: "medical care", move: "none"}
+  - {at: "National rules can require one", src: "pd/yt_QpUMZfdH5tM.mp4", from: 142.65, move: "none"}
+  - {at: "But a cargo ship with 22 people", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 19.29, speed: 0.76, move: "none"}
+  - {at: "doesn’t come close to that first threshold", src: "pd/yt_ZQ7aMR_rH1s.mp4", from: 104.25, speed: 0.73, crop: [0.08, 0, 0.84, 0.84], move: "none"}
+  - {at: "Instead, designated crew members receive medical training", src: "broll/px86507.mp4", from: 12, reuse: "the training itself", move: "none"}
+  - {at: "and they can get advice from doctors ashore", src: "broll/px204420.mp4", from: 2, move: "none"}
+  - {at: "by radio or satellite", src: "broll/px41263.mp4", from: 30, move: "none"}
+  - {at: "So if someone gets hurt at two in the morning", src: "broll/px224421.mp4", from: 5, move: "none"}
+  - {at: "the person treating them is probably one of the ship’s officers", src: "pd/yt_QpUMZfdH5tM.mp4", from: 123.61, speed: 0.52, move: "none"}
+  - {at: "So, a smaller crew can work", page: "chapter", n: 9, title: "The cost of a small crew"}
+  - {at: "But it comes with a cost", src: "broll/px83870.mp4", from: 2, move: "none"}
+  - {at: "When a ship loses crew members", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 101.13, move: "none"}
+  - {at: "the work doesn’t always disappear with them", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 105.29, speed: 0.63, move: "none"}
+  - {at: "Often, it just gets spread across the people who are left", src: "pd/yt_9U79XmRUYHg.mp4", from: 106.65, speed: 0.59, reuse: "an engineer heading to the next job", move: "none"}
+  - {at: "might be followed by maintenance", src: "pd/yt_tmBSiSdSNpU.mp4", from: 375.68, speed: 0.5, reuse: "tools for maintenance", move: "none"}
+  - {at: "or a safety drill", src: "broll/pe17969418.mp4", from: 2, move: "none"}
+  - {at: "And arriving in port isn’t a rest", src: "pd/yt_1-TdaLpuOmE.mp4", from: 106.21, reuse: "ships at the cranes", speed: 0.58, move: "none"}
+  - {at: "inspections and paperwork", src: "pd/yt_gKGUWgw5hvU.mp4", from: 555.05, reuse: "the paperwork in the office", move: "none"}
+  - {at: "can make port days some of the busiest", src: "pd/yt_9U79XmRUYHg.mp4", from: 47.39, move: "none"}
+  - {at: "There are rules about this", src: "pd/yt_gKGUWgw5hvU.mp4", from: 206.05, move: "none"}
+  - at: Under international rest standards
+    page: illus
+    name: p_list
+    seed: 66
+    title: Minimum rest
+    items:
+    - {t: 10 hours in any 24, a: at least 10 hours}
+    - {t: 77 hours in any 7 days, a: at least 77 hours}
+  - {at: "But being off duty isn’t the same as sleeping", src: "pd/yt_gKGUWgw5hvU.mp4", from: 54.73, speed: 0.84, move: "none"}
+  - {at: "A ship rolls", src: "pd/yt_ZQ7aMR_rH1s.mp4", from: 99.13, quick: true, crop: [0.08, 0, 0.84, 0.84], move: "none"}
+  - {at: "Engines hum", src: "pd/yt_tmBSiSdSNpU.mp4", from: 470, quick: true, reuse: "the engine room, humming", move: "none"}
+  - {at: "And a rest period chopped into pieces", src: "broll/px151295.mp4", from: 3, move: "none"}
+  - {at: "isn’t the same as a full night’s sleep", src: "broll/px44647.mp4", from: 4, reuse: "fatigue", move: "none"}
+  - {at: "Here’s a real example of what can happen", src: "pd/yt_H13s625Nc28.mp4", from: 3, reuse: "a bulk carrier at night, like the Shen Neng 1", box: true, move: "none"}
+  - {at: "In April 2010, a Chinese bulk carrier", src: "pd/yt_H13s625Nc28.mp4", from: 25, reuse: "a bulk carrier working at night", box: true, move: "none"}
+  - at: ran aground on the Great Barrier Reef
+    page: illus
+    name: p_map
+    seed: 17
+    title: April 3, 2010
+    fit:
+    - [145.5, -27.5]
+    - [156.5, -17.5]
+    places:
+    - name: Shoal
+      ll: [151.6, -23.1]
+      label: Douglas Shoal
+      color: red
+      a: 0.4
+      size: 50
+    - name: Gladstone
+      ll: [151.26, -23.85]
+      label: Gladstone
+      a: off Australia
+      size: 40
+      dx: -20
+      dy: 40
+      anchor: end
+  - {at: "The Australian Transport Safety Bureau found", src: "broll/pe33198381.mp4", from: 2, move: "none"}
+  - {at: "that the chief mate on watch", src: "pd/yt_gKGUWgw5hvU.mp4", from: 917, reuse: "the night watch on the bridge", move: "none"}
+  - {at: "had slept just two and a half hours", src: "broll/px61621.mp4", from: 7, reuse: "the clock", move: "none"}
+  - {at: "after supervising the ship’s cargo loading", src: "pd/yt_H13s625Nc28.mp4", from: 85, reuse: "a bulk carrier working at night", box: true, move: "none"}
+  - {at: "He missed a planned course change", src: "broll/pe37076174.mp4", from: 2, move: "none"}
+  - {at: "And investigators found", src: "broll/px259359.mp4", from: 2, quick: true, move: "none"}
+  - {at: "there was no effective fatigue management system", src: "broll/px83870.mp4", from: 12, reuse: "fatigue", move: "none"}
+  - {at: "That wasn’t simply a question of how many people", src: "broll/px265149.mp4", from: 2, move: "none"}
+  - {at: "It was also a question of how their work and rest", src: "broll/px263235.mp4", from: 2, move: "none"}
+  - {at: "Now, to be fair, research has struggled", src: "broll/pe3205402.mp4", from: 15, reuse: "research at a laptop", move: "none"}
+  - {at: "to find a simple relationship between crew size and safety", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 129.15, speed: 0.55, move: "none"}
+  - {at: "Fewer people on board doesn’t automatically", src: "pd/yt_QpUMZfdH5tM.mp4", from: 91.65, speed: 0.84, move: "none"}
+  - {at: "What matters is whether the people who remain", src: "pd/yt_9U79XmRUYHg.mp4", from: 197.29, speed: 0.76, move: "none"}
+  - {at: "time and support to do their jobs safely", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 110.89, move: "none"}
+  - {at: "And there’s a human side, too", page: "chapter", n: 10, title: "The human side"}
+  - {at: "Many seafarers spend months at a time on board", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 117.5, move: "none"}
+  - {at: "Under the Maritime Labour Convention, a seafarer", src: "pd/yt_gKGUWgw5hvU.mp4", from: 843, hold: "the captain off duty, months from home", move: "none"}
+  - {at: "11 consecutive months on board", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 126.69, speed: 0.66, move: "none"}
+  - {at: "Shore leave can be short", src: "pd/yt_9U79XmRUYHg.mp4", from: 89.69, quick: true, move: "none"}
+  - {at: "because ports work hard to turn ships around quickly", src: "pd/yt_ko-jEUveNag.mp4", from: 23.77, speed: 0.5, move: "none"}
+  - {at: "And on a ship with twenty-something people", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 107.01, speed: 0.52, move: "none"}
+  - {at: "your coworkers are also your neighbors", src: "pd/yt_gKGUWgw5hvU.mp4", from: 812, move: "none"}
+  - {at: "your dinner companions", src: "pd/yt_DZSFvFUaIF8.mp4", from: 384, quick: true, reuse: "the mess at dinner", move: "none"}
+  - {at: "and your entire social life", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 108.29, speed: 0.93, move: "none"}
+  - {at: "The world got a reminder", src: "pd/yt_d9ETd21Olvo.mp4", from: 0.05, speed: 0.85, box: true, move: "none"}
+  - {at: "during the pandemic", src: "broll/px34803.mp4", from: 6, quick: true, move: "none"}
+  - {at: "and flights cancelled", src: "pd/yt_d9ETd21Olvo.mp4", from: 21.4, quick: true, box: true, move: "none"}
+  - {at: "routine crew changes became extraordinarily difficult", src: "pd/yt_d9ETd21Olvo.mp4", from: 32.25, speed: 0.54, box: true, move: "none"}
+  - {at: "By September 2020, the International Maritime Organization", page: "photo", src: "archive/imo_hq1.jpg", zoom: 0.06}
+  - {at: "said around 400,000 seafarers", src: "pd/yt_d9ETd21Olvo.mp4", from: 62.65, speed: 0.7, box: true, move: "none"}
+  - {at: "were stuck on ships", src: "pd/yt_H13s625Nc28.mp4", from: 45, reuse: "a bulk carrier working at night", box: true, move: "none"}
+  - {at: "Some had been at sea for 17 months", src: "broll/px134511.mp4", from: 18, reuse: "night at sea", move: "none"}
+  - {at: "So, here’s the big question", page: "chapter", n: 11, title: "Could it go to zero?"}
+  - {at: "If crews have gone from 40 or 50 people", src: "pd/yt_9U79XmRUYHg.mp4", from: 153.01, speed: 0.5, reuse: "the crew meeting", move: "none"}
+  - {at: "could they eventually go to zero", src: "pd/yt_QpUMZfdH5tM.mp4", from: 45.25, speed: 0.87, move: "none"}
+  - {at: "Meet the Yara Birkeland", src: "pd/yt_TYnOyRvfM_U.mp4", from: 4, reuse: "the Yara Birkeland itself", move: "none"}
+  - {at: "It’s a small, fully electric container ship", src: "pd/yt_TYnOyRvfM_U.mp4", from: 20.5, move: "none"}
+  - {at: "about 80 meters long", src: "pd/yt_TYnOyRvfM_U.mp4", from: 29.2, quick: true, move: "none"}
+  - {at: "built to carry fertilizer", src: "pd/yt_TYnOyRvfM_U.mp4", from: 32.77, speed: 0.91, move: "none"}
+  - {at: "It was designed from the start to sail without a crew", src: "pd/yt_TYnOyRvfM_U.mp4", from: 35.7, move: "none"}
+  - {at: "In March 2023, it completed its first fully autonomous voyage", src: "pd/yt_TYnOyRvfM_U.mp4", from: 40, move: "none"}
+  - {at: "though still with people supervising", src: "pd/yt_gDqJF-ktSRQ.mp4", from: 16.3, move: "none"}
+  - {at: "And by 2024, its crew was down to three", src: "pd/yt_TYnOyRvfM_U.mp4", from: 46, reuse: "the ship sailing on", move: "none"}
+  - {at: "with more of the monitoring moving to a control center", src: "pd/yt_gDqJF-ktSRQ.mp4", from: 18.49, speed: 0.57, move: "none"}
+  - {at: "That’s real progress", src: "broll/px112237.mp4", from: 2, move: "none"}
+  - {at: "But remember, that’s an 80-meter ship", src: "pd/yt_TYnOyRvfM_U.mp4", from: 25, reuse: "the small ship from above", move: "none"}
+  - {at: "on a short, familiar route", src: "broll/px48873.mp4", from: 5, move: "none"}
+  - {at: "A 400-meter ship crossing oceans for weeks", src: "pd/yt_ZQ7aMR_rH1s.mp4", from: 8.49, speed: 0.72, crop: [0.08, 0, 0.84, 0.84], move: "none"}
+  - {at: "is a very different challenge", src: "pd/yt_H13s625Nc28.mp4", from: 65, reuse: "a bulk carrier working at night", box: true, move: "none"}
+  - {at: "There are rules coming, too", page: "photo", src: "archive/imo_hq2.jpg", frame: true, h: 900, zoom: 0.04}
+  - at: In May 2026
+    page: illus
+    name: p_chain
+    bw: 300
+    size: 46
+    title: The IMO's autonomous-ship code
+    steps:
+    - {t: 'May 2026: adopted', a: adopted its first}
+    - {t: '1 July 2026: in effect', a: It took effect}
+    - {t: Voluntary for now, a: But it’s voluntary}
+    - {t: '~2032: binding', a: A binding version}
+  - {at: "And navigation is only part of the problem", src: "pd/yt_QpUMZfdH5tM.mp4", from: 130.21, move: "none"}
+  - {at: "A crewless ship still has to deal with fires", src: "broll/px125068.mp4", from: 8, reuse: "fire", move: "none"}
+  - {at: "broken machinery", src: "broll/px135849.mp4", from: 6, quick: true, reuse: "repairs", move: "none"}
+  - {at: "lost communications", src: "broll/px41263.mp4", from: 45, quick: true, reuse: "the satellite link", move: "none"}
+  - {at: "and people in trouble at sea", src: "pd/yt_QpUMZfdH5tM.mp4", from: 42.48, reuse: "small boats at sea", move: "none"}
+  - {at: "We might one day reach a point where nobody needs to steer", src: "pd/yt_gKGUWgw5hvU.mp4", from: 249.05, reuse: "the bridge's controls", move: "none"}
+  - {at: "But that’s a very different thing from building a ship", src: "pd/yt_9U79XmRUYHg.mp4", from: 284.65, reuse: "the ship's hull", speed: 0.8, move: "none"}
+  - {at: "that never needs anybody to fix it", src: "pd/yt_1-TdaLpuOmE.mp4", from: 133.65, reuse: "repairs by hand", speed: 0.96, move: "none"}
+  - {at: "So, what’s the big lesson here", src: "pd/yt_9U79XmRUYHg.mp4", from: 79.21, speed: 0.67, move: "none"}
+  - {at: "Giant cargo ships don’t have tiny crews", src: "pd/yt_9U79XmRUYHg.mp4", from: 282.89, reuse: "the giant ship", speed: 0.58, move: "none"}
+  - {at: "just because they have better computers", src: "pd/yt_gKGUWgw5hvU.mp4", from: 970.05, move: "none"}
+  - {at: "They have tiny crews because, over seventy years", src: "pd/yt_yXl4qYvOYas.mp4", from: 84.92, reuse: "a Liberty ship, seventy years back", box: true, move: "none"}
+  - {at: "the job itself changed", src: "pd/yt_9U79XmRUYHg.mp4", from: 91.49, speed: 0.94, move: "none"}
+  - {at: "Some of the work was automated", src: "pd/yt_tmBSiSdSNpU.mp4", from: 70, reuse: "the automated alarm panels", move: "none"}
+  - {at: "Some of it moved ashore", src: "broll/pe11977876.mp4", from: 20, reuse: "the city on shore", move: "none"}
+  - {at: "And on a giant ship, the cost of one small crew", src: "pd/yt_ZQ7aMR_rH1s.mp4", from: 96.73, speed: 0.67, crop: [0.08, 0, 0.84, 0.84], move: "none"}
+  - {at: "gets spread across a huge amount of cargo", src: "pd/yt_9U79XmRUYHg.mp4", from: 229.29, speed: 0.88, move: "none"}
+  - {at: "But the work that’s left on board", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 29.42, move: "none"}
+  - {at: "depends on the skill and judgment", src: "pd/yt_9U79XmRUYHg.mp4", from: 25, reuse: "the lookout", move: "none"}
+  - {at: "of a remarkably small team", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 58.61, reuse: "the small team", speed: 0.93, move: "none"}
+  - {at: "People like Romil Lomoljo on the bridge", src: "pd/yt_QpUMZfdH5tM.mp4", from: 162, move: "none"}
+  - {at: "and Roque Mendoza in the engine room", src: "pd/yt_1-TdaLpuOmE.mp4", from: 114, reuse: "Roque Mendoza", move: "none"}
+  - {at: "Twenty-seven people", src: "pd/yt_QpUMZfdH5tM.mp4", from: 63, reuse: "the ship at dusk", quick: true, move: "none"}
+  - {at: "standing between a 400-meter ship and the open ocean", src: "pd/yt_1-TdaLpuOmE.mp4", from: 73.73, reuse: "the wake behind the ship", hold: "the closing image: the ship and the sea", move: "none"}
+  - {at: "So, imagine you were responsible", src: "pd/yt_9U79XmRUYHg.mp4", from: 115.45, speed: 0.57, move: "none"}
+  - {at: "Which job would you insist on keeping", src: "pd/yt_QpUMZfdH5tM.mp4", from: 48.01, speed: 0.83, move: "none"}
+  - {at: "no matter how advanced the technology became", src: "pd/yt_gKGUWgw5hvU.mp4", from: 298.35, reuse: "the bridge computers", move: "none"}
+  - {at: "Let me know in the comments", src: "pd/yt_J2Ji6fRXs2A.mp4", from: 62.05, move: "none"}
+  - {at: "And if you want more breakdowns", src: "pd/yt_9U79XmRUYHg.mp4", from: 138.97, hold: "end on a ship under the like & subscribe", reuse: "the ship at sea, to close", speed: 0.7, move: "none"}
+
+text:
+  - {at: "more than 23,000 standard", dur: 3.2, kind: big, text: "23,000+", sub: "TWENTY-FOOT CONTAINERS"}
+  - {at: "Twenty-seven", dur: 2.4, kind: big, text: "27", sub: "PEOPLE ON BOARD"}
+  - {at: "A typical Liberty ship carried", until: ">plus armed guards", kind: big, text: "40–50", sub: "MERCHANT SAILORS"}
+  - {at: "And it could carry only around 10,000 tonnes", dur: 3.2, kind: big, text: "10,000", sub: "TONNES OF CARGO"}
+  - {at: "There’s the deck department", dur: 2.6, kind: label, text: "The *deck* department", sub: "Navigation, cargo, upkeep"}
+  - {at: "officially called the master", dur: 3.0, kind: label, text: "The *master*", sub: "In overall command"}
+  - {at: "led by the boatswain, or bosun", dur: 3.0, kind: label, text: "The *bosun*", sub: "Leads the sailors"}
+  - {at: "There’s the engine department", dur: 2.6, kind: label, text: "The *engine* department", sub: "Machinery and power"}
+  - {at: "It’s led by the chief engineer", dur: 2.8, kind: label, text: "The *chief engineer*", sub: "Runs the engine department"}
+  - {at: "And there’s the catering department", dur: 2.6, kind: label, text: "The *catering* department", sub: "Often just two people"}
+  - {at: "was Romil Lomoljo", dur: 3.2, kind: label, text: "Romil *Lomoljo*", sub: "Officer of the watch, Berlin Express"}
+  - {at: "and many ships carried a dedicated radio officer", dur: 3.2, kind: label, text: "The *radio officer*", sub: "A job that's gone"}
+  - {at: "A system called AIS", dur: 3.4, kind: label, text: "*AIS*", sub: "Automatic Identification System"}
+  - {at: "And the international collision rules", dur: 3.6, kind: label, text: "The *collision rules*", sub: "A proper lookout, by sight and hearing"}
+  - {at: "was Roque Mendoza", dur: 3.2, kind: label, text: "Roque *Mendoza*", sub: "Electrical engineer, Berlin Express"}
+  - {at: "Then, in 1956, Malcom McLean", dur: 3.4, kind: label, text: "Malcom *McLean*", sub: "Container pioneer"}
+  - {at: "estimated that crew expenses made up", dur: 3.4, kind: big, text: "50–60%", sub: "OF A SHIP'S OPERATING COSTS"}
+  - {at: "ships carrying 100 or more people", dur: 3.2, kind: big, text: "100+", sub: "PEOPLE ON BOARD → A DOCTOR"}
+  - {at: "In April 2010, a Chinese bulk carrier", dur: 3.4, kind: label, text: "*Shen Neng 1*", sub: "Bulk carrier, April 2010"}
+  - {at: "had slept just two and a half hours", dur: 3.6, kind: big, text: "2½ HRS", sub: "OF SLEEP IN 38½ HOURS"}
+  - {at: "Under the Maritime Labour Convention, a seafarer", dur: 3.8, kind: big, text: "11 MONTHS", sub: "MAX. ON BOARD WITHOUT LEAVE"}
+  - {at: "said around 400,000 seafarers", dur: 3.0, kind: big, text: "400,000", sub: "SEAFARERS STUCK AT SEA"}
+  - {at: "Some had been at sea for 17 months", dur: 3.0, kind: big, text: "17 MONTHS", sub: "AT SEA"}
+  - {at: "Meet the Yara Birkeland", dur: 3.2, kind: label, text: "*Yara Birkeland*", sub: "Fully electric, about 80 m"}
+  - {at: "And by 2024, its crew was down to three", dur: 3.0, kind: big, text: "3", sub: "CREW BY 2024"}
+
+credits_extra:
+  - ""
+  - "CREATIVE COMMONS VIDEO (CC BY)"
+  - "The ceremonial christening of the new Berlin Express, Hapag-Lloyd AG: youtu.be/ko-jEUveNag"
+  - "Meet our crew: Captain Michael Kowitz, Hapag-Lloyd AG: youtu.be/9U79XmRUYHg"
+  - "Meet our crew: Officer of the Watch Romil Lomoljo, Hapag-Lloyd AG: youtu.be/QpUMZfdH5tM"
+  - "Meet our crew: Electrical Engineers Apetroaei and Mendoza, Hapag-Lloyd AG: youtu.be/1-TdaLpuOmE"
+  - "Meet our crew: Bosun Erwin Duran Ramos, Hapag-Lloyd AG: youtu.be/J2Ji6fRXs2A"
+  - "Meet our crews: Chief Engineer Karsten Schönemann, Hapag-Lloyd AG: youtu.be/ZQ7aMR_rH1s"
+  - "A Day in the Life of a Mega Ship Captain, Mustapha Zehhaf: youtu.be/gKGUWgw5hvU"
+  - "Inside a Ship's Secret Food Operation, Mustapha Zehhaf: youtu.be/DZSFvFUaIF8"
+  - "Exploring the HEART of a Giant Ship Engine, Mustapha Zehhaf: youtu.be/tmBSiSdSNpU"
+  - "Life at Sea - a view of a Bulk Carrier, Red Fox Media: youtu.be/H13s625Nc28"
+  - "Liberty ship Jeremiah O'Brien, engines running, Finn John: youtu.be/SAIjO2Ztt3c"
+  - "Last Liberty Ship Launched (United News, 1944), PublicResourceOrg: youtu.be/yXl4qYvOYas"
+  - ""
+  - "PRESS FOOTAGE"
+  - "Yara Birkeland and Yara Birkeland's Voyage from Horten to Oslo, courtesy of Yara International: youtu.be/gDqJF-ktSRQ, youtu.be/TYnOyRvfM_U"
+  - "Seafarers Supporting Global Trade during the COVID-19 Pandemic, courtesy of the International Chamber of Shipping: youtu.be/d9ETd21Olvo"
+  - ""
+  - "SOURCES"
+  - "Hapag-Lloyd, Berlin Express maiden voyage and crew interviews (2023)"
+  - "National Research Council, Crew Size and Maritime Safety (1990)"
+  - "Boston Consulting Group, ship operating-cost analysis (2026)"
+  - "ILO Maritime Labour Convention, 2006 (doctor on board; 11 months on board)"
+  - "IMO STCW Convention, hours of rest (10 in 24, 77 in 7 days); COLREGs Rule 5 (lookout)"
+  - "Australian Transport Safety Bureau, Shen Neng 1 grounding report (2010)"
+  - "IMO, seafarers stranded by the pandemic (September 2020)"
+  - "Yara International, Yara Birkeland autonomous voyages (2023–2024)"
+  - "IMO, MASS Code adopted May 2026 (MSC.595(111)), in effect 1 July 2026"
