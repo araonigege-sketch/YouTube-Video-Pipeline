@@ -1,31 +1,38 @@
 {
- "icon_flickr.jpg": {
-  "credit": "Icon of the Seas, Kahunapule Michael Johnson (CC BY-SA 2.0, Flickr)",
-  "page": "https://www.flickr.com/photos/94937042@N00/53501293491"
+ "icon_flickr": {
+  "credit": "Kahunapule Michael Johnson (CC BY-SA 2.0, Flickr)",
+  "page": "https://www.flickr.com/photos/94937042@N00/53501293491",
+  "title": "Icon of the Seas"
  },
- "imo_hq1.jpg": {
-  "credit": "IMO headquarters, London, IMO (CC BY 2.0, Flickr)",
-  "page": "https://www.flickr.com/photos/62937028@N02/52394503061"
+ "imo_hq1": {
+  "credit": "IMO (CC BY 2.0, Flickr)",
+  "page": "https://www.flickr.com/photos/62937028@N02/52394503061",
+  "title": "IMO headquarters, London"
  },
- "imo_hq2.jpg": {
-  "credit": "IMO headquarters, London, IMO (CC BY 2.0, Flickr)",
-  "page": "https://www.flickr.com/photos/62937028@N02/52394735514"
+ "imo_hq2": {
+  "credit": "IMO (CC BY 2.0, Flickr)",
+  "page": "https://www.flickr.com/photos/62937028@N02/52394735514",
+  "title": "IMO headquarters, London"
  },
- "liberty_meyer.jpg": {
-  "credit": "Liberty ship USS Meyer London at launching, Kheel Center, Cornell University Library (CC BY 2.0, Flickr)",
-  "page": "https://www.flickr.com/photos/38445726@N04/5279331641"
+ "liberty_meyer": {
+  "credit": "Kheel Center, Cornell University Library (CC BY 2.0, Flickr)",
+  "page": "https://www.flickr.com/photos/38445726@N04/5279331641",
+  "title": "Liberty ship Meyer London at launching"
  },
- "liberty_obrien_cc0.jpg": {
-  "credit": "SS Jeremiah O'Brien, Bernard Spragg (CC0, Flickr)",
-  "page": "https://www.flickr.com/photos/88123769@N02/23974441247"
+ "liberty_obrien_cc0": {
+  "credit": "Bernard Spragg (CC0, Flickr)",
+  "page": "https://www.flickr.com/photos/88123769@N02/23974441247",
+  "title": "SS Jeremiah O'Brien (Liberty ship)"
  },
- "liberty_obrien.jpg": {
-  "credit": "Jeremiah O'Brien (Liberty ship, San Francisco), Sanfranman59 (CC BY-SA 3.0, Wikimedia Commons)",
-  "page": "https://commons.wikimedia.org/wiki/File:Jeremiah_O%27Brien_(Liberty_ship,_San_Francisco).JPG"
+ "liberty_obrien": {
+  "credit": "Sanfranman59 (CC BY-SA 3.0, Wikimedia Commons)",
+  "page": "https://commons.wikimedia.org/wiki/File:Jeremiah_O%27Brien_(Liberty_ship,_San_Francisco).JPG",
+  "title": "Jeremiah O'Brien, Liberty ship, San Francisco"
  },
- "owner_mclean.jpg": {
+ "owner_mclean": {
   "credit": "",
   "page": "",
-  "license": "supplied by the owner (no credit, owner 2026-11-23)"
+  "license": "supplied by the owner (no credit, owner 2026-11-23)",
+  "title": "Malcom McLean"
  }
 }
