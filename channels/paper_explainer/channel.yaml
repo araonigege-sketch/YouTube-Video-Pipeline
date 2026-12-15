@@ -35,7 +35,7 @@ motion:
 audio:
   voice_lufs: -16
   music_lufs: -27         # light bed, low under the voice
-  sfx_db: -20             # soft pops/whooshes/dings
+  sfx_db: -12             # peak level of a pop ≈ -15 dBFS before the master; soft, under the voice
   master_lufs: -14
 
 voice:

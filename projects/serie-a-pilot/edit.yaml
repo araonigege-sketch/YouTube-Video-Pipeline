@@ -1,0 +1,28 @@
+# Pilot: 0–68.45 s of narration part 1, then the like & subscribe card.
+range: [0, 68.45]
+end_cta: 3.6
+shots:
+  - {at: 0,                          scene: year_2025}
+  - {at: "came up with",             scene: league_idea}
+  - {at: "for a match",              scene: milan_v_como}
+  - {at: "Now, Milan and Como",      scene: hour_drive, cam: left}
+  - {at: "so you'd imagine",         scene: host_thinks}
+  - {at: "wouldn't be",              scene: host_shrug}
+  - {at: "The venue",                scene: venue_letter}
+  - {at: "Not Perth",                scene: perth_scotland, cam: pull}
+  - {at: "Perth in Australia",       scene: perth_australia, cam: none}
+  - {at: "And this wasn't",          scene: not_friendly}
+  - {at: "There were actual",        scene: points}
+  - {at: "Partly, that",             scene: san_siro}
+  - {at: "Winter Olympics",          scene: olympics}
+  - {at: "But it also suited",       scene: league_ambition}
+  - {at: "badly wanted",             scene: seen_world, cam: none}
+  - {at: "The match fell",           scene: fell_through}
+  - {at: "But the following year",   scene: investor}
+  - {at: "€320 million",             scene: big_money}
+  - {at: "for roughly",              scene: tenth}
+  - {at: "built around",             scene: intl_rights}
+  - {at: "And two of Italy's",       scene: rivals}
+  - {at: "unveiled plans",           scene: blueprint}
+  - {at: "new stadium together",     scene: together}
+  - {at: "Something rather",         scene: something_interesting, cam: pull}
