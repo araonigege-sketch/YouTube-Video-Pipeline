@@ -1,0 +1,159 @@
+In June 2023, a brand-new container ship called the Berlin Express set off on its maiden voyage.
+
+Almost 400 meters long, it was built to carry the equivalent of more than 23,000 standard twenty-foot containers.
+
+And how many people were on board to run it?
+
+Twenty-seven.
+
+That includes the captain, the engineers and even the cook.
+
+Somehow, this little team keeps an enormous machine moving around the clock, often days away from the nearest port.
+
+So, what are these people actually doing all day? How did shipping companies manage to get crews this small? And what’s stopping them from getting rid of the last few altogether?
+
+Well, let’s join one of these giants on a voyage and find out.
+
+First, let’s deal with the obvious assumption. Surely, a ship twice as big needs twice as many people?
+
+Not really.
+
+Compare the Berlin Express with one of the biggest cruise ships in the world, Icon of the Seas. It’s actually a little shorter, about 365 meters. But it sails with around 2,350 crew.
+
+So, what’s the difference? Most of a cruise ship’s crew aren’t there to drive the ship. They’re cooking, cleaning, serving drinks and running the shows for thousands of passengers.
+
+A container ship’s passengers are steel boxes. They don’t need breakfast. They don’t need their sheets changed. They just need to arrive.
+
+Think of it like this. Make a hotel twice as big, and you might need twice as many housekeepers. Make a cargo ship twice as big, and you don’t suddenly need two captains, two cooks and twice as many people watching the radar. Most of that extra size is just space for cargo.
+
+But cargo ships didn’t always have crews this small.
+
+Remember the Liberty ships from our Greece episode? The cheap wartime cargo ships Greek owners bought after World War II? A typical Liberty ship carried around 40 to 50 merchant sailors, plus armed guards during the war. And it could carry only around 10,000 tonnes of cargo.
+
+And the drop kept going after the war. In 1990, a major US study by the National Research Council noted that thirty years earlier, American cargo ships typically went to sea with more than 40 people. By then, much larger ships were sailing with about 20. Today, even the largest container ships usually sail with somewhere around 20 to 30 people. It varies from ship to ship, and some sail with fewer.
+
+So, what changed? To find out, let’s head out to sea. But first, let’s meet the team.
+
+A big cargo ship is usually run by three departments.
+
+There’s the deck department. It’s led by the captain, officially called the master, who’s in overall command. Under the captain is the chief officer, who looks after the cargo, the ship’s balance and the work on deck. Then there are the second and third officers, who share the navigation. And there’s a team of sailors, led by the boatswain, or bosun, who handle lookouts, mooring lines and endless maintenance.
+
+There’s the engine department. It’s led by the chief engineer, with a few more engineers, an electrical engineer and some engine-room crew.
+
+And there’s the catering department. Often just a cook and an assistant.
+
+Let’s use an illustrative crew of 22, just to picture it. Maybe ten on deck, ten in the engine department and two in the galley. Real ships vary, but that’s the general shape.
+
+The captain might be the most important person on board. But after a few weeks in the middle of the ocean, I suspect the cook gives him some serious competition for the most popular.
+
+Alright. It’s midnight. Most of the crew are asleep. But the ship keeps moving, day and night. So, who’s driving?
+
+On many ocean-going ships, the navigation is shared by three officers in shifts called watches. A common pattern is four hours on, eight hours off, twice a day. Three officers, two four-hour watches each. That’s 24 hours covered. So at midnight, one officer is on the bridge, usually with a sailor keeping lookout.
+
+On the Berlin Express, one of those officers was Romil Lomoljo, an officer of the watch from Palawan, in the Philippines. He comes from a fishing family. His father and grandfather were fishermen. Today, he plans the ship’s routes on a digital planner, checking waypoints, winds, currents and port schedules. He stands watch on the bridge, and he helps when the ship is maneuvering and mooring.
+
+And this is where the first big change comes in. Decades ago, a ship’s bridge needed more hands. There was often a helmsman steering, and many ships carried a dedicated radio officer, sending and receiving messages in Morse code.
+
+Today, satellite navigation helps officers determine the ship’s position. Electronic charts show the route. Radar picks up other ships and obstacles. A system called AIS shows the names and courses of many nearby ships. And the autopilot holds the course.
+
+But here’s the important part. All of that reduces the work. It doesn’t replace the judgment. Not every boat sends out an AIS signal. Radar can miss a small fishing boat in rough seas. And the international collision rules still require every ship to keep a proper lookout, by sight and hearing as well as by electronics. The computer can keep the ship pointed in the right direction. What it can’t be trusted to do on its own is decide that everything around it is safe.
+
+Now, let’s go downstairs. Way downstairs. To the engine room.
+
+This is where the second big change happened. Decades ago, steam-powered ships needed people to monitor boilers, steam pressure and machinery around the clock. As diesel engines became more widespread and automated monitoring systems improved, much of that constant hands-on watching became unnecessary.
+
+Today, a big container ship usually has one enormous main engine, plus generators and a whole web of systems for fuel, cooling, lubrication and electricity. And on ships that are equipped and approved for it, the engine room can be left unattended for periods, often overnight. Sensors monitor temperatures, pressures and how the machinery is running. If something goes wrong, an alarm goes off, and the engineer on duty goes down to deal with it.
+
+On the Berlin Express, one of the electrical engineers was Roque Mendoza, from the Philippines. He said the ship has more sensors than any other ship he’d ever been on.
+
+But notice what that means. The engine room hasn’t stopped needing engineers. It has stopped needing someone standing beside every important machine, waiting for something to happen. The engineers still inspect, repair and maintain. The automation just changed the job.
+
+Now it’s morning. The ship is hundreds of miles from land. The sun’s up, and the day crew gets to work.
+
+And there’s a lot of it. Checking how the containers are lashed down, where it’s safe to reach them. Keeping an eye on refrigerated containers, the ones keeping fruit, meat and medicine cold. Inspecting lifeboats, fire equipment and other safety gear. Chipping rust and painting steel, because the sea is always trying to eat the ship. Servicing pumps and generators. Managing fuel, water and waste. And, of course, the paperwork for the next port.
+
+The ship is also a little town that has to look after itself. Many cargo ships make their own fresh water from seawater. They generate their own electricity. They carry food for weeks.
+
+If the plumbing breaks in your house, you call a plumber. If something breaks aboard a cargo ship in the middle of the Pacific, the plumber is probably already on board. And he might also be your electrician.
+
+So, machines have taken over a lot of the watching. But repairs and maintenance still need human hands. That’s a big reason crew numbers haven’t kept falling as fast as some people expected.
+
+Now, a few days later, our ship arrives at a port. And this is where we find the third big change, and maybe the biggest secret of all.
+
+Before containers, cargo was loaded piece by piece. Sacks, crates and barrels, packed into the holds. Dockworkers handled much of that cargo, while the ship’s crew prepared the hatches, rigged the lifting gear and supervised the safe loading and stowage. Every time a ship reached port, the deck crew was flat out.
+
+Then, in 1956, Malcom McLean sent a converted tanker carrying 58 containers from New Jersey to Texas. Containerization changed the way cargo was handled. Goods could arrive already packed in standard boxes, ready to be lifted aboard.
+
+Remember those ship-to-shore cranes from our container ports episode? With specialized terminals, powerful cranes on the dock and computerized cargo planning, a giant container ship can now move enormous amounts of cargo without needing a large team on board to handle it.
+
+And it isn’t just cargo. Big shipping companies have teams on land that help plan the cargo, schedule the voyages, track the weather, order spare parts, manage the technical side of the ship and organize crew changes. In port, local pilots, tugboats and contractors add even more help.
+
+Now, the captain is still in command. The officers are still responsible for the ship and for the safety of the cargo on board. But a lot of the support has moved off the ship.
+
+So, when you look at a cargo ship and count the people on board, you’re not counting everyone who makes that ship work. You’re only counting the people who have to travel with it.
+
+So, why do shipping companies care so much about keeping that number small? Because people are expensive. And not just their wages.
+
+Every seafarer also means travel to and from the ship, training, food, insurance, recruitment, and relief crews to take over when they go home. In a 2026 analysis, the Boston Consulting Group estimated that crew expenses made up 50% to 60% of a ship’s operating costs. That’s the day-to-day running budget, separate from big costs like fuel for the voyage and buying the ship in the first place.
+
+Let’s use some round numbers, just for illustration. Say each position on board costs $60,000 a year once you add all that up. A ship with 40 positions costs $2.4 million a year. A ship with 22 costs $1.32 million. That’s a difference of over $1 million a year, for one ship. Now multiply that across a fleet of 100 ships, and you’re looking at more than $100 million a year. Not all of that becomes profit, of course. Automation and extra support on shore cost money too. But you can see why every position on board gets looked at very carefully.
+
+And here’s where size comes in. Put that same crew of 22 on a small container ship with room for the equivalent of 2,000 twenty-foot containers, and the annual crew cost works out at $660 per container slot. Put them on a giant with twelve times that capacity, and it’s just $55.
+
+Same crew. Twelve times the cargo capacity. And that’s one of the reasons shipping companies love building giants.
+
+Now, you might ask, “Okay, Joe, if computers do so much of the work, why not cut the crew to five?”
+
+Because the shipping company can’t simply decide to send a ship out with five people. There’s a minimum number of qualified crew it has to carry.
+
+Large commercial ships like ours must carry a document called a minimum safe manning document. It’s issued by the ship’s flag state, the country where it’s registered. That country looks at things like the ship’s size and type, its machinery, its level of automation, its emergency duties and the need to prevent fatigue. Then it sets the minimum number of qualified people the ship must carry.
+
+And there’s no single magic number. It depends on the ship. And many ships carry more than the minimum.
+
+Why? Because a crew isn’t sized for the days when everything works. It’s sized for the day when things stop working.
+
+Think about what could happen. A fire in the engine room. Flooding. A broken pump. Someone badly hurt. Or all of those at once. And through all of it, someone still has to manage the navigation and keep the ship’s essential systems under control.
+
+In the middle of the ocean, there’s no fire brigade coming. The crew is the fire brigade.
+
+And here’s a detail most people never think about. Most cargo ships don’t carry a doctor. Under the Maritime Labour Convention, the main international rulebook for seafarers’ working conditions, ships carrying 100 or more people and normally making international voyages lasting more than three days must carry a qualified doctor. National rules can require one in other circumstances too. But a cargo ship with 22 people doesn’t come close to that first threshold. Instead, designated crew members receive medical training, and they can get advice from doctors ashore by radio or satellite. So if someone gets hurt at two in the morning, the person treating them is probably one of the ship’s officers.
+
+So, a smaller crew can work. But it comes with a cost.
+
+When a ship loses crew members, the work doesn’t always disappear with them. Often, it just gets spread across the people who are left. A four-hour watch might be followed by maintenance, inspections, paperwork or a safety drill.
+
+And arriving in port isn’t a rest. Mooring, cargo work, inspections and paperwork can make port days some of the busiest of the trip.
+
+There are rules about this. Under international rest standards, seafarers generally must get at least 10 hours of rest in any 24-hour period, and at least 77 hours in any seven days.
+
+But being off duty isn’t the same as sleeping. A ship rolls. Engines hum. Alarms go off. And a rest period chopped into pieces isn’t the same as a full night’s sleep.
+
+Here’s a real example of what can happen. In April 2010, a Chinese bulk carrier called the Shen Neng 1 ran aground on the Great Barrier Reef, off Australia. The Australian Transport Safety Bureau found that the chief mate on watch had slept just two and a half hours in the previous 38 and a half hours, after supervising the ship’s cargo loading. He missed a planned course change. And investigators found there was no effective fatigue management system on board.
+
+That wasn’t simply a question of how many people were on board. It was also a question of how their work and rest were organized.
+
+Now, to be fair, research has struggled to find a simple relationship between crew size and safety. Fewer people on board doesn’t automatically mean a more dangerous ship. What matters is whether the people who remain have the training, equipment, time and support to do their jobs safely.
+
+And there’s a human side, too. Many seafarers spend months at a time on board. Under the Maritime Labour Convention, a seafarer should normally spend no more than 11 consecutive months on board without leave. Shore leave can be short, because ports work hard to turn ships around quickly. And on a ship with twenty-something people, your coworkers are also your neighbors, your dinner companions and your entire social life.
+
+The world got a reminder of how much these people matter during the pandemic. With borders closed and flights cancelled, routine crew changes became extraordinarily difficult. By September 2020, the International Maritime Organization said around 400,000 seafarers were stuck on ships past the end of their contracts. Some had been at sea for 17 months.
+
+So, here’s the big question. If crews have gone from 40 or 50 people to about 20, could they eventually go to zero?
+
+Meet the Yara Birkeland. It’s a small, fully electric container ship in Norway, about 80 meters long, built to carry fertilizer on a short coastal route. It was designed from the start to sail without a crew. In March 2023, it completed its first fully autonomous voyage, though still with people supervising. And by 2024, its crew was down to three, with more of the monitoring moving to a control center on land.
+
+That’s real progress. But remember, that’s an 80-meter ship on a short, familiar route. A 400-meter ship crossing oceans for weeks is a very different challenge.
+
+There are rules coming, too. In May 2026, the International Maritime Organization adopted its first international safety code for autonomous ships. It took effect on July 1, 2026. But it’s voluntary for now. A binding version isn’t expected until around 2032.
+
+And navigation is only part of the problem. A crewless ship still has to deal with fires, broken machinery, lost communications, cyberattacks, and people in trouble at sea. We might one day reach a point where nobody needs to steer a ship from on board. But that’s a very different thing from building a ship that never needs anybody to fix it.
+
+So, what’s the big lesson here? Giant cargo ships don’t have tiny crews just because they have better computers. They have tiny crews because, over seventy years, the job itself changed. Some of the work was automated. Some of it moved ashore. And on a giant ship, the cost of one small crew gets spread across a huge amount of cargo.
+
+But the work that’s left on board depends on the skill and judgment of a remarkably small team. People like Romil Lomoljo on the bridge, and Roque Mendoza in the engine room.
+
+Twenty-seven people, standing between a 400-meter ship and the open ocean.
+
+So, imagine you were responsible for that ship. Which job would you insist on keeping in human hands, no matter how advanced the technology became? Let me know in the comments.
+
+And if you want more breakdowns of the hidden systems that move the world, please like and subscribe. Thanks for watching.

@@ -1,0 +1,7 @@
+title: "Why Giant Cargo Ships Have Such Tiny Crews"
+hashtags: ["#shipping", "#seafarers", "#containerships"]
+channel: by_design_with_joe
+script_doc: https://docs.google.com/document/d/1qEdqGgl0VH9qsimZ7pYPjQSklpqpK7WvfArUV2OmWOM
+tts: {voice: XA3P1cj7XJexe6Zq0ATX, voice_name: "Dan - Friendly, Relaxed & Real", model: eleven_v4}
+voice:
+  - {file: vo/vo.wav, text: vo/vo.txt}
