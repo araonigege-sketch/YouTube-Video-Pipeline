@@ -1,0 +1,315 @@
+# Serie A's Insane Plan to Get Back to the Top — full episode.
+# Hook → Football Telly theme (after "…go back to a night in Manchester.", owner 2026-12-16) → story → CTA → outro.
+# Anchors are narration words; `sfx:` = a sound on the cut into a new sequence (sparingly).
+range: [0, 970.70]
+inserts:
+  - {at: 89.16, file: intro.mp4}
+end_cta: 3.6
+outro: intro.mp4
+shots:
+  # ================= PART 1 — the hook (pilot staging)
+  - {at: 0,                               scene: boardroom_open, cam: none}
+  - {at: "came up with",                  scene: unusual_idea}
+  - {at: "for a match",                   scene: fixture_screen}
+  - {at: "Now, Milan and Como",           scene: hour_drive, cam: left, sfx: whoosh}
+  - {at: "so you'd imagine",              scene: signposts}
+  - {at: "wouldn't be",                   scene: host_shrug}
+  - {at: "The venue",                     scene: perth_reveal, sfx: whoosh}
+  - {at: "Not Perth",                     scene: perth_scotland, cam: pull}
+  - {at: "Perth in Australia",            scene: perth_australia, cam: none}
+  - {at: "And this wasn't",               scene: friendly_board, cam: none, sfx: whoosh}
+  - {at: "There were actual",             scene: points_board, cam: none}
+  - {at: "Partly, that",                  scene: san_siro_build, sfx: whoosh}
+  - {at: "Winter Olympics",               scene: ceremony_night, cam: none}
+  - {at: "But it also suited",            scene: president_window, sfx: whoosh}
+  - {at: "badly wanted",                  scene: world_living_rooms, cam: none}
+  - {at: "The match fell",                scene: poster_tear}
+  - {at: "But the following year",        scene: investor_arrives, cam: none, sfx: whoosh}
+  - {at: "€320 million for roughly",      scene: cheque_amount}
+  - {at: "for roughly",                   scene: tenth_tower}
+  - {at: "built around",                  scene: broadcast_truck}
+  - {at: "And two of Italy's",            scene: derby_rivals, sfx: whoosh}
+  - {at: "unveiled plans",                scene: press_unveil, cam: none}
+  - {at: "new stadium together",          scene: stadium_together}
+  - {at: "Something rather interesting is happening in Italian", scene: something_interesting, cam: pull}
+  - {at: "Because there was",             scene: world_to_italy, cam: none}
+  - {at: "to watch the best",             scene: golden_era}
+  - {at: "Now, Italy is trying",          scene: back_to_top}
+  - {at: "And the way it intends",        scene: not_shopping, cam: none}
+  - {at: "considerably more", scene: not_shopping, cam: push}
+  - {at: "To understand why",             scene: rewind_2003, cam: none, sfx: whoosh}
+  # ================= PART 2 — 2003 to the decline
+  - {at: "In May 2003",                   scene: old_trafford}
+  - {at: "And neither team",              scene: neither_english}
+  - {at: "AC Milan played",               scene: milan_v_juve}
+  - {at: "and Milan won",                 scene: penalty, cam: none}
+  - {at: "In the semi-finals",            scene: semis_board}
+  - {at: "Milan, Inter and Juventus.",    scene: three_clubs}
+  - {at: "There's something quietly",     scene: travel_to_england, cam: none}
+  - {at: "to decide who",                 scene: ironic_host}
+  - {at: "Back then, Italy",              scene: gravity, cam: none, sfx: whoosh}
+  - {at: "Ronaldo had played",            scene: stars_board}
+  - {at: "and Maldini",                   scene: maldini_forever}
+  - {at: "For a while, Italian",          scene: box_office, cam: none}
+  - {at: "every entertainment", scene: box_office, cam: push}
+  - {at: "If you wanted to watch",        scene: watch_italy, cam: none}
+  - {at: "you more or less", scene: watch_italy, cam: push}
+  - {at: "That was built",                scene: wealthy_families}
+  - {at: "and valuable TV",               scene: tv_deals}
+  - {at: "But while Italian clubs",       scene: italy_spends, sfx: whoosh}
+  - {at: "English football was",          scene: england_builds}
+  - {at: "Italy, meanwhile",              scene: money_trouble}
+  - {at: "while its stadiums",            scene: stadiums_aged}
+  - {at: "Then, in 2006",                 scene: calciopoli, sfx: whoosh}
+  - {at: "sent Juventus",                 scene: juve_relegated}
+  - {at: "But that only",                 scene: decline_line}
+  - {at: "You can see the result",        scene: host_numbers, sfx: whoosh}
+  - {at: "In the twenty twenty-four to twenty-five season, according", scene: deloitte_card}
+  - {at: "Premier League clubs brought",  scene: revenue_pl, cam: none}
+  - {at: "Serie A brought",               scene: revenue_sa, cam: none}
+  - {at: "And Serie A isn't",             scene: not_shrinking, cam: none}
+  - {at: "Its revenue grew",              scene: revenue_grew, cam: none}
+  - {at: "Its rivals have",               scene: the_race, cam: none}
+  # ================= PART 3 — on the pitch; Atalanta; the crowds
+  - {at: "Now, looking at those",         scene: host_assume, sfx: whoosh}
+  - {at: "becoming steadily",             scene: less_relevant, cam: none}
+  - {at: "But something rather interesting has been", scene: lights_on, cam: none}
+  - {at: "In 2023",                       scene: three_finals, cam: none}
+  - {at: "all three major", scene: three_finals, cam: push}
+  - {at: "Inter in the Champions",        scene: finalists_a}
+  - {at: "and Fiorentina",                scene: finalists_b}
+  - {at: "And strong European",           scene: extra_place, cam: none}
+  - {at: "an extra Champions", scene: extra_place, cam: push}
+  - {at: "so five Italian",               scene: five_clubs, cam: none}
+  - {at: "played in it", scene: five_clubs, cam: push}
+  - {at: "Then, in 2024",                 scene: atalanta_leverkusen, cam: none, sfx: whoosh}
+  - {at: "in the Europa League final.",   scene: atalanta_trophy}
+  - {at: "Leverkusen hadn't",             scene: streak, cam: none}
+  - {at: "Atalanta matter",               scene: giants, cam: none}
+  - {at: "one of Italy's traditional", scene: giants, cam: push}
+  - {at: "They identify",                 scene: scout}
+  - {at: "develop them",                  scene: develop_sell, cam: none}
+  - {at: "It's a model",                  scene: value_scale}
+  - {at: "and it has produced",           scene: profit_years}
+  - {at: "Then Inter reached",            scene: inter_2025}
+  - {at: "And the fans have",             scene: fans_back, cam: none, sfx: whoosh}
+  - {at: "The twenty twenty-five to twenty-six", scene: crowd_counter, cam: none}
+  - {at: "with an average crowd", scene: crowd_counter, cam: push}
+  - {at: "something that hadn't",         scene: since_90s}
+  - {at: "In some of the oldest",         scene: old_and_full}
+  - {at: "So Italian football doesn't",   scene: checklist_good, sfx: whoosh}
+  - {at: "What it needs is to turn",      scene: checklist_business}
+  - {at: "into a business that can",      scene: comeback_machine}
+  # ================= PART 4 — investors; the palazzo; the league's business
+  - {at: "And if you're an investor",     scene: investor_catalogue, sfx: whoosh}
+  - {at: "that combination",              scene: ingredients_a}
+  - {at: "and an underdeveloped",         scene: ingredients_b}
+  - {at: "That's exactly",                scene: sold_map, cam: none}
+  - {at: "According to Il Foglio",        scene: il_foglio, cam: none}
+  - {at: "by September 2026", scene: il_foglio, cam: push}
+  - {at: "13 of Serie",                   scene: owners_grid, cam: none}
+  - {at: "10 of them",                    scene: north_america, cam: none}
+  - {at: "RedBird Capital",               scene: owners_ab}
+  - {at: "and the Friedkin",              scene: owners_c}
+  - {at: "Even Como",                     scene: como_reminder}
+  - {at: "is backed by",                  scene: hartono, cam: none}
+  - {at: "So why Italy?",                 scene: why_italy, sfx: whoosh}
+  - {at: "Imagine choosing",              scene: london_house}
+  - {at: "priced for every",              scene: priced}
+  - {at: "and a magnificent",             scene: palazzo_grand}
+  - {at: "where the plumbing",            scene: palazzo_plumbing}
+  - {at: "and nobody has",                scene: palazzo_half}
+  - {at: "An investor might",             scene: prefer_palazzo, cam: none}
+  - {at: "A historic Italian club",       scene: recognition_gap, cam: none}
+  - {at: "while earning", scene: recognition_gap, cam: push}
+  - {at: "That gap is",                   scene: the_gap, cam: none}
+  - {at: "although it's not",             scene: not_guaranteed}
+  - {at: "Of course, improving",          scene: puzzle_part, sfx: whoosh}
+  - {at: "Because one of the most",       scene: not_the_clubs, cam: none}
+  - {at: "doesn't belong", scene: not_the_clubs, cam: push}
+  - {at: "It belongs to the league",      scene: league_vault}
+  # ================= PART 5 — rights at home and abroad; the offer; Lissone; Telemundo; Supercoppa
+  - {at: "Serie A's domestic",            scene: domestic_tv, sfx: whoosh}
+  - {at: "is worth around €900",          scene: domestic_value}
+  - {at: "That's stable",                 scene: no_room}
+  - {at: "The real opportunity",          scene: abroad, cam: none}
+  - {at: "Its international rights bring", scene: intl_250, cam: none}
+  - {at: "a fraction of what",            scene: intl_fraction, cam: none}
+  - {at: "In 2026, Serie A began",        scene: wanted, cam: none, sfx: whoosh}
+  - {at: "began looking", scene: wanted, cam: push}
+  - {at: "to take a minority",            scene: minority_stake}
+  - {at: "holding its international",     scene: three_rights}
+  - {at: "In October, Reuters",           scene: reuters_oct}
+  - {at: "Avenue Capital, was",           scene: avenue_offer}
+  - {at: "That would value",              scene: valuation_math, cam: none}
+  - {at: "For a business with",           scene: value_vs_revenue, cam: none}
+  - {at: "Now, nobody makes",             scene: nobody_offers}
+  - {at: "simply because they",           scene: sofa_juve}
+  - {at: "According to Reuters, the business", scene: reuters_earnings}
+  - {at: "generates around",              scene: earnings_machine}
+  - {at: "So the investor",               scene: ambitions}
+  - {at: "It's buying an established",    scene: income}
+  - {at: "with the possibility",          scene: bigger_machine, cam: none}
+  - {at: "And the league is already",     scene: building_towards, sfx: whoosh}
+  - {at: "Since 2021",                    scene: control_room, cam: none}
+  - {at: "in Lissone",                    scene: lissone_map, cam: none}
+  - {at: "with tailored feeds",           scene: feeds, cam: none}
+  - {at: "And rather than selling",       scene: one_package}
+  - {at: "Serie A is targeting",          scene: targeting}
+  - {at: "In the United States",          scene: telemundo, cam: none}
+  - {at: "That's not selling",            scene: not_whole_america, cam: none}
+  - {at: "It's selling to millions",      scene: spanish_fans, cam: none}
+  - {at: "who already love", scene: spanish_fans, cam: push}
+  - {at: "Serie A has expanded",          scene: supercoppa, cam: none, sfx: whoosh}
+  - {at: "into a four-team", scene: supercoppa, cam: push}
+  - {at: "and taken it",                  scene: to_saudi}
+  - {at: "And Perth was the same",        scene: step_further, cam: none}
+  # ================= PART 6 — the catch
+  - {at: "But there's a catch.",          scene: the_catch, sfx: whoosh}
+  - {at: "In November 2026, Reuters",     scene: reuters_nov, cam: none}
+  - {at: "some clubs had doubts", scene: reuters_nov, cam: push}
+  - {at: "and the talks slowed",          scene: talks_slow, cam: none}
+  - {at: "Any deal needs",                scene: vote_14, cam: none}
+  - {at: "And in 2021",                   scene: cvc_offer, cam: none}
+  - {at: "offer from a CVC-led", scene: cvc_offer, cam: push}
+  - {at: "fell apart when",               scene: clubs_walk_out, cam: none}
+  - {at: "So believing",                  scene: believe_vs_sign}
+  - {at: "And the kind of cheque",        scene: kind_of_cheque}
+  - {at: "Avenue was reportedly",         scene: protections, cam: none}
+  - {at: "didn't include", scene: protections, cam: push}
+  - {at: "that rival investors",          scene: rival_wanted}
+  - {at: "In other words",                scene: shared_risk}
+  - {at: "And if you watched",            scene: french_episode, sfx: whoosh}
+  - {at: "you'll understand why",         scene: distinction}
+  - {at: "There's a big difference",      scene: sell_to_grow}
+  - {at: "and selling part of it",        scene: sell_to_survive}
+  - {at: "On the day the cheque",         scene: twin_cheques, cam: none}
+  - {at: "those two deals", scene: twin_cheques, cam: push}
+  - {at: "Ten years later",               scene: ten_years}
+  # ================= PART 7 — stadiums
+  - {at: "But there's a limit",           scene: limit, sfx: whoosh}
+  - {at: "by improving the way",          scene: broadcast_upgrades}
+  - {at: "At some point",                 scene: pointing_at}
+  - {at: "According to the Italian Football Federation, Italy opened", scene: figc_card}
+  - {at: "Italy opened just",             scene: six_stadiums, cam: none}
+  - {at: "between 2007", scene: six_stadiums, cam: push}
+  - {at: "Over the same period",          scene: turkey_35, cam: none}
+  - {at: "The average Serie A stadium",   scene: cake_66}
+  - {at: "That isn't just an",            scene: architect}
+  - {at: "It's an economic",              scene: economic}
+  - {at: "Imagine running a restaurant",  scene: restaurant_rent, sfx: whoosh}
+  - {at: "and need somebody",             scene: permission}
+  - {at: "while your competitors",        scene: competitor_owns}
+  - {at: "and make money even",           scene: money_no_diners}
+  - {at: "That's roughly the position",   scene: club_tenant}
+  - {at: "which play in",                 scene: municipal}
+  - {at: "The alternative already",       scene: alternative, cam: none, sfx: whoosh}
+  - {at: "In September 2011",             scene: juve_stadium}
+  - {at: "with hospitality",              scene: juve_revenue}
+  - {at: "and a building that works",     scene: all_year}
+  - {at: "That doesn't guarantee",        scene: no_guarantee}
+  - {at: "But it gives you options",      scene: options, cam: none}
+  - {at: "most Italian clubs have never", scene: options, cam: push}
+  - {at: "And that's now happening",      scene: now_milan, sfx: whoosh}
+  - {at: "In November 2025",              scene: bought_san_siro}
+  - {at: "and the land around",           scene: the_land, cam: none}
+  - {at: "for €197",                      scene: cheque_197}
+  - {at: "Then, on 29 October",           scene: unveil_home, cam: none}
+  - {at: "Generali Stadium.",             scene: generali}
+  - {at: "Around 71,500",                 scene: seats_71500}
+  - {at: "with construction",             scene: timeline_a, cam: none}
+  - {at: "and the first match",           scene: timeline_b, cam: none}
+  - {at: "the twenty thirty-one", scene: timeline_b, cam: push}
+  - {at: "subject to approvals",          scene: approvals}
+  - {at: "For about 90 minutes",          scene: ninety_minutes, cam: none, sfx: whoosh}
+  - {at: "these two clubs are supposed", scene: ninety_minutes, cam: push}
+  - {at: "For the rest of the week",      scene: rest_of_week, cam: none}
+  - {at: "And solving it together",       scene: together_cheaper, cam: none}
+  - {at: "The most revealing",            scene: commercial_name, cam: none}
+  - {at: "it already has", scene: commercial_name, cam: push}
+  - {at: "before either team",            scene: no_ball_kicked}
+  - {at: "So why is this happening",      scene: decades_delays, sfx: whoosh}
+  - {at: "Partly because of a deadline",  scene: deadline}
+  - {at: "Italy is co-hosting",           scene: euro_2032, cam: none}
+  - {at: "and needs five",                scene: five_slots}
+  - {at: "In September 2026, the federation", scene: fourteen_files, cam: none}
+  - {at: "across 13 cities", scene: fourteen_files, cam: push}
+  - {at: "and it wants projects",         scene: checklist_2027, cam: none}
+  - {at: "ready to build", scene: checklist_2027, cam: push}
+  - {at: "And there are finally",         scene: projects_table}
+  - {at: "Roma's long-delayed",           scene: roma_approval}
+  - {at: "And according to the Italian Football Federation, there", scene: projects_32, cam: none}
+  - {at: "there are now 32", scene: projects_32, cam: push}
+  - {at: "representing around",           scene: six_billion}
+  - {at: "That isn't money",              scene: not_in_bank}
+  - {at: "But Euro 2032 is creating",     scene: urgency, cam: none}
+  - {at: "around a problem",              scene: decades_problem, cam: none}
+  - {at: "has spent decades", scene: decades_problem, cam: push}
+  - {at: "The interesting thing about Euro", scene: final_whistle, cam: none, sfx: whoosh}
+  - {at: "Italy might benefit", scene: final_whistle, cam: push}
+  - {at: "long after the last",           scene: after_tournament, cam: none}
+  - {at: "Because the most valuable",     scene: not_trophy, cam: none}
+  - {at: "leaves behind", scene: not_trophy, cam: push}
+  - {at: "It may be the buildings",       scene: the_buildings}
+  # ================= PART 8 — meanwhile: money, youth, Galliani
+  - {at: "Of course, new stadiums",       scene: take_years, cam: none, sfx: whoosh}
+  - {at: "So how do Italian",             scene: meantime}
+  - {at: "That's where the picture",      scene: less_comfortable}
+  - {at: "According to the federation's", scene: figc_report}
+  - {at: "Italian professional clubs lost", scene: losses, cam: none}
+  - {at: "€760 million in", scene: losses, cam: push}
+  - {at: "with debts of",                 scene: debts, cam: none}
+  - {at: "That covers the whole",         scene: whole_game}
+  - {at: "But it's why so many",          scene: balance_books}
+  - {at: "by selling their best",         scene: sell_stars, cam: none}
+  - {at: "Italy is producing",            scene: academy, sfx: whoosh}
+  - {at: "The Under-17s won",             scene: u17_euros, cam: none}
+  - {at: "and again in 2026", scene: u17_euros, cam: push}
+  - {at: "And on 13 December",            scene: u17_final, cam: none}
+  - {at: "to win the World Cup",          scene: u17_world_cup}
+  - {at: "And yet, according",            scene: bench_kid}
+  - {at: "Italian players under",         scene: minutes_1pct, cam: none}
+  - {at: "of the minutes", scene: minutes_1pct, cam: push}
+  - {at: "In France",                     scene: france_6, cam: none}
+  - {at: "The rather uncomfortable",      scene: producing, cam: none}
+  - {at: "is that producing", scene: producing, cam: push}
+  - {at: "and trusting them",             scene: two_problems, cam: none}
+  - {at: "seem to have become", scene: two_problems, cam: push}
+  - {at: "And if Italian clubs can't",    scene: outbid, cam: none}
+  - {at: "for the best players", scene: outbid, cam: push}
+  - {at: "getting more out",              scene: own_players, cam: none}
+  - {at: "That challenge now",            scene: galliani, sfx: whoosh}
+  - {at: "who ran AC Milan",              scene: golden_era_milan}
+  - {at: "and was elected",               scene: elected, cam: none}
+  - {at: "on 14 December", scene: elected, cam: push}
+  - {at: "He's promised",                 scene: two_year_sprint, cam: none}
+  - {at: "including more",                scene: u23_path, cam: none}
+  # ================= PART 9 — what the top looks like
+  - {at: "So what would getting",         scene: top_question, sfx: whoosh}
+  - {at: "Well, Italian clubs",           scene: earn_less, cam: none}
+  - {at: "to start beating",              scene: beating_them}
+  - {at: "But imagine what",              scene: imagine_stadiums}
+  - {at: "a much larger",                 scene: bigger_audience, cam: none}
+  - {at: "and a business model",          scene: keep_stars}
+  - {at: "And that brings us back",       scene: back_to_perth, cam: none, sfx: whoosh}
+  - {at: "Italian football wants new",    scene: new_audiences, cam: none}
+  - {at: "But what makes it attractive",  scene: cant_copy, cam: none}
+  - {at: "is exactly what", scene: cant_copy, cam: push}
+  - {at: "The historic clubs",            scene: what_is_special}
+  - {at: "For years, the question",       scene: the_question, cam: none, sfx: whoosh}
+  - {at: "whether Italian football", scene: the_question, cam: push}
+  - {at: "become what it was",            scene: nineties_again}
+  - {at: "But perhaps",                   scene: wrong_question}
+  - {at: "Because Italian football has already", scene: brilliant_teams}
+  - {at: "extraordinary footballers",     scene: extraordinary}
+  - {at: "and some of the most memorable", scene: memorable_nights}
+  - {at: "What it needs is a business",   scene: foundation}
+  - {at: "The stadiums need",             scene: change_stadiums}
+  - {at: "The way the league sells",      scene: change_selling, cam: none}
+  - {at: "And the way its clubs",         scene: change_finance}
+  - {at: "The one thing",                 scene: shouldnt_change}
+  - {at: "is the reason people",          scene: curva, cam: none}
+  - {at: "Because Serie A's greatest",    scene: not_another_pl, cam: none}
+  - {at: "isn't to become", scene: not_another_pl, cam: push}
+  - {at: "It's to build a better",        scene: finale, cam: none}
+  - {at: "around what makes", scene: finale, cam: push}

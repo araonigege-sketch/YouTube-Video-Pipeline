@@ -154,7 +154,7 @@ def render_track(cues, end: float, out: Path, base_db: float = -20) -> Path:
         if name not in BANK:
             continue
         # thin out machine-gun repeats of the same sound
-        if name in last and t - last[name] < 0.09:
+        if name in last and t - last[name] < 0.09:      # also drops duplicates from scenes drawn across several clips
             continue
         last[name] = t
         if name not in cache:

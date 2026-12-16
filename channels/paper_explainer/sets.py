@@ -22,12 +22,36 @@ def _t(*a, **k):
     return p._t(*a, **k)
 
 
-def logo(path, x, y, h, w=None):
-    """A logo image centred on (x, y), h tall (aspect kept)."""
+USED: dict = {}     # build-relative path -> source file; the composer copies these into build/assets/img
+
+
+def _aspect(path) -> float:
+    import re
+    from pathlib import Path
+    path = Path(path)
+    if path.suffix.lower() == ".svg":
+        t = path.read_text(errors="ignore")[:4000]
+        m = re.search(r'viewBox="\s*([-\d.]+)[ ,]+([-\d.]+)[ ,]+([\d.]+)[ ,]+([\d.]+)', t)
+        if m:
+            return float(m.group(3)) / float(m.group(4))
+        w = re.search(r'\swidth="([\d.]+)', t)
+        h = re.search(r'\sheight="([\d.]+)', t)
+        return float(w.group(1)) / float(h.group(1)) if w and h else 1.0
     from PIL import Image
     im = Image.open(path)
-    w = w or h * im.width / im.height
-    return f'<image href="{data_uri(path, 300)}" x="{x - w / 2:.0f}" y="{y - h / 2:.0f}" width="{w:.0f}" height="{h:.0f}"/>'
+    return im.width / im.height
+
+
+def logo(path, x, y, h, w=None):
+    """A logo image centred on (x, y), h tall (aspect kept). Referenced as a build asset (copied by the composer)."""
+    from pathlib import Path
+    path = Path(path)
+    if path.with_suffix(".png").exists() and path.suffix == ".svg" and path.parent.name == "logos":
+        path = path.with_suffix(".png")
+    w = w or h * _aspect(path)
+    rel = f"assets/img/logo_{path.parent.name}_{path.name}"
+    USED[rel] = path
+    return f'<image href="{rel}" x="{x - w / 2:.0f}" y="{y - h / 2:.0f}" width="{w:.0f}" height="{h:.0f}"/>'
 
 
 # ------------------------------------------------------------------ skyline

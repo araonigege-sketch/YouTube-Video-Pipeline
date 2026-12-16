@@ -18,3 +18,8 @@ projects/*/media/archive/*.png
 projects/*/music/**/*.mp3
 channels/*/cache/
 channels/*/brand/*.mp4
+projects/*/build_*/
+projects/*/media/wiki/*.jpg
+projects/*/media/wiki/*.svg
+projects/*/media/wiki/*.png
+projects/*/media/wiki/_sized/

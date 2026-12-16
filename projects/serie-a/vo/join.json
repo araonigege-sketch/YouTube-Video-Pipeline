@@ -1,0 +1,51 @@
+{
+ "gap": 0.7,
+ "parts": [
+  {
+   "file": "vo/part1.mp3",
+   "start": 0.0,
+   "dur": 84.64
+  },
+  {
+   "file": "vo/part2.mp3",
+   "start": 85.34,
+   "dur": 108.88
+  },
+  {
+   "file": "vo/part3.mp3",
+   "start": 194.92,
+   "dur": 102.16
+  },
+  {
+   "file": "vo/part4.mp3",
+   "start": 297.78,
+   "dur": 80.8
+  },
+  {
+   "file": "vo/part5.mp3",
+   "start": 379.28,
+   "dur": 124.56
+  },
+  {
+   "file": "vo/part6.mp3",
+   "start": 504.54,
+   "dur": 64.48
+  },
+  {
+   "file": "vo/part7.mp3",
+   "start": 569.72,
+   "dur": 198.0
+  },
+  {
+   "file": "vo/part8.mp3",
+   "start": 768.42,
+   "dur": 107.6
+  },
+  {
+   "file": "vo/part9.mp3",
+   "start": 876.72,
+   "dur": 93.92
+  }
+ ],
+ "note": "offsets from decoded sample counts"
+}

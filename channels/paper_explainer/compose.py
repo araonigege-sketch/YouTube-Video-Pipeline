@@ -97,6 +97,8 @@ class PE(Composition):
         """Place `svg` (drawn around its own origin) at (x, y). Animate its entrance at t (None = present from the start)."""
         i = id_ or self.uid()
         sh.add(f'<g transform="translate({_f(x)} {_f(y)}) rotate({_f(rot)})"><g id="{i}" transform="translate(0 0) scale({_f(s)})">{svg}</g></g>')
+        if t is not None and t <= sh.t0 + 0.02:
+            t = None            # entrance belongs to an earlier shot of the same scene: already there
         if t is None:
             return i
         snd = sfx      # owner, 2026-12-16: sound only on sequence changes and key highlights, chosen per scene
@@ -164,6 +166,10 @@ class PE(Composition):
         col = PAPER if style in ("tag",) else ("#FBF5E6" if style == "red" else color)
         sh.top.append(f'<div class="tx" style="left:{x}px;top:{y}px;transform:translate(-50%,-50%) rotate({rot}deg);">'
                       f'<div id="{i}" class="txi" style="font-size:{size}px;color:{col};font-weight:{weight};letter-spacing:{spacing}em;{bg}">{txt}</div></div>')
+        if t <= sh.t0 + 0.02:
+            if out is not None and out > sh.t0:
+                self.tw(f'tl.to("#{i}",{{scale:0,opacity:0,duration:0.22,ease:"back.in(2)"}},{out:.3f});')
+            return i
         if how == "pop":
             self.tw(f'tl.fromTo("#{i}",{{scale:0,opacity:0}},{{scale:1,opacity:1,duration:0.45,ease:"back.out(1.5)",immediateRender:false}},{t:.3f});'
                     f'tl.set("#{i}",{{scale:0,opacity:0}},{sh.t0:.3f});')
@@ -205,22 +211,28 @@ class PE(Composition):
         x0 = x - W / 2 if anchor == "middle" else x
         d = d or min(1.6, max(0.5, 0.075 * len(txt)))
         pid = self.uid("pc")
+        done = t + d <= sh.t0 + 0.02          # written in an earlier shot of the same scene
+        if done or t < sh.t0:
+            pencil = False
         sh.top.append(
             f'<svg class="stage" viewBox="0 0 1920 1080"><g transform="rotate({rot} {x0} {y})">'
             f'<clipPath id="{i}c"><rect id="{i}r" x="{x0 - 10}" y="{y - size * 1.2}" width="0" height="{size * 1.7}"/></clipPath>'
             f'<text id="{i}" x="{x0}" y="{y}" font-family="Caveat" font-weight="{weight}" font-size="{size}" fill="{color}" '
             f'textLength="{W:.0f}" lengthAdjust="spacingAndGlyphs" clip-path="url(#{i}c)">{html.escape(txt)}</text>'
-            + (f'<g id="{pid}" transform="translate({x0 + 900} {y + 500})"><g id="{pid}b" transform="translate(0 0)">{sets.pencil()}</g></g>' if pencil else "")
+            + (f'<g id="{pid}" transform="translate(2300 1300)"><g id="{pid}b" transform="translate(0 0)">{sets.pencil()}</g></g>' if pencil else "")
             + '</g></svg>')
+        if done:
+            self.tw(f'tl.set("#{i}r",{{attr:{{width:{W + 20:.0f}}}}},{sh.t0:.3f});')
+            return i
         self.tw(f'tl.fromTo("#{i}r",{{attr:{{width:0}}}},{{attr:{{width:{W + 20:.0f}}},duration:{d:.3f},ease:"none",immediateRender:false}},{t:.3f});'
-                f'tl.set("#{i}r",{{attr:{{width:0}}}},{sh.t0:.3f});')
+                + (f'tl.set("#{i}r",{{attr:{{width:0}}}},{sh.t0:.3f});' if t >= sh.t0 else ""))
         if pencil:
             ty = y - size * 0.25
-            self.tw(f'tl.set("#{pid}",{{attr:{{transform:"translate({x0 + 900} {y + 500})"}}}},{sh.t0:.3f});'
-                    f'tl.fromTo("#{pid}",{{attr:{{transform:"translate({x0 + 700} {y + 420})"}}}},{{attr:{{transform:"translate({x0:.0f} {ty:.0f})"}},duration:0.3,ease:"power2.out",immediateRender:false}},{t - 0.3:.3f});'
+            self.tw(f'tl.set("#{pid}",{{attr:{{transform:"translate(2300 1300)"}}}},{sh.t0:.3f});'
+                    f'tl.fromTo("#{pid}",{{attr:{{transform:"translate(2300 1300)"}}}},{{attr:{{transform:"translate({x0:.0f} {ty:.0f})"}},duration:0.42,ease:"power2.out",immediateRender:false}},{max(sh.t0, t - 0.42):.3f});'
                     f'tl.fromTo("#{pid}",{{attr:{{transform:"translate({x0:.0f} {ty:.0f})"}}}},{{attr:{{transform:"translate({x0 + W:.0f} {ty:.0f})"}},duration:{d:.3f},ease:"none",immediateRender:false}},{t:.3f});'
                     f'tl.fromTo("#{pid}b",{{attr:{{transform:"translate(0 0)"}}}},{{attr:{{transform:"translate(0 {-size * 0.35:.0f})"}},duration:0.09,ease:"sine.inOut",repeat:{max(1, int(d / 0.09)) | 1},yoyo:true,immediateRender:false}},{t:.3f});'
-                    f'tl.fromTo("#{pid}",{{attr:{{transform:"translate({x0 + W:.0f} {ty:.0f})"}}}},{{attr:{{transform:"translate({x0 + W + 500:.0f} {ty + 420:.0f})"}},duration:0.4,ease:"power2.in",immediateRender:false}},{t + d + 0.15:.3f});')
+                    f'tl.fromTo("#{pid}",{{attr:{{transform:"translate({x0 + W:.0f} {ty:.0f})"}}}},{{attr:{{transform:"translate(2300 1300)"}},duration:0.45,ease:"power2.in",immediateRender:false}},{t + d + 0.15:.3f});')
         if sfx:
             self.sfx_at(t, sfx)
         else:
@@ -271,6 +283,7 @@ def load_scenes(P: Path):
     spec = importlib.util.spec_from_file_location(f"scenes_{P.name.replace('-', '_')}", P / "scenes.py")
     mod = importlib.util.module_from_spec(spec)
     sys.path.insert(0, str(ROOT))
+    sys.path.insert(0, str(P))          # scenes.py may import sibling modules (one per part of a long episode)
     spec.loader.exec_module(mod)
     return mod
 
@@ -351,19 +364,33 @@ def build(P: Path, log=print) -> tuple[PE, Plan]:
     from channels.paper_explainer import paper
     tex = paper.texture(HERE / "cache")
     c.els.append(f'<img class="paper" src="{c.asset(tex)}"/>')
+    # consecutive shots of the same scene are one scene window cut into clips: each clip is drawn with the
+    # window's start and end, so anchors before the cut resolve and earlier beats arrive already in place
+    groups = []
     for s in pl.shots:
-        fn = getattr(scenes, s["scene"])
-        fields = {kk: v for kk, v in s.items() if kk not in ("at", "scene", "cam", "_t", "_t1", "sfx")}
-        sh = c.shot(s["_t"], s["_t1"], s.get("cam", "push"))
-        if s.get("sfx"):                       # a sound on the cut into a new sequence
-            c.sfx_at(s["_t"], s["sfx"])
-        fn(c, sh, s["_t"], s["_t1"], **fields)
+        if groups and groups[-1][0]["scene"] == s["scene"] and abs(groups[-1][-1]["_t1"] - s["_t"]) < 1e-6:
+            groups[-1].append(s)
+        else:
+            groups.append([s])
+    for g in groups:
+        g0, g1 = g[0]["_t"], g[-1]["_t1"]
+        for s in g:
+            fn = getattr(scenes, s["scene"])
+            fields = {kk: v for kk, v in s.items() if kk not in ("at", "scene", "cam", "_t", "_t1", "sfx")}
+            sh = c.shot(s["_t"], s["_t1"], s.get("cam", "push"))
+            if s.get("sfx"):                       # a sound on the cut into a new sequence
+                c.sfx_at(s["_t"], s["sfx"])
+            fn(c, sh, g0, g1, **fields)
     if pl.cta > 0:
         from channels.paper_explainer import endcard
         sh = c.shot(pl.b, pl.b + pl.cta, "none")
         sh.cta = True
         endcard.like_subscribe(c, sh, pl.b, pl.b + pl.cta)
     c.finish_shots()
+    from channels.paper_explainer import sets as _sets
+    import shutil as _sh
+    for rel, src in _sets.USED.items():
+        _sh.copy(src, P / "build" / rel)
     for k, (_, v, d, f) in enumerate(pl.inserts):
         c.els.append(f'<video id="ins{k}" class="clip brand" src="{c.asset(f, "video")}" muted playsinline '
                      f'data-start="{v:.3f}" data-duration="{d:.3f}"></video>')
@@ -405,7 +432,22 @@ def mix_audio(P: Path, c: PE, pl: Plan, log=print) -> Path:
     tmp = P / "build/_mix"
     tmp.mkdir(parents=True, exist_ok=True)
     end = pl.end
-    v0 = P / pl.ep["voice"][0]
+    parts = [P / v for v in pl.ep["voice"]]
+    if len(parts) == 1:
+        v0 = parts[0]
+    else:
+        gap = float(pl.ep.get("part_gap", 0.7))
+        args, chain, n = [], "", 0
+        for k, f in enumerate(parts):
+            args += ["-i", f]
+            chain += f"[{n}]aresample=44100,aformat=channel_layouts=mono[j{n}];"
+            n += 1
+            if k < len(parts) - 1:
+                args += ["-f", "lavfi", "-t", f"{gap}", "-i", "anullsrc=r=44100:cl=mono"]
+                chain += f"[{n}]anull[j{n}];"
+                n += 1
+        v0 = tmp / "narration.wav"
+        ffmpeg([*args, "-filter_complex", chain + "".join(f"[j{q}]" for q in range(n)) + f"concat=n={n}:v=0:a=1[o]", "-map", "[o]", v0])
     # voice segments in narration time, separated by silences for each insert
     cuts = [n for (n, _, _, _) in pl.inserts]
     edges = [0.0] + cuts + [pl.b_n]
@@ -441,17 +483,30 @@ def mix_audio(P: Path, c: PE, pl: Plan, log=print) -> Path:
     out = P / "build/assets/audio.wav"
     inputs = ["-i", voice, "-i", fx] + (["-i", brand] if clips else [])
     if tracks:
-        t = tracks[0]
-        o = t.get("offset", 0)
         mus = tmp / "music.wav"
-        # music silent under each brand clip (ramps 0.4 s out, 0.8 s back in) and gone before the outro
+        # sectioned bed: each track trimmed to its section (video time), normalised, faded, laid at its start;
+        # then silent under each brand clip (ramps 0.4 s out, 0.8 s back in)
+        from pipeline.util import duration
         env = "1"
         for (v, fpath) in clips:
-            from pipeline.util import duration
             d = duration(fpath)
             env = f"({env})*min(1,max(0,({v:.3f}-t)/0.4)+max(0,min(1,(t-{v + d:.3f})/0.8)))"
-        ffmpeg(["-i", P / t["file"], "-af", f"atrim={o}:{o + end:.3f},asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=stereo,"
-                f"loudnorm=I={au['music_lufs']}:TP=-2,aresample=44100,afade=t=in:d=0.6,volume='{env}':eval=frame", mus])
+        margs, mf, lab = [], [], []
+        for q, t in enumerate(tracks):
+            a_, b_ = float(t["start"]), min(float(t["end"]), end)
+            if a_ >= end:
+                continue
+            o = float(t.get("offset", 0))
+            dd = b_ - a_
+            fi = 0.6 if q == 0 else 2.0
+            ms = int(a_ * 1000)
+            margs += ["-i", P / t["file"]]
+            mf.append(f"[{len(lab)}]atrim={o}:{o + dd:.3f},asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=stereo,"
+                      f"loudnorm=I={au['music_lufs']}:TP=-2,aresample=44100,afade=t=in:d={fi},afade=t=out:st={max(0, dd - 2.5):.3f}:d=2.5,"
+                      f"adelay={ms}|{ms}[m{len(lab)}]")
+            lab.append(f"[m{len(lab)}]")
+        mf.append(f"{''.join(lab)}amix=inputs={len(lab)}:duration=longest:normalize=0,apad,atrim=0:{end:.3f},volume='{env}':eval=frame[mo]")
+        ffmpeg([*margs, "-filter_complex", ";".join(mf), "-map", "[mo]", mus])
         inputs += ["-i", mus]
         mi = 3 if clips else 2
         ffmpeg([*inputs, "-filter_complex",
@@ -486,7 +541,8 @@ def compose(P: Path, check_only=False, no_render=False, preview: str | None = No
     check(c, log)
     if check_only:
         return
-    c.write(CSS, pl.end, fonts=FONTS)
+    from channels.paper_explainer import kit
+    c.write(CSS + kit.CSS, pl.end, fonts=FONTS)
     if preview:
         from pipeline.hfpreview import sheet, shots
         ts = [float(x) for x in preview.split(",")]

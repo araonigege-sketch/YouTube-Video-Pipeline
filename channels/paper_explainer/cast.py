@@ -26,6 +26,26 @@ KITS = {
                   crest=LOGOS / "inter.png", name="INTER"),
     "como": dict(shirt="#3D6C9A", pattern=None, pattern_color=None, shorts="#3D6C9A", socks="#3D6C9A",
                  crest=LOGOS / "como.png", name="COMO"),
+    "juventus": dict(shirt="#FFFDF7", pattern="stripes", pattern_color="#22282C", shorts="#FFFDF7", socks="#FFFDF7",
+                     crest=LOGOS / "juventus.png", name="JUVENTUS"),
+    "roma": dict(shirt="#8E2A35", pattern=None, pattern_color=None, shorts="#FFFDF7", socks="#8E2A35",
+                 crest=LOGOS / "roma.png", name="ROMA"),
+    "fiorentina": dict(shirt="#5B3A8C", pattern=None, pattern_color=None, shorts="#FFFDF7", socks="#5B3A8C",
+                       crest=LOGOS / "fiorentina.png", name="FIORENTINA"),
+    "atalanta": dict(shirt="#2B57A3", pattern="stripes", pattern_color="#22282C", shorts="#22282C", socks="#22282C",
+                     crest=LOGOS / "atalanta.png", name="ATALANTA"),
+    "leverkusen": dict(shirt="#C33A35", pattern=None, pattern_color=None, shorts="#22282C", socks="#C33A35",
+                       crest=LOGOS / "leverkusen.png", name="LEVERKUSEN"),
+    "bologna": dict(shirt="#B23A3A", pattern="stripes", pattern_color="#22385E", shorts="#FFFDF7", socks="#22385E",
+                    crest=None, name="BOLOGNA"),
+    "realmadrid": dict(shirt="#FFFDF7", pattern=None, pattern_color=None, shorts="#FFFDF7", socks="#FFFDF7", crest=None, name="REAL MADRID"),
+    "italy": dict(shirt="#2F6DB5", pattern=None, pattern_color=None, shorts="#FFFDF7", socks="#2F6DB5", crest=None, name="ITALY"),
+    "spain": dict(shirt="#C8202F", pattern=None, pattern_color=None, shorts="#22385E", socks="#22385E", crest=None, name="SPAIN"),
+    "england": dict(shirt="#FFFDF7", pattern=None, pattern_color=None, shorts="#22385E", socks="#FFFDF7", crest=None, name="ENGLAND"),
+    "france": dict(shirt="#22385E", pattern=None, pattern_color=None, shorts="#FFFDF7", socks="#C8202F", crest=None, name="FRANCE"),
+    "milan03": dict(shirt="#FFFDF7", pattern=None, pattern_color=None, shorts="#FFFDF7", socks="#FFFDF7", crest=None, name="AC MILAN"),
+    "juve03": dict(shirt="#FFFDF7", pattern="stripes", pattern_color="#22282C", shorts="#FFFDF7", socks="#FFFDF7", crest=None, name="JUVENTUS"),
+    "keeper": dict(shirt="#E3B14B", pattern=None, pattern_color=None, shorts="#22282C", socks="#E3B14B", crest=None, name="KEEPER"),
 }
 
 
@@ -33,7 +53,7 @@ def player(kit: str, number: str | None = None, **over):
     k = KITS[kit]
     d = dict(shirt=k["shirt"], pattern=k["pattern"], pattern_color=k["pattern_color"], sleeves="short",
              legwear="shorts", legwear_color=k["shorts"], socks=k["socks"], shoes="boots", shoe_color="#22282C",
-             crest=k["crest"], number=number, collar=None)
+             crest=k["crest"] if k["crest"] and Path(k["crest"]).exists() else None, number=number, collar=None)
     d.update(over)
     return d
 
@@ -71,6 +91,32 @@ def fan(kit: str, **over):
 def casual(top: str = "#7FA6A0", legs: str = "#4A5A6A", **over):
     d = dict(shirt=top, legwear="trousers", legwear_color=legs, shoes="shoes", shoe_color="#22282C", sleeves="long")
     d.update(over)
+    return d
+
+
+def chef(**over):
+    d = dict(shirt=WHITE, collar=WHITE, legwear="trousers", legwear_color="#3B4650", shoes="shoes", shoe_color="#22282C",
+             sleeves="long", cap=None, hair="short", scarf=BRICK)
+    d.update(over)
+    return d
+
+
+def official(**over):
+    """A city or federation official: dark suit and an Italian tricolour sash (drawn as scarf colours)."""
+    d = executive("charcoal", tie=WHITE, pocket=None, pin=GOLD, scarf="#3E8E5A")
+    d.update(over)
+    return d
+
+
+def worker(**over):
+    d = dict(shirt="#E07B39", legwear="trousers", legwear_color="#3D5A80", shoes="boots", shoe_color="#22282C",
+             sleeves="short", cap=GOLD, hair="short")
+    d.update(over)
+    return d
+
+
+def youth(kit="italy", number=None, **over):
+    d = player(kit, number, **over)
     return d
 
 

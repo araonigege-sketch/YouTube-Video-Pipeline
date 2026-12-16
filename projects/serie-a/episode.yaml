@@ -1,0 +1,15 @@
+title: "Serie A's Insane Plan to Get Back to the Top"
+channel: paper_explainer
+brand: Football Telly
+voice:            # ElevenLabs "Matt" (WxIiHu2hLtctw4CmSagk), eleven_v4, the owner's history items in order
+  - vo/part1.mp3  # unBGd6jNCcPFSLVW9IUR
+  - vo/part2.mp3  # cJhzznZC1yRHA9F4Le25
+  - vo/part3.mp3  # ady9AFZWtxNcpdJHMp7K
+  - vo/part4.mp3  # 8aZuVrBFOrU5jz3TVVxa
+  - vo/part5.mp3  # OOL2LoeJgxD4ZeR3o7fc
+  - vo/part6.mp3  # UmBaUEcQMVrAvGF6bo1l
+  - vo/part7.mp3  # 2JhdeMOVNHcbnNt3GEtp
+  - vo/part8.mp3  # biYA4cMyj7ucw65e3DM4
+  - vo/part9.mp3  # D2aQ0iYiuFjY6VmXZnmG
+part_gap: 0.7
+words_from: ElevenLabs character alignment per part (start times; the end-time field holds durations), joined on decoded lengths (vo/join.json)
