@@ -46,6 +46,21 @@ KITS = {
     "milan03": dict(shirt="#FFFDF7", pattern=None, pattern_color=None, shorts="#FFFDF7", socks="#FFFDF7", crest=None, name="AC MILAN"),
     "juve03": dict(shirt="#FFFDF7", pattern="stripes", pattern_color="#22282C", shorts="#FFFDF7", socks="#FFFDF7", crest=None, name="JUVENTUS"),
     "keeper": dict(shirt="#E3B14B", pattern=None, pattern_color=None, shorts="#22282C", socks="#E3B14B", crest=None, name="KEEPER"),
+    # Football Telly ep. 2 (American soccer); crests from logos/ when present
+    "sacramento": dict(shirt="#B8333B", pattern=None, pattern_color=None, shorts="#22282C", socks="#B8333B", crest=LOGOS / "sacramento.png", name="SACRAMENTO REPUBLIC"),
+    "sanjose": dict(shirt="#2F5FA6", pattern=None, pattern_color=None, shorts="#22282C", socks="#2F5FA6", crest=LOGOS / "sanjose.png", name="SAN JOSE"),
+    "galaxy": dict(shirt="#FFFDF7", pattern=None, pattern_color=None, shorts="#22385E", socks="#FFFDF7", crest=LOGOS / "galaxy.png", name="LA GALAXY"),
+    "skc": dict(shirt="#93B1D7", pattern=None, pattern_color=None, shorts="#22385E", socks="#93B1D7", crest=LOGOS / "skc.png", name="SPORTING KC"),
+    "sandiego": dict(shirt="#24324F", pattern=None, pattern_color=None, shorts="#24324F", socks="#24324F", crest=LOGOS / "sandiego.png", name="SAN DIEGO FC"),
+    "intermiami": dict(shirt="#F2B3C6", pattern=None, pattern_color=None, shorts="#22282C", socks="#F2B3C6", crest=LOGOS / "intermiami.png", name="INTER MIAMI"),
+    "lafc": dict(shirt="#22282C", pattern=None, pattern_color=None, shorts="#22282C", socks="#22282C", crest=LOGOS / "lafc.png", name="LAFC"),
+    "cosmos": dict(shirt="#FFFDF7", pattern=None, pattern_color=None, shorts="#FFFDF7", socks="#2F7D4A", crest=LOGOS / "cosmos.png", name="NEW YORK COSMOS"),
+    "toronto": dict(shirt="#C4363F", pattern=None, pattern_color=None, shorts="#C4363F", socks="#C4363F", crest=LOGOS / "toronto.png", name="TORONTO FC"),
+    "montreal": dict(shirt="#22282C", pattern="stripes", pattern_color="#2F5D9E", shorts="#22282C", socks="#22282C", crest=LOGOS / "montreal.png", name="CF MONTRÉAL"),
+    "minnesota": dict(shirt="#9AA3A8", pattern=None, pattern_color=None, shorts="#9AA3A8", socks="#7FB3D5", crest=LOGOS / "minnesota.png", name="MINNESOTA UNITED"),
+    "usa": dict(shirt="#FFFDF7", pattern=None, pattern_color=None, shorts="#22385E", socks="#FFFDF7", crest=None, name="USA"),
+    "generic_a": dict(shirt="#5C9A57", pattern=None, pattern_color=None, shorts="#FFFDF7", socks="#5C9A57", crest=None, name="CLUB"),
+    "generic_b": dict(shirt="#E3B14B", pattern=None, pattern_color=None, shorts="#22282C", socks="#E3B14B", crest=None, name="CLUB"),
 }
 
 

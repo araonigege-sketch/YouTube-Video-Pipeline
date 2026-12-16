@@ -224,7 +224,7 @@ def living_room(city, wall="#D9CBAA", tv_content="", night=False):
 
 
 # ------------------------------------------------------------------ money & documents
-def cheque(payee="LEGA SERIE A", w=1100, h=440, memo="OFFER · ~10% of the international rights company", header="US INVESTMENT FIRM"):
+def cheque(payee="LEGA SERIE A", w=1100, h=440, memo="OFFER · ~10% of the international rights company", header="US INVESTMENT FIRM", cur="€"):
     """A cheque on the table; the amount box is left empty for the pencil to write in (at 160, -10 local)."""
     return (f'<rect x="{-w / 2 + 14}" y="{-h / 2 + 16}" width="{w}" height="{h}" rx="16" fill="{INK}" opacity=".16"/>'
             f'<rect x="{-w / 2}" y="{-h / 2}" width="{w}" height="{h}" rx="16" fill="#EEF3E4" {S}/>'
@@ -234,7 +234,7 @@ def cheque(payee="LEGA SERIE A", w=1100, h=440, memo="OFFER · ~10% of the inter
             + _t(payee, -w / 2 + 170, -h / 2 + 152, 44, INK, anchor="start")
             + f'<line x1="{-w / 2 + 165}" y1="{-h / 2 + 166}" x2="{w / 2 - 330}" y2="{-h / 2 + 166}" stroke="{INK2}" stroke-width="3"/>'
             + f'<rect x="{w / 2 - 330}" y="{-h / 2 + 100}" width="290" height="80" rx="10" fill="{WHITE}" {S} stroke-width="4"/>'
-            + _t("€", w / 2 - 305, -h / 2 + 156, 44, INK2, anchor="start")
+            + _t(cur, w / 2 - 305, -h / 2 + 156, 44, INK2, anchor="start")
             + _t("AMOUNT", -w / 2 + 40, 40, 30, INK2, anchor="start", w=800)
             + f'<line x1="{-w / 2 + 170}" y1="54" x2="{w / 2 - 60}" y2="54" stroke="{INK2}" stroke-width="3"/>'
             + _t("MEMO", -w / 2 + 40, h / 2 - 50, 26, INK2, anchor="start", w=800)

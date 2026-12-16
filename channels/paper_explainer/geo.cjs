@@ -11,8 +11,9 @@ const feats = topo.feature(world, world.objects.countries).features;
 const land = topo.feature(world, world.objects.land);
 const byName = n => feats.find(f => f.properties.name === n) || (() => { throw new Error('no country ' + n); })();
 const proj = ({ mercator: d3.geoMercator, naturalEarth: d3.geoNaturalEarth1, orthographic: d3.geoOrthographic,
-  equirect: d3.geoEquirectangular })[spec.projection || 'mercator']();
-if (spec.rotate) proj.rotate(spec.rotate);
+  equirect: d3.geoEquirectangular, albers: d3.geoAlbers, albersUsa: d3.geoAlbersUsa })[spec.projection || 'mercator']();
+if (spec.rotate && proj.rotate) proj.rotate(spec.rotate);
+if (spec.parallels && proj.parallels) proj.parallels(spec.parallels);
 const [W, H] = spec.size || [1920, 1080];
 if (spec.fit) {
   const pad = spec.fit.pad || 80;

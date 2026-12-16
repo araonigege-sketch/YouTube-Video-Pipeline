@@ -1,0 +1,304 @@
+# Why American Soccer Can't Decide What It Wants to Be — Football Telly ep. 2.
+# Hook → theme (after "…the moment American soccer almost disappeared.", owner rule: after the hook) → story → CTA → outro.
+# Anchors are narration words; `sfx:` = a sound on the cut into a new sequence (sparingly).
+range: [0, 999.0]
+inserts:
+  - {at: 132.45, file: intro.mp4}
+end_cta: 3.6
+outro: intro.mp4
+shots:
+  # ================= PART 1 — the hook
+  - {at: 0,                                 scene: summer_2022, cam: none}
+  - {at: "a second-division",               scene: republic_team}
+  - {at: "went on a remarkable",            scene: the_run, cam: none}
+  - {at: "in America's national",           scene: open_cup}
+  - {at: "It knocked out",                  scene: knockout, cam: none, sfx: whoosh}
+  - {at: "then the LA Galaxy",              scene: knockout, cam: push}
+  - {at: "and then Sporting",               scene: knockout, cam: none}
+  - {at: "on penalties.",                   scene: penalty_skc, cam: none}
+  - {at: "All three were",                  scene: three_mls}
+  - {at: "and Sacramento Republic became",  scene: outside_mls, cam: none}
+  - {at: "to reach the final",              scene: final_2008}
+  - {at: "Now, if you grew up",             scene: euro_host, cam: none, sfx: whoosh}
+  - {at: "you might expect",                scene: ladder_climb}
+  - {at: "And in a way",                    scene: already_had}
+  - {at: "In October 2019",                 scene: expansion_award, cam: none, sfx: whoosh}
+  - {at: "Then, in February 2021",          scene: feb_2021, cam: none}
+  - {at: "the billionaire Ron",             scene: burkle}
+  - {at: "pulled out,",                     scene: pulled_out, cam: none}
+  - {at: "In May 2023",                     scene: san_diego_map, cam: none, sfx: whoosh}
+  - {at: "to San Diego.",                   scene: san_diego_map, cam: push}
+  - {at: "Its owners paid",                 scene: sd_cheque}
+  - {at: "and in 2025, a club",             scene: zero_matches, cam: none}
+  - {at: "walked straight",                 scene: walk_in, cam: none}
+  - {at: "If you grew up with European",    scene: euro_fan_strange, sfx: whoosh}
+  - {at: "If you grew up with American",    scene: us_fan_normal}
+  - {at: "And American soccer is now",      scene: both_audiences, cam: none}
+  - {at: "That's the heart",                scene: big_question, cam: none}
+  - {at: "Is Major League Soccer a football", scene: q_football}
+  - {at: "Or is it an American",            scene: q_american}
+  - {at: "For 30 years",                    scene: splits, cam: none}
+  - {at: "And here's what makes",           scene: timing_clock}
+  - {at: "MLS is no longer",                scene: no_longer_survive}
+  - {at: "Its 30 clubs",                    scene: worth_23bn, cam: none}
+  - {at: "are worth an estimated",          scene: worth_23bn, cam: push}
+  - {at: "Yet in the space",                scene: torn_up, cam: none, sfx: whoosh}
+  - {at: "its competition format",          scene: torn_up, cam: none}
+  - {at: "and its broadcasting",            scene: torn_up, cam: none}
+  - {at: "And one year in particular",      scene: year_2029, cam: push}
+  - {at: "could start to tell",             scene: does_it_work}
+  - {at: "To understand why",               scene: rewind_70s, cam: none, sfx: whoosh}
+  # ================= PART 2 — the NASL, 1994, the design of MLS
+  - {at: "In the 1970s",                    scene: nasl_70s, cam: none}
+  - {at: "The New York Cosmos",             scene: cosmos_pele}
+  - {at: "then Franz",                      scene: cosmos_beckenbauer, cam: none}
+  - {at: "and filled stadiums",             scene: full_stadium, cam: pull}
+  - {at: "But the league grew",             scene: grew_fast, cam: none, sfx: whoosh}
+  - {at: "and clubs spent",                 scene: overspend}
+  - {at: "trying to keep pace",             scene: keep_pace, cam: none}
+  - {at: "After its 1984",                  scene: nasl_gone, cam: none}
+  - {at: "So when the United States",       scene: wc94, sfx: whoosh}
+  - {at: "it came with a condition.",       scene: condition}
+  - {at: "The country had to launch",       scene: launch_league, cam: none}
+  - {at: "And the people who built",        scene: founders}
+  - {at: "Never again.",                    scene: never_again, cam: none}
+  - {at: "That's why MLS",                  scene: kickoff_1996, cam: none, sfx: whoosh}
+  - {at: "looks the way",                   scene: looks_way}
+  - {at: "In much of Europe",               scene: clubs_first, cam: none}
+  - {at: "America built both",              scene: built_once}
+  - {at: "The league owned",                scene: league_contracts, cam: none}
+  - {at: "and controlled the spending,",    scene: spending_valve, cam: none}
+  - {at: "while investors ran",             scene: investors_run}
+  - {at: "and held a stake",                scene: stake_pie, cam: none}
+  - {at: "And just like in the NFL",        scene: nfl_nba, sfx: whoosh}
+  - {at: "there was no promotion",          scene: no_promrel, cam: none}
+  - {at: "Clubs paid to join,",             scene: pay_to_join, cam: none}
+  - {at: "and they couldn't lose",          scene: safe_seat}
+  - {at: "To be fair, it was",              scene: built_survival}
+  - {at: "In 2002, MLS folded",             scene: florida_folded, cam: none, sfx: whoosh}
+  - {at: "and shrank from 12",              scene: shrank, cam: none}
+  - {at: "But it didn't collapse",          scene: grew_30, cam: none}
+  - {at: "It had built something",          scene: failed_decades}
+  - {at: "a professional league that investors", scene: investors_queue, cam: none}
+  # ================= PART 3 — what investors are buying
+  - {at: "But what exactly",                scene: what_buying, cam: none, sfx: whoosh}
+  - {at: "According to Sportico, the average", scene: sportico_card}
+  - {at: "is now worth around",             scene: avg_767, cam: none}
+  - {at: "and five are worth",              scene: five_billion, cam: none}
+  - {at: "Those figures include",           scene: includes_stadium, cam: none}
+  - {at: "but they tell you",               scene: investors_see}
+  - {at: "When Sacramento was awarded",     scene: sac_2019, sfx: whoosh}
+  - {at: "the proposed expansion",          scene: fee_200, cam: none}
+  - {at: "Four years later",                scene: fee_bars, cam: none}
+  - {at: "Think of it this way.",           scene: think_way, sfx: whoosh}
+  - {at: "Imagine a business",              scene: shop_a, cam: none}
+  - {at: "Now imagine one",                 scene: shop_b, cam: none}
+  - {at: "You can probably guess",          scene: bank_lends}
+  - {at: "That's what a closed",            scene: closed_league, sfx: whoosh}
+  - {at: "Clubs still chase",               scene: chase_trophies, cam: none}
+  - {at: "But an MLS club can finish",      scene: finish_bottom, cam: none}
+  - {at: "and still be in MLS",             scene: still_in}
+  - {at: "You're not just buying",          scene: not_just_club}
+  - {at: "You're buying a protected",       scene: protected_seat, cam: push}
+  - {at: "Here's the strange part",         scene: strange_part, sfx: whoosh}
+  - {at: "The clubs might be worth",        scene: fortune_no_profit, cam: none}
+  - {at: "Forbes estimates",                scene: forbes_19, cam: none}
+  - {at: "operated at a loss",              scene: loss_2025}
+  - {at: "So investors aren't",             scene: not_today, cam: none}
+  - {at: "They're buying a seat",           scene: could_become, cam: push}
+  - {at: "That's exactly why MLS",          scene: resisted, cam: none, sfx: whoosh}
+  - {at: "As Don Garber",                   scene: garber}
+  - {at: "if an owner borrows",             scene: borrows, cam: none}
+  - {at: "and then gets relegated",         scene: relegated, cam: none}
+  - {at: "and loses that revenue,",         scene: loses_revenue, cam: none}
+  - {at: "the business could collapse.",    scene: biz_collapse, cam: none}
+  - {at: "So protecting owners",            scene: half_one, cam: none}
+  - {at: "The other half",                  scene: half_two, cam: none}
+  - {at: "And that's where Lionel",         scene: messi_enters, cam: push, sfx: whoosh}
+  # ================= PART 4 — Messi, the salary budget, the Beckham rule, Inter Miami
+  - {at: "Under the league's own rules,",   scene: rulebook, cam: none, sfx: whoosh}
+  - {at: "each MLS club's salary",          scene: budget_jar}
+  - {at: "was $6.425",                    scene: budget_jar, cam: push}
+  - {at: "Messi, on his own,",              scene: messi_alone, cam: none}
+  - {at: "has guaranteed compensation",     scene: messi_pile, cam: none}
+  - {at: "That's more than the combined",   scene: more_than_25, cam: none}
+  - {at: "of 25 of the league's",         scene: more_than_25, cam: push}
+  - {at: "Now, you might reasonably",       scene: arithmetic}
+  - {at: "has forgotten",                 scene: arithmetic, cam: push}
+  - {at: "But the salary budget isn't",     scene: not_ceiling, cam: none}
+  - {at: "And its most famous exception",   scene: beckham, sfx: whoosh}
+  - {at: "Ahead of the 2007",               scene: season_2007, cam: none}
+  - {at: "MLS introduced the Designated",   scene: dp_rule}
+  - {at: "allowing clubs to sign",          scene: sign_star, cam: none}
+  - {at: "without counting their entire",   scene: not_counted, cam: none}
+  - {at: "In 2026, a player like Messi",    scene: counted_803, cam: none}
+  - {at: "counted for just",              scene: counted_803, cam: push}
+  - {at: "Inter Miami pays the rest",       scene: pays_rest, cam: none}
+  - {at: "It's one of several",             scene: several_exceptions}
+  - {at: "while still attracting",          scene: stars_fans, cam: none}
+  - {at: "And look at what",                scene: look_done, sfx: whoosh}
+  - {at: "According to Sportico, Inter Miami", scene: overtook, cam: none}
+  - {at: "to become the most valuable",     scene: most_valuable}
+  - {at: "at $1.45",                      scene: most_valuable, cam: push}
+  - {at: "That season, Miami",              scene: best_attended, cam: none}
+  - {at: "eight of the 10",               scene: best_attended, cam: push}
+  - {at: "Which is a little ironic.",       scene: ironic, sfx: whoosh}
+  - {at: "MLS was designed partly",         scene: cosmos_mistakes}
+  - {at: "Now its most valuable",           scene: miami_superstar, cam: push}
+  - {at: "the biggest payroll",             scene: payroll, cam: none}
+  - {at: "and crowds that follow",          scene: follow_crowds, cam: none}
+  - {at: "The difference is that",          scene: accommodate}
+  - {at: "without allowing it",             scene: stays_up, cam: none}
+  # ================= PART 5 — the Apple experiment
+  - {at: "Of course, a superstar",          scene: superstar_tv, cam: none, sfx: whoosh}
+  - {at: "when you're trying to win",       scene: newcomers}
+  - {at: "Which brings us to the biggest",  scene: experiment}
+  - {at: "In June 2022",                    scene: apple_deal, cam: none, sfx: whoosh}
+  - {at: "starting in 2023",                scene: ten_years, cam: none}
+  - {at: "worth around $2.5",               scene: worth_25bn}
+  - {at: "Every match would",               scene: one_place, cam: none}
+  - {at: "all over the world.",             scene: world_screens, cam: pull}
+  - {at: "For a league with no big",        scene: no_tv_business}
+  - {at: "it was a bold bet.",              scene: bold_bet, cam: none}
+  - {at: "The problem wasn't",              scene: existing_fans, sfx: whoosh}
+  - {at: "It was whether new ones",         scene: find_it, cam: none}
+  - {at: "Most matches sat",                scene: season_pass}
+  - {at: "a separate subscription",         scene: nested, cam: none}
+  - {at: "It's a bit like opening",         scene: side_street, cam: none, sfx: whoosh}
+  - {at: "then putting an extra door",      scene: extra_door, cam: none}
+  - {at: "For a business with millions",    scene: loyal_queue, cam: none}
+  - {at: "For one that's still looking",    scene: empty_restaurant}
+  - {at: "In July 2025, Garber",            scene: garber_viewers, cam: none, sfx: whoosh}
+  - {at: "were averaging around",           scene: garber_viewers, cam: push}
+  - {at: "although that figure",            scene: hard_compare, cam: none}
+  - {at: "In November 2025, the deal",      scene: deal_changed, sfx: whoosh}
+  - {at: "Season Pass was scrapped,",       scene: pass_scrapped, cam: none}
+  - {at: "and from 2026, every match",      scene: moved_in, cam: none}
+  - {at: "The partnership will now end",    scene: ends_2029, cam: none}
+  - {at: "instead of in 2032,",             scene: not_2032, cam: none}
+  - {at: "and according to reports, MLS",   scene: plus_50m, cam: none}
+  - {at: "than under the original",         scene: plus_50m, cam: push}
+  - {at: "So this wasn't simply",           scene: not_defeat}
+  - {at: "MLS swapped a longer",            scene: swapped, cam: none}
+  - {at: "wider distribution",              scene: swapped, cam: none}
+  - {at: "And the early results",           scene: early_results, sfx: whoosh}
+  - {at: "In May 2026, before",             scene: before_wc, cam: none}
+  - {at: "MLS said its weekly",             scene: up_62, cam: none}
+  - {at: "Across the entire regular",       scene: viewers_72, cam: none}
+  - {at: "gross live match",                scene: viewers_72, cam: push}
+  - {at: "across streaming and",            scene: stream_tv}
+  - {at: "up 93%",                          scene: up_93, cam: none}
+  - {at: "So MLS has made its football",    scene: easier_watch}
+  - {at: "But it has also brought",         scene: brought_forward, cam: none}
+  - {at: "its football is worth another",   scene: huge_cheque}
+  - {at: "And by then, the league",         scene: look_different, cam: none}
+  # ================= PART 6 — the new calendar and the new format
+  - {at: "Back in November 2025",           scene: nov_2025, cam: none, sfx: whoosh}
+  - {at: "the owners also voted",           scene: owners_vote, cam: none}
+  - {at: "Since 1996, the season",          scene: spring_autumn, cam: none}
+  - {at: "From July 2027",                  scene: sprint_season, cam: none}
+  - {at: "it will run from summer",         scene: summer_spring, cam: none}
+  - {at: "with a winter break",             scene: summer_spring, cam: push}
+  - {at: "The logic is simple.",            scene: logic_simple, sfx: whoosh}
+  - {at: "In 2026, MLS clubs earned",       scene: sold_218, cam: none}
+  - {at: "from selling players.",         scene: sold_218, cam: push}
+  - {at: "If you want to keep doing",       scene: euro_business, cam: none}
+  - {at: "it helps to play",                scene: same_time, cam: none}
+  - {at: "and have your transfer",          scene: windows, cam: none}
+  - {at: "There are costs",                 scene: costs, sfx: whoosh}
+  - {at: "Much of the regular season",      scene: nfl_clash, cam: none}
+  - {at: "and in cities like",              scene: cold_cities, cam: none}
+  - {at: "winter football is",              scene: snow_pitch, cam: none}
+  - {at: "Then, on 3 December",             scene: reveal_format, cam: none, sfx: whoosh}
+  - {at: "how the new seasons",             scene: reveal_format, cam: push}
+  - {at: "The Eastern and Western",         scene: conferences_go, cam: none}
+  - {at: "In their place",                  scene: single_table, cam: none}
+  - {at: "with the first two playoff",      scene: two_legs, cam: none}
+  - {at: "just like in European",           scene: like_europe}
+  - {at: "But the clubs will also",         scene: five_groups, cam: none}
+  - {at: "And here's where it gets",        scene: gets_interesting, sfx: whoosh}
+  - {at: "Only the 10 matches",             scene: ten_matches, cam: none}
+  - {at: "will decide whether",           scene: ten_matches, cam: push}
+  - {at: "Win that little",                 scene: auto_playoffs, cam: none}
+  - {at: "regardless of where",             scene: regardless, cam: none}
+  - {at: "Somewhere between the Premier",   scene: three_models, cam: none, sfx: whoosh}
+  - {at: "America has built something",     scene: venn, cam: none}
+  - {at: "And to be fair, regional",        scene: rivalries, cam: none}
+  - {at: "and a playoff gives",             scene: big_finish}
+  - {at: "The hybrid isn't",                scene: hybrid, cam: none}
+  - {at: "It's designed for the market",    scene: its_market}
+  - {at: "By the way",                      scene: mid_cta, cam: none, sfx: whoosh}
+  - {at: "subscribe to Football",         scene: mid_cta, cam: push}
+  # ================= PART 7 — the USL
+  - {at: "Of course, there's one European", scene: euro_tradition, cam: none, sfx: whoosh}
+  - {at: "But another American league",     scene: usl_opportunity, cam: none}
+  - {at: "The United Soccer League",        scene: usl_tiers, cam: none}
+  - {at: "and third tiers",               scene: usl_tiers, cam: push}
+  - {at: "In February 2025",                scene: new_top, sfx: whoosh}
+  - {at: "A month later",                   scene: connect_levels, cam: none}
+  - {at: "through promotion and relegation, a radical", scene: promrel_arrows, cam: none}
+  - {at: "a radical departure",             scene: radical, cam: none}
+  - {at: "It then hired",                   scene: scholes, sfx: whoosh}
+  - {at: "the Premier League's chief",      scene: scholes_title, cam: none}
+  - {at: "to run the new league.",          scene: run_league}
+  - {at: "In January 2026, it gave",        scene: name_reveal, cam: none}
+  - {at: "with a target launch",            scene: target_2028, cam: none}
+  - {at: "Clubs would move between",        scene: usl_pyramid_moves, cam: none}
+  - {at: "the Championship and League One based", scene: usl_pyramid_moves, cam: push}
+  - {at: "That wouldn't create",            scene: no_path, cam: none}
+  - {at: "The two systems",                 scene: separate, cam: none}
+  - {at: "For fans in smaller",             scene: small_cities, sfx: whoosh}
+  - {at: "In a connected pyramid",          scene: sac_climb, cam: none}
+  - {at: "earn a place at the top",       scene: sac_climb, cam: push}
+  - {at: "on the pitch rather",             scene: pitch_not_boardroom, cam: none}
+  - {at: "But USL can't simply",            scene: cant_declare, cam: none, sfx: whoosh}
+  - {at: "To be sanctioned",                scene: ussoccer}
+  - {at: "a league needs to meet",          scene: requirements}
+  - {at: "including at least 12",           scene: twelve_teams, cam: none}
+  - {at: "and stadiums with capacities",    scene: capacity_15k}
+  - {at: "Only a handful",                  scene: handful, cam: none}
+  - {at: "That's the kind of hurdle",       scene: hurdle, cam: none}
+  - {at: "Sacramento's new stadium",        scene: railyards, sfx: whoosh}
+  - {at: "was initially planned",           scene: seats_12k, cam: none}
+  - {at: "In March 2026",                   scene: seats_20k, cam: none}
+  - {at: "build a venue",                   scene: seats_20k, cam: push}
+  - {at: "And here's the most interesting", scene: most_interesting, sfx: whoosh}
+  - {at: "In September 2026",               scene: cba, cam: none}
+  - {at: "agreement with its players",      scene: cba, cam: push}
+  - {at: "covering both the Championship",  scene: covers_both, cam: none}
+  - {at: "When USL Premier launches",       scene: min_pay}
+  - {at: "minimum pay will start",         scene: min_pay, cam: push}
+  - {at: "That same month",                 scene: revenue_sharing, cam: none}
+  - {at: "giving every club",               scene: every_share, cam: none}
+  - {at: "So even the league bringing",     scene: even_usl, cam: none, sfx: whoosh}
+  - {at: "wants some of the financial",     scene: safety_net, cam: none}
+  - {at: "MLS is borrowing",                scene: mls_borrows, cam: none}
+  - {at: "USL is trying to combine",        scene: usl_combines, cam: none}
+  - {at: "with a more coordinated",       scene: usl_combines, cam: push}
+  # ================= PART 8 — 2029 and the closing question
+  - {at: "Maybe neither side",              scene: neither_wrong, cam: none, sfx: whoosh}
+  - {at: "And within a few years",          scene: which_mix, cam: none}
+  - {at: "may finally find out",          scene: which_mix, cam: push}
+  - {at: "If the plans hold",               scene: summer_2029, cam: push, sfx: whoosh}
+  - {at: "MLS will have played",            scene: two_seasons, cam: none}
+  - {at: "Its revised Apple",               scene: apple_ending}
+  - {at: "and the league will be back",     scene: back_market, cam: none}
+  - {at: "If it launches on schedule",      scene: usl_first, cam: none}
+  - {at: "And Messi's current",             scene: messi_2028}
+  - {at: "The question for MLS",            scene: q_mls, cam: none, sfx: whoosh}
+  - {at: "can turn into lasting",           scene: lasting_demand, cam: none}
+  - {at: "The question for USL",            scene: q_usl, cam: none}
+  - {at: "to justify the risk.",            scene: justify_risk}
+  - {at: "America will have an opportunity", scene: side_by_side, cam: none}
+  - {at: "Thirty years ago",                scene: thirty_years_ago, cam: none, sfx: whoosh}
+  - {at: "It wanted to build",              scene: ten_years_later, cam: none}
+  - {at: "It succeeded.",                   scene: succeeded, cam: none}
+  - {at: "Now it has a far",                scene: complicated, cam: none}
+  - {at: "The things that make a football", scene: attractive_investor, cam: none, sfx: whoosh}
+  - {at: "aren't always the things",        scene: irresistible, cam: none}
+  - {at: "Investors want certainty.",       scene: want_certainty, cam: none}
+  - {at: "Supporters want a competition",   scene: anything_happen, cam: none}
+  - {at: "American soccer is trying to find", scene: room_for_both}
+  - {at: "And the biggest question",        scene: successful_business, cam: none, sfx: whoosh}
+  - {at: "whether it can build a successful", scene: successful_business, cam: push}
+  - {at: "It's whether that business",      scene: fall_in_love, cam: pull}

@@ -1,0 +1,394 @@
+{
+ "batchcomplete": "",
+ "query": {
+  "redirects": [
+   {
+    "from": "Ron Burkle",
+    "to": "Ronald Burkle"
+   },
+   {
+    "from": "New York Cosmos (1970\u20131985)",
+    "to": "New York Cosmos (1971\u20131985)"
+   },
+   {
+    "from": "Sportico",
+    "to": "Penske Media Corporation",
+    "tofragment": "Sportico"
+   },
+   {
+    "from": "North American Soccer League (1968\u20131984)",
+    "to": "North American Soccer League"
+   },
+   {
+    "from": "MLS Season Pass",
+    "to": "MLS on Apple TV"
+   },
+   {
+    "from": "Chase Stadium",
+    "to": "Inter Miami CF Stadium"
+   }
+  ],
+  "pages": {
+   "-1": {
+    "ns": 0,
+    "title": "Tony Scholes",
+    "missing": ""
+   },
+   "147793": {
+    "pageid": 147793,
+    "ns": 0,
+    "title": "1994 FIFA World Cup",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/d/dc/1994_FIFA_World_Cup.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 500,
+     "height": 469
+    },
+    "pageimage": "1994_FIFA_World_Cup.svg"
+   },
+   "36581929": {
+    "pageid": 36581929,
+    "ns": 0,
+    "title": "2026 FIFA World Cup"
+   },
+   "856": {
+    "pageid": 856,
+    "ns": 0,
+    "title": "Apple Inc.",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 814,
+     "height": 1000
+    },
+    "pageimage": "Apple_logo_black.svg"
+   },
+   "60337415": {
+    "pageid": 60337415,
+    "ns": 0,
+    "title": "Apple TV"
+   },
+   "27072613": {
+    "pageid": 27072613,
+    "ns": 0,
+    "title": "CF Montr\u00e9al",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Logo_of_CF_Montreal_2023.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 300,
+     "height": 300
+    },
+    "pageimage": "Logo_of_CF_Montreal_2023.svg"
+   },
+   "8618": {
+    "pageid": 8618,
+    "ns": 0,
+    "title": "David Beckham",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/7/73/David_Beckham_UNICEF_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 535,
+     "height": 723
+    },
+    "pageimage": "David_Beckham_UNICEF_(cropped2).jpg"
+   },
+   "1878607": {
+    "pageid": 1878607,
+    "ns": 0,
+    "title": "Don Garber",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/7/74/Don_Garber_smiling.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 683,
+     "height": 911
+    },
+    "pageimage": "Don_Garber_smiling.jpg"
+   },
+   "294894": {
+    "pageid": 294894,
+    "ns": 0,
+    "title": "Forbes"
+   },
+   "152680": {
+    "pageid": 152680,
+    "ns": 0,
+    "title": "Franz Beckenbauer",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/5/56/Franz_Beckenbauer_%281975%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 707,
+     "height": 967
+    },
+    "pageimage": "Franz_Beckenbauer_(1975).jpg"
+   },
+   "321352": {
+    "pageid": 321352,
+    "ns": 0,
+    "title": "Giants Stadium",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/2/24/Giants_Stadium_Hosts_the_1994_World_Cup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 1904,
+     "height": 1404
+    },
+    "pageimage": "Giants_Stadium_Hosts_the_1994_World_Cup.jpg"
+   },
+   "43030868": {
+    "pageid": 43030868,
+    "ns": 0,
+    "title": "Heart Health Park",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Bonney_Field_2015-05-20.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 3884,
+     "height": 2492
+    },
+    "pageimage": "Bonney_Field_2015-05-20.jpg"
+   },
+   "41853326": {
+    "pageid": 41853326,
+    "ns": 0,
+    "title": "Inter Miami CF"
+   },
+   "241880": {
+    "pageid": 241880,
+    "ns": 0,
+    "title": "LA Galaxy",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/a/ae/LA_Galaxy_logo_%282026%29.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 356,
+     "height": 450
+    },
+    "pageimage": "LA_Galaxy_logo_(2026).svg"
+   },
+   "2150841": {
+    "pageid": 2150841,
+    "ns": 0,
+    "title": "Lionel Messi",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 3333,
+     "height": 5000
+    },
+    "pageimage": "Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg"
+   },
+   "44255607": {
+    "pageid": 44255607,
+    "ns": 0,
+    "title": "Los Angeles FC",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/8/86/Los_Angeles_Football_Club.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 185,
+     "height": 252
+    },
+    "pageimage": "Los_Angeles_Football_Club.svg"
+   },
+   "38776": {
+    "pageid": 38776,
+    "ns": 0,
+    "title": "Major League Baseball",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Major_League_Baseball_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 172,
+     "height": 93
+    },
+    "pageimage": "Major_League_Baseball_logo.svg"
+   },
+   "71802": {
+    "pageid": 71802,
+    "ns": 0,
+    "title": "Major League Soccer"
+   },
+   "245700": {
+    "pageid": 245700,
+    "ns": 0,
+    "title": "Miami Fusion"
+   },
+   "9114759": {
+    "pageid": 9114759,
+    "ns": 0,
+    "title": "Minnesota United FC"
+   },
+   "22093": {
+    "pageid": 22093,
+    "ns": 0,
+    "title": "National Basketball Association",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/3/3c/National_Basketball_Association_logo_2017-present.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 915,
+     "height": 2079
+    },
+    "pageimage": "National_Basketball_Association_logo_2017-present.svg"
+   },
+   "21211": {
+    "pageid": 21211,
+    "ns": 0,
+    "title": "National Football League",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/en/a/a2/National_Football_League_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 270,
+     "height": 371
+    },
+    "pageimage": "National_Football_League_logo.svg"
+   },
+   "24953": {
+    "pageid": 24953,
+    "ns": 0,
+    "title": "Pel\u00e9",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Pele_con_brasil_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 388,
+     "height": 526
+    },
+    "pageimage": "Pele_con_brasil_(cropped).jpg"
+   },
+   "37830725": {
+    "pageid": 37830725,
+    "ns": 0,
+    "title": "Sacramento Republic FC"
+   },
+   "73821145": {
+    "pageid": 73821145,
+    "ns": 0,
+    "title": "San Diego FC"
+   },
+   "241873": {
+    "pageid": 241873,
+    "ns": 0,
+    "title": "San Jose Earthquakes"
+   },
+   "17500458": {
+    "pageid": 17500458,
+    "ns": 0,
+    "title": "Snapdragon Stadium",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Snapdragon_Stadium_interior-Night_panorama_view_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 3759,
+     "height": 1672
+    },
+    "pageimage": "Snapdragon_Stadium_interior-Night_panorama_view_2.jpg"
+   },
+   "16857": {
+    "pageid": 16857,
+    "ns": 0,
+    "title": "Sporting Kansas City",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/0/09/Sporting_Kansas_City_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 137,
+     "height": 154
+    },
+    "pageimage": "Sporting_Kansas_City_logo.svg"
+   },
+   "245712": {
+    "pageid": 245712,
+    "ns": 0,
+    "title": "Tampa Bay Mutiny"
+   },
+   "4677863": {
+    "pageid": 4677863,
+    "ns": 0,
+    "title": "Toronto FC"
+   },
+   "253156": {
+    "pageid": 253156,
+    "ns": 0,
+    "title": "U.S. Open Cup"
+   },
+   "28811519": {
+    "pageid": 28811519,
+    "ns": 0,
+    "title": "USL Championship",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/3/33/USL_Championship_abbr_light_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 512,
+     "height": 189
+    },
+    "pageimage": "USL_Championship_abbr_light_logo.svg"
+   },
+   "53880330": {
+    "pageid": 53880330,
+    "ns": 0,
+    "title": "USL League One",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/b/b5/USL_League_One_abbr_light_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 512,
+     "height": 189
+    },
+    "pageimage": "USL_League_One_abbr_light_logo.svg"
+   },
+   "3382526": {
+    "pageid": 3382526,
+    "ns": 0,
+    "title": "USL Premier",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/2/20/United_Soccer_League_2015_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 840,
+     "height": 337
+    },
+    "pageimage": "United_Soccer_League_2015_logo.svg"
+   },
+   "356825": {
+    "pageid": 356825,
+    "ns": 0,
+    "title": "United Soccer League",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/d/df/USL_Corporate_abbr_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 512,
+     "height": 189
+    },
+    "pageimage": "USL_Corporate_abbr_logo.svg"
+   },
+   "186853": {
+    "pageid": 186853,
+    "ns": 0,
+    "title": "United States Soccer Federation",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/1/1e/United_States_Soccer_Federation_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 146,
+     "height": 200
+    },
+    "pageimage": "United_States_Soccer_Federation_logo.svg"
+   },
+   "62281523": {
+    "pageid": 62281523,
+    "ns": 0,
+    "title": "Inter Miami CF Stadium",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/f/fa/DRV_PNK_Stadium_photo_pointing_straight.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 4032,
+     "height": 3024
+    },
+    "pageimage": "DRV_PNK_Stadium_photo_pointing_straight.jpg"
+   },
+   "72282764": {
+    "pageid": 72282764,
+    "ns": 0,
+    "title": "MLS on Apple TV"
+   },
+   "636670": {
+    "pageid": 636670,
+    "ns": 0,
+    "title": "New York Cosmos (1971\u20131985)",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/en/2/2a/New_York_Cosmos_logo_%281977%E2%80%931985%29.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 3106,
+     "height": 3106
+    },
+    "pageimage": "New_York_Cosmos_logo_(1977\u20131985).svg"
+   },
+   "237757": {
+    "pageid": 237757,
+    "ns": 0,
+    "title": "North American Soccer League",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/c/c7/North_American_Soccer_League_logo_%281975-1984%2C_with_name%29.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 488,
+     "height": 622
+    },
+    "pageimage": "North_American_Soccer_League_logo_(1975-1984,_with_name).svg"
+   },
+   "23408892": {
+    "pageid": 23408892,
+    "ns": 0,
+    "title": "Penske Media Corporation"
+   },
+   "3976888": {
+    "pageid": 3976888,
+    "ns": 0,
+    "title": "Ronald Burkle"
+   }
+  }
+ }
+}
