@@ -1,4 +1,4 @@
-# Paper Explainer: style rules (working name, channel not named yet)
+# Football Telly (folder: paper_explainer): style rules
 
 Animated 2D explainer for money, business and self-improvement topics. Modelled on the owner's sample,
 LITTLE BIT BETTER, "Once You Learn To Copy, You'll Never Lack Money Again [PART #4]"
@@ -77,3 +77,30 @@ style. Several options will be sketched in the test for the owner to pick from.
 
 Warm, confident male narrator at a brisk pace. Default: the approved vidIQ "George" voice
 (`JBFqnCBsd6RMkjVDRZzb`), unless the owner supplies a recording.
+
+
+## Owner decisions after the pilot (2026-12-16) — these override anything above
+
+**Channel:** Football Telly — football business and economics. Prestige, not entertainment.
+
+1. **Direct it like an animated film.** Every beat is *staged*: a place (boardroom, street, pitch, living room,
+   press conference) and people doing something. A viewer with the sound off must follow the story. Icons on
+   blank paper are the exception (close-ups, maps), not the rule. Keep continuity of sets and cast across shots.
+2. **Maps are a signature.** The owner loves them: use real geography (geo.py) whenever places matter.
+3. **Logos are in.** Club crests, league, stadium, broadcaster and brand logos on kits, signs, screens and
+   cards, so every party is instantly recognisable (`logos/`, sources in `logos/SOURCES.md`). Use them
+   unaltered and period-correct (no modern crest in a 1990s scene).
+4. **Costume by role and personality** (`cast.py`): players in full kit (shirt with crest, shorts, socks,
+   boots); executives in suits with trousers, shoes, tie, pocket square; investors sharper still; fans in
+   scarves; the host in sweater and chinos. Limbs are outlined cloth/skin, not sticks.
+5. **Small marks only.** No big red X stamps over the art. "Not this one" = a thin strike + a small red chip.
+6. **Sound discipline.** SFX only on a cut into a new sequence (`sfx:` in edit.yaml) and on key highlights
+   chosen per scene; nothing is automatic. Pilot v1 had 112 cues; v2 has 23. Music bed at -31 LUFS
+   (≈15 dB under the voice before ducking), SFX at -21 dB.
+7. **Calm motion.** Gentle overshoot (back.out ≤ 1.5), no bouncy drops for text; pencil and draw-ons for emphasis.
+8. **Brand clips.** The channel intro (`brand/intro.mp4`, 3.5 s with its own music, from the owner's Drive
+   folder "Football Telly") goes straight after the hook (`inserts:` in edit.yaml); the outro (same clip)
+   after the like & subscribe card (`outro:`). The music bed dips out under both.
+9. **The pencil** (CineCode dataviz grammar): a red–blue pencil writes key figures and notes in Caveat
+   handwriting (`c.handwrite`): amounts on a cheque, distances, dates, "~10%". Use it for money moments and
+   numbers, not for every label.

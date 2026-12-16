@@ -41,7 +41,9 @@ PAL = CH["palette"]
 INK, PAPER = PAL["ink"], PAL["paper"]
 FONT = ROOT / "node_modules/@fontsource/nunito/files"
 FONTS = {"nunito-900.woff2": FONT / "nunito-latin-900-normal.woff2",
-         "nunito-800.woff2": FONT / "nunito-latin-800-normal.woff2"}
+         "nunito-800.woff2": FONT / "nunito-latin-800-normal.woff2",
+         "caveat-700.woff2": ROOT / "node_modules/@fontsource/caveat/files/caveat-latin-700-normal.woff2",
+         "caveat-600.woff2": ROOT / "node_modules/@fontsource/caveat/files/caveat-latin-600-normal.woff2"}
 
 
 def load_channel():
@@ -91,18 +93,15 @@ class PE(Composition):
 
     # ---------------------------------------------------------------- items
     def item(self, sh: Shot, svg: str, x: float, y: float, s: float = 1.0, t: float | None = None,
-             how: str = "pop", d: float = 0.4, rot: float = 0, sfx: str | None = "default", id_: str | None = None) -> str:
+             how: str = "pop", d: float = 0.45, rot: float = 0, sfx: str | None = None, id_: str | None = None) -> str:
         """Place `svg` (drawn around its own origin) at (x, y). Animate its entrance at t (None = present from the start)."""
         i = id_ or self.uid()
         sh.add(f'<g transform="translate({_f(x)} {_f(y)}) rotate({_f(rot)})"><g id="{i}" transform="translate(0 0) scale({_f(s)})">{svg}</g></g>')
         if t is None:
             return i
-        snd = {"pop": "pop", "drop": "thud", "left": "whoosh", "right": "whoosh", "up": "whoosh", "down": "whoosh",
-               "grow": "rise", "fade": None, "stamp": "stamp"}.get(how)
-        if sfx != "default":
-            snd = sfx
+        snd = sfx      # owner, 2026-12-16: sound only on sequence changes and key highlights, chosen per scene
         if how == "pop":
-            frm, to, ease = f"translate(0 0) scale(0.001)", f"translate(0 0) scale({_f(s)})", "back.out(2)"
+            frm, to, ease = f"translate(0 0) scale(0.001)", f"translate(0 0) scale({_f(s)})", "back.out(1.3)"
         elif how == "grow":
             frm, to, ease = f"translate(0 0) scale(0.001)", f"translate(0 0) scale({_f(s)})", "power3.out"
         elif how == "drop":
@@ -154,7 +153,7 @@ class PE(Composition):
 
     # ---------------------------------------------------------------- text
     def text(self, sh: Shot, t: float, txt: str, x: float, y: float, size: int = 120, color: str = INK,
-             style: str = "plain", how: str = "pop", rot: float = 0, sfx: str | None = "default", out: float | None = None,
+             style: str = "plain", how: str = "pop", rot: float = 0, sfx: str | None = None, out: float | None = None,
              weight: int = 900, spacing: float = 0.01) -> str:
         """A keyword pop: bold rounded caps centred on (x, y). style: plain | pill (mustard) | tag (ink) | card (paper)."""
         i = self.uid("t")
@@ -166,7 +165,7 @@ class PE(Composition):
         sh.top.append(f'<div class="tx" style="left:{x}px;top:{y}px;transform:translate(-50%,-50%) rotate({rot}deg);">'
                       f'<div id="{i}" class="txi" style="font-size:{size}px;color:{col};font-weight:{weight};letter-spacing:{spacing}em;{bg}">{txt}</div></div>')
         if how == "pop":
-            self.tw(f'tl.fromTo("#{i}",{{scale:0,opacity:0}},{{scale:1,opacity:1,duration:0.42,ease:"back.out(2.4)",immediateRender:false}},{t:.3f});'
+            self.tw(f'tl.fromTo("#{i}",{{scale:0,opacity:0}},{{scale:1,opacity:1,duration:0.45,ease:"back.out(1.5)",immediateRender:false}},{t:.3f});'
                     f'tl.set("#{i}",{{scale:0,opacity:0}},{sh.t0:.3f});')
         elif how == "drop":
             self.tw(f'tl.fromTo("#{i}",{{y:-700,opacity:1}},{{y:0,duration:0.7,ease:"bounce.out",immediateRender:false}},{t:.3f});'
@@ -175,7 +174,7 @@ class PE(Composition):
             n = len(txt)
             self.tw(f'tl.fromTo("#{i}",{{clipPath:"inset(0 100% 0 0)"}},{{clipPath:"inset(0 0% 0 0)",duration:{0.04 * n:.2f},ease:"steps({n})",immediateRender:false}},{t:.3f});'
                     f'tl.set("#{i}",{{clipPath:"inset(0 100% 0 0)"}},{sh.t0:.3f});')
-        snd = {"pop": "pop", "drop": "thud", "type": "type"}[how] if sfx == "default" else sfx
+        snd = sfx
         if snd:
             self.sfx_at(t + (0.45 if how == "drop" else 0), snd)
         else:
@@ -184,14 +183,49 @@ class PE(Composition):
             self.tw(f'tl.to("#{i}",{{scale:0,opacity:0,duration:0.22,ease:"back.in(2)"}},{out:.3f});')
         return i
 
-    def strike(self, sh: Shot, t: float, x: float, y: float, w: float, rot: float = -8, color=None, width=16):
+    def strike(self, sh: Shot, t: float, x: float, y: float, w: float, rot: float = -4, color=None, width=9):
         """A red marker strike through (x, y) – w wide."""
         i = self.uid("k")
         col = color or PAL["brick"]
         L = w + 40
         sh.top.append(f'<svg class="stage" viewBox="0 0 1920 1080"><path id="{i}" d="M{x - w / 2} {y + 6} q {w / 2} {-14} {w} -6" transform="rotate({rot} {x} {y})" fill="none" '
                       f'stroke="{col}" stroke-width="{width}" stroke-linecap="round" stroke-dasharray="{L}" stroke-dashoffset="{L}"/></svg>')
-        self.draw_on(f"#{i}", t, 0.3, L, sfx="scribble")
+        self.draw_on(f"#{i}", t, 0.3, L)
+        return i
+
+    def handwrite(self, sh: Shot, t: float, txt: str, x: float, y: float, size: int = 96, color: str = INK,
+                  d: float | None = None, pencil: bool = True, rot: float = 0, anchor: str = "start",
+                  width_em: float = 0.42, weight: int = 700, sfx: str | None = "scribble") -> str:
+        """Handwriting written on by the red–blue pencil (CineCode dataviz grammar): Caveat, revealed left to right
+        while the pencil tip rides the writing edge, then the pencil lifts away. (x, y) = baseline start
+        (anchor=start) or centre (anchor=middle). Returns the text id."""
+        from channels.paper_explainer import sets
+        i = self.uid("hw")
+        W = max(size * 0.6, width_em * size * len(txt))
+        x0 = x - W / 2 if anchor == "middle" else x
+        d = d or min(1.6, max(0.5, 0.075 * len(txt)))
+        pid = self.uid("pc")
+        sh.top.append(
+            f'<svg class="stage" viewBox="0 0 1920 1080"><g transform="rotate({rot} {x0} {y})">'
+            f'<clipPath id="{i}c"><rect id="{i}r" x="{x0 - 10}" y="{y - size * 1.2}" width="0" height="{size * 1.7}"/></clipPath>'
+            f'<text id="{i}" x="{x0}" y="{y}" font-family="Caveat" font-weight="{weight}" font-size="{size}" fill="{color}" '
+            f'textLength="{W:.0f}" lengthAdjust="spacingAndGlyphs" clip-path="url(#{i}c)">{html.escape(txt)}</text>'
+            + (f'<g id="{pid}" transform="translate({x0 + 900} {y + 500})"><g id="{pid}b" transform="translate(0 0)">{sets.pencil()}</g></g>' if pencil else "")
+            + '</g></svg>')
+        self.tw(f'tl.fromTo("#{i}r",{{attr:{{width:0}}}},{{attr:{{width:{W + 20:.0f}}},duration:{d:.3f},ease:"none",immediateRender:false}},{t:.3f});'
+                f'tl.set("#{i}r",{{attr:{{width:0}}}},{sh.t0:.3f});')
+        if pencil:
+            ty = y - size * 0.25
+            self.tw(f'tl.set("#{pid}",{{attr:{{transform:"translate({x0 + 900} {y + 500})"}}}},{sh.t0:.3f});'
+                    f'tl.fromTo("#{pid}",{{attr:{{transform:"translate({x0 + 700} {y + 420})"}}}},{{attr:{{transform:"translate({x0:.0f} {ty:.0f})"}},duration:0.3,ease:"power2.out",immediateRender:false}},{t - 0.3:.3f});'
+                    f'tl.fromTo("#{pid}",{{attr:{{transform:"translate({x0:.0f} {ty:.0f})"}}}},{{attr:{{transform:"translate({x0 + W:.0f} {ty:.0f})"}},duration:{d:.3f},ease:"none",immediateRender:false}},{t:.3f});'
+                    f'tl.fromTo("#{pid}b",{{attr:{{transform:"translate(0 0)"}}}},{{attr:{{transform:"translate(0 {-size * 0.35:.0f})"}},duration:0.09,ease:"sine.inOut",repeat:{max(1, int(d / 0.09)) | 1},yoyo:true,immediateRender:false}},{t:.3f});'
+                    f'tl.fromTo("#{pid}",{{attr:{{transform:"translate({x0 + W:.0f} {ty:.0f})"}}}},{{attr:{{transform:"translate({x0 + W + 500:.0f} {ty + 420:.0f})"}},duration:0.4,ease:"power2.in",immediateRender:false}},{t + d + 0.15:.3f});')
+        if sfx:
+            self.sfx_at(t, sfx)
+        else:
+            self.mark(t)
+        self.mark(t + d)
         return i
 
     # ---------------------------------------------------------------- shots
@@ -218,6 +252,9 @@ class PE(Composition):
 CSS = f"""
 @font-face {{ font-family: Nunito; font-weight: 900; src: url(assets/fonts/nunito-900.woff2) format('woff2'); }}
 @font-face {{ font-family: Nunito; font-weight: 800; src: url(assets/fonts/nunito-800.woff2) format('woff2'); }}
+@font-face {{ font-family: Caveat; font-weight: 700; src: url(assets/fonts/caveat-700.woff2) format('woff2'); }}
+@font-face {{ font-family: Caveat; font-weight: 600; src: url(assets/fonts/caveat-600.woff2) format('woff2'); }}
+video.brand {{ position:absolute; inset:0; width:1920px; height:1080px; object-fit:cover; z-index:50; background:#000; }}
 html, body {{ margin:0; padding:0; background:{PAPER}; }}
 #root {{ position:relative; width:1920px; height:1080px; overflow:hidden; background:{PAPER}; font-family:Nunito, sans-serif; }}
 .paper {{ position:absolute; inset:0; width:1920px; height:1080px; }}
@@ -238,52 +275,104 @@ def load_scenes(P: Path):
     return mod
 
 
+def _brand(name: str) -> Path:
+    f = HERE / "brand" / name
+    if not f.exists():
+        raise PipelineError(f"missing brand clip {f}")
+    return f
+
+
+class Plan:
+    """The edit resolved onto the video timeline.
+
+    Narration time n maps to video time v: brand inserts (the channel intro after the hook) push everything
+    after them later by the clip's length. Words are shifted once here, so every anchor in the scenes is
+    already in video time."""
+
+    def __init__(self, P: Path):
+        from pipeline.util import duration
+        self.P = P = Path(P)
+        self.ep = yaml.safe_load((P / "episode.yaml").read_text())
+        self.edit = yaml.safe_load((P / self.ep.get("edit", "edit.yaml")).read_text())
+        raw = json.loads((P / "words.json").read_text())
+        self.a, self.b_n = self.edit["range"]
+        self.inserts = []                       # [(narration_t, video_t, dur, file)]
+        shift = 0.0
+        for ins in sorted(self.edit.get("inserts", []), key=lambda z: float(z["at"])):
+            f = _brand(ins["file"])
+            dur = duration(f)
+            n = float(ins["at"])
+            self.inserts.append((n, n + shift, dur, f))
+            shift += dur
+        words = []
+        for w in raw:
+            sh = sum(d for (n, _, d, _) in self.inserts if w["s"] >= n)
+            words.append({**w, "s": round(w["s"] + sh, 3), "e": round(w["e"] + sh, 3)})
+        self.words = Words(words)
+        self.b = self.v(self.b_n)
+        self.cta = float(self.edit.get("end_cta", 3.6))
+        self.outro = _brand(self.edit["outro"]) if self.edit.get("outro") else None
+        self.outro_d = duration(self.outro) if self.outro else 0.0
+        self.end = self.b + self.cta + self.outro_d
+        shots, prev = [], self.a
+        for s_ in self.edit["shots"]:
+            at = s_["at"]
+            t = self.v(float(at)) if isinstance(at, (int, float)) else self.words.T(at, after=max(0, prev - 1.0)) - 0.08
+            t = max(self.a, t)
+            shots.append({**s_, "_t": t})
+            prev = t
+        for k in range(len(shots)):
+            nxt = shots[k + 1]["_t"] if k + 1 < len(shots) else self.b
+            # a shot never runs under a brand insert
+            for (_, v, d, _) in self.inserts:
+                if shots[k]["_t"] < v < nxt:
+                    nxt = v
+            shots[k]["_t1"] = nxt
+            if nxt <= shots[k]["_t"]:
+                raise PipelineError(f"shot {k} ({shots[k]['at']!r}) has no length")
+        self.shots = shots
+
+    def v(self, n: float) -> float:
+        return n + sum(d for (m, _, d, _) in self.inserts if n >= m)
+
+
 def plan(P: Path):
-    ep = yaml.safe_load((P / "episode.yaml").read_text())
-    edit = yaml.safe_load((P / ep.get("edit", "edit.yaml")).read_text())
-    words = Words.load(P / "words.json")
-    a, b = edit["range"]
-    cta = float(edit.get("end_cta", 3.6))
-    shots, prev = [], a
-    for s in edit["shots"]:
-        at = s["at"]
-        t = float(at) if isinstance(at, (int, float)) else words.T(at, after=max(0, prev - 1.0)) - 0.08
-        t = max(a, t)
-        shots.append({**s, "_t": t})
-        prev = t
-    for k in range(len(shots)):
-        shots[k]["_t1"] = shots[k + 1]["_t"] if k + 1 < len(shots) else b
-        if shots[k]["_t1"] <= shots[k]["_t"]:
-            raise PipelineError(f"shot {k} ({shots[k]['at']!r}) has no length")
-    return ep, edit, words, shots, a, b, cta
+    return Plan(P)
 
 
-def build(P: Path, log=print) -> tuple[PE, float]:
+def build(P: Path, log=print) -> tuple[PE, Plan]:
     P = Path(P)
-    ep, edit, words, shots, a, b, cta = plan(P)
-    if a != 0:
+    pl = Plan(P)
+    if pl.a != 0:
         raise PipelineError("range must start at 0 for now")
-    out = P / "build"
-    c = PE(words, out)
+    c = PE(pl.words, P / "build")
+    (P / "build/assets/video").mkdir(parents=True, exist_ok=True)
     scenes = load_scenes(P)
     from channels.paper_explainer import paper
     tex = paper.texture(HERE / "cache")
     c.els.append(f'<img class="paper" src="{c.asset(tex)}"/>')
-    for k, s in enumerate(shots):
+    for s in pl.shots:
         fn = getattr(scenes, s["scene"])
-        fields = {kk: v for kk, v in s.items() if kk not in ("at", "scene", "cam", "_t", "_t1")}
+        fields = {kk: v for kk, v in s.items() if kk not in ("at", "scene", "cam", "_t", "_t1", "sfx")}
         sh = c.shot(s["_t"], s["_t1"], s.get("cam", "push"))
+        if s.get("sfx"):                       # a sound on the cut into a new sequence
+            c.sfx_at(s["_t"], s["sfx"])
         fn(c, sh, s["_t"], s["_t1"], **fields)
-    end = b
-    if cta > 0:
+    if pl.cta > 0:
         from channels.paper_explainer import endcard
-        sh = c.shot(b, b + cta, "none")
+        sh = c.shot(pl.b, pl.b + pl.cta, "none")
         sh.cta = True
-        endcard.like_subscribe(c, sh, b, b + cta)
-        end = b + cta
+        endcard.like_subscribe(c, sh, pl.b, pl.b + pl.cta)
     c.finish_shots()
-    c.end = end
-    return c, end
+    for k, (_, v, d, f) in enumerate(pl.inserts):
+        c.els.append(f'<video id="ins{k}" class="clip brand" src="{c.asset(f, "video")}" muted playsinline '
+                     f'data-start="{v:.3f}" data-duration="{d:.3f}"></video>')
+    if pl.outro:
+        v = pl.b + pl.cta
+        c.els.append(f'<video id="outro" class="clip brand" src="{c.asset(pl.outro, "video")}" muted playsinline '
+                     f'data-start="{v:.3f}" data-duration="{pl.outro_d:.3f}"></video>')
+    c.end = pl.end
+    return c, pl
 
 
 def check(c: PE, log=print) -> list[str]:
@@ -302,56 +391,102 @@ def check(c: PE, log=print) -> list[str]:
         for g in gaps:
             warns.append(f"shot {sh.i}: nothing new {g[0]:.1f}–{g[1]:.1f}s ({g[1] - g[0]:.1f}s)")
     lens = [sh.t1 - sh.t0 for sh in body]
-    log(f"{len(c.shots)} shots, average {sum(lens) / len(lens):.2f}s, longest {max(lens):.2f}s; {len(c.sfx)} SFX cues")
+    log(f"{len(body)} shots, average {sum(lens) / len(lens):.2f}s, longest {max(lens):.2f}s; {len(c.sfx)} SFX cues")
     for w in warns:
         log("  WARN " + w)
     return warns
 
 
-def mix_audio(P: Path, c: PE, b: float, end: float, log=print) -> Path:
-    """Voice (cut at b with a short fade) + music bed (music.json) + synthesised SFX → build/assets/audio.wav."""
+def mix_audio(P: Path, c: PE, pl: Plan, log=print) -> Path:
+    """Voice (split around brand inserts, cut at the end of the range) + music bed (dipped under the brand
+    clips, which carry their own music) + synthesised SFX + the brand clips' own audio → build/assets/audio.wav."""
     from channels.paper_explainer import sfx as S
-    ep = yaml.safe_load((P / "episode.yaml").read_text())
     au = CH["audio"]
     tmp = P / "build/_mix"
     tmp.mkdir(parents=True, exist_ok=True)
+    end = pl.end
+    v0 = P / pl.ep["voice"][0]
+    # voice segments in narration time, separated by silences for each insert
+    cuts = [n for (n, _, _, _) in pl.inserts]
+    edges = [0.0] + cuts + [pl.b_n]
+    args, chain, k = [], "", 0
+    for j in range(len(edges) - 1):
+        a, b = edges[j], edges[j + 1]
+        fade_out = f",afade=t=out:st={b - a - 0.06:.3f}:d=0.06" if j < len(edges) - 2 else f",afade=t=out:st={b - a - 0.12:.3f}:d=0.12"
+        args += ["-i", v0]
+        chain += f"[{k}]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=mono{fade_out}[s{k}];"
+        k += 1
+        if j < len(pl.inserts):
+            args += ["-f", "lavfi", "-t", f"{pl.inserts[j][2]:.3f}", "-i", "anullsrc=r=44100:cl=mono"]
+            chain += f"[{k}]anull[s{k}];"
+            k += 1
+    chain += "".join(f"[s{q}]" for q in range(k)) + (f"concat=n={k}:v=0:a=1,loudnorm=I={au['voice_lufs']}:TP=-1.5:LRA=11,"
+                                                    f"aresample=44100,apad=whole_dur={end:.3f}[o]")
     voice = tmp / "voice.wav"
-    v0 = P / ep["voice"][0]
-    ffmpeg(["-i", v0, "-af", f"atrim=0:{b + 0.05:.3f},afade=t=out:st={b - 0.12:.3f}:d=0.17,aresample=44100,aformat=channel_layouts=mono,"
-            f"loudnorm=I={au['voice_lufs']}:TP=-1.5:LRA=11,aresample=44100,apad=whole_dur={end:.3f}", "-t", f"{end:.3f}", voice])
+    ffmpeg([*args, "-filter_complex", chain, "-map", "[o]", "-t", f"{end:.3f}", voice])
     fx = S.render_track(c.sfx, end, tmp / "sfx.wav", au["sfx_db"])
+    # brand clips' own audio on their own track
+    brand = tmp / "brand.wav"
+    clips = [(v, f) for (_, v, _, f) in pl.inserts] + ([(pl.b + pl.cta, pl.outro)] if pl.outro else [])
+    if clips:
+        args, f = [], []
+        for q, (v, fpath) in enumerate(clips):
+            ms = int(v * 1000)
+            args += ["-i", fpath]
+            f.append(f"[{q}:a]aresample=44100,aformat=channel_layouts=stereo,volume=-2dB,adelay={ms}|{ms}[b{q}]")
+        f.append("".join(f"[b{q}]" for q in range(len(clips))) + f"amix=inputs={len(clips)}:normalize=0,apad,atrim=0:{end:.3f}[bo]")
+        ffmpeg([*args, "-filter_complex", ";".join(f), "-map", "[bo]", brand])
     mj = P / "music.json"
     tracks = json.loads(mj.read_text())["tracks"] if mj.exists() else []
     out = P / "build/assets/audio.wav"
+    inputs = ["-i", voice, "-i", fx] + (["-i", brand] if clips else [])
     if tracks:
         t = tracks[0]
-        src = P / t["file"]
         o = t.get("offset", 0)
         mus = tmp / "music.wav"
-        ffmpeg(["-i", src, "-af", f"atrim={o}:{o + end:.3f},asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=stereo,"
-                f"loudnorm=I={au['music_lufs']}:TP=-2,aresample=44100,afade=t=in:d=0.6,afade=t=out:st={end - 2.2:.3f}:d=2.2", mus])
-        ffmpeg(["-i", voice, "-i", mus, "-i", fx, "-filter_complex",
+        # music silent under each brand clip (ramps 0.4 s out, 0.8 s back in) and gone before the outro
+        env = "1"
+        for (v, fpath) in clips:
+            from pipeline.util import duration
+            d = duration(fpath)
+            env = f"({env})*min(1,max(0,({v:.3f}-t)/0.4)+max(0,min(1,(t-{v + d:.3f})/0.8)))"
+        ffmpeg(["-i", P / t["file"], "-af", f"atrim={o}:{o + end:.3f},asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=stereo,"
+                f"loudnorm=I={au['music_lufs']}:TP=-2,aresample=44100,afade=t=in:d=0.6,volume='{env}':eval=frame", mus])
+        inputs += ["-i", mus]
+        mi = 3 if clips else 2
+        ffmpeg([*inputs, "-filter_complex",
                 f"[0]aformat=channel_layouts=stereo,asplit=2[v1][v2];"
-                f"[1]volume=1.0[mu];[mu][v2]sidechaincompress=threshold=0.03:ratio=4:attack=30:release=500[duck];"
-                f"[2]aformat=channel_layouts=stereo[fx];"
-                f"[v1][duck][fx]amix=inputs=3:duration=first:normalize=0,loudnorm=I={au['master_lufs']}:TP=-1.0:LRA=11,aresample=44100[o]",
+                f"[{mi}]anull[mu];[mu][v2]sidechaincompress=threshold=0.03:ratio=4:attack=30:release=500[duck];"
+                f"[1]aformat=channel_layouts=stereo[fx];"
+                + (f"[2]anull[br];[v1][duck][fx][br]amix=inputs=4" if clips else "[v1][duck][fx]amix=inputs=3")
+                + f":duration=first:normalize=0,alimiter=limit=0.89,aresample=44100[o]",
                 "-map", "[o]", "-ar", "44100", "-t", f"{end:.3f}", out])
     else:
-        ffmpeg(["-i", voice, "-i", fx, "-filter_complex",
-                f"[0]aformat=channel_layouts=stereo[v];[1]aformat=channel_layouts=stereo[f];[v][f]amix=inputs=2:normalize=0,"
-                f"loudnorm=I={au['master_lufs']}:TP=-1.0,aresample=44100[o]", "-map", "[o]", "-t", f"{end:.3f}", out])
+        ffmpeg([*inputs, "-filter_complex",
+                "[0]aformat=channel_layouts=stereo[v];[1]aformat=channel_layouts=stereo[f];"
+                + ("[2]anull[br];[v][f][br]amix=inputs=3" if clips else "[v][f]amix=inputs=2")
+                + ":normalize=0,aresample=44100[o]", "-map", "[o]", "-t", f"{end:.3f}", out])
+    # master: measured gain to about -14.5 LUFS, true peak kept under -1 dBTP
+    import re
+    import subprocess
+    meas = subprocess.run(["ffmpeg", "-nostats", "-i", str(out), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+    m = re.findall(r"I:\s+(-?[\d.]+) LUFS", meas)
+    if m:
+        g = float(au.get("master_lufs", -14)) - 0.5 - float(m[-1])
+        tmpm = tmp / "master.wav"
+        ffmpeg(["-i", out, "-af", f"volume={g:.2f}dB,alimiter=limit=0.89:level=false", tmpm])
+        tmpm.replace(out)
     log(f"audio → {out}")
     return out
 
 
 def compose(P: Path, check_only=False, no_render=False, preview: str | None = None, log=print):
     P = Path(P)
-    c, end = build(P, log)
+    c, pl = build(P, log)
     check(c, log)
     if check_only:
         return
-    _, _, _, _, a, b, cta = plan(P)
-    c.write(CSS, end, fonts=FONTS)
+    c.write(CSS, pl.end, fonts=FONTS)
     if preview:
         from pipeline.hfpreview import sheet, shots
         ts = [float(x) for x in preview.split(",")]
@@ -359,7 +494,7 @@ def compose(P: Path, check_only=False, no_render=False, preview: str | None = No
         sheet(shots(P / "build", ts, 0.5), ts, out, cols=3)
         log(f"preview → {out}")
         return
-    mix_audio(P, c, b, end, log)
+    mix_audio(P, c, pl, log)
     if no_render:
         return
     mp4 = P / "out" / f"{P.name}.mp4"

@@ -52,6 +52,23 @@ POSES = {
 
 MOUTHS = ("smile", "flat", "open", "grin", "frown", "o")
 
+_URI: dict = {}
+
+
+def data_uri(path, px: int = 256) -> str:
+    """A PNG as an inline data URI, downscaled to `px` (inline images are ready on the first frame)."""
+    import base64
+    import io
+    from PIL import Image
+    key = (str(path), px)
+    if key not in _URI:
+        im = Image.open(path).convert("RGBA")
+        im.thumbnail((px, px), Image.LANCZOS)
+        b = io.BytesIO()
+        im.save(b, "PNG", optimize=True)
+        _URI[key] = "data:image/png;base64," + base64.b64encode(b.getvalue()).decode()
+    return _URI[key]
+
 
 def _f(v: float) -> str:
     return f"{v:.2f}".rstrip("0").rstrip(".")
@@ -66,14 +83,19 @@ class Char:
                  hair: str = "short", hair_color: str = INK, glasses: bool = False,
                  mustache: bool = False, beard: bool = False, sunglasses: bool = False,
                  number: str | None = None, mouth: str = "smile", pose: str = "rest",
-                 brows: str = "calm", blush: bool = True, cap: str | None = None, scarf: str | None = None):
+                 brows: str = "calm", blush: bool = True, cap: str | None = None, scarf: str | None = None,
+                 sleeves: str = "long", legwear: str | None = None, legwear_color: str = INK,
+                 socks: str | None = None, shoes: str = "shoes", shoe_color: str = INK,
+                 crest: str | None = None, pocket: str | None = None, pin: str | None = None,
+                 cuffs: bool = False, belt: str | None = None):
         Char._seq += 1
         self.c, self.id = c, f"ch{Char._seq}"
         self.x, self.y, self.s, self.face = x, y, s, face
         self.look = dict(shirt=shirt, pattern=pattern, pattern_color=pattern_color, jacket=jacket, tie=tie,
                          collar=collar, hair=hair, hair_color=hair_color, glasses=glasses, mustache=mustache,
                          beard=beard, sunglasses=sunglasses, number=number, brows=brows, blush=blush, cap=cap,
-                         scarf=scarf)
+                         scarf=scarf, sleeves=sleeves, legwear=legwear, legwear_color=legwear_color, socks=socks,
+                         shoes=shoes, shoe_color=shoe_color, crest=crest, pocket=pocket, pin=pin, cuffs=cuffs, belt=belt)
         p = POSES[pose]
         self.st = {"armL": tuple(p["armL"]), "armR": tuple(p["armR"]), "legL": p["legL"], "legR": p["legR"],
                    "lean": p["lean"], "head": p["head"], "mouth": mouth, "pos": (x, y, s)}
@@ -83,31 +105,72 @@ class Char:
     def sel(self, part: str) -> str:
         return f"#{self.id}-{part}"
 
+    @staticmethod
+    def _limb(y0, y1, color, w, halo=False):
+        """An outlined limb segment along the local y axis: teal outline, cloth or skin fill."""
+        h = f'<line x1="0" y1="{y0}" x2="0" y2="{y1}" stroke="#F2EAD3" stroke-width="{w + 12}" stroke-linecap="round"/>' if halo else ""
+        return (h + f'<line x1="0" y1="{y0}" x2="0" y2="{y1}" stroke="{INK}" stroke-width="{w + 6}" stroke-linecap="round"/>'
+                f'<line x1="0" y1="{y0}" x2="0" y2="{y1}" stroke="{color}" stroke-width="{w}" stroke-linecap="round"/>')
+
     def _arm(self, side: str) -> str:
         sh, el = self.st[f"arm{side}"]
         sx = -SHOULDER_X if side == "L" else SHOULDER_X
         sg = 1 if side == "L" else -1
-        sleeve = self.look["jacket"] or self.look["shirt"]
+        lk = self.look
+        sleeve = lk["jacket"] or lk["shirt"]
+        if lk["sleeves"] == "short":
+            upper = self._limb(0, UPPER, FACE, 13) + self._limb(-2, UPPER * 0.5, sleeve, 20)
+            fore = self._limb(0, FORE, FACE, 13, halo=True)
+        else:
+            upper = self._limb(0, UPPER, sleeve, 18)
+            fore = self._limb(0, FORE - 6, sleeve, 17, halo=True)
+            if lk["cuffs"] or lk["jacket"]:
+                fore += f'<line x1="0" y1="{FORE - 8}" x2="0" y2="{FORE - 1}" stroke="{lk["shirt"] if lk["jacket"] else FACE}" stroke-width="15" stroke-linecap="butt"/>'
+        hand = (f'<circle cx="0" cy="{FORE + 7}" r="17" fill="#F2EAD3"/>'
+                f'<circle cx="0" cy="{FORE + 7}" r="12" fill="{FACE}" stroke="{INK}" stroke-width="4.5"/>')
         return (f'<g transform="translate({sx} {SHOULDER_Y})"><g id="{self.id}-arm{side}" transform="rotate({_f(sg * sh)})">'
-                f'<line x1="0" y1="0" x2="0" y2="{UPPER}" stroke="{sleeve}" stroke-width="20" stroke-linecap="round"/>'
-                                f'<g transform="translate(0 {UPPER})"><g id="{self.id}-fore{side}" transform="rotate({_f(sg * el)})">'
-                f'<line x1="0" y1="0" x2="0" y2="{FORE}" stroke="{FACE}" stroke-width="15" stroke-linecap="round"/>'
-                f'<circle cx="0" cy="{FORE + 6}" r="16" fill="{FACE}"/>'
-                f'<line x1="0" y1="0" x2="0" y2="{FORE}" stroke="{INK}" stroke-width="9" stroke-linecap="round"/>'
-                f'<circle cx="0" cy="{FORE + 6}" r="12.5" fill="{INK}"/>'
-                f'</g></g></g></g>')
+                f'{upper}<g transform="translate(0 {UPPER})"><g id="{self.id}-fore{side}" transform="rotate({_f(sg * el)})">'
+                f'{fore}{hand}</g></g></g></g>')
+
+    def _shoe(self, L, toe, kind, color):
+        k = 1.15
+        d = (f'M{_f(-11 * toe)} {L - 10} q {_f(30 * toe * k)} -8 {_f(36 * toe * k)} 6 q 1 8 -7 8 '
+             f'l {_f(-36 * toe * k + 7 * toe)} 0 q {_f(-5 * toe)} -6 0 -14 z')
+        out = f'<path d="{d}" fill="{color}" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>'
+        if kind == "boots":
+            out += "".join(f'<circle cx="{_f((x) * toe)}" cy="{L + 5}" r="3" fill="{INK}"/>' for x in (-4, 10, 24))
+        return out
 
     def _leg(self, side: str) -> str:
         a = self.st[f"leg{side}"]
+        lk = self.look
         hx = -HIP_X if side == "L" else HIP_X
         sg = 1 if side == "L" else -1
         L = -HIP_Y
         toe = self.face if self.face else (-1 if side == "L" else 1)
-        foot = (f'<path d="M{_f(-9 * toe)} {L - 4} q {_f(26 * toe)} -6 {_f(30 * toe)} 4 q 0 6 -6 6 l {_f(-26 * toe)} 0 z" '
-                f'fill="{INK}" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>')
+        lw, lc = lk["legwear"], lk["legwear_color"]
+        if lw == "trousers":
+            body = self._limb(0, L - 16, lc, 24)
+        elif lw == "shorts":
+            body = self._limb(0, L - 14, FACE, 14)
+            if lk["socks"]:
+                body += self._limb(L - 70, L - 14, lk["socks"], 19)
+            body += self._limb(-4, 48, lc, 30)
+        else:
+            body = f'<line x1="0" y1="0" x2="0" y2="{L - 4}" stroke="{INK}" stroke-width="10" stroke-linecap="round"/>'
+        foot = self._shoe(L, toe, lk["shoes"], lk["shoe_color"])
         return (f'<g transform="translate({hx} {HIP_Y})"><g id="{self.id}-leg{side}" transform="rotate({_f(sg * a)})">'
-                f'<line x1="0" y1="0" x2="0" y2="{L - 4}" stroke="{INK}" stroke-width="10" stroke-linecap="round"/>'
-                f'{foot}</g></g>')
+                f'{body}{foot}</g></g>')
+
+    def _waist(self) -> str:
+        lk = self.look
+        lw, lc = lk["legwear"], lk["legwear_color"]
+        if lw == "trousers":
+            return (f'<path d="M-40 -196 L40 -196 L38 -150 Q0 -140 -38 -150 Z" fill="{lc}" stroke="{INK}" stroke-width="5" stroke-linejoin="round"/>'
+                    + (f'<rect x="-42" y="-164" width="84" height="9" rx="4" fill="{lk["belt"]}"/>' if lk["belt"] else ""))
+        if lw == "shorts":
+            return f'<path d="M-44 -196 L44 -196 L50 -128 L6 -128 L0 -146 L-6 -128 L-50 -128 Z" fill="{lc}" stroke="{INK}" stroke-width="5" stroke-linejoin="round"/>'
+        return ""
 
     def _torso(self) -> str:
         lk, i = self.look, self.id
@@ -137,6 +200,15 @@ class Char:
         if lk["scarf"]:
             out.append(f'<path d="M-40 {y0 + 4} Q0 {y0 + 26} 40 {y0 + 4}" fill="none" stroke="{lk["scarf"]}" stroke-width="18" stroke-linecap="round"/>'
                        f'<path d="M18 {y0 + 14} l 10 58 l 16 -4 l -8 -56 z" fill="{lk["scarf"]}"/>')
+        if lk["pocket"]:
+            out.append(f'<path d="M14 {y0 + 58} l 10 -9 l 6 7 l 6 -7 l 2 9 z" fill="{lk["pocket"]}"/>'
+                       f'<line x1="12" y1="{y0 + 59}" x2="40" y2="{y0 + 59}" stroke="{FACE}" stroke-width="2.5" opacity=".5"/>')
+        if lk["pin"]:
+            out.append(f'<circle cx="-26" cy="{y0 + 36}" r="5.5" fill="{lk["pin"]}" stroke="{INK}" stroke-width="1.5"/>')
+        if lk["crest"]:
+            href = data_uri(lk["crest"], 160)
+            out.append(f'<image href="{href}" x="12" y="{y0 + 22}" width="28" height="28" preserveAspectRatio="xMidYMid meet"/>')
+        out.append(f'<rect x="{x0}" y="{y0}" width="{w}" height="{h}" rx="30" fill="none" stroke="{INK}" stroke-width="5"/>')
         return "".join(out)
 
     def _hair(self, back: bool) -> str:
@@ -229,7 +301,7 @@ class Char:
                 f'<ellipse cx="0" cy="4" rx="78" ry="11" fill="{INK}" opacity="0.13"/>'
                 f'<g id="{i}-bob" transform="translate(0 0)">'
                 f'<g id="{i}-lean" transform="rotate({_f(self.st["lean"])})">'
-                f'{self._leg("L")}{self._leg("R")}'
+                f'{self._leg("L")}{self._leg("R")}{self._waist()}'
                 f'{self._torso()}'
                 f'<g transform="translate(0 -302)"><g id="{i}-head" transform="rotate({_f(self.st["head"])})">'
                 f'<g transform="translate(0 {HEAD_Y + 302})">{self._face()}</g></g></g>'
@@ -240,8 +312,9 @@ class Char:
     def _tw(self, part, t, d, frm, to, ease="power2.inOut"):
         self.c.tw(f'tl.fromTo("{self.sel(part)}",{{attr:{{transform:"{frm}"}}}},{{attr:{{transform:"{to}"}},'
                   f'duration:{d:.3f},ease:"{ease}",immediateRender:false}},{t:.3f});')
+        self.c.mark(t)
 
-    def pose(self, t: float, name: str | None = None, d: float = 0.28, ease="back.out(1.6)", **joints):
+    def pose(self, t: float, name: str | None = None, d: float = 0.34, ease="back.out(1.15)", **joints):
         p = dict(POSES[name]) if name else {}
         p.update(joints)
         for side in ("L", "R"):
@@ -282,19 +355,21 @@ class Char:
         self.st["pos"] = (x1, y1, s1)
         return self
 
-    def enter(self, t: float, how: str = "pop", d: float = 0.45, dist: float = 900):
+    def enter(self, t: float, how: str = "pop", d: float = 0.5, dist: float = 900, sfx: str | None = None):
         """Bring the character in. pop = scale from 0; left/right = slide in from off-screen; drop = fall in."""
         x, y, s = self.st["pos"]
         if how == "pop":
-            self._tw("pos", t, d, f"translate({_f(x)} {_f(y)}) scale(0.001)", f"translate({_f(x)} {_f(y)}) scale({_f(s)})", "back.out(1.7)")
-            self.c.sfx_at(t, "pop")
+            self._tw("pos", t, d, f"translate({_f(x)} {_f(y)}) scale(0.001)", f"translate({_f(x)} {_f(y)}) scale({_f(s)})", "back.out(1.3)")
         elif how in ("left", "right"):
             x0 = x - dist if how == "left" else x + dist
             self._tw("pos", t, d, f"translate({_f(x0)} {_f(y)}) scale({_f(s)})", f"translate({_f(x)} {_f(y)}) scale({_f(s)})", "power3.out")
-            self.c.sfx_at(t, "whoosh")
         elif how == "drop":
             self._tw("pos", t, d + 0.2, f"translate({_f(x)} {_f(y - 1100)}) scale({_f(s)})", f"translate({_f(x)} {_f(y)}) scale({_f(s)})", "bounce.out")
-            self.c.sfx_at(t + d * 0.6, "thud")
+            pass
+        if sfx:
+            self.c.sfx_at(t, sfx)
+        else:
+            self.c.mark(t)
         return self
 
     def wave(self, t: float, n: int = 3, period: float = 0.32, side="R"):

@@ -1,28 +1,45 @@
-# Pilot: 0–68.45 s of narration part 1, then the like & subscribe card.
-range: [0, 68.45]
+# Pilot v2 (2026-12-16): the hook, the channel intro, the story's first beats to "…back to the top.",
+# the like & subscribe card, then the outro. Anchors are narration words; `sfx:` = a sound on the cut into a
+# new sequence (used sparingly: owner wants sound only on sequence changes and key highlights).
+range: [0, 78.40]
+inserts:
+  - {at: 68.12, file: intro.mp4}     # after the hook ("…happening in Italian football.")
 end_cta: 3.6
+outro: intro.mp4
 shots:
-  - {at: 0,                          scene: year_2025}
-  - {at: "came up with",             scene: league_idea}
-  - {at: "for a match",              scene: milan_v_como}
-  - {at: "Now, Milan and Como",      scene: hour_drive, cam: left}
-  - {at: "so you'd imagine",         scene: host_thinks}
+  # ---- Serie A boardroom
+  - {at: 0,                          scene: boardroom_open, cam: none}
+  - {at: "came up with",             scene: unusual_idea}
+  - {at: "for a match",              scene: fixture_screen}
+  # ---- geography
+  - {at: "Now, Milan and Como",      scene: hour_drive, cam: left, sfx: whoosh}
+  - {at: "so you'd imagine",         scene: signposts}
   - {at: "wouldn't be",              scene: host_shrug}
-  - {at: "The venue",                scene: venue_letter}
+  # ---- the reveal
+  - {at: "The venue",                scene: perth_reveal, sfx: whoosh}
   - {at: "Not Perth",                scene: perth_scotland, cam: pull}
   - {at: "Perth in Australia",       scene: perth_australia, cam: none}
-  - {at: "And this wasn't",          scene: not_friendly}
-  - {at: "There were actual",        scene: points}
-  - {at: "Partly, that",             scene: san_siro}
-  - {at: "Winter Olympics",          scene: olympics}
-  - {at: "But it also suited",       scene: league_ambition}
-  - {at: "badly wanted",             scene: seen_world, cam: none}
-  - {at: "The match fell",           scene: fell_through}
-  - {at: "But the following year",   scene: investor}
-  - {at: "€320 million",             scene: big_money}
-  - {at: "for roughly",              scene: tenth}
-  - {at: "built around",             scene: intl_rights}
-  - {at: "And two of Italy's",       scene: rivals}
-  - {at: "unveiled plans",           scene: blueprint}
-  - {at: "new stadium together",     scene: together}
+  # ---- Perth pitch
+  - {at: "And this wasn't",          scene: friendly_board, cam: none, sfx: whoosh}
+  - {at: "There were actual",        scene: points_board, cam: none}
+  # ---- San Siro & the Games
+  - {at: "Partly, that",             scene: san_siro_build, sfx: whoosh}
+  - {at: "Winter Olympics",          scene: ceremony_night, cam: none}
+  # ---- ambition
+  - {at: "But it also suited",       scene: president_window, sfx: whoosh}
+  - {at: "badly wanted",             scene: world_living_rooms, cam: none}
+  - {at: "The match fell",           scene: poster_tear}
+  # ---- the money
+  - {at: "But the following year",   scene: investor_arrives, cam: none, sfx: whoosh}
+  - {at: "€320 million",             scene: cheque_amount}
+  - {at: "for roughly",              scene: tenth_tower}
+  - {at: "built around",             scene: broadcast_truck}
+  # ---- the derby & the stadium
+  - {at: "And two of Italy's",       scene: derby_rivals, sfx: whoosh}
+  - {at: "unveiled plans",           scene: press_unveil, cam: none}
+  - {at: "new stadium together",     scene: stadium_together}
   - {at: "Something rather",         scene: something_interesting, cam: pull}
+  # ---- after the intro: the story begins
+  - {at: "Because there was",        scene: world_to_italy, cam: none}
+  - {at: "to watch the best",        scene: golden_era}
+  - {at: "Now, Italy is trying",     scene: back_to_top, sfx: whoosh}

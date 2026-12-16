@@ -34,8 +34,8 @@ motion:
 
 audio:
   voice_lufs: -16
-  music_lufs: -27         # light bed, low under the voice
-  sfx_db: -12             # peak level of a pop ≈ -15 dBFS before the master; soft, under the voice
+  music_lufs: -31         # owner 2026-12-16: lower; bed sits well under the voice (ducked further while speaking)
+  sfx_db: -21             # owner 2026-12-16: SFX down, and only on sequence changes and key highlights
   master_lufs: -14
 
 voice:

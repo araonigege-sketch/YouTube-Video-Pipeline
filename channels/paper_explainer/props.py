@@ -338,3 +338,51 @@ def handshake_burst():
     return "".join(f'<line x1="{math.cos(math.radians(a)) * 70:.0f}" y1="{math.sin(math.radians(a)) * 70:.0f}" '
                    f'x2="{math.cos(math.radians(a)) * 104:.0f}" y2="{math.sin(math.radians(a)) * 104:.0f}" stroke="{MUSTARD}" stroke-width="9" stroke-linecap="round"/>'
                    for a in (-150, -120, -90, -60, -30))
+
+
+def reject_chip(r=30):
+    """A small red ✕ chip: says 'not this one' without covering the picture (owner, 2026-12-16)."""
+    return (f'<circle r="{r}" fill="{BRICK}" {S} stroke-width="5"/>'
+            f'<path d="M{-r * .38:.1f} {-r * .38:.1f} L{r * .38:.1f} {r * .38:.1f} M{r * .38:.1f} {-r * .38:.1f} L{-r * .38:.1f} {r * .38:.1f}" '
+            f'stroke="{CREAM}" stroke-width="{r * .22:.1f}" stroke-linecap="round"/>')
+
+
+def tick_chip(r=30):
+    return (f'<circle r="{r}" fill="{MONEY}" {S} stroke-width="5"/>'
+            f'<path d="M{-r * .42:.1f} 0 L{-r * .1:.1f} {r * .32:.1f} L{r * .45:.1f} {-r * .35:.1f}" fill="none" '
+            f'stroke="{CREAM}" stroke-width="{r * .22:.1f}" stroke-linecap="round" stroke-linejoin="round"/>')
+
+
+def tower(floors=10, w=260, fh=46, hl_id=None, logo_svg=""):
+    """A company as a ten-storey building; the top floor is a separate group (hl_id) so it can light up."""
+    out = [shadow(w * .75, 14, 4), f'<rect x="{-w / 2}" y="{-floors * fh - 20}" width="{w}" height="{floors * fh + 20}" rx="6" fill="{CREAM}" {S}/>']
+    for k in range(floors):
+        y = -(k + 1) * fh
+        g = "".join(f'<rect x="{-w / 2 + 18 + j * (w - 36) / 4:.0f}" y="{y + 10}" width="{(w - 36) / 4 - 12:.0f}" height="{fh - 20}" rx="3" fill="{SKY}"/>' for j in range(4))
+        out.append(g)
+        if k == floors - 1 and hl_id:
+            lit = "".join(f'<rect x="{-w / 2 + 18 + j * (w - 36) / 4:.0f}" y="{y + 10}" width="{(w - 36) / 4 - 12:.0f}" height="{fh - 20}" rx="3" fill="{MUSTARD}"/>' for j in range(4))
+            out.append(f'<g id="{hl_id}" opacity="0"><rect x="{-w / 2 + 4}" y="{y + 2}" width="{w - 8}" height="{fh - 4}" rx="4" fill="#F3DE8A"/>{lit}</g>')
+        out.append(f'<line x1="{-w / 2}" y1="{y}" x2="{w / 2}" y2="{y}" stroke="{INK}" stroke-width="2.5" opacity=".5"/>')
+    out.append(f'<rect x="-34" y="-58" width="68" height="58" fill="{INK2}" {S} stroke-width="4"/>')
+    out.append(f'<path d="M{-w / 2 - 14} {-floors * fh - 20} L{w / 2 + 14} {-floors * fh - 20} L{w / 2} {-floors * fh - 44} L{-w / 2} {-floors * fh - 44} Z" fill="{INK2}" {S} stroke-width="5"/>')
+    out.append(logo_svg)
+    return "".join(out)
+
+
+def podium_steps(labels=("2", "1", "3"), heights=(220, 320, 150), w=300):
+    out = []
+    for k, (lb, h) in enumerate(zip(labels, heights)):
+        x = (k - 1) * w
+        out.append(f'<rect x="{x - w / 2}" y="{-h}" width="{w}" height="{h}" fill="{CREAM if k != 1 else MUSTARD}" {S}/>'
+                   + _t(lb, x, -h + 90, 90, INK))
+    return "".join(out)
+
+
+def flag(colors, w=120, h=80, vertical=True):
+    n = len(colors)
+    if vertical:
+        bars = "".join(f'<rect x="{-w / 2 + k * w / n:.1f}" y="{-h / 2}" width="{w / n + .5:.1f}" height="{h}" fill="{c}"/>' for k, c in enumerate(colors))
+    else:
+        bars = "".join(f'<rect x="{-w / 2}" y="{-h / 2 + k * h / n:.1f}" width="{w}" height="{h / n + .5:.1f}" fill="{c}"/>' for k, c in enumerate(colors))
+    return bars + f'<rect x="{-w / 2}" y="{-h / 2}" width="{w}" height="{h}" fill="none" {S} stroke-width="4"/>'
