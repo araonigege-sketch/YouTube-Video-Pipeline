@@ -97,7 +97,8 @@ def fixture_screen(c, sh, t0, t1):
     c.item(sh, X.logo(LOGO["como"], 0, 0, 290), 1300, 600, 1, tc - 0.15, "pop")
     label(c, sh, tc, "COMO", 1300, 810, "plain", 56)
     # the president's pointing hand enters from the left edge
-    pres = Char(c, 40, 1500, 2.2, face=1, pose="point", mouth="grin", **PRESIDENT)
+    sh.add(f'<rect x="0" y="930" width="1920" height="150" fill="{X.FLOOR}"/>')
+    pres = Char(c, 150, 1050, 0.95, face=1, pose="point", mouth="grin", **PRESIDENT)
     sh.add(pres.svg())
     pres.enter(t0 + 0.15, "left", 0.5, dist=500)
 
@@ -266,7 +267,7 @@ def san_siro_build(c, sh, t0, t1):
     sh.add(f'<rect x="0" y="0" width="1920" height="1080" fill="#CFE0DC"/>' + X.milan_skyline(-40, 860, 2000, "#B5CBC6")
            + f'<rect x="0" y="860" width="1920" height="220" fill="#BDB08E"/>')
     c.item(sh, p.stadium(1150, roof=INK, towers=True), 900, 900, 1, None)
-    c.item(sh, X.crane(640), 1600, 900, 1, t0 + 0.3, "up")
+    c.item(sh, X.crane(640), 1520, 900, 0.78, t0 + 0.3, "up")
     label(c, sh, W(c, "San Siro", t0), "SAN SIRO", 900, 150, "tag", 72)
     th = W(c, "hosting", t0)
     banner = (f'<rect x="-330" y="-46" width="660" height="92" rx="10" fill="{WHITE}" {p.S}/>'

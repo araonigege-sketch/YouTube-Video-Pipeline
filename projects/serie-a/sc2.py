@@ -202,7 +202,7 @@ def tv_deals(c, sh, t0, t1):
                 + "".join(f'<rect x="-240" y="{y}" width="{480 - (y % 3) * 40}" height="14" rx="7" fill="{INK2}" opacity=".3"/>' for y in range(-230, 200, 44)))
     c.item(sh, contract, 760, 560, 1, t0 + 0.02, "up")
     c.item(sh, Y.tv90s(p.pitch_mini(260, 160)), 1420, 760, 0.9, t0 + 0.25, "pop")
-    c.handwrite(sh, t0 + 0.6, "€€€", 640, 870, 110, MONEY, d=0.5)
+    c.handwrite(sh, t0 + 0.6, "€€€", 640, 870, 110, MONEY, d=0.5, surface="cream")
 
 
 # 145.0 "But while Italian clubs were spending extraordinary amounts of money assembling football teams,"

@@ -99,8 +99,8 @@ def cant_copy(c, sh, t0, t1):
     c.item(sh, orig, 960, 300, 0.9, t0 + 0.1, "down")
     tc = W(c, "copy.", t0)
     blank = f'<rect x="-160" y="-110" width="320" height="220" rx="6" fill="{WHITE}" {p.S}/>' + p._t("?", 0, 30, 100, INK2)
-    c.item(sh, blank, 1440, 660, 0.9, tc - 0.2, "left")
-    label(c, sh, tc, "CAN'T BE COPIED", 1440, 480, "red", 40)
+    c.item(sh, blank, 1420, 640, 0.75, tc - 0.25, "pop")
+    label(c, sh, tc, "CAN'T BE COPIED", 1420, 460, "red", 40)
 
 
 # 912.9 "The historic clubs, the city rivalries and the culture."
@@ -181,8 +181,8 @@ def foundation(c, sh, t0, t1):
     for r in range(3):
         for k in range(8):
             c.item(sh, f'<rect x="-90" y="-36" width="180" height="72" rx="6" fill="{["#B9785F", "#C98B5E"][(k + r) % 2]}" {p.S} stroke-width="4"/>',
-                   330 + k * 180 + (r % 2) * 90, 1040 - r * 76, 1, t0 + 0.1 + (r * 8 + k) * 0.05, "up")
-    c.item(sh, Y.new_stadium(1000, "#2E4766"), 960, 810, 0.9, W(c, "sustaining", t0) - 0.2, "down")
+                   330 + k * 180 + (r % 2) * 90, 990 - r * 76, 1, t0 + 0.1 + (r * 8 + k) * 0.05, "up")
+    c.item(sh, Y.new_stadium(1000, "#2E4766"), 960, 760, 0.9, W(c, "sustaining", t0) - 0.2, "down")
     label(c, sh, W(c, "business", t0), "A BUSINESS THAT SUSTAINS IT", 960, 140, "card", 46)
 
 

@@ -252,7 +252,7 @@ def the_land(c, sh, t0, t1):
 def cheque_197(c, sh, t0, t1):
     bg(sh, "desk")
     c.item(sh, X.cheque(header="AC MILAN & INTER", payee="COMUNE DI MILANO", memo="San Siro and the land around it"), 960, 540, 1.15, t0 + 0.02, "up")
-    c.handwrite(sh, t0 + 0.3, "197,000,000", 1270, 470, 60, INK, d=0.8)
+    c.handwrite(sh, t0 + 0.3, "197,000,000", 1270, 470, 60, INK, d=0.8, surface="cream")
 
 
 # 650.0 "Then, on 29 October 2026, they unveiled plans for their new home,"
@@ -370,7 +370,7 @@ def commercial_name(c, sh, t0, t1):
     bg(sh, "sky", skyline="milan")
     c.item(sh, Y.new_stadium(1200, "#2E4766"), 960, 920, 1, None)
     sign = c.item(sh, f'<rect x="-320" y="-46" width="640" height="92" rx="12" fill="{WHITE}" {p.S}/>' + p._t("GENERALI STADIUM", 0, 18, 50, INK)
-                  + f'<line x1="-200" y1="-46" x2="-200" y2="-400" stroke="{INK}" stroke-width="4"/><line x1="200" y1="-46" x2="200" y2="-400" stroke="{INK}" stroke-width="4"/>', 960, 300, 1, None)
+                  + f'<line x1="-200" y1="-46" x2="-200" y2="-400" stroke="{INK}" stroke-width="4"/><line x1="200" y1="-46" x2="200" y2="-400" stroke="{INK}" stroke-width="4"/>', 960, 300, 1, None, bleed=True)
     c.tween(sign, W(c, "commercial", t0) - 0.4, 1.0, "translate(0 -400) scale(1)", "translate(0 220) scale(1)", "power2.out")
 
 
@@ -441,7 +441,7 @@ def checklist_2027(c, sh, t0, t1):
     c.item(sh, f'<rect x="-420" y="-320" width="840" height="640" rx="12" fill="{WHITE}" {p.S}/>', 760, 540, 1, None)
     for k, (txt, word) in enumerate((("Approved", "approved,"), ("Financed", "financed"), ("Ready to build", "ready"))):
         y = 360 + k * 150
-        c.handwrite(sh, W(c, word, t0), txt, 520, y + 30, 84, INK, d=0.5, pencil=k == 0, sfx=None)
+        c.handwrite(sh, W(c, word, t0), txt, 520, y + 30, 84, INK, d=0.5, pencil=k == 0, sfx=None, surface="cream")
         c.item(sh, f'<rect x="-34" y="-34" width="68" height="68" rx="8" fill="none" stroke="{INK}" stroke-width="5"/>', 440, y, 1, W(c, word, t0) - 0.1, "pop")
         c.item(sh, f'<path d="M-22 0 L-6 18 L26 -22" fill="none" stroke="{MONEY}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>', 440, y, 1, W(c, word, t0) + 0.5, "pop")
     cal = (f'<rect x="-150" y="-160" width="300" height="300" rx="18" fill="{CREAM}" {p.S}/><rect x="-150" y="-160" width="300" height="80" rx="18" fill="{BRICK}" {p.S}/>'

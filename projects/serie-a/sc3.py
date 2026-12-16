@@ -19,6 +19,7 @@ def host_assume(c, sh, t0, t1):
 # 199.6 "…the last 20 years becoming steadily less relevant."
 def less_relevant(c, sh, t0, t1):
     sh.add(f'<rect x="0" y="0" width="1920" height="1080" fill="#2A3B44"/>')
+    sh.surface = "dark"
     spot = c.uid("spot")
     sh.add(f'<g transform="translate(960 0)"><g id="{spot}" transform="scale(1 1)"><path d="M-80 0 L80 0 L520 1000 L-520 1000 Z" fill="#F3DE8A" opacity=".35"/></g></g>'
            f'<ellipse cx="960" cy="960" rx="520" ry="60" fill="#F3DE8A" opacity=".25"/>')
@@ -112,7 +113,7 @@ def five_clubs(c, sh, t0, t1):
         ch.alive(tf, t1, 6 + k)
         label(c, sh, tf + 0.1 + k * 0.12, ["INTER", "MILAN", "JUVENTUS", "ATALANTA", "BOLOGNA"][k], x, 520, "card", 30)
     c.handwrite(sh, W(c, "five", t0) + 0.8, "5 Italian clubs", 1200, 400, 70, MUSTARD, d=0.6, sfx=None)
-    c.handwrite(sh, W(c, "season.", t0) - 1.2, "2024–25", 160, 980, 80, CREAM, d=0.6, sfx=None)
+    c.handwrite(sh, W(c, "season.", t0) - 1.2, "2024–25", 120, 160, 80, CREAM, d=0.6, sfx=None)
 
 
 # 231.7 "Then, in 2024, Atalanta beat Bayer Leverkusen 3–0"
@@ -291,9 +292,9 @@ def checklist_good(c, sh, t0, t1):
     bg(sh, "desk")
     pad = f'<rect x="-420" y="-300" width="840" height="600" rx="12" fill="{WHITE}" {p.S}/>'
     c.item(sh, pad, 960, 540, 1, t0 + 0.02, "up")
-    c.handwrite(sh, t0 + 0.3, "Good football", 700, 450, 90, INK, d=0.7, pencil=False, sfx=None)
+    c.handwrite(sh, t0 + 0.3, "Good football", 700, 450, 90, INK, d=0.7, pencil=False, sfx=None, surface="cream")
     c.item(sh, p.tick_chip(44), 640, 420, 1, W(c, "good", t0), "pop", sfx="pop")
-    c.handwrite(sh, t0 + 1.1, "Fans who turn up", 700, 600, 90, INK, d=0.8, pencil=False, sfx=None)
+    c.handwrite(sh, t0 + 1.1, "Fans who turn up", 700, 600, 90, INK, d=0.8, pencil=False, sfx=None, surface="cream")
     c.item(sh, p.tick_chip(44), 640, 570, 1, t0 + 2.0, "pop")
 
 
@@ -305,7 +306,7 @@ def checklist_business(c, sh, t0, t1):
     for k, (txt, y) in enumerate((("Good football", 450), ("Fans who turn up", 600))):
         sh.add(p._t(txt, 700, y, 90, INK, anchor="start", w=700).replace("Nunito", "Caveat"))
         c.item(sh, p.tick_chip(44), 640, y - 30, 1, None)
-    c.handwrite(sh, W(c, "needs", t0), "A business that lasts", 700, 750, 90, BRICK, d=0.9)
+    c.handwrite(sh, W(c, "needs", t0), "A business that lasts", 700, 750, 90, BRICK, d=0.9, box=(690, 240, 1370, 840), surface="cream")
     c.item(sh, f'<circle r="34" fill="none" stroke="{BRICK}" stroke-width="7"/>', 640, 720, 1, W(c, "needs", t0) + 1.0, "pop")
 
 

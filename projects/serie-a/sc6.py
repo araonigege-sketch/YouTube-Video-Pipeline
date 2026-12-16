@@ -13,7 +13,7 @@ def the_catch(c, sh, t0, t1):
     c.item(sh, X.cheque(header="AVENUE CAPITAL"), 960, 560, 0.9, None)
     hook = (f'<line x1="0" y1="-700" x2="0" y2="-60" stroke="{INK}" stroke-width="4"/>'
             f'<path d="M0 -60 L0 0 Q0 50 40 50 Q70 50 70 20" fill="none" {p.S} stroke-width="10"/>')
-    c.item(sh, hook, 1280, 520, 1, t0 + 0.1, "down")
+    c.item(sh, hook, 1280, 520, 1, t0 + 0.1, "down", bleed=True)
     label(c, sh, W(c, "catch.", t0), "BUT…", 520, 200, "red", 60)
 
 
@@ -60,7 +60,7 @@ def cvc_offer(c, sh, t0, t1):
     bg(sh, "desk")
     c.handwrite(sh, t0 + 0.1, "2021", 140, 200, 110, INK, d=0.4, sfx=None)
     c.item(sh, X.cheque(header="CVC-LED GROUP", memo="for a share of Serie A's media company"), 1060, 560, 0.85, t0 + 0.5, "up")
-    c.handwrite(sh, W(c, "€1.7", t0), "1,700,000,000", 1240, 462, 54, INK, d=0.8, sfx=None)
+    c.handwrite(sh, W(c, "€1.7", t0), "1,700,000,000", 1240, 462, 54, INK, d=0.8, sfx=None, surface="cream")
     lg = L("cvc")
     if lg:
         c.item(sh, X.logo(lg, 0, 0, 80), 1500, 230, 1, W(c, "CVC-led", t0), "pop")

@@ -121,3 +121,24 @@ Warm, confident male narrator at a brisk pace. Default: the approved vidIQ "Geor
 13. **Music by section:** one licence-verified track per mood section, crossfaded; dipped under the theme clips.
 14. **Long sentences:** cut into several clips of the same scene (consecutive edit entries with the same `scene:`);
     the scene is drawn as one window so beats carry across the cut. Limits: shots ≤ 6 s, something new every ≤ 3 s.
+
+## Owner feedback after episode 1 (2026-12-16) — check every episode before rendering
+
+15. **Pencil writing stays in its place.** Text written inside a card, cheque field, note or board must stay
+    inside it: pass `box=(x0, y0, x1, y1)` to `c.handwrite` and it shrinks/moves the text to fit. Everything is
+    clamped to the frame (50 px margin) automatically, and so are `text()` labels.
+16. **Nothing half off-screen.** Characters and props must be whole in frame (feet included for full figures),
+    unless the cut-off is deliberate: a waist-up close-up, a crane/hook/sign coming in from the edge — mark those
+    with `item(..., bleed=True)` so QA knows.
+17. **The ink must be readable on what it is written on.** Every shot carries `sh.surface` (set by `bg()`:
+    paper, sky, wall, wood, cork, night, dark…). `handwrite` checks the contrast (≥ 3:1) and swaps the ink if it
+    would be swallowed (red → darker red, teal → cream on dark). On a card lying on a desk pass `surface="cream"`;
+    over a busy picture, crowd, pitch or **map with coastlines** pass `surface="busy"`/`"map"` (or `note=True`)
+    and the writing gets a taped paper note behind it. Ep. 1 lesson: "13,700 km" and "quietly ironic" were
+    written in red straight across map coastlines — put map writing in open sea or on a note.
+18. **Run the frame QA before every render:**
+    `python -m channels.paper_explainer.qa projects/<slug>` (after `compose --preview 1`). It samples the end of
+    every shot twice and flags OFF-SCREEN (element 3–93 % visible), OUT-OF-PLACE (writing overlapping another
+    element) and CONTRAST (writing/label on a background that swallows it). Report: `build/qa/report.txt`,
+    marked frames: `build/qa/flags.jpg`. Fix to 0 flags, then still look at a contact sheet of every pencil
+    writing (crop with surroundings) — QA only catches what it was taught.

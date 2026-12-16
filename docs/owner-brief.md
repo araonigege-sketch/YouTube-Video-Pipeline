@@ -35,6 +35,10 @@ Update this file whenever the owner gives new standing instructions.
 - **Every video ends with a like & subscribe prompt** (animated like/subscribe buttons). Added automatically on
   the host's own "subscribe" line, or in the last seconds if they don't say it (`end_cta` in the channel file).
   Joel's Notebook's end card needs its own in-style version when the next episode is built.
+- **Frame checks before every render (owner feedback 2026-12-16, Football Telly ep. 1):** pencil writing must stay
+  inside the place it belongs to, no character or element may be cut off by half or a third at the frame edge, and
+  writing must be readable on its background (ink colour chosen for the surface). Football Telly runs
+  `python -m channels.paper_explainer.qa projects/<slug>`; carry the same checks into every other channel.
 - **Use maps and visual elements** (timelines, stat cards, diagrams) wherever they help viewers follow and keep watching.
 - **Voice:** either a real narrator the owner supplies (Milly for Joel's Notebook) or TTS. The vidIQ "George"
   voice (`JBFqnCBsd6RMkjVDRZzb`, "Warm, Captivating Storyteller") was approved as "perfect" for TTS narration.

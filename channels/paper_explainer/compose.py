@@ -23,6 +23,7 @@ from __future__ import annotations
 import html
 import importlib.util
 import json
+import re
 import math
 import random
 import sys
@@ -44,6 +45,35 @@ FONTS = {"nunito-900.woff2": FONT / "nunito-latin-900-normal.woff2",
          "nunito-800.woff2": FONT / "nunito-latin-800-normal.woff2",
          "caveat-700.woff2": ROOT / "node_modules/@fontsource/caveat/files/caveat-latin-700-normal.woff2",
          "caveat-600.woff2": ROOT / "node_modules/@fontsource/caveat/files/caveat-latin-600-normal.woff2"}
+
+
+# surfaces the pencil writes on (owner 2026-12-16: the ink must read on its background)
+SURFACES = {"paper": "#F2EAD3", "cream": "#FBF5E6", "wall": "#E9DFC4", "sky": "#CFE0DC", "cork": "#C9A47A",
+            "wood": "#B5845A", "desk": "#B5845A", "night": "#2C4A5A", "dark": "#2A3B44", "grass": "#6FA36A", "brick": "#B9785F"}
+INKS = ("#165A5C", "#C75D4D", "#A9433A", "#FBF5E6", "#E3B14B", "#22282C")
+
+
+def _lum_hex(h):
+    h = h.lstrip("#")
+    c = [int(h[k:k + 2], 16) / 255 for k in (0, 2, 4)]
+    c = [v / 12.92 if v <= 0.03928 else ((v + 0.055) / 1.055) ** 2.4 for v in c]
+    return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]
+
+
+def contrast(a, b):
+    la, lb = _lum_hex(a), _lum_hex(b)
+    return (max(la, lb) + 0.05) / (min(la, lb) + 0.05)
+
+
+def readable_ink(color, surface_hex, need=3.0):
+    """Keep the requested ink if it reads on the surface (≥ 3:1), else the closest-meaning ink that does:
+    red stays red where a darker red reads, otherwise teal ink or cream, whichever stands out more."""
+    if not color.startswith("#") or contrast(color, surface_hex) >= need:
+        return color
+    for alt in (("#A9433A",) if color.upper() in ("#C75D4D", "#C0453C") else ()) + ("#165A5C", "#FBF5E6", "#22282C"):
+        if contrast(alt, surface_hex) >= need:
+            return alt
+    return max(INKS, key=lambda c: contrast(c, surface_hex))
 
 
 def load_channel():
@@ -93,10 +123,12 @@ class PE(Composition):
 
     # ---------------------------------------------------------------- items
     def item(self, sh: Shot, svg: str, x: float, y: float, s: float = 1.0, t: float | None = None,
-             how: str = "pop", d: float = 0.45, rot: float = 0, sfx: str | None = None, id_: str | None = None) -> str:
+             how: str = "pop", d: float = 0.45, rot: float = 0, sfx: str | None = None, id_: str | None = None,
+             bleed: bool = False) -> str:
         """Place `svg` (drawn around its own origin) at (x, y). Animate its entrance at t (None = present from the start)."""
         i = id_ or self.uid()
-        sh.add(f'<g transform="translate({_f(x)} {_f(y)}) rotate({_f(rot)})"><g id="{i}" transform="translate(0 0) scale({_f(s)})">{svg}</g></g>')
+        bl = ' data-bleed="1"' if bleed else ""      # meant to run off the frame (a rope from the top, the ground)
+        sh.add(f'<g transform="translate({_f(x)} {_f(y)}) rotate({_f(rot)})"><g id="{i}"{bl} transform="translate(0 0) scale({_f(s)})">{svg}</g></g>')
         if t is not None and t <= sh.t0 + 0.02:
             t = None            # entrance belongs to an earlier shot of the same scene: already there
         if t is None:
@@ -159,6 +191,9 @@ class PE(Composition):
              weight: int = 900, spacing: float = 0.01) -> str:
         """A keyword pop: bold rounded caps centred on (x, y). style: plain | pill (mustard) | tag (ink) | card (paper)."""
         i = self.uid("t")
+        est = len(html.unescape(re.sub(r"<[^>]+>", "", txt))) * size * 0.68 + {"plain": 0}.get(style, 80)
+        x = min(max(x, 50 + est / 2), 1870 - est / 2) if est < 1820 else 960
+        y = min(max(y, 40 + size * 0.6), 1040 - size * 0.6)
         bg = {"plain": "", "pill": f"background:{PAL['mustard']};border:6px solid {INK};padding:8px 34px 14px;border-radius:999px;",
               "tag": f"background:{INK};color:{PAPER};padding:8px 30px 14px;border-radius:22px;",
               "card": f"background:#FBF5E6;border:6px solid {INK};padding:10px 36px 16px;border-radius:26px;box-shadow:8px 9px 0 rgba(22,90,92,.22);",
@@ -201,7 +236,8 @@ class PE(Composition):
 
     def handwrite(self, sh: Shot, t: float, txt: str, x: float, y: float, size: int = 96, color: str = INK,
                   d: float | None = None, pencil: bool = True, rot: float = 0, anchor: str = "start",
-                  width_em: float = 0.42, weight: int = 700, sfx: str | None = "scribble") -> str:
+                  width_em: float = 0.42, weight: int = 700, sfx: str | None = "scribble", box=None,
+                  surface: str | None = None, note: bool = False) -> str:
         """Handwriting written on by the red–blue pencil (CineCode dataviz grammar): Caveat, revealed left to right
         while the pencil tip rides the writing edge, then the pencil lifts away. (x, y) = baseline start
         (anchor=start) or centre (anchor=middle). Returns the text id."""
@@ -209,18 +245,42 @@ class PE(Composition):
         i = self.uid("hw")
         W = max(size * 0.6, width_em * size * len(txt))
         x0 = x - W / 2 if anchor == "middle" else x
+        # owner 2026-12-16: the pencil must write where it belongs. `box` = (x0, y0, x1, y1) it has to stay inside
+        # (a cheque's amount field, a sticky note); the frame is always a box (50 px margin).
+        bx0, by0, bx1, by1 = box if box else (50, 30, 1870, 1050)
+        pad = 12 if box else 0
+        if W > (bx1 - bx0) - 2 * pad:                   # too long for its box: write smaller
+            k = ((bx1 - bx0) - 2 * pad) / W
+            W, size = W * k, size * k
+        x0 = min(max(x0, bx0 + pad), bx1 - pad - W)
+        y = min(max(y, by0 + size * 0.85), by1 - size * 0.3)
+        # owner 2026-12-16: the ink must read on what it is written on. Busy surfaces (crowds, maps) get a note.
+        surface = surface or getattr(sh, "surface", "paper")
+        if surface in ("busy", "crowd", "pitch", "map"):
+            note = True
+        if not note:
+            color = readable_ink(color, SURFACES.get(surface, surface))
         d = d or min(1.6, max(0.5, 0.075 * len(txt)))
         pid = self.uid("pc")
         done = t + d <= sh.t0 + 0.02          # written in an earlier shot of the same scene
         if done or t < sh.t0:
             pencil = False
+        note_svg = ""
+        if note:
+            nx, ny, nw, nh = x0 - size * 0.35, y - size * 0.95, W + size * 0.7, size * 1.35
+            note_svg = (f'<g id="{i}n"><rect x="{nx + 8:.0f}" y="{ny + 9:.0f}" width="{nw:.0f}" height="{nh:.0f}" rx="6" fill="#165A5C" opacity=".18"/>'
+                        f'<rect x="{nx:.0f}" y="{ny:.0f}" width="{nw:.0f}" height="{nh:.0f}" rx="6" fill="#FBF5E6" stroke="#165A5C" stroke-width="4"/>'
+                        f'<rect x="{nx + nw / 2 - 50:.0f}" y="{ny - 14:.0f}" width="100" height="26" fill="rgba(214,190,140,.85)" transform="rotate(-3 {nx + nw / 2:.0f} {ny:.0f})"/></g>')
+            color = readable_ink(color, "#FBF5E6")
         sh.top.append(
-            f'<svg class="stage" viewBox="0 0 1920 1080"><g transform="rotate({rot} {x0} {y})">'
+            f'<svg class="stage" viewBox="0 0 1920 1080"><g transform="rotate({rot} {x0} {y})">{note_svg}'
             f'<clipPath id="{i}c"><rect id="{i}r" x="{x0 - 10}" y="{y - size * 1.2}" width="0" height="{size * 1.7}"/></clipPath>'
             f'<text id="{i}" x="{x0}" y="{y}" font-family="Caveat" font-weight="{weight}" font-size="{size}" fill="{color}" '
             f'textLength="{W:.0f}" lengthAdjust="spacingAndGlyphs" clip-path="url(#{i}c)">{html.escape(txt)}</text>'
             + (f'<g id="{pid}" transform="translate(2300 1300)"><g id="{pid}b" transform="translate(0 0)">{sets.pencil()}</g></g>' if pencil else "")
             + '</g></svg>')
+        if note and not done and t > sh.t0 + 0.02:
+            self.tw(f'tl.set("#{i}n",{{opacity:0}},{sh.t0:.3f});tl.to("#{i}n",{{opacity:1,duration:0.2}},{t - 0.25:.3f});')
         if done:
             self.tw(f'tl.set("#{i}r",{{attr:{{width:{W + 20:.0f}}}}},{sh.t0:.3f});')
             return i

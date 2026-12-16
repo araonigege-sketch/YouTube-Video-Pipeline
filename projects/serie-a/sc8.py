@@ -125,7 +125,7 @@ def u17_final(c, sh, t0, t1):
     tb = W(c, "beat", t0)
     a.pose(tb, "celebrate").mouth(tb, "grin")
     b.pose(tb + 0.1, "facepalm").mouth(tb + 0.1, "frown")
-    c.handwrite(sh, t0 + 0.2, "13 Dec 2026", 120, 560, 70, CREAM, d=0.6, sfx=None)
+    c.handwrite(sh, t0 + 0.2, "13 Dec 2026", 140, 560, 70, INK, d=0.6, sfx=None, surface="busy")
 
 
 # 815.6 "to win the World Cup for the first time."

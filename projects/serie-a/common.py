@@ -91,6 +91,8 @@ def logo(name, x=0, y=0, h=100):
 
 
 def bg(sh, kind="sky", **kw):
+    # what the pencil writes on in this shot (its ink is chosen to read on it)
+    sh.surface = {"sky": "sky", "paper": "paper", "wall": "wall", "desk": "wood", "cork": "cork", "night": "night"}.get(kind, "paper")
     if kind == "sky":
         sh.add(Y.sky_ground(**kw))
     elif kind == "paper":

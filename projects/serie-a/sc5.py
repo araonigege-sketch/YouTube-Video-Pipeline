@@ -34,7 +34,7 @@ def domestic_value(c, sh, t0, t1):
     c.item(sh, contract, 760, 560, 1, None)
     c.item(sh, logo("dazn", 0, 0, 70), 640, 840, 1, None)
     c.item(sh, logo("sky", 0, 0, 64), 880, 840, 1, None)
-    c.handwrite(sh, W(c, "€900", t0) - 0.1, "€900m a year", 560, 680, 76, INK, d=0.8)
+    c.handwrite(sh, W(c, "€900", t0) - 0.1, "€900m a year", 560, 680, 76, INK, d=0.8, surface="cream")
     c.handwrite(sh, W(c, "2029.", t0) - 0.3, "until 2029", 1200, 400, 90, BRICK, d=0.6)
 
 
@@ -232,7 +232,8 @@ def building_towards(c, sh, t0, t1):
 # 461.0 "Since 2021, every Serie A match has been produced centrally"
 def control_room(c, sh, t0, t1):
     sh.add(Y.control_room())
-    d = char(c, sh, 960, 1100, 1.2, dict(hair="side", **C.casual("#5B6E7A", "#3B4650")), face=0, pose="hold", t0=t0, t1=t1, seed=9)
+    sh.surface = "dark"
+    d = char(c, sh, 960, 1040, 1.0, dict(hair="side", **C.casual("#5B6E7A", "#3B4650")), face=0, pose="hold", t0=t0, t1=t1, seed=9)
     c.handwrite(sh, t0 + 0.2, "since 2021", 120, 1040, 70, CREAM, d=0.6, sfx=None)
     label(c, sh, W(c, "centrally", t0), "ONE PRODUCTION CENTRE", 960, 50, "tag", 40)
 
