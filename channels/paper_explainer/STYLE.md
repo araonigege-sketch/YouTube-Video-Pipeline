@@ -104,3 +104,20 @@ Warm, confident male narrator at a brisk pace. Default: the approved vidIQ "Geor
 9. **The pencil** (CineCode dataviz grammar): a red–blue pencil writes key figures and notes in Caveat
    handwriting (`c.handwrite`): amounts on a cheque, distances, dates, "~10%". Use it for money moments and
    numbers, not for every label.
+
+## Owner decisions for full episodes (2026-12-16, after pilot v2)
+
+10. **Theme placement:** the channel theme (same clip opens and closes) goes after the *hook*, never mid-paragraph —
+    at the end of the hook's cliffhanger line (Serie A: after "…go back to a night in Manchester."), so the first
+    30 s are uninterrupted. `inserts:` in edit.yaml takes the narration time.
+11. **Photo cut-outs (Vox-style), owner's treatment:** taped polaroid with a caption strip (`kit.photo`). Real people,
+    venues and events. Creative Commons or licensed only (official club sites/socials allowed when reachable),
+    credited per episode in the description (`make_description.py` builds it from the credit records).
+    **Look at every photo before using it**: search results can show the wrong person or an unfitting moment
+    (the Serie A run rejected a statue of Zidane's 2006 head-butt, an injured Ronaldo, and an Inter celebration
+    tagged "Galliani").
+12. **Numbers are the script's numbers.** Never put invented figures on screen (prices, bids, rankings); use
+    relative marks (€ → €€€) when the script gives none. Period-correct visuals (no modern crests in 1990s scenes).
+13. **Music by section:** one licence-verified track per mood section, crossfaded; dipped under the theme clips.
+14. **Long sentences:** cut into several clips of the same scene (consecutive edit entries with the same `scene:`);
+    the scene is drawn as one window so beats carry across the cut. Limits: shots ≤ 6 s, something new every ≤ 3 s.

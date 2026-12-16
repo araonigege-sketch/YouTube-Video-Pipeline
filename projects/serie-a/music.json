@@ -1,6 +1,6 @@
 {
  "policy": "docs/music.md",
- "note": "Sectioned bed, one Kevin MacLeod track per mood section, crossfaded ~1.5 s; silent under the brand intro and outro (they carry their own music). Licences verified on each track's Wikimedia Commons file page.",
+ "note": "Sectioned bed, one Kevin MacLeod track per mood section, crossfaded ~1.5 s; silent under the brand intro and outro (they carry their own music). Licences verified on each track's Wikimedia Commons file page. All eight verified CC BY 3.0 on Commons (2026-12-16); audio from the Internet Archive copies of the same Kevin MacLeod album tracks.",
  "tracks": [
   {
    "section": "hook",
@@ -52,9 +52,9 @@
    "offset": 0.0,
    "title": "Airport Lounge",
    "artist": "Kevin MacLeod",
-   "license": "PENDING (Commons check)",
+   "license": "CC BY 3.0",
    "license_url": "https://creativecommons.org/licenses/by/3.0/",
-   "source": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Airport_Lounge_(ISRC_USUAN1100806).mp3",
    "audio_from": "https://archive.org/details/Kevin-MacLeod_Disco-Ultralounge_2014_FullAlbum",
    "credit": "\"Airport Lounge\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/"
   },
@@ -66,9 +66,9 @@
    "offset": 0.0,
    "title": "Hidden Agenda",
    "artist": "Kevin MacLeod",
-   "license": "PENDING (Commons check)",
+   "license": "CC BY 3.0",
    "license_url": "https://creativecommons.org/licenses/by/3.0/",
-   "source": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Hidden_Agenda_(ISRC_USUAN1200102).mp3",
    "audio_from": "https://archive.org/details/Kevin-MacLeod_Comedy-Scoring_2014_FullAlbum",
    "credit": "\"Hidden Agenda\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/"
   },
@@ -80,9 +80,9 @@
    "offset": 0.0,
    "title": "Inspired",
    "artist": "Kevin MacLeod",
-   "license": "PENDING (Commons check)",
+   "license": "CC BY 3.0",
    "license_url": "https://creativecommons.org/licenses/by/3.0/",
-   "source": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Inspired_(ISRC_USUAN1600022).mp3",
    "audio_from": "https://archive.org/details/Kevin-MacLeod_Royalty-Free_2017_FullAlbum",
    "credit": "\"Inspired\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 3.0 http://creativecommons.org/licenses/by/3.0/"
   },

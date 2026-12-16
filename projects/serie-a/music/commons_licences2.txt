@@ -1,0 +1,22 @@
+Airport Lounge ['File:Airport Lounge (ISRC USUAN1100806).mp3']
+Hidden Agenda ['File:Hidden Agenda (ISRC USUAN1200102).mp3']
+Inspired ['File:Inspired (ISRC USUAN1600022).mp3']
+{
+ "File:Airport Lounge (ISRC USUAN1100806).mp3": {
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Kevin_MacLeod\" class=\"extiw\" titl"
+ },
+ "File:Hidden Agenda (ISRC USUAN1200102).mp3": {
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Kevin_MacLeod\" class=\"extiw\" titl"
+ },
+ "File:Inspired (ISRC USUAN1600022).mp3": {
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Kevin MacLeod"
+ }
+}
+
+[exited with code 0]

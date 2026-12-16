@@ -246,7 +246,7 @@ def elected(c, sh, t0, t1):
     c.item(sh, X.logo(lg, 0, 0, 160) if lg else Y.signboard("FIGC"), 1500, 260, 1, W(c, "Federation", t0), "pop")
     if PH("galliani"):
         K.photo(c, sh, W(c, "president", t0), PH("galliani"), "Galliani · FIGC president", 1200, 560, 380, h=380, rot=3, focus="50% 25%", how="pop", credit="galliani")
-    c.handwrite(sh, W(c, "14", t0), "14 Dec 2026", 1200, 760, 80, INK, d=0.6, sfx=None)
+    c.handwrite(sh, W(c, "14", t0), "14 Dec 2026", 1420, 940, 80, INK, d=0.6, sfx=None)
 
 
 # 868.4 "He's promised a two-year sprint of reform,"

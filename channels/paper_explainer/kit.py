@@ -27,7 +27,7 @@ def _photo_asset(c, path: Path, w: int) -> str:
     cache = path.parent / "_sized"
     cache.mkdir(exist_ok=True)
     out = cache / f"{path.stem}_{w}.jpg"
-    if not out.exists():
+    if not out.exists() or out.stat().st_mtime < path.stat().st_mtime:      # re-size when the source photo changes
         im = Image.open(path).convert("RGB")
         im.thumbnail((w * 2, w * 2), Image.LANCZOS)
         im.save(out, quality=88)
