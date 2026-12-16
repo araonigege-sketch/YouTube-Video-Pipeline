@@ -44,7 +44,7 @@ def PH(name):
 
 # recurring cast (roles dress the part: owner rule)
 HOST = C.host()
-COMMISH = dict(hair="bald", hair_color=INK2, glasses=True, **C.executive("navy", tie="#2F5D9E", pin=WHITE))   # the MLS commissioner
+COMMISH = dict(hair="bald", hair_color="#B9B4A8", beard=True, **C.executive("charcoal", tie=None, pocket=None, pin=WHITE))   # the MLS commissioner (Don Garber: bald, grey beard)
 MLS_EXEC = dict(hair="side", **C.executive("charcoal", tie="#2F5D9E", pin=WHITE))
 MLS_EXEC2 = dict(hair="long", hair_color="#5A4632", **C.executive("grey", tie=None, pocket=None, pin=WHITE))
 BILLIONAIRE = dict(hair="slick", hair_color="#B9B4A8", **C.executive("black", tie=MUSTARD, pin=MUSTARD))

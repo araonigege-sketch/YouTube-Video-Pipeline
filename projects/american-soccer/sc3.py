@@ -336,7 +336,7 @@ def garber(c, sh, t0, t1):
     ph = PH("garber")
     tg = W(c, "Don Garber,", t0)
     if ph:
-        K.photo(c, sh, tg - 0.2, ph, "Don Garber, MLS commissioner", 660, 520, 520, rot=-3, credit="garber")
+        K.photo(c, sh, tg - 0.2, ph, "Don Garber, commissioner", 660, 520, 560, rot=-3, credit="garber")
     else:
         g = char(c, sh, 660, 1010, 1.4, COMMISH, face=1, t0=t0, t1=t1, seed=19)
         label(c, sh, tg, "DON GARBER", 660, 210, "tag", 50)
