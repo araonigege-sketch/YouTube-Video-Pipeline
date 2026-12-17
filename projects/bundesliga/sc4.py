@@ -10,7 +10,7 @@ from sc1 import BAY, BVB, ballot_box, clubhouse, office
 from sc2 import stands_bg
 from sc3 import bar, folder
 
-KIND = dict(hair="side", hair_color="#B9B4A8", glasses=True, **C.executive("charcoal", tie="#3E8E5A", pin="#3E8E5A"))
+KIND = dict(hair="bald", hair_color="#B9B4A8", glasses=False, **C.executive("charcoal", tie="#3E8E5A", pin="#3E8E5A"))
 YOUTH = dict(hair="short", **C.player("germany", None))
 
 
@@ -536,6 +536,8 @@ def mid_cta(c, sh, t0, t1):
     bg(sh, "wall")
     host = char(c, sh, 560, 1010, 1.4, HOST, face=1, t0=t0, t1=t1, seed=43)
     host.pose(t0 + 0.2, "wave").wave(t0 + 0.5, 3)
+    heart = f'<path d="M0 60 C-120 -20 -80 -120 0 -60 C80 -120 120 -20 0 60 Z" fill="{BRICK}" {p.S}/>'
+    c.item(sh, heart, 1000, 360, 1.0, W(c, "enjoying", t0) - 0.1, "pop")
     c.item(sh, money_pile(4), 1300, 560, 0.9, W(c, "money", t0) - 0.2, "pop")
     ts = W(c, "subscribe", t0)
     sub = (f'<rect x="-280" y="-80" width="560" height="160" rx="80" fill="{BRICK}" {p.S} stroke-width="8"/>' + p._t("SUBSCRIBE", 0, 30, 70, CREAM))

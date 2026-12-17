@@ -67,7 +67,7 @@ France had made the opposite choice. In 2022, its league sold 13% of a new comme
 On the 8th of December 2026, France announced its next domestic television deal. Ligue 1’s rights are worth an average of €300 million a season from 2027. Germany’s domestic agreement, covering both of its top divisions, is worth more than €1.1 billion a year.
 To be fair, those are very different deals, and private equity didn’t cause France’s TV crisis. But it shows why keeping control of your future income can matter so much when the market turns against you.
 In most industries, customers can complain about a decision that a company makes. In Germany, football supporters helped stop a billion-euro decision from being made at all.
-If you want more stories like this one, about the money behind the game, subscribe to Football Telly. It genuinely helps.
+By the way, if you’re enjoying this and would love to see more stories about the money behind the game, subscribe to Football Telly.
 ===
 Now, all of this makes German football sound like something the rest of Europe should simply copy. Except there’s a problem. Actually, there are several. And the biggest one has spent much of the past decade collecting trophies in Munich.
 Bayern won the Bundesliga every year from 2013 to 2023. Bayer Leverkusen finally broke the run in 2024, without losing a single league game. Bayern simply won the next two, and in the twenty twenty-five to twenty-six season, they scored a record 122 league goals.

@@ -39,6 +39,11 @@ Update this file whenever the owner gives new standing instructions.
   (only episode 1 was pre-recorded). Check every non-English word or name (German, French, Spanish club, place
   and person names, terms like *eingetragene Vereine*) is pronounced properly before building the episode, and
   respell or re-take where it isn't.
+- **Network access (owner, 2026-12-17):** when a source site is blocked, don't call update_environment (it has been
+  failing); give the owner the exact hostnames and he adds them to the environment himself.
+- **Mid-video CTA wording (owner, 2026-12-17):** "By the way, if you're enjoying this and would love to see more stories
+  about the money behind the game, subscribe to Football Telly." (replaces the abrupt "If you want more stories like this
+  one… It genuinely helps.")
 - **Football Telly photos (owner, 2026-12-17):** source the relevant real photos for every episode: Wikimedia
   Commons, and the clubs' official websites and social media pages (owner-approved). Don't settle for drawn
   stand-ins when a real person or place is named; credit each photo in the description.

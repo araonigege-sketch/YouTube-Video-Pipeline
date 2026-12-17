@@ -534,7 +534,7 @@ def greatest(c, sh, t0, t1):
     ph = PH("yellowwall")
     if ph:
         bg(sh, "cork")
-        K.photo(c, sh, t0 + 0.05, ph, "The Yellow Wall, Dortmund", 960, 500, 900, rot=-1, credit="yellowwall")
+        K.photo(c, sh, t0 + 0.05, ph, "The Yellow Wall, Dortmund", 960, 480, 640, rot=-1, credit="yellowwall")
     else:
         stands_bg(sh, (BVB, "#22282C"), 37)
     label(c, sh, W(c, "greatest achievements.", t0) - 0.4, "GERMANY'S GREATEST ACHIEVEMENT?", 960, 960, "pill", 44)

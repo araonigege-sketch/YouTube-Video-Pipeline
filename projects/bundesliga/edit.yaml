@@ -1,6 +1,6 @@
 # The German Bundesliga Is Insanely Well Designed — Football Telly ep. 3.
 # Hook → theme (after "…what a football club is supposed to be.", owner rule) → story → CTA → outro.
-range: [0, 1155.0]
+range: [0, 1154.00]
 inserts:
   - {at: 52.75, file: intro.mp4}
 end_cta: 3.6
@@ -249,8 +249,8 @@ shots:
   - {at: "In most industries",              scene: supporters_stopped, cam: none}
   - {at: "In Germany, football supporters", scene: supporters_stopped, cam: push}
   - {at: "billion-euro decision from", scene: supporters_stopped, cam: push}
-  - {at: "If you want more stories",        scene: mid_cta, cam: none, sfx: whoosh}
-  - {at: "genuinely helps. Now,", scene: mid_cta, cam: push}
+  - {at: "By the way",                      scene: mid_cta, cam: none, sfx: whoosh}
+  - {at: "would love to", scene: mid_cta, cam: push}
   # ================= PARTS 9–11 — the problems, the review, the ending
   - {at: "Now, all of this makes",          scene: simply_copy, cam: none, sfx: whoosh}
   - {at: "Except there's a problem.",       scene: problems, cam: none}

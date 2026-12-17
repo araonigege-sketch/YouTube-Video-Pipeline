@@ -120,7 +120,7 @@ def yellow_wall(c, sh, t0, t1):
     ph = PH("yellowwall")
     if ph:
         bg(sh, "cork")
-        K.photo(c, sh, t0 + 0.05, ph, "The Yellow Wall (Südtribüne)", 860, 520, 900, rot=1, credit="yellowwall")
+        K.photo(c, sh, t0 + 0.05, ph, "The Yellow Wall (Südtribüne)", 860, 520, 640, rot=1, credit="yellowwall")
         label(c, sh, W(c, "Yellow Wall.", t0) - 0.2, "THE YELLOW WALL", 1520, 900, "pill", 50)
     else:
         stands_bg(sh, (BVB, BVB, BVB, "#22282C"), 11)
@@ -299,7 +299,7 @@ def hamburg_ever(c, sh, t0, t1):
     if ph:
         K.photo(c, sh, t0 + 0.05, ph, "Volksparkstadion, Hamburg", 1160, 500, 760, rot=2, credit="volkspark")
     c.item(sh, badge("hamburg", 150, "HSV"), 400, 380, 1, t0 + 0.1, "pop")
-    c.handwrite(sh, W(c, "every Bundesliga", t0), "every season since the league began", 160, 860, 70, INK, d=1.0, surface="cork")
+    c.handwrite(sh, W(c, "every Bundesliga", t0), "every season since the league began", 160, 990, 62, INK, d=1.0, surface="cork")
 
 
 # 304.5 "Then, in 2018, they were relegated."
