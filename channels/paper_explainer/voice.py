@@ -2,6 +2,9 @@
 
     python -m channels.paper_explainer.voice projects/<slug> [--parts 1,2] [--force]
 
+Optional vo/lexicon.json {"Written": "Spoken"}: respellings sent to ElevenLabs for names it mispronounces (found with the
+phoneme check); words.json keeps the written form, so anchors and on-screen text use the real spelling.
+
 Reads vo/part{N}.txt, writes vo/part{N}.mp3 and vo/part{N}.json ({"alignments": {"alignment": …}} like the
 owner's history items), then joins the parts (vo/join.json, 0.7 s gaps) into words.json for the composer.
 The key comes from the environment / network proxy (ELEVENLABS_API_KEY); it is never written anywhere.
@@ -44,7 +47,7 @@ def duration(f: Path) -> float:
     return float(out.strip())
 
 
-def words_of(al: dict, off: float) -> list:
+def words_of(al: dict, off: float, lex: dict | None = None) -> list:
     """Characters → words with start/end (ElevenLabs' end field can hold durations: use the next start instead)."""
     ch, st = al["characters"], al["character_start_times_seconds"]
     en = al["character_end_times_seconds"]
@@ -65,6 +68,9 @@ def words_of(al: dict, off: float) -> list:
         out.append(cur)
     for w in out:
         w["s"], w["e"] = round(w["s"] + off, 3), round(w["e"] + off, 3)
+        for written, spoken in (lex or {}).items():
+            if spoken in w["w"]:
+                w["w"] = w["w"].replace(spoken, written)
     return out
 
 
@@ -75,6 +81,7 @@ def main():
     ap.add_argument("--force", action="store_true")
     a = ap.parse_args()
     vo = Path(a.project) / "vo"
+    lex = json.loads((vo / "lexicon.json").read_text()) if (vo / "lexicon.json").exists() else {}
     parts = sorted(vo.glob("part*.txt"), key=lambda f: int(re.findall(r"\d+", f.stem)[0]))
     want = {int(x) for x in a.parts.split(",") if x}
     for f in parts:
@@ -83,7 +90,10 @@ def main():
         if (want and n not in want) or (mp3.exists() and js.exists() and not a.force):
             continue
         print("generating", f.name, len(f.read_text()), "chars")
-        r = tts(f.read_text().strip())
+        text = f.read_text().strip()
+        for written, spoken in lex.items():
+            text = text.replace(written, spoken)
+        r = tts(text)
         mp3.write_bytes(base64.b64decode(r["audio_base64"]))
         js.write_text(json.dumps({"voice_id": VOICE, "model_id": MODEL, "settings": SETTINGS,
                                   "alignments": {"alignment": r.get("alignment"),
@@ -97,7 +107,7 @@ def main():
             return
         d = duration(mp3)
         join.append({"file": f"vo/{mp3.name}", "start": round(t, 3), "dur": round(d, 3)})
-        words += words_of(json.loads(js.read_text())["alignments"]["alignment"], t)
+        words += words_of(json.loads(js.read_text())["alignments"]["alignment"], t, lex)
         t += d + GAP
     (vo / "join.json").write_text(json.dumps({"gap": GAP, "parts": join}, indent=1))
     (Path(a.project) / "words.json").write_text(json.dumps(words))

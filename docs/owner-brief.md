@@ -35,6 +35,13 @@ Update this file whenever the owner gives new standing instructions.
 - **Every video ends with a like & subscribe prompt** (animated like/subscribe buttons). Added automatically on
   the host's own "subscribe" line, or in the last seconds if they don't say it (`end_cta` in the channel file).
   Joel's Notebook's end card needs its own in-style version when the next episode is built.
+- **Football Telly narration (owner, 2026-12-17):** always generate it with ElevenLabs "Matt" unless told otherwise
+  (only episode 1 was pre-recorded). Check every non-English word or name (German, French, Spanish club, place
+  and person names, terms like *eingetragene Vereine*) is pronounced properly before building the episode, and
+  respell or re-take where it isn't.
+- **Football Telly photos (owner, 2026-12-17):** source the relevant real photos for every episode: Wikimedia
+  Commons, and the clubs' official websites and social media pages (owner-approved). Don't settle for drawn
+  stand-ins when a real person or place is named; credit each photo in the description.
 - **Frame checks before every render (owner feedback 2026-12-16, Football Telly ep. 1):** pencil writing must stay
   inside the place it belongs to, no character or element may be cut off by half or a third at the frame edge, and
   writing must be readable on its background (ink colour chosen for the surface). Football Telly runs

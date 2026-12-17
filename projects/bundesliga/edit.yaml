@@ -1,0 +1,324 @@
+# The German Bundesliga Is Insanely Well Designed — Football Telly ep. 3.
+# Hook → theme (after "…what a football club is supposed to be.", owner rule) → story → CTA → outro.
+range: [0, 1155.0]
+inserts:
+  - {at: 52.75, file: intro.mp4}
+end_cta: 3.6
+outro: intro.mp4
+shots:
+  # ================= PART 1 — the hook
+  - {at: 0,                                 scene: design_desk, cam: none}
+  - {at: "You want to keep",                scene: wishlist, cam: none}
+  - {at: "prevent billionaires",            scene: wishlist, cam: none}
+  - {at: "produce world-class",             scene: wishlist, cam: none}
+  - {at: "Germany has managed",             scene: all_four, cam: push}
+  - {at: "But it has also created",         scene: eleven_titles, cam: none, sfx: whoosh}
+  - {at: "won the championship",          scene: eleven_titles, cam: push}
+  - {at: "And somehow, the fans",           scene: fans_coming, cam: none}
+  - {at: "In fact, during",                 scene: tickets_21m, cam: none}
+  - {at: "more than 21 million",            scene: tickets_21m, cam: push}
+  - {at: "setting a new national",        scene: tickets_21m, cam: none}
+  - {at: "So what exactly",                 scene: figured_out, cam: none, sfx: whoosh}
+  - {at: "To understand that",              scene: beyond_pitch}
+  - {at: "Because the Bundesliga",          scene: club_idea, cam: none}
+  - {at: "fundamentally different",       scene: club_idea, cam: push}
+  # ================= PART 2 — what a club is: 50+1
+  - {at: "For most of its history",         scene: vereine, cam: none}
+  - {at: "clubs known as",                scene: vereine, cam: push}
+  - {at: "or registered associations.",     scene: registered}
+  - {at: "They weren't companies",          scene: no_owners, cam: none}
+  - {at: "They were member organisations",  scene: member_hall, cam: none}
+  - {at: "a bit like a very large",       scene: member_hall, cam: push}
+  - {at: "That worked fine",                scene: big_business, cam: none, sfx: whoosh}
+  - {at: "So in 1998",                      scene: rules_1998, cam: none}
+  - {at: "Clubs were allowed",              scene: separate_company, cam: none}
+  - {at: "and bring in outside",          scene: separate_company, cam: push}
+  - {at: "But there was a condition.",      scene: condition, sfx: whoosh}
+  - {at: "The original club",               scene: half_votes, cam: none}
+  - {at: "That condition became",           scene: fifty_plus_one, cam: none}
+  - {at: "The easiest way",                 scene: easiest_way}
+  - {at: "Owning part of a football",       scene: own_vs_control, cam: none}
+  - {at: "Take Borussia Dortmund.",         scene: take_dortmund, sfx: whoosh}
+  - {at: "Its professional football",       scene: stock_market, cam: none}
+  - {at: "so anyone can buy",             scene: stock_market, cam: push}
+  - {at: "But the club's structure",        scene: members_control, cam: none}
+  - {at: "still controls",                scene: members_control, cam: push}
+  - {at: "Or take Bayern Munich.",          scene: take_bayern, sfx: whoosh}
+  - {at: "In October 2026",                 scene: viessmann_deal, cam: none}
+  - {at: "the Viessmann family's",        scene: viessmann_deal, cam: none}
+  - {at: "for a reported",                  scene: viessmann_deal, cam: push}
+  - {at: "Viessmann would join",            scene: four_shareholders, cam: none}
+  - {at: "Together, those four",            scene: pie_30, cam: none}
+  - {at: "The members would retain",        scene: pie_70, cam: none}
+  - {at: "Now, that doesn't mean",          scene: not_transfers, cam: none, sfx: whoosh}
+  - {at: "Members elect the people",        scene: elect_board, cam: none}
+  - {at: "But it does mean the people",     scene: answer_to, cam: none}
+  - {at: "not to a single owner.",          scene: answer_to, cam: push}
+  - {at: "And Bayern alone",                scene: bayern_members, cam: none}
+  - {at: "So German football isn't",        scene: not_anti, sfx: whoosh}
+  - {at: "It simply separates",             scene: finance_vs_control, cam: none}
+  - {at: "And once you change",             scene: success_redefined, cam: none}
+  - {at: "you begin to change",             scene: success_redefined, cam: push}
+  # ================= PART 3 — the stands
+  - {at: "You can see that most clearly",   scene: in_the_stands, cam: pull, sfx: whoosh}
+  - {at: "In the twenty twenty-five to twenty-six season, the average", scene: standing_ticket, cam: none}
+  - {at: "cost €12.27.",                    scene: standing_ticket, cam: push}
+  - {at: "A seat cost",                     scene: seat_ticket, cam: none}
+  - {at: "At Bayern Munich, the cheapest",  scene: season_ticket, cam: none}
+  - {at: "costs €180",                    scene: season_ticket, cam: push}
+  - {at: "or about €10.59",                 scene: per_game, cam: none}
+  - {at: "And the grounds are full.",       scene: grounds_full, cam: none, sfx: whoosh}
+  - {at: "The Bundesliga averaged",         scene: avg_crowd, cam: none}
+  - {at: "tickets per match",             scene: avg_crowd, cam: push}
+  - {at: "with stadiums 96.1%",             scene: avg_crowd, cam: none}
+  - {at: "At Dortmund, almost",             scene: dortmund_80k}
+  - {at: "many of them standing",           scene: yellow_wall, cam: push}
+  - {at: "Now, your first reaction",        scene: fortune_table, cam: none, sfx: whoosh}
+  - {at: "And in a narrow sense",           scene: maybe_they_are}
+  - {at: "But football supporters",         scene: not_customers, cam: none}
+  - {at: "They're also part",               scene: part_of_product}
+  - {at: "A match played in front",         scene: full_vs_empty, cam: none}
+  - {at: "is a completely different",       scene: full_vs_empty, cam: none}
+  - {at: "That atmosphere is what",         scene: broadcasters_pay, cam: none}
+  - {at: "It's what sponsors",              scene: sponsors_next, cam: none}
+  - {at: "And a child who",                 scene: child_today, cam: none}
+  - {at: "is the season-ticket holder",     scene: tomorrow, cam: none}
+  - {at: "So German clubs aren't refusing", scene: choosing_how, sfx: whoosh}
+  - {at: "They're choosing",              scene: choosing_how, cam: push}
+  - {at: "To be clear, 50+1",               scene: not_prices, cam: none}
+  - {at: "Stadium sizes",                   scene: many_factors, cam: none}
+  - {at: "supporter groups",              scene: many_factors, cam: push}
+  - {at: "But clubs that answer",           scene: think_twice, cam: none}
+  - {at: "before doubling",                 scene: think_twice, cam: push}
+  # ================= PART 4 — relegation
+  - {at: "But the real test",               scene: when_winning, cam: none, sfx: whoosh}
+  - {at: "It's what happens when everything", scene: goes_wrong, cam: none}
+  - {at: "Hamburg had played",              scene: hamburg_ever}
+  - {at: "Then, in 2018",                   scene: hamburg_down, cam: none}
+  - {at: "They stayed in the second",       scene: seven_seasons, cam: none}
+  - {at: "before finally coming",         scene: seven_seasons, cam: push}
+  - {at: "Schalke, one of the biggest",     scene: schalke_down}
+  - {at: "And in the twenty twenty-five to twenty-six season, they averaged", scene: schalke_61k, cam: none}
+  - {at: "they averaged more than 61,000",  scene: schalke_61k, cam: push}
+  - {at: "That tells you something",        scene: something_important, sfx: whoosh}
+  - {at: "In Germany, relegation hurts.",   scene: relegation_hurts, cam: none}
+  - {at: "But it doesn't wipe out",         scene: identity_stays, cam: none}
+  - {at: "And the numbers show it.",        scene: numbers_show}
+  - {at: "In the twenty twenty-four to twenty-five season, Germany's second", scene: second_revenue, cam: none}
+  - {at: "second division generated",     scene: second_revenue, cam: push}
+  - {at: "and 15 of its 18",                scene: fifteen_of_18, cam: none}
+  - {at: "The following season, it sold",   scene: tickets_87, cam: none}
+  - {at: "an average of 28,386",            scene: tickets_87, cam: push}
+  - {at: "That's an extraordinary number",  scene: envy, cam: none}
+  - {at: "Most football leagues",           scene: envy, cam: push}
+  - {at: "The structure helps",             scene: two_up_two_down, cam: none, sfx: whoosh}
+  - {at: "Then the team that finishes",     scene: relegation_playoff, cam: none}
+  - {at: "plays the team",                  scene: relegation_playoff, cam: none}
+  - {at: "It adds drama",                   scene: drama_tv, cam: none}
+  - {at: "None of this makes",              scene: not_painless}
+  - {at: "Schalke are proof",               scene: schalke_debt, cam: none}
+  - {at: "What the system does",            scene: fail_and_matter, cam: push}
+  # ================= PART 5 — the licence, the money, the sharing
+  - {at: "But full stadiums",               scene: not_healthy, cam: none, sfx: whoosh}
+  - {at: "Plenty of football clubs",        scene: sell_out_lose, cam: none}
+  - {at: "Germany's next line",             scene: line_of_defence, cam: none}
+  - {at: "Before a club can play",          scene: needs_licence, cam: none}
+  - {at: "And to get one",                  scene: prove_afford}
+  - {at: "Imagine a club planning",         scene: spend_heavily, cam: none, sfx: whoosh}
+  - {at: "Before it's allowed",             scene: show_accounts, cam: none}
+  - {at: "its cash forecasts",              scene: show_accounts, cam: push}
+  - {at: "The league can attach",           scene: conditions, cam: none}
+  - {at: "or refuse the licence",         scene: conditions, cam: push}
+  - {at: "And it keeps watching",           scene: keeps_watching, cam: none}
+  - {at: "German football learned",         scene: hard_way, sfx: whoosh}
+  - {at: "In 2002, KirchMedia",             scene: kirch_collapse, cam: none}
+  - {at: "collapsed, putting",              scene: kirch_collapse, cam: none}
+  - {at: "a year in doubt",                 scene: kirch_collapse, cam: push}
+  - {at: "The licence doesn't make",        scene: not_bulletproof, cam: none, sfx: whoosh}
+  - {at: "Insolvencies still happen",       scene: insolvencies, cam: none}
+  - {at: "But it makes it much harder",     scene: no_gamble, cam: none}
+  - {at: "And the results are hard",        scene: results, sfx: whoosh}
+  - {at: "According to Deloitte",           scene: deloitte_43, cam: none}
+  - {at: "made around €4.3",              scene: deloitte_43, cam: none}
+  - {at: "not counting player",             scene: deloitte_43, cam: none}
+  - {at: "and a record operating",          scene: deloitte_43, cam: push}
+  - {at: "Their wages took up",             scene: wages_54, cam: none}
+  - {at: "In France, it was 80%.",          scene: france_80, cam: none}
+  - {at: "And when Germany's own",          scene: dfl_report, cam: none}
+  - {at: "the scale becomes",               scene: dfl_report, cam: push}
+  - {at: "Together, those 36 clubs",        scene: record_633, cam: none}
+  - {at: "generated a record €6.33",      scene: record_633, cam: push}
+  - {at: "That was one season",             scene: one_season, cam: none}
+  - {at: "so it isn't proof",               scene: one_season, cam: push}
+  - {at: "But Germany is still tightening", scene: tightening, sfx: whoosh}
+  - {at: "On the 3rd of March",             scene: squad_rule_vote, cam: none}
+  - {at: "the clubs unanimously",         scene: squad_rule_vote, cam: push}
+  - {at: "From the twenty twenty-eight",    scene: cap_70, cam: none}
+  - {at: "no more than 70%",                scene: cap_70, cam: push}
+  - {at: "In other words, what you spend",  scene: tied, cam: none}
+  - {at: "has to be tied",                scene: tied, cam: push}
+  - {at: "Then there's how the TV",         scene: tv_money, sfx: whoosh}
+  - {at: "The league sells its domestic",   scene: collective, cam: none}
+  - {at: "and the current deal",           scene: collective, cam: push}
+  - {at: "a year across both",            scene: collective, cam: none}
+  - {at: "Half of that money",              scene: half_equal, cam: none}
+  - {at: "Most of the rest rewards",        scene: results_seasons, cam: none}
+  - {at: "so one bad year",                 scene: results_seasons, cam: push}
+  - {at: "A smaller slice",                 scene: young_and_followers, cam: none}
+  - {at: "and another rewards",             scene: young_and_followers, cam: push}
+  - {at: "And the second division keeps",   scene: fifth, cam: none}
+  - {at: "The idea behind it",              scene: competitors_gone, cam: none, sfx: whoosh}
+  - {at: "A football club belongs",         scene: need_rivals, cam: none}
+  - {at: "where its competitors",           scene: need_rivals, cam: push}
+  - {at: "Bayern can't sell",               scene: no_one_to_play, cam: none}
+  # ================= PART 6 — academies
+  - {at: "But sharing money is only",       scene: half_equation, cam: none, sfx: whoosh}
+  - {at: "Germany also built",              scene: create_talent, cam: none}
+  - {at: "very few can afford",             scene: create_talent, cam: push}
+  - {at: "At Euro 2000",                    scene: euro2000, cam: none, sfx: whoosh}
+  - {at: "It was a national",               scene: rethink, cam: none}
+  - {at: "From 2001",                       scene: academy_rule, cam: none}
+  - {at: "clubs had to", scene: academy_rule, cam: push}
+  - {at: "and the rule soon",               scene: academy_rule, cam: push}
+  - {at: "Since then, clubs have",          scene: academy_billion, cam: none}
+  - {at: "That turned player",              scene: obligation, cam: none}
+  - {at: "Local clubs find",                scene: pipeline_steps, cam: none}
+  - {at: "coach it. First", scene: pipeline_steps, cam: push}
+  - {at: "And those players either",        scene: stars_or_sold, cam: none}
+  - {at: "sold, with the", scene: stars_or_sold, cam: push}
+  - {at: "Florian Wirtz is",                scene: wirtz, sfx: whoosh}
+  - {at: "A product of German",             scene: wirtz_path, cam: none}
+  - {at: "the best players", scene: wirtz_path, cam: push}
+  - {at: "before joining Liverpool",        scene: wirtz_path, cam: push}
+  - {at: "for a fee", scene: wirtz_path, cam: push}
+  - {at: "Jude Bellingham shows",           scene: bellingham, sfx: whoosh}
+  - {at: "Dortmund signed him",             scene: bellingham_path, cam: none}
+  - {at: "and sold him to Real",            scene: bellingham_path, cam: push}
+  - {at: "an initial €103", scene: bellingham_path, cam: push}
+  - {at: "Germany won the World Cup",       scene: world_cup_2014, sfx: whoosh}
+  - {at: "at the height", scene: world_cup_2014, cam: push}
+  - {at: "The academies weren't",           scene: europe_wants, cam: none}
+  - {at: "continued to produce", scene: europe_wants, cam: push}
+  - {at: "And that's the catch.",           scene: the_catch, cam: none, sfx: whoosh}
+  - {at: "Germany has built a system that produces", scene: afford_keep, cam: none}
+  - {at: "The uncomfortable question", scene: afford_keep, cam: push}
+  - {at: "And in 2023, the people",         scene: controversial, cam: none}
+  - {at: "German football came", scene: controversial, cam: push}
+  # ================= PART 7 — the investor vote
+  - {at: "In December 2023",                scene: pe_vote, cam: none, sfx: whoosh}
+  - {at: "bring in a private equity",       scene: pe_vote, cam: push}
+  - {at: "The investor would get",          scene: eight_percent, cam: none}
+  - {at: "In return, the league",           scene: billion_up_front}
+  - {at: "The vote passed",                 scene: vote_24, cam: none}
+  - {at: "The executives had",              scene: execs_argument, cam: none, sfx: whoosh}
+  - {at: "build digital products",          scene: execs_argument, cam: push}
+  - {at: "It wasn't a reckless",            scene: not_reckless}
+  - {at: "But the fans saw it",             scene: fans_worry, cam: none, sfx: whoosh}
+  - {at: "new kick-off times",              scene: fans_worry, cam: push}
+  - {at: "So they made matches",            scene: tennis_balls, cam: none}
+  - {at: "At ground after", scene: tennis_balls, cam: push}
+  - {at: "they threw tennis balls",         scene: tennis_balls, cam: push}
+  - {at: "Some games were held up",         scene: held_up, cam: none}
+  - {at: "Then there was Hannover",         scene: hannover, sfx: whoosh}
+  - {at: "The club's members had",          scene: kind_instructed, cam: none}
+  - {at: "Martin Kind, to vote",            scene: kind_instructed, cam: push}
+  - {at: "He refused to say",               scene: refused_say, cam: none}
+  - {at: "But many suspected",              scene: over_the_line, cam: none}
+  - {at: "and that his vote",               scene: over_the_line, cam: push}
+  - {at: "If that was true",                scene: rule_ignored, cam: none}
+  - {at: "to protect members", scene: rule_ignored, cam: push}
+  - {at: "in the most important",           scene: rule_ignored, cam: push}
+  - {at: "By February 2024",                scene: cvc_only, cam: none, sfx: whoosh}
+  - {at: "a private equity", scene: cvc_only, cam: push}
+  - {at: "was the only remaining",          scene: cvc_only, cam: push}
+  - {at: "On the 21st of February",         scene: walked_away, cam: none}
+  - {at: "league gave up", scene: walked_away, cam: push}
+  - {at: "France had made",                 scene: france_opposite, sfx: whoosh}
+  - {at: "In 2022, its league",             scene: france_cvc, cam: none}
+  - {at: "to the same private equity",      scene: france_cvc, cam: push}
+  - {at: "On the 8th of December",          scene: ligue1_300, cam: none}
+  - {at: "France announced its", scene: ligue1_300, cam: push}
+  - {at: "Ligue 1's rights",                scene: ligue1_300, cam: push}
+  - {at: "million a season", scene: ligue1_300, cam: push}
+  - {at: "Germany's domestic agreement",    scene: de_vs_fr, cam: none}
+  - {at: "both of its", scene: de_vs_fr, cam: push}
+  - {at: "To be fair, those are",           scene: control_income, cam: none}
+  - {at: "different deals, and", scene: control_income, cam: push}
+  - {at: "But it shows why",                scene: control_income, cam: push}
+  - {at: "can matter so", scene: control_income, cam: push}
+  - {at: "In most industries",              scene: supporters_stopped, cam: none}
+  - {at: "In Germany, football supporters", scene: supporters_stopped, cam: push}
+  - {at: "billion-euro decision from", scene: supporters_stopped, cam: push}
+  - {at: "If you want more stories",        scene: mid_cta, cam: none, sfx: whoosh}
+  - {at: "genuinely helps. Now,", scene: mid_cta, cam: push}
+  # ================= PARTS 9–11 — the problems, the review, the ending
+  - {at: "Now, all of this makes",          scene: simply_copy, cam: none, sfx: whoosh}
+  - {at: "Except there's a problem.",       scene: problems, cam: none}
+  - {at: "And the biggest one",             scene: biggest_munich}
+  - {at: "Bayern won the Bundesliga every", scene: eleven_years, cam: none}
+  - {at: "Bayer Leverkusen finally",        scene: leverkusen_2024, cam: none}
+  - {at: "2024, without losing", scene: leverkusen_2024, cam: push}
+  - {at: "Bayern simply won",               scene: next_two, cam: none}
+  - {at: "to twenty-six season,", scene: next_two, cam: push}
+  - {at: "Off the pitch",                   scene: bayern_money, cam: none}
+  - {at: "in revenue, with", scene: bayern_money, cam: push}
+  - {at: "Bayern didn't need",              scene: no_billionaire, cam: none}
+  - {at: "It comes from decades",           scene: bayern_sources, cam: none}
+  - {at: "sponsors and a", scene: bayern_sources, cam: push}
+  - {at: "And that's the irony.",           scene: irony_inside, cam: none, sfx: whoosh}
+  - {at: "And by making it harder",         scene: harder_to_catch, cam: none}
+  - {at: "50+1 may also", scene: harder_to_catch, cam: push}
+  - {at: "That doesn't mean the rule",      scene: not_caused, cam: none}
+  - {at: "But a system that protects",      scene: protects_top, cam: none}
+  - {at: "disruption can also", scene: protects_top, cam: push}
+  - {at: "The second problem",              scene: money_abroad, cam: pull, sfx: whoosh}
+  - {at: "At home, the Bundesliga's",       scene: home_vs_abroad, cam: none}
+  - {at: "The league's international",      scene: intl_bars, cam: none}
+  - {at: "the twenty twenty-five", scene: intl_bars, cam: push}
+  - {at: "year from its", scene: intl_bars, cam: push}
+  - {at: "England has the global",          scene: england_has, cam: none}
+  - {at: "marketing and some", scene: england_has, cam: push}
+  - {at: "Germany has to balance",          scene: balance_traditions}
+  - {at: "against a product", scene: balance_traditions, cam: push}
+  - {at: "And that financial gap",          scene: gap_keep, cam: none}
+  - {at: "Germany’s most talented", scene: gap_keep, cam: push}
+  - {at: "Wirtz's move to Liverpool",       scene: wirtz_move}
+  - {at: "It's also the problem",           scene: problem_stays, cam: none}
+  - {at: "deal was meant", scene: problem_stays, cam: push}
+  - {at: "And the third problem",           scene: third_problem, cam: none, sfx: whoosh}
+  - {at: "Bayer Leverkusen and Wolfsburg",  scene: company_clubs, cam: none}
+  - {at: "Volkswagen, because both", scene: company_clubs, cam: push}
+  - {at: "RB Leipzig follows",              scene: leipzig_members, cam: none}
+  - {at: "say its tight", scene: leipzig_members, cam: push}
+  - {at: "Hannover showed",                 scene: tug_of_war, cam: none}
+  - {at: "man running its", scene: tug_of_war, cam: push}
+  - {at: "Hoffenheim went",                 scene: hopp_hands_back, cam: none}
+  - {at: "voting control back", scene: hopp_hands_back, cam: push}
+  - {at: "On the 12th of August",           scene: kartellamt, cam: none, sfx: whoosh}
+  - {at: "2026, Germany’s competition", scene: kartellamt, cam: push}
+  - {at: "Bundeskartellamt, finished an", scene: kartellamt, cam: push}
+  - {at: "It accepted that",                scene: permissible}
+  - {at: "But it has to be applied",        scene: apply_consistently, cam: none}
+  - {at: "dealing with the", scene: apply_consistently, cam: push}
+  - {at: "membership and with", scene: apply_consistently, cam: push}
+  - {at: "On the 3rd of December",          scene: keep_vote, cam: none}
+  - {at: "2026, the clubs", scene: keep_vote, cam: push}
+  - {at: "30 in favour,", scene: keep_vote, cam: push}
+  - {at: "The league plans",                scene: may_2027}
+  - {at: "May 2027. So", scene: may_2027, cam: push}
+  - {at: "So the system that defines",      scene: rebuilt, cam: none}
+  - {at: "Germany hasn't discovered",       scene: priorities, cam: none, sfx: whoosh}
+  - {at: "It has discovered", scene: priorities, cam: push}
+  - {at: "And every priority",              scene: comes_with_price, cam: none}
+  - {at: "The Bundesliga hasn't eliminated", scene: inequality, cam: none}
+  - {at: "It hasn't stopped",               scene: still_leaving, cam: none}
+  - {at: "And it certainly",                scene: bayern_winning}
+  - {at: "But it has managed",              scene: protect_something, cam: none}
+  - {at: "harder to protect", scene: protect_something, cam: push}
+  - {at: "The idea that a club",            scene: belongs, cam: none}
+  - {at: "Germany's football system isn't", scene: money_on_leash, cam: none, sfx: whoosh}
+  - {at: "around deciding what", scene: money_on_leash, cam: push}
+  - {at: "And perhaps the most",            scene: billions_not, cam: none}
+  - {at: "It's that a supporter",           scene: twelve_euros, cam: push}
+  - {at: "part of that", scene: twelve_euros, cam: push}
+  - {at: "In modern football",              scene: greatest, cam: pull}

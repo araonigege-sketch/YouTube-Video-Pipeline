@@ -1,0 +1,1688 @@
+{
+ "batchcomplete": "",
+ "query": {
+  "normalized": [
+   {
+    "from": "2._Bundesliga",
+    "to": "2. Bundesliga"
+   },
+   {
+    "from": "RB_Leipzig",
+    "to": "RB Leipzig"
+   },
+   {
+    "from": "Liverpool_F.C.",
+    "to": "Liverpool F.C."
+   },
+   {
+    "from": "Real_Madrid_CF",
+    "to": "Real Madrid CF"
+   },
+   {
+    "from": "Birmingham_City_F.C.",
+    "to": "Birmingham City F.C."
+   },
+   {
+    "from": "UEFA_Euro_2000",
+    "to": "UEFA Euro 2000"
+   },
+   {
+    "from": "Yellow_Wall",
+    "to": "Yellow Wall"
+   },
+   {
+    "from": "Deutsche_Fu\u00dfball_Liga",
+    "to": "Deutsche Fu\u00dfball Liga"
+   }
+  ],
+  "redirects": [
+   {
+    "from": "Deutsche Fu\u00dfball Liga",
+    "to": "Bundesliga-Gruppe"
+   }
+  ],
+  "pages": {
+   "-1": {
+    "ns": 0,
+    "title": "Yellow Wall",
+    "missing": ""
+   },
+   "3475875": {
+    "pageid": 3475875,
+    "ns": 0,
+    "title": "2. Bundesliga",
+    "images": [
+     {
+      "ns": 6,
+      "title": "File:2. Bundesliga logo.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Clp 20090708 Alte F\u00f6rsterei Er\u00f6ffnungsspiel 3.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Commons-logo.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Bosnia and Herzegovina.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Germany.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Greece.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Spain.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Germany adm location map.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Red pog.svg"
+     }
+    ]
+   },
+   "185196": {
+    "pageid": 185196,
+    "ns": 0,
+    "title": "Birmingham City F.C.",
+    "images": [
+     {
+      "ns": 6,
+      "title": "File:BeauBrummie.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:BirminghamCityFC League Performance.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Birmingham City Away (2011).JPG"
+     },
+     {
+      "ns": 6,
+      "title": "File:Birmingham City FC logo.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Birmingham City trophy cabinet.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Commons-logo.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Argentina.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Austria.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Canada (Pantone).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Colombia.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Denmark.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of England.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Germany.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Jamaica.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Japan.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Nigeria.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Scotland.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of South Korea.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Spain.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Zimbabwe.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of the United States.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit body.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit body birmingham2627a.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit body birmingham2627h.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit body birmingham2627t.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit body whiteleftsash.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit left arm.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit left arm birmingham2627a.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit left arm birmingham2627h.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit left arm birmingham2627t.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit right arm.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit right arm birmingham2627a.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit right arm birmingham2627h.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit right arm birmingham2627t.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit shorts.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit shorts birmingham2627a.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit shorts birmingham2627t.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit shorts nor26h.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit socks birmingham2627hl.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit socks long.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Semi-protection-shackle.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:SmallHeath1893.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Soccerball current event.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:St Andrew's Stadium League Attendances.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:St Andrews Birmingham City Main Stand.JPG"
+     },
+     {
+      "ns": 6,
+      "title": "File:Steve Bruce pre-season Germany 2004.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Symbol category class.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Symbol support vote.svg"
+     }
+    ]
+   },
+   "686142": {
+    "pageid": 686142,
+    "ns": 0,
+    "title": "Bundesliga",
+    "images": [
+     {
+      "ns": 6,
+      "title": "File:Arena Auf Schalke hosting Schalke 04 vs Dortmund in 2009.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Auswahl der Bundesligavereine 1963-64.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Borussia Dortmund Hannover 96.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Bundesliga logo (2017).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Commons-logo.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:De-Bundesliga.ogg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Elia son.JPG"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Germany.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Poland.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Frankfurt stadium.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Gerd M\u00fcller c1973 (cropped).jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Germany adm location map.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Oliver Kahn of Munich, September 2, 2008.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Pressekonferenz Tag der Legenden 2014 (32).jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Red pog.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:SC Freiburg vs FSVMainz 17 ao\u00fbt 2013 60.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Star full.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Symbol category class.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:War flag of Peru.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Westfalenhalle 1 Dortmund.JPG"
+     }
+    ]
+   },
+   "18119": {
+    "pageid": 18119,
+    "ns": 0,
+    "title": "Liverpool F.C.",
+    "images": [
+     {
+      "ns": 6,
+      "title": "File:2005 European Champion Clubs' Cup (cropped).jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:2009-3-14 ManUtd vs LFC Red Card Vidic.JPG"
+     },
+     {
+      "ns": 6,
+      "title": "File:Andoni Iraola Liverpool FC 20261103 (3).JPG"
+     },
+     {
+      "ns": 6,
+      "title": "File:Anfield Stadium Tour (51929932381).jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Bob Paisley statue, Anfield 2.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Commons-logo.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Cscr-featured.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:FA Cup trophy displayed in Liverpool museum.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Argentina.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Austria.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Belgium.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Belgium (civil).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Brazil.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of England.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Finland.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of France.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of France (1974\u20132020).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Georgia.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Germany.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Greece.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Hungary.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Ireland.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Italy.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Italy (2003\u20132006).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Japan.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Northern Ireland (1953\u20131972).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Portugal (official).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Romania (1965-1989).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Romania (1965\u20131989).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Russia.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Scotland.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Spain.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Spain (1945\u20131977).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Spain (1977\u20131981).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Sweden.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Turkey.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Ukraine.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Uruguay.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Wales.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Wales (1959\u2013present).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Yugoslavia (1946-1992).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Zimbabwe.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of the Czech Republic.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of the Netherlands.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of the Soviet Union.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Hillsborough memorial outside anfield.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Houlding memorial, Liverpool FC 3.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit body.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit body liverpool2627a.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit body liverpool2627h.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit body liverpool2627t.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit left arm.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit left arm liverpool2627a.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit left arm liverpool2627h.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit left arm liverpool2627t.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit right arm.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit right arm liverpool2627a.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit right arm liverpool2627h.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit right arm liverpool2627t.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit shorts.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit shorts liverpool2627a.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit shorts liverpool2627h.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit shorts liverpool2627t.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit socks liverpool2627al.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit socks liverpool2627hl.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit socks liverpool2627tl.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit socks long.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Liverpool 6 ucl trophies.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Liverpool Crest.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Liverpool FC.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Liverpool FC 1892-1896 kit.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Liverpool v Chelsea, 2005.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Mo Salah in UEFA Super Cup 2019.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Panorama of Anfield with new main stand (29676137824).jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Semi-protection-shackle.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Shankly Gates.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Shankly statue out front.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Soccerball current event.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Steven Gerrard in 2014.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Symbol category class.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Ulster Banner.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Wikinews-logo.svg"
+     }
+    ]
+   },
+   "23283354": {
+    "pageid": 23283354,
+    "ns": 0,
+    "title": "RB Leipzig",
+    "images": [
+     {
+      "ns": 6,
+      "title": "File:20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8146.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:20191002 Fu\u00dfball, M\u00e4nner, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0042-2.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:2020-03-10 Fu\u00dfball, M\u00e4nner, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3684 by Stepro.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:2020-03-10 Fu\u00dfball, M\u00e4nner, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3861 by Stepro.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:2022-07-21 Fu\u00dfball, M\u00e4nner,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2029 by Stepro.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Abramovich Chukotka (cropped).jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Austria vs. USA 2013-11-19 (118).jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Commons-logo.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Emil Forsberg - Malm\u00f6 FF - 2013.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:FC Salzburg gegen RasenBallsport Leipzig (Euroleague Gruppenphase F\u00fcnfte Runde) 09.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Argentina.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Austria.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Belgium (civil).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Brazil.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Denmark.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of France.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Germany.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Ghana.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Greece.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Hungary.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of India.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Japan.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Mali.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Morocco.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of North Macedonia.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Norway.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Scotland.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Senegal.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Serbia.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Slovenia (Pantone).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Spain.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Sweden.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of the Democratic Republic of the Congo.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of the Netherlands.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of the United States.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of the United States (23px).png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Georg teigl15.JPG"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit body.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit body rbl2627a.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit body rbl2627hh.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit body rbl2627t.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit left arm.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit left arm rbl2627a.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit left arm rbl2627h.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit left arm rbl2627t.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit right arm.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit right arm rbl2627a.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit right arm rbl2627h.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit right arm rbl2627t.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit shorts.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit shorts rbl2627a.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit shorts rbl2627h.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit shorts rbl2627t.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit socks long.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit socks rbl2627al.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit socks rbl2627tl.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Leipzig stadium.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:RB Leipzig 2014 logo.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:RB Leipzig vs. FC Liefering (Testspiel 9. August 2016) 23.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Ralf Rangnick 2011 2.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Ralph Hasenh\u00fcttl (2016).jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Soccerball current event.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Symbol category class.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Trainingszentrum RB Leipzig.jpg"
+     }
+    ]
+   },
+   "26413": {
+    "pageid": 26413,
+    "ns": 0,
+    "title": "Real Madrid CF",
+    "images": [
+     {
+      "ns": 6,
+      "title": "File:25th Laureus World Sports Awards - Red Carpet - Florentino P\u00e9rez - 240422 194826 (cropped).jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Basketball pictogram.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Beckham zidane.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Bernabeu en un Madrid-Atleti.JPG"
+     },
+     {
+      "ns": 6,
+      "title": "File:Commons-logo.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Control de Sergio (5628131065).jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Cristiano Ronaldo (163461621).jpeg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Cristiano Ronaldo 4609.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Di stefano real madrid cf (cropped).png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Escudo Real Madrid 1908.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Escudo Real madrid 1931.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Estadio Santiago Bernab\u00e9u 39.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Felicidades al Real Madrid, campe\u00f3n de liga (34014774163).jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Final Champions League 2014 Real Madrid - Atl\u00e9tico de Madrid (14081181609).jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Argentina.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Australia (converted).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Belgium.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Belgium (civil).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Brazil.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Brazil (1960\u20131968).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Brazil (1968\u20131992).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Croatia.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of C\u00f4te d'Ivoire.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Denmark.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of England.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Europe.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of France.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of France (1974\u20132020).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Germany.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Greece.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Italy.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Italy (2003\u20132006).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Malta.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Morocco.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of New Zealand.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Paraguay (1954-1988).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Paraguay (1954\u20131988).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Portugal (official).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Romania (1965-1989).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Romania (1965\u20131989).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Russia.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Scotland.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of South Africa.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Spain.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Spain (1945\u20131977).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Spain (1977\u20131981).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Sweden.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Turkey.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Ukraine.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Uruguay.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Yugoslavia (1946-1992).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of the Netherlands.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of the People's Republic of China.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of the Soviet Union.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of the United Kingdom.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of the United States.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Football pictogram.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Gareth Bale 2015 (9).jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Guti (4591568690).jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Handball pictogram.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Jos\u00e9 Mourinho 20250206 (1).jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Juli\u00e1n Palacios.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit body.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit body realmadrid2627a.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit body realmadrid2627h.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit body realmadrid2627t.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit body realmadrid2627tA.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit left arm.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit left arm realmadrid2627a.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit left arm realmadrid2627h.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit left arm realmadrid2627t.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit right arm.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit right arm realmadrid2627a.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit right arm realmadrid2627h.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit right arm realmadrid2627t.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit shorts.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit shorts realmadrid2627a.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit shorts realmadrid2627h.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit shorts realmadrid2627t.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit socks long.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit socks realmadrid2627al.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit socks realmadrid2627hl.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Kit socks realmadrid2627tl.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Madrid C.F. 1905-06.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Madrid FC first team.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Ofrenda de la Liga y la Champions-57-L.Mill\u00e1n (52109310843).jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Raul Gonzalez 10mar2007.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Real Madrid.ogg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Real Madrid (1964).jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Real Madrid - Bar\u00e7a (3495454182).jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Real Madrid CF.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Real Madrid Club de F\u00fatbol league performance 1929-present.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Real Madrid vs Bayern Munich.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Real emblem.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Real emblem 5.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Rugby pictogram.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Rugby union pictogram.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Santiago Bernab\u00e9u Stadium, September 2014 07.JPG"
+     },
+     {
+      "ns": 6,
+      "title": "File:Semi-protection-shackle.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Shahter-Reak M 2015 (10).jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Sharif El-Far 1960.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Soccer Field Transparant.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Soccer ball.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Soccerball current event.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Symbol category class.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Training Real Madrid in Amsterdam, Amancio, Bestanddeelnr 926-3299.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:UEFA Champions League Final Cardiff 2017.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Volleyball (indoor) pictogram.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Volleyball pictogram.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Wikinews-logo.svg"
+     }
+    ]
+   },
+   "532125": {
+    "pageid": 532125,
+    "ns": 0,
+    "title": "UEFA Euro 2000",
+    "images": [
+     {
+      "ns": 6,
+      "title": "File:Amsterdam Arena Roof Open.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Belgium location map.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Bruges Jan Breydel Stadium 1.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Commons-logo.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Euro2000mascot.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Euro 2000.png"
+     },
+     {
+      "ns": 6,
+      "title": "File:Euro 2000 ball.JPG"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Austria.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Belarus (1995\u20132012).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Belgium (civil).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Bulgaria.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Denmark.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Egypt.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of England.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of France.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of France (1974\u20132020).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Germany.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Greece.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Ireland.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Italy.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Mali.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Malta.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Norway.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Portugal (official).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Romania.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Scotland.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Serbia and Montenegro (1992\u20132006).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Slovakia.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Slovenia (Pantone).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Spain.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Sweden.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Switzerland (Pantone).svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of Turkey.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of the Czech Republic.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Flag of the Netherlands.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Gelredome Binnenkant.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Italy - France, 2 July 2000.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Netherlands location map.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:OOjs UI icon edit-ltr-progressive.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Philips Stadion.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Red card.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Red pog.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Rotterdam De Kuip 2.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Soccerball-red with shade.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Soccerball shad check.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Soccerball shade.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Soccerball shade cross.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Soccerball shade gold.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Stade Roi Baudouin.JPG"
+     },
+     {
+      "ns": 6,
+      "title": "File:Stade du pays de Charleroi 1.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Standard liege kaerjeng02.jpg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Symbol category class.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:UEFA Euro 2000 logo.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Yellow-red card.svg"
+     },
+     {
+      "ns": 6,
+      "title": "File:Yellow card.svg"
+     }
+    ]
+   },
+   "18859190": {
+    "pageid": 18859190,
+    "ns": 0,
+    "title": "Bundesliga-Gruppe",
+    "images": [
+     {
+      "ns": 6,
+      "title": "File:Bundesliga-gruppe logo (2026).png"
+     }
+    ]
+   }
+  }
+ }
+}

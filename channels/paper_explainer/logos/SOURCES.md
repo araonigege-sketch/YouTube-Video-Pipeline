@@ -34,3 +34,27 @@ Use them unaltered (no recolouring or distortion); keep them small on kits and a
 | ussoccer.svg / .png | https://commons.wikimedia.org/wiki/File:United_States_Soccer_Federation_logo.svg |
 
 Added for Football Telly ep. 2 (American soccer), 2026-12-16. Crests from English Wikipedia are non-free logos used editorially to identify the club or body (owner decision).
+
+Added for Football Telly ep. 3 (Bundesliga), 2026-12-17:
+
+| file | source |
+|---|---|
+| adidas.svg / .png | https://commons.wikimedia.org/wiki/File:Adidas_2022_logo.svg |
+| allianz.svg / .png | https://commons.wikimedia.org/wiki/File:Allianz.svg |
+| audi.svg / .png | https://commons.wikimedia.org/wiki/File:Audi-Logo_2016.svg |
+| bayer.svg / .png | https://commons.wikimedia.org/wiki/File:Logo_Bayer.svg |
+| bayern.svg / .png | https://commons.wikimedia.org/wiki/File:FC_Bayern_München_logo_(2024).svg |
+| birmingham.svg / .png | https://en.wikipedia.org/wiki/File:Birmingham_City_FC_logo.svg |
+| bundesliga.svg / .png | https://en.wikipedia.org/wiki/File:Bundesliga_logo_(2017).svg |
+| bundesliga2.svg / .png | https://en.wikipedia.org/wiki/File:2._Bundesliga_logo.svg |
+| dortmund.svg / .png | https://commons.wikimedia.org/wiki/File:Borussia_Dortmund_logo.svg |
+| hamburg.svg / .png | https://commons.wikimedia.org/wiki/File:Hamburger_SV_logo.svg |
+| hannover.svg / .png | https://commons.wikimedia.org/wiki/File:Hannover_96_Logo.svg |
+| hoffenheim.svg / .png | https://commons.wikimedia.org/wiki/File:Logo_TSG_Hoffenheim.svg |
+| leipzig.svg / .png | https://en.wikipedia.org/wiki/File:RB_Leipzig_2014_logo.svg |
+| liverpool.svg / .png | https://en.wikipedia.org/wiki/File:Liverpool_FC.svg |
+| realmadrid.svg / .png | https://en.wikipedia.org/wiki/File:Real_Madrid_CF.svg |
+| schalke.svg / .png | https://commons.wikimedia.org/wiki/File:FC_Schalke_04_Logo.svg |
+| volkswagen.svg / .png | https://commons.wikimedia.org/wiki/File:Volkswagen_logo_2019.svg |
+| wolfsburg.svg / .png | https://commons.wikimedia.org/wiki/File:VfL_Wolfsburg_logo_2026.svg |
+| euro2000.svg / .png | https://en.wikipedia.org/wiki/File:UEFA_Euro_2000_logo.svg |

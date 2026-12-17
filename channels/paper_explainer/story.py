@@ -381,3 +381,10 @@ def flag_sa(w=180, h=120):
 
 def flag_id(w=180, h=120):
     return p.flag(("#C8202F", WHITE), w, h, vertical=False)
+
+
+def flag_de(w=180, h=120):
+    return (f'<rect x="{-w / 2}" y="{-h / 2}" width="{w}" height="{h / 3:.1f}" fill="#22282C"/>'
+            f'<rect x="{-w / 2}" y="{-h / 6:.1f}" width="{w}" height="{h / 3:.1f}" fill="#C8202F"/>'
+            f'<rect x="{-w / 2}" y="{h / 6:.1f}" width="{w}" height="{h / 3:.1f}" fill="#F2C511"/>'
+            f'<rect x="{-w / 2}" y="{-h / 2}" width="{w}" height="{h}" fill="none" {S} stroke-width="4"/>')

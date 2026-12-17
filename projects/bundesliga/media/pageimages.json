@@ -1,0 +1,383 @@
+{
+ "batchcomplete": "",
+ "query": {
+  "redirects": [
+   {
+    "from": "KirchMedia",
+    "to": "Kirch Group"
+   },
+   {
+    "from": "Bundeskartellamt",
+    "to": "Federal Cartel Office"
+   },
+   {
+    "from": "Deutsche Fu\u00dfball Liga",
+    "to": "Bundesliga-Gruppe"
+   }
+  ],
+  "pages": {
+   "-1": {
+    "ns": 0,
+    "title": "Yellow Wall",
+    "missing": ""
+   },
+   "3475875": {
+    "pageid": 3475875,
+    "ns": 0,
+    "title": "2. Bundesliga"
+   },
+   "656933": {
+    "pageid": 656933,
+    "ns": 0,
+    "title": "2014 FIFA World Cup"
+   },
+   "240028": {
+    "pageid": 240028,
+    "ns": 0,
+    "title": "Adidas",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Adidas_2022_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 512,
+     "height": 304
+    },
+    "pageimage": "Adidas_2022_logo.svg"
+   },
+   "19614638": {
+    "pageid": 19614638,
+    "ns": 0,
+    "title": "Allianz",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Wzwz_schwabing_26_allianz_building.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 3264,
+     "height": 2448
+    },
+    "pageimage": "Wzwz_schwabing_26_allianz_building.JPG"
+   },
+   "1363716": {
+    "pageid": 1363716,
+    "ns": 0,
+    "title": "Allianz Arena",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Allianz_Arena_2008-02-09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 3840,
+     "height": 2160
+    },
+    "pageimage": "Allianz_Arena_2008-02-09.jpg"
+   },
+   "439117": {
+    "pageid": 439117,
+    "ns": 0,
+    "title": "Arena AufSchalke",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/8/85/Veltins_Arena_by_Arne_Mueseler.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 2982,
+     "height": 2456
+    },
+    "pageimage": "Veltins_Arena_by_Arne_Mueseler.jpg"
+   },
+   "848": {
+    "pageid": 848,
+    "ns": 0,
+    "title": "Audi",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Das_Audi_Forum_Ingolstadt.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 4405,
+     "height": 2981
+    },
+    "pageimage": "Das_Audi_Forum_Ingolstadt.JPG"
+   },
+   "1008667": {
+    "pageid": 1008667,
+    "ns": 0,
+    "title": "BayArena",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Bayarena_Leverkusen_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 4978,
+     "height": 2797
+    },
+    "pageimage": "Bayarena_Leverkusen_2020.jpg"
+   },
+   "23748305": {
+    "pageid": 23748305,
+    "ns": 0,
+    "title": "Bayer",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Logo_Bayer.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 1000,
+     "height": 1000
+    },
+    "pageimage": "Logo_Bayer.svg"
+   },
+   "502005": {
+    "pageid": 502005,
+    "ns": 0,
+    "title": "Bayer 04 Leverkusen"
+   },
+   "185196": {
+    "pageid": 185196,
+    "ns": 0,
+    "title": "Birmingham City F.C."
+   },
+   "331715": {
+    "pageid": 331715,
+    "ns": 0,
+    "title": "Borussia Dortmund",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/6/67/Borussia_Dortmund_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 512,
+     "height": 512
+    },
+    "pageimage": "Borussia_Dortmund_logo.svg"
+   },
+   "686142": {
+    "pageid": 686142,
+    "ns": 0,
+    "title": "Bundesliga"
+   },
+   "4504070": {
+    "pageid": 4504070,
+    "ns": 0,
+    "title": "CVC Capital Partners",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Trenton_Square%2C_St_Helier%2C_Jersey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 6000,
+     "height": 4000
+    },
+    "pageimage": "Trenton_Square,_St_Helier,_Jersey.jpg"
+   },
+   "586015": {
+    "pageid": 586015,
+    "ns": 0,
+    "title": "Deloitte"
+   },
+   "7943611": {
+    "pageid": 7943611,
+    "ns": 0,
+    "title": "Dietmar Hopp",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Dietmar_Hopp_-_2019103002739_2019-04-12_Radio_Regenbogen_Award_2019_-_Sven_-_1D_X_MK_II_-_0891_-_B70I7089_b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 1342,
+     "height": 1782
+    },
+    "pageimage": "Dietmar_Hopp_-_2019103002739_2019-04-12_Radio_Regenbogen_Award_2019_-_Sven_-_1D_X_MK_II_-_0891_-_B70I7089_b.jpg"
+   },
+   "172326": {
+    "pageid": 172326,
+    "ns": 0,
+    "title": "FC Bayern Munich",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/8/8d/FC_Bayern_M%C3%BCnchen_logo_%282024%29.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 850,
+     "height": 850
+    },
+    "pageimage": "FC_Bayern_M\u00fcnchen_logo_(2024).svg"
+   },
+   "410348": {
+    "pageid": 410348,
+    "ns": 0,
+    "title": "FC Schalke 04",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/6/6d/FC_Schalke_04_Logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 512,
+     "height": 512
+    },
+    "pageimage": "FC_Schalke_04_Logo.svg"
+   },
+   "1248592": {
+    "pageid": 1248592,
+    "ns": 0,
+    "title": "FIFA Club World Cup",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/4/4e/FIFA_Club_World_Cup_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 150,
+     "height": 145
+    },
+    "pageimage": "FIFA_Club_World_Cup_logo.svg"
+   },
+   "63996605": {
+    "pageid": 63996605,
+    "ns": 0,
+    "title": "Florian Wirtz",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/7/70/Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 1204,
+     "height": 1838
+    },
+    "pageimage": "Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181_(cropped).jpg"
+   },
+   "250204": {
+    "pageid": 250204,
+    "ns": 0,
+    "title": "Germany national football team"
+   },
+   "535879": {
+    "pageid": 535879,
+    "ns": 0,
+    "title": "Hamburger SV",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Hamburger_SV_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 607,
+     "height": 449
+    },
+    "pageimage": "Hamburger_SV_logo.svg"
+   },
+   "172334": {
+    "pageid": 172334,
+    "ns": 0,
+    "title": "Hannover 96",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Hannover_96_Logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 566,
+     "height": 499
+    },
+    "pageimage": "Hannover_96_Logo.svg"
+   },
+   "61455772": {
+    "pageid": 61455772,
+    "ns": 0,
+    "title": "Jude Bellingham",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/2/23/Jude_Bellingham_England_v_Ghana_23_June_2026-061_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 2666,
+     "height": 4000
+    },
+    "pageimage": "Jude_Bellingham_England_v_Ghana_23_June_2026-061_(cropped).jpg"
+   },
+   "1082929": {
+    "pageid": 1082929,
+    "ns": 0,
+    "title": "Ligue 1",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Logo_Ligue_1_McDonald%27s_2024.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 548,
+     "height": 982
+    },
+    "pageimage": "Logo_Ligue_1_McDonald's_2024.svg"
+   },
+   "18119": {
+    "pageid": 18119,
+    "ns": 0,
+    "title": "Liverpool F.C."
+   },
+   "76168163": {
+    "pageid": 76168163,
+    "ns": 0,
+    "title": "Martin Kind",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/b/b1/2014-10-08_Wirtschaftsmesse_Hannover_2014%2C_%28133%29_Martin_Kind_und_Bernd_B%C3%BChmann_%28cropped_to_Kind%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 710,
+     "height": 913
+    },
+    "pageimage": "2014-10-08_Wirtschaftsmesse_Hannover_2014,_(133)_Martin_Kind_und_Bernd_B\u00fchmann_(cropped_to_Kind).jpg"
+   },
+   "23283354": {
+    "pageid": 23283354,
+    "ns": 0,
+    "title": "RB Leipzig"
+   },
+   "26413": {
+    "pageid": 26413,
+    "ns": 0,
+    "title": "Real Madrid CF"
+   },
+   "4061834": {
+    "pageid": 4061834,
+    "ns": 0,
+    "title": "TSG 1899 Hoffenheim",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Logo_TSG_Hoffenheim.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 537,
+     "height": 641
+    },
+    "pageimage": "Logo_TSG_Hoffenheim.svg"
+   },
+   "532125": {
+    "pageid": 532125,
+    "ns": 0,
+    "title": "UEFA Euro 2000"
+   },
+   "1136635": {
+    "pageid": 1136635,
+    "ns": 0,
+    "title": "VfL Wolfsburg",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/c/c5/VfL_Wolfsburg_logo_2026.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 512,
+     "height": 512
+    },
+    "pageimage": "VfL_Wolfsburg_logo_2026.svg"
+   },
+   "23730245": {
+    "pageid": 23730245,
+    "ns": 0,
+    "title": "Viessmann",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/2/22/Viessmann_in_Freiburg-Hochdorf.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 4711,
+     "height": 3034
+    },
+    "pageimage": "Viessmann_in_Freiburg-Hochdorf.jpg"
+   },
+   "1640212": {
+    "pageid": 1640212,
+    "ns": 0,
+    "title": "Volksparkstadion",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/d/de/RK_1009_9831_Volksparkstadion.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 1800,
+     "height": 1200
+    },
+    "pageimage": "RK_1009_9831_Volksparkstadion.jpg"
+   },
+   "32413": {
+    "pageid": 32413,
+    "ns": 0,
+    "title": "Volkswagen",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Volkswagen_logo_2019.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 512,
+     "height": 512
+    },
+    "pageimage": "Volkswagen_logo_2019.svg"
+   },
+   "32480554": {
+    "pageid": 32480554,
+    "ns": 0,
+    "title": "Westfalenstadion",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/1/13/Signal_iduna_park_stadium_dortmund_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 4284,
+     "height": 2856
+    },
+    "pageimage": "Signal_iduna_park_stadium_dortmund_4.jpg"
+   },
+   "18859190": {
+    "pageid": 18859190,
+    "ns": 0,
+    "title": "Bundesliga-Gruppe"
+   },
+   "11678707": {
+    "pageid": 11678707,
+    "ns": 0,
+    "title": "Federal Cartel Office",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Bundeskartellamt-Logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 161,
+     "height": 104
+    },
+    "pageimage": "Bundeskartellamt-Logo.svg"
+   },
+   "13991955": {
+    "pageid": 13991955,
+    "ns": 0,
+    "title": "Kirch Group",
+    "original": {
+     "source": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Kirch_Group.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+     "width": 1972,
+     "height": 1690
+    },
+    "pageimage": "Kirch_Group.svg"
+   }
+  }
+ }
+}
