@@ -30,7 +30,7 @@ def ts(t):
 
 
 def clean(html):
-    return re.sub(r"<[^>]+>", "", html or "").strip()
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", html or "")).strip()
 
 
 def main():
