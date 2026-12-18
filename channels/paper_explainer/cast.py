@@ -59,6 +59,13 @@ KITS = {
     "birmingham": dict(shirt="#2F5D9E", pattern=None, pattern_color=None, shorts="#FFFDF7", socks="#2F5D9E", crest=LOGOS / "birmingham.png", name="BIRMINGHAM"),
     "germany": dict(shirt="#FFFDF7", pattern=None, pattern_color=None, shorts="#22282C", socks="#FFFDF7", crest=None, name="GERMANY"),
     "realmadrid_c": dict(shirt="#FFFDF7", pattern=None, pattern_color=None, shorts="#FFFDF7", socks="#FFFDF7", crest=LOGOS / "realmadrid.png", name="REAL MADRID"),
+    # Football Telly ep. 4 (Real Madrid v Barcelona)
+    "barcelona": dict(shirt="#A50044", pattern="stripes", pattern_color="#1F4E9A", shorts="#1F4E9A", socks="#1F4E9A", crest=LOGOS / "barcelona.png", name="FC BARCELONA"),
+    "psg": dict(shirt="#1E2F5C", pattern=None, pattern_color=None, shorts="#1E2F5C", socks="#1E2F5C", crest=LOGOS / "psg.png", name="PSG"),
+    "chelsea": dict(shirt="#1F4FA0", pattern=None, pattern_color=None, shorts="#1F4FA0", socks="#FFFDF7", crest=LOGOS / "chelsea.png", name="CHELSEA"),
+    "atletico": dict(shirt="#FFFDF7", pattern="stripes", pattern_color="#C8202F", shorts="#22385E", socks="#C8202F", crest=LOGOS / "atletico.png", name="ATLÉTICO MADRID"),
+    "rennes": dict(shirt="#C8202F", pattern=None, pattern_color=None, shorts="#22282C", socks="#22282C", crest=LOGOS / "rennes.png", name="RENNES"),
+    "brazil_y": dict(shirt="#F2C511", pattern=None, pattern_color=None, shorts="#1F4FA0", socks="#FFFDF7", crest=None, name="BRAZIL"),
     # Football Telly ep. 2 (American soccer); crests from logos/ when present
     "sacramento": dict(shirt="#B8333B", pattern=None, pattern_color=None, shorts="#22282C", socks="#B8333B", crest=LOGOS / "sacramento.png", name="SACRAMENTO REPUBLIC"),
     "sanjose": dict(shirt="#2F5FA6", pattern=None, pattern_color=None, shorts="#22282C", socks="#2F5FA6", crest=LOGOS / "sanjose.png", name="SAN JOSE"),

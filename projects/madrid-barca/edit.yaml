@@ -1,0 +1,388 @@
+# Why Real Madrid and Barcelona Operate Like Two Completely Different Businesses — Football Telly ep. 4.
+# Hook → theme (after "…the one we watch on the pitch.", owner rule) → story → CTA (owner's script) → outro.
+range: [0, 1342.20]
+inserts:
+  - {at: 63.3, file: intro.mp4}
+end_cta: 3.6
+outro: intro.mp4
+shots:
+  # ================= PART 1 — the hook
+  - {at: 0,                                  scene: two_shops, cam: none}
+  - {at: "They operate in the same",         scene: same_country, cam: none}
+  - {at: "compete in the same market.",      scene: same_country, cam: push}
+  - {at: "They have hundreds",               scene: fans_world, cam: none}
+  - {at: "and both now bring",               scene: fans_world, cam: push}
+  - {at: "Neither has a billionaire",        scene: no_billionaire, cam: none, sfx: whoosh}
+  - {at: "Yet according to the accounts",    scene: accounts_two, cam: none}
+  - {at: "one has €624 million",             scene: accounts_two, cam: push}
+  - {at: "The other has €168",               scene: liabilities, cam: none}
+  - {at: "more in liabilities", scene: liabilities, cam: push}
+  - {at: "That’s a difference",              scene: gap_800, cam: push}
+  - {at: "And here’s where it gets",         scene: interesting, cam: none, sfx: whoosh}
+  - {at: "In 2022, both businesses",         scene: same_firm, cam: none}
+  - {at: "for hundreds of millions",         scene: same_firm, cam: push}
+  - {at: "But what each of them",            scene: handed_over, cam: none}
+  - {at: "tells you almost everything",      scene: handed_over, cam: push}
+  - {at: "These two businesses are",         scene: reveal_clubs, cam: push, sfx: whoosh}
+  - {at: "And their greatest rivalry",       scene: rivalry_pitch, cam: push}
+  # ================= PART 2 — same foundations
+  - {at: "Now, what makes this",             scene: same_foundations, cam: none}
+  - {at: "these two clubs are built",        scene: same_foundations, cam: push}
+  - {at: "In 1990, Spain passed",            scene: law_1990, cam: push, sfx: whoosh}
+  - {at: "Most professional clubs",          scene: become_sad, cam: none}
+  - {at: "with shareholders rather",         scene: become_sad, cam: push}
+  - {at: "Only four clubs",                  scene: only_four, cam: none}
+  - {at: "were allowed to stay",             scene: only_four, cam: push}
+  - {at: "Athletic Club, Osasuna,",          scene: four_map, cam: none}
+  - {at: "So both giants still",             scene: socios, cam: none}
+  - {at: "Members elect the president,",     scene: elect_president, cam: none}
+  - {at: "and the president runs",           scene: elect_president, cam: push}
+  - {at: "That arrangement has one",         scene: consequence, cam: none, sfx: whoosh}
+  - {at: "There’s no billionaire owner",     scene: no_injection, cam: none}
+  - {at: "when things go wrong.",            scene: no_injection, cam: push}
+  - {at: "Whatever either club spends,",     scene: four_ways, cam: none}
+  - {at: "it has to", scene: four_ways, cam: push}
+  - {at: "borrowing, restructuring",         scene: four_ways, cam: push}
+  - {at: "That makes every financial",       scene: every_decision, cam: push}
+  - {at: "And for most of this story,",      scene: two_structures, cam: none}
+  - {at: "two very different leadership",    scene: two_structures, cam: push}
+  - {at: "Florentino Pérez was first",       scene: perez_intro, cam: none, sfx: whoosh}
+  - {at: "and he returned in 2009.",         scene: perez_intro, cam: push}
+  - {at: "He has remained in charge",        scene: perez_continuity, cam: none}
+  - {at: "for projects that take",           scene: perez_continuity, cam: push}
+  - {at: "Barcelona had a very different",   scene: barca_decade, cam: push, sfx: whoosh}
+  - {at: "Josep Maria Bartomeu ran",         scene: bartomeu, cam: none}
+  - {at: "until he resigned",                scene: bartomeu, cam: push}
+  - {at: "Joan Laporta came back",           scene: laporta_bill, cam: none}
+  - {at: "and inherited the bill.",          scene: laporta_bill, cam: push}
+  - {at: "Both clubs face the same",         scene: same_pressure, cam: push, sfx: whoosh}
+  - {at: "Their members expect trophies,",   scene: vote_out, cam: none}
+  - {at: "and they can vote out",            scene: vote_out, cam: push}
+  - {at: "Both compete with clubs",          scene: rivals_owned, cam: none}
+  - {at: "And both have to obey",            scene: laliga_rules, cam: push}
+  - {at: "Yet the same structure",           scene: different_results, cam: none}
+  - {at: "One club couldn’t keep",           scene: messi_mbappe, cam: none}
+  - {at: "while the other made room",        scene: messi_mbappe, cam: push}
+  - {at: "But here’s the twist.",            scene: twist, cam: none, sfx: whoosh}
+  - {at: "It was the club with the weaker",  scene: weaker_wins, cam: none}
+  - {at: "and again in 2026.",               scene: weaker_wins, cam: push}
+  - {at: "So if ownership doesn’t",          scene: look_elsewhere, cam: none}
+  - {at: "And one of the clearest",          scene: disaster, cam: none}
+  - {at: "start is the", scene: disaster, cam: push}
+  - {at: "hit by the same financial",        scene: disaster, cam: push}
+  # ================= PART 3 — the pandemic
+  - {at: "When the pandemic arrived",        scene: pandemic, cam: none, sfx: whoosh}
+  - {at: "and wiped out ticket",             scene: pandemic, cam: push}
+  - {at: "Madrid estimated that",            scene: madrid_cost, cam: none}
+  - {at: "in lost revenue",                  scene: madrid_cost, cam: push}
+  - {at: "So the club cut hard.",            scene: cut_hard, cam: push}
+  - {at: "Players and senior staff",         scene: pay_cuts, cam: none}
+  - {at: "In the twenty twenty to twenty-one season, Madrid", scene: no_signings, cam: none}
+  - {at: "season, Madrid didn’t", scene: no_signings, cam: push}
+  - {at: "while selling several",            scene: no_signings, cam: push}
+  - {at: "It also arranged",                 scene: bank_205, cam: none}
+  - {at: "to protect its cash",              scene: bank_205, cam: push}
+  - {at: "And at the end of that season,",   scene: madrid_profit, cam: push}
+  - {at: "A very small one.",                scene: tiny_profit, cam: push}
+  - {at: "Barcelona reported a loss",        scene: barca_loss, cam: none, sfx: whoosh}
+  - {at: "Now, it would be easy",            scene: blame_covid, cam: none}
+  - {at: "But that loss also included",      scene: write_downs, cam: none}
+  - {at: "and by the club’s own",            scene: write_downs, cam: none}
+  - {at: "it would still have lost",         scene: write_downs, cam: push}
+  - {at: "That’s because the pandemic",      scene: exposed, cam: none}
+  - {at: "didn’t create Barcelona’s", scene: exposed, cam: push}
+  - {at: "When Laporta’s new board",         scene: deloitte_review, cam: none}
+  - {at: "The review found",                 scene: debt_rise, cam: none}
+  - {at: "net financial debt", scene: debt_rise, cam: push}
+  - {at: "to €673 million",                  scene: debt_rise, cam: push}
+  - {at: "Its payroll had risen",            scene: payroll_61, cam: push}
+  - {at: "And once you added up",            scene: total_135, cam: none}
+  - {at: "the total came to",                scene: total_135, cam: push}
+  - {at: "Which brings us to August",        scene: august_2021, cam: push, sfx: whoosh}
+  - {at: "Barcelona and Messi had agreed",   scene: messi_terms, cam: none}
+  - {at: "But the club announced",           scene: couldnt_complete, cam: none}
+  - {at: "because of what it called",        scene: couldnt_complete, cam: push}
+  - {at: "Barcelona didn’t lose Lionel",     scene: world_watching, cam: push}
+  - {at: "It lost him because",              scene: caught_up, cam: none}
+  - {at: "had finally caught", scene: caught_up, cam: push}
+  # ================= PART 4 — transfers and amortisation
+  - {at: "And if you want to understand where", scene: go_back, cam: none, sfx: whoosh}
+  - {at: "of those decisions", scene: go_back, cam: push}
+  - {at: "to the summer Barcelona",          scene: go_back, cam: push}
+  - {at: "In 2017, Neymar left",             scene: neymar_psg, cam: none}
+  - {at: "after his €222 million",           scene: neymar_psg, cam: push}
+  - {at: "Barcelona suddenly had",           scene: fortune, cam: none}
+  - {at: "Ousmane Dembélé arrived",          scene: dembele, cam: push}
+  - {at: "for €105 million.", scene: dembele, cam: push}
+  - {at: "Philippe Coutinho came",           scene: coutinho, cam: push}
+  - {at: "around €120 million.", scene: coutinho, cam: push}
+  - {at: "In 2019, Antoine Griezmann",       scene: griezmann, cam: push}
+  - {at: "Madrid for another", scene: griezmann, cam: push}
+  - {at: "€120 million. Two", scene: griezmann, cam: push}
+  - {at: "Two of those deals",               scene: add_ons, cam: none}
+  - {at: "The issue here isn’t",             scene: not_quality, cam: none, sfx: whoosh}
+  - {at: "It’s what those deals did",        scene: not_quality, cam: push}
+  - {at: "When a club pays €100",            scene: pays_100, cam: none}
+  - {at: "it doesn’t usually record",        scene: pays_100, cam: push}
+  - {at: "It spreads it out,",               scene: spread_out, cam: none}
+  - {at: "every year, for five",             scene: spread_out, cam: push}
+  - {at: "That’s called amortisation.",      scene: amortisation, cam: push}
+  - {at: "And it sits on top",               scene: on_top, cam: none}
+  - {at: "It’s an accounting entry,",        scene: entry_not_payment, cam: none}
+  - {at: "But it means a signing",           scene: stop_helping, cam: none}
+  - {at: "long before it stops",             scene: stop_helping, cam: push}
+  - {at: "Sign several expensive",           scene: lock_in, cam: none}
+  - {at: "and you lock in years",            scene: lock_in, cam: push}
+  - {at: "Madrid’s approach evolved",        scene: madrid_direction, cam: push, sfx: whoosh}
+  - {at: "The club that built its name",     scene: galacticos, cam: none}
+  - {at: "Vinícius Júnior and Rodrygo",      scene: vini_rodrygo, cam: none}
+  - {at: "Eduardo Camavinga arrived",        scene: camavinga, cam: push}
+  - {at: "Players like that can grow",       scene: grow_value, cam: none}
+  - {at: "Madrid still paid big money",      scene: bellingham, cam: none}
+  - {at: "as it did for Jude",               scene: bellingham, cam: push}
+  - {at: "But it also waited",               scene: contracts_run_out, cam: push}
+  - {at: "Antonio Rüdiger arrived",          scene: free_arrivals, cam: none}
+  - {at: "and Kylian Mbappé arrived",        scene: free_arrivals, cam: none}
+  - {at: "both without a conventional",      scene: free_arrivals, cam: push}
+  - {at: "Although a free transfer",         scene: not_free, cam: push, sfx: whoosh}
+  - {at: "Signing bonuses, wages",           scene: bonuses_wages, cam: none}
+  - {at: "And Madrid has made expensive",    scene: madrid_mistakes, cam: push}
+  - {at: "Eden Hazard and Luka",             scene: hazard_jovic, cam: none}
+  - {at: "Jović both arrived", scene: hazard_jovic, cam: push}
+  - {at: "and never came close",             scene: hazard_jovic, cam: push}
+  - {at: "Madrid had expected.", scene: hazard_jovic, cam: push}
+  - {at: "Barcelona, for its part,",         scene: barca_academy, cam: none}
+  - {at: "So this isn’t a story",            scene: not_patient_reckless, cam: none, sfx: whoosh}
+  - {at: "It’s about what a whole",          scene: portfolio, cam: none}
+  - {at: "But buying footballers",           scene: one_way, cam: none}
+  - {at: "In 2022, both of them made",       scene: deals_2022, cam: none}
+  - {at: "even more fascinating",            scene: deals_2022, cam: push}
+  # ================= PART 5 — the Sixth Street deals
+  - {at: "The firm both clubs turned",       scene: sixth_street, cam: push, sfx: whoosh}
+  - {at: "In May 2022, Real Madrid",         scene: madrid_partners, cam: none}
+  - {at: "an events and hospitality",        scene: madrid_partners, cam: push}
+  - {at: "In return for around €360",        scene: bernabeu_rights, cam: none}
+  - {at: "Street got the", scene: bernabeu_rights, cam: push}
+  - {at: "at the rebuilt Bernabéu",          scene: bernabeu_rights, cam: none}
+  - {at: "for 20 years.",                    scene: bernabeu_rights, cam: push}
+  - {at: "The proceeds from those",          scene: split_70_30, cam: none}
+  - {at: "and 30% to its new",               scene: split_70_30, cam: push}
+  - {at: "The idea was to turn",             scene: year_round, cam: none}
+  - {at: "entertainment venue that", scene: year_round, cam: push}
+  - {at: "And Madrid said the money",        scene: any_activity, cam: none}
+  - {at: "A few weeks later,",               scene: barca_deal, cam: none, sfx: whoosh}
+  - {at: "In June 2022, Sixth Street",       scene: tv_10, cam: none}
+  - {at: "for 10% of Barcelona’s",           scene: tv_10, cam: push}
+  - {at: "In July, another",                 scene: tv_25, cam: push}
+  - {at: "increased that share", scene: tv_25, cam: push}
+  - {at: "In total, Barcelona secured",      scene: total_518, cam: none}
+  - {at: "in external capital", scene: total_518, cam: push}
+  - {at: "in exchange for a quarter",        scene: total_518, cam: none}
+  - {at: "over an agreed 25-year",           scene: total_518, cam: push}
+  - {at: "Barcelona needed room",            scene: need_room, cam: none}
+  - {at: "stay competitive, while", scene: need_room, cam: push}
+  - {at: "So it pulled what Laporta",        scene: levers, cam: push}
+  - {at: "They turned the value",            scene: future_now, cam: none}
+  - {at: "and accounting gains", scene: future_now, cam: push}
+  - {at: "The first TV deal alone",          scene: gain_267, cam: none}
+  - {at: "€267 million accounting", scene: gain_267, cam: push}
+  - {at: "helping create the financial",     scene: gain_267, cam: push}
+  - {at: "Think of it like two homeowners",  scene: two_homeowners, cam: none, sfx: whoosh}
+  - {at: "One offers an investor",           scene: restaurant_share, cam: none}
+  - {at: "The other offers an investor",     scene: rent_share, cam: none}
+  - {at: "Both get money straight",          scene: both_get, cam: none}
+  - {at: "But they’re selling very",         scene: different_kinds, cam: push}
+  - {at: "Same investor.",                   scene: same_investor, cam: none, sfx: whoosh}
+  - {at: "One was sharing the proceeds",     scene: build_vs_receive, cam: none}
+  - {at: "The other was selling a portion",  scene: build_vs_receive, cam: push}
+  - {at: "Both were thinking about",         scene: pressure_present, cam: none}
+  - {at: "But only one had the luxury",      scene: pressure_present, cam: push}
+  - {at: "quite as much", scene: pressure_present, cam: push}
+  # ================= PART 6 — levers that didn't work
+  - {at: "And the levers didn’t always",     scene: levers_fail, cam: none, sfx: whoosh}
+  - {at: "In 2022, Barcelona also sold",     scene: barca_vision, cam: none}
+  - {at: "which became known",               scene: barca_vision, cam: push}
+  - {at: "But some of the investors",        scene: didnt_pay, cam: none}
+  - {at: "So in the twenty twenty-three",    scene: vision_loss, cam: none}
+  - {at: "twenty-four season, the", scene: vision_loss, cam: push}
+  - {at: "extraordinary expenses, and", scene: vision_loss, cam: push}
+  - {at: "and it finished the year",         scene: vision_loss, cam: push}
+  - {at: "That’s the risk with this",        scene: look_stronger, cam: none}
+  - {at: "deal. It can", scene: look_stronger, cam: push}
+  - {at: "And if the cash never",            scene: come_down, cam: none}
+  - {at: "the value recorded", scene: come_down, cam: push}
+  - {at: "Then, at the end of 2024,",        scene: vip_seats, cam: none, sfx: whoosh}
+  - {at: "Barcelona agreed deals", scene: vip_seats, cam: push}
+  - {at: "for long-term rights",             scene: vip_seats, cam: push}
+  - {at: "VIP seats in", scene: vip_seats, cam: push}
+  - {at: "Those deals were central",         scene: olmo_victor, cam: none}
+  - {at: "But they became part",             scene: dispute, cam: none}
+  - {at: "over whether the income",          scene: dispute, cam: push}
+  - {at: "In the relevant accounts,",        scene: auditor_70, cam: push}
+  # ================= PART 7 — the stadium bets
+  - {at: "Now, before we conclude",          scene: tomorrow_today, cam: none, sfx: whoosh}
+  - {at: "about tomorrow and", scene: tomorrow_today, cam: push}
+  - {at: "there’s something important",      scene: tomorrow_today, cam: push}
+  - {at: "Both clubs have made an enormous", scene: enormous_bet, cam: none}
+  - {at: "And you can see those bets",       scene: enormous_bet, cam: push}
+  - {at: "Madrid started rebuilding",        scene: bernabeu_rebuild, cam: none}
+  - {at: "2019, with a", scene: bernabeu_rebuild, cam: push}
+  - {at: "and space for concerts,",          scene: bernabeu_rebuild, cam: push}
+  - {at: "Apart from a spell",               scene: kept_playing, cam: none}
+  - {at: "the team kept", scene: kept_playing, cam: push}
+  - {at: "By June 2026, the club had",       scene: invested_141, cam: none}
+  - {at: "€1.41 billion in", scene: invested_141, cam: push}
+  - {at: "And it’s already generating",      scene: more_income, cam: push}
+  - {at: "In the twenty eighteen",           scene: stadium_income, cam: none}
+  - {at: "membership activities brought", scene: stadium_income, cam: push}
+  - {at: "In the twenty twenty-five to twenty-six season, they", scene: stadium_income, cam: push}
+  - {at: "But it’s not a perfect",           scene: short_of_budget, cam: none, sfx: whoosh}
+  - {at: "€363 million was", scene: short_of_budget, cam: push}
+  - {at: "€40 million short", scene: short_of_budget, cam: push}
+  - {at: "And after a run of concerts",      scene: concerts_noise, cam: none}
+  - {at: "led Madrid to suspend",            scene: concerts_noise, cam: push}
+  - {at: "One of the biggest attractions",   scene: complicated, cam: none}
+  - {at: "make money all", scene: complicated, cam: push}
+  - {at: "more complicated than", scene: complicated, cam: push}
+  - {at: "There’s one more detail",          scene: one_more, cam: none, sfx: whoosh}
+  - {at: "Leaving out the stadium",          scene: net_debt_87, cam: none}
+  - {at: "debt was just", scene: net_debt_87, cam: push}
+  - {at: "June 2026. But", scene: net_debt_87, cam: push}
+  - {at: "But that doesn’t mean Madrid",     scene: stadium_loan, cam: none}
+  - {at: "The stadium loan still",           scene: stadium_loan, cam: push}
+  - {at: "Barcelona’s bet came",             scene: harder_time, cam: push, sfx: whoosh}
+  - {at: "In 2023, the club arranged",       scene: espai_barca, cam: none}
+  - {at: "in financing for", scene: espai_barca, cam: push}
+  - {at: "and moved to the Olympic",         scene: espai_barca, cam: push}
+  - {at: "while the work", scene: espai_barca, cam: push}
+  - {at: "The club says playing there",      scene: montjuic_cost, cam: none}
+  - {at: "by more than", scene: montjuic_cost, cam: push}
+  - {at: "It only started its return",       scene: return_campnou, cam: none}
+  - {at: "a partly finished", scene: return_campnou, cam: push}
+  - {at: "The delays kept piling",           scene: delays, cam: none}
+  - {at: "In September 2026, members",       scene: financing_510, cam: none}
+  - {at: "another €510 million", scene: financing_510, cam: push}
+  - {at: "€300 million of it",               scene: financing_510, cam: none}
+  - {at: "that money was", scene: financing_510, cam: push}
+  - {at: "The rest was to be raised",        scene: financing_510, cam: push}
+  - {at: "Under the construction plans",     scene: back_to_montjuic, cam: none}
+  - {at: "2026, Barcelona expected", scene: back_to_montjuic, cam: push}
+  - {at: "Montjuïc while the", scene: back_to_montjuic, cam: push}
+  - {at: "The club was targeting",           scene: target_105k, cam: none}
+  - {at: "stadium during the", scene: target_105k, cam: push}
+  - {at: "And it already has a date",        scene: ucl_2029, cam: none, sfx: whoosh}
+  - {at: "In September 2026,", scene: ucl_2029, cam: push}
+  - {at: "UEFA chose the Camp Nou",          scene: ucl_2029, cam: push}
+  - {at: "So both clubs have invested",      scene: both_invested, cam: none}
+  - {at: "heavily in the", scene: both_invested, cam: push}
+  - {at: "substantial additional income.", scene: both_invested, cam: push}
+  - {at: "Barcelona has spent years",        scene: both_invested, cam: push}
+  - {at: "while paying to", scene: both_invested, cam: push}
+  - {at: "And for both, the real test",      scene: real_test, cam: none}
+  - {at: "money the stadium", scene: real_test, cam: push}
+  - {at: "and financing it?", scene: real_test, cam: push}
+  # ================= PART 8 — squad-cost limits, the title, the CTA
+  - {at: "These decisions don’t just",       scene: visible, cam: none, sfx: whoosh}
+  - {at: "the accounts. In", scene: visible, cam: push}
+  - {at: "How much each club is actually",   scene: visible, cam: push}
+  - {at: "LaLiga doesn’t use one",           scene: squad_limit, cam: none}
+  - {at: "Instead, it sets a separate",      scene: squad_limit, cam: push}
+  - {at: "And that limit covers",            scene: limit_covers, cam: none}
+  - {at: "amortisation, agent fees", scene: limit_covers, cam: push}
+  - {at: "In September 2025, Real",          scene: limits_2025, cam: none}
+  - {at: "Madrid’s squad-cost limit", scene: limits_2025, cam: push}
+  - {at: "Barcelona’s was just",             scene: limits_2025, cam: push}
+  - {at: "That’s a difference of €410",      scene: diff_410, cam: none}
+  - {at: "a transfer budget,", scene: diff_410, cam: push}
+  - {at: "But it shows how years",           scene: diff_410, cam: push}
+  - {at: "translate into very", scene: diff_410, cam: push}
+  - {at: "possibilities on the", scene: diff_410, cam: push}
+  - {at: "And yet, on the 10th",             scene: clasico_title, cam: none, sfx: whoosh}
+  - {at: "2026, Barcelona beat", scene: clasico_title, cam: push}
+  - {at: "to win its second",                scene: clasico_title, cam: push}
+  - {at: "The club that began the season",   scene: less_than_half, cam: none}
+  - {at: "rival’s permitted squad", scene: less_than_half, cam: push}
+  - {at: "Madrid had gone two",              scene: madrid_two_seasons, cam: none}
+  - {at: "And a couple of months later,",    scene: record_revenue, cam: none}
+  - {at: "and its 26th consecutive",         scene: record_revenue, cam: push}
+  - {at: "profitable financial year.", scene: record_revenue, cam: push}
+  - {at: "Barcelona’s financial position",   scene: limits_2026, cam: none}
+  - {at: "its squad-cost limit", scene: limits_2026, cam: push}
+  - {at: "Madrid’s had reached",             scene: limits_2026, cam: push}
+  - {at: "The financial gap had",            scene: gap_narrowed, cam: none}
+  - {at: "us something rather", scene: gap_narrowed, cam: push}
+  - {at: "Funny how much of a football",     scene: no_football, cam: push}
+  - {at: "And by the way,",                  scene: mid_cta, cam: none, sfx: whoosh}
+  - {at: "consider subscribing",             scene: mid_cta, cam: push}
+  - {at: "everything we see", scene: mid_cta, cam: push}
+  # ================= PART 9 — how Barcelona won anyway; the commercial business
+  - {at: "But back to that championship.",   scene: back_to_title, cam: none, sfx: whoosh}
+  - {at: "begin the season", scene: back_to_title, cam: push}
+  - {at: "allowance and still", scene: back_to_title, cam: push}
+  - {at: "Part of the answer lies",          scene: la_masia, cam: push}
+  - {at: "Players like Lamine Yamal,",       scene: masia_players, cam: none}
+  - {at: "Cubarsí came through", scene: masia_players, cam: push}
+  - {at: "Homegrown players still",          scene: homegrown_cost, cam: none}
+  - {at: "But unlike a big signing,",        scene: no_big_fee, cam: none}
+  - {at: "transfer fee that", scene: no_big_fee, cam: push}
+  - {at: "That allowed Barcelona to build",  scene: flick, cam: none}
+  - {at: "Flick without buying", scene: flick, cam: push}
+  - {at: "And that matters financially",     scene: winning_pays, cam: none}
+  - {at: "sponsors happier and", scene: winning_pays, cam: push}
+  - {at: "But it doesn’t fix a balance",     scene: not_fix, cam: push}
+  - {at: "Barcelona also remains",           scene: commercial, cam: push, sfx: whoosh}
+  - {at: "It signed a new long-term",        scene: nike_blm, cam: none}
+  - {at: "much more of", scene: nike_blm, cam: push}
+  - {at: "through a subsidiary",             scene: nike_blm, cam: push}
+  - {at: "In fact, in one category,",        scene: kit_merch, cam: none}
+  - {at: "for 2025, Barcelona", scene: kit_merch, cam: push}
+  - {at: "its kit deal", scene: kit_merch, cam: push}
+  - {at: "Madrid generated €231",            scene: kit_merch, cam: push}
+  - {at: "In the twenty twenty-five to twenty-six season, Barcelona’s", scene: barca_billion, cam: none}
+  - {at: "Barcelona’s ordinary revenue", scene: barca_billion, cam: push}
+  - {at: "the first time,", scene: barca_billion, cam: push}
+  - {at: "Its EBITDA,",                      scene: ebitda, cam: none}
+  - {at: "and amortisation, was", scene: ebitda, cam: push}
+  - {at: "Its ordinary operations",          scene: tiny_then_loss, cam: none}
+  - {at: "After accounting for",             scene: tiny_then_loss, cam: push}
+  - {at: "recorded a net", scene: tiny_then_loss, cam: push}
+  - {at: "And back in the twenty twenty",    scene: ratio_98, cam: none}
+  - {at: "season, wages and", scene: ratio_98, cam: push}
+  - {at: "Five years later,",                scene: ratio_98, cam: push}
+  - {at: "So the recovery is real.",         scene: recovery, cam: none, sfx: whoosh}
+  - {at: "The club still has negative",      scene: recovery, cam: push}
+  - {at: "The question is whether",          scene: question_freedom, cam: none}
+  - {at: "its sporting and", scene: question_freedom, cam: push}
+  - {at: "without selling off", scene: question_freedom, cam: push}
+  # ================= PART 10 — the ending
+  - {at: "Madrid has shown that",            scene: madrid_shown, cam: none, sfx: whoosh}
+  - {at: "even when it", scene: madrid_shown, cam: push}
+  - {at: "Barcelona has shown that",         scene: barca_shown, cam: none}
+  - {at: "Neither of those,",                scene: ten_years, cam: push}
+  - {at: "Because both clubs face",          scene: same_problem, cam: none}
+  - {at: "stadiums cost billions,", scene: same_problem, cam: push}
+  - {at: "In November 2025, Pérez",          scene: perez_proposal, cam: none, sfx: whoosh}
+  - {at: "for Madrid, which", scene: perez_proposal, cam: push}
+  - {at: "a small minority stake",           scene: perez_proposal, cam: none}
+  - {at: "entity associated with", scene: perez_proposal, cam: push}
+  - {at: "with the members keeping",         scene: perez_proposal, cam: push}
+  - {at: "A year later, he told",            scene: not_for_sale, cam: none}
+  - {at: "and that any reform",              scene: not_for_sale, cam: push}
+  - {at: "That’s the real question",         scene: real_question, cam: none}
+  - {at: "compete, without giving", scene: real_question, cam: push}
+  - {at: "what makes you", scene: real_question, cam: push}
+  - {at: "Real Madrid and Barcelona will",   scene: measured, cam: none, sfx: whoosh}
+  - {at: "will always be", scene: measured, cam: push}
+  - {at: "trophies and the", scene: measured, cam: push}
+  - {at: "But behind all of that",           scene: another_competition, cam: none}
+  - {at: "One that takes", scene: another_competition, cam: push}
+  - {at: "commercial negotiations",          scene: another_competition, cam: push}
+  - {at: "consequences for another", scene: another_competition, cam: push}
+  - {at: "Madrid’s greatest business",       scene: madrid_freedom, cam: none}
+  - {at: "It’s that years of financial",     scene: madrid_freedom, cam: push}
+  - {at: "Barcelona, meanwhile,",            scene: barca_recover, cam: none}
+  - {at: "that freedom can", scene: barca_recover, cam: push}
+  - {at: "And perhaps that’s the most",      scene: most_interesting, cam: push}
+  - {at: "difference between these", scene: most_interesting, cam: push}
+  - {at: "On the football pitch,",           scene: clean_slate, cam: none, sfx: whoosh}
+  - {at: "In business, it never does.",      scene: clean_slate, cam: push}

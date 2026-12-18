@@ -58,3 +58,11 @@ Added for Football Telly ep. 3 (Bundesliga), 2026-12-17:
 | volkswagen.svg / .png | https://commons.wikimedia.org/wiki/File:Volkswagen_logo_2019.svg |
 | wolfsburg.svg / .png | https://commons.wikimedia.org/wiki/File:VfL_Wolfsburg_logo_2026.svg |
 | euro2000.svg / .png | https://en.wikipedia.org/wiki/File:UEFA_Euro_2000_logo.svg |
+| barcelona.svg / .png | https://commons.wikimedia.org/wiki/File:FC_Barcelona_(crest).svg |
+| psg.svg / .png | https://en.wikipedia.org/wiki/File:Paris_Saint-Germain_F.C..svg |
+| chelsea.svg / .png | https://en.wikipedia.org/wiki/File:Chelsea_FC.svg |
+| atletico.svg / .png | https://en.wikipedia.org/wiki/File:Atletico_Madrid_2017_logo.svg |
+| rennes.svg / .png | https://en.wikipedia.org/wiki/File:Stade_Rennais_FC.svg |
+| athletic.svg / .png | https://en.wikipedia.org/wiki/File:Club_Athletic_Bilbao_logo.svg |
+| osasuna.svg / .png | https://en.wikipedia.org/wiki/File:Osasuna_logo.svg |
+| nike.svg / .png | https://commons.wikimedia.org/wiki/File:Logo_NIKE.svg |

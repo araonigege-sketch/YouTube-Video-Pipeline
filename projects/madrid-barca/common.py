@@ -1,0 +1,345 @@
+"""Shared cast, helpers and recurring sets for the Real Madrid v Barcelona episode (Football Telly ep. 4)."""
+import math
+import random
+from pathlib import Path
+
+from channels.paper_explainer import cast as C
+from channels.paper_explainer import kit as K
+from channels.paper_explainer import props as p
+from channels.paper_explainer import sets as X
+from channels.paper_explainer import story as Y
+from channels.paper_explainer.geo import project
+from channels.paper_explainer.rig import Char
+
+INK, INK2, CREAM, MUSTARD, MONEY, BRICK, SKY, WOOD = p.INK, p.INK2, p.CREAM, p.MUSTARD, p.MONEY, p.BRICK, p.SKY, p.WOOD
+WHITE = X.WHITE
+NAVY = "#22385E"
+HERE = Path(__file__).resolve().parent
+MEDIA = HERE / "media" / "wiki"
+CHLOGOS = C.LOGOS
+
+
+def _valid(f: Path) -> bool:
+    """A real image file (downloads that hit a rate limit leave HTML error pages behind)."""
+    if not f.exists() or f.stat().st_size < 200:
+        return False
+    head = f.read_bytes()[:400].lstrip()
+    if f.suffix == ".svg":
+        return (head.startswith(b"<svg") or head.startswith(b"<?xml")) and b"<html" not in head.lower()
+    return head[:3] == b"\xff\xd8\xff" or head[:8] == b"\x89PNG\r\n\x1a\n"
+
+
+def L(name):
+    """A logo file: the channel's crest library first, then this episode's downloads."""
+    for f in (CHLOGOS / f"{name}.png", MEDIA / f"{name}.png", MEDIA / f"{name}.svg"):
+        if _valid(f):
+            return f
+    return None
+
+
+def PH(name):
+    f = MEDIA / f"{name}.jpg"
+    return f if _valid(f) else None
+
+
+# recurring cast (roles dress the part: owner rule)
+HOST = C.host()
+MAD = "#F7F3E8"          # Madrid white
+MADG = "#C9A227"         # Madrid gold trim
+MADP = "#4B3F8F"         # Madrid purple (away / crest band)
+BAR_R = "#A50044"        # Barça garnet
+BAR_B = "#1F4E9A"        # Barça blue
+PEREZ = dict(hair="side", hair_color="#C9C4B8", glasses=True, **C.executive("navy", tie=MADP, pin=MADG))
+LAPORTA = dict(hair="slick", hair_color="#B9B4A8", **C.executive("navy", tie=BAR_R, pin=BAR_B))
+BARTOMEU = dict(hair="short", hair_color="#B9B4A8", **C.executive("charcoal", tie=BAR_B, pin=BAR_R))
+MAD_EXEC = dict(hair="short", hair_color="#5A4632", glasses=True, **C.executive("charcoal", tie=MADG, pin=MADG))
+BAR_EXEC = dict(hair="side", hair_color="#3A2A1E", **C.executive("grey", tie=BAR_R, pin=BAR_B))
+INVESTOR = C.investor()
+SIXTH = dict(hair="slick", hair_color="#22282C", sunglasses=True, **C.executive("black", tie=MONEY, pin=MONEY))
+BILLIONAIRE = dict(hair="slick", hair_color="#22282C", sunglasses=True, **C.executive("charcoal", tie=MUSTARD, pin=MUSTARD))
+BANKER = dict(hair="side", glasses=True, **C.executive("grey", tie=MONEY, pocket=WHITE))
+AUDITOR = dict(hair="long", hair_color="#5A4632", glasses=True, **C.executive("navy", tie=None, pocket=WHITE))
+LEAGUE = dict(hair="bald", hair_color="#B9B4A8", glasses=True, **C.executive("charcoal", tie="#E0533D", pin="#E0533D"))
+SOCIO_M = dict(hair="short", **C.casual(MAD, "#4A5A6A"), scarf=MADP)
+SOCIO_M2 = dict(hair="long", hair_color="#8A6A3A", **C.casual("#7FA6A0", "#3B4650"), scarf=WHITE)
+SOCIO_B = dict(hair="short", hair_color="#3A2A1E", **C.casual(BAR_R, "#22385E"), scarf=BAR_B)
+SOCIO_B2 = dict(hair="curly", hair_color="#5A4632", **C.casual(BAR_B, "#4A5A6A"), scarf=BAR_R)
+NEIGHBOUR = dict(hair="long", hair_color="#B9B4A8", glasses=True, **C.casual("#9AA3A8", "#4A5A6A"))
+CHILD = dict(hair="curly", hair_color="#8A6A3A", **C.casual(BAR_R, "#4A5A6A"))
+
+
+def W(c, phrase, t0, end=False):
+    return c.T(phrase, after=max(0, t0 - 0.05), end=end)
+
+
+def label(c, sh, t, txt, x, y, style="tag", size=54, **kw):
+    return c.text(sh, t, txt, x, y, size, style=style, **kw)
+
+
+def char(c, sh, x, y, s, look, face=0, pose="rest", mouth="smile", t0=0, t1=0, seed=0, **kw):
+    ch = Char(c, x, y, s, face=face, pose=pose, mouth=mouth, **look, **kw)
+    sh.add(ch.svg())
+    ch.alive(t0, t1, seed)
+    return ch
+
+
+def player(c, sh, kit, x, y, s=1.0, face=0, pose="rest", mouth="smile", number=None, hair="short", t0=0, t1=0, seed=0, **kw):
+    return char(c, sh, x, y, s, C.player(kit, number, **kw), face, pose, mouth, t0, t1, seed, hair=hair)
+
+
+def logo(name, x=0, y=0, h=100):
+    f = L(name)
+    return X.logo(f, x, y, h) if f else ""
+
+
+def crest(name, h=160, fallback=None, color=NAVY):
+    """The club's crest; a plain shield with its initials when the crest isn't available."""
+    lg = logo(name, 0, 0, h)
+    if lg:
+        return lg
+    w = h * 0.82
+    return (f'<path d="M{-w / 2} {-h / 2} L{w / 2} {-h / 2} L{w / 2} 0 Q{w / 2} {h * .38} 0 {h / 2} Q{-w / 2} {h * .38} {-w / 2} 0 Z" '
+            f'fill="{color}" {p.S} stroke-width="5"/>' + p._t(fallback or name[:3].upper(), 0, h * 0.08, h * 0.26, WHITE))
+
+
+def bg(sh, kind="sky", **kw):
+    # what the pencil writes on in this shot (its ink is chosen to read on it)
+    sh.surface = {"sky": "sky", "paper": "paper", "wall": "wall", "desk": "wood", "cork": "cork", "night": "night",
+                  "brick": "brick", "dark": "dark"}.get(kind, "paper")
+    if kind == "sky":
+        sh.add(Y.sky_ground(**kw))
+    elif kind == "paper":
+        pass
+    elif kind == "wall":
+        sh.add(f'<rect x="0" y="0" width="1920" height="1080" fill="{X.WALL}"/><rect x="0" y="800" width="1920" height="280" fill="{X.FLOOR}"/>'
+               f'<line x1="0" y1="800" x2="1920" y2="800" {p.S} stroke-width="5"/>')
+    elif kind == "desk":
+        sh.add(Y.desk_top())
+    elif kind == "cork":
+        sh.add(Y.cork_board())
+    elif kind == "night":
+        sh.add(Y.night_sky())
+    elif kind == "brick":
+        sh.add(X.brick_wall())
+    elif kind == "dark":
+        sh.add('<rect x="0" y="0" width="1920" height="1080" fill="#2A3B44"/>')
+
+
+# ---------------------------------------------------------------- maps
+CITIES = {  # lon, lat
+    "madrid": (-3.70, 40.42), "barcelona": (2.17, 41.39), "bilbao": (-2.93, 43.26), "pamplona": (-1.64, 42.81),
+    "paris": (2.35, 48.86), "dortmund": (7.47, 51.51), "liverpool": (-2.98, 53.41), "london": (-0.13, 51.51),
+    "rennes": (-1.68, 48.11), "new_york": (-74.0, 40.71), "san_francisco": (-122.42, 37.77),
+}
+
+
+def es_map(c, sh, t=None, how="fade", box=None, pad=60, keys=("Spain",)):
+    """Spain (and its neighbours, pale) in Mercator, fitted on a lon/lat box (keeps the Canaries out). Returns points."""
+    box = box or [[-9.6, 35.8], [4.4, 43.9]]
+    nb = ["Portugal", "France", "Andorra", "Morocco", "Algeria", "Italy", "Switzerland", "United Kingdom"]
+    g = project({"projection": "mercator", "fit": {"points": box, "pad": pad},
+                 "countries": ["Spain", *nb], "points": {k: list(v) for k, v in CITIES.items()}})
+    sh.surface = "map"
+    sh.add('<rect x="0" y="0" width="1920" height="1080" fill="#CFE0DC"/>')
+    land = "".join(f'<path d="{g["paths"][n]}" fill="#E4D8B8" stroke="{INK2}" stroke-width="2.5"/>' for n in nb if n in g["paths"])
+    land += "".join(f'<path d="{g["paths"][n]}" fill="#D9E6E3" {p.S} stroke-width="5"/>' for n in keys if n in g["paths"])
+    if t is None:
+        sh.add(land)
+    else:
+        c.item(sh, land, 0, 0, 1, t, how, d=0.35)
+    return g["points"]
+
+
+def europe_map(c, sh, keys=(), box=None, pad=60):
+    box = box or [[-10.5, 36.0], [16.0, 56.0]]
+    g = project({"projection": "mercator", "fit": {"points": box, "pad": pad},
+                 "countries": ["Germany", "France", "United Kingdom", "Spain", "Portugal", "Italy", "Netherlands", "Belgium", "Ireland",
+                               "Switzerland", "Austria", "Denmark", "Luxembourg", "Morocco", "Algeria", "Andorra"],
+                 "points": {k: list(v) for k, v in CITIES.items()}})
+    sh.surface = "map"
+    sh.add('<rect x="0" y="0" width="1920" height="1080" fill="#CFE0DC"/>')
+    for n, d in g["paths"].items():
+        col = "#D9E6E3" if n in keys else "#E4D8B8"
+        sh.add(f'<path d="{d}" fill="{col}" stroke="{INK2}" stroke-width="{4 if n in keys else 2.5}"/>')
+    return g["points"]
+
+
+def pin(col=BRICK, r=26):
+    return (f'<path d="M0 0 C-30 -40 -{r} -{r * 2.6} 0 -{r * 2.8} C{r} -{r * 2.6} 30 -40 0 0 Z" fill="{col}" {p.S} stroke-width="5"/>'
+            f'<circle cx="0" cy="-{r * 1.9}" r="{r * 0.45}" fill="{WHITE}" {p.S} stroke-width="4"/>')
+
+
+def cal(c, sh, t, top, big, x, y, s=1.0, tab=BRICK, how="drop", sfx=None):
+    return c.item(sh, p.calendar(top, big, 300, 280, tab), x, y, s, t, how, sfx=sfx)
+
+
+def cheque_eur(c, sh, t, payee, amount, x=960, y=520, memo="", header="", s=1.0, write_t=None, w=1100):
+    """A euro cheque; the pencil writes the amount into its box."""
+    c.item(sh, X.cheque(payee, w, 440, memo, header, cur="€"), x, y, s, t, "up")
+    box = (x + (w / 2 - 330) * s, y + (-220 + 100) * s, x + (w / 2 - 40) * s, y + (-220 + 180) * s)
+    bx0, by0, bx1, by1 = box
+    c.handwrite(sh, write_t or (t + 0.5), amount, bx0 + 46 * s, by0 + 60 * s, 58 * s, INK, d=0.8,
+                box=(bx0 + 40 * s, by0, bx1, by1), surface="cream")
+
+
+def mad_crest(h=150):
+    return crest("realmadrid", h, "RMA", MADP)
+
+
+def bar_crest(h=150):
+    return crest("barcelona", h, "FCB", BAR_R)
+
+
+def hq(club, w=520, h=440, sign=True):
+    """A club's head office as a shop-front building: Madrid white & gold, Barça garnet & blue."""
+    wall, trim, door_c = ((MAD, MADG, MADP) if club == "mad" else ("#E9D9C9", BAR_R, BAR_B) if club == "bar" else ("#E4D8B8", INK2, INK2))
+    out = (f'<rect x="{-w / 2}" y="{-h}" width="{w}" height="{h}" fill="{wall}" {p.S}/>'
+           f'<rect x="{-w / 2 - 20}" y="{-h - 40}" width="{w + 40}" height="56" fill="{trim}" {p.S}/>'
+           + "".join(f'<rect x="{-w / 2 + 40 + k * (w - 80) / 3 + 10}" y="{-h + 110}" width="{(w - 80) / 3 - 20}" height="110" fill="#BFD8E0" {p.S} stroke-width="5"/>' for k in range(3))
+           + f'<rect x="-60" y="-170" width="120" height="170" fill="{door_c}" {p.S}/>'
+           + (f'<path d="M{-w / 2 + 30} -150 L{-80} -150 L{-80} -60 L{-w / 2 + 30} -60 Z" fill="#BFD8E0" {p.S} stroke-width="5"/>'
+              f'<path d="M80 -150 L{w / 2 - 30} -150 L{w / 2 - 30} -60 L80 -60 Z" fill="#BFD8E0" {p.S} stroke-width="5"/>'))
+    if sign:
+        out += f'<rect x="-110" y="{-h - 150}" width="220" height="130" rx="18" fill="{WHITE}" {p.S} stroke-width="5"/>'
+    return out
+
+
+def hq_crest(club, h=100):
+    return f'<g transform="translate(0 {-440 - 85})">' + (mad_crest(h) if club == "mad" else bar_crest(h)) + '</g>'
+
+
+def money_pile(n=7, w=300):
+    return "".join(f'<g transform="translate({(k % 4 - 1.5) * 70} {-(k // 4) * 48 - (k % 2) * 10})">{p.cash_stack(4, 200)}</g>' for k in range(n))
+
+
+def tv_screen(w, h, inner=""):
+    return (f'<rect x="{-w / 2 - 22}" y="{-h / 2 - 22}" width="{w + 44}" height="{h + 44}" rx="22" fill="#22282C" {p.S}/>'
+            f'<rect x="{-w / 2}" y="{-h / 2}" width="{w}" height="{h}" rx="10" fill="{CREAM}"/>{inner}'
+            f'<rect x="-60" y="{h / 2 + 22}" width="120" height="40" fill="#22282C" {p.S} stroke-width="4"/>'
+            f'<rect x="-160" y="{h / 2 + 58}" width="320" height="22" rx="8" fill="#22282C" {p.S} stroke-width="4"/>')
+
+
+def door(w=300, h=520, color=NAVY, sign=""):
+    return (f'<rect x="{-w / 2 - 24}" y="{-h - 24}" width="{w + 48}" height="{h + 24}" fill="#D9CBAA" {p.S}/>'
+            f'<rect x="{-w / 2}" y="{-h}" width="{w}" height="{h}" fill="{color}" {p.S}/>'
+            f'<circle cx="{w / 2 - 40}" cy="{-h / 2}" r="14" fill="{MUSTARD}" {p.S} stroke-width="4"/>'
+            + (f'<rect x="{-w / 2 + 30}" y="{-h + 40}" width="{w - 60}" height="80" rx="10" fill="{WHITE}" {p.S} stroke-width="4"/>'
+               + p._t(sign, 0, -h + 94, min(40, (w - 90) / (0.66 * max(1, len(sign)))), INK) if sign else ""))
+
+
+def shield(col, w=130):
+    return (f'<path d="M{-w / 2} {-w / 2} L{w / 2} {-w / 2} L{w / 2} 0 Q{w / 2} {w * .45} 0 {w * .6} Q{-w / 2} {w * .45} {-w / 2} 0 Z" '
+            f'fill="{col}" {p.S} stroke-width="5"/>')
+
+
+# ---------------------------------------------------------------- generic props (from earlier episodes)
+def badge(name, h=110, text=None):
+    """A crest/logo on a white card; plain text when the logo isn't available."""
+    f = L(name)
+    if f and X._aspect(f) * h > h * 1.45 - 40:      # wide wordmarks: smaller and a wider card
+        hh = min(h, (h * 2.6) / X._aspect(f))
+        lg = X.logo(f, 0, 0, hh)
+        w = X._aspect(f) * hh + 50
+    else:
+        lg = logo(name, 0, 0, h)
+        w = h * 1.45
+    return (f'<rect x="{-w / 2}" y="{-h / 2 - 14}" width="{w}" height="{h + 28}" rx="16" fill="{WHITE}" {p.S} stroke-width="5"/>'
+            + (lg or p._t(text or name.upper(), 0, h * 0.14, min(h * 0.4, w * 0.9 / (0.66 * max(1, len(text or name)))), INK)))
+
+
+def price_tag(txt, w=None, col=MUSTARD, ink=INK):
+    w = w or (len(txt) * 30 + 90)
+    return (f'<path d="M{-w / 2} -50 L{w / 2 - 30} -50 L{w / 2 + 20} 0 L{w / 2 - 30} 50 L{-w / 2} 50 Z" fill="{col}" {p.S}/>'
+            f'<circle cx="{w / 2 - 22}" cy="0" r="9" fill="{CREAM}" {p.S} stroke-width="4"/>' + p._t(txt, -14, 16, 46, ink))
+
+
+def ticket(top, big, w=520, h=240, col=MUSTARD, stub=True):
+    return (f'<rect x="{-w / 2}" y="{-h / 2}" width="{w}" height="{h}" rx="18" fill="{col}" {p.S}/>'
+            + (f'<line x1="{w / 2 - 120}" y1="{-h / 2}" x2="{w / 2 - 120}" y2="{h / 2}" stroke="{INK}" stroke-width="5" stroke-dasharray="14 12"/>' if stub else "")
+            + p._t(top, -60 if stub else 0, -h / 2 + 60, 34, INK) + (p._t(big, -60 if stub else 0, 40, 64, INK) if big else ""))
+
+
+def pie_slices(c, sh, x, y, r, fracs, cols, t, dt=0.12, labels=None):
+    """Pie built from fractions (sum 1), each slice grows in turn."""
+    a = -math.pi / 2
+    for k, (f, col) in enumerate(zip(fracs, cols)):
+        b = a + f * 2 * math.pi
+        large = 1 if f > 0.5 else 0
+        d = f"M0 0 L{r * math.cos(a):.1f} {r * math.sin(a):.1f} A{r} {r} 0 {large} 1 {r * math.cos(b):.1f} {r * math.sin(b):.1f} Z"
+        c.item(sh, f'<path d="{d}" fill="{col}" {p.S} stroke-width="5"/>', x, y, 1, None if t is None else t + k * dt, "grow")
+        a = b
+
+
+def couch(w=620):
+    return (f'<rect x="{-w / 2}" y="-230" width="{w}" height="150" rx="40" fill="{BRICK}" {p.S}/>'
+            f'<rect x="{-w / 2 - 40}" y="-140" width="{w + 80}" height="110" rx="30" fill="{BRICK}" {p.S}/>'
+            f'<rect x="{-w / 2 - 20}" y="-30" width="30" height="40" fill="{INK}"/><rect x="{w / 2 - 10}" y="-30" width="30" height="40" fill="{INK}"/>')
+
+
+def terrace(rows=5, w=1920, y0=0, cols=("#F2C511", "#22282C"), seed=1, dense=True):
+    """A standing terrace: stepped rows packed with supporters' heads and scarves in club colours."""
+    r = random.Random(seed)
+    out = []
+    for k in range(rows):
+        y = y0 + k * 70
+        out.append(f'<rect x="0" y="{y + 40}" width="{w}" height="36" fill="#B8AE98" {p.S} stroke-width="3"/>')
+        for x in range(10 + (k % 2) * 24, w, 48 if dense else 70):
+            col = cols[r.randrange(len(cols))]
+            out.append(f'<circle cx="{x}" cy="{y + 14}" r="17" fill="{FACE}" {p.S} stroke-width="3"/><rect x="{x - 20}" y="{y + 30}" width="40" height="14" rx="5" fill="{col}"/>')
+    return "".join(out)
+
+
+FACE = "#F3D7BE"
+
+
+def ph(c, sh, t, key, caption, x, y, w=520, h=None, rot=-3, how="drop", person=True, **kw):
+    """A taped polaroid of a real person/place when the photo is in the media library (None otherwise).
+    People get a near-square window so their heads fit with headroom (owner 2026-12-18)."""
+    f = PH(key)
+    if not f:
+        return None
+    return K.photo(c, sh, t, f, caption, x, y, w, h or (int(w * 0.95) if person else None), rot=rot, how=how, credit=key, **kw)
+
+
+def ledger_card(title, rows, w=520, col=MUSTARD):
+    """A small accounts card: title band + ruled lines (values are written on by the pencil)."""
+    h = 120 + 70 * rows
+    return (f'<rect x="{-w / 2}" y="{-h / 2}" width="{w}" height="{h}" rx="18" fill="{CREAM}" {p.S}/>'
+            f'<rect x="{-w / 2}" y="{-h / 2}" width="{w}" height="90" rx="18" fill="{col}" {p.S}/>' + p._t(title, 0, -h / 2 + 62, 40, INK)
+            + "".join(f'<line x1="{-w / 2 + 40}" y1="{-h / 2 + 150 + k * 70}" x2="{w / 2 - 40}" y2="{-h / 2 + 150 + k * 70}" stroke="{INK2}" stroke-width="4" opacity=".35"/>' for k in range(rows)))
+
+
+def timeline(c, sh, t, years, x0=260, x1=1660, y=760, marks=(), col=INK):
+    """A horizontal year line; marks = [(year, text, colour, time)] pop up as flags above the line."""
+    lo, hi = years
+    sh.add(f'<line x1="{x0}" y1="{y}" x2="{x1}" y2="{y}" {p.S} stroke-width="8"/>')
+    X_ = lambda yr: x0 + (yr - lo) / (hi - lo) * (x1 - x0)
+    for yr in range(lo, hi + 1):
+        big = yr % 5 == 0
+        sh.add(f'<line x1="{X_(yr):.0f}" y1="{y - (16 if big else 8)}" x2="{X_(yr):.0f}" y2="{y + (16 if big else 8)}" {p.S} stroke-width="{5 if big else 3}"/>')
+        if big or hi - lo <= 12:
+            sh.add(p._t(str(yr), X_(yr), y + 62, 34 if big else 28, INK2))
+    for k, (yr, txt, cl, tm) in enumerate(marks):
+        flag = (f'<line x1="0" y1="0" x2="0" y2="-150" {p.S} stroke-width="6"/>'
+                f'<rect x="0" y="-150" width="{len(txt) * 24 + 40}" height="64" rx="10" fill="{cl}" {p.S} stroke-width="5"/>'
+                + p._t(txt, (len(txt) * 24 + 40) / 2, -106, 34, WHITE if cl not in (MUSTARD, WHITE, MAD, CREAM) else INK))
+        c.item(sh, flag, X_(yr), y - 10, 1, tm, "pop")
+    return X_
+
+
+def big_number(c, sh, t, txt, x, y, size=120, color=INK, d=None, surface=None):
+    """The pencil writes a figure centred on (x, y)."""
+    return c.handwrite(sh, t, txt, x, y, size, color, d=d, anchor="middle", surface=surface)
+
+
+def month_card(m, col=MONEY, w=170, h=150):
+    """A small month card with a euro mark (money coming in that month)."""
+    return (f'<rect x="{-w / 2}" y="{-h / 2}" width="{w}" height="{h}" rx="16" fill="{CREAM}" {p.S}/>'
+            f'<rect x="{-w / 2}" y="{-h / 2}" width="{w}" height="54" rx="16" fill="{col}" {p.S}/>' + p._t(m, 0, -h / 2 + 40, 32, WHITE)
+            + p._t("€", 0, h / 2 - 22, 54, INK))
+
+
+def year_card(n, w=190, h=150, col=INK2):
+    return (f'<rect x="{-w / 2}" y="{-h / 2}" width="{w}" height="{h}" rx="16" fill="{CREAM}" {p.S}/>'
+            f'<rect x="{-w / 2}" y="{-h / 2}" width="{w}" height="50" rx="16" fill="{col}" {p.S}/>' + p._t("YEAR", 0, -h / 2 + 37, 28, WHITE)
+            + p._t(str(n), 0, h / 2 - 20, 64, INK))

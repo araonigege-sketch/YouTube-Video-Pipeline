@@ -54,12 +54,14 @@ def _faces(path, mtime) -> tuple:
     return tuple(out)
 
 
-def frame(path, aspect: float, faces_=None, head=None):
+def frame(path, aspect: float, faces_=None, head=None, pick=None):
     """Crop box (x0, y0, x1, y1) of `aspect` (w/h) for a polaroid window. With people in the photo, the crop keeps
     every head whole with HEADROOM above it; `head` = (x, y) of the top of the head (source px) overrides detection."""
     from PIL import Image
     W, H = Image.open(path).size
     fs = faces(path) if faces_ is None else faces_
+    if pick is not None and fs:                # one person out of a group photo: faces counted left to right
+        fs = [sorted(fs)[pick]]
     cw = min(W, H * aspect)
     ch = cw / aspect
     if head is None and not fs:                # a place or an object: largest crop, a little above centre
@@ -71,7 +73,7 @@ def frame(path, aspect: float, faces_=None, head=None):
     else:
         x0f = min(f[0] for f in fs); x1f = max(f[0] + f[2] for f in fs)
         fh = max(f[3] for f in fs)
-        top = min(f[1] - 0.55 * f[3] for f in fs)          # brow box → crown of the head, hair included
+        top = min(f[1] - 0.35 * f[3] for f in fs)          # YuNet box (hairline→chin) → crown, allowing for hair
         cx = (x0f + x1f) / 2
     # zoom in when faces are tiny in a wide shot, but never so far that a face fills the window
     ch = min(ch, max(fh / 0.16, (x1f - x0f + 2 * fh) / aspect if fs else 0)) if fs else ch
@@ -86,7 +88,7 @@ def frame(path, aspect: float, faces_=None, head=None):
     return (x0, y0, x0 + cw, y0 + ch), round(got, 3)
 
 
-def _photo_asset(c, path: Path, w: int, h: int, focus=None, head=None) -> str:
+def _photo_asset(c, path: Path, w: int, h: int, focus=None, head=None, pick=None) -> str:
     """Crop the photo to the window (face-aware, with headroom), size it ~2× the display, copy into the build."""
     from PIL import Image
     path = Path(path)
@@ -99,7 +101,7 @@ def _photo_asset(c, path: Path, w: int, h: int, focus=None, head=None) -> str:
         cw = min(iw, ih * a); ch = cw / a
         box, got = ((iw - cw) * fx, (ih - ch) * fy, (iw - cw) * fx + cw, (ih - ch) * fy + ch), None
     else:
-        box, got = frame(path, w / h, head=head)
+        box, got = frame(path, w / h, head=head, pick=pick)
     box = tuple(int(round(v)) for v in box)
     FRAMING[f"{path.stem} {w}x{h}"] = {"box": box, "headroom": got}
     out = cache / f"{path.stem}_{w}x{h}_{'-'.join(map(str, box))}.jpg"
@@ -110,16 +112,17 @@ def _photo_asset(c, path: Path, w: int, h: int, focus=None, head=None) -> str:
     return c.asset(out)
 
 
-def photo(c, sh, t, path, caption, x, y, w=520, h=None, rot=-3, how="drop", focus=None, credit=None, out=None, head=None):
+def photo(c, sh, t, path, caption, x, y, w=520, h=None, rot=-3, how="drop", focus=None, credit=None, out=None, head=None, pick=None):
     """A polaroid: white frame, photo cropped to the window, caption in caps, a strip of tape.
     Cropping is face-aware: every head stays whole with headroom above it (owner 2026-12-18). `focus` ("50% 40%")
-    forces a plain crop position instead; `head` = (x, y) source pixels of the crown overrides face detection.
+    forces a plain crop position instead; `head` = (x, y) source pixels of the crown overrides face detection;
+    `pick` = which face (left to right) to frame in a group photo.
     (x, y) is the centre. how: drop (falls in and settles) | pop | fade | None (already there)."""
     i = c.uid("ph")
     if t <= sh.t0 + 0.02:
         how = None
     h = h or int(w * 0.72)
-    src = _photo_asset(c, path, w, h, focus, head)
+    src = _photo_asset(c, path, w, h, focus, head, pick)
     sh.top.append(
         f'<div class="tx" style="left:{x}px;top:{y}px;transform:translate(-50%,-50%) rotate({rot}deg);">'
         f'<div id="{i}" class="polaroid" style="width:{w}px;">'
