@@ -47,6 +47,12 @@ Update this file whenever the owner gives new standing instructions.
 - **Football Telly photos (owner, 2026-12-17):** source the relevant real photos for every episode: Wikimedia
   Commons, and the clubs' official websites and social media pages (owner-approved). Don't settle for drawn
   stand-ins when a real person or place is named; credit each photo in the description.
+- **Photo framing (owner feedback 2026-12-18, after ep. 3):** heads in the cut-out photos were always cut off. People
+  must have proper headroom: the whole head inside the window with space above it. `kit.photo` now frames on the
+  detected faces (crown ~10% below the top edge) and `compose --check` warns on any photo without that room: use
+  the uncropped original (Commons "(cropped)" versions are usually too tight) or a wider shot.
+- **Typography (owner, 2026-12-18):** smart/curly quotes and apostrophes (‘ ’ “ ”) for all texts in the videos. The
+  composer converts every on-screen text when it writes the page (`channels/paper_explainer/typo.py`).
 - **Frame checks before every render (owner feedback 2026-12-16, Football Telly ep. 1):** pencil writing must stay
   inside the place it belongs to, no character or element may be cut off by half or a third at the frame edge, and
   writing must be readable on its background (ink colour chosen for the surface). Football Telly runs

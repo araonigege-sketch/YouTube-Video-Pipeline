@@ -11,6 +11,7 @@ Photos: Creative Commons / licensed only, credited per episode (projects/<slug>/
 from __future__ import annotations
 
 import html as _html
+from functools import lru_cache
 from pathlib import Path
 
 from channels.paper_explainer import props as p
@@ -20,33 +21,110 @@ INK, INK2, CREAM, MUSTARD, MONEY, BRICK, SKY = p.INK, p.INK2, p.CREAM, p.MUSTARD
 CREDITS: dict = {}     # photo key -> source record, collected for the description
 
 
-def _photo_asset(c, path: Path, w: int) -> str:
-    """Resize a photo once (long side ~2× display width), copy into the build, return its relative path."""
+FACE_MODEL = Path.home() / ".cache/paper_explainer/face_detection_yunet_2023mar.onnx"
+FACE_URL = "https://huggingface.co/opencv/face_detection_yunet/resolve/main/face_detection_yunet_2023mar.onnx"
+HEADROOM = 0.10      # owner 2026-12-18: heads never cut off; the top of the head sits this far below the window's top edge
+FRAMING: dict = {}   # photo key -> framing record (crop box, headroom achieved), for the build check
+
+
+def faces(path) -> list[tuple[float, float, float, float]]:
+    return list(_faces(str(path), Path(path).stat().st_mtime))
+
+
+@lru_cache(maxsize=None)
+def _faces(path, mtime) -> tuple:
+    """Faces in a photo as (x, y, w, h) boxes in source pixels (OpenCV YuNet; brow-to-chin boxes)."""
+    import cv2
+    import numpy as np
+    if not FACE_MODEL.exists():
+        import urllib.request
+        FACE_MODEL.parent.mkdir(parents=True, exist_ok=True)
+        urllib.request.urlretrieve(FACE_URL, FACE_MODEL)
+    im = cv2.imdecode(np.fromfile(str(path), np.uint8), cv2.IMREAD_COLOR)
+    H, W = im.shape[:2]
+    k = min(1.0, 1600 / max(H, W))
+    small = cv2.resize(im, (int(W * k), int(H * k))) if k < 1 else im
+    cv2.setLogLevel(0) if hasattr(cv2, "setLogLevel") else None
+    det = cv2.FaceDetectorYN.create(str(FACE_MODEL), "", (small.shape[1], small.shape[0]), 0.75, 0.3, 50)
+    _, found = det.detect(small)
+    out = [tuple(float(v) / k for v in f[:4]) for f in (found if found is not None else [])]
+    if out:                                    # keep the main faces (drop small background faces)
+        big = max(f[3] for f in out)
+        out = [f for f in out if f[3] >= 0.45 * big]
+    return tuple(out)
+
+
+def frame(path, aspect: float, faces_=None, head=None):
+    """Crop box (x0, y0, x1, y1) of `aspect` (w/h) for a polaroid window. With people in the photo, the crop keeps
+    every head whole with HEADROOM above it; `head` = (x, y) of the top of the head (source px) overrides detection."""
+    from PIL import Image
+    W, H = Image.open(path).size
+    fs = faces(path) if faces_ is None else faces_
+    cw = min(W, H * aspect)
+    ch = cw / aspect
+    if head is None and not fs:                # a place or an object: largest crop, a little above centre
+        x0 = (W - cw) / 2
+        y0 = (H - ch) * 0.4
+        return (x0, y0, x0 + cw, y0 + ch), None
+    if head is not None:
+        cx, top, fh = head[0], head[1], ch * 0.25
+    else:
+        x0f = min(f[0] for f in fs); x1f = max(f[0] + f[2] for f in fs)
+        fh = max(f[3] for f in fs)
+        top = min(f[1] - 0.55 * f[3] for f in fs)          # brow box → crown of the head, hair included
+        cx = (x0f + x1f) / 2
+    # zoom in when faces are tiny in a wide shot, but never so far that a face fills the window
+    ch = min(ch, max(fh / 0.16, (x1f - x0f + 2 * fh) / aspect if fs else 0)) if fs else ch
+    ch = max(ch, min(fh / 0.42, H, W / aspect))
+    # headroom: the crown sits HEADROOM·ch below the top edge; zoom in further if the photo has no room above
+    if top - HEADROOM * ch < 0:
+        ch = max(min(ch, top / HEADROOM) if top > 0 else ch, min(fh / 0.5, ch))
+    cw = ch * aspect
+    y0 = min(max(top - HEADROOM * ch, 0), H - ch)
+    x0 = min(max(cx - cw / 2, 0), W - cw)
+    got = (top - y0) / ch
+    return (x0, y0, x0 + cw, y0 + ch), round(got, 3)
+
+
+def _photo_asset(c, path: Path, w: int, h: int, focus=None, head=None) -> str:
+    """Crop the photo to the window (face-aware, with headroom), size it ~2× the display, copy into the build."""
     from PIL import Image
     path = Path(path)
     cache = path.parent / "_sized"
     cache.mkdir(exist_ok=True)
-    out = cache / f"{path.stem}_{w}.jpg"
-    if not out.exists() or out.stat().st_mtime < path.stat().st_mtime:      # re-size when the source photo changes
-        im = Image.open(path).convert("RGB")
-        im.thumbnail((w * 2, w * 2), Image.LANCZOS)
-        im.save(out, quality=88)
+    if focus:                                                               # explicit object-position, as before
+        iw, ih = Image.open(path).size
+        fx, fy = (float(v.strip("%")) / 100 for v in str(focus).split())
+        a = w / h
+        cw = min(iw, ih * a); ch = cw / a
+        box, got = ((iw - cw) * fx, (ih - ch) * fy, (iw - cw) * fx + cw, (ih - ch) * fy + ch), None
+    else:
+        box, got = frame(path, w / h, head=head)
+    box = tuple(int(round(v)) for v in box)
+    FRAMING[f"{path.stem} {w}x{h}"] = {"box": box, "headroom": got}
+    out = cache / f"{path.stem}_{w}x{h}_{'-'.join(map(str, box))}.jpg"
+    if not out.exists() or out.stat().st_mtime < path.stat().st_mtime:      # re-crop when the source photo changes
+        im = Image.open(path).convert("RGB").crop(box)
+        im.thumbnail((w * 2, h * 2), Image.LANCZOS)
+        im.save(out, quality=90)
     return c.asset(out)
 
 
-def photo(c, sh, t, path, caption, x, y, w=520, h=None, rot=-3, how="drop", focus="50% 40%", credit=None, out=None):
-    """A polaroid: white frame, photo cropped to the window (object-position = focus), caption in caps, a strip of tape.
+def photo(c, sh, t, path, caption, x, y, w=520, h=None, rot=-3, how="drop", focus=None, credit=None, out=None, head=None):
+    """A polaroid: white frame, photo cropped to the window, caption in caps, a strip of tape.
+    Cropping is face-aware: every head stays whole with headroom above it (owner 2026-12-18). `focus` ("50% 40%")
+    forces a plain crop position instead; `head` = (x, y) source pixels of the crown overrides face detection.
     (x, y) is the centre. how: drop (falls in and settles) | pop | fade | None (already there)."""
     i = c.uid("ph")
     if t <= sh.t0 + 0.02:
         how = None
     h = h or int(w * 0.72)
-    src = _photo_asset(c, path, w)
+    src = _photo_asset(c, path, w, h, focus, head)
     sh.top.append(
         f'<div class="tx" style="left:{x}px;top:{y}px;transform:translate(-50%,-50%) rotate({rot}deg);">'
         f'<div id="{i}" class="polaroid" style="width:{w}px;">'
         f'<div class="tape"></div>'
-        f'<div class="pwin" style="height:{h}px;"><img src="{src}" style="object-position:{focus};"/></div>'
+        f'<div class="pwin" style="height:{h}px;"><img src="{src}"/></div>'
         f'<div class="pcap">{_html.escape(caption)}</div></div></div>')
     if how == "drop":
         c.tw(f'tl.set("#{i}",{{y:-900,rotation:-8}},{sh.t0:.3f});'

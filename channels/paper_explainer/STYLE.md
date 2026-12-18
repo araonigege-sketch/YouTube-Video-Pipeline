@@ -116,6 +116,9 @@ Warm, confident male narrator at a brisk pace. Default: the approved vidIQ "Geor
     **Look at every photo before using it**: search results can show the wrong person or an unfitting moment
     (the Serie A run rejected a statue of Zidane's 2006 head-butt, an injured Ronaldo, and an Inter celebration
     tagged "Galliani").
+    **Headroom (owner 2026-12-18):** never cut a head off. Framing is face-aware (crown ~10% below the window's top);
+    prefer uncropped originals, and fix every `photo … headroom` warning from `--check` before rendering.
+13. **Curly quotes everywhere on screen (owner 2026-12-18):** ‘ ’ “ ” — converted automatically at build time.
 12. **Numbers are the script's numbers.** Never put invented figures on screen (prices, bids, rankings); use
     relative marks (€ → €€€) when the script gives none. Period-correct visuals (no modern crests in 1990s scenes).
 13. **Music by section:** one licence-verified track per mood section, crossfaded; dipped under the theme clips.

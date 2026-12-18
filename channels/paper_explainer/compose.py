@@ -477,6 +477,10 @@ def check(c: PE, log=print) -> list[str]:
         gaps = [(inside[k], inside[k + 1]) for k in range(len(inside) - 1) if inside[k + 1] - inside[k] > r["max_static"] + 0.4]
         for g in gaps:
             warns.append(f"shot {sh.i}: nothing new {g[0]:.1f}–{g[1]:.1f}s ({g[1] - g[0]:.1f}s)")
+    from channels.paper_explainer import kit       # owner 2026-12-18: heads in photos whole, with headroom
+    for k, f in kit.FRAMING.items():
+        if f["headroom"] is not None and f["headroom"] < kit.HEADROOM * 0.6:
+            warns.append(f"photo {k}: only {f['headroom']:.0%} headroom above the head (want {kit.HEADROOM:.0%}) — use the uncropped original or a wider shot")
     lens = [sh.t1 - sh.t0 for sh in body]
     log(f"{len(body)} shots, average {sum(lens) / len(lens):.2f}s, longest {max(lens):.2f}s; {len(c.sfx)} SFX cues")
     for w in warns:
@@ -602,7 +606,10 @@ def compose(P: Path, check_only=False, no_render=False, preview: str | None = No
     if check_only:
         return
     from channels.paper_explainer import kit
-    c.write(CSS + kit.CSS, pl.end, fonts=FONTS)
+    page = c.write(CSS + kit.CSS, pl.end, fonts=FONTS)
+    from channels.paper_explainer.typo import curly_html          # owner 2026-12-18: curly quotes in all on-screen text
+    page = Path(page) if page else P / "build/index.html"
+    page.write_text(curly_html(page.read_text()))
     if preview:
         from pipeline.hfpreview import sheet, shots
         ts = [float(x) for x in preview.split(",")]
