@@ -175,7 +175,7 @@ def cal(c, sh, t, top, big, x, y, s=1.0, tab=BRICK, how="drop", sfx=None):
 
 def cheque_eur(c, sh, t, payee, amount, x=960, y=520, memo="", header="", s=1.0, write_t=None, w=1100):
     """A euro cheque; the pencil writes the amount into its box."""
-    c.item(sh, X.cheque(payee, w, 440, memo, header, cur="€"), x, y, s, t, "up")
+    c.item(sh, X.cheque(payee, w, 440, memo, header, cur=""), x, y, s, t, "up")   # the pencil writes the € itself
     box = (x + (w / 2 - 330) * s, y + (-220 + 100) * s, x + (w / 2 - 40) * s, y + (-220 + 180) * s)
     bx0, by0, bx1, by1 = box
     c.handwrite(sh, write_t or (t + 0.5), amount, bx0 + 46 * s, by0 + 60 * s, 58 * s, INK, d=0.8,
@@ -298,6 +298,11 @@ def ph(c, sh, t, key, caption, x, y, w=520, h=None, rot=-3, how="drop", person=T
     f = PH(key)
     if not f:
         return None
+    h_ = h or (int(w * 0.95) if person else int(w * 0.72))
+    if "focus" not in kw:                      # owner 2026-12-18: a head that can't get its headroom → drawn character instead
+        box, got = K.frame(f, w / h_, pick=kw.get("pick"), frac=kw.get("frac"))
+        if (got is not None and got < K.HEADROOM * 0.6) or (box[2] - box[0]) < 0.6 * w:
+            return None
     return K.photo(c, sh, t, f, caption, x, y, w, h or (int(w * 0.95) if person else None), rot=rot, how=how, credit=key, **kw)
 
 
@@ -306,7 +311,7 @@ def ledger_card(title, rows, w=520, col=MUSTARD):
     h = 120 + 70 * rows
     return (f'<rect x="{-w / 2}" y="{-h / 2}" width="{w}" height="{h}" rx="18" fill="{CREAM}" {p.S}/>'
             f'<rect x="{-w / 2}" y="{-h / 2}" width="{w}" height="90" rx="18" fill="{col}" {p.S}/>' + p._t(title, 0, -h / 2 + 62, 40, INK)
-            + "".join(f'<line x1="{-w / 2 + 40}" y1="{-h / 2 + 150 + k * 70}" x2="{w / 2 - 40}" y2="{-h / 2 + 150 + k * 70}" stroke="{INK2}" stroke-width="4" opacity=".35"/>' for k in range(rows)))
+            + f'<line x1="{-w / 2 + 30}" y1="{h / 2 - 34}" x2="{w / 2 - 30}" y2="{h / 2 - 34}" stroke="{INK2}" stroke-width="4" opacity=".35"/>')   # no ruled lines through the figures
 
 
 def timeline(c, sh, t, years, x0=260, x1=1660, y=760, marks=(), col=INK):
@@ -317,7 +322,7 @@ def timeline(c, sh, t, years, x0=260, x1=1660, y=760, marks=(), col=INK):
     for yr in range(lo, hi + 1):
         big = yr % 5 == 0
         sh.add(f'<line x1="{X_(yr):.0f}" y1="{y - (16 if big else 8)}" x2="{X_(yr):.0f}" y2="{y + (16 if big else 8)}" {p.S} stroke-width="{5 if big else 3}"/>')
-        if big or hi - lo <= 12:
+        if big or (x1 - x0) / (hi - lo) >= 90:
             sh.add(p._t(str(yr), X_(yr), y + 62, 34 if big else 28, INK2))
     for k, (yr, txt, cl, tm) in enumerate(marks):
         flag = (f'<line x1="0" y1="0" x2="0" y2="-150" {p.S} stroke-width="6"/>'
@@ -343,3 +348,10 @@ def year_card(n, w=190, h=150, col=INK2):
     return (f'<rect x="{-w / 2}" y="{-h / 2}" width="{w}" height="{h}" rx="16" fill="{CREAM}" {p.S}/>'
             f'<rect x="{-w / 2}" y="{-h / 2}" width="{w}" height="50" rx="16" fill="{col}" {p.S}/>' + p._t("YEAR", 0, -h / 2 + 37, 28, WHITE)
             + p._t(str(n), 0, h / 2 - 20, 64, INK))
+
+
+def stand_in(c, sh, kit, name, x, feet=900, s=1.1, face=0, number="", t0=0, t1=0, seed=0, t=None):
+    """A drawn player in club kit with a name tag above the head: used when no photo with proper headroom exists."""
+    pl = player(c, sh, kit, x, feet, s, face=face, number=number, t0=t0, t1=t1, seed=seed)
+    label(c, sh, t if t is not None else sh.t0, name.upper(), x, feet - 520 * s, "tag", 32)
+    return pl

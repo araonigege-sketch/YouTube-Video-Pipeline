@@ -260,7 +260,7 @@ def august_2021(c, sh, t0, t1):
 def messi_terms(c, sh, t0, t1):
     bg(sh, "paper")
     if not ph(c, sh, t0 + 0.05, "messi", "Lionel Messi", 520, 470, 500, rot=-3):
-        player(c, sh, "barcelona", 520, 900, 1.2, face=1, number="10", t0=t0, t1=t1, seed=60)
+        stand_in(c, sh, "barcelona", "Lionel Messi", 520, 900, 1.2, face=1, number="10", t0=t0, t1=t1, seed=60)
     contract = (f'<rect x="-260" y="-340" width="520" height="680" rx="12" fill="{WHITE}" {p.S}/>' + p._t("NEW CONTRACT", 0, -260, 46, INK)
                 + "".join(f'<line x1="-200" y1="{-170 + k * 56}" x2="{200 - (k % 3) * 60}" y2="{-170 + k * 56}" stroke="{INK2}" stroke-width="5" opacity=".4"/>' for k in range(7))
                 + f'<line x1="-200" y1="260" x2="0" y2="260" {p.S} stroke-width="4"/>')

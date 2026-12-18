@@ -168,11 +168,11 @@ def tiny_then_loss(c, sh, t0, t1):
     bg(sh, "desk")
     sh.surface = "wood"
     c.item(sh, ledger_card("SEASON 2025–26", 3, 760, "#E9D9C9"), 820, 560, 1, None)
-    c.handwrite(sh, W(c, "just €200,000.", t0) - 0.3, "ordinary profit +€0.2m", 820, 540, 60, MONEY, anchor="middle", surface="cream")
+    c.handwrite(sh, W(c, "just €200,000.", t0) - 0.3, "ordinary profit +€200,000", 820, 560, 60, MONEY, anchor="middle", surface="cream")
     te = W(c, "extraordinary items", t0) - 0.1
     for k, txt in enumerate(("EXTRAORDINARY ITEMS", "TAX")):
         c.item(sh, f'<rect x="-200" y="-44" width="400" height="88" rx="12" fill="{CREAM}" {p.S} stroke-width="5"/>' + p._t(txt, 0, 14, 30, BRICK), 1580, 420 + k * 120, 1, te + k * 0.2, "right")
-    c.handwrite(sh, W(c, "net loss of €18", t0) - 0.2, "net loss −€18m", 820, 680, 66, BRICK, anchor="middle", surface="cream")
+    c.handwrite(sh, W(c, "net loss of €18", t0) - 0.2, "net loss −€18m", 820, 655, 64, BRICK, anchor="middle", surface="cream")
 
 
 # 1196.2 "And back in the twenty twenty to twenty-one season, wages and transfer costs swallowed 98% of the club's revenue. Five years later, the reported sporting-cost ratio was just over half."
@@ -270,7 +270,7 @@ def same_problem(c, sh, t0, t1):
 # 1257.1 "In November 2025, Pérez proposed a new structure for Madrid, which could allow an outside investor to buy a small minority stake in a corporate entity associated with the club, with the members keeping control and having the final say in a referendum."
 def perez_proposal(c, sh, t0, t1):
     bg(sh, "paper")
-    if not ph(c, sh, t0 + 0.05, "perez", "Florentino Pérez", 400, 440, 440, rot=-3):
+    if not ph(c, sh, t0 + 0.05, "perez_bernabeu", "Florentino Pérez", 400, 440, 440, rot=-3, pick=1, frac=0.22):
         char(c, sh, 400, 1000, 1.2, PEREZ, face=1, t0=t0, t1=t1, seed=191)
     cal(c, sh, t0 + 0.2, "NOVEMBER", "2025", 400, 900, 0.6, tab=MADP)
     tn = W(c, "a new structure", t0) - 0.2
@@ -381,4 +381,4 @@ def clean_slate(c, sh, t0, t1):
     label(c, sh, W(c, "clean slate.", t0) - 0.2, "CLEAN SLATE", 560, 860, "pill", 44)
     tb = W(c, "In business,", t0) - 0.1
     c.item(sh, Y.ledger(9, 0, 460), 1380, 540, 1, tb, "up")
-    c.handwrite(sh, W(c, "never does.", t0) - 0.2, "carried forward", 1380, 880, 60, BRICK, anchor="middle")
+    c.handwrite(sh, W(c, "never does.", t0) - 0.2, "carried forward", 1420, 880, 56, BRICK, anchor="middle")

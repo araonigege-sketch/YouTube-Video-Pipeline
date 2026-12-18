@@ -66,7 +66,7 @@ def vision_loss(c, sh, t0, t1):
     te = W(c, "around €141 million", t0) - 0.2
     c.handwrite(sh, te, "≈ −€141m extraordinary", 760, 560, 64, BRICK, anchor="middle", surface="cream")
     tl_ = W(c, "net loss of €91", t0) - 0.3
-    c.handwrite(sh, tl_, "net loss −€91m", 760, 700, 72, BRICK, anchor="middle", surface="cream")
+    c.handwrite(sh, tl_, "net loss −€91m", 760, 660, 68, BRICK, anchor="middle", surface="cream")
     c.item(sh, bar_crest(100), 1500, 360, 1, t0 + 0.2, "pop")
 
 
@@ -183,7 +183,8 @@ def enormous_bet(c, sh, t0, t1):
 # 764.1 "Madrid started rebuilding the Bernabéu in 2019, with a retractable pitch, a new roof and space for concerts, tours and events."
 def bernabeu_rebuild(c, sh, t0, t1):
     bg(sh, "paper")
-    if not ph(c, sh, t0 + 0.05, "bernabeu", "Santiago Bernabéu", 640, 460, 760, rot=-2, person=False):
+    if not (ph(c, sh, t0 + 0.05, "perez_bernabeu", "Florentino Pérez presents the new Bernabéu", 640, 480, 760, h=560, rot=-2)
+            or ph(c, sh, t0 + 0.05, "bernabeu", "Santiago Bernabéu", 640, 460, 760, rot=-2, person=False)):
         c.item(sh, Y.new_stadium(760, MADP, "BERNABÉU"), 640, 600, 1, t0 + 0.05, "up")
     cal(c, sh, W(c, "in 2019,", t0) - 0.2, "WORK BEGAN", "2019", 1480, 230, 0.7, tab=MADP)
     for k, (w, txt) in enumerate((("retractable pitch,", "RETRACTABLE PITCH"), ("new roof", "NEW ROOF"), ("concerts, tours", "CONCERTS · TOURS · EVENTS"))):
@@ -324,9 +325,10 @@ def stadium_loan(c, sh, t0, t1):
 # 850.6 "Barcelona's bet came at a much harder time."
 def harder_time(c, sh, t0, t1):
     bg(sh, "sky")
-    shopfront(c, sh, None, "bar", 960, 900, 1.0, crest_t=t0, product=False)
+    if not ph(c, sh, t0 + 0.05, "campnou", "Camp Nou before the rebuild", 960, 560, 760, rot=-2, person=False):
+        shopfront(c, sh, None, "bar", 960, 900, 1.0, crest_t=t0, product=False)
     cloud = (f'<path d="M-320 60 q -40 -100 80 -120 q 40 -90 160 -60 q 110 -70 190 30 q 100 -20 130 70 q 60 60 -20 110 Z" fill="#6E7A80" {p.S}/>')
-    c.item(sh, cloud, 960, 200, 1, t0 + 0.1, "drop")
+    c.item(sh, cloud, 1500, 170, 0.8, t0 + 0.1, "drop")
     label(c, sh, W(c, "much harder time.", t0) - 0.4, "A MUCH HARDER TIME", 960, 990, "red", 40)
 
 
@@ -359,8 +361,8 @@ def montjuic_cost(c, sh, t0, t1):
 # 873.5 "It only started its return to a partly finished Camp Nou in November 2025."
 def return_campnou(c, sh, t0, t1):
     bg(sh, "sky")
-    if not ph(c, sh, t0 + 0.05, "campnou", "Camp Nou, partly finished", 1180, 480, 720, rot=2, person=False):
-        c.item(sh, camp_nou_site(760, 0.5), 1180, 860, 1, t0 + 0.05, "up")
+    c.item(sh, camp_nou_site(760, 0.5), 1180, 860, 1, t0 + 0.05, "up")
+    label(c, sh, t0 + 0.3, "PARTLY FINISHED", 1180, 980, "tag", 36)
     pl = player(c, sh, "barcelona", 260, 1010, 0.9, face=1, number="8", t0=t0, t1=t1, seed=153)
     pl.move(t0 + 0.4, 1.5, x=640)
     cal(c, sh, W(c, "November 2025.", t0) - 0.3, "NOVEMBER", "2025", 400, 300, 0.7, tab=BAR_R)

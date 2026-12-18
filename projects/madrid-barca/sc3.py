@@ -11,8 +11,7 @@ from sc2 import ink_bar
 def fee_card(c, sh, t, who, frm, fee, x, y, key=None, kit="barcelona", s=1.0, crest_name=None, w=420):
     """A signing: polaroid (or a kit player), the selling club's crest and the fee written in."""
     if not (key and ph(c, sh, t, key, who, x, y - 60 * s, int(w * s), rot=random.Random(x).choice((-3, -2, 2, 3)), how="pop")):
-        player(c, sh, kit, x, y + 330 * s, 1.0 * s, face=0, number="", t0=sh.t0, t1=sh.t1, seed=int(x))
-        label(c, sh, t, who.upper(), x, y + 360 * s, "tag", 30)
+        stand_in(c, sh, kit, who, x, y + 300 * s, 1.0 * s, face=0, t0=sh.t0, t1=sh.t1, seed=int(x), t=t)
     if crest_name:
         c.item(sh, f'<rect x="-60" y="-60" width="120" height="120" rx="16" fill="{WHITE}" {p.S} stroke-width="4"/>' + crest(crest_name, 90, frm[:3].upper()),
                x + w * s / 2 + 110, y + 60 * s, 1, t + 0.2, "pop")
@@ -36,7 +35,7 @@ def go_back(c, sh, t0, t1):
 def neymar_psg(c, sh, t0, t1):
     bg(sh, "paper")
     if not ph(c, sh, t0 + 0.05, "neymar", "Neymar", 560, 460, 500, rot=-3):
-        player(c, sh, "barcelona", 560, 900, 1.2, face=1, number="11", t0=t0, t1=t1, seed=70)
+        stand_in(c, sh, "barcelona", "Neymar", 560, 900, 1.2, face=1, number="11", t0=t0, t1=t1, seed=70)
     cal(c, sh, t0 + 0.2, "SUMMER", "2017", 200, 200, 0.6, tab=BAR_R)
     tp = W(c, "Paris Saint-Germain", t0) - 0.2
     c.item(sh, f'<path d="M0 0 L240 0" stroke="{INK}" stroke-width="14" stroke-linecap="round"/><path d="M220 -30 L270 0 L220 30 Z" fill="{INK}"/>', 900, 460, 1, tp, "grow")
@@ -224,7 +223,7 @@ def vini_rodrygo(c, sh, t0, t1):
     if not ph(c, sh, W(c, "Vinícius", t0) - 0.2, "vinicius", "Vinícius Júnior", 560, 470, 480, rot=-3):
         player(c, sh, "brazil_y", 560, 900, 1.2, face=1, number="7", t0=t0, t1=t1, seed=93)
     if not ph(c, sh, W(c, "Rodrygo", t0) - 0.2, "rodrygo2", "Rodrygo", 1300, 470, 480, rot=3):
-        player(c, sh, "brazil_y", 1300, 900, 1.2, face=-1, number="11", t0=t0, t1=t1, seed=94)
+        stand_in(c, sh, "brazil_y", "Rodrygo", 1300, 900, 1.1, face=-1, number="10", t0=t0, t1=t1, seed=94, t=W(c, "Rodrygo", t0) - 0.2)
     tt = W(c, "as teenagers", t0) - 0.1
     label(c, sh, tt, "SIGNED AS TEENAGERS", 930, 940, "pill", 40)
     c.item(sh, f'<rect x="-75" y="-50" width="150" height="100" fill="#2F9E4F" {p.S} stroke-width="4"/><path d="M-60 0 L0 -38 L60 0 L0 38 Z" fill="#F2C511"/><circle r="22" fill="#1F4FA0"/>',
@@ -235,7 +234,7 @@ def vini_rodrygo(c, sh, t0, t1):
 def camavinga(c, sh, t0, t1):
     bg(sh, "paper")
     if not ph(c, sh, t0 + 0.05, "camavinga2", "Eduardo Camavinga", 760, 470, 500, rot=-2):
-        player(c, sh, "realmadrid_c", 760, 900, 1.2, face=1, number="12", t0=t0, t1=t1, seed=95)
+        stand_in(c, sh, "realmadrid_c", "Eduardo Camavinga", 760, 900, 1.2, face=1, number="12", t0=t0, t1=t1, seed=95)
     c.item(sh, f'<rect x="-80" y="-80" width="160" height="160" rx="20" fill="{WHITE}" {p.S} stroke-width="5"/>' + crest("rennes", 120, "SRF"), 1300, 360, 1, W(c, "from Rennes", t0) - 0.1, "pop")
     ta = W(c, "at 18.", t0) - 0.2
     c.item(sh, f'<circle r="110" fill="{MUSTARD}" {p.S} stroke-width="7"/>' + p._t("18", 0, 36, 100, INK), 1300, 680, 1, ta, "pop")
@@ -286,12 +285,12 @@ def free_arrivals(c, sh, t0, t1):
     bg(sh, "paper")
     tr = W(c, "Antonio Rüdiger", t0) - 0.2
     if not ph(c, sh, tr, "rudiger", "Antonio Rüdiger", 560, 440, 440, rot=-3):
-        player(c, sh, "realmadrid_c", 560, 900, 1.1, face=1, number="22", t0=t0, t1=t1, seed=98)
+        stand_in(c, sh, "realmadrid_c", "Antonio Rüdiger", 560, 900, 1.1, face=1, number="22", t0=t0, t1=t1, seed=98, t=tr)
     c.item(sh, badge("chelsea", 70, "CHELSEA"), 560, 820, 1, W(c, "from Chelsea", t0) - 0.1, "pop")
     label(c, sh, W(c, "in 2022,", t0) - 0.1, "2022", 560, 950, "tag", 36)
     tm = W(c, "and Kylian Mbappé", t0) - 0.1
     if not ph(c, sh, tm, "mbappe", "Kylian Mbappé", 1360, 440, 440, rot=3):
-        player(c, sh, "realmadrid_c", 1360, 900, 1.1, face=-1, number="9", t0=t0, t1=t1, seed=99)
+        stand_in(c, sh, "realmadrid_c", "Kylian Mbappé", 1360, 900, 1.1, face=-1, number="9", t0=t0, t1=t1, seed=99, t=tm)
     c.item(sh, badge("psg", 70, "PSG"), 1360, 820, 1, W(c, "from PSG", t0) - 0.1, "pop")
     label(c, sh, W(c, "in 2024,", t0) - 0.1, "2024", 1360, 950, "tag", 36)
     tf = W(c, "without a conventional", t0) - 0.1
@@ -331,10 +330,10 @@ def hazard_jovic(c, sh, t0, t1):
     bg(sh, "paper")
     th = W(c, "Eden Hazard", t0) - 0.2
     if not ph(c, sh, th, "hazard", "Eden Hazard", 560, 440, 460, rot=-3):
-        player(c, sh, "realmadrid_c", 560, 900, 1.1, face=1, number="7", t0=t0, t1=t1, seed=102)
+        stand_in(c, sh, "realmadrid_c", "Eden Hazard", 560, 900, 1.1, face=1, number="7", t0=t0, t1=t1, seed=102, t=th)
     tj = W(c, "Luka Jović", t0) - 0.2
     if not ph(c, sh, tj, "jovic2", "Luka Jović", 1360, 440, 460, rot=3):
-        player(c, sh, "realmadrid_c", 1360, 900, 1.1, face=-1, number="18", t0=t0, t1=t1, seed=103)
+        stand_in(c, sh, "realmadrid_c", "Luka Jović", 1360, 900, 1.1, face=-1, number="18", t0=t0, t1=t1, seed=103, t=tj)
     tf = W(c, "big fees", t0) - 0.1
     label(c, sh, tf, "BIG FEES · 2019", 960, 160, "tag", 40)
     te = W(c, "never came close", t0) - 0.1

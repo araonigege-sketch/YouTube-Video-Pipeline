@@ -1,11 +1,4 @@
 {
- "25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Florentino_Pérez_-_240422_194826.jpg": {
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "Barcex",
-  "page": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Florentino_Pérez_-_240422_194826.jpg",
-  "key": "perez"
- },
  "Ilham_Aliyev_received_Joan_Laporta.jpg": {
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0",
@@ -26,13 +19,6 @@
   "artist": "Bryan Berlin",
   "page": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
   "key": "messi"
- },
- "Kylian_Mbappe_France_v_Senegal_16_June_2026-391.jpg": {
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "Bryan Berlin",
-  "page": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391.jpg",
-  "key": "mbappe"
  },
  "Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg": {
   "license": "CC BY-SA 4.0",
@@ -145,5 +131,54 @@
   "artist": "Bryan Berlin",
   "page": "https://commons.wikimedia.org/wiki/File:Dani_Olmo_France_v_Spain_7.24.26-176.jpg",
   "key": "olmo"
+ },
+ "Carmena_reivindica_el_urbanismo_de_consenso_en_la_presentación_del_nuevo_Santiago_Bernabéu_01.jpg": {
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Diario de Madrid",
+  "page": "https://commons.wikimedia.org/wiki/File:Carmena_reivindica_el_urbanismo_de_consenso_en_la_presentación_del_nuevo_Santiago_Bernabéu_01.jpg",
+  "key": "perez_bernabeu"
+ },
+ "Kylian_Mbappe_at_Real_Madrid's_game_versus_Juventus_Turin_on_22_October_2025.jpeg": {
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "SdHb",
+  "page": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_at_Real_Madrid's_game_versus_Juventus_Turin_on_22_October_2025.jpeg",
+  "key": "mbappe"
+ },
+ "Encuentro_con_peñas_del_Real_Madrid_(30897531264).jpg": {
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Instituto Cervantes de Tokio",
+  "page": "https://commons.wikimedia.org/wiki/File:Encuentro_con_peñas_del_Real_Madrid_(30897531264).jpg",
+  "key": "perez"
+ },
+ "Estadio_Santiago_Bernabéu_-_Real_Madrid-Real_Sociedad.jpg": {
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Badefa",
+  "page": "https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernabéu_-_Real_Madrid-Real_Sociedad.jpg",
+  "key": "bernabeu"
+ },
+ "Camp_Nou_aerial.jpg": {
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Oh-Barcelona.com from Barcelona, Spain",
+  "page": "https://commons.wikimedia.org/wiki/File:Camp_Nou_aerial.jpg",
+  "key": "campnou"
+ },
+ "BCN-EstadiOlimpic-4860.jpg": {
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Amadalvarez",
+  "page": "https://commons.wikimedia.org/wiki/File:BCN-EstadiOlimpic-4860.jpg",
+  "key": "montjuic"
+ },
+ "La_Masia_-_Centre_de_Formació_Oriol_Tort_01.jpg": {
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Electro07",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Masia_-_Centre_de_Formació_Oriol_Tort_01.jpg",
+  "key": "lamasia"
  }
 }

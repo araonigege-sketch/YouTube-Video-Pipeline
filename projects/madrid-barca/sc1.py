@@ -338,7 +338,7 @@ def two_structures(c, sh, t0, t1):
 # 126.4 "Florentino Pérez was first elected Madrid president in 2000, and he returned in 2009."
 def perez_intro(c, sh, t0, t1):
     bg(sh, "paper")
-    if not ph(c, sh, t0 + 0.05, "perez", "Florentino Pérez", 560, 470, 560, rot=-3):
+    if not ph(c, sh, t0 + 0.05, "perez", "Florentino Pérez", 560, 470, 560, rot=-3, pick=0, frac=0.32):
         char(c, sh, 560, 1000, 1.3, PEREZ, face=1, t0=t0, t1=t1, seed=24)
     X_ = timeline(c, sh, None, (1998, 2026), 1010, 1840, 900,
                   marks=((2000, "ELECTED", MADP, W(c, "in 2000,", t0) - 0.1), (2009, "RETURNED", MADP, W(c, "in 2009.", t0) - 0.1)))
@@ -382,7 +382,7 @@ def bartomeu(c, sh, t0, t1):
 # 150.2 "Joan Laporta came back as president in 2021 and inherited the bill."
 def laporta_bill(c, sh, t0, t1):
     bg(sh, "paper")
-    if not ph(c, sh, t0 + 0.05, "laporta", "Joan Laporta", 560, 450, 540, rot=2):
+    if not ph(c, sh, t0 + 0.05, "laporta", "Joan Laporta", 560, 450, 540, rot=2, pick=1, frac=0.2):
         char(c, sh, 560, 1000, 1.3, LAPORTA, face=1, t0=t0, t1=t1, seed=26)
     cal(c, sh, W(c, "in 2021", t0) - 0.2, "BACK AS PRESIDENT", "2021", 1180, 300, 0.85, tab=BAR_B)
     tb = W(c, "inherited the bill.", t0) - 0.4
@@ -466,12 +466,12 @@ def messi_mbappe(c, sh, t0, t1):
     bg(sh, "paper")
     tm = W(c, "Lionel Messi", t0) - 0.3
     if not ph(c, sh, tm, "messi", "Lionel Messi", 540, 470, 520, rot=-3):
-        player(c, sh, "barcelona", 540, 900, 1.2, face=1, number="10", t0=t0, t1=t1, seed=35)
+        stand_in(c, sh, "barcelona", "Lionel Messi", 540, 760, 1.0, face=1, number="10", t0=t0, t1=t1, seed=35, t=tm)
     c.item(sh, bar_crest(80), 540, 860, 1, tm + 0.2, "pop")
     label(c, sh, W(c, "couldn’t keep", t0), "COULDN’T KEEP · 2021", 540, 960, "red", 34)
     tk = W(c, "Kylian Mbappé", t0) - 0.3
     if not ph(c, sh, tk, "mbappe", "Kylian Mbappé", 1380, 470, 520, rot=3):
-        player(c, sh, "realmadrid_c", 1380, 900, 1.2, face=-1, number="9", t0=t0, t1=t1, seed=36)
+        stand_in(c, sh, "realmadrid_c", "Kylian Mbappé", 1380, 760, 1.0, face=-1, number="9", t0=t0, t1=t1, seed=36, t=tk)
     c.item(sh, mad_crest(80), 1380, 860, 1, tk + 0.2, "pop")
     label(c, sh, W(c, "made room", t0), "MADE ROOM · 2024", 1380, 960, "tag", 34)
 
