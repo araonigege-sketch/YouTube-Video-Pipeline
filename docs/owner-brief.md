@@ -40,7 +40,9 @@ Update this file whenever the owner gives new standing instructions.
   and person names, terms like *eingetragene Vereine*) is pronounced properly before building the episode, and
   respell or re-take where it isn't.
 - **Network access (owner, 2026-12-17):** when a source site is blocked, don't call update_environment (it has been
-  failing); give the owner the exact hostnames and he adds them to the environment himself.
+  failing); give the owner the exact hostnames and he adds them to the environment himself. Club sites often serve
+  their photos from a separate image host: www.fcbarcelona.com serves its own (/photo-resources/…?width=1600), but
+  Real Madrid's come from publish.realmadrid.com and LaLiga's from assets.laliga.com (ask for those hosts too).
 - **Mid-video CTA wording (owner, 2026-12-17):** "By the way, if you're enjoying this and would love to see more stories
   about the money behind the game, subscribe to Football Telly." (replaces the abrupt "If you want more stories like this
   one… It genuinely helps.")
