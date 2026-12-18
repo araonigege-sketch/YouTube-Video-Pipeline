@@ -13,20 +13,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Prashant_Agarwal_&_Josep_Maria_Bartomeu.jpg",
   "key": "bartomeu"
  },
- "Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg": {
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "Bryan Berlin",
-  "page": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
-  "key": "messi"
- },
- "Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg": {
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "Bryan Berlin",
-  "page": "https://commons.wikimedia.org/wiki/File:Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg",
-  "key": "neymar"
- },
  "Ousmane_Dembele_France_v_Senegal_16_June_2026-341.jpg": {
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -180,5 +166,17 @@
   "artist": "Electro07",
   "page": "https://commons.wikimedia.org/wiki/File:La_Masia_-_Centre_de_Formació_Oriol_Tort_01.jpg",
   "key": "lamasia"
+ },
+ "Lionel Messi, 2009–10": {
+  "license": "official club photo",
+  "artist": "FC Barcelona",
+  "key": "messi",
+  "page": "https://www.fcbarcelona.com/photo-resources/2022/08/02/ae5252d1-b79b-4950-9e34-6e67fac09bb0/LeoMessi20092010_pic_fcb-arsenal62.jpg"
+ },
+ "Neymar, Champions League final 2015": {
+  "license": "official club photo",
+  "artist": "FC Barcelona",
+  "key": "neymar",
+  "page": "https://www.fcbarcelona.com/photo-resources/2024/03/08/3983f5e0-d7fc-4fdf-8908-d7f9d513ce5b/NEYMAR.JPG"
  }
 }

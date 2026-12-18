@@ -71,8 +71,10 @@ def frame(path, aspect: float, faces_=None, head=None, pick=None, frac=None):
         x0 = (W - cw) / 2
         y0 = (H - ch) * 0.4
         return (x0, y0, x0 + cw, y0 + ch), None
-    if head is not None:
-        cx, top, fh = head[0], head[1], ch * 0.25
+    if head is not None:                       # crown given by hand; face size from detection when there is one
+        fh = max((f[3] for f in fs), default=ch * 0.25)
+        cx, top = head[0], head[1]
+        x0f, x1f = cx - fh / 2, cx + fh / 2
     else:
         x0f = min(f[0] for f in fs); x1f = max(f[0] + f[2] for f in fs)
         fh = max(f[3] for f in fs)

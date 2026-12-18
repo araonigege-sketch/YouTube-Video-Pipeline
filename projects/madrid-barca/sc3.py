@@ -36,7 +36,7 @@ def neymar_psg(c, sh, t0, t1):
     bg(sh, "paper")
     if not ph(c, sh, t0 + 0.05, "neymar", "Neymar", 560, 460, 500, rot=-3):
         stand_in(c, sh, "barcelona", "Neymar", 560, 900, 1.2, face=1, number="11", t0=t0, t1=t1, seed=70)
-    cal(c, sh, t0 + 0.2, "SUMMER", "2017", 200, 200, 0.6, tab=BAR_R)
+    cal(c, sh, t0 + 0.2, "SUMMER", "2017", 200, 820, 0.6, tab=BAR_R)
     tp = W(c, "Paris Saint-Germain", t0) - 0.2
     c.item(sh, f'<path d="M0 0 L240 0" stroke="{INK}" stroke-width="14" stroke-linecap="round"/><path d="M220 -30 L270 0 L220 30 Z" fill="{INK}"/>', 900, 460, 1, tp, "grow")
     c.item(sh, f'<rect x="-90" y="-90" width="180" height="180" rx="20" fill="{WHITE}" {p.S} stroke-width="5"/>' + crest("psg", 140, "PSG"), 1320, 460, 1, tp + 0.2, "pop")

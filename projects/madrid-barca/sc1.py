@@ -465,7 +465,7 @@ def different_results(c, sh, t0, t1):
 def messi_mbappe(c, sh, t0, t1):
     bg(sh, "paper")
     tm = W(c, "Lionel Messi", t0) - 0.3
-    if not ph(c, sh, tm, "messi", "Lionel Messi", 540, 470, 520, rot=-3):
+    if not ph(c, sh, tm, "messi", "Lionel Messi", 540, 470, 520, rot=-3, head=(709, 80)):
         stand_in(c, sh, "barcelona", "Lionel Messi", 540, 760, 1.0, face=1, number="10", t0=t0, t1=t1, seed=35, t=tm)
     c.item(sh, bar_crest(80), 540, 860, 1, tm + 0.2, "pop")
     label(c, sh, W(c, "couldn’t keep", t0), "COULDN’T KEEP · 2021", 540, 960, "red", 34)

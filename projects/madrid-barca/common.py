@@ -300,7 +300,7 @@ def ph(c, sh, t, key, caption, x, y, w=520, h=None, rot=-3, how="drop", person=T
         return None
     h_ = h or (int(w * 0.95) if person else int(w * 0.72))
     if "focus" not in kw:                      # owner 2026-12-18: a head that can't get its headroom → drawn character instead
-        box, got = K.frame(f, w / h_, pick=kw.get("pick"), frac=kw.get("frac"))
+        box, got = K.frame(f, w / h_, head=kw.get("head"), pick=kw.get("pick"), frac=kw.get("frac"))
         if (got is not None and got < K.HEADROOM * 0.6) or (box[2] - box[0]) < 0.6 * w:
             return None
     return K.photo(c, sh, t, f, caption, x, y, w, h or (int(w * 0.95) if person else None), rot=rot, how=how, credit=key, **kw)
