@@ -41,20 +41,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Vinícius_Júnior_Brazil_V_Morocco_13_June_2026-207.jpg",
   "key": "vinicius"
  },
- "2023_05_06_Final_de_la_Copa_del_Rey_-_52879244560.jpg": {
-  "license": "CC BY-SA 2.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-  "artist": "Junta de Andalucía",
-  "page": "https://commons.wikimedia.org/wiki/File:2023_05_06_Final_de_la_Copa_del_Rey_-_52879244560.jpg",
-  "key": "rodrygo"
- },
- "Ofrenda_de_la_Liga_y_la_Champions-13-L.Millán_(52109790215).jpg": {
-  "license": "CC BY 2.0",
-  "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "artist": "Fotografías Archimadrid.es",
-  "page": "https://commons.wikimedia.org/wiki/File:Ofrenda_de_la_Liga_y_la_Champions-13-L.Millán_(52109790215).jpg",
-  "key": "camavinga"
- },
  "Jude_Bellingham_England_v_Ghana_23_June_2026-061.jpg": {
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -68,13 +54,6 @@
   "artist": "Bryan Berlin",
   "page": "https://commons.wikimedia.org/wiki/File:Antonio_Rudiger_Ecuador_v_Germany_25_June_2026-002.jpg",
   "key": "rudiger"
- },
- "Eden_Hazard_at_Baku_before_2019_UEFA_Europe_League_Final.jpg": {
-  "license": "CC BY 4.0",
-  "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "artist": "Amir Hosseini",
-  "page": "https://commons.wikimedia.org/wiki/File:Eden_Hazard_at_Baku_before_2019_UEFA_Europe_League_Final.jpg",
-  "key": "hazard"
  },
  "FWC_2018_-_Group_E_-_SRB_v_BRA_-_Photo_113.jpg": {
   "license": "CC BY-SA 3.0",
@@ -178,5 +157,23 @@
   "artist": "FC Barcelona",
   "key": "neymar",
   "page": "https://www.fcbarcelona.com/photo-resources/2024/03/08/3983f5e0-d7fc-4fdf-8908-d7f9d513ce5b/NEYMAR.JPG"
+ },
+ "Eduardo Camavinga": {
+  "license": "official club photo",
+  "artist": "Real Madrid C.F.",
+  "key": "camavinga",
+  "page": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/eduardo-camavinga/assets/CAMAVINGA_CARITA_1500X2000.png"
+ },
+ "Rodrygo": {
+  "license": "official club photo",
+  "artist": "Real Madrid C.F.",
+  "key": "rodrygo",
+  "page": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/rodrygo-goes/assets/RODRYGO_CARITA_1500X2000.png"
+ },
+ "Eden Hazard": {
+  "license": "official club photo",
+  "artist": "Real Madrid C.F.",
+  "key": "hazard",
+  "page": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/legendary-players/00-fotos-jugadores-leyenda-nuevos/HAZARD_AV38313.jpg"
  }
 }

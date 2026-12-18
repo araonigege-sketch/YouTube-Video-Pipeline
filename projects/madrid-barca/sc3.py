@@ -222,7 +222,7 @@ def vini_rodrygo(c, sh, t0, t1):
     bg(sh, "paper")
     if not ph(c, sh, W(c, "Vinícius", t0) - 0.2, "vinicius", "Vinícius Júnior", 560, 470, 480, rot=-3):
         player(c, sh, "brazil_y", 560, 900, 1.2, face=1, number="7", t0=t0, t1=t1, seed=93)
-    if not ph(c, sh, W(c, "Rodrygo", t0) - 0.2, "rodrygo2", "Rodrygo", 1300, 470, 480, rot=3):
+    if not ph(c, sh, W(c, "Rodrygo", t0) - 0.2, "rodrygo", "Rodrygo", 1300, 470, 480, rot=3):
         stand_in(c, sh, "brazil_y", "Rodrygo", 1300, 900, 1.1, face=-1, number="10", t0=t0, t1=t1, seed=94, t=W(c, "Rodrygo", t0) - 0.2)
     tt = W(c, "as teenagers", t0) - 0.1
     label(c, sh, tt, "SIGNED AS TEENAGERS", 930, 940, "pill", 40)
@@ -233,7 +233,7 @@ def vini_rodrygo(c, sh, t0, t1):
 # 441.4 "Eduardo Camavinga arrived from Rennes at 18."
 def camavinga(c, sh, t0, t1):
     bg(sh, "paper")
-    if not ph(c, sh, t0 + 0.05, "camavinga2", "Eduardo Camavinga", 760, 470, 500, rot=-2):
+    if not ph(c, sh, t0 + 0.05, "camavinga", "Eduardo Camavinga", 760, 470, 500, rot=-2):
         stand_in(c, sh, "realmadrid_c", "Eduardo Camavinga", 760, 900, 1.2, face=1, number="12", t0=t0, t1=t1, seed=95)
     c.item(sh, f'<rect x="-80" y="-80" width="160" height="160" rx="20" fill="{WHITE}" {p.S} stroke-width="5"/>' + crest("rennes", 120, "SRF"), 1300, 360, 1, W(c, "from Rennes", t0) - 0.1, "pop")
     ta = W(c, "at 18.", t0) - 0.2
@@ -335,7 +335,7 @@ def hazard_jovic(c, sh, t0, t1):
     if not ph(c, sh, tj, "jovic2", "Luka Jović", 1360, 440, 460, rot=3):
         stand_in(c, sh, "realmadrid_c", "Luka Jović", 1360, 900, 1.1, face=-1, number="18", t0=t0, t1=t1, seed=103, t=tj)
     tf = W(c, "big fees", t0) - 0.1
-    label(c, sh, tf, "BIG FEES · 2019", 960, 160, "tag", 40)
+    label(c, sh, tf, "BIG FEES · 2019", 1100, 120, "tag", 40)
     te = W(c, "never came close", t0) - 0.1
     arrow = f'<path d="M-200 -120 C -60 -120 40 0 160 120" fill="none" stroke="{BRICK}" stroke-width="22" stroke-linecap="round"/><path d="M120 120 L180 140 L170 80 Z" fill="{BRICK}"/>'
     c.item(sh, arrow, 960, 860, 1, te, "pop")
