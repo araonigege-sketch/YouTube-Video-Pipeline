@@ -1,8 +1,8 @@
 # The German Bundesliga Is Insanely Well Designed — Football Telly ep. 3.
 # Hook → theme (after "…what a football club is supposed to be.", owner rule) → story → CTA → outro.
-range: [0, 1154.00]
+range: [0, end]           # 0.22 s after the last word (follows the voice)
 inserts:
-  - {at: 52.75, file: intro.mp4}
+  - {after: "is supposed to be.", file: intro.mp4}   # 0.28 s after the hook’s last words
 end_cta: 3.6
 outro: intro.mp4
 shots:

@@ -1,9 +1,9 @@
 # Serie A's Insane Plan to Get Back to the Top — full episode.
 # Hook → Football Telly theme (after "…go back to a night in Manchester.", owner 2026-12-16) → story → CTA → outro.
 # Anchors are narration words; `sfx:` = a sound on the cut into a new sequence (sparingly).
-range: [0, 970.70]
+range: [0, end]           # 0.22 s after the last word (follows the voice)
 inserts:
-  - {at: 89.16, file: intro.mp4}
+  - {after: "a night in Manchester.", file: intro.mp4}   # 0.28 s after the hook’s last words
 end_cta: 3.6
 outro: intro.mp4
 shots:

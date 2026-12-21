@@ -1,12 +1,11 @@
 {
  "policy": "docs/music.md",
- "note": "Sectioned bed, one Kevin MacLeod track per mood section (video time); silent under the brand intro and outro. Tracks verified CC BY 3.0 (2026-12-16); sections fitted to ep. 5 (2026-12-21).",
+ "note": "Sectioned bed, one Kevin MacLeod track per mood section (video time); silent under the brand intro and outro. Tracks verified CC BY 3.0 (2026-12-16); sections fitted to ep. 5 (2026-12-21). Sections anchored to narration phrases (`from`), so a new voice retimes them (2026-12-21).",
  "tracks": [
   {
    "section": "hook: the perfect investment?",
    "file": "music/Investigations.mp3",
-   "start": 0.0,
-   "end": 61.4,
+   "from": "start",
    "offset": 0,
    "title": "Investigations",
    "artist": "Kevin MacLeod",
@@ -19,8 +18,7 @@
   {
    "section": "what PE is; why football tempts it",
    "file": "music/Airport_Lounge.mp3",
-   "start": 64.9,
-   "end": 241.9,
+   "from": "To answer that, you",
    "offset": 0,
    "title": "Airport Lounge",
    "artist": "Kevin MacLeod",
@@ -33,8 +31,7 @@
   {
    "section": "making money: value, real estate, lending",
    "file": "music/Local_Forecast.mp3",
-   "start": 241.9,
-   "end": 407.0,
+   "from": "But buying a famous",
    "offset": 0,
    "title": "Local Forecast",
    "artist": "Kevin MacLeod",
@@ -47,8 +44,7 @@
   {
    "section": "buying the league: LaLiga, France, Chelsea",
    "file": "music/Bossa_Antigua.mp3",
-   "start": 407.0,
-   "end": 640.4,
+   "from": "All of these strategies,",
    "offset": 0,
    "title": "Bossa Antigua",
    "artist": "Kevin MacLeod",
@@ -61,8 +57,7 @@
   {
    "section": "the exit problem; CTA",
    "file": "music/Hidden_Agenda.mp3",
-   "start": 640.4,
-   "end": 694.0,
+   "from": "And that’s the deeper",
    "offset": 0,
    "title": "Hidden Agenda",
    "artist": "Kevin MacLeod",
@@ -75,8 +70,7 @@
   {
    "section": "how the firms adapt",
    "file": "music/Inspired.mp3",
-   "start": 694.0,
-   "end": 855.8,
+   "from": "Now, you might reasonably",
    "offset": 0,
    "title": "Inspired",
    "artist": "Kevin MacLeod",
@@ -89,8 +83,7 @@
   {
    "section": "supporters; ending",
    "file": "music/Life_of_Riley.mp3",
-   "start": 855.8,
-   "end": 982.5,
+   "from": "So what does all",
    "offset": 0,
    "title": "Life of Riley",
    "artist": "Kevin MacLeod",

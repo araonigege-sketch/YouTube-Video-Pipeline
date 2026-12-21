@@ -37,15 +37,20 @@ Update this file whenever the owner gives new standing instructions.
   Joel's Notebook's end card needs its own in-style version when the next episode is built.
 - **Football Telly narration (owner, 2026-12-21, replaces "Matt" of 2026-12-17):** always generate it with the owner's
   ElevenLabs voice **"Joe"** (`RmTt3XX03TONdBWTdl4k`, cloned, American English); "Matt" is no longer used (copyright
-  snag). Eps 1–4 stay as published with Matt; ep. 5 was remade with Joe. Check every non-English word or name (German,
+  snag). Ep. 5 was remade with Joe (done; the owner does not want it again). **Eps 1–4 are being remade with Joe**
+  (owner, 2026-12-21, reversing "don't re-upload old episodes" because of the copyright snag). Check every non-English word or name (German,
   French, Spanish club, place and person names, terms like *eingetragene Vereine*) is pronounced properly before
   building the episode, and respell or re-take where it isn't (phoneme check on each test clip and on the real take).
   **"Premier" (the English league) is PREM-ee-uh, never "premiere" like a film event** (owner, 2026-12-21): left alone
   Joe says "prem-YEER"; the channel-wide respelling list `channels/paper_explainer/lexicon.json` sends it as
   "Premm-ee-uh". Add every word that needs a respelling for any episode there; one-off names go in the episode's
   `vo/lexicon.json`. Joe says Boehly, Atlético, L’Équipe, LaLiga, Ligue 1, Paris Saint-Germain correctly as written.
-  Joe reads ~11% faster than Matt (161 vs 144 words a minute): episodes come out shorter for the same script, and any
-  hard-coded times in `edit.yaml` (`range` end, the theme insert) must be re-read from words.json after a new take.
+  **Pace "B" (owner, 2026-12-21):** Joe reads ~11% faster than Matt (161 vs 144 words a minute) and ElevenLabs' speed
+  setting does nothing on eleven_v4 (owner: v4 only). voice.py lengthens his own pauses (+0.40 s paragraph, +0.22 s
+  sentence, +0.06 s breath, sample-exact, from the pause's own room tone) → ~151 wpm. **Never time-stretch the speech**:
+  the owner heard a 5% stretch (sample C) as grainy and distorted. Times that depend on the read are anchored to words,
+  so a new take retimes itself: `range: [0, end]`, the theme `after: "<hook's last words>"`, and music sections
+  `from: "<phrase>"` in music.json (ep. 5's first Joe cut had Matt-timed music sections; that is why).
 - **Network access (owner, 2026-12-17):** when a source site is blocked, don't call update_environment (it has been
   failing); give the owner the exact hostnames and he adds them to the environment himself. Club sites often serve
   their photos from a separate image host: www.fcbarcelona.com serves its own (/photo-resources/…?width=1600), but

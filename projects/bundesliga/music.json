@@ -1,12 +1,11 @@
 {
  "policy": "docs/music.md",
- "note": "Sectioned bed, one Kevin MacLeod track per mood section (video time), crossfaded ~1.5 s; silent under the brand intro and outro. Same eight tracks verified CC BY 3.0 on their Wikimedia Commons file pages (2026-12-16).",
+ "note": "Sectioned bed, one Kevin MacLeod track per mood section (video time), crossfaded ~1.5 s; silent under the brand intro and outro. Same eight tracks verified CC BY 3.0 on their Wikimedia Commons file pages (2026-12-16). Sections anchored to narration phrases (`from`), so a new voice retimes them (2026-12-21).",
  "tracks": [
   {
    "section": "hook: the four wishes",
    "file": "music/Investigations.mp3",
-   "start": 0.0,
-   "end": 53.0,
+   "from": "start",
    "offset": 0,
    "title": "Investigations",
    "artist": "Kevin MacLeod",
@@ -19,8 +18,8 @@
   {
    "section": "50+1 explained",
    "file": "music/Airport_Lounge.mp3",
-   "start": 56.3,
-   "end": 188.0,
+   "from": "For most of its",
+   "overlap": 1.5,
    "offset": 0,
    "title": "Airport Lounge",
    "artist": "Kevin MacLeod",
@@ -33,8 +32,8 @@
   {
    "section": "the stands",
    "file": "music/Bossa_Antigua.mp3",
-   "start": 186.5,
-   "end": 297.1,
+   "from": "You can see that",
+   "overlap": 1.5,
    "offset": 0,
    "title": "Bossa Antigua",
    "artist": "Kevin MacLeod",
@@ -47,8 +46,8 @@
   {
    "section": "relegation",
    "file": "music/Local_Forecast.mp3",
-   "start": 295.6,
-   "end": 398.4,
+   "from": "But the real test",
+   "overlap": 1.5,
    "offset": 0,
    "title": "Local Forecast",
    "artist": "Kevin MacLeod",
@@ -61,8 +60,8 @@
   {
    "section": "the licence and the money",
    "file": "music/Inspired.mp3",
-   "start": 396.9,
-   "end": 604.5,
+   "from": "But full stadiums don’t",
+   "overlap": 1.5,
    "offset": 0,
    "title": "Inspired",
    "artist": "Kevin MacLeod",
@@ -75,8 +74,8 @@
   {
    "section": "academies",
    "file": "music/Hidden_Agenda.mp3",
-   "start": 603.0,
-   "end": 717.0,
+   "from": "But sharing money is",
+   "overlap": 1.5,
    "offset": 0,
    "title": "Hidden Agenda",
    "artist": "Kevin MacLeod",
@@ -89,8 +88,8 @@
   {
    "section": "the investor vote",
    "file": "music/Pamgaea.mp3",
-   "start": 715.5,
-   "end": 876.62,
+   "from": "In December 2023, the",
+   "overlap": 1.5,
    "offset": 0,
    "title": "Pamgaea",
    "artist": "Kevin MacLeod",
@@ -103,8 +102,8 @@
   {
    "section": "the problems",
    "file": "music/Airport_Lounge.mp3",
-   "start": 875.12,
-   "end": 1052.32,
+   "from": "Now, all of this",
+   "overlap": 1.5,
    "offset": 125.0,
    "title": "Airport Lounge",
    "artist": "Kevin MacLeod",
@@ -117,8 +116,7 @@
   {
    "section": "the review and the ending",
    "file": "music/Life_of_Riley.mp3",
-   "start": 1050.82,
-   "end": 1168.72,
+   "from": "On the 12th of",
    "offset": 0,
    "title": "Life of Riley",
    "artist": "Kevin MacLeod",

@@ -1,12 +1,11 @@
 {
  "policy": "docs/music.md",
- "note": "Sectioned bed, one Kevin MacLeod track per mood section (video time), crossfaded ~1.5 s; silent under the brand intro and outro. Tracks verified CC BY 3.0 on their Wikimedia Commons file pages (2026-12-16); sections fitted to ep. 4 (2026-12-18).",
+ "note": "Sectioned bed, one Kevin MacLeod track per mood section (video time), crossfaded ~1.5 s; silent under the brand intro and outro. Tracks verified CC BY 3.0 on their Wikimedia Commons file pages (2026-12-16); sections fitted to ep. 4 (2026-12-18). Sections anchored to narration phrases (`from`), so a new voice retimes them (2026-12-21).",
  "tracks": [
   {
    "section": "hook: two businesses",
    "file": "music/Investigations.mp3",
-   "start": 0.0,
-   "end": 63.3,
+   "from": "start",
    "offset": 0,
    "title": "Investigations",
    "artist": "Kevin MacLeod",
@@ -19,8 +18,7 @@
   {
    "section": "same foundations, two leaderships",
    "file": "music/Airport_Lounge.mp3",
-   "start": 66.8,
-   "end": 208.3,
+   "from": "Now, what makes this",
    "offset": 0,
    "title": "Airport Lounge",
    "artist": "Kevin MacLeod",
@@ -33,8 +31,7 @@
   {
    "section": "the pandemic and Messi",
    "file": "music/Hidden_Agenda.mp3",
-   "start": 208.3,
-   "end": 337.7,
+   "from": "When the pandemic arrived",
    "offset": 0,
    "title": "Hidden Agenda",
    "artist": "Kevin MacLeod",
@@ -47,8 +44,7 @@
   {
    "section": "transfers and amortisation",
    "file": "music/Bossa_Antigua.mp3",
-   "start": 337.7,
-   "end": 526.7,
+   "from": "And if you want",
    "offset": 0,
    "title": "Bossa Antigua",
    "artist": "Kevin MacLeod",
@@ -61,8 +57,7 @@
   {
    "section": "the Sixth Street deals",
    "file": "music/Local_Forecast.mp3",
-   "start": 526.7,
-   "end": 679.9,
+   "from": "The firm both clubs",
    "offset": 0,
    "title": "Local Forecast",
    "artist": "Kevin MacLeod",
@@ -75,8 +70,7 @@
   {
    "section": "levers and the stadium bets",
    "file": "music/Inspired.mp3",
-   "start": 679.9,
-   "end": 954.0,
+   "from": "And the levers didn’t",
    "offset": 0,
    "title": "Inspired",
    "artist": "Kevin MacLeod",
@@ -89,8 +83,7 @@
   {
    "section": "squad-cost limits, the title, CTA",
    "file": "music/Pamgaea.mp3",
-   "start": 954.0,
-   "end": 1080.1,
+   "from": "These decisions don’t just",
    "offset": 0,
    "title": "Pamgaea",
    "artist": "Kevin MacLeod",
@@ -103,8 +96,7 @@
   {
    "section": "La Masia and the recovery",
    "file": "music/Life_of_Riley.mp3",
-   "start": 1080.1,
-   "end": 1231.8,
+   "from": "But back to that",
    "offset": 0,
    "title": "Life of Riley",
    "artist": "Kevin MacLeod",
@@ -117,8 +109,7 @@
   {
    "section": "ending: freedom",
    "file": "music/Airport_Lounge.mp3",
-   "start": 1231.8,
-   "end": 1349.3,
+   "from": "Madrid has shown that",
    "offset": 145,
    "title": "Airport Lounge",
    "artist": "Kevin MacLeod",

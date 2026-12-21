@@ -7,8 +7,14 @@ channels/paper_explainer/lexicon.json holds the channel-wide ones (e.g. Premier 
 PREM-ee-uh, not the film "premiere"); an episode's vo/lexicon.json adds its own names and wins on a clash.
 words.json keeps the written form, so anchors and on-screen text use the real spelling.
 
-Reads vo/part{N}.txt, writes vo/part{N}.mp3 and vo/part{N}.json ({"alignments": {"alignment": …}} like the
-owner's history items), then joins the parts (vo/join.json, 0.7 s gaps) into words.json for the composer.
+Pace (owner 2026-12-21, sample "B"): Joe reads ~11% faster than Matt did, and ElevenLabs' speed setting does nothing on
+eleven_v4. So his own pauses are lengthened: +0.40 s at paragraph ends, +0.22 s at sentence ends, +0.06 s at other
+breaths. Each pause is stretched from its own room tone (no digital silence), and speech is never time-stretched:
+the owner heard a 5% speech stretch as grainy. Result ≈ 151 wpm instead of 159.
+
+Reads vo/part{N}.txt; the raw take goes to vo/raw/part{N}.mp3 + .json, the paced part to vo/part{N}.wav and
+vo/part{N}.json ({"alignments": {"alignment": …}}, character times moved with the pauses); then joins the parts
+(vo/join.json, 0.7 s gaps) into words.json for the composer. episode.yaml `voice:` lists the vo/part{N}.wav files.
 The key comes from the environment / network proxy (ELEVENLABS_API_KEY); it is never written anywhere.
 """
 import argparse
@@ -28,6 +34,7 @@ CHANNEL_LEXICON = Path(__file__).with_name("lexicon.json")
 MODEL = "eleven_v4"
 SETTINGS = {"stability": 0.52}
 GAP = 0.7
+PACE = {"paragraph": 0.40, "sentence": 0.22, "breath": 0.06}   # seconds added to the voice's own pauses (owner: "B")
 
 
 def tts(text: str) -> dict:
@@ -78,6 +85,76 @@ def words_of(al: dict, off: float, lex: dict | None = None) -> list:
     return out
 
 
+def _pauses(mp3: Path, al: dict) -> list:
+    """The take's pauses [(start, end, extra)] — silences between words, classed by the word before them."""
+    log = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(mp3), "-af", "silencedetect=n=-42dB:d=0.12", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    sil = [(float(e) - float(d), float(e)) for e, d in re.findall(r"silence_end: ([\d.]+) \| silence_duration: ([\d.]+)", log)]
+    ch, st = al["characters"], al["character_start_times_seconds"]
+    words, cur = [], None                    # [text, start, end, paragraph-after]
+    for i, c in enumerate(ch):
+        if c.isspace():
+            if cur:
+                words.append([*cur, False])
+                cur = None
+            if c == "\n" and words:
+                words[-1][3] = True
+            continue
+        e = st[i + 1] if i + 1 < len(ch) else st[i]
+        cur = (cur[0] + c, cur[1], e) if cur else (c, st[i], e)
+    if cur:
+        words.append([*cur, False])
+    last = words[-1][2] if words else 0
+    out = []
+    for a, b in sil:
+        if a < 0.05 or b > last - 0.02:      # leading / trailing silence: the part gap handles those
+            continue
+        before = [w for w in words if w[1] < b - 0.05]  # the word the pause follows (ElevenLabs often lets its
+        if not before or not (a - 0.1 <= before[-1][2] <= b + 0.15):   # last letter run into the silence)
+            continue                          # a silence inside a word (a stop consonant): leave it
+        w = before[-1]
+        txt = w[0].rstrip("”’\"'")
+        x = PACE["paragraph"] if w[3] else PACE["sentence"] if txt.endswith((".", "?", "!")) else PACE["breath"]
+        out.append((a, b, x))
+    return out
+
+
+def pace(raw: Path, al: dict, out: Path) -> tuple[dict, list]:
+    """Lengthen the pauses of a take (see PACE), sample-exact; returns the alignment with its times moved to match.
+    Each pause grows at its middle with its own room tone, played back and forth (a palindrome has no seams)."""
+    import numpy as np
+    sr = 44100
+    x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(raw), "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"],
+                                     capture_output=True, check=True).stdout, np.float32)
+    cuts = _pauses(raw, al)
+    pieces, cur, ins = [], 0, []            # ins: (time of the insertion point, seconds added)
+    for g0, g1, ex in cuts:
+        m = int(round((g0 + g1) / 2 * sr))
+        n = int(round(ex * sr))
+        K = max(64, min(m - int(g0 * sr) - int(0.02 * sr), int(0.12 * sr)))   # room tone just before the middle
+        tone = x[m - K:m]
+        rep = np.concatenate([tone[::-1], tone])
+        fill = np.tile(rep, n // len(rep) + 1)[:n].copy()
+        f = min(int(0.005 * sr), n // 2)                                    # 5 ms blend at the far seam
+        if f:
+            w = np.linspace(0, 1, f, dtype=np.float32)
+            fill[-f:] = fill[-f:] * (1 - w) + x[m:m + f] * w
+        pieces += [x[cur:m], fill]
+        cur = m
+        ins.append((m / sr, n / sr))
+    pieces.append(x[cur:])
+    y = np.concatenate(pieces).astype(np.float32)
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-",
+                    "-c:a", "pcm_s24le", str(out)], input=y.tobytes(), check=True)
+
+    def mv(t: float) -> float:
+        return t + sum(d for (p_, d) in ins if t >= p_)
+    moved = dict(al)
+    for key in ("character_start_times_seconds", "character_end_times_seconds"):
+        moved[key] = [round(mv(v), 4) for v in al[key]]
+    return moved, cuts
+
+
 def lexicon(project: Path) -> dict:
     lex = json.loads(CHANNEL_LEXICON.read_text()) if CHANNEL_LEXICON.exists() else {}
     own = project / "vo" / "lexicon.json"
@@ -96,6 +173,7 @@ def main():
     ap.add_argument("project")
     ap.add_argument("--parts", default="")
     ap.add_argument("--force", action="store_true")
+    ap.add_argument("--repace", action="store_true", help="re-apply PACE to the raw takes (no new TTS)")
     a = ap.parse_args()
     vo = Path(a.project) / "vo"
     lex = lexicon(Path(a.project))
@@ -103,20 +181,28 @@ def main():
     want = {int(x) for x in a.parts.split(",") if x}
     for f in parts:
         n = int(re.findall(r"\d+", f.stem)[0])
-        mp3, js = f.with_suffix(".mp3"), f.with_suffix(".json")
-        if (want and n not in want) or (mp3.exists() and js.exists() and not a.force):
-            continue
-        print("generating", f.name, len(f.read_text()), "chars")
-        text = respell(f.read_text().strip(), lex)
-        r = tts(text)
-        mp3.write_bytes(base64.b64decode(r["audio_base64"]))
-        js.write_text(json.dumps({"voice_id": VOICE, "model_id": MODEL, "settings": SETTINGS,
-                                  "alignments": {"alignment": r.get("alignment"),
-                                                 "normalized_alignment": r.get("normalized_alignment")}}))
+        rawd = vo / "raw"
+        rawd.mkdir(exist_ok=True)
+        rmp3, rjs = rawd / f"{f.stem}.mp3", rawd / f"{f.stem}.json"
+        wav, js = f.with_suffix(".wav"), f.with_suffix(".json")
+        if not (want and n not in want) and (a.force or not rmp3.exists()):
+            print("generating", f.name, len(f.read_text()), "chars")
+            text = respell(f.read_text().strip(), lex)
+            r = tts(text)
+            rmp3.write_bytes(base64.b64decode(r["audio_base64"]))
+            rjs.write_text(json.dumps({"voice_id": VOICE, "model_id": MODEL, "settings": SETTINGS,
+                                       "alignments": {"alignment": r.get("alignment"),
+                                                      "normalized_alignment": r.get("normalized_alignment")}}))
+        if rmp3.exists() and (a.force or a.repace or not wav.exists() or (want and n in want)):
+            rj = json.loads(rjs.read_text())
+            al, cuts = pace(rmp3, rj["alignments"]["alignment"], wav)
+            js.write_text(json.dumps({**rj, "pace": PACE, "alignments": {"alignment": al}}))
+            print(f"  paced {f.stem}: {len(cuts)} pauses, +{sum(c[2] for c in cuts):.1f} s")
     # join
     t, join, words = 0.0, [], []
     for f in parts:
-        mp3, js = f.with_suffix(".mp3"), f.with_suffix(".json")
+        js = f.with_suffix(".json")
+        mp3 = f.with_suffix(".wav") if f.with_suffix(".wav").exists() else f.with_suffix(".mp3")   # eps before pacing: mp3
         if not mp3.exists():
             print("missing", mp3.name)
             return

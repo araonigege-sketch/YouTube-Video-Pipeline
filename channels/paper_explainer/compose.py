@@ -373,13 +373,20 @@ class Plan:
         self.ep = yaml.safe_load((P / "episode.yaml").read_text())
         self.edit = yaml.safe_load((P / self.ep.get("edit", "edit.yaml")).read_text())
         raw = json.loads((P / "words.json").read_text())
+        rw = Words(raw)
+        # owner 2026-12-21 (voice change Matt → Joe): times that depend on the read are anchored to words, so a new
+        # take retimes itself. range end "end" = 0.22 s after the last word; an insert's `after: "phrase"` = 0.28 s
+        # after that phrase ends (a number in `at` still works).
         self.a, self.b_n = self.edit["range"]
+        if self.b_n == "end":
+            self.b_n = round(raw[-1]["e"] + 0.22, 3)
         self.inserts = []                       # [(narration_t, video_t, dur, file)]
         shift = 0.0
-        for ins in sorted(self.edit.get("inserts", []), key=lambda z: float(z["at"])):
+        ins_n = [(round(rw.T(z["after"], end=True) + float(z.get("gap", 0.28)), 3) if "after" in z else float(z["at"]), z)
+                 for z in self.edit.get("inserts", [])]
+        for n, ins in sorted(ins_n, key=lambda z: z[0]):
             f = _brand(ins["file"])
             dur = duration(f)
-            n = float(ins["at"])
             self.inserts.append((n, n + shift, dur, f))
             shift += dur
         words = []
@@ -412,6 +419,34 @@ class Plan:
 
     def v(self, n: float) -> float:
         return n + sum(d for (m, _, d, _) in self.inserts if n >= m)
+
+    def music(self, tracks: list) -> list:
+        """Music sections in video time. A track's `from: "phrase"` starts it 0.35 s before that phrase (never under
+        a brand clip); without `end` it runs to the next track, the next brand clip or the film's end, whichever
+        is first (`overlap: s` lets it run that long past the next track's start, a crossfade). `start`/`end` in
+        seconds still work (fixed video time)."""
+        out = []
+        for t in tracks:
+            if "from" in t:
+                if t["from"] in (0, "0", "start"):
+                    a = 0.0
+                else:
+                    T = self.words.T(t["from"])
+                    a = T - 0.35
+                    for (_, v, d, _) in self.inserts:
+                        if v <= T and v + d > a:
+                            a = v + d
+            else:
+                a = float(t["start"])
+            out.append([a, float(t["end"]) if "end" in t else None, t])
+        for k, x in enumerate(out):
+            if x[1] is None:
+                nxt = out[k + 1][0] + float(x[2].get("overlap", 0)) if k + 1 < len(out) else self.end
+                for (_, v, _, _) in self.inserts:
+                    if x[0] < v < nxt:
+                        nxt = v
+                x[1] = nxt
+        return [(a, b, t) for a, b, t in out]
 
 
 def plan(P: Path):
@@ -614,8 +649,8 @@ def mix_audio(P: Path, c: PE, pl: Plan, log=print) -> Path:
             d = duration(fpath)
             env = f"({env})*min(1,max(0,({v:.3f}-t)/0.4)+max(0,min(1,(t-{v + d:.3f})/0.8)))"
         margs, mf, lab = [], [], []
-        for q, t in enumerate(tracks):
-            a_, b_ = float(t["start"]), min(float(t["end"]), end)
+        for q, (a_, b_, t) in enumerate(pl.music(tracks)):
+            b_ = min(b_, end)
             if a_ >= end:
                 continue
             o = float(t.get("offset", 0))

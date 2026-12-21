@@ -1,8 +1,8 @@
 # Why Real Madrid and Barcelona Operate Like Two Completely Different Businesses — Football Telly ep. 4.
 # Hook → theme (after "…the one we watch on the pitch.", owner rule) → story → CTA (owner's script) → outro.
-range: [0, 1342.20]
+range: [0, end]           # 0.22 s after the last word (follows the voice)
 inserts:
-  - {at: 63.3, file: intro.mp4}
+  - {after: "watch on the pitch.", file: intro.mp4}   # 0.28 s after the hook’s last words
 end_cta: 3.6
 outro: intro.mp4
 shots:

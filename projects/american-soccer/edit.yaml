@@ -1,9 +1,9 @@
 # Why American Soccer Can't Decide What It Wants to Be — Football Telly ep. 2.
 # Hook → theme (after "…the moment American soccer almost disappeared.", owner rule: after the hook) → story → CTA → outro.
 # Anchors are narration words; `sfx:` = a sound on the cut into a new sequence (sparingly).
-range: [0, 999.0]
+range: [0, end]           # 0.22 s after the last word (follows the voice)
 inserts:
-  - {at: 132.45, file: intro.mp4}
+  - {after: "American soccer almost disappeared.", file: intro.mp4}   # 0.28 s after the hook’s last words
 end_cta: 3.6
 outro: intro.mp4
 shots:
