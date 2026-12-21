@@ -143,10 +143,10 @@ def avenue_offer(c, sh, t0, t1):
 # 425.9 "That would value the whole company at €3.2 billion."
 def valuation_math(c, sh, t0, t1):
     bg(sh, "paper")
-    c.handwrite(sh, t0 + 0.15, "€320m for 10%", 520, 360, 110, INK, d=0.8)
-    c.handwrite(sh, t0 + 1.2, "× 10", 760, 520, 110, INK2, d=0.4, sfx=None)
+    c.handwrite(sh, t0 + 0.15, "€320m for 10%", 520, 360, 110, INK, d=0.7)
+    c.handwrite(sh, t0 + 1.2, "× 10", 760, 520, 110, INK2, d=0.4, sfx=None, pencil=False)   # one pencil at a time
     c.item(sh, f'<line x1="-320" y1="0" x2="320" y2="0" {p.S} stroke-width="8"/>', 820, 580, 1, t0 + 1.7, "fade")
-    c.handwrite(sh, W(c, "€3.2", t0) - 0.2, "= €3.2 billion", 520, 720, 120, BRICK, d=0.8)
+    c.handwrite(sh, max(W(c, "€3.2", t0) - 0.2, t0 + 0.15 + 0.7 + 1.05), "= €3.2 billion", 520, 720, 120, BRICK, d=0.8)
     c.item(sh, p.tower(10, 260, 50, logo_svg=X.logo(L("seriea"), 0, -280, 80)), 1560, 960, 1, W(c, "whole", t0), "up")
 
 

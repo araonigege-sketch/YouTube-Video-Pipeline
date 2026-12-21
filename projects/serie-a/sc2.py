@@ -149,9 +149,10 @@ def maldini_forever(c, sh, t0, t1):
     if PH("maldini"):
         K.photo(c, sh, t0 + 0.05, PH("maldini"), "Maldini · AC Milan", 700, 520, 620, h=600, rot=-2, focus="50% 25%", credit="maldini")
     c.item(sh, logo("milan", 0, 0, 120), 980, 260, 1, W(c, "Milan", t0), "pop")
-    tf = W(c, "forever.", t0)
-    c.handwrite(sh, W(c, "seemed", t0), "1985 – 2009", 1180, 560, 100, INK, d=0.9)
-    c.handwrite(sh, tf, "25 seasons", 1240, 700, 80, BRICK, d=0.6, sfx=None)
+    t1w = W(c, "seemed", t0)
+    tf = max(W(c, "forever.", t0), t1w + 1.75)   # one pencil at a time (it is on screen from t − 0.42 to t + d + 0.6)
+    c.handwrite(sh, t1w, "1985 – 2009", 1180, 560, 100, INK, d=0.7)
+    c.handwrite(sh, tf, "25 seasons", 1240, 700, 80, BRICK, d=0.6, sfx=None, pencil=False)   # short scene: one pencil
 
 
 # 128.4 "For a while, Italian football had something every entertainment business dreams of."

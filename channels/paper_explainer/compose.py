@@ -268,6 +268,15 @@ class PE(Composition):
         d = d or min(1.6, max(0.5, 0.075 * len(txt)))
         pid = self.uid("pc")
         done = t + d <= sh.t0 + 0.02          # written in an earlier shot of the same scene
+        # owner 2026-12-21 (Joe's faster read): a writing must be complete long enough before its scene cuts away
+        # to be read (READ_TIME: ~0.6 s for "10", 1 s for a phrase). Write faster (down to 0.35 s), then start
+        # earlier (never before the shot) when needed.
+        se = getattr(self, "scene_end", None)
+        need = read_time(txt)
+        if se and not done and sh.t0 <= t < se and t + d > se - need:
+            d = max(0.35, min(d, se - need - t))
+            if t + d > se - need:
+                t = max(sh.t0 + 0.1, se - need - d)
         if done or t < sh.t0:
             pencil = False
         note_svg = ""
@@ -360,6 +369,11 @@ def _brand(name: str) -> Path:
     return f
 
 
+def read_time(txt: str) -> float:
+    """Seconds a finished pencil writing must stay on screen before its scene cuts away."""
+    return min(1.0, 0.45 + 0.06 * len(txt))
+
+
 class Plan:
     """The edit resolved onto the video timeline.
 
@@ -382,7 +396,11 @@ class Plan:
             self.b_n = round(raw[-1]["e"] + 0.22, 3)
         self.inserts = []                       # [(narration_t, video_t, dur, file)]
         shift = 0.0
-        ins_n = [(round(rw.T(z["after"], end=True) + float(z.get("gap", 0.28)), 3) if "after" in z else float(z["at"]), z)
+        def _after(ph, gap):                    # ElevenLabs folds the pause into the full stop's end time: never
+            i = rw.find(ph) + len([x for x in ph.split() if x.strip()]) - 1     # land after the next word starts
+            nxt = raw[i + 1]["s"] - 0.1 if i + 1 < len(raw) else 1e9
+            return round(min(raw[i]["e"] + gap, nxt), 3)
+        ins_n = [(_after(z["after"], float(z.get("gap", 0.28))) if "after" in z else float(z["at"]), z)
                  for z in self.edit.get("inserts", [])]
         for n, ins in sorted(ins_n, key=lambda z: z[0]):
             f = _brand(ins["file"])
@@ -474,6 +492,7 @@ def build(P: Path, log=print) -> tuple[PE, Plan]:
             groups.append([s])
     for g in groups:
         g0, g1 = g[0]["_t"], g[-1]["_t1"]
+        c.scene_end = g1                         # handwrite keeps its writings readable before this cut
         for s in g:
             fn = getattr(scenes, s["scene"])
             fields = {kk: v for kk, v in s.items() if kk not in ("at", "scene", "cam", "_t", "_t1", "sfx")}
@@ -481,6 +500,7 @@ def build(P: Path, log=print) -> tuple[PE, Plan]:
             if s.get("sfx"):                       # a sound on the cut into a new sequence
                 c.sfx_at(s["_t"], s["sfx"])
             fn(c, sh, g0, g1, **fields)
+    c.scene_end = None
     if pl.cta > 0:
         from channels.paper_explainer import endcard
         sh = c.shot(pl.b, pl.b + pl.cta, "none")

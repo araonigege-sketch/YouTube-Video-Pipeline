@@ -209,7 +209,6 @@ shots:
   - {at: "and a building that works",     scene: all_year}
   - {at: "That doesn't guarantee",        scene: no_guarantee}
   - {at: "But it gives you options",      scene: options, cam: none}
-  - {at: "most Italian clubs have never", scene: options, cam: push}
   - {at: "And that's now happening",      scene: now_milan, sfx: whoosh}
   - {at: "In November 2025",              scene: bought_san_siro}
   - {at: "and the land around",           scene: the_land, cam: none}

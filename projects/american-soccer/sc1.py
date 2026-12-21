@@ -78,7 +78,7 @@ def knockout(c, sh, t0, t1):
         i = c.item(sh, crest(key, 170, key[:3].upper(), col), x, 640, 1, tw - 0.35, "pop")
         ids.append((i, tw, x))
     for k, (i, tw, x) in enumerate(ids):
-        tk = tw + 0.45
+        tk = min(tw + 0.45, t1 - 0.9)          # the last kick lands before the cut (Joe reads faster)
         kicker.pose(tk - 0.25, "rest", legR=-30).pose(tk - 0.08, "rest", legR=30, d=0.12).pose(tk + 0.2, "rest", d=0.2)
         b = c.uid("b")
         sh.add(f'<g id="{b}" transform="translate(360 990) scale(0)">{p.football(30)}</g>')

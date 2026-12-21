@@ -429,7 +429,7 @@ def shrank(c, sh, t0, t1):
     for k in (5, 11):
         c.tw(f'tl.to("#{ids[k]}",{{opacity:0,attr:{{transform:"translate(0 120) scale(0.6)"}},duration:0.4}},{t10 - 0.2:.3f});')
     c.mark(t10 - 0.2)
-    c.handwrite(sh, t10 + 0.1, "10", 1600, 520, 140, BRICK, d=0.3, sfx=None)
+    c.handwrite(sh, t10 + 0.1, "10", 1600, 520, 140, BRICK, d=0.3, sfx=None, pencil=False)   # one pencil at a time
 
 
 # 217.8 "But it didn't collapse, and by 2025, it had 30."

@@ -63,8 +63,36 @@ def early_entrances(html: str):
         i, frm, t0, t = m.group(1), m.group(2), float(m.group(3)), float(m.group(4))
         mv = re.match(r"translate\(([-\d.]+) ([-\d.]+)\)", frm)
         parked = mv and (float(mv.group(1)) >= 2100 or float(mv.group(2)) >= 1250)    # waits beyond the frame (the pencil)
-        if t - t0 > 0.1 and "scale(0.001)" not in frm and i not in hidden and not parked:
+        flat = re.search(r"scale\(1 0\.001\)", frm)        # a chart bar squashed onto its baseline: hidden
+        if t - t0 > 0.1 and "scale(0.001)" not in frm and not flat and i not in hidden and not parked:
             bad.append((i, t0, t))
+    return bad
+
+
+from channels.paper_explainer.compose import read_time  # noqa: E402
+import html as html_mod  # noqa: E402
+
+
+def rushed_writings(html: str, shots: list, slack: float = 0.05):
+    """Pencil writings that finish less than `need` seconds before their scene cuts away, so there is no time to
+    read them (2026-12-21, Joe's faster read: a writing timed to a word can now end right on the cut)."""
+    spans, k = [], 0
+    while k < len(shots):
+        j = k
+        while j + 1 < len(shots) and shots[j + 1]["scene"] == shots[k]["scene"]:
+            j += 1
+        spans.append((shots[k]["_t"], shots[j]["_t1"], shots[k]["scene"]))
+        k = j + 1
+    bad = []
+    for m in re.finditer(r'tl\.fromTo\("#(hw\d+)r",\{attr:\{width:0\}\},\{attr:\{width:[\d.]+\},duration:([\d.]+),[^;]*?\},([\d.]+)\)', html):
+        i, d, t = m.group(1), float(m.group(2)), float(m.group(3))
+        tm = re.search(rf'<text id="{i}"[^>]*>([^<]*)<', html)
+        need = read_time(html_mod.unescape(tm.group(1)) if tm else "x" * 20) - slack
+        for a, b, scene in spans:
+            if a - 0.02 <= t < b - 0.02:
+                if b - (t + d) < need:
+                    bad.append((i, scene, t + d, b))
+                break
     return bad
 
 
@@ -178,8 +206,11 @@ def run(P: Path, shot_range=None, log=print):
     early = early_entrances(html)
     late = late_entrances(html, pl.shots)
     pens = pencil_overlaps(html)
+    rushed = rushed_writings(html, pl.shots)
     # report
-    lines = [f"QA {P.name}: {len(samples)} shots checked, {len(flags) + len(early) + len(late) + len(pens)} flags"]
+    lines = [f"QA {P.name}: {len(samples)} shots checked, {len(flags) + len(early) + len(late) + len(pens) + len(rushed)} flags"]
+    for i, scene, done, end in rushed:
+        lines.append(f"  item {i:6s} t={done:7.2f}  RUSHED       writing complete only {end - done:.2f}s before {scene!r} cuts away at {end:.2f}")
     for c, a, b, t in pens:
         lines.append(f"  clip {c:5s}  t={t:7.2f}  PENCILS      two pencils at once ({a}, {b}): space the writings ≥ d + 1.05 s apart")
     for i, t0, t in early:
@@ -207,7 +238,7 @@ def run(P: Path, shot_range=None, log=print):
             S.paste(im, ((n % cols) * 484, (n // cols) * 274))
         S.save(out / "flags.jpg", quality=85)
     return flags + [(None, "EARLY", None, i) for i, _, _ in early] + [(None, "LATE", None, i) for i, *_ in late] \
-        + [(None, "PENCILS", None, a) for _, a, _, _ in pens]
+        + [(None, "PENCILS", None, a) for _, a, _, _ in pens] + [(None, "RUSHED", None, i) for i, *_ in rushed]
 
 
 if __name__ == "__main__":
