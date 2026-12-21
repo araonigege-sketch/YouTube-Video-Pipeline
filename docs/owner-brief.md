@@ -62,7 +62,10 @@ Update this file whenever the owner gives new standing instructions.
   noise-based SFX removed from under the voice (pencil scribble silent; whoosh rebuilt without its crackle); narration
   requested at mp3_44100_192 (PCM needs ElevenLabs Pro); final AAC 320 kbps. Also fixed: voice parts are placed at the
   exact starts their word timings use (the old join drifted ~45 ms per part, 0.35 s by the end of ep. 4).
-  Check every episode: the voice-to-noise-floor gap (2–8 kHz) should stay ≥ 37 dB in the final mix.
+  Enforced (owner 2026-12-21: "make sure this fix is permanent"): `compose.mix_audio` ends with
+  `channels/paper_explainer/audio_check.gate`, which stops the build if the gap is below 37 dB (the published ep. 4
+  mix fails at 25.5 dB; the fixed one passes at 39.5 dB). Run it on the final MP4 too. Older episodes stay as they
+  are (live; re-uploading would lose their progress).
 - **Photo framing (owner feedback 2026-12-18, after ep. 3):** heads in the cut-out photos were always cut off. People
   must have proper headroom: the whole head inside the window with space above it. `kit.photo` now frames on the
   detected faces (crown ~10% below the top edge) and `compose --check` warns on any photo without that room: use

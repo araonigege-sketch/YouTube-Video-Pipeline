@@ -651,6 +651,8 @@ def mix_audio(P: Path, c: PE, pl: Plan, log=print) -> Path:
                 "-c:a", "pcm_s16le", tmpm])
         tmpm.replace(out)
     log(f"audio → {out}")
+    from channels.paper_explainer.audio_check import gate          # owner 2026-12-21: never ship static again
+    gate(out, log)
     return out
 
 
