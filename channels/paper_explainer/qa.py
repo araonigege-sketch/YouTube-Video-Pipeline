@@ -52,6 +52,22 @@ def _overlap(a, b):
     return ix * iy
 
 
+def early_entrances(html: str):
+    """Items that sit in their start state on screen before their entrance (a stamp at 2.4× size, a slide
+    parked inside the frame): every entrance whose start state is not scale 0 must be hidden until its time.
+    Checked on the page itself, so it holds for every frame, not only the sampled ones."""
+    hidden = set(re.findall(r'tl\.set\("#(\w+)",\{opacity:0\}', html))
+    bad = []
+    for m in re.finditer(r'tl\.set\("#(\w+)",\{attr:\{transform:"([^"]*)"\}\},([\d.]+)\);'
+                         r'tl\.fromTo\("#\1",[^;]*?immediateRender:false\},([\d.]+)\)', html):
+        i, frm, t0, t = m.group(1), m.group(2), float(m.group(3)), float(m.group(4))
+        mv = re.match(r"translate\(([-\d.]+) ([-\d.]+)\)", frm)
+        parked = mv and (float(mv.group(1)) >= 2100 or float(mv.group(2)) >= 1250)    # waits beyond the frame (the pencil)
+        if t - t0 > 0.1 and "scale(0.001)" not in frm and i not in hidden and not parked:
+            bad.append((i, t0, t))
+    return bad
+
+
 def run(P: Path, shot_range=None, log=print):
     from channels.paper_explainer.compose import Plan
     P = Path(P)
@@ -112,8 +128,11 @@ def run(P: Path, shot_range=None, log=print):
             weak = float((ratio < 2.0).mean())
             if weak > 0.33:
                 flags.append((k, "CONTRAST", b, f"{b['kind']} {b.get('text')!r} in {b.get('color')}: {weak:.0%} of its background too close in tone"))
+    early = early_entrances((build / "index.html").read_text())
     # report
-    lines = [f"QA {P.name}: {len(samples)} shots checked, {len(flags)} flags"]
+    lines = [f"QA {P.name}: {len(samples)} shots checked, {len(flags) + len(early)} flags"]
+    for i, t0, t in early:
+        lines.append(f"  item {i:6s} t={t0:7.2f}  EARLY        visible in its start state {t - t0:.1f}s before its entrance at {t:.2f}")
     for k, kind, b, msg in flags:
         lines.append(f"  shot {k:3d} {scene_of[k]:24s} t={pl.shots[k]['_t1'] - 0.12:7.2f}  {kind:12s} {msg}")
     (out / "report.txt").write_text("\n".join(lines) + "\n")
@@ -134,7 +153,7 @@ def run(P: Path, shot_range=None, log=print):
         for n, im in enumerate(crops):
             S.paste(im, ((n % cols) * 484, (n // cols) * 274))
         S.save(out / "flags.jpg", quality=85)
-    return flags
+    return flags + [(None, "EARLY", None, i) for i, _, _ in early]
 
 
 if __name__ == "__main__":

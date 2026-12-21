@@ -76,6 +76,9 @@ Update this file whenever the owner gives new standing instructions.
   inside the place it belongs to, no character or element may be cut off by half or a third at the frame edge, and
   writing must be readable on its background (ink colour chosen for the surface). Football Telly runs
   `python -m channels.paper_explainer.qa projects/<slug>`; carry the same checks into every other channel.
+  Since 2026-12-21 QA also fails any item that shows before its entrance. Until then a stamp sat on screen
+  at 2.4× size from the start of its shot until it stamped down: ep. 2–4 have this (e.g. ep. 4's €0 FEE tag,
+  ~9 s), so they were left as published. The composer now hides every non-pop entrance until its moment.
 - **Use maps and visual elements** (timelines, stat cards, diagrams) wherever they help viewers follow and keep watching.
 - **Voice:** either a real narrator the owner supplies (Milly for Joel's Notebook) or TTS. The vidIQ "George"
   voice (`JBFqnCBsd6RMkjVDRZzb`, "Warm, Captivating Storyteller") was approved as "perfect" for TTS narration.

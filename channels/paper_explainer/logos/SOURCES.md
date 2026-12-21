@@ -66,3 +66,4 @@ Added for Football Telly ep. 3 (Bundesliga), 2026-12-17:
 | athletic.svg / .png | https://en.wikipedia.org/wiki/File:Club_Athletic_Bilbao_logo.svg |
 | osasuna.svg / .png | https://en.wikipedia.org/wiki/File:Osasuna_logo.svg |
 | nike.svg / .png | https://commons.wikimedia.org/wiki/File:Logo_NIKE.svg |
+| strasbourg.svg / .png | https://www.rcstrasbourgalsace.fr/wp-content/uploads/2019/07/RCSAlogoOfficiel_vecto_RVB.svg (official club site) |

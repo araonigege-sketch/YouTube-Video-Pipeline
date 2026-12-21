@@ -332,7 +332,8 @@ def pyramid(levels=("SERIE A", "SERIE B", "SERIE C"), lit=(0, 1, 2)):
         w = 520 + k * 300
         y = -(len(levels) - k) * 150
         col = MUSTARD if k in lit else "#E6DBBE"
-        out.append(f'<path d="M{-w / 2} {y + 150} L{w / 2} {y + 150} L{w / 2 - 150} {y} L{-w / 2 + 150} {y} Z" fill="{col}" {S}/>' + _t(lb, 0, y + 92, 48, INK))
+        size = min(48, 0.85 * (w - 116) / (0.64 * max(1, len(lb))))     # the label fits its tier (the top tier is narrow)
+        out.append(f'<path d="M{-w / 2} {y + 150} L{w / 2} {y + 150} L{w / 2 - 150} {y} L{-w / 2 + 150} {y} Z" fill="{col}" {S}/>' + _t(lb, 0, y + 75 + size * 0.36, round(size), INK))
     return "".join(out)
 
 

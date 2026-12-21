@@ -156,6 +156,11 @@ class PE(Composition):
             raise PipelineError(f"unknown entrance {how!r}")
         self.tw(f'tl.set("#{i}",{{attr:{{transform:"{frm}"}}}},{sh.t0:.3f});'
                 f'tl.fromTo("#{i}",{{attr:{{transform:"{frm}"}}}},{{attr:{{transform:"{to}"}},duration:{d:.3f},ease:"{ease}",immediateRender:false}},{t:.3f});')
+        if how not in ("pop", "grow"):
+            # 2026-12-21: a stamp's start state (2.4× size) and a slide's start position can be inside the
+            # frame, so the item showed, oversized or misplaced, from the start of the shot until its
+            # entrance (ep2–4). Hidden until its moment.
+            self.tw(f'tl.set("#{i}",{{opacity:0}},{sh.t0:.3f});tl.set("#{i}",{{opacity:1}},{t:.3f});')
         if snd:
             self.sfx_at(t + (d * 0.75 if how == "drop" else 0.18 if how == "stamp" else 0), snd)
         else:

@@ -1,0 +1,284 @@
+# Why Private Equity Is Obsessed With European Football — Football Telly ep. 5.
+# Hook → theme (after "…it clearly isn't just a football team.", owner rule) → story → CTA (owner's script) → outro.
+range: [0, 975.40]
+inserts:
+  - {at: 61.4, file: intro.mp4}
+end_cta: 3.6
+outro: intro.mp4
+shots:
+  # ================= PART 1 — the hook
+  - {at: 0,                                   scene: opportunity, cam: none}
+  - {at: "It’s an industry that generates",   scene: forty_bn, cam: push}
+  - {at: "Its biggest brands",                scene: century_brands, cam: none}
+  - {at: "and its customers are so loyal",    scene: century_brands, cam: push}
+  - {at: "most would rather", scene: century_brands, cam: push}
+  - {at: "Sounds like the perfect",           scene: perfect, cam: none, sfx: whoosh}
+  - {at: "Well, that industry",               scene: is_football, cam: push}
+  - {at: "And during the twenty twenty-four", scene: lost_15, cam: none}
+  - {at: "across Europe’s five", scene: lost_15, cam: push}
+  - {at: "collectively lost",                 scene: lost_15, cam: push}
+  - {at: "One terrible season",               scene: relegation, cam: none}
+  - {at: "business worth hundreds", scene: relegation, cam: push}
+  - {at: "And its customers tend",            scene: angry_customers, cam: none}
+  - {at: "Yet some of the most",              scene: firms_inside, cam: none, sfx: whoosh}
+  - {at: "are spending billions",             scene: firms_inside, cam: push}
+  - {at: "One of them even signed",           scene: fifty_years, cam: none}
+  - {at: "So what exactly are these",         scene: what_buying, cam: none}
+  - {at: "Because it clearly isn’t",          scene: what_buying, cam: push}
+  # ================= PART 2 — what private equity is
+  - {at: "To answer that,",                   scene: what_is_pe, cam: push}
+  - {at: "Private equity firms pool",         scene: pool_money, cam: none}
+  - {at: "institutions, like pension", scene: pool_money, cam: push}
+  - {at: "university endowments,",            scene: pool_money, cam: push}
+  - {at: "They use that money",               scene: buy_improve_sell, cam: none}
+  - {at: "and eventually sell them",          scene: buy_improve_sell, cam: push}
+  - {at: "And that last part matters.",       scene: last_part, cam: push, sfx: whoosh}
+  - {at: "A billionaire might buy",           scene: billionaire_wants, cam: none}
+  - {at: "An investment fund has",            scene: where_money, cam: none}
+  - {at: "slightly different problem.", scene: where_money, cam: push}
+  - {at: "Eventually, somebody",              scene: where_money, cam: push}
+  # ================= PART 3 — why football tempts them
+  - {at: "So why would these firms",          scene: why_look, cam: none, sfx: whoosh}
+  - {at: "For a start, football clubs",       scene: one_only, cam: none}
+  - {at: "to copy. There", scene: one_only, cam: push}
+  - {at: "Only one Liverpool.",               scene: one_only, cam: none}
+  - {at: "Only one Atlético",                 scene: one_only, cam: push}
+  - {at: "No competitor can manufacture",     scene: century_history, cam: none}
+  - {at: "of history and", scene: century_history, cam: push}
+  - {at: "Think about how unusual",           scene: restaurant, cam: none}
+  - {at: "is. A restaurant", scene: restaurant, cam: push}
+  - {at: "A football club can disappoint",    scene: twenty_years, cam: none}
+  - {at: "and still sell them",               scene: twenty_years, cam: push}
+  - {at: "That loyalty supports",             scene: loyalty_supports, cam: none}
+  - {at: "else a club", scene: loyalty_supports, cam: push}
+  - {at: "sponsorship to shirts,", scene: loyalty_supports, cam: push}
+  - {at: "And in a world where",              scene: live_moment, cam: none}
+  - {at: "live football is one",              scene: live_moment, cam: push}
+  - {at: "things people still", scene: live_moment, cam: push}
+  - {at: "None of that is guaranteed.",       scene: looks_cheap, cam: none, sfx: whoosh}
+  - {at: "But it’s valuable,", scene: looks_cheap, cam: push}
+  - {at: "In 2025, the Boston Celtics",       scene: celtics, cam: none}
+  - {at: "valued the NBA", scene: celtics, cam: push}
+  - {at: "That same year, Apollo",            scene: atletico_deal, cam: none}
+  - {at: "Atlético Madrid, one", scene: atletico_deal, cam: push}
+  - {at: "in a deal reported to value",       scene: atletico_deal, cam: push}
+  - {at: "And in 2022, AC Milan,",            scene: milan_deal, cam: none}
+  - {at: "champion, changed hands", scene: milan_deal, cam: push}
+  - {at: "Those deals aren’t directly",       scene: not_comparable, cam: none}
+  - {at: "comparable. American teams", scene: not_comparable, cam: push}
+  - {at: "and very different", scene: not_comparable, cam: push}
+  - {at: "But the gap catches",               scene: not_comparable, cam: push}
+  - {at: "So does the access.",               scene: nfl_cap, cam: none, sfx: whoosh}
+  - {at: "private equity funds", scene: nfl_cap, cam: push}
+  - {at: "it capped their combined",          scene: nfl_cap, cam: push}
+  - {at: "a team, with", scene: nfl_cap, cam: push}
+  - {at: "In European football, a fund",      scene: whole_club, cam: push}
+  - {at: "And the trend is clear.",           scene: third_backed, cam: none}
+  - {at: "more than a third of clubs",        scene: third_backed, cam: push}
+  - {at: "leagues had backing", scene: third_backed, cam: push}
+  - {at: "or private lenders.", scene: third_backed, cam: push}
+  # ================= PART 4 — making money: value, real estate
+  - {at: "But buying a famous club",          scene: buy_vs_make, cam: none, sfx: whoosh}
+  - {at: "think is a", scene: buy_vs_make, cam: push}
+  - {at: "Especially when the business",      scene: buy_vs_make, cam: push}
+  - {at: "The simplest way",                  scene: worth_more, cam: none}
+  - {at: "Imagine a fund buys",               scene: buy100_sell150, cam: none}
+  - {at: "sells it a", scene: buy100_sell150, cam: push}
+  - {at: "That looks like a €50",             scene: buy100_sell150, cam: push}
+  - {at: "But if the fund had to put",        scene: extra60, cam: none}
+  - {at: "cover losses or", scene: extra60, cam: push}
+  - {at: "In football, that second",          scene: extra60, cam: push}
+  - {at: "That’s why some investors",         scene: beyond_pitch, cam: none, sfx: whoosh}
+  - {at: "In March 2026, Apollo",             scene: apollo_majority, cam: none}
+  - {at: "to become the", scene: apollo_majority, cam: push}
+  - {at: "And part of its plan",              scene: ciudad, cam: none}
+  - {at: "a sports and entertainment",        scene: ciudad, cam: push}
+  - {at: "A stadium might host",              scene: other_300, cam: none}
+  - {at: "Restaurants, hospitality,",         scene: other_300, cam: push}
+  - {at: "and other businesses", scene: other_300, cam: push}
+  - {at: "To a supporter, it’s",              scene: real_estate, cam: none}
+  - {at: "To an investment manager,",         scene: real_estate, cam: push}
+  - {at: "also be an", scene: real_estate, cam: push}
+  - {at: "several million potential", scene: real_estate, cam: push}
+  # ================= PART 5 — lending; multi-club
+  - {at: "Another way to make money",         scene: lend_to_it, cam: push, sfx: whoosh}
+  - {at: "In 2018, the American fund",        scene: elliott_milan, cam: none}
+  - {at: "after the club’s Chinese",          scene: elliott_milan, cam: push}
+  - {at: "Four years later,",                 scene: redbird, cam: none}
+  - {at: "RedBird for €1.2", scene: redbird, cam: push}
+  - {at: "Inter Milan went through",          scene: suning_oaktree, cam: none}
+  - {at: "the holding company", scene: suning_oaktree, cam: push}
+  - {at: "borrowed €275 million",             scene: suning_oaktree, cam: none}
+  - {at: "with the ownership structure",      scene: suning_oaktree, cam: push}
+  - {at: "By May 2024,",                      scene: debt_395, cam: none}
+  - {at: "around €395 million.", scene: debt_395, cam: push}
+  - {at: "Suning couldn’t repay",             scene: debt_395, cam: push}
+  - {at: "That doesn’t mean lenders",         scene: want_interest, cam: none}
+  - {at: "defaults. Most simply", scene: want_interest, cam: push}
+  - {at: "But when a loan is secured",        scene: secured, cam: none}
+  - {at: "And as a secured lender,",          scene: secured, cam: push}
+  - {at: "And some investors don’t stop",     scene: chelsea_strasbourg, cam: none, sfx: whoosh}
+  - {at: "owners, for example,", scene: chelsea_strasbourg, cam: push}
+  - {at: "Owning several clubs",              scene: multi_club, cam: none}
+  - {at: "But it also raises",                scene: multi_club, cam: push}
+  - {at: "same owners end", scene: multi_club, cam: push}
+  # ================= PART 6 — buying into the league
+  - {at: "All of these strategies,",          scene: cant_control, cam: none, sfx: whoosh}
+  - {at: "leave investors exposed", scene: cant_control, cam: push}
+  - {at: "control. What happens", scene: cant_control, cam: push}
+  - {at: "So some firms decided",             scene: level_higher, cam: push}
+  - {at: "higher, and buy", scene: level_higher, cam: push}
+  - {at: "In December 2021,",                 scene: boost, cam: none}
+  - {at: "agreed a deal", scene: boost, cam: push}
+  - {at: "CVC committed almost",              scene: two_bn, cam: push}
+  - {at: "The deal gave it an 8.2%",          scene: stake_82, cam: none}
+  - {at: "alongside an agreement",            scene: stake_82, cam: push}
+  - {at: "it to participate", scene: stake_82, cam: push}
+  - {at: "CVC didn’t buy any",                scene: machinery, cam: none}
+  - {at: "the commercial machinery", scene: machinery, cam: push}
+  - {at: "Real Madrid and Barcelona refused", scene: machinery, cam: push}
+  - {at: "For an investor, that difference",  scene: club_vs_league, cam: none, sfx: whoosh}
+  - {at: "is huge. A", scene: club_vs_league, cam: push}
+  - {at: "collapse after one", scene: club_vs_league, cam: push}
+  - {at: "Its income can still fall,",        scene: saturday, cam: none}
+  - {at: "doesn’t depend on", scene: saturday, cam: push}
+  - {at: "Put simply, a football club",       scene: another_saturday, cam: none}
+  - {at: "An entire league is",               scene: another_saturday, cam: push}
+  - {at: "will produce another", scene: another_saturday, cam: push}
+  - {at: "So why did the clubs agree?",       scene: why_agree, cam: none, sfx: whoosh}
+  - {at: "needed money, and", scene: why_agree, cam: push}
+  - {at: "Clubs had to spend most",           scene: spend_on, cam: none}
+  - {at: "grounds, digital projects", scene: spend_on, cam: push}
+  - {at: "By December 2026, LaLiga",          scene: paid_157, cam: push}
+  - {at: "had already been", scene: paid_157, cam: push}
+  - {at: "The logic for both sides",          scene: logic_10, cam: none}
+  - {at: "this. Imagine a", scene: logic_10, cam: push}
+  - {at: "a year, and", scene: logic_10, cam: push}
+  - {at: "If the investment helps",           scene: grow_13, cam: none}
+  - {at: "keeps €1.17 billion,", scene: grow_13, cam: push}
+  - {at: "But if the growth never",           scene: growth_never, cam: none}
+  - {at: "million, and the", scene: growth_never, cam: push}
+  # ================= PART 7 — France; Chelsea
+  - {at: "On paper, it sounds",               scene: until_france, cam: none, sfx: whoosh}
+  - {at: "attractive. Until you", scene: until_france, cam: push}
+  - {at: "same firm tried", scene: until_france, cam: push}
+  - {at: "In 2022, CVC committed",            scene: france_13, cam: none}
+  - {at: "for around 13%", scene: france_13, cam: push}
+  - {at: "The deal implied",                  scene: france_13, cam: push}
+  - {at: "Then French football’s",            scene: tv_collapse, cam: push}
+  - {at: "And in February 2026,",             scene: markdown, cam: none}
+  - {at: "L’Équipe reported that", scene: markdown, cam: push}
+  - {at: "had marked down",                   scene: markdown, cam: push}
+  - {at: "equity it had", scene: markdown, cam: push}
+  - {at: "That’s a drop of around",           scene: drop_73, cam: none}
+  - {at: "value of its", scene: drop_73, cam: push}
+  - {at: "But its preferential",              scene: preferential, cam: none}
+  - {at: "income that has", scene: preferential, cam: push}
+  - {at: "Owning a club directly",            scene: own_directly, cam: push, sfx: whoosh}
+  - {at: "Chelsea’s owners bought",           scene: chelsea_2022, cam: none}
+  - {at: "big ambitions for", scene: chelsea_2022, cam: push}
+  - {at: "But in the twenty twenty-four",     scene: chelsea_loss, cam: none}
+  - {at: "season, Chelsea FC", scene: chelsea_loss, cam: push}
+  - {at: "loss of £262.4", scene: chelsea_loss, cam: push}
+  - {at: "a Premier League record.",          scene: chelsea_loss, cam: push}
+  - {at: "Then, in September 2026,",          scene: clearlake, cam: none}
+  - {at: "Clearlake would buy", scene: clearlake, cam: push}
+  - {at: "and take full control.",            scene: clearlake, cam: push}
+  - {at: "Buying more of a club,",            scene: gain_on_paper, cam: none}
+  - {at: "doesn’t itself produce", scene: gain_on_paper, cam: push}
+  - {at: "Getting the money back",            scene: gain_on_paper, cam: push}
+  - {at: "hands is another.", scene: gain_on_paper, cam: push}
+  # ================= PART 8 — the exit problem; CTA
+  - {at: "And that’s the deeper problem",     scene: fund_life, cam: none, sfx: whoosh}
+  - {at: "Traditional private equity", scene: fund_life, cam: push}
+  - {at: "There can be extensions,",          scene: expect_back, cam: none}
+  - {at: "who put the", scene: expect_back, cam: push}
+  - {at: "Imagine spending years",            scene: castle_restore, cam: none}
+  - {at: "a castle, only", scene: castle_restore, cam: push}
+  - {at: "And none of them particularly",     scene: when_you_sell, cam: push}
+  - {at: "Football has the same problem.",    scene: few_afford, cam: none}
+  - {at: "love a club.", scene: few_afford, cam: push}
+  - {at: "And any buyer also",                scene: buyer_takes, cam: none}
+  - {at: "future spending needs", scene: buyer_takes, cam: push}
+  - {at: "By the way,",                       scene: mid_cta, cam: none, sfx: whoosh}
+  - {at: "consider subscribing",              scene: mid_cta, cam: push}
+  - {at: "interesting competitions in", scene: mid_cta, cam: push}
+  # ================= PART 9 — how they adapt
+  - {at: "Now, you might reasonably",         scene: stay_away, cam: none, sfx: whoosh}
+  - {at: "difficulties would persuade", scene: stay_away, cam: push}
+  - {at: "But something rather interesting",  scene: stay_away, cam: push}
+  - {at: "happened instead. Some", scene: stay_away, cam: push}
+  - {at: "Start with Apollo again.",          scene: apollo_sports, cam: none}
+  - {at: "it launched Apollo", scene: apollo_sports, cam: push}
+  - {at: "as a permanent-capital",            scene: apollo_sports, cam: push}
+  - {at: "Its majority stake in Atlético",    scene: atletico_follow, cam: push}
+  - {at: "Permanent capital doesn’t",         scene: no_deadline, cam: none}
+  - {at: "fixed deadline as", scene: no_deadline, cam: push}
+  - {at: "That means it can,",                scene: no_deadline, cam: none}
+  - {at: "theory, hold an", scene: no_deadline, cam: push}
+  - {at: "stadium projects without", scene: no_deadline, cam: push}
+  - {at: "It still needs a return.",          scene: no_deadline, cam: push}
+  - {at: "Then there’s KKR,",                 scene: kkr_arctos, cam: none, sfx: whoosh}
+  - {at: "biggest investment firms", scene: kkr_arctos, cam: push}
+  - {at: "it completed its", scene: kkr_arctos, cam: push}
+  - {at: "a firm that specialises",           scene: kkr_arctos, cam: push}
+  - {at: "in sports teams,", scene: kkr_arctos, cam: push}
+  - {at: "The deal was initially",            scene: kkr_price, cam: none}
+  - {at: "with up to", scene: kkr_price, cam: push}
+  - {at: "Owning small pieces",               scene: spread_risk, cam: none}
+  - {at: "And because Arctos",                scene: spread_risk, cam: push}
+  - {at: "specialises in helping", scene: spread_risk, cam: push}
+  - {at: "stakes, it gives", scene: spread_risk, cam: push}
+  - {at: "waiting to sell", scene: spread_risk, cam: push}
+  - {at: "Others prefer to lend",             scene: comvest, cam: none, sfx: whoosh}
+  - {at: "refinanced Milan’s acquisition", scene: comvest, cam: push}
+  - {at: "it replaced Elliott’s",             scene: comvest, cam: push}
+  - {at: "debt arranged by", scene: comvest, cam: push}
+  - {at: "A lender like that",                scene: lender_interest, cam: none}
+  - {at: "repaid. It doesn’t", scene: lender_interest, cam: push}
+  - {at: "Even CVC, when it couldn’t",        scene: cvc_debt, cam: none}
+  - {at: "sports business at", scene: cvc_debt, cam: push}
+  - {at: "raised most of its new",            scene: cvc_debt, cam: push}
+  - {at: "Look closely,",                     scene: in_common, cam: none}
+  - {at: "in common. Some", scene: in_common, cam: push}
+  - {at: "return. Others give", scene: in_common, cam: push}
+  - {at: "None has to rely",                  scene: none_rely, cam: push}
+  - {at: "finding someone willing", scene: none_rely, cam: push}
+  - {at: "So the most interesting thing",     scene: rethink_rules, cam: none, sfx: whoosh}
+  - {at: "be how these", scene: rethink_rules, cam: push}
+  - {at: "It might be how the sport",         scene: rethink_rules, cam: push}
+  - {at: "to rethink their", scene: rethink_rules, cam: push}
+  # ================= PART 10 — supporters; the ending
+  - {at: "So what does all this mean",        scene: for_supporters, cam: none, sfx: whoosh}
+  - {at: "Institutional money can bring",     scene: benefits, cam: none}
+  - {at: "financial management, better", scene: benefits, cam: push}
+  - {at: "Look at Inter.",                    scene: inter_loss, cam: none}
+  - {at: "to twenty-four season,", scene: inter_loss, cam: push}
+  - {at: "After Oaktree took over,",          scene: inter_profit, cam: none}
+  - {at: "€35.4 million the", scene: inter_profit, cam: push}
+  - {at: "and €22.7 million",                 scene: inter_profit, cam: push}
+  - {at: "Sporting success and",              scene: turnaround, cam: none}
+  - {at: "the change in", scene: turnaround, cam: push}
+  - {at: "There’s a trade-off, though.",      scene: trade_off, cam: none, sfx: whoosh}
+  - {at: "supporters don’t always", scene: trade_off, cam: push}
+  - {at: "Ticket prices, kick-off",           scene: flashpoints, cam: none}
+  - {at: "and multi-club deals", scene: flashpoints, cam: push}
+  - {at: "In Germany, fans protested",        scene: german_protests, cam: none}
+  - {at: "to sell a share of its media",      scene: german_protests, cam: push}
+  - {at: "So the real question isn’t",        scene: real_question, cam: none}
+  - {at: "money. It’s what", scene: real_question, cam: push}
+  - {at: "There’s something rather unusual",  scene: unusual_asset, cam: push, sfx: whoosh}
+  - {at: "asset these investment", scene: unusual_asset, cam: push}
+  - {at: "A football club can lose",          scene: loses_everything, cam: none}
+  - {at: "change its owners", scene: loses_everything, cam: push}
+  - {at: "And thousands of people",           scene: still_turn_up, cam: push}
+  - {at: "still turn up", scene: still_turn_up, cam: push}
+  - {at: "That loyalty is one",               scene: loyalty_value, cam: none}
+  - {at: "in European football.", scene: loyalty_value, cam: push}
+  - {at: "Private equity might bring",        scene: might_bring, cam: none}
+  - {at: "takes clubs into", scene: might_bring, cam: push}
+  - {at: "But the most successful",           scene: not_on_sheet, cam: none}
+  - {at: "will have to", scene: not_on_sheet, cam: push}
+  - {at: "Football supporters can spend",     scene: lifetime, cam: none}
+  - {at: "a club without", scene: lifetime, cam: push}
+  - {at: "And that is precisely",             scene: so_valuable, cam: push}
