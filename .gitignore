@@ -10,6 +10,7 @@ projects/*/out/
 pipeline/reedit/models/*.tflite
 projects/*/source/
 projects/*/vo/*.wav
+projects/*/vo/raw/*.mp3
 pipeline/reedit/models/
 projects/*/media/**/*.mp4
 projects/*/media/broll/_pexels/
