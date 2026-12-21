@@ -145,3 +145,12 @@ Warm, confident male narrator at a brisk pace. Default: the approved vidIQ "Geor
     element) and CONTRAST (writing/label on a background that swallows it). Report: `build/qa/report.txt`,
     marked frames: `build/qa/flags.jpg`. Fix to 0 flags, then still look at a contact sheet of every pencil
     writing (crop with surroundings) — QA only catches what it was taught.
+
+## Audio (owner, 2026-12-21: "quality audio is as essential as quality videos")
+- No static under the narrator. The mix is float end to end with one dithered 16-bit step at the very end; the voice
+  is cleaned per part (light FFT noise reduction, delay compensated), gets one fixed gain (no adaptive loudness riding
+  the gain through sentences) and a gentle limiter; final AAC 320 kbps. Target: voice-to-noise-floor gap (2–8 kHz)
+  ≥ 37 dB in the final mix (published eps 1–4 measured ~26 dB; the remixed ep. 4 measures 40 dB).
+- No noise-based sounds under the voice: the pencil writes silently; whooshes are smooth and band-limited.
+- Narration from ElevenLabs at the best format the plan allows (mp3_44100_192; pcm_44100 needs Pro).
+

@@ -27,7 +27,7 @@ GAP = 0.7
 
 
 def tts(text: str) -> dict:
-    url = f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE}/with-timestamps?output_format=mp3_44100_128"
+    url = f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE}/with-timestamps?output_format=mp3_44100_192"   # owner 2026-12-21: highest quality this plan allows (PCM needs Pro)
     body = json.dumps({"text": text, "model_id": MODEL, "voice_settings": SETTINGS}).encode()
     req = urllib.request.Request(url, body, {"Content-Type": "application/json",
                                              "xi-api-key": os.environ.get("ELEVENLABS_API_KEY", "proxy")})

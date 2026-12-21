@@ -49,6 +49,20 @@ Update this file whenever the owner gives new standing instructions.
 - **Football Telly photos (owner, 2026-12-17):** source the relevant real photos for every episode: Wikimedia
   Commons, and the clubs' official websites and social media pages (owner-approved). Don't settle for drawn
   stand-ins when a real person or place is named; credit each photo in the description.
+- **Image sources ahead of time (owner, 2026-12-21):** at the start of every episode, before any image work, check the
+  environment's allowed hosts (get_environment) and give the owner the list of extra hosts the episode needs (club and
+  league sites AND their separate image hosts, e.g. publish.realmadrid.com, assets.laliga.com). He adds them; then source
+  and frame the photos before rendering. Over 80 sources are already allowed; he is happy to add more.
+- **Audio quality is as essential as video (owner, 2026-12-21; viewers complained of static while the narrator
+  speaks).** Measured cause: our mix, not ElevenLabs. Joining the voice parts went through a hidden 16-bit step without
+  dither inside the ffmpeg graph, and the adaptive loudness filter then lifted it: the noise floor under the voice was
+  ~26 dB below the voice (raw ElevenLabs: ~35 dB). Fixed in `compose.mix_audio` (ep. 4 remixed: ~40 dB, 14 dB cleaner):
+  float all the way through and one dithered 16-bit step at the end; per-part FFT noise reduction (eleven_v4 is grainier
+  than older ElevenLabs models) with its 25 ms delay compensated; one fixed voice gain instead of adaptive loudness;
+  noise-based SFX removed from under the voice (pencil scribble silent; whoosh rebuilt without its crackle); narration
+  requested at mp3_44100_192 (PCM needs ElevenLabs Pro); final AAC 320 kbps. Also fixed: voice parts are placed at the
+  exact starts their word timings use (the old join drifted ~45 ms per part, 0.35 s by the end of ep. 4).
+  Check every episode: the voice-to-noise-floor gap (2–8 kHz) should stay ≥ 37 dB in the final mix.
 - **Photo framing (owner feedback 2026-12-18, after ep. 3):** heads in the cut-out photos were always cut off. People
   must have proper headroom: the whole head inside the window with space above it. `kit.photo` now frames on the
   detected faces (crown ~10% below the top edge) and `compose --check` warns on any photo without that room: use

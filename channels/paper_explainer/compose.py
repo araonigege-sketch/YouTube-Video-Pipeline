@@ -488,6 +488,22 @@ def check(c: PE, log=print) -> list[str]:
     return warns
 
 
+def _filter_delay(af: str, tmp: Path) -> int:
+    """Samples of latency an audio filter chain adds: run a click in noise through it and find where it comes out."""
+    import numpy as np
+    import subprocess
+    sr = 44100
+    r = np.random.default_rng(0)
+    x = (r.normal(0, 0.01, sr * 2)).astype(np.float32)
+    x[sr] += 0.9                                       # the click, 1 s in
+    src = tmp / "_delay_probe.f32"
+    src.write_bytes(x.tobytes())
+    out = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", str(src), "-af", af,
+                          "-f", "f32le", "-"], capture_output=True).stdout
+    y = np.frombuffer(out, np.float32)
+    return int(np.argmax(np.abs(y)) - sr)
+
+
 def mix_audio(P: Path, c: PE, pl: Plan, log=print) -> Path:
     """Voice (split around brand inserts, cut at the end of the range) + music bed (dipped under the brand
     clips, which carry their own music) + synthesised SFX + the brand clips' own audio → build/assets/audio.wav."""
@@ -497,21 +513,46 @@ def mix_audio(P: Path, c: PE, pl: Plan, log=print) -> Path:
     tmp.mkdir(parents=True, exist_ok=True)
     end = pl.end
     parts = [P / v for v in pl.ep["voice"]]
+    # owner 2026-12-21: clean each part on its own (see channel.yaml audio.voice_cleanup) before anything else
+    vc = au.get("voice_cleanup")
+    if vc:
+        lag = _filter_delay(vc, tmp)                 # FFT noise reduction delays its output (25 ms): trim it back exactly
+        cleaned = []
+        for k, f in enumerate(parts):
+            o = tmp / f"clean_part{k + 1}.wav"
+            ffmpeg(["-i", f, "-af", f"aresample=44100,{vc},atrim=start_sample={lag},asetpts=PTS-STARTPTS,apad=pad_len={lag}",
+                    "-ac", "1", "-c:a", "pcm_f32le", o])
+            cleaned.append(o)
+        parts = cleaned
+        log(f"voice cleanup: {vc} (delay {lag} samples compensated)")
     if len(parts) == 1:
         v0 = parts[0]
     else:
+        # owner 2026-12-21: place every part at the start its word timings were computed for (vo/join.json). Butting the
+        # parts together drifted ~45 ms per part (join.json counted the MP3 padding the decoder drops), so by the last
+        # part the voice ran ~0.35 s ahead of the pictures. Exact sample placement, float throughout.
+        import numpy as np
+        import subprocess
+        jf = P / "vo/join.json"
+        starts = [p_["start"] for p_ in json.loads(jf.read_text())["parts"]] if jf.exists() else None
         gap = float(pl.ep.get("part_gap", 0.7))
-        args, chain, n = [], "", 0
+        sr = 44100
+        pieces, cursor = [], 0
         for k, f in enumerate(parts):
-            args += ["-i", f]
-            chain += f"[{n}]aresample=44100,aformat=channel_layouts=mono[j{n}];"
-            n += 1
-            if k < len(parts) - 1:
-                args += ["-f", "lavfi", "-t", f"{gap}", "-i", "anullsrc=r=44100:cl=mono"]
-                chain += f"[{n}]anull[j{n}];"
-                n += 1
+            x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"],
+                                             capture_output=True).stdout, np.float32)
+            want = int(round(starts[k] * sr)) if starts else cursor + (int(gap * sr) if k else 0)
+            if want > cursor:
+                pieces.append(np.zeros(want - cursor, np.float32))
+            elif want < cursor:                      # overlap would cut words: keep the voice whole, report it
+                log(f"  WARN part {k + 1} starts {(cursor - want) / sr:.3f}s later than its word timings")
+            pieces.append(x)
+            cursor = max(cursor, want) + len(x)
+        raw = tmp / "narration.f32"
+        raw.write_bytes(np.concatenate(pieces).astype(np.float32).tobytes())
         v0 = tmp / "narration.wav"
-        ffmpeg([*args, "-filter_complex", chain + "".join(f"[j{q}]" for q in range(n)) + f"concat=n={n}:v=0:a=1[o]", "-map", "[o]", v0])
+        ffmpeg(["-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", raw, "-c:a", "pcm_f32le", v0])
+        raw.unlink()
     # voice segments in narration time, separated by silences for each insert
     cuts = [n for (n, _, _, _) in pl.inserts]
     edges = [0.0] + cuts + [pl.b_n]
@@ -520,16 +561,28 @@ def mix_audio(P: Path, c: PE, pl: Plan, log=print) -> Path:
         a, b = edges[j], edges[j + 1]
         fade_out = f",afade=t=out:st={b - a - 0.06:.3f}:d=0.06" if j < len(edges) - 2 else f",afade=t=out:st={b - a - 0.12:.3f}:d=0.12"
         args += ["-i", v0]
-        chain += f"[{k}]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=mono{fade_out}[s{k}];"
+        chain += f"[{k}]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS,aresample=44100,aformat=sample_fmts=flt:channel_layouts=mono{fade_out}[s{k}];"
         k += 1
         if j < len(pl.inserts):
             args += ["-f", "lavfi", "-t", f"{pl.inserts[j][2]:.3f}", "-i", "anullsrc=r=44100:cl=mono"]
-            chain += f"[{k}]anull[s{k}];"
+            chain += f"[{k}]aformat=sample_fmts=flt:channel_layouts=mono[s{k}];"
             k += 1
-    chain += "".join(f"[s{q}]" for q in range(k)) + (f"concat=n={k}:v=0:a=1,loudnorm=I={au['voice_lufs']}:TP=-1.5:LRA=11,"
-                                                    f"aresample=44100,apad=whole_dur={end:.3f}[o]")
+    # owner 2026-12-21 (viewers heard static under the narration): no adaptive loudness processing on the voice. The
+    # old one-pass loudnorm rode the gain up and down through every sentence, lifting the TTS fizz with it. Now: a
+    # 70 Hz low-cut, then ONE fixed gain measured over the whole narration (two-pass loudnorm in linear mode).
+    chain += "".join(f"[s{q}]" for q in range(k)) + f"concat=n={k}:v=0:a=1,aresample=44100[o]"
+    vraw = tmp / "voice_raw.wav"
+    ffmpeg([*args, "-filter_complex", chain, "-map", "[o]", "-c:a", "pcm_f32le", vraw])
+    import subprocess
+    meas = subprocess.run(["ffmpeg", "-nostats", "-i", str(vraw), "-af",
+                           f"loudnorm=I={au['voice_lufs']}:TP=-1.5:LRA=20:print_format=json", "-f", "null", "-"],
+                          capture_output=True, text=True).stderr
+    mj_ = json.loads(meas[meas.rindex("{"):meas.rindex("}") + 1])
+    gain = float(au["voice_lufs"]) - float(mj_["input_i"])          # one static gain for the whole narration
     voice = tmp / "voice.wav"
-    ffmpeg([*args, "-filter_complex", chain, "-map", "[o]", "-t", f"{end:.3f}", voice])
+    ffmpeg(["-i", vraw, "-af", f"volume={gain:.2f}dB,alimiter=limit=0.84:attack=5:release=60:level=false,"
+            f"aresample=44100,apad=whole_dur={end:.3f}", "-t", f"{end:.3f}", "-c:a", "pcm_f32le", voice])
+    log(f"voice: fixed gain {gain:+.2f} dB (measured {mj_['input_i']} LUFS → {au['voice_lufs']})")
     fx = S.render_track(c.sfx, end, tmp / "sfx.wav", au["sfx_db"])
     # brand clips' own audio on their own track
     brand = tmp / "brand.wav"
@@ -541,7 +594,7 @@ def mix_audio(P: Path, c: PE, pl: Plan, log=print) -> Path:
             args += ["-i", fpath]
             f.append(f"[{q}:a]aresample=44100,aformat=channel_layouts=stereo,volume=-2dB,adelay={ms}|{ms}[b{q}]")
         f.append("".join(f"[b{q}]" for q in range(len(clips))) + f"amix=inputs={len(clips)}:normalize=0,apad,atrim=0:{end:.3f}[bo]")
-        ffmpeg([*args, "-filter_complex", ";".join(f), "-map", "[bo]", brand])
+        ffmpeg([*args, "-filter_complex", ";".join(f), "-map", "[bo]", "-c:a", "pcm_f32le", brand])
     mj = P / "music.json"
     tracks = json.loads(mj.read_text())["tracks"] if mj.exists() else []
     out = P / "build/assets/audio.wav"
@@ -570,7 +623,7 @@ def mix_audio(P: Path, c: PE, pl: Plan, log=print) -> Path:
                       f"adelay={ms}|{ms}[m{len(lab)}]")
             lab.append(f"[m{len(lab)}]")
         mf.append(f"{''.join(lab)}amix=inputs={len(lab)}:duration=longest:normalize=0,apad,atrim=0:{end:.3f},volume='{env}':eval=frame[mo]")
-        ffmpeg([*margs, "-filter_complex", ";".join(mf), "-map", "[mo]", mus])
+        ffmpeg([*margs, "-filter_complex", ";".join(mf), "-map", "[mo]", "-c:a", "pcm_f32le", mus])
         inputs += ["-i", mus]
         mi = 3 if clips else 2
         ffmpeg([*inputs, "-filter_complex",
@@ -579,7 +632,7 @@ def mix_audio(P: Path, c: PE, pl: Plan, log=print) -> Path:
                 f"[1]aformat=channel_layouts=stereo[fx];"
                 + (f"[2]anull[br];[v1][duck][fx][br]amix=inputs=4" if clips else "[v1][duck][fx]amix=inputs=3")
                 + f":duration=first:normalize=0,alimiter=limit=0.89,aresample=44100[o]",
-                "-map", "[o]", "-ar", "44100", "-t", f"{end:.3f}", out])
+                "-map", "[o]", "-ar", "44100", "-t", f"{end:.3f}", "-c:a", "pcm_f32le", out])
     else:
         ffmpeg([*inputs, "-filter_complex",
                 "[0]aformat=channel_layouts=stereo[v];[1]aformat=channel_layouts=stereo[f];"
@@ -593,7 +646,9 @@ def mix_audio(P: Path, c: PE, pl: Plan, log=print) -> Path:
     if m:
         g = float(au.get("master_lufs", -14)) - 0.5 - float(m[-1])
         tmpm = tmp / "master.wav"
-        ffmpeg(["-i", out, "-af", f"volume={g:.2f}dB,alimiter=limit=0.89:level=false", tmpm])
+        # owner 2026-12-21: float all the way through; one 16-bit conversion at the very end, with dither
+        ffmpeg(["-i", out, "-af", f"volume={g:.2f}dB,alimiter=limit=0.89:level=false,aresample=44100:osf=s16:dither_method=triangular_hp",
+                "-c:a", "pcm_s16le", tmpm])
         tmpm.replace(out)
     log(f"audio → {out}")
     return out

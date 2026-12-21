@@ -36,19 +36,28 @@ def pop(seed=0):
 
 
 def whoosh(seed=1, dur=0.42):
+    """A soft air sweep. Owner 2026-12-21 (viewers heard static under the narration): the old version filtered noise in
+    separate 1024-sample blocks and butted them together, leaving a crackle. Now windowed overlap-add (Hann, 75%
+    overlap) with a smooth band that sweeps up to ~2 kHz and back: seamless, and no energy up where hiss lives."""
     n = int(dur * SR)
-    x = _noise(n, seed)
-    out = np.zeros(n)
-    # sweep a band upward then down: process in short frames
-    fr = 1024
-    for k in range(0, n, fr):
-        p = k / n
-        c = 500 + 2600 * np.sin(np.pi * p)
-        seg = x[k:k + fr]
-        out[k:k + fr] = _bandpass(seg, c * 0.6, c * 1.5)
+    fr, hop = 2048, 512
+    x = _noise(n + fr, seed)
+    win = np.hanning(fr)
+    f = np.fft.rfftfreq(fr, 1 / SR)
+    out = np.zeros(n + fr)
+    norm = np.zeros(n + fr)
+    for k in range(0, n, hop):
+        p = min(1.0, k / n)
+        c = 300 + 1500 * np.sin(np.pi * p)                     # centre of the band, Hz
+        mask = np.exp(-0.5 * (np.log2(np.maximum(f, 1) / c) / 0.55) ** 2)   # smooth band ~1 octave wide
+        seg = np.fft.irfft(np.fft.rfft(x[k:k + fr] * win) * mask, fr)
+        out[k:k + fr] += seg * win
+        norm[k:k + fr] += win ** 2
+    out = out[:n] / np.maximum(norm[:n], 1e-6)
     t = np.arange(n) / n
     env = np.sin(np.pi * t) ** 1.6
-    return out * env / (np.abs(out).max() + 1e-9) * 0.55
+    y = out * env
+    return y / (np.abs(y).max() + 1e-9) * 0.4
 
 
 def ding(seed=2):
@@ -116,8 +125,7 @@ def tear(seed=9, dur=0.45):
     n = int(dur * SR)
     t = np.arange(n) / SR
     x = _bandpass(_noise(n, seed), 1200, 9000)
-    crackle = (np.random.default_rng(seed).random(n) > 0.985) * 1.0
-    x = x * (0.5 + crackle * 3)
+    # (no crackle impulses: owner 2026-12-21, static under the narration)
     env = np.minimum(1, t / 0.03) * np.exp(-t / 0.3)
     return x * env / (np.abs(x).max() + 1e-9) * 0.6
 
@@ -145,13 +153,19 @@ LEVEL = {"pop": -3, "whoosh": -4, "ding": -6, "thud": -2, "stamp": -1, "scribble
          "coin": -5, "tear": -3, "click": -6, "sparkle": -7}
 
 
+# Owner 2026-12-21: viewers complained of static while the narrator speaks. The pencil "scribble" was band-passed
+# white noise chopped at 26 Hz (static by construction) and played ~100 times an episode, always under the voice.
+# The pencil now writes silently; the cue still counts as a visual change.
+SILENT = {"scribble"}
+
+
 def render_track(cues, end: float, out: Path, base_db: float = -20) -> Path:
     n = int(end * SR) + SR
     buf = np.zeros(n)
     cache = {}
     last = {}
     for k, (t, name, gain) in enumerate(sorted(cues)):
-        if name not in BANK:
+        if name not in BANK or name in SILENT:
             continue
         # thin out machine-gun repeats of the same sound
         if name in last and t - last[name] < 0.09:      # also drops duplicates from scenes drawn across several clips
