@@ -6,13 +6,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181_(cropped).jpg",
   "key": "wirtz"
  },
- "Jude_Bellingham_England_v_Ghana_23_June_2026-061_(cropped).jpg": {
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "artist": "Bryan Berlin",
-  "page": "https://commons.wikimedia.org/wiki/File:Jude_Bellingham_England_v_Ghana_23_June_2026-061_(cropped).jpg",
-  "key": "bellingham"
- },
  "2014-10-08_Wirtschaftsmesse_Hannover_2014,_(133)_Martin_Kind_und_Bernd_Bühmann_(cropped_to_Kind).jpg": {
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
@@ -75,5 +68,13 @@
   "artist": "Eckhard Henkel",
   "page": "https://commons.wikimedia.org/wiki/File:2013-04-18_Kaiser-Friedrich-Straße_16,_Bonn_IMG_0014.jpg",
   "key": "kartellamt_bldg"
+ },
+ "Jude_Bellingham_England_v_Ghana_23_June_2026-061.jpg": {
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Bryan Berlin",
+  "page": "https://commons.wikimedia.org/wiki/File:Jude_Bellingham_England_v_Ghana_23_June_2026-061.jpg",
+  "key": "bellingham",
+  "note": "uncropped original (2026-12-21: headroom); licence and author as on the cropped derivative, to re-verify on Commons"
  }
 }

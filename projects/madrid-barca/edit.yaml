@@ -236,6 +236,7 @@ shots:
   - {at: "In the twenty eighteen",           scene: stadium_income, cam: none}
   - {at: "membership activities brought", scene: stadium_income, cam: push}
   - {at: "In the twenty twenty-five to twenty-six season, they", scene: stadium_income, cam: push}
+  - {at: "they brought in €363",          scene: stadium_income, cam: push}      # Joe: split a 6.3 s shot
   - {at: "But it’s not a perfect",           scene: short_of_budget, cam: none, sfx: whoosh}
   - {at: "€363 million was", scene: short_of_budget, cam: push}
   - {at: "€40 million short", scene: short_of_budget, cam: push}

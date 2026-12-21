@@ -211,6 +211,7 @@ shots:
   - {at: "In return, the league",           scene: billion_up_front}
   - {at: "The vote passed",                 scene: vote_24, cam: none}
   - {at: "The executives had",              scene: execs_argument, cam: none, sfx: whoosh}
+  - {at: "They wanted money to market",   scene: execs_argument, cam: push}      # Joe: split a 5.4 s shot
   - {at: "build digital products",          scene: execs_argument, cam: push}
   - {at: "It wasn't a reckless",            scene: not_reckless}
   - {at: "But the fans saw it",             scene: fans_worry, cam: none, sfx: whoosh}
@@ -236,12 +237,14 @@ shots:
   - {at: "France had made",                 scene: france_opposite, sfx: whoosh}
   - {at: "In 2022, its league",             scene: france_cvc, cam: none}
   - {at: "to the same private equity",      scene: france_cvc, cam: push}
+  - {at: "for €1.5 billion",              scene: france_cvc, cam: pull}
   - {at: "On the 8th of December",          scene: ligue1_300, cam: none}
   - {at: "France announced its", scene: ligue1_300, cam: push}
   - {at: "Ligue 1's rights",                scene: ligue1_300, cam: push}
   - {at: "million a season", scene: ligue1_300, cam: push}
   - {at: "Germany's domestic agreement",    scene: de_vs_fr, cam: none}
   - {at: "both of its", scene: de_vs_fr, cam: push}
+  - {at: "billion a year",                scene: de_vs_fr, cam: pull}
   - {at: "To be fair, those are",           scene: control_income, cam: none}
   - {at: "different deals, and", scene: control_income, cam: push}
   - {at: "But it shows why",                scene: control_income, cam: push}
@@ -249,6 +252,7 @@ shots:
   - {at: "In most industries",              scene: supporters_stopped, cam: none}
   - {at: "In Germany, football supporters", scene: supporters_stopped, cam: push}
   - {at: "billion-euro decision from", scene: supporters_stopped, cam: push}
+  - {at: "being made at all",             scene: supporters_stopped, cam: pull}
   - {at: "By the way",                      scene: mid_cta, cam: none, sfx: whoosh}
   - {at: "would love to", scene: mid_cta, cam: push}
   # ================= PARTS 9–11 — the problems, the review, the ending
@@ -273,6 +277,7 @@ shots:
   - {at: "disruption can also", scene: protects_top, cam: push}
   - {at: "The second problem",              scene: money_abroad, cam: pull, sfx: whoosh}
   - {at: "At home, the Bundesliga's",       scene: home_vs_abroad, cam: none}
+  - {at: "Overseas, it’s a different",    scene: home_vs_abroad, cam: push}
   - {at: "The league's international",      scene: intl_bars, cam: none}
   - {at: "the twenty twenty-five", scene: intl_bars, cam: push}
   - {at: "year from its", scene: intl_bars, cam: push}
@@ -302,7 +307,6 @@ shots:
   - {at: "dealing with the", scene: apply_consistently, cam: push}
   - {at: "membership and with", scene: apply_consistently, cam: push}
   - {at: "On the 3rd of December",          scene: keep_vote, cam: none}
-  - {at: "2026, the clubs", scene: keep_vote, cam: push}
   - {at: "30 in favour,", scene: keep_vote, cam: push}
   - {at: "The league plans",                scene: may_2027}
   - {at: "May 2027. So", scene: may_2027, cam: push}

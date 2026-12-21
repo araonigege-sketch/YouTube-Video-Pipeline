@@ -199,7 +199,7 @@ def world_cup_2014(c, sh, t0, t1):
     ph = PH("lahm")
     if ph:
         bg(sh, "cork")
-        K.photo(c, sh, t0 + 0.05, ph, "Germany, World Cup 2014", 760, 520, 820, rot=-2, credit="lahm")
+        K.photo(c, sh, t0 + 0.05, ph, "Germany, World Cup 2014", 760, 520, 820, rot=-2, credit="lahm", head=(640, 140))   # frame on the team, not the fans above
     else:
         bg(sh, "night")
         c.item(sh, Y.trophy("slim"), 760, 800, 1.6, t0 + 0.1, "up")
@@ -387,7 +387,7 @@ def kind_instructed(c, sh, t0, t1):
     for k in range(4):
         m = char(c, sh, 220 + k * 160, 1010, 0.9, [MEMBER, MEMBER2, MEMBER3, BVB_FAN][k], face=1, t0=t0, t1=t1, seed=28 + k)
         m.pose(W(c, "instructed", t0) + k * 0.05, "point")
-    ph = PH("kind")
+    ph = None   # 2026-12-21: the only Kind photo cuts the top of his head (owner: heads whole); drawn Kind instead
     tk = W(c, "Martin Kind,", t0)
     if ph:
         K.photo(c, sh, tk - 0.3, ph, "Martin Kind", 1300, 480, 460, rot=3, credit="kind")

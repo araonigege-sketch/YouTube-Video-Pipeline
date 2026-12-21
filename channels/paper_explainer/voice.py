@@ -79,9 +79,8 @@ def words_of(al: dict, off: float, lex: dict | None = None) -> list:
         out.append(cur)
     for w in out:
         w["s"], w["e"] = round(w["s"] + off, 3), round(w["e"] + off, 3)
-        for written, spoken in (lex or {}).items():
-            if spoken in w["w"]:
-                w["w"] = w["w"].replace(spoken, written)
+        for written, spoken in (lex or {}).items():        # whole words only ("Noo" must not touch "Noon")
+            w["w"] = re.sub(rf"(?<![\w-]){re.escape(spoken)}(?![\w-])", written, w["w"])
     return out
 
 
