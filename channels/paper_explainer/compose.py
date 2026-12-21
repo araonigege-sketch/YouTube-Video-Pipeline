@@ -279,6 +279,15 @@ class PE(Composition):
                 t = max(sh.t0 + 0.1, se - need - d)
         if done or t < sh.t0:
             pencil = False
+        # owner 2026-12-16: one pencil at a time. It is on screen from t − 0.42 to t + d + 0.6; a writing that would
+        # overlap another pencil in this scene is revealed on time without its own pencil.
+        busy = getattr(self, "pencil_busy", None)
+        if pencil and busy is not None:
+            a_, b_ = max(sh.t0, t - 0.42), t + d + 0.6
+            if any(a_ < y and x < b_ for x, y in busy):
+                pencil = False
+            else:
+                busy.append((a_, b_))
         note_svg = ""
         if note:
             nx, ny, nw, nh = x0 - size * 0.35, y - size * 0.95, W + size * 0.7, size * 1.35
@@ -493,6 +502,7 @@ def build(P: Path, log=print) -> tuple[PE, Plan]:
     for g in groups:
         g0, g1 = g[0]["_t"], g[-1]["_t1"]
         c.scene_end = g1                         # handwrite keeps its writings readable before this cut
+        c.pencil_busy = []                       # and lets one pencil on screen at a time in the scene
         for s in g:
             fn = getattr(scenes, s["scene"])
             fields = {kk: v for kk, v in s.items() if kk not in ("at", "scene", "cam", "_t", "_t1", "sfx")}
@@ -501,6 +511,7 @@ def build(P: Path, log=print) -> tuple[PE, Plan]:
                 c.sfx_at(s["_t"], s["sfx"])
             fn(c, sh, g0, g1, **fields)
     c.scene_end = None
+    c.pencil_busy = None
     if pl.cta > 0:
         from channels.paper_explainer import endcard
         sh = c.shot(pl.b, pl.b + pl.cta, "none")
