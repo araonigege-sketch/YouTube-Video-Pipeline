@@ -92,6 +92,28 @@ def late_entrances(html: str, shots: list, margin: float = 0.25):
     return bad
 
 
+def pencil_overlaps(html: str):
+    """Two pencils on screen at once in the same shot (2026-12-21, ep. 5 shot 261: three words written 0.6 s apart).
+    A pencil comes in 0.42 s before its writing and has left 0.6 s after it ends."""
+    import bisect
+    clips = [(m.start(), m.group(1)) for m in re.finditer(r'<(?:div|g|svg)[^>]*\bid="(s\d+)"', html)]
+    cpos = [c[0] for c in clips]
+    ent = {m.group(1): float(m.group(2)) for m in re.finditer(
+        r'tl\.fromTo\("#([\w-]+)",\{attr:\{transform:"translate\(2300 1300\)"\}\},\{attr:\{transform:"translate\([-\d.]+ [-\d.]+\)"\},duration:0\.42[^;]*?\},([\d.]+)\)', html)}
+    ext = {m.group(1): float(m.group(2)) + 0.45 for m in re.finditer(
+        r'tl\.fromTo\("#([\w-]+)",\{attr:\{transform:"translate\([-\d.]+ [-\d.]+\)"\}\},\{attr:\{transform:"translate\(2300 1300\)"\},duration:0\.45[^;]*?\},([\d.]+)\)', html)}
+    by = {}
+    for k in ent:
+        if k in ext and cpos:
+            c = clips[max(0, bisect.bisect(cpos, html.find(f'id="{k}"')) - 1)][1]
+            by.setdefault(c, []).append((ent[k], ext[k], k))
+    bad = []
+    for c, iv in by.items():
+        iv.sort()
+        bad += [(c, a[2], b[2], b[0]) for a, b in zip(iv, iv[1:]) if b[0] < a[1] - 0.05]
+    return bad
+
+
 def run(P: Path, shot_range=None, log=print):
     from channels.paper_explainer.compose import Plan
     P = Path(P)
@@ -155,8 +177,11 @@ def run(P: Path, shot_range=None, log=print):
     html = (build / "index.html").read_text()
     early = early_entrances(html)
     late = late_entrances(html, pl.shots)
+    pens = pencil_overlaps(html)
     # report
-    lines = [f"QA {P.name}: {len(samples)} shots checked, {len(flags) + len(early) + len(late)} flags"]
+    lines = [f"QA {P.name}: {len(samples)} shots checked, {len(flags) + len(early) + len(late) + len(pens)} flags"]
+    for c, a, b, t in pens:
+        lines.append(f"  clip {c:5s}  t={t:7.2f}  PENCILS      two pencils at once ({a}, {b}): space the writings ≥ d + 1.05 s apart")
     for i, t0, t in early:
         lines.append(f"  item {i:6s} t={t0:7.2f}  EARLY        visible in its start state {t - t0:.1f}s before its entrance at {t:.2f}")
     for i, scene, t, end in late:
@@ -181,7 +206,8 @@ def run(P: Path, shot_range=None, log=print):
         for n, im in enumerate(crops):
             S.paste(im, ((n % cols) * 484, (n // cols) * 274))
         S.save(out / "flags.jpg", quality=85)
-    return flags + [(None, "EARLY", None, i) for i, _, _ in early] + [(None, "LATE", None, i) for i, *_ in late]
+    return flags + [(None, "EARLY", None, i) for i, _, _ in early] + [(None, "LATE", None, i) for i, *_ in late] \
+        + [(None, "PENCILS", None, a) for _, a, _, _ in pens]
 
 
 if __name__ == "__main__":

@@ -181,7 +181,8 @@ def not_on_sheet(c, sh, t0, t1):
     sh.surface = "wood"
     c.item(sh, ledger_card("BALANCE SHEET", 3, 600, "#E9D9C9"), 760, 560, 1, t0 + 0.05, "up")
     for k, txt in enumerate(("stadium", "players", "TV rights")):          # what a balance sheet does hold
-        c.handwrite(sh, t0 + 0.5 + k * 0.6, txt, 760, 548 + k * 58, 46, INK, d=0.5, anchor="middle", surface="cream")
+        # one pencil at a time: it comes in 0.42 s before a word and is gone 0.6 s after it (spacing ≥ d + 1.02)
+        c.handwrite(sh, t0 + 0.4 + k * 1.45, txt, 760, 548 + k * 58, 46, INK, d=0.4, anchor="middle", surface="cream")
     heart = f'<path d="M0 60 C-120 -20 -80 -120 0 -60 C80 -120 120 -20 0 60 Z" fill="{BRICK}" {p.S}/>'
     c.item(sh, heart, 1440, 520, 1.1, W(c, "doesn’t appear", t0) - 0.2, "pop")
     label(c, sh, W(c, "balance sheet.", t0) - 0.3, "NOT ON THE BALANCE SHEET", 1440, 740, "red", 34)
