@@ -142,8 +142,10 @@ Warm, confident male narrator at a brisk pace. Default: the approved vidIQ "Geor
 18. **Run the frame QA before every render:**
     `python -m channels.paper_explainer.qa projects/<slug>` (after `compose --preview 1`). It samples the end of
     every shot twice and flags OFF-SCREEN (element 3–93 % visible), OUT-OF-PLACE (writing overlapping another
-    element) and CONTRAST (writing/label on a background that swallows it). Report: `build/qa/report.txt`,
-    marked frames: `build/qa/flags.jpg`. Fix to 0 flags, then still look at a contact sheet of every pencil
+    element) and CONTRAST (writing/label on a background that swallows it). Report: `work/qa/report.txt`,
+    marked frames: `work/qa/flags.jpg`. It also reads the page itself for EARLY (an item showing in its
+    start state before its entrance) and LATE (an item entering in the last 0.25 s of its scene, or after it: re-check
+    after every new narration take, since a faster read shortens every shot). Fix to 0 flags, then still look at a contact sheet of every pencil
     writing (crop with surroundings) — QA only catches what it was taught.
 
 ## Audio (owner, 2026-12-21: "quality audio is as essential as quality videos")

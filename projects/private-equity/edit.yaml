@@ -1,8 +1,8 @@
 # Why Private Equity Is Obsessed With European Football — Football Telly ep. 5.
 # Hook → theme (after "…it clearly isn't just a football team.", owner rule) → story → CTA (owner's script) → outro.
-range: [0, 975.40]
+range: [0, 871.18]      # last word ends 870.96 (Joe)
 inserts:
-  - {at: 61.4, file: intro.mp4}
+  - {at: 59.56, file: intro.mp4}       # 0.28 s after "…football team." (Joe)
 end_cta: 3.6
 outro: intro.mp4
 shots:

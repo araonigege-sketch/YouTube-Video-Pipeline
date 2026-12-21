@@ -39,12 +39,15 @@ audio:
   # Light FFT noise reduction (tracking the noise) brings it to ~39 dB with the voice itself untouched.
   # Applied to each voice part on its own, before parts are joined (fixed noise floor: the joined file has long digital
   # silences that would teach an adaptive reducer there is no noise). Measured on ep4 part3: 33.1 → 42.5 dB, voice -0.5 dB.
-  voice_cleanup: "highpass=f=70:poles=2,afftdn=nr=12:nf=-50:tn=0"
+  # 2026-12-21, narrator now "Joe" (raw ~1.5 dB grainier than "Matt"): nr 12 → 15 (Joe's parts: 38.2 → 39.4 dB median,
+  # 4–8 kHz voice share unchanged, i.e. no dulling). The final-mix gate (audio_check, 37 dB) still applies.
+  voice_cleanup: "highpass=f=70:poles=2,afftdn=nr=15:nf=-50:tn=0"
   music_lufs: -31         # owner 2026-12-16: lower; bed sits well under the voice (ducked further while speaking)
   sfx_db: -21             # owner 2026-12-16: SFX down, and only on sequence changes and key highlights
   master_lufs: -14
 
 voice:
+  # narration: ElevenLabs "Joe" via voice.py (owner 2026-12-21); this vidIQ default is not used by Football Telly
   default: JBFqnCBsd6RMkjVDRZzb   # vidIQ "George", approved by the owner
 
 end_cta: true             # owner rule: like & subscribe at the end, in this channel's style

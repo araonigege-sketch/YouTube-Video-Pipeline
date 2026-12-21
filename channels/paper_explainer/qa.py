@@ -68,6 +68,30 @@ def early_entrances(html: str):
     return bad
 
 
+def late_entrances(html: str, shots: list, margin: float = 0.25):
+    """Items whose entrance comes at or after the end of their scene, so they never show or only flash
+    (2026-12-21: a faster narrator shortens every shot while scene offsets like `t0 + 1.2` stay fixed).
+    The scene is the run of consecutive shots with the same scene name; its start is where the item is set up."""
+    spans, k = [], 0
+    while k < len(shots):
+        j = k
+        while j + 1 < len(shots) and shots[j + 1]["scene"] == shots[k]["scene"]:
+            j += 1
+        spans.append((shots[k]["_t"], shots[j]["_t1"], shots[k]["scene"]))
+        k = j + 1
+    pats = (r'tl\.set\("#([\w-]+)",\{attr:\{transform:"[^"]*"\}\},([\d.]+)\);tl\.fromTo\("#\1",[^;]*?immediateRender:false\},([\d.]+)\)',
+            r'tl\.set\("#([\w-]+)",\{opacity:0\},([\d.]+)\);tl\.set\("#\1",\{opacity:1\},([\d.]+)\)')
+    bad, seen = [], set()
+    for pat in pats:
+        for m in re.finditer(pat, html):
+            i, t0, t = m.group(1), float(m.group(2)), float(m.group(3))
+            sp = next((x for x in spans if x[0] - 0.02 <= t0 < x[1] - 0.02), None)
+            if sp and t > sp[1] - margin and (i, t) not in seen:
+                seen.add((i, t))
+                bad.append((i, sp[2], t, sp[1]))
+    return bad
+
+
 def run(P: Path, shot_range=None, log=print):
     from channels.paper_explainer.compose import Plan
     P = Path(P)
@@ -128,11 +152,15 @@ def run(P: Path, shot_range=None, log=print):
             weak = float((ratio < 2.0).mean())
             if weak > 0.33:
                 flags.append((k, "CONTRAST", b, f"{b['kind']} {b.get('text')!r} in {b.get('color')}: {weak:.0%} of its background too close in tone"))
-    early = early_entrances((build / "index.html").read_text())
+    html = (build / "index.html").read_text()
+    early = early_entrances(html)
+    late = late_entrances(html, pl.shots)
     # report
-    lines = [f"QA {P.name}: {len(samples)} shots checked, {len(flags) + len(early)} flags"]
+    lines = [f"QA {P.name}: {len(samples)} shots checked, {len(flags) + len(early) + len(late)} flags"]
     for i, t0, t in early:
         lines.append(f"  item {i:6s} t={t0:7.2f}  EARLY        visible in its start state {t - t0:.1f}s before its entrance at {t:.2f}")
+    for i, scene, t, end in late:
+        lines.append(f"  item {i:6s} t={t:7.2f}  LATE         enters {end - t:+.2f}s before its scene {scene!r} ends at {end:.2f}")
     for k, kind, b, msg in flags:
         lines.append(f"  shot {k:3d} {scene_of[k]:24s} t={pl.shots[k]['_t1'] - 0.12:7.2f}  {kind:12s} {msg}")
     (out / "report.txt").write_text("\n".join(lines) + "\n")
@@ -153,7 +181,7 @@ def run(P: Path, shot_range=None, log=print):
         for n, im in enumerate(crops):
             S.paste(im, ((n % cols) * 484, (n // cols) * 274))
         S.save(out / "flags.jpg", quality=85)
-    return flags + [(None, "EARLY", None, i) for i, _, _ in early]
+    return flags + [(None, "EARLY", None, i) for i, _, _ in early] + [(None, "LATE", None, i) for i, *_ in late]
 
 
 if __name__ == "__main__":

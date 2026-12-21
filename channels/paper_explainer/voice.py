@@ -1,9 +1,11 @@
-"""Narration for Football Telly episodes: ElevenLabs "Matt", one request per script part, with character timings.
+"""Narration for Football Telly episodes: ElevenLabs "Joe", one request per script part, with character timings.
 
     python -m channels.paper_explainer.voice projects/<slug> [--parts 1,2] [--force]
 
-Optional vo/lexicon.json {"Written": "Spoken"}: respellings sent to ElevenLabs for names it mispronounces (found with the
-phoneme check); words.json keeps the written form, so anchors and on-screen text use the real spelling.
+Respellings {"Written": "Spoken"} for words the voice mispronounces (found with the phoneme check), whole words only:
+channels/paper_explainer/lexicon.json holds the channel-wide ones (e.g. Premier → "Premm-ee-uh": the English league is
+PREM-ee-uh, not the film "premiere"); an episode's vo/lexicon.json adds its own names and wins on a clash.
+words.json keeps the written form, so anchors and on-screen text use the real spelling.
 
 Reads vo/part{N}.txt, writes vo/part{N}.mp3 and vo/part{N}.json ({"alignments": {"alignment": …}} like the
 owner's history items), then joins the parts (vo/join.json, 0.7 s gaps) into words.json for the composer.
@@ -20,7 +22,9 @@ import time
 import urllib.request
 from pathlib import Path
 
-VOICE = "WxIiHu2hLtctw4CmSagk"  # Matt, as used for the owner's Serie A episode
+# Owner 2026-12-21: "Joe" from now on (copyright snag with "Matt"; eps 1–5 first published with Matt, ep. 5 remade with Joe).
+VOICE = "RmTt3XX03TONdBWTdl4k"  # Joe (the owner's cloned voice)
+CHANNEL_LEXICON = Path(__file__).with_name("lexicon.json")
 MODEL = "eleven_v4"
 SETTINGS = {"stability": 0.52}
 GAP = 0.7
@@ -74,6 +78,19 @@ def words_of(al: dict, off: float, lex: dict | None = None) -> list:
     return out
 
 
+def lexicon(project: Path) -> dict:
+    lex = json.loads(CHANNEL_LEXICON.read_text()) if CHANNEL_LEXICON.exists() else {}
+    own = project / "vo" / "lexicon.json"
+    lex.update(json.loads(own.read_text()) if own.exists() else {})
+    return lex
+
+
+def respell(text: str, lex: dict) -> str:
+    for written, spoken in lex.items():
+        text = re.sub(rf"(?<![\w-]){re.escape(written)}(?![\w-])", spoken, text)
+    return text
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("project")
@@ -81,7 +98,7 @@ def main():
     ap.add_argument("--force", action="store_true")
     a = ap.parse_args()
     vo = Path(a.project) / "vo"
-    lex = json.loads((vo / "lexicon.json").read_text()) if (vo / "lexicon.json").exists() else {}
+    lex = lexicon(Path(a.project))
     parts = sorted(vo.glob("part*.txt"), key=lambda f: int(re.findall(r"\d+", f.stem)[0]))
     want = {int(x) for x in a.parts.split(",") if x}
     for f in parts:
@@ -90,9 +107,7 @@ def main():
         if (want and n not in want) or (mp3.exists() and js.exists() and not a.force):
             continue
         print("generating", f.name, len(f.read_text()), "chars")
-        text = f.read_text().strip()
-        for written, spoken in lex.items():
-            text = text.replace(written, spoken)
+        text = respell(f.read_text().strip(), lex)
         r = tts(text)
         mp3.write_bytes(base64.b64decode(r["audio_base64"]))
         js.write_text(json.dumps({"voice_id": VOICE, "model_id": MODEL, "settings": SETTINGS,
