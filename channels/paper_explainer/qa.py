@@ -8,7 +8,7 @@ For the last frame of every shot it checks, from the real rendered page:
                inside it or clear of it
   CONTRAST     pencil writing (or a label with no background) the background swallows: more than a third of
                the pixels behind it are within 2:1 contrast of the ink
-Writes build/qa/report.txt and build/qa/flags.jpg (a crop of every flag, outlined in red).
+Writes work/qa/report.txt and work/qa/flags.jpg (a crop of every flag, outlined in red).
 """
 from __future__ import annotations
 
@@ -73,7 +73,7 @@ def run(P: Path, shot_range=None, log=print):
     P = Path(P)
     pl = Plan(P)
     build = P / "build"
-    out = build / "qa"
+    out = P / "work" / "qa"          # outside build/: the renderer packages all of build/ (2 GB cap)
     out.mkdir(parents=True, exist_ok=True)
     samples = []
     for k, s in enumerate(pl.shots):

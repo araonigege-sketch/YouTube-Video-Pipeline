@@ -358,6 +358,11 @@ class Char:
     def enter(self, t: float, how: str = "pop", d: float = 0.5, dist: float = 900, sfx: str | None = None):
         """Bring the character in. pop = scale from 0; left/right = slide in from off-screen; drop = fall in."""
         x, y, s = self.st["pos"]
+        sh = self.c.shots[-1] if getattr(self.c, "shots", None) else None
+        if sh is not None and t > sh.t0 + 0.02:
+            # 2026-12-21: before its entrance the character used to stand at its final place, then vanish
+            # and come back in. Off stage (scale 0 / beyond the edge) from the start of the shot until then.
+            self.c.tw(f'tl.set("{self.sel("pos")}",{{opacity:0}},{sh.t0:.3f});tl.set("{self.sel("pos")}",{{opacity:1}},{t:.3f});')
         if how == "pop":
             self._tw("pos", t, d, f"translate({_f(x)} {_f(y)}) scale(0.001)", f"translate({_f(x)} {_f(y)}) scale({_f(s)})", "back.out(1.3)")
         elif how in ("left", "right"):

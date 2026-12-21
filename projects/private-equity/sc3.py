@@ -333,7 +333,9 @@ def clearlake(c, sh, t0, t1):
         label(c, sh, tb, "TODD BOEHLY", 420, 300, "tag", 32)
     tw = W(c, "Mark Walter", t0) - 0.3
     if not ph(c, sh, tw, "walter", "Mark Walter", 900, 440, 400, rot=2):
-        char(c, sh, 900, 900, 1.1, dict(hair="bald", hair_color="#B9B4A8", glasses=True, **C.executive("charcoal", tie=CHE_B)), face=1, t0=t0, t1=t1, seed=73)
+        mw = char(c, sh, 900, 900, 1.1, dict(hair="bald", hair_color="#B9B4A8", glasses=True, **C.executive("charcoal", tie=CHE_B)), face=1, t0=t0, t1=t1, seed=73)
+        if tw > sh.t0:
+            mw.enter(tw, "right", 0.6, dist=900)        # walks in when he is named
         label(c, sh, tw, "MARK WALTER", 900, 300, "tag", 32)
     tc = W(c, "Clearlake would buy", t0) - 0.3
     c.item(sh, firm_card("Clearlake", col="#1F4FA0"), 1450, 480, 1, tc, "pop")

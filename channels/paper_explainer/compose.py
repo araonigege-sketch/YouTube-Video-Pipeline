@@ -514,7 +514,7 @@ def mix_audio(P: Path, c: PE, pl: Plan, log=print) -> Path:
     clips, which carry their own music) + synthesised SFX + the brand clips' own audio → build/assets/audio.wav."""
     from channels.paper_explainer import sfx as S
     au = CH["audio"]
-    tmp = P / "build/_mix"
+    tmp = P / "work/mix"            # outside build/: the renderer packages all of build/ (2 GB cap)
     tmp.mkdir(parents=True, exist_ok=True)
     end = pl.end
     parts = [P / v for v in pl.ep["voice"]]
