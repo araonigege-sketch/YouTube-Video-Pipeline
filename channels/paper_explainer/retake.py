@@ -64,7 +64,9 @@ def retake(project: Path, part: int, sentence: str) -> None:
     ch, st, en = al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]
     text = "".join(ch)
     old_lex = {k: v for k, v in lex.items() if v in text}      # the respellings this take was read with
-    for s in (sentence, respell(sentence, old_lex), respell(sentence, lex)):
+    legacy = {"Ligue 1": "Ligue One", "Téléfoot": "Tay-lay-foot"}                                 # respellings used by earlier takes
+    olds = [respell(sentence, {k: v for k, v in legacy.items() if v in text})]
+    for s in (sentence, respell(sentence, old_lex), respell(sentence, lex), *olds, respell(olds[0], old_lex)):
         if text.count(s) == 1:
             i0, i1 = text.index(s), text.index(s) + len(s)        # characters [i0, i1)
             break
@@ -73,14 +75,37 @@ def retake(project: Path, part: int, sentence: str) -> None:
     x = _decode(src)
     sil = _silences(x)
     t_on, t_off = st[i0], st[i1 - 1]                            # first letter; the full stop (≈ the end of speech)
-    before = [s for s in sil if s[1] <= t_on + 0.08]
-    after = [s for s in sil if s[0] >= t_off - 0.2]
-    if before and t_on - before[-1][1] < 0.35:
-        p0 = before[-1]
+    # the pauses around the sentence: the longest silence between the previous sentence's last letter and this one's
+    # first, and between this one's last letter and the next one's first (2026-12-22: taking "the first silence
+    # after the full stop" could pick a pause one clause later, and the splice then dropped that clause)
+    j = i0 - 1                                                  # the previous sentence's last letter (ElevenLabs
+    while j >= 0 and not ch[j].isalnum():                       # times its full stop late, inside the pause)
+        j -= 1
+    e = i1 - 1
+    while e > i0 and not ch[e].isalnum():                       # this sentence's last letter
+        e -= 1
+    while j > 0 and not ch[j - 1].isspace():                    # … and the starts of those words (letter times
+        j -= 1                                                  # can lag the audio too)
+    while e > i0 and not ch[e - 1].isspace():
+        e -= 1
+    t_off = st[e]
+    k = i1
+    while k < len(ch) and ch[k].isspace():
+        k += 1
+    nxt_on = st[k] if k < len(ch) else len(x) / SR
+    longest = lambda c_: max(c_, key=lambda s_: s_[1] - s_[0]) if c_ else None
+    p0 = longest([s_ for s_ in sil if (st[j] - 0.3 if j >= 0 else -1) <= s_[1] <= t_on + 0.15])
+    p1 = longest([s_ for s_ in sil if t_off - 0.3 <= s_[0] and s_[1] <= nxt_on + 0.15])
+    if p0 is not None:
         cut_a, old_on = (p0[0] + p0[1]) / 2, p0[1]
+    elif i0 == 0:
+        cut_a = old_on = 0.0
     else:
-        cut_a = old_on = 0.0 if i0 == 0 else sys.exit("no pause before the sentence")
-    p1 = after[0]
+        sys.exit("no pause before the sentence")
+    if p1 is None:
+        if k < len(ch):
+            sys.exit("no pause after the sentence")
+        p1 = (len(x) / SR, len(x) / SR)
     cut_b, old_off = (p1[0] + p1[1]) / 2, p1[0]
     # the new reading
     r = tts(respell(sentence, lex))

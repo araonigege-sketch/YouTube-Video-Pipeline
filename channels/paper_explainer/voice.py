@@ -81,6 +81,19 @@ def words_of(al: dict, off: float, lex: dict | None = None) -> list:
         w["s"], w["e"] = round(w["s"] + off, 3), round(w["e"] + off, 3)
         for written, spoken in (lex or {}).items():        # whole words only ("Noo" must not touch "Noon")
             w["w"] = re.sub(rf"(?<![\w-]){re.escape(spoken)}(?![\w-])", written, w["w"])
+    split = []                                             # one spoken word for several written ones ("Leeg-uhn" →
+    for w in out:                                          # "Ligue 1"): share the word's time between them
+        parts = w["w"].split(" ")
+        if len(parts) == 1:
+            split.append(w)
+            continue
+        tot = sum(len(x) for x in parts)
+        t = w["s"]
+        for x in parts:
+            d = (w["e"] - w["s"]) * len(x) / tot
+            split.append({"w": x, "s": round(t, 3), "e": round(t + d, 3)})
+            t += d
+    out = split
     for written, spoken in (lex or {}).items():            # respellings of several words ("Ligue 1" → "Ligue One"):
         sw, ww = spoken.split(), written.split()            # word by word, when both have as many words
         if len(sw) < 2 or len(sw) != len(ww):
