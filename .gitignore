@@ -27,3 +27,6 @@ projects/*/media/wiki/_sized/
 projects/*/media/cand/
 projects/*/work/
 projects/*/vo/raw/*.flac
+projects/*/media/official/*.jpg
+projects/*/media/official/*.png
+projects/*/media/official/*.svg
