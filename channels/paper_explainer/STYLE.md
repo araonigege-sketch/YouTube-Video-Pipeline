@@ -156,13 +156,13 @@ Warm, confident male narrator at a brisk pace. Default: the approved vidIQ "Geor
 - No noise-based sounds under the voice: the pencil writes silently; whooshes are smooth and band-limited.
 - Narration from ElevenLabs at the best format the plan allows (mp3_44100_192; pcm_44100 needs Pro).
 
-## Film staging and coverage (owner, 2026-12-22 — after ep. 6 v1 was rejected as "infographic")
-- Every beat is a staged, acted scene in a real place (office, auction hall, Senate, court, bank, studio, street,
-  living room), never a chart or icon on a blank page. Concepts get a physical metaphor that is acted out
-  (a slice of the league's cake, a pawn shop, the landlord and the tenant, a newcomer outbidding the room).
-- Sound off, a viewer must still follow the story: who wants what, who pays whom, who wins and who loses.
-- Coverage: shoot each scene from several framings — wide, medium, close — with `frame: [x, y, zoom]` on a shot and
-  `to: [x, y, zoom]` for a dolly or pan; cut between them as the line moves on, like an edited film.
+## No zooms — the older episodes' style is the standard (owner, 2026-12-22)
+- Ep. 6 v2 tried "camera coverage" by zooming into the set (`frame:`/`to:`, up to 2.2×). Owner: "Several frames were
+  out of focus. And the angles were mismatched and badly framed… The zooms messed everything up. Massively. Our older
+  episodes were brilliant. This got 5 times worse while trying to improve."
+- So: every shot is a full wide view of its staged scene, as in episodes 1–4, with only the gentle `cam:` push/pull.
+  The composer refuses `frame:`/`to:`. Variety comes from changing scenes, sets and acting, never from zooming in.
+- Stage each beat as an acted scene in a real place (as eps 1–4 did), never an infographic on a blank page.
+- Check frames at full size (not thumbnails) before rendering: blur and bad crops do not show in a contact sheet.
 - Small marks only: a thin strike and a small red chip, never a big red X stamp.
 - Places stay true: Paris scenes use `stage.paris_street()` (Eiffel Tower, Haussmann façades), never the Milan skyline.
-

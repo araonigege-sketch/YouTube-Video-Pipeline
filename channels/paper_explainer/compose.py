@@ -529,7 +529,10 @@ def build(P: Path, log=print) -> tuple[PE, Plan]:
             fn = getattr(scenes, s["scene"])
             fields = {kk: v for kk, v in s.items() if kk not in ("at", "scene", "cam", "_t", "_t1", "sfx", "frame", "to")}
             sh = c.shot(s["_t"], s["_t1"], s.get("cam", "push"))
-            sh.frame, sh.to = s.get("frame"), s.get("to")
+            if s.get("frame") or s.get("to"):      # owner 2026-12-22: "The zooms messed everything up. Massively." —
+                raise ValueError(                  # zoomed framings blur the drawings and crop the scenes; never again
+                    f"shot at {s['at']!r}: frame:/to: zooms are banned (owner 2026-12-22); stage the scene in a full wide shot")
+            sh.frame, sh.to = None, None
             if s.get("sfx"):                       # a sound on the cut into a new sequence
                 c.sfx_at(s["_t"], s["sfx"])
             fn(c, sh, g0, g1, **fields)
