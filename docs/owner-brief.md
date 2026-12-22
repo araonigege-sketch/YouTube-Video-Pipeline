@@ -39,7 +39,7 @@ Update this file whenever the owner gives new standing instructions.
   ElevenLabs voice **"Joe"** (`RmTt3XX03TONdBWTdl4k`, cloned, American English); "Matt" is no longer used (copyright
   snag). Ep. 5 was remade with Joe (done; the owner does not want it again). **Eps 1–4 were remade with Joe at pace B**
   (owner, 2026-12-21, reversing "don't re-upload old episodes" because of the copyright snag; delivered 2026-12-22:
-  ep. 1 15:29, ep. 2 15:58, ep. 3 18:35, ep. 4 ~21:30; Matt versions kept as `projects/<slug>/work/<slug>_matt.mp4`
+  ep. 1 15:29, ep. 2 15:58, ep. 3 18:35, ep. 4 21:30; Matt versions kept as `projects/<slug>/work/<slug>_matt.mp4`
   and `work/vo_matt/`. Ep. 3: Kind drawn (Commons throttled), uncropped Bellingham original, Lahm photo framed on
   the team; respellings Schalke→"Shahl-kuh", Bernabéu→"Berna-bay-oo", Nou→"Noo" in the channel lexicon). Check every non-English word or name (German,
   French, Spanish club, place and person names, terms like *eingetragene Vereine*) is pronounced properly before
