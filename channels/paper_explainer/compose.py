@@ -329,18 +329,40 @@ class PE(Composition):
         self.shots.append(sh)
         return sh
 
+    @staticmethod
+    def framing(f, push=1.0, dx=0.0):
+        """CSS transform that frames the stage on focus (x, y) at zoom z: the focus lands at the frame's centre, and
+        the window never shows past the stage's edges. The .cam origin is (960, 594)."""
+        x, y, z = (list(f) + [1.0])[:3] if f else (960, 540, 1.0)
+        z = max(1.0, float(z)) * push
+        x = min(max(x, 960 / z), 1920 - 960 / z) + dx / z
+        y = min(max(y, 540 / z), 1080 - 540 / z)
+        tx, ty = -z * (x - 960), (540 - 594) - z * (y - 594)
+        return f"translate({tx:.1f}px,{ty:.1f}px) scale({z:.4f})"
+
     def finish_shots(self):
         for sh in self.shots:
             d = sh.t1 - sh.t0
-            cam = {"push": ("scale(1)", "scale(1.045)"), "pull": ("scale(1.05)", "scale(1)"),
-                   "left": ("translateX(20px) scale(1.03)", "translateX(-20px) scale(1.03)"),
-                   "right": ("translateX(-20px) scale(1.03)", "translateX(20px) scale(1.03)"),
-                   "none": None}[sh.cam]
+            fr, to = getattr(sh, "frame", None), getattr(sh, "to", None)
+            if fr or to:     # 2026-12-22 (owner: "diverse camera angles"): wide / medium / close framings of a staged set,
+                F = self.framing  # and camera moves from one framing to another (`frame:` and `to:` in edit.yaml)
+                cam = {"push": (F(fr), F(to or fr, 1.045)), "pull": (F(fr, 1.05), F(to or fr)),
+                       "left": (F(fr, 1.03, 20), F(to or fr, 1.03, -20)), "right": (F(fr, 1.03, -20), F(to or fr, 1.03, 20)),
+                       "none": (F(fr), F(to or fr))}[sh.cam]
+                if cam[0] == cam[1]:
+                    self.tw(f'tl.set("#{sh.id}-cam",{{transform:"{cam[0]}"}},{sh.t0:.3f});')
+                    cam = None
+            else:
+                cam = {"push": ("scale(1)", "scale(1.045)"), "pull": ("scale(1.05)", "scale(1)"),
+                       "left": ("translateX(20px) scale(1.03)", "translateX(-20px) scale(1.03)"),
+                       "right": ("translateX(-20px) scale(1.03)", "translateX(20px) scale(1.03)"),
+                       "none": None}[sh.cam]
             inner = (f'<div class="cam" id="{sh.id}-cam"><svg class="stage" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">'
                      f'<defs>{"".join(sh.defs)}</defs>{"".join(sh.svg)}</svg>{"".join(sh.top)}</div>')
             self.els.append(self.clip_div(sh.id, sh.t0, sh.t1, inner, cls="shot"))
             if cam:
-                self.tw(f'tl.fromTo("#{sh.id}-cam",{{transform:"{cam[0]}"}},{{transform:"{cam[1]}",duration:{d:.3f},ease:"none",immediateRender:false}},{sh.t0:.3f});')
+                ease = "power1.inOut" if to else "none"          # a move between framings eases like a dolly
+                self.tw(f'tl.fromTo("#{sh.id}-cam",{{transform:"{cam[0]}"}},{{transform:"{cam[1]}",duration:{d:.3f},ease:"{ease}",immediateRender:false}},{sh.t0:.3f});')
 
 
 # -------------------------------------------------------------------- build
@@ -505,8 +527,9 @@ def build(P: Path, log=print) -> tuple[PE, Plan]:
         c.pencil_busy = []                       # and lets one pencil on screen at a time in the scene
         for s in g:
             fn = getattr(scenes, s["scene"])
-            fields = {kk: v for kk, v in s.items() if kk not in ("at", "scene", "cam", "_t", "_t1", "sfx")}
+            fields = {kk: v for kk, v in s.items() if kk not in ("at", "scene", "cam", "_t", "_t1", "sfx", "frame", "to")}
             sh = c.shot(s["_t"], s["_t1"], s.get("cam", "push"))
+            sh.frame, sh.to = s.get("frame"), s.get("to")
             if s.get("sfx"):                       # a sound on the cut into a new sequence
                 c.sfx_at(s["_t"], s["sfx"])
             fn(c, sh, g0, g1, **fields)

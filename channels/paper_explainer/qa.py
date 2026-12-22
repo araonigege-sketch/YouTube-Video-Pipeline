@@ -173,6 +173,9 @@ def run(P: Path, shot_range=None, log=print):
             area = (b["x1"] - b["x0"]) * (b["y1"] - b["y0"])
             if b.get("bleed") or b["kind"] == "item" and (area > 0.55 * FW * FH or b["x1"] - b["x0"] > 1750):
                 continue                                   # backgrounds, maps, strips and marked bleeds fill the frame on purpose
+            zf = max((pl.shots[k].get(q) or [0, 0, 1])[2] if len(pl.shots[k].get(q) or []) > 2 else 1 for q in ("frame", "to"))
+            if zf >= 1.2 and b["kind"] in ("item", "character"):
+                continue                                   # a framed medium / close shot crops the set on purpose
             if (b["kind"] == "character" and b["y1"] - b["y0"] > 0.45 * FH and b["y0"] >= -5
                     and b["x0"] >= -5 and b["x1"] <= FW + 5):
                 continue                                   # a close-up framed at the waist (cut only by the bottom edge)

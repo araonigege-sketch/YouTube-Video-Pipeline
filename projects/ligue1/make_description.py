@@ -12,16 +12,16 @@ sys.path.insert(0, str(HERE.parent.parent))
 from channels.paper_explainer.compose import Plan  # noqa: E402
 
 CHAPTERS = [  # (first shot of the chapter, title)
-    ("bein_332", "€332m for two matches, €300m for everything"),
-    ("rich_friend", "Canal Plus, and the Mediapro billion"),
-    ("worse", "Covid, the loan and Mediapro’s exit"),
-    ("eight_again", "Amazon’s €250m and Canal’s anger"),
-    ("bigger_problems", "Selling 13% to CVC"),
-    ("rebuild_tv", "Mbappé leaves; DAZN comes and goes"),
-    ("credit_next", "Ligue 1+, and €80m for 18 clubs"),
-    ("forecasts_improved", "The World Cup rights and the overlapping interests"),
-    ("market_2026", "The 2026 auction: beIN at €300m a year"),
-    ("spain_laugh", "Spain’s CVC deal, and 13% that doesn’t expire"),
+    ("hook_office", "€332m for two matches, €300m for everything"),
+    ("friend_walk", "Canal Plus, and the Mediapro billion"),
+    ("storm", "Covid, the loan and Mediapro’s exit"),
+    ("resale", "Amazon’s €250m and Canal’s anger"),
+    ("broke_presidents", "Selling 13% to CVC"),
+    ("crane_tv", "Mbappé leaves; DAZN comes and goes"),
+    ("applause", "Ligue 1+, and €80m for 18 clubs"),
+    ("forecast_up", "The World Cup rights and the overlapping interests"),
+    ("auction26", "The 2026 auction: beIN at €300m a year"),
+    ("spanish_bar", "Spain’s CVC deal, and 13% that doesn’t expire"),
 ]
 
 

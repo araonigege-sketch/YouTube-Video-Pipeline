@@ -6,313 +6,310 @@ inserts:
 end_cta: 3.6
 outro: intro.mp4
 shots:
-  # ================= PART 1 — the hook
-  - {at: 0,                                   scene: bein_332, cam: none}
-  - {at: "was paying French football",        scene: bein_332, cam: push}
-  - {at: "just for the right",                scene: bein_332, cam: push}
-  - {at: "In December 2026,",                 scene: bought_league, cam: none, sfx: whoosh}
-  - {at: "came back and bought",              scene: bought_league, cam: push}
-  - {at: "Every match,",                      scene: every_match, cam: none}
-  - {at: "every single weekend",              scene: every_match, cam: push}
-  - {at: "for an average of",                 scene: every_match, cam: push}
-  - {at: "To put it simply,",                 scene: fifth_of_it, cam: none}
-  - {at: "than it used to pay",               scene: fifth_of_it, cam: push}
-  - {at: "And the story gets",                scene: signing_cheque, cam: push, sfx: whoosh}
-  - {at: "The chairman of beIN",              scene: nasser, cam: none}
-  - {at: "who also happens",                  scene: nasser, cam: push}
-  - {at: "Now, the new deal",                 scene: security, cam: none}
-  - {at: "But how did a league",              scene: billion_to_here, cam: none}
-  - {at: "worth more than",                   scene: billion_to_here, cam: push}
-  - {at: "end up here?",                      scene: billion_to_here, cam: push}
-  - {at: "Well, it took five",                scene: five_decisions, cam: none, sfx: whoosh}
-  - {at: "And one of them gave",              scene: outlast, cam: none}
-  - {at: "a stake in French",                 scene: outlast, cam: push}
-  - {at: "that could outlast",                scene: outlast, cam: pull}
+  # ================= PART 1 — the hook (v2: staged and acted, covered from several framings; frame: [x, y, zoom])
+  - {at: 0,                                   scene: hook_office, cam: none}
+  - {at: "beIN Sports was paying",            scene: hook_office, cam: push, frame: [1300, 640, 1.5]}
+  - {at: "€332 million a year",               scene: hook_office, cam: push, frame: [940, 740, 1.8]}
+  - {at: "just for the right",                scene: hook_office, cam: none, frame: [1100, 700, 1.25], to: [1300, 680, 1.4]}
+  - {at: "In December 2026,",                 scene: hook_whole, cam: push, sfx: whoosh, frame: [1100, 400, 1.5]}
+  - {at: "that exact same broadcaster",       scene: hook_whole, cam: none, frame: [1500, 640, 1.4], to: [1100, 640, 1.2]}
+  - {at: "bought the entire league.",         scene: hook_whole, cam: pull}
+  - {at: "Every match,",                      scene: hook_screens, cam: none, frame: [960, 400, 1.3]}
+  - {at: "every single weekend",              scene: hook_screens, cam: pull}
+  - {at: "for an average of",                 scene: hook_screens, cam: push, frame: [1300, 860, 1.6]}
+  - {at: "To put it simply,",                 scene: hook_pizza, cam: none}
+  - {at: "the whole of Ligue 1",              scene: hook_pizza, cam: push, frame: [1440, 650, 1.6]}
+  - {at: "than it used to pay",               scene: hook_pizza, cam: push, frame: [480, 650, 1.6]}
+  - {at: "And the story gets",                scene: hook_signer, cam: push, sfx: whoosh, frame: [1150, 760, 1.7]}
+  - {at: "who’s signing the cheque.",         scene: hook_signer, cam: none, frame: [1150, 760, 1.7], to: [960, 420, 1.3]}
+  - {at: "The chairman of beIN",              scene: hook_nasser, cam: push}
+  - {at: "Nasser al-Khelaïfi,",               scene: hook_nasser, cam: push, frame: [1300, 560, 1.5]}
+  - {at: "who also happens",                  scene: hook_nasser, cam: none, frame: [960, 860, 1.9]}
+  - {at: "Paris Saint-Germain.",              scene: hook_nasser, cam: pull}
+  - {at: "Now, the new deal",                 scene: hook_umbrella, cam: none, frame: [960, 700, 1.3]}
+  - {at: "financial security.",               scene: hook_umbrella, cam: pull}
+  - {at: "But how did a league",              scene: hook_stairs, cam: none, frame: [500, 330, 1.7]}
+  - {at: "worth more than",                   scene: hook_stairs, cam: push, frame: [500, 330, 1.7]}
+  - {at: "a year end up",                     scene: hook_stairs, cam: none, frame: [700, 450, 1.4], to: [1500, 800, 1.4]}
+  - {at: "Well, it took five",                scene: hook_board, cam: push, sfx: whoosh}
+  - {at: "expensive decisions.",              scene: hook_board, cam: push, frame: [760, 500, 1.4]}
+  - {at: "And one of them gave",              scene: hook_cinema, cam: none}
+  - {at: "a stake in French",                 scene: hook_cinema, cam: push, frame: [1420, 860, 1.9]}
+  - {at: "that could outlast",                scene: hook_cinema, cam: none, frame: [1600, 400, 1.5], to: [960, 600, 1.0]}
+  - {at: "everybody watching",                scene: hook_cinema, cam: pull}
   # ================= PART 2 — Canal Plus, the 2018 auction, Mediapro
-  - {at: "For almost forty years,",           scene: rich_friend, cam: none}
-  - {at: "very rich friend:",                 scene: rich_friend, cam: push}
-  - {at: "The broadcaster had been",          scene: since_1984, cam: none}
-  - {at: "and before the 2018",               scene: since_1984, cam: push}
-  - {at: "was worth hundreds",                scene: since_1984, cam: push}
-  - {at: "Ligue 1 never had",                 scene: global_audience, cam: none}
-  - {at: "What it had was",                   scene: global_audience, cam: push}
-  - {at: "Then, in May 2018,",                scene: auction_2018, cam: none, sfx: whoosh}
-  - {at: "the league opened",                 scene: auction_2018, cam: push}
-  - {at: "and a complete newcomer",           scene: auction_2018, cam: push}
-  - {at: "Mediapro, a Spanish-Chinese",       scene: mediapro_780, cam: none}
-  - {at: "that had never operated",           scene: mediapro_780, cam: push}
-  - {at: "agreed to pay €780",                scene: mediapro_780, cam: push}
-  - {at: "for most of the matches,",          scene: mediapro_780, cam: push}
-  - {at: "while beIN took",                   scene: mediapro_780, cam: push}
-  - {at: "Between those two deals",           scene: secured_11, cam: none}
-  - {at: "had secured more",                  scene: secured_11, cam: push}
-  - {at: "And the timing seemed",             scene: timing_perfect, cam: none}
-  - {at: "Kylian Mbappé was 19,",             scene: timing_perfect, cam: push}
-  - {at: "Neymar had arrived",                scene: timing_perfect, cam: push}
-  - {at: "and France was just",               scene: timing_perfect, cam: push}
-  - {at: "Now, there’s nothing",              scene: higher_bid, cam: none}
-  - {at: "The question is whether",           scene: higher_bid, cam: push}
-  - {at: "can actually afford",               scene: higher_bid, cam: push}
-  - {at: "Mediapro planned to",               scene: telefoot, cam: none}
-  - {at: "through its own subscription",      scene: telefoot, cam: push}
-  - {at: "According to a subsequent",         scene: need_28m, cam: none}
-  - {at: "the economics required",            scene: need_28m, cam: push}
-  - {at: "just to cover",                     scene: need_28m, cam: push}
-  - {at: "And that’s before considering",     scene: other_costs, cam: none}
-  - {at: "It eventually attracted",           scene: half_million, cam: none, sfx: whoosh}
-  - {at: "So French football’s first",        scene: mistake_1, cam: none}
-  - {at: "It was placing so much",            scene: mistake_1, cam: push}
-  - {at: "in the hands of",                   scene: mistake_1, cam: push}
-  - {at: "with an unproven",                  scene: mistake_1, cam: push}
-  # ================= PART 3 — Covid, the loan, Mediapro collapses
-  - {at: "Unfortunately, things were",        scene: worse, cam: push, sfx: whoosh}
-  - {at: "When Covid brought",                scene: covid_halt, cam: none}
-  - {at: "the Premier League, La Liga,",      scene: covid_halt, cam: push}
-  - {at: "eventually found ways",             scene: covid_halt, cam: push}
-  - {at: "Of Europe’s five biggest",          scene: abandoned, cam: none}
-  - {at: "only Ligue 1 abandoned",            scene: abandoned, cam: push}
-  - {at: "That decision was shaped",          scene: gov_rules, cam: none}
-  - {at: "so it would be unfair",             scene: gov_rules, cam: push}
-  - {at: "But the financial consequences",    scene: consequences, cam: push}
-  - {at: "Canal Plus and beIN terminated",    scene: loan_225, cam: none}
-  - {at: "and the league had",                scene: loan_225, cam: push}
-  - {at: "worth around €225",                 scene: loan_225, cam: push}
-  - {at: "to cover the missing",              scene: loan_225, cam: push}
-  - {at: "The clubs received",                scene: income_to_debt, cam: none}
-  - {at: "had effectively replaced",          scene: income_to_debt, cam: push}
-  - {at: "Meanwhile, its new",                scene: discount, cam: none, sfx: whoosh}
-  - {at: "Mediapro wanted the league",        scene: renegotiate, cam: none}
-  - {at: "arguing that the pandemic",         scene: renegotiate, cam: push}
-  - {at: "The league refused.",               scene: refused, cam: push}
-  - {at: "To be fair, accepting",             scene: both_risks, cam: none}
-  - {at: "problems with its other",           scene: both_risks, cam: push}
-  - {at: "But insisting on",                  scene: both_risks, cam: push}
-  - {at: "carried a risk",                    scene: both_risks, cam: push}
-  - {at: "particularly when the buyer",       scene: both_risks, cam: push}
-  - {at: "Mediapro made its first",           scene: missed_payments, cam: none}
-  - {at: "missed subsequent instalments",     scene: missed_payments, cam: push}
-  - {at: "and reached an agreement",          scene: missed_payments, cam: push}
-  - {at: "A billion-euro television",         scene: half_season, cam: push, sfx: whoosh}
-  # ================= PART 4 — Amazon, the studio flat, Canal's anger
-  - {at: "Now, with Mediapro gone,",          scene: eight_again, cam: none}
-  - {at: "And this is where",                 scene: eight_again, cam: push}
-  - {at: "Remember that €332",                scene: sublicense, cam: none}
-  - {at: "package beIN had",                  scene: sublicense, cam: push}
-  - {at: "It had subsequently licensed",      scene: sublicense, cam: push}
-  - {at: "which was still responsible",       scene: sublicense, cam: push}
-  - {at: "Yet in June 2021,",                 scene: amazon_250, cam: none, sfx: whoosh}
-  - {at: "the rights to eight",               scene: amazon_250, cam: push}
-  - {at: "for just €250",                     scene: amazon_250, cam: push}
-  - {at: "Think about what that feels",       scene: studio_flat, cam: none}
-  - {at: "You’re paying €3,000",              scene: studio_flat, cam: push}
-  - {at: "Then you find out",                 scene: penthouse, cam: none}
-  - {at: "to a stranger",                     scene: penthouse, cam: push}
-  - {at: "Canal Plus was furious.",           scene: furious, cam: push, sfx: whoosh}
-  - {at: "Both Canal Plus and beIN challenged", scene: complaint, cam: none}
-  - {at: "through legal and",                 scene: complaint, cam: push}
-  - {at: "although France’s competition",     scene: complaint, cam: push}
-  - {at: "Even the league’s president,",      scene: labrune_senate, cam: none}
-  - {at: "later acknowledged",                scene: labrune_senate, cam: push}
-  - {at: "And here’s why that matters.",      scene: competition, cam: none}
-  - {at: "The best way to drive",             scene: competition, cam: push}
-  - {at: "is to have several",                scene: competition, cam: push}
-  - {at: "French football had managed",       scene: alienate, cam: none}
-  - {at: "Mistaking your best",               scene: hostage, cam: none}
-  - {at: "is rarely a good",                  scene: hostage, cam: push}
-  # ================= PART 5 — CVC and LFP Media
-  - {at: "Of course, by 2022,",               scene: bigger_problems, cam: none}
-  - {at: "than an unhappy",                   scene: bigger_problems, cam: push}
-  - {at: "They had lost television",          scene: needed_money, cam: none}
-  - {at: "spent months playing",              scene: needed_money, cam: push}
-  - {at: "and needed money",                  scene: needed_money, cam: push}
-  - {at: "Which brings us to",                scene: consequential, cam: push, sfx: whoosh}
-  - {at: "decision in this entire",           scene: consequential, cam: push}
-  - {at: "The league transferred",            scene: lfp_media, cam: none}
-  - {at: "called LFP Media",                  scene: lfp_media, cam: push}
-  - {at: "and sold 13%",                      scene: lfp_media, cam: push}
-  - {at: "for €1.5 billion.",                 scene: lfp_media, cam: push}
-  - {at: "Private equity, in simple",         scene: pe_simple, cam: none}
-  - {at: "buying a stake",                    scene: pe_simple, cam: push}
-  - {at: "with the expectation",              scene: pe_simple, cam: push}
-  - {at: "The deal valued",                   scene: valued_115, cam: none}
-  - {at: "based on ambitious",                scene: valued_115, cam: push}
-  - {at: "for the growth",                    scene: valued_115, cam: push}
-  - {at: "But there was something",           scene: unusual, cam: push, sfx: whoosh}
-  - {at: "According to the French Senate,",   scene: preferred, cam: none}
-  - {at: "CVC received a preferred",          scene: preferred, cam: push}
-  - {at: "meaning it has priority",           scene: preferred, cam: push}
-  - {at: "And that dividend",                 scene: adjusted_result, cam: none}
-  - {at: "which includes much",               scene: adjusted_result, cam: push}
-  - {at: "In other words,",                   scene: not_simply, cam: none}
-  - {at: "of whatever ordinary",              scene: not_simply, cam: push}
-  - {at: "And unlike a conventional",         scene: no_repayment, cam: none}
-  - {at: "the investment has no",             scene: no_repayment, cam: push}
-  - {at: "So what did French",                scene: in_exchange, cam: push, sfx: whoosh}
-  - {at: "Well, the clubs received",          scene: allocations, cam: none}
-  - {at: "when many of them",                 scene: allocations, cam: push}
-  - {at: "PSG alone was",                     scene: allocations, cam: push}
-  - {at: "while several smaller",             scene: allocations, cam: push}
-  - {at: "According to the Senate’s",         scene: fees_38, cam: none}
-  - {at: "fees and remuneration",             scene: fees_38, cam: push}
-  - {at: "associated with the transaction.",  scene: fees_38, cam: push}
-  - {at: "That included an exceptional",      scene: fees_38, cam: push}
-  - {at: "Whatever the immediate",            scene: not_borrowing, cam: none}
-  - {at: "from borrowing money",              scene: not_borrowing, cam: push}
-  - {at: "It had sold a slice",               scene: salary_slice, cam: none}
-  - {at: "to help pay",                       scene: salary_slice, cam: push}
-  # ================= PART 6 — 2024: Mbappé leaves, DAZN comes and goes
-  - {at: "And much of the financial",         scene: rebuild_tv, cam: none}
-  - {at: "surrounding the deal",              scene: rebuild_tv, cam: push}
-  - {at: "being able to rebuild",             scene: rebuild_tv, cam: push}
-  - {at: "Well, let’s see",                   scene: see_how, cam: push}
-  - {at: "When Amazon’s agreement",           scene: mbappe_leaves, cam: none, sfx: whoosh}
-  - {at: "the league was still",              scene: mbappe_leaves, cam: push}
-  - {at: "Unfortunately, it was also",        scene: mbappe_leaves, cam: push}
-  - {at: "Kylian Mbappé left",                scene: mbappe_leaves, cam: push}
+  - {at: "For almost forty years,",           scene: friend_walk, cam: none, frame: [560, 760, 1.4], to: [1140, 760, 1.4]}
+  - {at: "very rich friend:",                 scene: friend_walk, cam: pull}
+  - {at: "The broadcaster had been",          scene: friend_1984, cam: push}
+  - {at: "and before the 2018",               scene: friend_1984, cam: none, frame: [1380, 620, 1.5], to: [1300, 300, 1.5]}
+  - {at: "was worth hundreds",                scene: friend_1984, cam: pull}
+  - {at: "Ligue 1 never had",                 scene: friend_world, cam: push}
+  - {at: "What it had was",                   scene: friend_world, cam: push, frame: [1000, 700, 1.4]}
+  - {at: "Then, in May 2018,",                scene: auction18, cam: none, sfx: whoosh}
+  - {at: "the league opened",                 scene: auction18, cam: push, frame: [960, 420, 1.6]}
+  - {at: "and a complete newcomer",           scene: auction18, cam: none, frame: [1700, 620, 1.7], to: [1560, 640, 1.5]}
+  - {at: "blew everyone away.",               scene: auction18, cam: none, frame: [430, 640, 1.8]}
+  - {at: "Mediapro, a Spanish-Chinese",       scene: auction18_bids, cam: push, frame: [1520, 620, 1.6]}
+  - {at: "that had never operated",           scene: auction18_bids, cam: push, frame: [1360, 450, 1.6]}
+  - {at: "agreed to pay €780",                scene: auction18_bids, cam: push, frame: [1610, 380, 2.0]}
+  - {at: "while beIN took",                   scene: auction18_bids, cam: none, frame: [560, 700, 1.6], to: [1500, 400, 1.6]}
+  - {at: "Between those two deals",           scene: haul, cam: push}
+  - {at: "had secured more",                  scene: haul, cam: push, frame: [1610, 400, 1.8]}
+  - {at: "And the timing seemed",             scene: timing_parc, cam: none}
+  - {at: "Kylian Mbappé was 19,",             scene: timing_parc, cam: push, frame: [560, 460, 1.5]}
+  - {at: "Neymar had arrived",                scene: timing_parc, cam: push, frame: [880, 430, 1.45]}
+  - {at: "and France was just",               scene: timing_parc, cam: none, frame: [1600, 560, 1.5], to: [1580, 500, 1.6]}
+  - {at: "Now, there’s nothing",              scene: sold_moths, cam: push, frame: [960, 440, 1.6]}
+  - {at: "The question is whether",           scene: sold_moths, cam: push, frame: [1450, 700, 1.6]}
+  - {at: "can actually afford",               scene: sold_moths, cam: push, frame: [1440, 560, 2.2]}
+  - {at: "Mediapro planned to",               scene: telefoot_launch, cam: push}
+  - {at: "through its own subscription",      scene: telefoot_launch, cam: pull}
+  - {at: "According to a subsequent",         scene: senate_math, cam: none}
+  - {at: "the economics required",            scene: senate_math, cam: push, frame: [960, 330, 1.7]}
+  - {at: "just to cover",                     scene: senate_math, cam: push, frame: [1200, 860, 1.5]}
+  - {at: "And that’s before considering",     scene: telefoot_costs, cam: pull}
+  - {at: "It eventually attracted",           scene: half_counter, cam: none, sfx: whoosh}
+  - {at: "half a million",                    scene: half_counter, cam: push, frame: [1100, 535, 1.4]}
+  - {at: "So French football’s first",        scene: mistake1, cam: none}
+  - {at: "It was placing so much",            scene: mistake1, cam: none, frame: [700, 650, 1.4], to: [1200, 560, 1.4]}
+  - {at: "in the hands of",                   scene: mistake1, cam: push, frame: [1300, 560, 1.6]}
+  - {at: "with an unproven",                  scene: mistake1, cam: pull}
+  # ================= PART 3 — Covid, the loan, Mediapro's exit (v2)
+  - {at: "Unfortunately, things were",        scene: storm, cam: push, sfx: whoosh}
+  - {at: "When Covid brought",                scene: covid_map, cam: none}
+  - {at: "the Premier League, La Liga,",      scene: covid_map, cam: push}
+  - {at: "eventually found ways",             scene: covid_map, cam: push, frame: [900, 620, 1.3]}
+  - {at: "behind closed doors.",              scene: closed_doors, cam: none, frame: [960, 700, 1.2], to: [1100, 760, 1.4]}
+  - {at: "Of Europe’s five biggest",          scene: locked_gates, cam: none}
+  - {at: "only Ligue 1 abandoned",            scene: locked_gates, cam: push, frame: [960, 700, 1.7]}
+  - {at: "That decision was shaped",          scene: gov_presser, cam: push}
+  - {at: "imposed by the French",             scene: gov_presser, cam: push, frame: [960, 600, 1.6]}
+  - {at: "so it would be unfair",             scene: gov_presser, cam: none, frame: [500, 720, 1.5]}
+  - {at: "But the financial consequences",    scene: empty_vault, cam: push, frame: [1100, 640, 1.2]}
+  - {at: "Canal Plus and beIN terminated",    scene: tear_up, cam: none}
+  - {at: "existing broadcasting contracts,",  scene: tear_up, cam: push, frame: [960, 660, 1.3]}
+  - {at: "and the league had",                scene: loan_bank, cam: none}
+  - {at: "worth around €225",                 scene: loan_bank, cam: push, frame: [820, 640, 1.8]}
+  - {at: "to cover the missing",              scene: loan_bank, cam: pull}
+  - {at: "The clubs received",                scene: chained, cam: none, frame: [700, 760, 1.3]}
+  - {at: "had effectively replaced",          scene: chained, cam: none, frame: [700, 900, 1.6], to: [1000, 900, 1.6]}
+  - {at: "Meanwhile, its new",                scene: knock_discount, cam: push, sfx: whoosh}
+  - {at: "asking for a discount.",            scene: knock_discount, cam: push, frame: [1250, 640, 1.7]}
+  - {at: "Mediapro wanted the league",        scene: negotiate, cam: none}
+  - {at: "arguing that the pandemic",         scene: negotiate, cam: push, frame: [1450, 520, 1.5]}
+  - {at: "The league refused.",               scene: refuse, cam: push, frame: [560, 600, 1.8]}
+  - {at: "To be fair, accepting",             scene: two_phones, cam: push, frame: [700, 560, 1.4]}
+  - {at: "problems with its other",           scene: two_phones, cam: push, frame: [500, 520, 1.6]}
+  - {at: "But insisting on",                  scene: two_phones, cam: none, frame: [1250, 560, 1.4]}
+  - {at: "particularly when the buyer",       scene: two_phones, cam: pull}
+  - {at: "Mediapro made its first",           scene: exit_xmas, cam: none, frame: [600, 640, 1.4]}
+  - {at: "missed subsequent instalments",     scene: exit_xmas, cam: push, frame: [600, 640, 1.5]}
+  - {at: "and reached an agreement",          scene: exit_xmas, cam: none, frame: [1200, 640, 1.3], to: [1500, 640, 1.3]}
+  - {at: "A billion-euro television",         scene: lights_out, cam: pull, sfx: whoosh}
+  # ================= PART 4 — Amazon, the studio flat, Canal's anger (v2)
+  - {at: "Now, with Mediapro gone,",          scene: resale, cam: none}
+  - {at: "And this is where",                 scene: resale, cam: push, frame: [1620, 680, 1.8]}
+  - {at: "Remember that €332",                scene: handover, cam: none}
+  - {at: "It had subsequently licensed",      scene: handover, cam: none, frame: [700, 720, 1.4], to: [1240, 720, 1.4]}
+  - {at: "which was still responsible",       scene: handover, cam: push, frame: [960, 560, 1.8]}
+  - {at: "Yet in June 2021,",                 scene: amazon_win, cam: none, sfx: whoosh}
+  - {at: "the rights to eight",               scene: amazon_win, cam: push, frame: [1360, 700, 1.5]}
+  - {at: "for just €250",                     scene: amazon_win, cam: push, frame: [1610, 400, 1.9]}
+  - {at: "a season.",                         scene: amazon_win, cam: none, frame: [420, 640, 1.8]}
+  - {at: "Think about what that feels",       scene: think_host, cam: push}
+  - {at: "You’re paying €3,000",              scene: flats, cam: none, frame: [520, 360, 1.7]}
+  - {at: "for a studio flat.",                scene: flats, cam: push, frame: [520, 360, 1.7]}
+  - {at: "Then you find out",                 scene: flats, cam: none, frame: [700, 360, 1.6], to: [1300, 360, 1.6]}
+  - {at: "to a stranger",                     scene: flats, cam: push, frame: [1400, 360, 1.6]}
+  - {at: "for €1,000.",                       scene: flats, cam: pull}
+  - {at: "Canal Plus was furious.",           scene: furious, cam: push, sfx: whoosh, frame: [960, 560, 1.4]}
+  - {at: "Both Canal Plus and beIN challenged", scene: court, cam: none}
+  - {at: "through legal and",                 scene: court, cam: push, frame: [960, 720, 1.4]}
+  - {at: "although France’s competition",     scene: court, cam: push, frame: [960, 420, 1.6]}
+  - {at: "rejected their complaint",          scene: court, cam: none, frame: [960, 720, 1.4], to: [960, 600, 1.1]}
+  - {at: "Even the league’s president,",      scene: labrune_testifies, cam: none}
+  - {at: "later acknowledged",                scene: labrune_testifies, cam: push, frame: [900, 760, 1.5]}
+  - {at: "that Canal Plus felt",              scene: labrune_testifies, cam: push, frame: [1150, 640, 1.5]}
+  - {at: "And here’s why that matters.",      scene: bidding_war, cam: none}
+  - {at: "The best way to drive",             scene: bidding_war, cam: push, frame: [1610, 400, 1.6]}
+  - {at: "is to have several",                scene: bidding_war, cam: pull}
+  - {at: "French football had managed",       scene: walkout, cam: none}
+  - {at: "that had supported it",             scene: walkout, cam: push, frame: [960, 400, 1.6]}
+  - {at: "Mistaking your best",               scene: hostage_shop, cam: none}
+  - {at: "is rarely a good",                  scene: hostage_shop, cam: none, frame: [1060, 640, 1.3], to: [1500, 540, 1.4]}
+  # ================= PART 5 — CVC and LFP Media (v2)
+  - {at: "Of course, by 2022,",               scene: broke_presidents, cam: none}
+  - {at: "than an unhappy",                   scene: broke_presidents, cam: push, frame: [1500, 760, 1.6]}
+  - {at: "They had lost television",          scene: presidents_office, cam: none, frame: [560, 700, 1.4]}
+  - {at: "spent months playing",              scene: presidents_office, cam: push, frame: [1450, 460, 1.6]}
+  - {at: "and needed money",                  scene: presidents_office, cam: pull}
+  - {at: "Which brings us to",                scene: spotlight, cam: push, sfx: whoosh}
+  - {at: "The league transferred",            scene: cake_cut, cam: none, frame: [500, 760, 1.4], to: [1200, 700, 1.3]}
+  - {at: "called LFP Media",                  scene: cake_cut, cam: pull}
+  - {at: "and sold 13%",                      scene: cvc_slice, cam: push, frame: [1100, 640, 1.5]}
+  - {at: "to the private equity",             scene: cvc_slice, cam: push, frame: [1400, 600, 1.5]}
+  - {at: "for €1.5 billion.",                 scene: cvc_slice, cam: none, frame: [760, 520, 1.9]}
+  - {at: "Private equity, in simple",         scene: money_tree, cam: none}
+  - {at: "buying a stake",                    scene: money_tree, cam: push, frame: [900, 760, 1.5]}
+  - {at: "with the expectation",              scene: money_tree, cam: pull}
+  - {at: "The deal valued",                   scene: valuation, cam: push, frame: [700, 560, 1.4]}
+  - {at: "based on ambitious",                scene: valuation, cam: none, frame: [1500, 560, 1.6]}
+  - {at: "But there was something",           scene: fine_print, cam: push, sfx: whoosh, frame: [1000, 560, 1.4]}
+  - {at: "According to the French Senate,",   scene: dividend_queue, cam: none}
+  - {at: "CVC received a preferred",          scene: dividend_queue, cam: push, frame: [1450, 640, 1.6]}
+  - {at: "meaning it has priority",           scene: dividend_queue, cam: none, frame: [1500, 640, 1.4], to: [900, 700, 1.4]}
+  - {at: "And that dividend",                 scene: adjuster, cam: none}
+  - {at: "which includes much",               scene: adjuster, cam: push, frame: [960, 700, 1.4]}
+  - {at: "In other words,",                   scene: eats_first, cam: none}
+  - {at: "of whatever ordinary",              scene: eats_first, cam: push, frame: [800, 680, 1.6]}
+  - {at: "And unlike a conventional",         scene: no_date, cam: none, frame: [820, 500, 1.5]}
+  - {at: "the investment has no",             scene: no_date, cam: push, frame: [1250, 640, 1.5]}
+  - {at: "So what did French",                scene: exchange, cam: push, sfx: whoosh}
+  - {at: "Well, the clubs received",          scene: payday, cam: none}
+  - {at: "when many of them",                 scene: payday, cam: push}
+  - {at: "PSG alone was",                     scene: payday, cam: push, frame: [500, 760, 1.6]}
+  - {at: "while several smaller",             scene: payday, cam: none, frame: [1450, 760, 1.6]}
+  - {at: "According to the Senate’s",         scene: fees_party, cam: none}
+  - {at: "fees and remuneration",             scene: fees_party, cam: push, frame: [580, 640, 1.5]}
+  - {at: "That included an exceptional",      scene: fees_party, cam: push, frame: [1450, 600, 1.6]}
+  - {at: "Whatever the immediate",            scene: pawn_shop, cam: none}
+  - {at: "from borrowing money",              scene: pawn_shop, cam: none, frame: [560, 660, 1.3], to: [1360, 660, 1.3]}
+  - {at: "It had sold a slice",               scene: salary, cam: none}
+  - {at: "to help pay",                       scene: salary, cam: push, frame: [1400, 620, 1.4]}
+  # ================= PART 6 — 2024: Mbappé leaves, DAZN comes and goes (v2)
+  - {at: "And much of the financial",         scene: crane_tv, cam: none}
+  - {at: "being able to rebuild",             scene: crane_tv, cam: push, frame: [960, 520, 1.4]}
+  - {at: "Well, let’s see",                   scene: curtain, cam: push}
+  - {at: "When Amazon’s agreement",           scene: amazon_leaves, cam: none, sfx: whoosh}
+  - {at: "the league was still",              scene: amazon_leaves, cam: push, frame: [700, 600, 1.5]}
+  - {at: "Unfortunately, it was also",        scene: mbappe_flight, cam: none}
+  - {at: "Kylian Mbappé left",                scene: mbappe_flight, cam: push}
   - {at: "Trying to sell your",               scene: sales_pitch, cam: none}
-  - {at: "just as its biggest",               scene: sales_pitch, cam: push}
-  - {at: "is a rather difficult",             scene: sales_pitch, cam: push}
-  - {at: "Canal Plus stayed away,",           scene: no_deal_2024, cam: none}
-  - {at: "and with the new",                  scene: no_deal_2024, cam: push}
-  - {at: "Ligue 1 still hadn’t",              scene: no_deal_2024, cam: push}
-  - {at: "its main domestic",                 scene: no_deal_2024, cam: push}
-  - {at: "Eventually, DAZN agreed",           scene: dazn_400, cam: none}
-  - {at: "for eight matches per",             scene: dazn_400, cam: push}
-  - {at: "while beIN secured",                scene: dazn_400, cam: push}
-  - {at: "Half of what the league",           scene: half_hoped, cam: push}
-  - {at: "And even that arrangement",         scene: dazn_subs, cam: none, sfx: whoosh}
-  - {at: "DAZN reportedly attracted",         scene: dazn_subs, cam: push}
-  - {at: "well short of",                     scene: dazn_subs, cam: push}
-  - {at: "threshold built into",              scene: dazn_subs, cam: push}
-  - {at: "There were disagreements",          scene: dazn_split, cam: none}
-  - {at: "By the spring",                     scene: dazn_split, cam: push}
-  - {at: "with DAZN reportedly paying",       scene: dazn_split, cam: push}
-  - {at: "in compensation for",               scene: dazn_split, cam: push}
-  - {at: "terminating the deal",              scene: dazn_split, cam: push}
-  - {at: "French football had spent",         scene: wished_league, cam: none}
-  - {at: "price its product",                 scene: wished_league, cam: push}
-  - {at: "rather than the one",               scene: wished_league, cam: push}
-  - {at: "And some French supporters",        scene: subscriptions, cam: none}
-  - {at: "more often than",                   scene: subscriptions, cam: push}
-  # ================= PART 7 — Ligue 1+, the payouts, Southampton, CTA
-  - {at: "Now, you have to give",             scene: credit_next, cam: none, sfx: whoosh}
-  - {at: "for what it tried",                 scene: credit_next, cam: push}
-  - {at: "because it was genuinely",          scene: credit_next, cam: push}
-  - {at: "Rather than relying",               scene: l1plus_launch, cam: none}
-  - {at: "to build a subscription",           scene: l1plus_launch, cam: push}
-  - {at: "the league decided",                scene: l1plus_launch, cam: push}
-  - {at: "Ligue 1 Plus launched",             scene: l1plus_launch, cam: push}
-  - {at: "and attracted more than",           scene: l1plus_launch, cam: push}
-  - {at: "around its opening weekend.",       scene: l1plus_launch, cam: push}
-  - {at: "Within its first month,",           scene: passed_million, cam: push}
-  - {at: "So the problem was never",          scene: fans_care, cam: none}
-  - {at: "But hidden inside",                 scene: hidden_reality, cam: none}
-  - {at: "In August 2025,",                   scene: forecast_80, cam: none}
-  - {at: "After accounting for",              scene: forecast_80, cam: push}
-  - {at: "payments to CVC",                   scene: forecast_80, cam: push}
-  - {at: "the 18 Ligue 1",                    scene: forecast_80, cam: push}
-  - {at: "were initially expected",           scene: forecast_80, cam: push}
-  - {at: "The French champions",              scene: champions_5, cam: none}
-  - {at: "That was less than",                scene: champions_5, cam: push}
-  - {at: "And if that doesn’t",               scene: consider_saints, cam: push, sfx: whoosh}
-  - {at: "For finishing last",                scene: saints_100, cam: none}
-  - {at: "Southampton received more",         scene: saints_100, cam: push}
-  - {at: "One relegated English",             scene: one_vs_all, cam: none}
-  - {at: "was initially expecting",           scene: one_vs_all, cam: push}
+  - {at: "just as its biggest",               scene: sales_pitch, cam: push, frame: [1500, 400, 1.6]}
+  - {at: "is a rather difficult",             scene: sales_pitch, cam: none, frame: [1450, 700, 1.3], to: [960, 600, 1.0]}
+  - {at: "Canal Plus stayed away,",           scene: empty_auction, cam: none}
+  - {at: "and with the new",                  scene: empty_auction, cam: push, frame: [1300, 560, 1.4]}
+  - {at: "Ligue 1 still hadn’t",              scene: empty_auction, cam: push, frame: [960, 600, 1.6]}
+  - {at: "Eventually, DAZN agreed",           scene: dazn_in, cam: none}
+  - {at: "for eight matches per",             scene: dazn_in, cam: push, frame: [1450, 600, 1.4]}
+  - {at: "while beIN secured",                scene: dazn_in, cam: none, frame: [600, 700, 1.5], to: [1400, 500, 1.5]}
+  - {at: "Half of what the league",           scene: half_banner, cam: push}
+  - {at: "And even that arrangement",         scene: dazn_gauge, cam: none, sfx: whoosh}
+  - {at: "DAZN reportedly attracted",         scene: dazn_gauge, cam: push, frame: [1100, 520, 1.4]}
+  - {at: "well short of",                     scene: dazn_gauge, cam: push, frame: [1100, 470, 1.5]}
+  - {at: "There were disagreements",          scene: piracy_split, cam: none, frame: [480, 700, 1.6]}
+  - {at: "By the spring",                     scene: piracy_split, cam: push, frame: [1350, 600, 1.4]}
+  - {at: "with DAZN reportedly paying",       scene: piracy_split, cam: push, frame: [1350, 500, 1.8]}
+  - {at: "terminating the deal",              scene: piracy_split, cam: pull}
+  - {at: "French football had spent",         scene: mirror, cam: none}
+  - {at: "rather than the one",               scene: mirror, cam: none, frame: [1300, 500, 1.3], to: [600, 560, 1.4]}
+  - {at: "And some French supporters",        scene: wallet_cards, cam: none}
+  - {at: "more often than",                   scene: wallet_cards, cam: push, frame: [1300, 640, 1.4]}
+  # ================= PART 7 — Ligue 1+, the payouts, Southampton, CTA (v2)
+  - {at: "Now, you have to give",             scene: applause, cam: push, sfx: whoosh}
+  - {at: "Rather than relying",               scene: l1plus_opening, cam: none, frame: [500, 400, 1.6]}
+  - {at: "the league decided",                scene: l1plus_opening, cam: push}
+  - {at: "Ligue 1 Plus launched",             scene: l1plus_opening, cam: push, frame: [960, 520, 1.3]}
+  - {at: "and attracted more than",           scene: l1plus_opening, cam: push, frame: [960, 800, 1.5]}
+  - {at: "Within its first month,",           scene: windows_lit, cam: pull}
+  - {at: "So the problem was never",          scene: fans_cheer, cam: push}
+  - {at: "But hidden inside",                 scene: gift_box, cam: push}
+  - {at: "In August 2025,",                   scene: eighteen_table, cam: none}
+  - {at: "After accounting for",              scene: eighteen_table, cam: push, frame: [1300, 600, 1.4]}
+  - {at: "the 18 Ligue 1",                    scene: eighteen_table, cam: none, frame: [960, 800, 1.3], to: [960, 560, 1.5]}
+  - {at: "The French champions",              scene: champions_envelope, cam: none, frame: [600, 640, 1.5]}
+  - {at: "That was less than",                scene: champions_envelope, cam: push, frame: [1300, 560, 1.4]}
+  - {at: "finishing bottom.",                 scene: champions_envelope, cam: pull}
+  - {at: "And if that doesn’t",               scene: to_southampton, cam: push, sfx: whoosh}
+  - {at: "For finishing last",                scene: money_truck, cam: none}
+  - {at: "Southampton received more",         scene: money_truck, cam: push, frame: [1200, 620, 1.3]}
+  - {at: "One relegated English",             scene: big_scale, cam: none}
+  - {at: "was initially expecting",           scene: big_scale, cam: push}
   - {at: "By the way,",                       scene: mid_cta, cam: none, sfx: whoosh}
   - {at: "subscribe to Football",             scene: mid_cta, cam: push}
-  # ================= PART 8 — costs, the World Cup rights, revenues fall
-  - {at: "Now, those French forecasts",       scene: forecasts_improved, cam: none}
-  - {at: "But running your own",              scene: own_costs, cam: none}
-  - {at: "technology, marketing",             scene: own_costs, cam: push}
-  - {at: "and everything else",               scene: own_costs, cam: push}
-  - {at: "And unlike an established",         scene: another_problem, cam: none}
-  - {at: "faces another interesting",         scene: another_problem, cam: push}
-  - {at: "What happens when",                 scene: football_stops, cam: push, sfx: whoosh}
-  - {at: "To give supporters",                scene: wc_talks, cam: none}
-  - {at: "Ligue 1 Plus began",                scene: wc_talks, cam: push}
-  - {at: "for the rights to the 2026",        scene: wc_talks, cam: push}
-  - {at: "By January,",                       scene: proposed, cam: none}
-  - {at: "with the most prominent",           scene: proposed, cam: push}
-  - {at: "But FIFA’s board",                  scene: fifa_board, cam: none, sfx: whoosh}
-  - {at: "Instead, the pay-TV",               scene: fifa_board, cam: push}
-  - {at: "Nicolas de Tavernost,",             scene: tavernost_leaves, cam: none}
-  - {at: "subsequently announced",            scene: tavernost_leaves, cam: push}
-  - {at: "In testimony before",               scene: tavernost_senate, cam: none}
-  - {at: "and raised concerns",               scene: tavernost_senate, cam: push}
-  - {at: "That doesn’t establish",            scene: not_improper, cam: none}
-  - {at: "Broadcasters competing",            scene: not_improper, cam: push}
-  - {at: "is, after all,",                    scene: not_improper, cam: push}
-  - {at: "But it does illustrate",            scene: peculiar, cam: none}
-  - {at: "French football finds",             scene: peculiar, cam: push}
-  - {at: "when one of its most",              scene: peculiar, cam: push}
-  - {at: "is led by the president",           scene: peculiar, cam: push}
-  - {at: "And all this uncertainty",          scene: uncertainty, cam: none}
-  - {at: "According to Deloitte,",            scene: deloitte_15, cam: none}
-  - {at: "in the twenty twenty-four",         scene: deloitte_15, cam: push}
-  - {at: "from around €2.6",                  scene: deloitte_15, cam: push}
-  - {at: "It was the only one",               scene: only_decline, cam: none}
-  - {at: "And when clubs lose",               scene: sell_players, cam: none}
-  - {at: "keeping their best",                scene: sell_players, cam: push}
-  - {at: "becomes considerably more",         scene: sell_players, cam: push}
-  - {at: "Selling them can",                  scene: sell_players, cam: push}
-  # ================= PART 9 — the 2026 auction
-  - {at: "So, in November 2026,",             scene: market_2026, cam: none, sfx: whoosh}
-  - {at: "French football went back",         scene: market_2026, cam: push}
-  - {at: "offering the broadcasting",         scene: market_2026, cam: push}
+  # ================= PART 8 — costs, the World Cup rights, revenues fall (v2)
+  - {at: "Now, those French forecasts",       scene: forecast_up, cam: none}
+  - {at: "as Ligue 1 Plus attracted",         scene: forecast_up, cam: push, frame: [1300, 800, 1.5]}
+  - {at: "But running your own",              scene: l1plus_bills, cam: none}
+  - {at: "technology, marketing",             scene: l1plus_bills, cam: push, frame: [960, 400, 1.3]}
+  - {at: "And unlike an established",         scene: two_studios, cam: none}
+  - {at: "faces another interesting",         scene: two_studios, cam: push, frame: [1440, 600, 1.5]}
+  - {at: "What happens when",                 scene: summer_pitch, cam: push, sfx: whoosh}
+  - {at: "To give supporters",                scene: fifa_flight, cam: none}
+  - {at: "Ligue 1 Plus began",                scene: fifa_flight, cam: push}
+  - {at: "for the rights to the 2026",        scene: fifa_flight, cam: push, frame: [1300, 560, 1.4]}
+  - {at: "By January,",                       scene: fifa_draft, cam: none}
+  - {at: "covering every match",              scene: fifa_draft, cam: push, frame: [960, 800, 1.6]}
+  - {at: "with the most prominent",           scene: fifa_draft, cam: push, frame: [1450, 420, 1.5]}
+  - {at: "But FIFA’s board",                  scene: fifa_no, cam: none, sfx: whoosh}
+  - {at: "Instead, the pay-TV",               scene: fifa_no, cam: none, frame: [1300, 640, 1.4], to: [1700, 640, 1.4]}
+  - {at: "Nicolas de Tavernost,",             scene: tav_packs, cam: none}
+  - {at: "subsequently announced",            scene: tav_packs, cam: none, frame: [760, 640, 1.4], to: [400, 640, 1.4]}
+  - {at: "In testimony before",               scene: tav_senate, cam: none}
+  - {at: "he questioned the way",             scene: tav_senate, cam: push, frame: [900, 760, 1.5]}
+  - {at: "and raised concerns",               scene: tav_senate, cam: push, frame: [960, 200, 1.7]}
+  - {at: "That doesn’t establish",            scene: fair_race, cam: none}
+  - {at: "Broadcasters competing",            scene: fair_race, cam: none, frame: [500, 880, 1.5], to: [1300, 880, 1.5]}
+  - {at: "But it does illustrate",            scene: both_sides, cam: none}
+  - {at: "when one of its most",              scene: both_sides, cam: push, frame: [1500, 640, 1.5]}
+  - {at: "is led by the president",           scene: both_sides, cam: none, frame: [1350, 600, 1.4], to: [1200, 600, 1.6]}
+  - {at: "And all this uncertainty",          scene: fog, cam: push}
+  - {at: "According to Deloitte,",            scene: deloitte_chart, cam: none}
+  - {at: "in the twenty twenty-four",         scene: deloitte_chart, cam: push, frame: [1120, 600, 1.4]}
+  - {at: "from around €2.6",                  scene: deloitte_chart, cam: push, frame: [1120, 560, 1.6]}
+  - {at: "It was the only one",               scene: europe_arrows, cam: push}
+  - {at: "And when clubs lose",               scene: market_stall, cam: none}
+  - {at: "keeping their best",                scene: market_stall, cam: push, frame: [900, 700, 1.4]}
+  - {at: "Selling them can",                  scene: market_stall, cam: pull}
+  # ================= PART 9 — the 2026 auction (v2)
+  - {at: "So, in November 2026,",             scene: auction26, cam: none, sfx: whoosh}
+  - {at: "offering the broadcasting",         scene: auction26, cam: push, frame: [1550, 420, 1.6]}
   - {at: "Two serious bidders",               scene: two_bidders, cam: none}
-  - {at: "Neither initially offered",         scene: not_enough, cam: none}
-  - {at: "and negotiations continued",        scene: not_enough, cam: push}
+  - {at: "and beIN Sports.",                  scene: two_bidders, cam: push, frame: [1360, 700, 1.4]}
+  - {at: "Neither initially offered",         scene: below_line, cam: push, frame: [1450, 520, 1.4]}
+  - {at: "and negotiations continued",        scene: below_line, cam: none, frame: [600, 560, 1.4]}
   - {at: "Eventually, beIN won",              scene: bein_wins, cam: none}
-  - {at: "over five seasons.",                scene: bein_wins, cam: push}
-  - {at: "An average of €300",                scene: bein_wins, cam: push}
-  - {at: "Remember that billion-euro",        scene: third_of_it, cam: none}
-  - {at: "French football had just",          scene: third_of_it, cam: push}
+  - {at: "with a guaranteed minimum",         scene: bein_wins, cam: push, frame: [1610, 400, 1.8]}
+  - {at: "An average of €300",                scene: bein_wins, cam: push, frame: [1610, 420, 1.8]}
+  - {at: "Remember that billion-euro",        scene: old_poster, cam: push, frame: [1250, 520, 1.4]}
+  - {at: "French football had just",          scene: old_poster, cam: none, frame: [700, 600, 1.4], to: [1000, 520, 1.3]}
   - {at: "Now, there are perfectly",          scene: good_reasons, cam: none}
-  - {at: "BeIN is an experienced",            scene: good_reasons, cam: push}
-  - {at: "it has an established",             scene: good_reasons, cam: push}
-  - {at: "and a guaranteed income",           scene: good_reasons, cam: push}
-  - {at: "considerably more useful",          scene: good_reasons, cam: push}
-  - {at: "trying to plan",                    scene: good_reasons, cam: push}
-  - {at: "than another year",                 scene: good_reasons, cam: push}
-  - {at: "It also made the stronger",         scene: good_reasons, cam: push}
-  - {at: "But consider how much",             scene: bargaining, cam: push, sfx: whoosh}
-  - {at: "Mediapro was gone.",                scene: gone_list, cam: none}
-  - {at: "DAZN had terminated",               scene: gone_list, cam: push}
-  - {at: "There was still competition",       scene: smaller_auction, cam: none}
-  - {at: "but it was a considerably",         scene: smaller_auction, cam: push}
-  - {at: "less valuable auction",             scene: smaller_auction, cam: push}
-  - {at: "had once been able",                scene: smaller_auction, cam: push}
+  - {at: "it has an established",             scene: good_reasons, cam: push, frame: [980, 400, 1.4]}
+  - {at: "and a guaranteed income",           scene: good_reasons, cam: push, frame: [980, 560, 1.4]}
+  - {at: "trying to plan",                    scene: good_reasons, cam: push, frame: [1550, 700, 1.5]}
+  - {at: "It also made the stronger",         scene: good_reasons, cam: pull}
+  - {at: "But consider how much",             scene: few_cards, cam: push, sfx: whoosh, frame: [960, 600, 1.4]}
+  - {at: "Mediapro was gone.",                scene: empty_chairs, cam: none, frame: [480, 800, 1.6], to: [800, 800, 1.6]}
+  - {at: "DAZN had terminated",               scene: empty_chairs, cam: none, frame: [1240, 800, 1.6], to: [1500, 800, 1.6]}
+  - {at: "There was still competition",       scene: then_now, cam: none}
+  - {at: "but it was a considerably",         scene: then_now, cam: push, frame: [1440, 700, 1.3]}
+  - {at: "had once been able",                scene: then_now, cam: push, frame: [480, 700, 1.3]}
   - {at: "And the winning broadcaster",       scene: board_seat, cam: none}
-  - {at: "who had himself served",            scene: board_seat, cam: push}
-  - {at: "Even if everyone involved",         scene: scrutiny, cam: none}
-  - {at: "those overlapping commercial",      scene: scrutiny, cam: push}
-  - {at: "Because the real problem",          scene: smaller_leagues, cam: none}
-  - {at: "€300 million is",                   scene: smaller_leagues, cam: push}
-  - {at: "Smaller leagues manage",            scene: smaller_leagues, cam: push}
-  - {at: "with smaller broadcasting",         scene: smaller_leagues, cam: push}
-  - {at: "The problem is that",               scene: expectations, cam: none}
-  - {at: "around money that",                 scene: expectations, cam: push}
-  # ================= PART 10 — Spain's CVC deal; 13% doesn't expire
-  - {at: "And before supporters in Spain",    scene: spain_laugh, cam: none, sfx: whoosh}
-  - {at: "there’s a rather familiar",         scene: spain_laugh, cam: push}
-  - {at: "In 2021, La Liga",                  scene: laliga_cvc, cam: none}
-  - {at: "a share of commercial",             scene: laliga_cvc, cam: push}
-  - {at: "Real Madrid and Barcelona",         scene: laliga_cvc, cam: push}
-  - {at: "Spain’s deal has",                  scene: different_terms, cam: none}
-  - {at: "and its financial circumstances",   scene: different_terms, cam: push}
-  - {at: "But it raises",                     scene: different_terms, cam: push}
-  - {at: "How much of tomorrow’s",            scene: tomorrow_today, cam: none}
-  - {at: "should a football league",          scene: tomorrow_today, cam: push}
-  - {at: "to finance its",                    scene: tomorrow_today, cam: push}
-  - {at: "France still produces",             scene: finest_players, cam: none}
-  - {at: "What it can no longer",             scene: finest_players, cam: push}
-  - {at: "is competition for",                scene: finest_players, cam: push}
-  - {at: "And while the new beIN",            scene: five_vs_99, cam: none}
-  - {at: "CVC’s ownership stake",             scene: five_vs_99, cam: push}
-  - {at: "The company itself",                scene: five_vs_99, cam: push}
-  - {at: "So long after",                     scene: long_after, cam: none}
-  - {at: "the club presidents",               scene: long_after, cam: push}
-  - {at: "and the television contracts",      scene: long_after, cam: push}
-  - {at: "that piece of French",              scene: long_after, cam: push}
-  - {at: "Because 13% doesn’t",               scene: thirteen, cam: push, sfx: whoosh}
+  - {at: "who had himself served",            scene: board_seat, cam: push, frame: [1440, 640, 1.4]}
+  - {at: "Even if everyone involved",         scene: investigate, cam: none}
+  - {at: "those overlapping commercial",      scene: investigate, cam: push, frame: [900, 560, 1.3]}
+  - {at: "Because the real problem",          scene: small_leagues, cam: none, frame: [500, 400, 1.6]}
+  - {at: "Smaller leagues manage",            scene: small_leagues, cam: pull}
+  - {at: "The problem is that",               scene: cloud_houses, cam: none}
+  - {at: "around money that",                 scene: cloud_houses, cam: push}
+  # ================= PART 10 — Spain's CVC deal; 13% doesn't expire (v2)
+  - {at: "And before supporters in Spain",    scene: spanish_bar, cam: none, sfx: whoosh}
+  - {at: "there’s a rather familiar",         scene: spanish_bar, cam: push, frame: [1300, 380, 1.5]}
+  - {at: "In 2021, La Liga",                  scene: laliga_scroll, cam: none}
+  - {at: "a share of commercial",             scene: laliga_scroll, cam: none, frame: [900, 500, 1.4], to: [1300, 500, 1.4]}
+  - {at: "Real Madrid and Barcelona",         scene: laliga_scroll, cam: push, frame: [1430, 640, 1.5]}
+  - {at: "Spain’s deal has",                  scene: two_deals, cam: none}
+  - {at: "But it raises",                     scene: two_deals, cam: push}
+  - {at: "How much of tomorrow’s",            scene: trade_today, cam: none}
+  - {at: "to finance its",                    scene: trade_today, cam: push, frame: [900, 640, 1.4]}
+  - {at: "France still produces",             scene: academy, cam: none}
+  - {at: "What it can no longer",             scene: academy, cam: push}
+  - {at: "is competition for",                scene: lonely_hall, cam: pull}
+  - {at: "And while the new beIN",            scene: plaque_99, cam: none, frame: [500, 520, 1.4]}
+  - {at: "CVC’s ownership stake",             scene: plaque_99, cam: push, frame: [1200, 400, 1.6]}
+  - {at: "The company itself",                scene: plaque_99, cam: push, frame: [960, 720, 1.5]}
+  - {at: "So long after",                     scene: time_passes, cam: none, frame: [700, 700, 1.3]}
+  - {at: "the club presidents",               scene: time_passes, cam: push, frame: [700, 700, 1.3]}
+  - {at: "and the television contracts",      scene: time_passes, cam: push, frame: [400, 560, 1.5]}
+  - {at: "that piece of French",              scene: time_passes, cam: none, frame: [1100, 700, 1.3], to: [1400, 500, 1.4]}
+  - {at: "Because 13% doesn’t",               scene: the_end, cam: none, sfx: whoosh, frame: [1100, 360, 1.7], to: [960, 540, 1.0]}
