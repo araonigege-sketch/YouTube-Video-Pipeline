@@ -143,8 +143,11 @@ def photo(c, sh, t, path, caption, x, y, w=520, h=None, rot=-3, how="drop", focu
         f'<div class="pwin" style="height:{h}px;"><img src="{src}"/></div>'
         f'<div class="pcap">{_html.escape(caption)}</div></div></div>')
     if how == "drop":
-        c.tw(f'tl.set("#{i}",{{y:-900,rotation:-8}},{sh.t0:.3f});'
-             f'tl.fromTo("#{i}",{{y:-900,rotation:-8}},{{y:0,rotation:0,duration:0.55,ease:"back.out(1.2)",immediateRender:false}},{t:.3f});')
+        # 2026-12-22: start fully above the frame wherever the photo sits (a fixed −900 left a low polaroid's
+        # bottom edge peeking in at the top until it dropped)
+        up = int(y + h / 2 + 260)
+        c.tw(f'tl.set("#{i}",{{y:-{up},rotation:-8}},{sh.t0:.3f});'
+             f'tl.fromTo("#{i}",{{y:-{up},rotation:-8}},{{y:0,rotation:0,duration:0.55,ease:"back.out(1.2)",immediateRender:false}},{t:.3f});')
     elif how == "pop":
         c.tw(f'tl.set("#{i}",{{scale:0,opacity:0}},{sh.t0:.3f});'
              f'tl.fromTo("#{i}",{{scale:0.6,opacity:0}},{{scale:1,opacity:1,duration:0.4,ease:"back.out(1.4)",immediateRender:false}},{t:.3f});')
