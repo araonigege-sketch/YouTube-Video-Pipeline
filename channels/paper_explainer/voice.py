@@ -81,6 +81,14 @@ def words_of(al: dict, off: float, lex: dict | None = None) -> list:
         w["s"], w["e"] = round(w["s"] + off, 3), round(w["e"] + off, 3)
         for written, spoken in (lex or {}).items():        # whole words only ("Noo" must not touch "Noon")
             w["w"] = re.sub(rf"(?<![\w-]){re.escape(spoken)}(?![\w-])", written, w["w"])
+    for written, spoken in (lex or {}).items():            # respellings of several words ("Ligue 1" → "Ligue One"):
+        sw, ww = spoken.split(), written.split()            # word by word, when both have as many words
+        if len(sw) < 2 or len(sw) != len(ww):
+            continue
+        for i in range(len(out) - len(sw) + 1):
+            if all(re.fullmatch(rf"[\"“‘(]?{re.escape(sw[k])}[^\w-]*", out[i + k]["w"]) for k in range(len(sw))):
+                for k in range(len(sw)):
+                    out[i + k]["w"] = out[i + k]["w"].replace(sw[k], ww[k], 1)
     return out
 
 
@@ -183,11 +191,16 @@ def main():
         rawd = vo / "raw"
         rawd.mkdir(exist_ok=True)
         rmp3, rjs = rawd / f"{f.stem}.mp3", rawd / f"{f.stem}.json"
+        if (rawd / f"{f.stem}.flac").exists():          # a take with sentences re-narrated by retake.py (lossless)
+            rmp3 = rawd / f"{f.stem}.flac"
         wav, js = f.with_suffix(".wav"), f.with_suffix(".json")
         if not (want and n not in want) and (a.force or not rmp3.exists()):
             print("generating", f.name, len(f.read_text()), "chars")
             text = respell(f.read_text().strip(), lex)
             r = tts(text)
+            if rmp3.suffix == ".flac":                     # a whole new take replaces the spliced one
+                rmp3.unlink()
+                rmp3 = rmp3.with_suffix(".mp3")
             rmp3.write_bytes(base64.b64decode(r["audio_base64"]))
             rjs.write_text(json.dumps({"voice_id": VOICE, "model_id": MODEL, "settings": SETTINGS,
                                        "alignments": {"alignment": r.get("alignment"),

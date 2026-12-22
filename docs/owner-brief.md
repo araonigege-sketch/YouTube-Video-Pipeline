@@ -48,6 +48,7 @@ Update this file whenever the owner gives new standing instructions.
   Joe says "prem-YEER"; the channel-wide respelling list `channels/paper_explainer/lexicon.json` sends it as
   "Premm-ee-uh". Add every word that needs a respelling for any episode there; one-off names go in the episode's
   `vo/lexicon.json`. Joe says Boehly, Atlético, L’Équipe, LaLiga, Ligue 1, Paris Saint-Germain correctly as written.
+  **Owner, 2026-12-22: "The new directed voice for Joe sounds better than the original that wasn't guided"**: keep pace B and the respelling lexicon for every episode. Keep "PREM-ee-uh" for USL Premier too. Joe drops or Frenchifies the "1" of "Ligue 1" ("Ligue un", "Ligue"): the channel lexicon sends "Ligue One" (multi-word respellings map back word by word). Fix a slip in one sentence with `python -m channels.paper_explainer.retake projects/<slug> <part> "<sentence>"` (re-narrates only that sentence and splices it at the pauses around it, then re-pace with `voice --parts N`): far cheaper than a whole part.
   **Pace "B" (owner, 2026-12-21):** Joe reads ~11% faster than Matt (161 vs 144 words a minute) and ElevenLabs' speed
   setting does nothing on eleven_v4 (owner: v4 only). voice.py lengthens his own pauses (+0.40 s paragraph, +0.22 s
   sentence, +0.06 s breath, sample-exact, from the pause's own room tone) → ~151 wpm. **Never time-stretch the speech**:

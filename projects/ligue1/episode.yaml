@@ -1,0 +1,16 @@
+title: "Ligue 1’s Worst Nightmare Just Came True (And It’s Their Own Fault)"
+channel: paper_explainer
+brand: Football Telly
+voice:            # ElevenLabs "Joe" (RmTt3XX03TONdBWTdl4k), eleven_v4, stability 0.52, pace B; channels/paper_explainer/voice.py (vo/lexicon.json respellings)
+  - vo/part1.wav
+  - vo/part2.wav
+  - vo/part3.wav
+  - vo/part4.wav
+  - vo/part5.wav
+  - vo/part6.wav
+  - vo/part7.wav
+  - vo/part8.wav
+  - vo/part9.wav
+  - vo/part10.wav
+part_gap: 0.7
+words_from: ElevenLabs character alignment per part (start times; the end-time field holds durations), joined on decoded lengths (vo/join.json)

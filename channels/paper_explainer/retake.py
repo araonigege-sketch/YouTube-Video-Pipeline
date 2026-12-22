@@ -1,0 +1,128 @@
+"""Re-narrate single sentences of a take and splice them in, at the pauses around them.
+
+    python -m channels.paper_explainer.retake projects/<slug> <part> "<sentence as written>" ["<sentence>" ...]
+
+A retake of one slip costs that sentence's characters, not the whole part's. The new sentence is cut from its
+own first sound to its last and placed where the old one was, with the same silence before and after it, its
+level matched to the old reading. The cuts fall in the middle of the pauses around the sentence, joined with
+8 ms blends, so no speech is ever cut. The spliced take is kept lossless as vo/raw/partN.flac (the first
+original as partN.orig.mp3); voice.py then paces it like any other take (run it with --parts N afterwards).
+"""
+import base64
+import json
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+import numpy as np
+
+from .voice import lexicon, respell, tts
+
+SR = 44100
+
+
+def _decode(path) -> np.ndarray:
+    return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-ac", "1", "-ar", str(SR),
+                                         "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32).copy()
+
+
+def _silences(x: np.ndarray) -> list:
+    with tempfile.NamedTemporaryFile(suffix=".wav") as t:
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", t.name],
+                       input=x.tobytes(), check=True)
+        log = subprocess.run(["ffmpeg", "-hide_banner", "-i", t.name, "-af", "silencedetect=n=-42dB:d=0.08",
+                              "-f", "null", "-"], capture_output=True, text=True).stderr
+    out = [(float(e) - float(d), float(e)) for e, d in re.findall(r"silence_end: ([\d.]+) \| silence_duration: ([\d.]+)", log)]
+    m = re.findall(r"silence_start: ([\d.]+)\s*$", log, re.M)        # a silence running to the end has no end line
+    if m and (not out or float(m[-1]) > out[-1][1]):
+        out.append((float(m[-1]), len(x) / SR))
+    return out
+
+
+def _tone(x: np.ndarray, n: int) -> np.ndarray:
+    """n samples of room tone made from x (a quiet stretch), played back and forth."""
+    rep = np.concatenate([x[::-1], x]) if len(x) else np.zeros(1, np.float32)
+    return np.tile(rep, n // len(rep) + 1)[:n].astype(np.float32)
+
+
+def _blend(a: np.ndarray, b: np.ndarray, n: int = int(0.008 * SR)) -> np.ndarray:
+    n = min(n, len(a), len(b))
+    w = np.linspace(0, 1, n, dtype=np.float32)
+    return np.concatenate([a[:-n], a[-n:] * (1 - w) + b[:n] * w, b[n:]]) if n else np.concatenate([a, b])
+
+
+def retake(project: Path, part: int, sentence: str) -> None:
+    lex = lexicon(project)
+    raw = project / "vo" / "raw"
+    js, mp3, flac = raw / f"part{part}.json", raw / f"part{part}.mp3", raw / f"part{part}.flac"
+    src = flac if flac.exists() else mp3
+    rj = json.loads(js.read_text())
+    al = rj["alignments"]["alignment"]
+    ch, st, en = al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]
+    text = "".join(ch)
+    old_lex = {k: v for k, v in lex.items() if v in text}      # the respellings this take was read with
+    for s in (sentence, respell(sentence, old_lex), respell(sentence, lex)):
+        if text.count(s) == 1:
+            i0, i1 = text.index(s), text.index(s) + len(s)        # characters [i0, i1)
+            break
+    else:
+        sys.exit(f"part{part}: sentence not found once in the take: {sentence!r}")
+    x = _decode(src)
+    sil = _silences(x)
+    t_on, t_off = st[i0], st[i1 - 1]                            # first letter; the full stop (≈ the end of speech)
+    before = [s for s in sil if s[1] <= t_on + 0.08]
+    after = [s for s in sil if s[0] >= t_off - 0.2]
+    if before and t_on - before[-1][1] < 0.35:
+        p0 = before[-1]
+        cut_a, old_on = (p0[0] + p0[1]) / 2, p0[1]
+    else:
+        cut_a = old_on = 0.0 if i0 == 0 else sys.exit("no pause before the sentence")
+    p1 = after[0]
+    cut_b, old_off = (p1[0] + p1[1]) / 2, p1[0]
+    # the new reading
+    r = tts(respell(sentence, lex))
+    with tempfile.NamedTemporaryFile(suffix=".mp3") as t:
+        t.write(base64.b64decode(r["audio_base64"]))
+        t.flush()
+        y = _decode(t.name)
+    nal = r["alignment"]
+    ysil = _silences(y)
+    on = ysil[0][1] if ysil and ysil[0][0] < 0.02 else 0.0
+    off = ysil[-1][0] if ysil and ysil[-1][1] >= len(y) / SR - 0.02 else len(y) / SR
+    rms = lambda z: float(np.sqrt(np.mean(z ** 2))) + 1e-9
+    g = float(np.clip(rms(x[int(old_on * SR):int(old_off * SR)]) / rms(y[int(on * SR):int(off * SR)]), 0.7, 1.4))
+    speech = y[int(on * SR):int(off * SR)] * g
+    l1, l2 = int((old_on - cut_a) * SR), int((cut_b - old_off) * SR)
+    quiet = x[int(old_off * SR):int(cut_b * SR)]                    # the old pause's own room tone
+    seg = np.concatenate([_tone(quiet, l1), speech, _tone(quiet, l2)])
+    a, b = int(cut_a * SR), int(cut_b * SR)
+    z = _blend(_blend(x[:a], seg), x[b:]) if a else _blend(seg, x[b:])
+    # alignment: the old sentence's characters give way to the new reading's, the rest moves by the change
+    shift_new = cut_a + l1 / SR - on
+    delta = len(seg) / SR - (b - a) / SR
+    move = lambda v: round(v + delta, 4)                          # everything after the sentence
+    al2 = {"characters": ch[:i0] + nal["characters"] + ch[i1:],
+           "character_start_times_seconds": st[:i0] + [round(v + shift_new, 4) for v in nal["character_start_times_seconds"]]
+           + [move(v) for v in st[i1:]],
+           "character_end_times_seconds": en[:i0] + [round(v + shift_new, 4) for v in nal["character_end_times_seconds"]]
+           + [move(v) for v in en[i1:]]}
+    if not (raw / f"part{part}.orig.mp3").exists() and mp3.exists():
+        shutil.copy(mp3, raw / f"part{part}.orig.mp3")
+        shutil.copy(js, raw / f"part{part}.orig.json")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
+                    "-c:a", "flac", "-sample_fmt", "s32", str(flac)], input=z.astype(np.float32).tobytes(), check=True)
+    rj["alignments"] = {"alignment": al2}
+    rj.setdefault("retakes", []).append(sentence)
+    js.write_text(json.dumps(rj))
+    if mp3.exists():
+        mp3.unlink()
+    print(f"part{part}: re-narrated {len(sentence)} chars at {cut_a:.2f}–{cut_b:.2f} s (gain {g:.2f}, {delta:+.2f} s)")
+
+
+if __name__ == "__main__":
+    proj, part = Path(sys.argv[1]), int(sys.argv[2])
+    for s in sys.argv[3:]:
+        retake(proj, part, s)
