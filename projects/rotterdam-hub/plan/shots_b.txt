@@ -3,18 +3,17 @@ next to deep water | Y:full terminal, crowded quay
 So, it did what the Dutch | pe32156431@5
 It made new land | pe39979462@32
 The first Maasvlakte was built | A:maasvlakte1
-in the 1960s and early | F:europoort67
+in the 1960s and early | F:europoort67@22.2
 Then, in 2008, work began | APMT@13
 on Maasvlakte 2 | APMT@42.93
 - | P:land
 In the first phase alone | Y:Boskalis sand spraying (rainbowing)
 240 million cubic meters | Y:Boskalis sand landing, bulldozers | reuse=the sand itself, a different moment
 That’s 160 times the volume | APMT@137
-football stadium, De | A:kuip
-filled to the brim | A:kuip2
-The result was about 2,000 | A:mv2_air
-nearly eight square miles | F:mv2wind
-Maasvlakte 2 opened to shipping | F:mv2open
+football stadium, De | A:kuip2
+The result was about 2,000 | A:mv_air1
+nearly eight square miles | F:mv2open@0.4
+Maasvlakte 2 opened to shipping | F:mv2open@11.2
 and its first two big container | Y:APM / RWG quay
 both heavily automated | Y:automated cranes, AGVs with no driver
 So, Rotterdam wasn’t just building | Y:terminal and industry on Maasvlakte 2

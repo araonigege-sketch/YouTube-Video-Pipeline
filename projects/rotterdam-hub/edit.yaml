@@ -181,17 +181,17 @@ shots:
   - {at: "and it has been deepened again", src: "broll/pe40798718.mp4", from: 2.0, move: "none"}
   - {at: "That’s the first big lesson", src: "pd/yt_csNCAz2OJiA.mp4", crop: [0, 0, 0.88, 0.88], from: 628.5, move: "none"}
   - {at: "A port is never really finished", src: "broll/pe40590891.mp4", from: 8.0, move: "none"}
-  - {at: "Then came the Second World War", page: "photo", src: "archive/bomb_year.jpg", zoom: 0.05}
+  - {at: "Then came the Second World War", page: "photo", src: "archive/bomb_fire.jpg", zoom: 0.05}
   - {at: "On May 14, 1940", src: "pd/divide_1943.mp4", box: true, from: 8.0, move: "none"}
   - {at: "destroyed much of Rotterdam’s", page: "photo", src: "archive/bomb_air.jpg", zoom: 0.05}
   - {at: "historic city center", page: "photo", src: "archive/bomb_laurens.jpg", zoom: 0.05}
   - {at: "And in 1944, the occupying", page: "photo", src: "archive/port_1945a.jpg", zoom: 0.05}
-  - {at: "blew up large parts", page: "photo", src: "archive/bomb_year.jpg", zoom: 0.05}
+  - {at: "blew up large parts", page: "photo", src: "archive/port_1945b.jpg", zoom: 0.05}
   - {at: "so the advancing Allies", page: "photo", src: "archive/bomb_wijnhaven.jpg", zoom: 0.05}
-  - {at: "After the war, restoring", page: "photo", src: "archive/bomb_year.jpg", zoom: 0.05}
-  - {at: "became one of the top priorities", src: "pd/eu_wagon.mp4", box: true, from: 0.9, move: "none"}
+  - {at: "After the war, restoring", page: "photo", src: "archive/port_repair.jpg", zoom: 0.05}
+  - {at: "became one of the top priorities", src: "pd/eu_wagon.mp4", box: true, from: 1.2, move: "none"}
   - {at: "in rebuilding the Netherlands", src: "pd/eu_wagon.mp4", box: true, from: 4.35, move: "none", reuse: "the same wagon being unloaded, the next shot"}
-  - {"at": "But Rotterdam didn\u2019t just rebuild", "page": "photo", "src": "archive/bomb_year.jpg", "reuse": "placeholder"}
+  - {at: "But Rotterdam didn’t just rebuild", src: "pd/europoort60.mp4", box: true, from: 52.4, move: "none"}
   - at: It kept pushing west
     page: illus
     name: p_west
@@ -199,22 +199,22 @@ shots:
     - {t: Old city, a: 1.5, color: graphite}
     - {t: Botlek, y: 1950s, a: called the Botlek, color: orange}
     - {t: Europoort, y: 1958–1964, a: it built Europoort, color: teal}
-  - {"at": "Huge new basins for oil", "page": "photo", "src": "archive/bomb_year.jpg", "reuse": "placeholder"}
-  - {"at": "ore ships and heavy industry", "page": "photo", "src": "archive/bomb_year.jpg", "reuse": "placeholder"}
-  - {"at": "And in 1962, Rotterdam handled", "page": "photo", "src": "archive/bomb_year.jpg", "reuse": "placeholder"}
-  - {"at": "97 million tonnes", "page": "photo", "src": "archive/bomb_year.jpg", "reuse": "placeholder"}
+  - {at: "Huge new basins for oil", src: "pd/europoort67.mp4", box: true, from: 12.7, move: "none"}
+  - {at: "ore ships and heavy industry", src: "pd/europoort60.mp4", box: true, from: 27.0, move: "none"}
+  - {at: "And in 1962, Rotterdam handled", src: "pd/europoort67.mp4", box: true, from: 2.0, move: "none"}
+  - {at: "97 million tonnes", src: "pd/europoort67.mp4", box: true, from: 59.1, move: "none"}
   - {at: "and overtook New York", src: "pd/ny_liberty.mp4", box: true, from: 0.3, move: "none", quick: true}
-  - {at: "The city’s mayor declared it", page: "photo", src: "archive/bomb_year.jpg", zoom: 0.05}
+  - {at: "The city’s mayor declared it", page: "photo", src: "archive/mayor.jpg", zoom: 0.05}
   - {at: "It kept that title until", src: "broll/px59268.mp4", from: 1.0, move: "none"}
-  - {"at": "Now, here\u2019s an important detail", "page": "photo", "src": "archive/bomb_year.jpg", "reuse": "placeholder"}
-  - {"at": "Rotterdam became the world\u2019s biggest", "page": "photo", "src": "archive/bomb_year.jpg", "reuse": "placeholder"}
-  - {"at": "before the container era", "page": "photo", "src": "archive/bomb_year.jpg", "reuse": "placeholder"}
+  - {at: "Now, here’s an important detail", src: "pd/europoort60.mp4", box: true, from: 46.0, move: "none"}
+  - {at: "Rotterdam became the world’s biggest", src: "pd/europoort67.mp4", box: true, from: 8.3, move: "none"}
+  - {at: "before the container era", src: "pd/europoort60.mp4", box: true, from: 57.4, move: "none", quick: true}
   - {at: "Its first rise was built", src: "broll/px123143.mp4", from: 1.0, move: "none"}
-  - {"at": "oil and heavy industry", "page": "photo", "src": "archive/bomb_year.jpg", "reuse": "placeholder"}
+  - {at: "oil and heavy industry", src: "pd/europoort60.mp4", box: true, from: 21.5, move: "none"}
   - {at: "Containers came next", page: "chapter", n: 3, title: "The boxes arrive"}
-  - {at: "On May 3, 1966", page: "photo", src: "archive/bomb_year.jpg", zoom: 0.05}
-  - {at: "arrived with 226 containers", page: "photo", src: "archive/bomb_year.jpg", zoom: 0.05}
-  - {at: "Rotterdam was one of the first", page: "photo", src: "archive/bomb_year.jpg", zoom: 0.05}
+  - {at: "On May 3, 1966", page: "photo", src: "archive/fairland2.jpg", zoom: 0.05}
+  - {at: "arrived with 226 containers", page: "photo", src: "archive/fairland.jpg", zoom: 0.05}
+  - {at: "Rotterdam was one of the first", page: "photo", src: "archive/ect_old.jpg", zoom: 0.05}
   - {at: "and the city’s port management", src: "pd/yt_Tw526rXhF_I.mp4", from: 1.0, move: "none"}
   - {at: "Europe Container Terminals", src: "pd/yt_Tw526rXhF_I.mp4", from: 27.25, move: "none"}
   - {at: "In 1993, it opened what", src: "pd/yt_Tw526rXhF_I.mp4", from: 90.0, move: "none", reuse: "the same flight over ECT, seconds later"}
@@ -223,7 +223,7 @@ shots:
   - {at: "that was already enormous", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 101.0, move: "none"}
   - {at: "Every time the shipping industry", src: "pd/yt_imS8cU4yvd0.mp4", from: 43.5, move: "none"}
   - {at: "Rotterdam found a way", src: "pd/yt_mn0cA7B9uBg.mp4", from: 22.0, move: "none"}
-  - {at: "The Fairland carried 226", page: "photo", src: "archive/bomb_year.jpg", zoom: 0.05, reuse: "the same ship named again"}
+  - {at: "The Fairland carried 226", page: "photo", src: "archive/fairland.jpg", zoom: 0.05, reuse: "the same ship named again"}
   - {at: "Today, the port authority says", src: "pd/yt_zgpEdHUUmd8.mp4", crop: [0, 0, 0.88, 0.88], from: 203.5, move: "none"}
   - {at: "the first and last port of call", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 478.75, move: "none"}
   - {at: "for some of the world’s largest", src: "pd/yt_imS8cU4yvd0.mp4", from: 31.0, move: "none"}
@@ -251,19 +251,18 @@ shots:
   - {at: "next to deep water", src: "pd/yt_csNCAz2OJiA.mp4", crop: [0, 0, 0.88, 0.88], from: 425.0, move: "none"}
   - {at: "So, it did what the Dutch", src: "broll/pe32156431.mp4", from: 5.0, move: "none"}
   - {at: "It made new land", src: "broll/pe39979462.mp4", from: 32.0, move: "none"}
-  - {at: "The first Maasvlakte was built", page: "photo", src: "archive/bomb_year.jpg", zoom: 0.05}
-  - {"at": "in the 1960s and early", "page": "photo", "src": "archive/bomb_year.jpg", "reuse": "placeholder"}
+  - {at: "The first Maasvlakte was built", page: "photo", src: "archive/maasvlakte1.jpg", zoom: 0.05}
+  - {at: "in the 1960s and early", src: "pd/europoort67.mp4", box: true, from: 22.2, move: "none"}
   - {at: "Then, in 2008, work began", src: "pd/yt_uLf0m3ucV3M.mp4", crop: [0.11, 0, 0.78, 0.78], from: 13.0, move: "none"}
   - {at: "on Maasvlakte 2", src: "pd/yt_uLf0m3ucV3M.mp4", crop: [0.11, 0, 0.78, 0.78], from: 42.93, move: "none"}
   - {at: Where the sea had been, page: illus, name: p_land, a_sea: 17 meters deep, a_ship: dredging ships sprayed, a_sand: until new ground, a_up: 'five meters, or'}
   - {at: "In the first phase alone", src: "broll/pe13368021.mp4", from: 6.0, move: "none"}
   - {at: "240 million cubic meters", src: "broll/pe39979462.mp4", from: 8.0, move: "none", reuse: "the sand itself, a different moment"}
   - {at: "That’s 160 times the volume", src: "pd/yt_uLf0m3ucV3M.mp4", crop: [0.11, 0, 0.78, 0.78], from: 137.0, move: "none"}
-  - {at: "football stadium, De", page: "photo", src: "archive/bomb_year.jpg", zoom: 0.05}
-  - {at: "filled to the brim", page: "photo", src: "archive/bomb_year.jpg", zoom: 0.05}
-  - {at: "The result was about 2,000", page: "photo", src: "archive/bomb_year.jpg", zoom: 0.05}
-  - {"at": "nearly eight square miles", "page": "photo", "src": "archive/bomb_year.jpg", "reuse": "placeholder"}
-  - {"at": "Maasvlakte 2 opened to shipping", "page": "photo", "src": "archive/bomb_year.jpg", "reuse": "placeholder"}
+  - {at: "football stadium, De", page: "photo", src: "archive/kuip2.jpg", zoom: 0.05}
+  - {at: "The result was about 2,000", page: "photo", src: "archive/mv_air1.jpg", zoom: 0.05}
+  - {at: "nearly eight square miles", src: "pd/mv2open.mp4", box: true, from: 0.4, move: "none"}
+  - {at: "Maasvlakte 2 opened to shipping", src: "pd/mv2open.mp4", box: true, from: 11.2, move: "none"}
   - {at: "and its first two big container", src: "pd/yt_B_JczjihVxs.mp4", from: 83.2, move: "none"}
   - {at: "both heavily automated", src: "pd/yt_uLf0m3ucV3M.mp4", crop: [0.11, 0, 0.78, 0.78], from: 375.35, move: "none"}
   - {at: "So, Rotterdam wasn’t just building", src: "pd/yt_B_JczjihVxs.mp4", from: 8.9, move: "none"}
@@ -361,7 +360,7 @@ shots:
   - {at: "Some of that oil heads on", src: "broll/px43273.mp4", from: 20.0, move: "none"}
   - {at: "Some is processed right here", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 1098.0, move: "none"}
   - {at: "Shell describes its Pernis site", page: "photo", src: "archive/bomb_year.jpg", zoom: 0.05}
-  - {at: "able to process around 400,000", page: "photo", src: "archive/bomb_year.jpg", zoom: 0.05}
+  - {at: "able to process around 400,000", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 1104.5, move: "none", reuse: "the refinery itself, further along the quay"}
   - {at: "of crude oil a day", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 1117.05, move: "none"}
   - {at: "Refineries turn crude oil", src: "broll/pe39102373.mp4", from: 24.0, move: "none"}
   - {at: "plus feedstocks for chemical", src: "broll/pe31025169.mp4", from: 3.0, move: "none"}
@@ -600,11 +599,11 @@ shots:
   - {at: "Costs rise. And factories", src: "broll/pe19942665.mp4", from: 9.0, move: "none"}
   - {at: "In 2018, after a long", src: "pd/yt_UTL97XFGbL4.mp4", crop: [0, 0.1, 0.86, 0.86], from: 5.7, move: "none"}
   - {at: "the Rhine fell to unusually", src: "pd/yt_WANkh3JAPNk.mp4", crop: [0, 0.12, 0.88, 0.88], from: 7.5, move: "none"}
-  - {at: "BASF, the German chemical giant", page: "photo", src: "archive/bomb_year.jpg", zoom: 0.05}
+  - {at: "BASF, the German chemical giant", page: "photo", src: "archive/basf.jpg", zoom: 0.05}
   - {at: "has a huge site at Ludwigshafen", src: "pd/yt_ptLfo8-d-RY.mp4", from: 132.0, move: "none"}
   - {at: "on the Rhine. The company said", src: "pd/yt_ptLfo8-d-RY.mp4", from: 180.5, move: "none"}
   - {at: "it was nearly impossible", src: "pd/yt_WANkh3JAPNk.mp4", crop: [0, 0.12, 0.88, 0.88], from: 17.6, move: "none"}
-  - {at: "It had to cut production", page: "photo", src: "archive/bomb_year.jpg", zoom: 0.05}
+  - {at: "It had to cut production", page: "photo", src: "archive/basf2.jpg", zoom: 0.05}
   - {at: "And BASF said the low water", src: "broll/pe10677858.mp4", from: 2.0, move: "none", reuse: "the same low water, start of the take"}
   - {at: "by around €250", src: "pd/yt_ptLfo8-d-RY.mp4", from: 262.0, move: "none"}
   - {at: "The factory hadn’t lost its", src: "pd/yt_ptLfo8-d-RY.mp4", from: 242.0, move: "none"}
@@ -776,6 +775,10 @@ credits_extra:
   - ""
   - "ARCHIVE"
   - "Paintings, prints, maps and photographs: Rijksmuseum, Amsterdam (public domain)"
+  - "Port photographs 1945–1971: Anefo / Nationaal Archief and Nederlandse Spoorwegen, via Wikimedia Commons (CC0)"
+  - "Newsreels De Europoort groeit (1960) and Europoort (1967): Polygoon / Netherlands Institute for Sound and Vision, CC BY-SA 3.0 NL, edited"
+  - "Maasvlakte 2 opening (2013): Dutch Ministry of Infrastructure and the Environment (CC0)"
+  - "Photos via Wikimedia Commons: Pymouss, Sebleouf, Steven Lek, Rolf Kickuth (CC BY-SA 4.0), Robert Jaarsma (CC BY-SA 2.5), Ikar.us (CC BY 3.0 DE)"
   - "Divide and Conquer (US Army, 1943); Guard Against Sabotage (US Coast Guard, 1955); The Big Picture: The Changed Face of Europe (US Army): public domain"
   - ""
   - "SOURCES"

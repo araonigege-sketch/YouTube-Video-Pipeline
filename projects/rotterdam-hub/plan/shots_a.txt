@@ -83,23 +83,23 @@ so the advancing Allies | A:bomb_wijnhaven
 After the war, restoring | A:port_repair
 became one of the top priorities | F:eu_wagon@1.2
 in rebuilding the Netherlands | F:eu_wagon@4.35 | reuse=the same wagon being unloaded, the next shot
-But Rotterdam didn’t just rebuild | F:opbouwdag63
+But Rotterdam didn’t just rebuild | F:europoort60@52.4
 - | P:west1
-Huge new basins for oil | F:europoort60
-ore ships and heavy industry | F:tanker68
-And in 1962, Rotterdam handled | F:europoort60
-97 million tonnes | F:tanker68@20
+Huge new basins for oil | F:europoort67@12.7
+ore ships and heavy industry | F:europoort60@27
+And in 1962, Rotterdam handled | F:europoort67@2
+97 million tonnes | F:europoort67@59.1
 and overtook New York | F:ny_liberty@0.3
 The city’s mayor declared it | A:mayor
 It kept that title until | px59268@1
-Now, here’s an important detail | F:waterweg60
-Rotterdam became the world’s biggest | F:europoort67
-before the container era | F:nelutina
+Now, here’s an important detail | F:europoort60@46
+Rotterdam became the world’s biggest | F:europoort67@8.3
+before the container era | F:europoort60@57.4
 Its first rise was built | px123143@1
-oil and heavy industry | F:pernis50
+oil and heavy industry | F:europoort60@21.5
 Containers came next | C:3 The boxes arrive
-On May 3, 1966 | A:fairland
-arrived with 226 containers | A:fairland2
+On May 3, 1966 | A:fairland2
+arrived with 226 containers | A:fairland
 Rotterdam was one of the first | A:ect_old
 and the city’s port management | Y:ECT Delta terminal from the air
 Europe Container Terminals | Y:ECT Delta terminal logo / cranes
