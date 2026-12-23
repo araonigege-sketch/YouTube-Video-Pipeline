@@ -14,5 +14,13 @@
   "artist": "Rijksmuseum",
   "date": "1876",
   "page": "https://commons.wikimedia.org/wiki/File:Portret_van_Pieter_Caland,_RP-F-F00714-DK.jpg"
+ },
+ "map_1857": {
+  "file": "map_1857.jpg",
+  "title": "Rotterdam en de nieuwe waterweg naar zee, 1857.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "date": "between 1857 and 1863date QS:P,+1850-00-",
+  "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_en_de_nieuwe_waterweg_naar_zee,_1857.jpg"
  }
 }

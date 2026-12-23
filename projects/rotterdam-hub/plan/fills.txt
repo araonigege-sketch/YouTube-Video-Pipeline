@@ -1,0 +1,60 @@
+# start phrase of a Y: slot | clip@in-point | options.  Clip aliases are in build.py (CLIPS).
+The containers arrive in Rotterdam | MSC@8
+clear customs | RWG@157
+In 2025, Europe’s largest port | RWG@124.2
+handled more than 428 million | RWG@106
+But what makes Rotterdam remarkable | RWG@79.9
+So, how did Rotterdam become | TOUR@74
+That’s the first big lesson | TOUR@628.5
+Every time the shipping industry | HULL@43.5
+Rotterdam found a way | MSC@22
+Today, the port authority says | ZG@203.5
+the first and last port of call | ZG@223.6
+for some of the world’s largest | HULL@31
+Here’s why size creates | HULL@17.6
+So, if the water is too shallow | HULL@79.4
+a giant ship may have to arrive | ZG@227.3
+next to deep water | TOUR@425
+Then, in 2008, work began | A:mv2_air
+In the first phase alone | pe13368021@6
+240 million cubic meters | pe39979462@8
+and its first two big container | RWG@83.2
+both heavily automated | RWG@69
+So, Rotterdam wasn’t just building | RWG@36.2
+But having the deepest berths | MSC@29
+doesn’t automatically make a port | RWG@181
+Because the cargo still needs | RWG@137.7
+Once the containers are lifted | RWG@65.8
+how do they get there | RWG@73.3
+Here’s a clue | RWG@111.3
+A great seaport handles ships | MSC@12
+Barges can load large numbers | MANN@203
+In June 2007, the Netherlands | BETU@17
+a railway built just for freight | BETU2@10
+running about 99 miles from | CAB@18
+to the German border | CAB@39
+On that line, cargo trains | BETU@178
+But containers are only part | TOUR@640
+So, here’s the key idea | TOUR@721
+That’s why Rotterdam doesn’t compete | TOUR@730
+Rotterdam doesn’t just move | TOUR@645
+Now, you might ask | ZG@168.5
+leases out the land | TOUR@456
+But that’s just the company managing | ZG@251.9
+they can be recorded as Dutch | TOUR@687
+But it shows where the real | RWG@91.3
+Not in the value of the goods | RWG@44.7
+Thousands of separate businesses | RWG@76.5
+to barge, train and truck | RWG@114.3
+because the right permission | RWG@164
+Security matters too | RWG@146.6
+Import containers used to be | RWG@170.4
+called the Secure Chain | RWG@149.3
+Rotterdam needs two things | MSC@38
+The cargo itself | RWG@43.1
+Terminals are now expanding | APMX@9.4
+# stand-ins until the Nieuwe Waterweg clips arrive
+0 | ZG@199.6
+Let’s find out | ZG@209
+close to the main shipping | HULL@72.5
+linking Europe with the rest | MSC@25.2

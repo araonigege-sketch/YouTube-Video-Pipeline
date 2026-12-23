@@ -20,7 +20,7 @@ rhine:
     - {name: Basel, ll: [7.6, 47.56], label: "Basel, Switzerland", color: red, a: "to Basel", size: 60, dx: 26, dy: 14}
   routes:
     - {legs: [Rotterdam, [4.97, 51.83], [5.45, 51.86], [5.86, 51.85], [6.24, 51.83], [6.6, 51.65], [6.73, 51.46]], a: "Germany’s old coal", dur: 1.1, w: 9, arrow: false}
-    - {legs: [[6.73, 51.46], [6.76, 51.23], [6.97, 50.94], [7.11, 50.74], [7.6, 50.36], [7.76, 50.09], [7.9, 49.97], [8.28, 50.0], [8.38, 49.63], [8.46, 49.49]], a: 6.15, dur: 1.3, w: 9, arrow: false}
+    - {legs: [[6.73, 51.46], [6.76, 51.23], [6.97, 50.94], [7.11, 50.74], [7.6, 50.36], [7.76, 50.09], [7.9, 49.97], [8.28, 50.0], [8.38, 49.63], [8.46, 49.49]], a: 6.08, dur: 1.3, w: 9, arrow: false}
     - {legs: [[8.46, 49.49], [8.45, 49.32], [8.3, 49.02], [7.8, 48.58], [7.57, 48.03], [7.6, 47.56]], a: 8.32, dur: 0.95, w: 9, arrow: false}
 dunecut: {at: "Instead of fighting the old", to: "It didn’t work perfectly", name: p_dunecut, a_old: "old river mouth", a_silt: "cut a brand-new one", a_cut: "straight through the sand", a_name: "the New Waterway opened", year: "1872"}
 west1:

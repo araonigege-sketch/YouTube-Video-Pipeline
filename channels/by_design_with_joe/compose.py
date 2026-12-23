@@ -701,6 +701,7 @@ def check(P: Path, log=print) -> int:
     sj = P / "media/pd/shots.json"
     reels = json.loads(sj.read_text()) if sj.exists() else {}
     uses: dict[str, int] = {}
+    takes: dict[str, list] = {}
     for s in shots:
         if not s.get("src"):
             continue                                   # photos and split backgrounds count too
@@ -714,6 +715,12 @@ def check(P: Path, log=print) -> int:
                 log(f"!  {s['t0']:7.2f}s  {key} from {a:.1f} to {b:.1f} crosses a scene cut in the reel")
                 warn += 1
             key = f"{key}#{seg}"
+            if seg is not None and segs[seg]["e"] - segs[seg]["s"] > 20:   # a long take: different moments count as different shots
+                used = takes.setdefault(key, [])
+                n = next((k for k, (x, y) in enumerate(used) if a < y + 3 and b > x - 3), len(used))
+                if n == len(used):
+                    used.append((a, b))
+                key = f"{key}@{used[n][0]:.0f}s"
         uses[key] = uses.get(key, 0) + 1
         if uses[key] == 2 and not s.get("reuse") and not key.startswith("archive/"):
             # owner (ep3 review): reuse is never a target; a second use needs `reuse: why it fits this line too`
