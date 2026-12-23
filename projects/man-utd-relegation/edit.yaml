@@ -28,3 +28,234 @@ shots:
   - {at: "that could make", scene: second_envelope, cam: push}
   - {at: "Because the real", scene: go_down, cam: push}
   - {at: "It’s whether they", scene: stay_down, cam: push}
+  - {at: "To answer that,", scene: projector, cam: push, sfx: whoosh}
+  - {at: "In April 1974,", scene: rel74, cam: none}
+  - {at: "were relegated from", scene: rel74, cam: push}
+  - {at: "People often remember", scene: backheel, cam: none}
+  - {at: "which is Denis", scene: backheel, cam: push}
+  - {at: "backheeling a late", scene: backheel, cam: pull}
+  - {at: "But results elsewhere", scene: elsewhere, cam: push}
+  - {at: "And what happened next", scene: parade75, cam: none}
+  - {at: "Under Tommy Docherty,", scene: parade75, cam: push}
+  - {at: "and came straight", scene: parade75, cam: pull}
+  - {at: "The trouble is,", scene: nothing_to_lose, cam: none}
+  - {at: "no Premier League television", scene: nothing_to_lose, cam: push}
+  - {at: "no Champions League", scene: nothing_to_lose, cam: pull}
+  - {at: "The Manchester United of 2026", scene: all_three, cam: push}
+  - {at: "So to understand", scene: count_enter, cam: none, sfx: whoosh}
+  - {at: "how the club actually", scene: count_enter, cam: push}
+  - {at: "In the financial year", scene: total_677, cam: none}
+  - {at: "brought in £677.6", scene: total_677, cam: push}
+  - {at: "without their men’s", scene: total_677, cam: pull}
+  - {at: "Now, here’s the part", scene: jars_fill, cam: none}
+  - {at: "The biggest slice", scene: jars_fill, cam: push}
+  - {at: "It came from commercial", scene: jars_fill, cam: pull}
+  - {at: "compared with £206.8", scene: jars_fill, cam: none}
+  - {at: "and £153.5 million", scene: jars_fill, cam: push}
+  - {at: "That matters, because", scene: cushion, cam: none}
+  - {at: "United have a cushion", scene: cushion, cam: push}
+  - {at: "But every one of", scene: pipes_crack, cam: none}
+  - {at: "starting with television", scene: pipes_crack, cam: push}
+  - {at: "Compared with the Premier", scene: tv_tiny, cam: push, sfx: whoosh}
+  - {at: "To soften the blow,", scene: parachute, cam: push}
+  - {at: "They exist because", scene: decisions, cam: none}
+  - {at: "is still paying", scene: decisions, cam: push}
+  - {at: "and it can’t undo", scene: decisions, cam: pull}
+  - {at: "Even so, in", scene: stress_test, cam: none, sfx: whoosh}
+  - {at: "by The Esk", scene: stress_test, cam: push}
+  - {at: "the analyst Paul", scene: stress_test, cam: pull}
+  - {at: "models United’s annual", scene: dial_fall, cam: none}
+  - {at: "from more than £200", scene: dial_fall, cam: push}
+  - {at: "to around £57", scene: dial_fall, cam: pull}
+  - {at: "But a parachute is", scene: slow_fall, cam: none}
+  - {at: "It isn’t designed to", scene: slow_fall, cam: push}
+  - {at: "Then there’s matchday", scene: matchday, cam: none, sfx: whoosh}
+  - {at: "And this is where", scene: matchday, cam: push}
+  - {at: "Old Trafford isn’t going", scene: extra_games, cam: none}
+  - {at: "the Championship has 24", scene: extra_games, cam: push}
+  - {at: "four extra home", scene: extra_games, cam: pull}
+  - {at: "Surely that money", scene: extra_games, cam: none}
+  - {at: "Well, partly.", scene: fans_coming, cam: push}
+  - {at: "The issue is what", scene: each_match, cam: none}
+  - {at: "the premium seats,", scene: each_match, cam: push}
+  - {at: "the visitors who", scene: each_match, cam: pull}
+  - {at: "all of that is", scene: each_match, cam: none}
+  - {at: "Quinn’s model assumes a", scene: same_stadium, cam: none}
+  - {at: "is worth around £7.7", scene: same_stadium, cam: push}
+  - {at: "A Championship one,", scene: same_stadium, cam: pull}
+  - {at: "Same stadium,", scene: same_stadium, cam: none}
+  - {at: "And then there’s commercial", scene: back_adidas, cam: push, sfx: whoosh}
+  - {at: "On paper, that", scene: ninety_avg, cam: push}
+  - {at: "But on Quinn’s reading", scene: podiums, cam: none}
+  - {at: "would be £90", scene: podiums, cam: push}
+  - {at: "and £80 million", scene: podiums, cam: pull}
+  - {at: "Outside the Premier League", scene: podiums, cam: none}
+  - {at: "Here’s the thing", scene: lagos, cam: none, sfx: whoosh}
+  - {at: "to throw away", scene: lagos, cam: push}
+  - {at: "But a sponsor is buying", scene: sponsor_buys, cam: none}
+  - {at: "A sponsor is buying exposure.", scene: sponsor_buys, cam: push}
+  - {at: "And exposure on a", scene: exposure, cam: none}
+  - {at: "than exposure on", scene: exposure, cam: push}
+  - {at: "So what does it", scene: adds_up, cam: none, sfx: whoosh}
+  - {at: "In Quinn’s model of", scene: adds_up, cam: push}
+  - {at: "falls to around £392", scene: adds_up, cam: pull}
+  - {at: "That’s a scenario,", scene: scenario, cam: none}
+  - {at: "But it’s roughly", scene: scenario, cam: push}
+  - {at: "earned in the year", scene: scenario, cam: pull}
+  - {at: "Now, losing nearly", scene: cut_costs, cam: none}
+  - {at: "But most businesses", scene: cut_costs, cam: push}
+  - {at: "would do the obvious", scene: cut_costs, cam: pull}
+  - {at: "And that’s where", scene: contracts_chained, cam: push}
+  - {at: "Because the football authorities", scene: move_plate, cam: push, sfx: whoosh}
+  - {at: "What they can’t do", scene: cant_shrink, cam: none}
+  - {at: "and shrink all", scene: cant_shrink, cam: push}
+  - {at: "Start with the people.", scene: payday, cam: none}
+  - {at: "United spent £302", scene: payday, cam: push}
+  - {at: "That covers everyone", scene: payday, cam: pull}
+  - {at: "And here’s a detail", scene: ucl_rises, cam: none}
+  - {at: "The club’s annual report", scene: ucl_rises, cam: push}
+  - {at: "include pay rises", scene: ucl_rises, cam: pull}
+  - {at: "It doesn’t mention any", scene: no_clause, cam: none}
+  - {at: "and according to reporting", scene: no_clause, cam: push}
+  - {at: "are understood not", scene: no_clause, cam: pull}
+  - {at: "If that’s right,", scene: umbrella_flood, cam: none}
+  - {at: "never really planned", scene: umbrella_flood, cam: push}
+  - {at: "Then there are the players", scene: instalments, cam: none, sfx: whoosh}
+  - {at: "Transfer fees are usually", scene: instalments, cam: push}
+  - {at: "so the cash is owed", scene: instalments, cam: pull}
+  - {at: "United still owed £375", scene: instalments, cam: none}
+  - {at: "with around £218", scene: instalments, cam: push}
+  - {at: "And finally, there’s", scene: debt, cam: none}
+  - {at: "of borrowings at the", scene: debt, cam: push}
+  - {at: "So the bank doesn’t", scene: only_united, cam: none}
+  - {at: "The clubs waiting", scene: only_united, cam: push}
+  - {at: "Only Manchester United", scene: only_united, cam: pull}
+  - {at: "Of course, United could", scene: sell_pay, cam: none, sfx: whoosh}
+  - {at: "bring the wage bill", scene: sell_pay, cam: push}
+  - {at: "And that would certainly", scene: sell_pay, cam: pull}
+  - {at: "But it wouldn’t necessarily", scene: agreement26, cam: none}
+  - {at: "created by an agreement", scene: agreement26, cam: push}
+  - {at: "That month, United", scene: old_bonds, cam: none}
+  - {at: "The old bonds were", scene: old_bonds, cam: push}
+  - {at: "The new ones,", scene: new_bonds, cam: none}
+  - {at: "On the face of", scene: new_bonds, cam: push}
+  - {at: "But the deal came", scene: condition, cam: push}
+  - {at: "When a bank lends", scene: doctor, cam: none}
+  - {at: "before asking whether", scene: doctor, cam: push}
+  - {at: "It can require", scene: doctor, cam: pull}
+  - {at: "Those conditions are", scene: doctor, cam: none}
+  - {at: "United’s key covenant", scene: ebitda, cam: none, sfx: whoosh}
+  - {at: "That’s a measure of", scene: ebitda, cam: push}
+  - {at: "and certain accounting", scene: ebitda, cam: pull}
+  - {at: "like the cost of", scene: ebitda, cam: none}
+  - {at: "It isn’t the same", scene: not_cash, cam: none}
+  - {at: "or the profit", scene: not_cash, cam: push}
+  - {at: "But lenders like it", scene: not_cash, cam: pull}
+  - {at: "Under the new terms,", scene: bar_raised, cam: none, sfx: whoosh}
+  - {at: "over every rolling", scene: bar_raised, cam: push}
+  - {at: "Before June 2026, the", scene: bar_raised, cam: pull}
+  - {at: "The club’s term loan", scene: credit_line, cam: none}
+  - {at: "which lets United", scene: credit_line, cam: push}
+  - {at: "carry a matching", scene: credit_line, cam: pull}
+  - {at: "Based on United’s 2026", scene: clears, cam: none}
+  - {at: "In the year to June", scene: clears, cam: push}
+  - {at: "United reported adjusted", scene: clears, cam: pull}
+  - {at: "But in Quinn’s relegation", scene: near_zero, cam: none}
+  - {at: "It falls to around", scene: near_zero, cam: push}
+  - {at: "That isn’t a formal", scene: near_zero, cam: pull}
+  - {at: "But it shows the", scene: near_zero, cam: none}
+  - {at: "Now, you might be", scene: sell150, cam: none, sfx: whoosh}
+  - {at: "could simply sell £150", scene: sell150, cam: push}
+  - {at: "Well, that would certainly", scene: bills_paid, cam: push}
+  - {at: "But profits from selling", scene: excluded, cam: none}
+  - {at: "are excluded from", scene: excluded, cam: push}
+  - {at: "Sales would bring in", scene: cant_fill, cam: none}
+  - {at: "The profit from the", scene: cant_fill, cam: push}
+  - {at: "Which means that selling", scene: two_problems, cam: none}
+  - {at: "can be two very", scene: two_problems, cam: push}
+  - {at: "So what if United", scene: refuse, cam: none, sfx: whoosh}
+  - {at: "The club’s own filings", scene: refuse, cam: push}
+  - {at: "In practice, United might", scene: refuse, cam: pull}
+  - {at: "potentially on worse", scene: refuse, cam: none}
+  - {at: "And that credit matters.", scene: drawn, cam: none}
+  - {at: "United had £200 million", scene: drawn, cam: push}
+  - {at: "and by 16 November,", scene: drawn, cam: pull}
+  - {at: "it was £240", scene: drawn, cam: none}
+  - {at: "By the way, if", scene: cta, cam: none}
+  - {at: "please like this video", scene: cta, cam: push}
+  - {at: "Now, there is a", scene: escape_door, cam: none, sfx: whoosh}
+  - {at: "The agreement governing United’s", scene: escape_door, cam: push}
+  - {at: "if they fail to", scene: escape_door, cam: pull}
+  - {at: "The catch?", scene: only_twice, cam: none}
+  - {at: "during the life of", scene: only_twice, cam: push}
+  - {at: "and never in consecutive", scene: only_twice, cam: pull}
+  - {at: "So even if United", scene: second_year, cam: none}
+  - {at: "they couldn’t simply rely", scene: second_year, cam: push}
+  - {at: "Which brings us", scene: straight_back, cam: none, sfx: whoosh}
+  - {at: "What happens if they", scene: straight_back, cam: push}
+  - {at: "A relegated United would", scene: crossroads, cam: none}
+  - {at: "Keep their expensive", scene: crossroads, cam: push}
+  - {at: "or sell players and", scene: crossroads, cam: pull}
+  - {at: "Neither guarantees", scene: crossroads, cam: none}
+  - {at: "And selling isn’t", scene: desperate, cam: none}
+  - {at: "Every club in", scene: desperate, cam: push}
+  - {at: "and when buyers know", scene: desperate, cam: pull}
+  - {at: "they have rather", scene: desperate, cam: none}
+  - {at: "Some of the most", scene: wages_heavy, cam: none}
+  - {at: "because few clubs", scene: wages_heavy, cam: push}
+  - {at: "Then there’s the football.", scene: leeds90, cam: none, sfx: whoosh}
+  - {at: "Leeds United came down", scene: leeds90, cam: push}
+  - {at: "collected 90 points", scene: leeds90, cam: pull}
+  - {at: "They lost the play-off", scene: wembley_loss, cam: push}
+  - {at: "And the particularly uncomfortable", scene: no_refund, cam: none}
+  - {at: "is that there’s no", scene: no_refund, cam: push}
+  - {at: "There are new rules", scene: rule85, cam: none, sfx: whoosh}
+  - {at: "the Championship introduced rules", scene: rule85, cam: push}
+  - {at: "to 85% of relevant", scene: rule85, cam: pull}
+  - {at: "and limited additional", scene: rule85, cam: none}
+  - {at: "So when United’s income", scene: cap_falls, cam: none}
+  - {at: "their ability to keep", scene: cap_falls, cam: push}
+  - {at: "That means player sales", scene: two_inspectors, cam: none}
+  - {at: "even though the profits", scene: two_inspectors, cam: push}
+  - {at: "Now put all of", scene: second_season, cam: none, sfx: whoosh}
+  - {at: "The parachute shrinks.", scene: second_season, cam: push}
+  - {at: "Adidas could already", scene: second_season, cam: pull}
+  - {at: "And that lending exemption", scene: second_season, cam: none}
+  - {at: "So if United failed", scene: smaller_goal, cam: none}
+  - {at: "they wouldn’t necessarily", scene: smaller_goal, cam: push}
+  - {at: "under the same financial", scene: smaller_goal, cam: pull}
+  - {at: "And the pressure wouldn’t", scene: stadium_plan, cam: none, sfx: whoosh}
+  - {at: "United have announced plans", scene: stadium_plan, cam: push}
+  - {at: "estimated at around £2", scene: stadium_plan, cam: pull}
+  - {at: "They’ve secured most", scene: land_funding, cam: none}
+  - {at: "Relegation wouldn’t automatically", scene: land_funding, cam: push}
+  - {at: "But raising billions", scene: raise_billions, cam: none}
+  - {at: "when the club that", scene: raise_billions, cam: push}
+  - {at: "Then there are the owners.", scene: owners, cam: none, sfx: whoosh}
+  - {at: "while Sir Jim", scene: owners, cam: push}
+  - {at: "and runs the football", scene: owners, cam: pull}
+  - {at: "Fresh investment, new", scene: three_doors, cam: none}
+  - {at: "and each would cost", scene: three_doors, cam: push}
+  - {at: "And here’s perhaps", scene: rivals_party, cam: none, sfx: whoosh}
+  - {at: "Some Premier League clubs", scene: rivals_party, cam: push}
+  - {at: "might have a commercial", scene: rivals_party, cam: pull}
+  - {at: "When broadcasters negotiate", scene: broadcasters, cam: none}
+  - {at: "the clubs they’re paying", scene: broadcasters, cam: push}
+  - {at: "and United are one", scene: broadcasters, cam: pull}
+  - {at: "Of course, the Championship", scene: windfall, cam: none}
+  - {at: "so one league’s loss", scene: windfall, cam: push}
+  - {at: "Now, none of this", scene: not_bankrupt, cam: none, sfx: whoosh}
+  - {at: "The club would still", scene: not_bankrupt, cam: push}
+  - {at: "and one of the most", scene: not_bankrupt, cam: pull}
+  - {at: "But surviving relegation and", scene: survive_escape, cam: push}
+  - {at: "When Manchester United went", scene: back74, cam: none, sfx: whoosh}
+  - {at: "was getting the football", scene: back74, cam: push}
+  - {at: "And they did it", scene: back74, cam: pull}
+  - {at: "A modern Manchester United", scene: different, cam: push}
+  - {at: "This time, the club", scene: rebuild_pay, cam: none}
+  - {at: "while paying for a", scene: rebuild_pay, cam: push}
+  - {at: "capable of getting it", scene: rebuild_pay, cam: pull}
+  - {at: "Manchester United have spent", scene: built_for_pl, cam: none}
+  - {at: "that belongs in", scene: built_for_pl, cam: push}
+  - {at: "Unfortunately, the league", scene: table_dont_care, cam: none}
+  - {at: "how big your business", scene: table_dont_care, cam: push}

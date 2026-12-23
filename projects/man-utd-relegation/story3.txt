@@ -1,0 +1,13 @@
+[
+    ("tv_tiny", "Compared with the Premier", [], "whoosh"),
+    ("parachute", "To soften the blow,", [], None),
+    ("decisions", "They exist because", ["is still paying", "and it can’t undo"], None),
+    ("stress_test", "Even so, in", ["by The Esk", "the analyst Paul"], "whoosh"),
+    ("dial_fall", "models United’s annual", ["from more than £200", "to around £57"], None),
+    ("slow_fall", "But a parachute is", ["It isn’t designed to"], None),
+    ("matchday", "Then there’s matchday", ["And this is where"], "whoosh"),
+    ("extra_games", "Old Trafford isn’t going", ["the Championship has 24", "four extra home", "Surely that money"], None),
+    ("fans_coming", "Well, partly.", [], None),
+    ("each_match", "The issue is what", ["the premium seats,", "the visitors who", "all of that is"], None),
+    ("same_stadium", "Quinn’s model assumes a", ["is worth around £7.7", "A Championship one,", "Same stadium,"], None),
+]

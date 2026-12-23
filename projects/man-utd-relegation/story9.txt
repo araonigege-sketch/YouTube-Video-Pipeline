@@ -1,0 +1,12 @@
+[
+    ("rule85", "There are new rules", ["the Championship introduced rules", "to 85% of relevant", "and limited additional"], "whoosh"),
+    ("cap_falls", "So when United’s income", ["their ability to keep"], None),
+    ("two_inspectors", "That means player sales", ["even though the profits"], None),
+    ("second_season", "Now put all of", ["The parachute shrinks.", "Adidas could already", "And that lending exemption"], "whoosh"),
+    ("smaller_goal", "So if United failed", ["they wouldn’t necessarily", "under the same financial"], None),
+    ("stadium_plan", "And the pressure wouldn’t", ["United have announced plans", "estimated at around £2"], "whoosh"),
+    ("land_funding", "They’ve secured most", ["Relegation wouldn’t automatically"], None),
+    ("raise_billions", "But raising billions", ["when the club that"], None),
+    ("owners", "Then there are the owners.", ["while Sir Jim", "and runs the football"], "whoosh"),
+    ("three_doors", "Fresh investment, new", ["and each would cost"], None),
+]

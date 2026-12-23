@@ -28,7 +28,11 @@ def shadow(rx=120, ry=16, y=0):
     return f'<ellipse cx="0" cy="{y}" rx="{rx}" ry="{ry}" fill="{INK}" opacity="0.12"/>'
 
 
+_BALLS = __import__("itertools").count(1)
+
+
 def football(r=60):
+    q = f"{r}_{next(_BALLS)}"          # every ball its own clip id: a shared id points into a hidden shot and the pattern vanishes
     # classic ball: cream with ink pentagons
     pent = []
     for k in range(5):
@@ -38,8 +42,8 @@ def football(r=60):
                        f"{cy + r * .2 * math.sin(math.radians(-90 + j * 72 + k * 72 + 36)):.1f}" for j in range(5))
         pent.append(f'<polygon points="{pts}" fill="{INK}"/>')
     c = " ".join(f"{r * .26 * math.cos(math.radians(-90 + j * 72)):.1f},{r * .26 * math.sin(math.radians(-90 + j * 72)):.1f}" for j in range(5))
-    return (f'<clipPath id="fbc{r}"><circle r="{r}"/></clipPath><circle r="{r}" fill="{CREAM}"/>'
-            f'<g clip-path="url(#fbc{r})">{"".join(pent)}<polygon points="{c}" fill="{INK}"/></g>'
+    return (f'<clipPath id="fbc{q}"><circle r="{r}"/></clipPath><circle r="{r}" fill="{CREAM}"/>'
+            f'<g clip-path="url(#fbc{q})">{"".join(pent)}<polygon points="{c}" fill="{INK}"/></g>'
             f'<circle r="{r}" fill="none" {S}/>')
 
 

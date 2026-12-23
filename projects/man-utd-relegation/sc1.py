@@ -16,13 +16,14 @@ def sign_deal(c, sh, t0, t1):
     b = char(c, sh, 1360, 1050, 1.3, CHIEF, -1, "rest", "smile", t0, t1, 2)
     sh.add(table(960, 770, 1200))
     c.item(sh, f'<g transform="scale(1 .45)">{doc_contract(300, 330)}</g>', 960, 800, 1, t0 + .1, "fade")
-    c.item(sh, calendar("SIGNED", "2023", .8), 1240, 230, 1, t0 + .15, "pop")
+    c.item(sh, calendar("SIGNED", "2023", .78), 1202, 250, 1, t0 + .15, "pop")
     b.pose(ts - .15, "shakeL").look_at(ts - .2, -.8, .9)
     pen = f'<g transform="rotate(28)"><rect x="-6" y="-92" width="12" height="80" rx="5" fill="{BLACK}" {p.S} stroke-width="3"/><path d="M-6 -12 L6 -12 L0 4 Z" fill="{BRASS}" {p.S} stroke-width="3"/></g>'
     i = c.item(sh, pen, 1010, 798, 1.1, ts - .1, "pop")
     c.tween(i, ts + .2, .22, "translate(0 0) scale(1.1)", "translate(36 -5) scale(1.1)", "sine.inOut", 5, True)
     label(c, sh, W(c, "10-year", t0) + .1, "10 YEARS", 960, 520, "tag", 56)
-    c.item(sh, crest("adidas", 88, True), 560, 330, 1, ta - .15, "pop", sfx="pop")
+    c.item(sh, crest("adidas", 80, True), 600, 965, 1, ta - .15, "pop", sfx="pop")
+    sh.add(f'<g transform="translate(1320 965)">{crest("manutd", 84, True)}</g>')
     c.hide(i, ta - .05)
     a.pose(ta - .1, "shake").mouth(ta - .1, "grin")
     b.look_at(ta - .1, 0, 0).mouth(ta, "grin")
@@ -35,6 +36,7 @@ def money_deal(c, sh, t0, t1):
     b = char(c, sh, 1520, 1030, 1.35, CHIEF, -1, "rest", "smile", t0, t1, 3)
     tr = (f'<g transform="translate(0 0)">{notes_stack(8, 190)}<g transform="translate(200 0)">{notes_stack(9, 190)}</g><g transform="translate(-200 0)">{notes_stack(7, 190)}</g></g>'
           + rect(-330, 0, 660, 28, INK2, 5, 6) + "".join(f'<circle cx="{x}" cy="62" r="34" fill="{BLACK}" {p.S} stroke-width="5"/><circle cx="{x}" cy="62" r="12" fill="{GREY}"/>' for x in (-240, 240)))
+    tr += f'<g transform="translate(0 66)">{crest("adidas", 46, True)}</g>'
     i = c.item(sh, tr, 860, 920, 1, None)
     slide(c, i, t0 + .05, 1.3, -1300, 0, 0, 0, ease="power2.out")
     a = char(c, sh, -900, 1030, 1.35, ADI, 1, "shake", "smile", t0, t1, 4)
@@ -45,8 +47,8 @@ def money_deal(c, sh, t0, t1):
     label(c, sh, tm - .1, "£900 MILLION", 860, 560, "pill", 84, sfx="cash")
     label(c, sh, W(c, "a minimum", t0) - .1, "GUARANTEED MINIMUM", 860, 460, "tag", 40)
     b.pose(tj - .1, "rest").mouth(tj + .1, "smile")
-    c.item(sh, f'<line x1="0" y1="-60" x2="0" y2="-20" {p.S} stroke-width="4"/>' + chip("* CERTAIN ADJUSTMENTS", MUSTARD, 30, INK), 860, 860, 1, tj, "pop")
-    a.look_at(tj, .9, .6).pose(tj - .15, "point")
+    c.item(sh, f'<line x1="0" y1="-60" x2="0" y2="-20" {p.S} stroke-width="4"/>' + chip("* CERTAIN ADJUSTMENTS", MUSTARD, 30, INK), 860, 868, 1, tj, "pop")
+    a.look_at(tj, .9, .6).pose(tj - .15, "present")
 
 
 def clause_hunt(c, sh, t0, t1):
@@ -103,7 +105,7 @@ def half_cheque(c, sh, t0, t1):
     sc = c.item(sh, f'<g stroke-linejoin="round"><path d="M0 -120 L16 70 L0 80 Z M0 -120 L-16 70 L0 80 Z" fill="#C9D2D4" {p.S} stroke-width="5"/><circle cx="-34" cy="112" r="30" fill="none" stroke="{RED}" stroke-width="15"/><circle cx="34" cy="112" r="30" fill="none" stroke="{RED}" stroke-width="15"/></g>', 1010, 850, 1, t0 + .15, "fade")
     slide(c, sc, tc - .1, .9, 0, 0, 0, -330, ease="power1.inOut")
     b.look_at(t0 + .1, -.9, .2)
-    c.tween(r, t5 - .15, .7, "translate(0 0) rotate(0)", "translate(40 330) rotate(9)", "power2.in")
+    c.tween(r, t5 - .15, .7, "translate(0 0) rotate(0)", "translate(40 240) rotate(7)", "power2.in")
     c.hide(sc, t5 - .1)
     label(c, sh, t5 - .1, "−50%", 1220, 420, "red", 110, sfx="snap")
     b.feel(t5 - .1, "shocked").pose(t5 - .1, "facepalm")
@@ -121,31 +123,31 @@ def terminate(c, sh, t0, t1):
     c.item(sh, env, 1120, 770, 1, t0 + .25, "pop")
     b.pose(t0 + .7, "shakeL").look_at(t0 + .4, -.6, .8).feel(W(c, "terminate", t0), "shocked")
     a.pose(tg - .1, "rest")
-    c.item(sh, calendar("NOTICE", "1 SEASON", 1.0, INK2), 1590, 620 - 370, 1, tn - .1, "pop")
+    c.item(sh, calendar("NOTICE", "1 SEASON", .8, INK2), 1202, 250, 1, tn - .1, "pop")
     a.walk(tg + .1, t1 - .1, 260)
     b.look_at(tg + .5, -1, 0)
 
 
 def trophy_wall(c, sh, t0, t1):
     """The corridor of history: framed years since 1974; nobody has seen that word in nearly fifty years."""
-    corridor(sh, "#D9B98C")
+    corridor(sh, "#D9B98C", lamps=False)
     sh.surface = "wood"
     tn = W(c, "nearly 50 years.", t0)
     for k, yr in enumerate(("1974", "1984", "1994", "2004", "2014", "2023")):
         dark = k == 0
         inner = (f'<g transform="translate(0 -10)">{Y.trophy("big") if False else ""}</g>' + (T("RELEGATED", 0, -10, 34, BRICK) if dark else f'<g transform="translate(0 40) scale(1.15)"><path d="M-26 -92 L26 -92 Q24 -44 6 -38 L6 -20 L20 -20 L20 0 L-20 0 L-20 -20 L-6 -20 L-6 -38 Q-24 -44 -26 -92 Z" fill="{MUSTARD}" {p.S} stroke-width="4"/></g>'))
         sh.add(framed(200 + k * 304, 330, 250, 250, inner) + T(yr, 200 + k * 304, 512, 40, INK))
-    a = char(c, sh, -160, 1020, 1.3, CHIEF, 1, "rest", "smile", t0, t1, 11)
-    b = char(c, sh, 1990, 1020, 1.3, ADI2, -1, "rest", "smile", t0, t1, 12)
+    a = char(c, sh, -160, 1030, 1.02, CHIEF, 1, "rest", "smile", t0, t1, 11)
+    b = char(c, sh, 1990, 1030, 1.02, ADI2, -1, "rest", "smile", t0, t1, 12)
     a.walk(t0 + .05, t0 + 1.7, 700)
     b.walk(t0 + .05, t0 + 1.7, 1180)
     a.pose(t0 + 1.8, "present").look_at(t0 + 1.8, .4, -.8)
     b.look_at(t0 + 1.9, -.4, -.8)
     L_ = 1760
     pid = c.uid("ar")
-    sh.add(f'<path id="{pid}" d="M200 590 L1740 590" fill="none" stroke="{BRICK}" stroke-width="10" stroke-linecap="round" stroke-dasharray="{L_}" stroke-dashoffset="{L_}"/>')
+    sh.add(f'<path id="{pid}" d="M200 145 L1740 145" fill="none" stroke="{BRICK}" stroke-width="10" stroke-linecap="round" stroke-dasharray="{L_}" stroke-dashoffset="{L_}"/>')
     c.draw_on(f"#{pid}", tn - 1.2, 1.1, L_)
-    label(c, sh, tn - .05, "NEARLY 50 YEARS", 960, 590, "tag", 54)
+    label(c, sh, tn - .05, "NEARLY 50 YEARS", 960, 145, "tag", 54)
     b.feel(tn, "happy")
 
 
@@ -161,7 +163,7 @@ def formality(c, sh, t0, t1):
     b.look_at(tl + .3, -.7, .6)
     b.pose(tf - .5, "shrug").feel(tf - .4, "happy")
     b.nod(tf, 3, 8)
-    label(c, sh, tf - .1, "JUST A FORMALITY", 1240, 330, "card", 48, rot=2)
+    label(c, sh, tf - .1, "A FORMALITY", 940, 520, "card", 42, rot=-2)
     l.pose(tf + .1, "facepalm")
 
 
@@ -169,17 +171,17 @@ def arsenal_loss(c, sh, t0, t1):
     """20 December 2026: rain at Arsenal. The home side celebrate; United's players stand beaten."""
     pitch(sh, True, "ARSENAL", "#9E2A24", 1, ("#D8372F", WHITE, "#D8372F", "#E7B7A8"))
     tl, ta = W(c, "United lost", t0), W(c, "Arsenal,", t0)
-    c.item(sh, calendar("DECEMBER", "20", .95), 250, 470, 1, t0 + .1, "pop")
+    c.item(sh, calendar("DECEMBER", "20", .85), 230, 350, 1, t0 + .1, "pop")
     sb = X.scoreboard([""], 900, 210)
     sh.add(f'<g transform="translate(960 220)">{rect(-470, -115, 940, 230, BLACK, 8, 16)}<g transform="translate(-350 0)">{crest("arsenal", 130)}</g><g transform="translate(350 0)">{crest("manutd", 130)}</g></g>')
     c.item(sh, T("3 – 2", 0, 48, 140, MUSTARD), 960, 220, 1, tl + .35, "pop", sfx="crowd")
-    for k, (x, y, s) in enumerate(((330, 1010, 1.05), (560, 960, .95), (150, 940, .9))):
+    for k, (x, y, s) in enumerate(((330, 1040, 1.05), (590, 1000, .95), (130, 990, .9))):
         a = player(c, sh, "arsenal", x, y, s, 1, "rest", "smile", 8 + k, k, t0, t1, 20 + k)
         a.pose(tl + .25 + k * .1, "celebrate").mouth(tl + .25, "grin").jump(tl + .5 + k * .15, 50).jump(tl + 1.3 + k * .15, 40)
     for k, (x, y, s) in enumerate(((1180, 1010, 1.1), (1440, 960, 1.0), (1700, 1020, 1.1))):
         u = player(c, sh, "united", x, y, s, -1, "rest", "flat", 4 + k, k + 1, t0, t1, 24 + k)
         u.feel(tl + .4, "sad").pose(tl + .5 + k * .2, ("facepalm", "hips", "relaxed")[k])
-        u.pose(ta + .1, None, head=9) if False else None
+
         u.look_at(tl + .6, 0, 1)
     rain(c, sh, t0, t1, 60, 7)
 
@@ -193,7 +195,7 @@ def eleven_points(c, sh, t0, t1):
     c.handwrite(sh, tp - .1, "11 points", 960, 300, 110, BRICK, anchor="middle", box=(700, 200, 1220, 330))
     c.handwrite(sh, tg - .1, "16 games", 960, 440, 96, INK, anchor="middle", box=(700, 350, 1220, 480))
     for k, x in enumerate((230, 500, 1420, 1690)):
-        u = player(c, sh, "united", x, 1060, 1.22, 1 if x < 960 else -1, "rest", "frown", (5, 11, 9, 1)[k], k, t0, t1, 30 + k, brows="worry")
+        u = player(c, sh, "united", x, 1060, 1.22, 1 if x < 960 else -1, "rest", "frown", (5, 11, 9, 3)[k], k, t0, t1, 30 + k, brows="worry")
         u.pose(t0 + .3 + k * .25, ("facepalm", "think", "hips", "facepalm")[k]).look_at(t0 + .3, 0, 1)
     m = char(c, sh, 960, 1050, 1.25, MANAGER, 0, "cross", "flat", t0, t1, 35)
     m.shake_head(tp + .6, 2)
@@ -213,7 +215,7 @@ def xmas_table(c, sh, t0, t1):
     living_room(sh)
     tb, tx = W(c, "rooted to the", t0), W(c, "at Christmas.", t0)
     sh.add(xmas_tree(150, 900, .95) if False else "")
-    b, f = sofa(560, 980, 760)
+    b, f = sofa(560, 1090, 760)
     sh.add(xmas_tree(1010, 900, .92) + b)
     kw = dict(t0=t0, t1=t1)
     g = char(c, sh, 330, 1090, 1.12, GRANDAD, 1, "rest", "flat", seed=41, **kw)
@@ -235,14 +237,14 @@ def xmas_table(c, sh, t0, t1):
 def ninety_years(c, sh, t0, t1):
     """First time in ninety years: grandad opens the old scrapbook; he was not born the last time."""
     living_room(sh)
-    b, f = sofa(960, 980, 860)
+    b, f = sofa(960, 1090, 860)
     sh.add(xmas_tree(1640, 900, 1.0) + b)
     tn = W(c, "90 years.", t0)
     g = char(c, sh, 760, 1090, 1.25, GRANDAD, 1, "hold", "o", t0, t1, 44, brows="up")
     d = char(c, sh, 1160, 1090, 1.25, DAD, -1, "rest", "o", t0, t1, 45)
     sh.add(f)
     bk = rect(-190, -120, 380, 240, "#8E4B36", 6, 8) + rect(-176, -108, 170, 216, CREAM, 3) + rect(6, -108, 170, 216, CREAM, 3) + rect(-156, -84, 130, 90, "#B9AD90", 3) + rect(26, -84, 130, 90, "#B9AD90", 3) + "".join(f'<line x1="{x}" y1="{y}" x2="{x + 120}" y2="{y}" stroke="{INK2}" stroke-width="4" opacity=".4"/>' for x in (-150, 30) for y in (36, 60, 84))
-    c.item(sh, bk, 960, 850, 1, None)
+    c.item(sh, bk, 960, 880, 1, None)
     d.look_at(t0 + .1, -.7, .8)
     g.look_at(t0 + .1, .5, .9)
     label(c, sh, tn - .5, "FIRST TIME IN 90 YEARS", 1010, 250, "card", 62, sfx="ding")
@@ -288,7 +290,7 @@ def torn_cheque(c, sh, t0, t1):
 
 def second_envelope(c, sh, t0, t1):
     """Behind the Adidas file: another agreement. She pulls it out, reads the name on it, and freezes."""
-    office(sh, night=True, win=False, cabinets=False)
+    office(sh, night=True, win=False, cabinets=False, planner=False)
     ta, tb, tr = W(c, "another agreement", t0), W(c, "buried inside", t0), W(c, "make relegation", t0)
     for k in range(4):
         x = 1090 + k * 200
@@ -304,7 +306,7 @@ def second_envelope(c, sh, t0, t1):
     f.feel(tb, "shocked").look_at(ta, .8, -.2)
     f.pose(tr - .1, "celebrate", .3, armL=(48, -98), armR=(88, 4))
     lamp_ = c.uid("al")
-    label(c, sh, tr, "THE SECOND AGREEMENT", 620, 300, "red", 46, sfx="ding")
+    label(c, sh, tr, "THE SECOND AGREEMENT", 520, 210, "red", 46, sfx="ding")
     f.brow(tr, "worry").mouth(tr, "frown")
 
 
@@ -321,7 +323,7 @@ def go_down(c, sh, t0, t1):
     c.tween(cab, td - .5, 1.1, "translate(0 0)", "translate(0 530)", "power1.inOut")
     u.move(td - .5, 1.1, y=986, ease="power1.inOut")
     u.feel(td - .4, "worried")
-    label(c, sh, W(c, "simply whether", t0), "AFFORD TO GO DOWN?", 1455, 330, "card", 40)
+    label(c, sh, W(c, "simply whether", t0), "AFFORD TO GO DOWN?", 1455, 760, "card", 38)
 
 
 def stay_down(c, sh, t0, t1):
@@ -331,12 +333,12 @@ def stay_down(c, sh, t0, t1):
     cab = c.uid("cab")
     sh.add(f'<g transform="translate(960 470)"><g id="{cab}" data-bleed="1" transform="translate(0 530)">{lift_cabin(f"<g transform=\"translate(0 -318)\">{crest("manutd", 50)}</g>")}</g></g>')
     c.tween(cab, t0 + .5, 1.0, "translate(0 530)", "translate(0 0)", "power1.inOut")
-    u = char(c, sh, 1300, 976, .82, CHIEF, -1, "rest", "worry" if False else "frown", t0, t1, 57, held={"L": case()}, brows="worry")
+    u = char(c, sh, 1270, 976, .82, CHIEF, -1, "rest", "worry" if False else "frown", t0, t1, 57, held={"L": case()}, brows="worry")
     u.look_at(t0 + .6, -.7, -.9)
     sh.add(rect(1118, 760, 60, 110, INK2, 4, 8))
     c.item(sh, f'<path d="M0 -22 L18 8 L-18 8 Z" fill="{BRICK}" {p.S} stroke-width="3"/>', 1148, 794, 1, t0 + .7, "pop")
     sh.add(f'<path d="M1148 850 L1166 822 L1130 822 Z" fill="#7D7866" {p.S} stroke-width="3"/>')
-    label(c, sh, ts - .15, "STAY DOWN?", 1455, 660, "red", 54)
+    label(c, sh, ts - .15, "STAY DOWN?", 1590, 700, "red", 54)
     c.sfx_at(ts, "thud")
     u.feel(ts, "shocked")
     for k, (x, lk) in enumerate(((300, RIVAL), (620, RIVAL3))):

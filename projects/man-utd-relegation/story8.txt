@@ -1,0 +1,12 @@
+[
+    ("escape_door", "Now, there is a", ["The agreement governing United’s", "if they fail to"], "whoosh"),
+    ("only_twice", "The catch?", ["during the life of", "and never in consecutive"], None),
+    ("second_year", "So even if United", ["they couldn’t simply rely"], None),
+    ("straight_back", "Which brings us", ["What happens if they"], "whoosh"),
+    ("crossroads", "A relegated United would", ["Keep their expensive", "or sell players and", "Neither guarantees"], None),
+    ("desperate", "And selling isn’t", ["Every club in", "and when buyers know", "they have rather"], None),
+    ("wages_heavy", "Some of the most", ["because few clubs"], None),
+    ("leeds90", "Then there’s the football.", ["Leeds United came down", "collected 90 points"], "whoosh"),
+    ("wembley_loss", "They lost the play-off", [], None),
+    ("no_refund", "And the particularly uncomfortable", ["is that there’s no"], None),
+]

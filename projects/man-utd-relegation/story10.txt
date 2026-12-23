@@ -1,0 +1,12 @@
+[
+    ("rivals_party", "And here’s perhaps", ["Some Premier League clubs", "might have a commercial"], "whoosh"),
+    ("broadcasters", "When broadcasters negotiate", ["the clubs they’re paying", "and United are one"], None),
+    ("windfall", "Of course, the Championship", ["so one league’s loss"], None),
+    ("not_bankrupt", "Now, none of this", ["The club would still", "and one of the most"], "whoosh"),
+    ("survive_escape", "But surviving relegation and", [], None),
+    ("back74", "When Manchester United went", ["was getting the football", "And they did it"], "whoosh"),
+    ("different", "A modern Manchester United", [], None),
+    ("rebuild_pay", "This time, the club", ["while paying for a", "capable of getting it"], None),
+    ("built_for_pl", "Manchester United have spent", ["that belongs in"], None),
+    ("table_dont_care", "Unfortunately, the league", ["how big your business"], None),
+]

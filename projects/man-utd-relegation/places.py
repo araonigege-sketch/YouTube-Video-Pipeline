@@ -92,8 +92,8 @@ def ot_exterior(sh, night=False, sky=None, plaza=True, wet=False):
     o += rect(420, 420, 1080, 450, glass, 6)
     o += "".join(f'<line x1="{420 + k * 108}" y1="420" x2="{420 + k * 108}" y2="870" stroke="{INK}" stroke-width="3" opacity=".55"/>' for k in range(1, 10))
     o += "".join(f'<line x1="420" y1="{y}" x2="1500" y2="{y}" stroke="{INK}" stroke-width="3" opacity=".55"/>' for y in (500, 580, 700, 780))
-    o += rect(500, 596, 920, 92, RED, 5, 6) + T("MANCHESTER UNITED", 960, 661, 62, WHITE)
-    o += f'<g transform="translate(960 512)">{crest("manutd", 130)}</g>'
+    o += rect(500, 436, 920, 92, RED, 5, 6) + T("MANCHESTER UNITED", 960, 501, 62, WHITE)
+    o += f'<g transform="translate(960 376)">{crest("manutd", 84)}</g>'
     o += "".join(rect(x, 742, 96, 128, "#6D1F22" if not night else "#4A1D22", 5) + f'<line x1="{x + 48}" y1="742" x2="{x + 48}" y2="870" {p.S} stroke-width="4"/>' for x in (180, 300, 1524, 1644))
     o += rect(0, 868, 1920, 212, "#8FA0A0" if wet else ("#B9AD90" if not night else "#5C6660"), 0) + f'<line x1="0" y1="868" x2="1920" y2="868" {p.S} stroke-width="5"/>'
     if plaza:
@@ -153,10 +153,10 @@ def league_building(sh, sky="#CFE0DC", lights=True):
     o += rect(110, 80, 710, 390, "#F3E3B4", 5) + rect(1100, 80, 710, 390, "#F3E3B4", 5)
     o += "".join(rect(x, 80, 26, 390, "#E0C987", 3) for x in (150, 780, 1114, 1744))
     o += rect(110, 440, 710, 30, "#A8443B", 4) + rect(1100, 440, 710, 30, "#A8443B", 4)
-    for x in (465, 1455):
+    for x in (205, 725, 1455):
         o += (f'<line x1="{x}" y1="80" x2="{x}" y2="112" {p.S} stroke-width="5"/><path d="M{x - 66} 118 Q{x} 160 {x + 66} 118" fill="none" stroke="{BRASS}" stroke-width="8"/>'
               + "".join(f'<circle cx="{x + d}" cy="{122 + (14 if d == 0 else 0)}" r="10" fill="{MUSTARD}" {p.S} stroke-width="3"/>' for d in (-60, 0, 60)))
-    o += rect(230, 178, 470, 62, "#4B2A66", 5, 8) + T("PREMIER LEAGUE", 465, 222, 42, WHITE)
+    o += rect(300, 98, 330, 58, "#4B2A66", 5, 8) + T("PREMIER LEAGUE", 465, 138, 32, WHITE)
     # lower floor
     o += rect(110, 560, 710, 440, "#B9B49E", 5) + rect(1100, 560, 710, 440, "#B9B49E", 5)
     o += "".join(f'<path d="M{x} 560 l 16 40 l -12 30 l 18 44" fill="none" stroke="{INK}" stroke-width="4" opacity=".5"/>' for x in (180, 700, 1230, 1690))
@@ -194,7 +194,7 @@ def archive(sh, lit=True):
         sh.add(lamp(975, 0, 120))
 
 
-def office(sh, night=False, win=True, cabinets=True, wall="#C9D3C4"):
+def office(sh, night=False, win=True, cabinets=True, wall="#C9D3C4", planner=True):
     """The finance office: filing cabinets, a wall planner, a window on the stadium."""
     base(sh, wall if not night else "#4E626A", "#A98F68", 810, "wall" if not night else "dark")
     if win:
@@ -202,7 +202,8 @@ def office(sh, night=False, win=True, cabinets=True, wall="#C9D3C4"):
     if cabinets:
         for x in (60, 210):
             sh.add(rect(x, 420, 140, 390, "#7D8A90", 5, 4) + "".join(rect(x + 14, 434 + k * 94, 112, 82, "#93A0A5", 4, 4) + rect(x + 50, 466 + k * 94, 40, 12, BLACK, 0, 4) for k in range(4)))
-    sh.add(rect(430, 110, 360, 250, WHITE, 5, 6) + rect(430, 110, 360, 44, RED, 5, 6) + "".join(rect(446 + (k % 7) * 47, 168 + (k // 7) * 44, 38, 34, "#E9DFC4", 0, 3) for k in range(28)))
+    if planner:
+        sh.add(rect(430, 110, 360, 250, WHITE, 5, 6) + rect(430, 110, 360, 44, RED, 5, 6) + "".join(rect(446 + (k % 7) * 47, 168 + (k // 7) * 44, 38, 34, "#E9DFC4", 0, 3) for k in range(28)))
 
 
 def living_room(sh, xmas=True, tvx=1400):
@@ -224,7 +225,7 @@ def xmas_tree(x, y, s=1.0):
             + f'<path d="M0 -540 l 12 28 l 30 2 l -23 20 l 8 30 l -27 -17 l -27 17 l 8 -30 l -23 -20 l 30 -2 Z" fill="{MUSTARD}" {p.S} stroke-width="4"/></g>')
 
 
-def sofa(x, y=960, w=620, col="#4F7F86"):
+def sofa(x, y=1090, w=620, col="#4F7F86"):
     """Returns (back, front): the back goes behind the people, the front over their legs."""
     b = rect(x - w / 2, y - 330, w, 270, col, 6, 40)
     f = rect(x - w / 2 - 40, y - 170, w + 80, 170, col, 6, 30) + rect(x - w / 2 - 60, y - 250, 100, 250, col, 6, 36) + rect(x + w / 2 - 40, y - 250, 100, 250, col, 6, 36)
@@ -354,9 +355,9 @@ def glass_jar(x, base_, w, h, name="", col=INK):
             f'<ellipse cx="{x}" cy="{base_ - h}" rx="{w / 2}" ry="16" fill="{WHITE}" fill-opacity=".35" {p.S} stroke-width="6"/><path d="M{x - w / 2 + 24} {base_ - h + 40} L{x - w / 2 + 24} {base_ - 60}" stroke="{WHITE}" stroke-width="10" stroke-linecap="round" opacity=".6"/>')
 
 
-def corridor(sh, wall="#D8CDB2", carpet="#A8443B"):
+def corridor(sh, wall="#D8CDB2", carpet="#A8443B", lamps=True):
     base(sh, wall, carpet, 830)
-    sh.add(rect(0, 0, 1920, 60, "#C9BC9C", 5) + "".join(lamp(x, 60, 30, BRASS, False) for x in (330, 960, 1590)))
+    sh.add(rect(0, 0, 1920, 60, "#C9BC9C", 5) + ("".join(lamp(x, 60, 30, BRASS, False) for x in (330, 960, 1590)) if lamps else ""))
 
 
 def door(x, y=830, w=250, h=470, col=DARKWOOD, plate_txt="", plate_col=INK, open_=0, inner=None):

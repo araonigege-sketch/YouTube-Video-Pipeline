@@ -270,7 +270,7 @@ class Char:
             out.append(f'<g transform="translate({sx * ex + dx} -2)"><g id="{i}-eye{k}" transform="scale(1 1)">'
                        f'<ellipse cx="0" cy="0" rx="6.5" ry="8" fill="{INK}"/></g></g>')
         out.append("</g>")
-        brows = {"calm": (-4, 0), "up": (-10, 0), "angry": (-4, 1), "worry": (-8, -1)}[lk["brows"]]
+        brows = {"calm": (-4, 0), "up": (-10, 0), "angry": (-4, -1), "worry": (-8, 1)}[lk["brows"]]
         for sx in (-1, 1):
             tilt = brows[1] * sx * 10
             out.append(f'<g id="{i}-browg{0 if sx < 0 else 1}" transform="translate(0 0)">')
@@ -290,7 +290,7 @@ class Char:
         if lk["mustache"]:
             out.append(f'<path d="M{dx - 22} 26 q 11 -10 22 -3 q 11 -7 22 3 q -11 6 -22 0 q -11 6 -22 0 z" fill="{lk["hair_color"]}"/>')
         # mouths
-        mx, my = dx, 34 if not lk["beard"] else 36
+        mx, my = dx, 34 if not lk["beard"] else 45      # inside the beard, or a grin vanishes against the face
         MC = FACE if lk["beard"] else INK
         shapes = {
             "smile": f'<path d="M-14 -2 Q0 12 14 -2" fill="none" stroke="{MC}" stroke-width="5" stroke-linecap="round"/>',
@@ -359,13 +359,13 @@ class Char:
         self.st["mouth"] = b
         return self
 
-    BROWS = {"calm": (-4, 0), "up": (-12, 0), "angry": (-2, 1.3), "worry": (-9, -1.2)}
+    BROWS = {"calm": (-4, 0), "up": (-12, 0), "angry": (-2, -1.3), "worry": (-9, 1.2)}
 
     def brow(self, t: float, shape: str, d: float = 0.18):
         """Change the eyebrows (calm | up | angry | worry): the quickest way to read a reaction with the sound off."""
         if shape == self._brow:
             return self
-        b0 = {"calm": (-4, 0), "up": (-10, 0), "angry": (-4, 1), "worry": (-8, -1)}[self.look["brows"]]
+        b0 = {"calm": (-4, 0), "up": (-10, 0), "angry": (-4, -1), "worry": (-8, 1)}[self.look["brows"]]
         ex, dx = 21, 9 * self.face
         import math
         def st(name, sx):

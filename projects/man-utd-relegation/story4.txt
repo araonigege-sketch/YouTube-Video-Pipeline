@@ -1,0 +1,12 @@
+[
+    ("back_adidas", "And then there’s commercial", [], "whoosh"),
+    ("ninety_avg", "On paper, that", [], None),
+    ("podiums", "But on Quinn’s reading", ["would be £90", "and £80 million", "Outside the Premier League"], None),
+    ("lagos", "Here’s the thing", ["to throw away"], "whoosh"),
+    ("sponsor_buys", "But a sponsor is buying", ["A sponsor is buying exposure."], None),
+    ("exposure", "And exposure on a", ["than exposure on"], None),
+    ("adds_up", "So what does it", ["In Quinn’s model of", "falls to around £392"], "whoosh"),
+    ("scenario", "That’s a scenario,", ["But it’s roughly", "earned in the year"], None),
+    ("cut_costs", "Now, losing nearly", ["But most businesses", "would do the obvious"], None),
+    ("contracts_chained", "And that’s where", [], None),
+]

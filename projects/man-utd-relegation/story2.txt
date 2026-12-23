@@ -1,0 +1,14 @@
+[
+    ("projector", "To answer that,", [], "whoosh"),
+    ("rel74", "In April 1974,", ["were relegated from"], None),
+    ("backheel", "People often remember", ["which is Denis", "backheeling a late"], None),
+    ("elsewhere", "But results elsewhere", [], None),
+    ("parade75", "And what happened next", ["Under Tommy Docherty,", "and came straight"], None),
+    ("nothing_to_lose", "The trouble is,", ["no Premier League television", "no Champions League"], None),
+    ("all_three", "The Manchester United of 2026", [], None),
+    ("count_enter", "So to understand", ["how the club actually"], "whoosh"),
+    ("total_677", "In the financial year", ["brought in £677.6", "without their men’s"], None),
+    ("jars_fill", "Now, here’s the part", ["The biggest slice", "It came from commercial", "compared with £206.8", "and £153.5 million"], None),
+    ("cushion", "That matters, because", ["United have a cushion"], None),
+    ("pipes_crack", "But every one of", ["starting with television"], None),
+]

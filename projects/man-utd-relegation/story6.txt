@@ -1,0 +1,12 @@
+[
+    ("sell_pay", "Of course, United could", ["bring the wage bill", "And that would certainly"], "whoosh"),
+    ("agreement26", "But it wouldn’t necessarily", ["created by an agreement"], None),
+    ("old_bonds", "That month, United", ["The old bonds were"], None),
+    ("new_bonds", "The new ones,", ["On the face of"], None),
+    ("condition", "But the deal came", [], None),
+    ("doctor", "When a bank lends", ["before asking whether", "It can require", "Those conditions are"], None),
+    ("ebitda", "United’s key covenant", ["That’s a measure of", "and certain accounting", "like the cost of"], "whoosh"),
+    ("not_cash", "It isn’t the same", ["or the profit", "But lenders like it"], None),
+    ("bar_raised", "Under the new terms,", ["over every rolling", "Before June 2026, the"], "whoosh"),
+    ("credit_line", "The club’s term loan", ["which lets United", "carry a matching"], None),
+]

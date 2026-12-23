@@ -72,7 +72,7 @@ FAN_B = dict(hair="long", hair_color="#5A4632", **C.casual("#4A5A6A", "#22385E",
 FAN_C = dict(hair="side", hair_color="#8A6A3A", **C.casual(RED, "#4A5A6A", scarf=RED))
 FAN_D = dict(hair="bald", hair_color="#5A4632", beard=True, **C.casual("#7FA6A0", "#22282C", scarf=RED))
 LAGOS_FAN = dict(hair="short", hair_color="#22282C", skin="#8A5A3A", **C.player("united", None, legwear="trousers", legwear_color="#3B4650", socks=None, shoes="shoes"))
-CLERK = dict(hair="bun", hair_color="#5A4632", glasses=True, **C.casual("#7FA6A0", "#3B4650", collar=WHITE))
+CLERK = dict(hair="long", hair_color="#A5542E", glasses=False, **C.casual("#7FA6A0", "#3B4650", collar=WHITE))
 DOCTOR = dict(hair="side", hair_color="#B9B4A8", glasses=True, **C.executive("#F3F0E4", tie=INK2, pocket=None))
 WORKER = C.worker()
 BUILDER = dict(C.worker(), hair="short", skin="#C99A74")
@@ -118,7 +118,7 @@ def sheet(w=150, h=200, title="", lines=5, col=WHITE, seal=None, title_col=INK, 
     """A paper document, centred on (0, 0)."""
     o = f'<rect x="{-w / 2}" y="{-h / 2}" width="{w}" height="{h}" rx="5" fill="{col}" {p.S} stroke-width="4"/>'
     if title:
-        o += T(title, 0, -h / 2 + h * .17, min(h * .11, w * .86 / (.62 * len(title))), title_col)
+        o += T(title, 0, -h / 2 + h * .17, min(h * .11, w * .8 / (.68 * len(title))), title_col)
     if big:
         o += T(big, 0, h * .1, min(h * .3, w * .86 / (.6 * len(big))), title_col)
     else:
@@ -146,7 +146,7 @@ def sack(txt="£", s=1.0, col="#C9A46A"):
 
 def chip(txt, col=BRICK, size=34, ink=WHITE):
     """A small tag, centred on (0, 0) (owner: small marks only)."""
-    w = len(txt) * size * .66 + size * 1.3
+    w = len(txt) * size * (.66 if txt.isupper() else .56) + size * 1.3
     return (f'<rect x="{-w / 2:.0f}" y="{-size * .86:.0f}" width="{w:.0f}" height="{size * 1.72:.0f}" rx="{size * .5:.0f}" fill="{col}" {p.S} stroke-width="4"/>' + T(txt, 0, size * .36, size, ink))
 
 
@@ -154,6 +154,7 @@ def sign(txt, w=None, h=80, col=INK, ink=WHITE, size=None, post=0):
     """A painted sign centred on (0, 0); `post` = length of the legs below it."""
     size = size or h * .5
     w = w or len(txt) * size * .68 + 60
+    size = min(size, (w - 40) / (.68 * max(1, len(txt))))      # the words always keep a margin inside the board
     o = ""
     if post:
         o = "".join(f'<rect x="{x - 7}" y="{h / 2 - 4}" width="14" height="{post}" fill="{DARKWOOD}" {p.S} stroke-width="4"/>' for x in (-w * .32, w * .32))
@@ -162,7 +163,7 @@ def sign(txt, w=None, h=80, col=INK, ink=WHITE, size=None, post=0):
 
 def crest(name="manutd", h=120, card=False):
     lg = logo(name, 0, 0, h)
-    return (f'<circle r="{h * .72}" fill="{WHITE}" {p.S} stroke-width="5"/>' if card else "") + lg
+    return (f'<circle r="{h * (1.12 if name == "adidas" else .72):.0f}" fill="{WHITE}" {p.S} stroke-width="5"/>' if card else "") + lg
 
 
 def calendar(top, big, s=1.0, tab=RED):
@@ -236,18 +237,29 @@ def coins_fly(c, sh, t, x0, y0, x1, y1, n=6, gap=.12, d=.55, r=22, arc=-120):
 
 def level(c, sh, x, base, w, h0, h1, t, d, col, wave=True):
     """A filled column whose height changes from h0 to h1 at t (jars, tanks). Drawn from `base` upwards."""
+    if t + d <= sh.t0:                         # already changed before this cut
+        h0, t = h1, None
     i = c.uid("lv")
     top = max(h0, h1, 1)
     sh.add(f'<g transform="translate({x} {base})"><g id="{i}" transform="scale(1 {max(.001, h0 / top):.4f})"><rect x="{-w / 2}" y="{-top}" width="{w}" height="{top}" fill="{col}"/></g></g>')
-    c.tw(f'tl.set("#{i}",{{attr:{{transform:"scale(1 {max(.001, h0 / top):.4f})"}}}},{sh.t0:.3f});'
+    if t is None:
+        return i
+    c.tw(f'tl.set("#{i}",{{attr:{{transform:"scale(1 {max(.001, h0 / top):.4f})"}}}},{min(sh.t0, t - .01):.3f});'
          f'tl.fromTo("#{i}",{{attr:{{transform:"scale(1 {max(.001, h0 / top):.4f})"}}}},{{attr:{{transform:"scale(1 {max(.001, h1 / top):.4f})"}},duration:{d},ease:"power2.inOut",immediateRender:false}},{t:.3f});')
     c.mark(t)
     return i
+
+
+def rect_(w, h):
+    return f'<rect x="{-w / 2}" y="{-h / 2}" width="{w}" height="{h}" fill="{CREAM}" {p.S}/>'
 
 
 def pic(c, sh, t, key, caption, x, y, w=460, h=None, rot=-3, fallback=None, **kw):
     """A real photo as a taped polaroid."""
     f = PH(key)
     if f is None:
-        raise FileNotFoundError(f"photo {key}")
+        import os
+        if not os.environ.get("DRAFT"):            # a render never goes out with a missing photo
+            raise FileNotFoundError(f"photo {key}")
+        return c.item(sh, rect_(w, (h or w * .72) + 90) + T(caption, 0, 0, 24), x, y, 1, t, "drop")
     return K.photo(c, sh, t, f, caption, x, y, w, h, rot, **kw)

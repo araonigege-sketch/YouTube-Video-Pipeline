@@ -1,0 +1,11 @@
+[
+    ("move_plate", "Because the football authorities", [], "whoosh"),
+    ("cant_shrink", "What they can’t do", ["and shrink all"], None),
+    ("payday", "Start with the people.", ["United spent £302", "That covers everyone"], None),
+    ("ucl_rises", "And here’s a detail", ["The club’s annual report", "include pay rises"], None),
+    ("no_clause", "It doesn’t mention any", ["and according to reporting", "are understood not"], None),
+    ("umbrella_flood", "If that’s right,", ["never really planned"], None),
+    ("instalments", "Then there are the players", ["Transfer fees are usually", "so the cash is owed", "United still owed £375", "with around £218"], "whoosh"),
+    ("debt", "And finally, there’s", ["of borrowings at the"], None),
+    ("only_united", "So the bank doesn’t", ["The clubs waiting", "Only Manchester United"], None),
+]
