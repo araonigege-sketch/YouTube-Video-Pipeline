@@ -7,7 +7,9 @@ rows=[]; prev=0.0; err=0
 # owner clips: alias -> (file, crop that removes a burned-in signature, logo or subtitle)
 SIG=[0,0,0.88,0.88]
 CLIPS={'RWG':('B_JczjihVxs',None),'TOUR':('csNCAz2OJiA',SIG),'MSC':('mn0cA7B9uBg',None),'HULL':('imS8cU4yvd0',None),'ZG':('zgpEdHUUmd8',SIG),
-       'BETU':('KBaziA_tTpE',None),'BETU2':('1LHf34gRbc8',None),'CAB':('mO-lKk3Lsn4',[0.06,0,0.88,0.88]),'APMX':('qI1MXIsg-KM',None),'MANN':('ptLfo8-d-RY',None)}
+       'BETU':('KBaziA_tTpE',None),'BETU2':('1LHf34gRbc8',None),'CAB':('mO-lKk3Lsn4',[0.06,0,0.88,0.88]),'APMX':('qI1MXIsg-KM',None),'MANN':('ptLfo8-d-RY',None),
+       'ET':('qDwUA7gYpWs',SIG),'ECT':('Tw526rXhF_I',None),'APMT':('uLf0m3ucV3M',[0.11,0,0.78,0.78]),'WA':('WANkh3JAPNk',None),
+       'RN':('UTL97XFGbL4',[0,0.1,0.86,0.86]),'VL':('vlsO_LgLe54',[0,0.1,0.86,0.86])}
 fills={}
 for ln in open(S/'fills.txt'):
     if ln.strip() and not ln.startswith('#'):

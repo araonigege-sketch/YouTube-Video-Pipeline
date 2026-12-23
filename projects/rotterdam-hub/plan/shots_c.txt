@@ -44,7 +44,8 @@ There’s strong competition | pe31517028@30
 Antwerp-Bruges, in Belgium | pe27009313@2
 - | P:antwerp
 And customers can switch ports | Y:ship leaving port
-In 2025, Rotterdam’s container | Y:crowded terminal
+In 2025, Rotterdam’s container | RWG@99.25
+were struggling with congestion | ECT@36.6
 There wasn’t enough room | Y:stacks full
 and all the containers simply | Y:feeder ship
 So, some transshipment traffic | Y:ship sailing away
@@ -52,10 +53,14 @@ So, some transshipment traffic | Y:ship sailing away
 When space got tight | Y:barge/truck loading
 moving between the port and | pe27468746@4
 Terminals are now expanding | Y:APM MV2 expansion
-In November 2026, APM Terminals | Y:APM 2
+In November 2026, APM Terminals | APMX@30.6
+announced plans for | APMX@36
 another expansion at Maasvlakte 2 | Y:APM 3
-equivalent to about 1.4 | Y:APM 4
-Then there’s the bigger challenge | Y:oil tanks dusk
+equivalent to about 1.4 | APMX@19.8
+still subject to approval | APMX@41
+Then there’s the bigger challenge | ET@84.5
+Much of Rotterdam’s success was built | ET@1121
+and European industry is under | ET@434.4
 and European industry is under | pe6110513@70 | reuse=the ironworks, later in the take
 If Europe uses much less | pe39102373@38 | reuse=the pump, a hand lifts the next nozzle
 a huge piece of the port’s | Y:tanker jetties

@@ -110,7 +110,8 @@ The Fairland carried 226 | A:fairland | reuse=the same ship named again
 Today, the port authority says | Y:giant ship arriving
 the first and last port of call | Y:giant ship arriving 2
 for some of the world’s largest | Y:giant ship deck stacks
-built to carry the equivalent | Y:MSC London class ship
+built to carry the equivalent | ET@518.2
+more than 24,000 twenty-foot | ET@522.2
 Here’s why size creates | Y:hull waterline of giant ship
 - | P:draught
 So, if the water is too shallow | Y:ship draught marks / bow

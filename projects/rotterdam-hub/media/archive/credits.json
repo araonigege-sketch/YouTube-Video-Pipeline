@@ -22,5 +22,29 @@
   "artist": "Unknown authorUnknown author",
   "date": "between 1857 and 1863date QS:P,+1850-00-",
   "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_en_de_nieuwe_waterweg_naar_zee,_1857.jpg"
+ },
+ "map_1834": {
+  "file": "map_1834.jpg",
+  "title": "Kaart van de Rivier de Maas voor Rotterdam ter verklaring van het Ontwerp tot Indijking en Vergroting der Stad, 30 Augustus 1834.jpg",
+  "license": "CC0",
+  "artist": "Martinus Gijsbertus Beijerinck (1787-1854) en Pieter Caland",
+  "date": "1834",
+  "page": "https://commons.wikimedia.org/wiki/File:Kaart_van_de_Rivier_de_Maas_voor_Rotterdam_ter_verklaring_van_het_Ontwerp_tot_Indijking_en_Vergroting_der_Stad,_30_Augustus_1834.jpg"
+ },
+ "caland_dam": {
+  "file": "caland_dam.jpg",
+  "title": "Doorsnede HvH dam volgens Caland 1865.jpg",
+  "license": "Public domain",
+  "artist": "Pieter Caland",
+  "date": "1865",
+  "page": "https://commons.wikimedia.org/wiki/File:Doorsnede_HvH_dam_volgens_Caland_1865.jpg"
+ },
+ "bomb_laurens": {
+  "file": "bomb_laurens.jpg",
+  "title": "Rotterdam, Laurenskerk, na bombardement van mei 1940.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author",
+  "date": "1940",
+  "page": "https://commons.wikimedia.org/wiki/File:Rotterdam,_Laurenskerk,_na_bombardement_van_mei_1940.jpg"
  }
 }

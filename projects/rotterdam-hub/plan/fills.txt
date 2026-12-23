@@ -1,7 +1,7 @@
 # start phrase of a Y: slot | clip@in-point | options.  Clip aliases are in build.py (CLIPS).
 The containers arrive in Rotterdam | MSC@8
-clear customs | RWG@157
-In 2025, Europe’s largest port | RWG@124.2
+clear customs | RWG@158
+In 2025, Europe’s largest port | RWG@124
 handled more than 428 million | RWG@106
 But what makes Rotterdam remarkable | RWG@79.9
 So, how did Rotterdam become | TOUR@74
@@ -15,12 +15,11 @@ Here’s why size creates | HULL@17.6
 So, if the water is too shallow | HULL@79.4
 a giant ship may have to arrive | ZG@227.3
 next to deep water | TOUR@425
-Then, in 2008, work began | A:mv2_air
 In the first phase alone | pe13368021@6
 240 million cubic meters | pe39979462@8
 and its first two big container | RWG@83.2
 both heavily automated | RWG@69
-So, Rotterdam wasn’t just building | RWG@36.2
+So, Rotterdam wasn’t just building | RWG@36.7
 But having the deepest berths | MSC@29
 doesn’t automatically make a port | RWG@181
 Because the cargo still needs | RWG@137.7
@@ -50,11 +49,74 @@ because the right permission | RWG@164
 Security matters too | RWG@146.6
 Import containers used to be | RWG@170.4
 called the Secure Chain | RWG@149.3
-Rotterdam needs two things | MSC@38
 The cargo itself | RWG@43.1
 Terminals are now expanding | APMX@9.4
-# stand-ins until the Nieuwe Waterweg clips arrive
-0 | ZG@199.6
-Let’s find out | ZG@209
-close to the main shipping | HULL@72.5
-linking Europe with the rest | MSC@25.2
+0 | ET@315.7 | move=push
+Let’s find out | ET@424.4
+close to the main shipping | ET@690.3
+linking Europe with the rest | ET@413
+But it gave Rotterdam a direct | ET@195.7
+and the city’s port management | ECT@1
+Europe Container Terminals | ECT@18.85
+In 1993, it opened what | ECT@15.5
+world’s first automated container terminal | ECT@40.6
+So, its container business | ET@800.7
+that was already enormous | ET@101
+roughly 79 feet | ET@391
+and no locks to pass | ET@329.3
+to inland terminals | VL@27
+And even a container that travels | ECT@60.5
+When you include cargo like oil | ET@805.7
+And the fourth highway | ET@832.5
+more than 900 miles | ET@777
+carrying crude oil, fuels | ET@67
+Oil can arrive by tanker | ET@697
+And according to the port authority | ET@209
+just because it charges the least | ECT@44.6
+And those pipelines lead to | ET@704
+Because Rotterdam isn’t only | ET@387.8
+It’s also a giant industrial | ET@377.4
+Oil is still enormous here | ET@583
+crude oil throughput was | ET@815
+Some is processed right here | ET@1098
+Here’s a simplified chain | ET@790
+One company’s presence gives | ET@1103.5
+Economists call this clustering | ET@1117.2
+It works more like the owner | ECT@86.4
+It builds and maintains | ET@1195.7
+and charges ships port dues | ET@557.6
+Commercial companies run the terminals | APMT@392
+supports around 182,000 jobs | APMT@226 | hold=one worker for the jobs figure
+doesn’t have to send separate | ET@429.7
+Food is a good example | ET@627
+But across hundreds of billions | ET@562
+from shipping lines and customs | ET@400.8
+A container can be sitting | APMT@473
+In 2025, Portbase said | ET@337.4
+can collect a container | VL@45.5
+Rotterdam needs two things | ET@613.6
+and the information that tells | APMT@431
+In 2018, after a long | RN@5.7
+the Rhine fell to unusually | WA@7.5
+it was nearly impossible | WA@17.6
+The ocean hadn’t gone anywhere | ET@438
+Rotterdam could still handle | ECT@20.65
+But the river connecting them | VL@1
+In August 2026, during another | VL@135.5
+Statistics Netherlands reported | RN@14.3
+One of Europe’s biggest maritime | ET@468.9
+because a river hundreds of miles | WA@12.4
+And customers can switch ports | MSC@33
+There wasn’t enough room | APMT@481
+and all the containers simply | ET@1150
+When space got tight | VL@118
+another expansion at Maasvlakte 2 | APMX@15
+a huge piece of the port’s | ET@763.4
+Getting them to Rotterdam | ET@325.1
+Ports, rivers, railways | ECT@25.15
+all working together | ECT@69.2
+The Dutch built a better | ET@200
+And around those connections | ET@1127
+Because building another port | ECT@57.6
+where would you put your | ECT@49.65
+Into bigger terminals | ECT@23

@@ -4,7 +4,8 @@ So, it did what the Dutch | pe32156431@5
 It made new land | pe39979462@32
 The first Maasvlakte was built | A:maasvlakte1
 in the 1960s and early | F:europoort67
-Then, in 2008, work began | Y:Boskalis Maasvlakte 2 dredger
+Then, in 2008, work began | APMT@41.05
+on Maasvlakte 2 | APMT@42.95
 - | P:land
 In the first phase alone | Y:Boskalis sand spraying (rainbowing)
 240 million cubic meters | Y:Boskalis sand landing, bulldozers
@@ -27,7 +28,8 @@ how do they get there | Y:container set down on truck / AGV
 Here’s a clue | Y:barge in port with containers
 - | P:ships
 A great seaport handles ships | Y:big ship at quay
-A great supply chain hub | Y:barge + rail + truck in one frame
+A great supply chain hub | ECT@55.15
+everything that happens next | ECT@65.1
 And Rotterdam has four main | px230045@6 | reuse=the city as the start of the four routes, four seconds
 The first is water | pe856209@20 | reuse=container barge, an earlier part of the 67-second take
 Barges can load large numbers | Y:barge being loaded
@@ -124,7 +126,8 @@ and temperature-controlled transport | px8764@0.4
 Rotterdam is continuing to develop | Y:Maasvlakte empty land / quay
 with cold stores right next | Y:reefer stacks on quay
 Third, there’s the European Union’s | A:eu
-Once goods from outside | Y:customs / containers
+Once goods from outside | VL@76.1
+through Dutch customs | RWG@158 | reuse=the Dutch customs sign, on the words Dutch customs
 - | P:market
 Not every shipment clears | px210123@2
 And taxes, duties and safety | A:customs
@@ -132,7 +135,8 @@ And that brings us back | pe28056109@0.3
 they can be recorded as Dutch | Y:terminal containers
 Eurostat, the EU’s statistics | A:eurostat
 is part of the reason | px370693@2
-Strictly speaking, that effect | Y:containers passing through
+Strictly speaking, that effect | ECT@27.25
+while passing through | ECT@51.35
 But Dutch companies also buy | pe4294437@8
 with little or no processing | pe6079419@6
 And here’s where the numbers | pe32383883@8 | reuse=euros again, second half of the clip
