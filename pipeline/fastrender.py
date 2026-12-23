@@ -20,7 +20,7 @@ from pathlib import Path
 
 from .util import PipelineError, ffmpeg
 
-VERSION = "3"
+VERSION = "4"
 PART = 60          # frames per piece of work: long pages are shared between the browsers
 _CLIP = re.compile(r'id="([^"]+)"[^>]*?data-start="([\d.]+)" data-duration="([\d.]+)"')
 
@@ -48,6 +48,9 @@ def _plan(build: Path, shots: list[dict], fps: int, cache: Path) -> tuple[list[d
     for i, s in enumerate(shots):
         f0, f1 = s["f0"], s["f1"]
         clip = base / f"s{i:03d}.mp4"
+        if not clip.exists():                                     # working ahead: this footage has not arrived yet
+            files.append([])
+            continue
         on = [c for c in clips if c[0] < f1 / fps - 1e-6 and c[1] > f0 / fps + 1e-6]
         vis = [[max(f0, -int(-(c[0] * fps - 1e-4) // 1)), min(f1, -int(-(c[1] * fps - 1e-4) // 1))] for c in on]
         vis = [v for v in vis if v[1] > v[0]]
@@ -56,8 +59,12 @@ def _plan(build: Path, shots: list[dict], fps: int, cache: Path) -> tuple[list[d
             continue
         ids = set().union(*(c[3] for c in on))
         h = hashlib.md5()
-        for x in (VERSION, parts["css"], clip.with_suffix(".key").read_text(), str(f0), str(f1), *(c[2] for c in on),
-                  *(line for k, line in js if not k or k & ids),
+        # ids carry a running number (pn3, ph4): name them by their place in this shot, so a page added earlier in the film
+        # does not make every later drawing look new
+        names = {m.group(1): f"{re.sub(r'[0-9]', '', m.group(1))}@{k}" for k, m in enumerate(_CLIP.search(c[2]) for c in on)}
+        plain = lambda x: re.sub(r"\b(" + "|".join(names) + r")(?!\d)", lambda m: names[m.group(1)], x)   # noqa: E731
+        for x in (VERSION, parts["css"], clip.with_suffix(".key").read_text(), str(f0), str(f1), *(plain(c[2]) for c in on),
+                  *(plain(line) for k, line in js if not k or k & ids),
                   *(asset(a) for a in sorted(set(re.findall(r"assets/img/[^\"')& ]+", "".join(c[2] for c in on)))))):
             h.update(x.encode())
         n = max(1, round((f1 - f0) / PART))
@@ -79,9 +86,9 @@ def _frames(f: Path) -> int:
 
 
 def render(build: Path, shots: list[dict], out: Path, fps: int = 30, log=print, workers: int | None = None, sound=None,
-           join: bool = True) -> Path:
+           join: bool = True, ahead: bool = False) -> Path:
     """Draw what is new, check every piece, write the piece list (build/fast/list.txt) and, with `join`, one joined file.
-    `sound`: a future that writes assets/audio.wav. Without `join`, pipeline.deliver encodes straight from the shots."""
+    `ahead`: only draw what can be drawn now. `sound`: a future that writes assets/audio.wav. Without `join`, pipeline.deliver encodes straight from the shots."""
     build, out, t0 = Path(build).resolve(), Path(out), time.time()
     cache = build.parent / "fast"
     cache.mkdir(parents=True, exist_ok=True)
@@ -103,6 +110,10 @@ def render(build: Path, shots: list[dict], out: Path, fps: int = 30, log=print, 
         if r.returncode:
             raise PipelineError(f"fast render failed:\n{r.stderr[-3000:]}")
         log(f"  {(cache / 'draw.log').read_text().splitlines()[-1]} in {time.time() - t0:.0f}s")
+    (cache / "shots.json").write_text(json.dumps([dict(n=s["f1"] - s["f0"], files=[str(f.resolve()) for f in fs])
+                                                  for s, fs in zip(shots, per_shot)]))          # pipeline.deliver reads this
+    if ahead:
+        return cache / "shots.json"
     if sound:
         sound.result()
     (cache / "list.txt").write_text("".join(f"file '{f.resolve()}'\n" for f in files))
@@ -111,8 +122,6 @@ def render(build: Path, shots: list[dict], out: Path, fps: int = 30, log=print, 
     want = shots[-1]["f1"]
     if got != want:
         raise PipelineError(f"the pieces hold {got} frames, the edit has {want}")
-    (cache / "shots.json").write_text(json.dumps([dict(n=s["f1"] - s["f0"], files=[str(f.resolve()) for f in fs])
-                                                  for s, fs in zip(shots, per_shot)]))          # pipeline.deliver reads this
     if join:
         out.parent.mkdir(parents=True, exist_ok=True)
         ffmpeg(["-f", "concat", "-safe", "0", "-i", cache / "list.txt", "-i", build / "assets/audio.wav", "-map", "0:v", "-map", "1:a",

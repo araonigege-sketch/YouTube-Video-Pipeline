@@ -2,10 +2,11 @@
 
   python -m pipeline.deliver projects/<slug> [--mb 210]        after compose; writes out/<slug>_share.mp4
 
-Every shot starts on a hard cut, so each is encoded on its own (four at once) at one constant quality, chosen from a sample so the
-file lands on the target size. That gives the picture of a 2-pass encode without the first pass, and the encoded shots are cached in
-build/deliver: after a fix, only the changed shots are encoded again. Whites and blacks are held to the video range; the sound is
-taken down 0.6 dB because AAC overshoots.
+Every shot starts on a hard cut, so each is encoded on its own (four at once) at one constant quality set by the film's length;
+if the file comes out too big, the shots that cost most (grain, water, leaves) give up a little until it fits. Measured on ep10: the
+picture of the old 2-pass encode at the same size. Encoded shots are cached in build/deliver, so most are done ahead of time
+(compose --ahead) and a fix costs only the changed shots. Whites and blacks are held to the video range; the sound is taken down
+0.6 dB because AAC overshoots.
 """
 from __future__ import annotations
 
@@ -26,16 +27,16 @@ AUDIO_KBPS = 192
 
 
 def _encode(files: list[str], crf: float, work: Path) -> Path:
-    h = hashlib.md5(f"1 {crf}".encode())
+    h = hashlib.md5(f"2 {crf}".encode())
     for f in files:
-        st = os.stat(f)
-        h.update(f"{f} {st.st_size} {st.st_mtime_ns}".encode())
+        st = os.stat(f)                              # not the name: a clip keeps its content when the shot number moves
+        h.update(f"{st.st_size} {st.st_mtime_ns}".encode())
     out = work / f"{h.hexdigest()[:20]}.mp4"
     if out.exists():
         return out
     lst, tmp = out.with_suffix(".txt"), out.with_suffix(".part.mp4")
     lst.write_text("".join(f"file '{f}'\n" for f in files))
-    ffmpeg(["-threads", "1", "-f", "concat", "-safe", "0", "-i", lst, "-an", "-vf", "limiter=min=16:max=235:planes=1,format=yuv420p",
+    ffmpeg(["-threads", "1", "-f", "concat", "-safe", "0", "-i", lst, "-map", "0:v:0", "-vf", "limiter=min=16:max=235:planes=1,format=yuv420p",
             "-c:v", "libx264", "-preset", "slow", "-crf", crf, "-threads", "1", "-x264-params", "stitchable=1", "-r", FPS,
             "-video_track_timescale", "15360", tmp])
     lst.unlink()
@@ -43,29 +44,40 @@ def _encode(files: list[str], crf: float, work: Path) -> Path:
     return out
 
 
-def deliver(P: Path, mb: float = 210, log=print) -> Path:
+def deliver(P: Path, mb: float = 210, log=print, ahead: bool = False) -> Path | None:
     P, t0 = Path(P).resolve(), time.time()
     shots = json.loads((P / "build/fast/shots.json").read_text())          # [{"n": frames, "files": [...]}, ...]
     frames = sum(s["n"] for s in shots)
     work = P / "build/deliver"
     work.mkdir(parents=True, exist_ok=True)
     budget = mb * 1e6 - frames / FPS * AUDIO_KBPS * 125
-    size = lambda fs: sum(f.stat().st_size for f in fs)                    # noqa: E731
+    # ep10: quality 34 cost about 4,480 bytes a frame, and one step changes the size by about 12%
+    crf = min(34.5, max(18.0, round((34 + math.log(4480 * frames / budget) / 0.115) * 2) / 2))
     with ThreadPoolExecutor(max(1, os.cpu_count() or 1)) as ex:
-        run = lambda sel, q: list(ex.map(lambda s: _encode(s["files"], q, work), sel))   # noqa: E731
-        sample = shots[::12]
-        share = sum(s["n"] for s in sample) / frames
-        a, b = size(run(sample, 26)) / share, size(run(sample, 30)) / share
-        slope = math.log(a / b) / 4
-        crf = min(30.0, max(17.0, round((26 + math.log(a / budget) / slope) * 4) / 4))
-        log(f"quality {crf} chosen from {len(sample)} shots ({time.time() - t0:.0f}s)")
-        for _ in range(3):
-            parts = run(shots, crf)
-            got = size(parts)
-            if got <= budget * 1.03 or crf >= 32:
+        ready = [s for s in shots if s["files"]]
+        parts = list(ex.map(lambda s: _encode(s["files"], crf, work), sorted(ready, key=lambda s: -s["n"])))   # longest first
+        if ahead:
+            log(f"encoded ahead: {len(ready)} of {len(shots)} shots at quality {crf}, {time.time() - t0:.0f}s")
+            return None
+        if len(ready) < len(shots):
+            raise PipelineError(f"{len(shots) - len(ready)} shot(s) have no picture yet")
+        q = [crf] * len(shots)
+        while True:
+            parts = list(ex.map(lambda sq: _encode(sq[0]["files"], sq[1], work), zip(shots, q)))
+            sizes = [f.stat().st_size for f in parts]
+            over = sum(sizes) - budget
+            if over <= 0.03 * budget:
                 break
-            crf = math.ceil((crf + math.log(got / budget) / slope) * 4) / 4    # the sample misjudged it: too big to send
-            log(f"{got / 1e6:.0f} MB is over; again at quality {crf}")
+            for i in sorted(range(len(shots)), key=lambda i: -sizes[i] / shots[i]["n"]):
+                if over <= 0:
+                    break
+                if q[i] < crf + 4:
+                    q[i] += 1
+                    over -= sizes[i] * 0.11
+            else:
+                raise PipelineError(f"{sum(sizes) / 1e6:.0f} MB of picture does not fit {mb:.0f} MB: send it in two parts or a bigger file")
+            log(f"{sum(sizes) / 1e6:.0f} MB of picture, budget {budget / 1e6:.0f}: easing {sum(x > crf for x in q)} heavy shot(s)")
+    log(f"quality {crf} ({sum(x > crf for x in q)} heavy shot(s) eased), {sum(sizes) / 1e6:.0f} MB of picture")
     lst = work / "list.txt"
     lst.write_text("".join(f"file '{f}'\n" for f in parts))
     out = P / "out" / f"{P.name}_share.mp4"

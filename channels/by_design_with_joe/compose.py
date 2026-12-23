@@ -25,7 +25,7 @@ Owner rules enforced here: hard cuts only, no SFX, no subtitles, no clip used mo
 warns unless the shot carries `reuse: <why it fits this line too>`)
 (`check` also warns on shots longer than retention.max_shot outside pages), like & subscribe at the end.
 
-  python -m channels.by_design_with_joe.compose <project_dir> [--check | --no-render | --master | --hyperframes]
+  python -m channels.by_design_with_joe.compose <project_dir> [--check | --no-render | --ahead | --master | --hyperframes]
 """
 from __future__ import annotations
 
@@ -257,12 +257,15 @@ def _footage(P: Path, s: dict, n: int, fps: int, ch, clip: Path, width=1920):
             "-crf", "14", "-r", fps, clip])
 
 
-def build_base(P: Path, edit, ch, words, log=print) -> tuple[Path, list[dict]]:
+def build_base(P: Path, edit, ch, words, log=print, ahead=False) -> tuple[Path, list[dict]]:
+    """One clip per shot: build/base/sNNN.mp4, linked from build/clips/<key>.mp4, so adding or moving a shot never rebuilds the
+    others. `ahead`: shots whose footage has not arrived yet are left out."""
     fps = ch["fps"]
     shots = plan_shots(edit, words, fps, P)
-    out = P / "build/base"
+    out, store = P / "build/base", P / "build/clips"
     out.mkdir(parents=True, exist_ok=True)
-    lines = []
+    store.mkdir(parents=True, exist_ok=True)
+    lines, new, missing = [], 0, 0
     for i, s in enumerate(shots):
         n = s["f1"] - s["f0"]
         if n <= 0:
@@ -271,22 +274,35 @@ def build_base(P: Path, edit, ch, words, log=print) -> tuple[Path, list[dict]]:
         key = short_hash(s.get("src"), s.get("from"), s.get("move"), s.get("speed"), s.get("page"), n, ch["grade"],
                          ch["motion"], "v5", s.get("look"), s.get("box"), s.get("crop"), s.get("real"), s.get("match"), s.get("bg"))
         kf = clip.with_suffix(".key")
-        if not (clip.exists() and kf.exists() and kf.read_text() == key):
+        lines.append(f"file '{clip.name}'")
+        if clip.exists() and kf.exists() and kf.read_text() == key:
+            continue
+        clip.unlink(missing_ok=True)
+        kf.unlink(missing_ok=True)
+        keep = store / f"{key}.mp4"
+        if not keep.exists():
+            footage = not s.get("page") or s["page"] == "split"
+            if ahead and footage and not (P / "media" / s["src"]).exists():
+                missing += 1
+                continue
+            tmp = store / f"{key}.part.mp4"
             if s.get("page") == "split":
-                _footage(P, s, n, fps, ch, clip, width=960)
+                _footage(P, s, n, fps, ch, tmp, width=960)
             elif s.get("page"):
                 ffmpeg(["-f", "lavfi", "-i", f"color=c={ch['palette']['stage']}:s=1920x1080:r={fps}", "-frames:v", n,
-                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p", clip])
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p", tmp])
             else:
-                _footage(P, s, n, fps, ch, clip)
-            kf.write_text(key)
-        lines.append(f"file '{clip.name}'")
+                _footage(P, s, n, fps, ch, tmp)
+            tmp.rename(keep)
+            new += 1
+        clip.hardlink_to(keep)
+        kf.write_text(key)
     (out / "list.txt").write_text("\n".join(lines) + "\n")
     base = P / "build/hf/assets/base.mp4"
     base.parent.mkdir(parents=True, exist_ok=True)
     if "--hyperframes" in sys.argv:                  # only the old renderer plays one joined file; fastrender uses the clips
         ffmpeg(["-f", "concat", "-safe", "0", "-i", out / "list.txt", "-c", "copy", base])
-    log(f"base: {len(shots)} shots, {shots[-1]['f1'] / fps:.2f}s")
+    log(f"base: {len(shots)} shots, {shots[-1]['f1'] / fps:.2f}s, {new} new clip(s)" + (f", {missing} still without footage" if missing else ""))
     return base, shots
 
 
@@ -654,17 +670,24 @@ def build_audio(P, ep, edit, ch, dips, log=print) -> Path:
     a, b = edit["range"]
     end = b - a
     au = ch["audio"]
+    out = P / "build/hf/assets/audio.wav"
+    mj = P / "music.json"
+    vo = P / (ep["voice"][0]["file"] if isinstance(ep["voice"][0], dict) else ep["voice"][0])
+    key = short_hash("v1", a, b, au, dips, mj.read_text() if mj.exists() else "", vo.stat().st_mtime_ns,
+                     *((P / x["file"]).stat().st_mtime_ns for x in (json.loads(mj.read_text())["tracks"] if mj.exists() else [])))
+    if out.exists() and out.with_suffix(".key").exists() and out.with_suffix(".key").read_text() == key:
+        log("audio: unchanged")
+        return out
+    out.with_suffix(".key").unlink(missing_ok=True)
     parts = P / "build/audio_parts"
     parts.mkdir(parents=True, exist_ok=True)
-    vo = P / (ep["voice"][0]["file"] if isinstance(ep["voice"][0], dict) else ep["voice"][0])
     voice = parts / "voice.wav"
     ffmpeg(["-i", vo, "-ac", "2", "-ar", "48000", "-af", f"loudnorm=I={au['voice_lufs']}:TP=-1.5:LRA=11", parts / "voice_full.wav"])
     ffmpeg(["-ss", f"{a:.3f}", "-t", f"{end:.3f}", "-i", parts / "voice_full.wav", "-af", "apad", "-t", f"{end:.3f}", voice])
-    out = P / "build/hf/assets/audio.wav"
-    mj = P / "music.json"
     tracks = [t for t in json.loads(mj.read_text())["tracks"] if t["end"] > a and t["start"] < b] if mj.exists() else []
     if not tracks:
         ffmpeg(["-i", voice, "-c", "copy", out])
+        out.with_suffix(".key").write_text(key)
         log("audio: voice only (no music.json)")
         return out
     args, f, labs = [], [], []
@@ -689,6 +712,7 @@ def build_audio(P, ep, edit, ch, dips, log=print) -> Path:
     f.append(f"[{nv}]asplit=2[v][sc];[bed][sc]sidechaincompress=threshold=0.04:ratio={au['duck_ratio']}:attack=40:release=600[duck];"
              f"[v][duck]amix=inputs=2:duration=first:normalize=0,loudnorm=I={au['master_lufs']}:TP=-1.5:LRA=11[o]")
     ffmpeg([*args, "-i", voice, "-filter_complex", ";".join(f), "-map", "[o]", "-t", f"{end:.3f}", "-ar", "48000", out])
+    out.with_suffix(".key").write_text(key)
     log(f"audio: voice + {len(tracks)} music section(s), {len(dips)} dip(s) → {out.name}")
     return out
 
@@ -794,17 +818,31 @@ def check(P: Path, log=print) -> int:
 
 
 def run(P: Path, do_render=True, log=print) -> Path:
+    import fcntl
     P = Path(P)
+    (P / "build").mkdir(exist_ok=True)
+    lock = open(P / "build/.lock", "w")                # one run at a time per project: a second one waits for the first
+    fcntl.flock(lock, fcntl.LOCK_EX)
     ep, edit, ch, words = load(P)
+    if "--ahead" in sys.argv:
+        # work ahead, in the background while the edit is still being checked: draw the graphics and encode the finished shots
+        # for delivery, so the final run only does what changed since
+        from pipeline import deliver, fastrender
+        _, shots = build_base(P, edit, ch, words, log, ahead=True)
+        _, dips = build_overlay(P, edit, ch, words, shots, log)
+        build_audio(P, ep, edit, ch, dips, log)
+        fastrender.render(P / "build/hf", shots, P / "out", fps=ch["fps"], log=log, ahead=True)
+        deliver.deliver(P, log=log, ahead=True)
+        return P
     _, shots = build_base(P, edit, ch, words, log)
     _, dips = build_overlay(P, edit, ch, words, shots, log)
     a, b = edit["range"]
     full = b - a > 300                               # a full episode is not joined into a 2.5 GB master:
     out = P / "out" / f"{P.name}_{int(a)}-{int(b)}s.mp4"         # pipeline.deliver encodes straight from the shots
     if not do_render or "--hyperframes" in sys.argv:
-        build_audio(P, ep, edit, ch, dips, log)
-        if not do_render:
+        if not do_render:                          # pictures only, for the checks; the sound comes with the render
             return P / "build/hf/index.html"
+        build_audio(P, ep, edit, ch, dips, log)
         out.parent.mkdir(exist_ok=True)            # the old whole-video browser render (several times slower), kept as a fallback
         render(P / "build/hf", out, fps=ch["fps"], quality="high", log=log)
     else:
