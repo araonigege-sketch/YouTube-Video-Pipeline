@@ -71,7 +71,7 @@ def _plan(build: Path, shots: list[dict], fps: int, cache: Path) -> tuple[list[d
     return units, files
 
 
-def render(build: Path, shots: list[dict], out: Path, fps: int = 30, log=print, workers: int | None = None) -> Path:
+def render(build: Path, shots: list[dict], out: Path, fps: int = 30, log=print, workers: int | None = None, sound=None) -> Path:
     """Draw what is new, then join it with the footage clips and the soundtrack."""
     build, out, t0 = Path(build).resolve(), Path(out), time.time()
     cache = build.parent / "fast"
@@ -93,6 +93,8 @@ def render(build: Path, shots: list[dict], out: Path, fps: int = 30, log=print, 
         if r.returncode:
             raise PipelineError(f"fast render failed:\n{r.stderr[-3000:]}")
         log(f"  {(cache / 'draw.log').read_text().splitlines()[-1]} in {time.time() - t0:.0f}s")
+    if sound:
+        sound.result()                             # a future that writes assets/audio.wav
     (cache / "list.txt").write_text("".join(f"file '{f.resolve()}'\n" for f in files))
     out.parent.mkdir(parents=True, exist_ok=True)
     ffmpeg(["-f", "concat", "-safe", "0", "-i", cache / "list.txt", "-i", build / "assets/audio.wav", "-map", "0:v", "-map", "1:a",

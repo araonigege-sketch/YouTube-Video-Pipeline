@@ -797,17 +797,20 @@ def run(P: Path, do_render=True, log=print) -> Path:
     ep, edit, ch, words = load(P)
     _, shots = build_base(P, edit, ch, words, log)
     _, dips = build_overlay(P, edit, ch, words, shots, log)
-    build_audio(P, ep, edit, ch, dips, log)
-    if not do_render:
-        return P / "build/hf/index.html"
     a, b = edit["range"]
     out = P / "out" / f"{P.name}_{int(a)}-{int(b)}s.mp4"
-    out.parent.mkdir(exist_ok=True)
-    if "--hyperframes" in sys.argv:                # the old whole-video browser render (4-5x slower), kept as a fallback
+    if not do_render or "--hyperframes" in sys.argv:
+        build_audio(P, ep, edit, ch, dips, log)
+        if not do_render:
+            return P / "build/hf/index.html"
+        out.parent.mkdir(exist_ok=True)            # the old whole-video browser render (several times slower), kept as a fallback
         render(P / "build/hf", out, fps=ch["fps"], quality="high", log=log)
     else:
+        from concurrent.futures import ThreadPoolExecutor
         from pipeline import fastrender
-        fastrender.render(P / "build/hf", shots, out, fps=ch["fps"], log=log)
+        with ThreadPoolExecutor(1) as ex:          # the sound mixes (one CPU, ~2.5 min) while the graphics are drawn
+            sound = ex.submit(build_audio, P, ep, edit, ch, dips, log)
+            fastrender.render(P / "build/hf", shots, out, fps=ch["fps"], log=log, sound=sound)
     log(f"rendered {out}")
     return out
 
