@@ -1,0 +1,5 @@
+// node tools/shots.mjs : the shot list with global times -> build/shots.json (used by tools/sound.py)
+import{createRequire}from'node:module';import fs from'node:fs';const{chromium}=createRequire('/')('playwright');const b=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});const p=await b.newPage();await p.goto('http://localhost:8377/index.html?s=.1');await p.evaluate(()=>window.READY);
+const s=await p.evaluate(()=>window.shots());const src={};for(let q=2;q<=8;q++)src[q]=[...fs.readFileSync(`film/parts/p${q}.js`,'utf8').matchAll(/^S\((.*)$/gm)].map(m=>m[1]);const n={};
+for(const x of s){if(x.part==1){x.kind='p1';continue}const L=src[x.part],i=n[x.part]=(n[x.part]??-1)+1;let j=i;const l=L[j]||'';x.kind=(l.match(/=>\(?\{?(C\.\w+|\w+)\(/)||[])[1]||'f';x.src=(l.match(/coin\(|C\.\w+/g)||[]).join(' ')+(/hand:|arcs:/.test(l)?' move':'')+(/dots:/.test(l)?' dots':'');x.chk=l.slice(0,30)}
+fs.writeFileSync('build/shots.json',JSON.stringify(s.map(({a,b,part,at,kind,src,chk})=>({a,b,part,at,kind,src,chk}))));console.log(s.length);await b.close();

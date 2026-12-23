@@ -10,3 +10,6 @@ film/fonts/
 vo/raw/
 vo/heard*.txt
 __pycache__/
+film/art/
+film/cut/
+mus.npy

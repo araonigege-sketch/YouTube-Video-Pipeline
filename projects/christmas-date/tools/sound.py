@@ -1,10 +1,12 @@
-"""Original score + synthesized effects + mix. No outside recordings. -> audio/mix.wav (voice, ducked music, sfx), -14 LUFS."""
-import numpy as np,subprocess,json
+"""Original score + synthesized effects + mix for the whole film. No outside recordings. -> audio/mix.wav (voice, ducked music, sfx), -14 LUFS.
+MUSIC / FX: how far (dB) the bed and the effects sit under the voice while he speaks."""
+MUSIC,FX=24.0,24.0
+import numpy as np,subprocess,json,functools,re
 from pathlib import Path
-from scipy.signal import butter,sosfilt,lfilter,fftconvolve
-R=Path(__file__).resolve().parents[1]; A=R/'audio'; A.mkdir(exist_ok=True); SR=48000; DUR=95.4; N=int(SR*DUR); rng=np.random.default_rng(11)
+from scipy.signal import butter,sosfilt,lfilter,oaconvolve
+R=Path(__file__).resolve().parents[1]; A=R/'audio'; A.mkdir(exist_ok=True); SR=48000; TL=json.load(open(R/'film/words.json')); DUR=TL['dur']; N=int(SR*DUR); rng=np.random.default_rng(11)
 bp=lambda x,lo,hi,o=2:sosfilt(butter(o,[lo,hi],'bandpass',fs=SR,output='sos'),x); lp=lambda x,f,o=2:sosfilt(butter(o,f,'lowpass',fs=SR,output='sos'),x); hp=lambda x,f,o=2:sosfilt(butter(o,f,'highpass',fs=SR,output='sos'),x)
-db=lambda g:10**(g/20); mus=np.zeros((N,2)); fx=np.zeros((N,2)); wet=np.zeros((N,2))
+db=lambda g:10**(g/20); mus,fx,wet=(np.zeros((N,2),'f4') for _ in '...')
 def put(b,t,x,g,pan=0,send=0):
     i=int(t*SR); n=min(len(x),N-i)
     if n<=0: return
@@ -44,7 +46,59 @@ def beat(t0,t1,pat,g=0):
 beat(14,22.6,'D.tDt.t.'); beat(28.8,30.7,'DtDtDtDt',2); beat(56.2,59.8,'D.tDtt'); beat(61.6,67,'D.tDt.t.',-1); beat(70,77.6,'D.tDttt.',-1)
 for t in (45.4,46.5,47.5): put(mus,t,drum(),-9,0,.8)
 for t in (0,78.1): put(mus,t,drum(),-9,0,1.0)
-ir=np.stack([rng.standard_normal(int(SR*2.8))*np.exp(-np.arange(int(SR*2.8))/SR*2.3) for _ in 'LR'],1); ir=np.stack([lp(ir[:,i],4200) for i in (0,1)],1); ir/=np.sqrt((ir**2).sum(0)); rv=lambda w:np.stack([fftconvolve(w[:,i],ir[:,i])[:N] for i in (0,1)],1); mus+=rv(wet)*.55; wet[:]=0
+# ---- parts 2-8: every part has its own mode, tempo and colour; the sections change at pauses in the narration
+def reed(m,d):
+    n=int(SR*d); t=np.arange(n)/SR; f=mid(m); v=2*np.pi*f*t+.012*f/5*np.sin(2*np.pi*4.8*t)*np.minimum(1,t/.8); x=np.sin(v)+.32*np.sin(2*v)+.10*np.sin(3*v)+.10*bp(rng.standard_normal(n),f*.8,min(f*3,9000)); return x/np.abs(x).max()*np.minimum(1,t/.22)*np.minimum(1,(d-t)/.5)
+def bellp(m,d=3.2):
+    n=int(SR*d); t=np.arange(n)/SR; f=mid(m); x=sum(a*np.sin(2*np.pi*f*r*t)*np.exp(-t*q) for r,a,q in((1,1,1.5),(2.0,.35,2.4),(3.01,.16,4),(5.4,.06,7))); return x/np.abs(x).max()*np.minimum(1,t/.004)
+pl=functools.lru_cache(None)(lambda m,d,i:pluck(m,d).astype('f4')); pd_=functools.lru_cache(40)(lambda ms,d,c:pad(ms,d,cut=c).astype('f4')); dr=[drum(),drum(False)]; bl=functools.lru_cache(None)(bellp)
+DOR,AEO,PHR,ION,LYD=[0,2,3,5,7,9,10],[0,2,3,5,7,8,10],[0,1,3,5,7,8,10],[0,2,4,5,7,9,11],[0,2,4,6,7,9,11]
+def deg(root,mode,k): return root+12*(k//7)+mode[k%7]
+# part: root, mode, bpm, chord degrees, order of textures
+P={2:(52,DOR,80,(0,5,3,4,0,2,3,0),['pluck','pad','pulse','lead','pluck','full']),3:(45,AEO,72,(0,5,2,6,0,3,5,4),['pad','pluck','lead','pulse','pad','pluck']),4:(50,PHR,88,(0,1,0,6,0,5,1,0),['pulse','full','pluck','pad','full','pulse']),
+   5:(43,DOR,76,(0,3,0,6,2,3,4,0),['bell','pluck','pad','lead','bell','pulse']),6:(50,AEO,84,(0,5,3,4,0,6,5,4),['pluck','pulse','lead','full','bell','pluck']),7:(41,LYD,66,(0,1,0,4,5,1,3,0),['lead','bell','pad','pluck','pad','lead']),8:(50,DOR,74,(0,3,6,2,0,5,3,4),['pluck','pad','pulse','lead','bell','full'])}
+HUSH=[(8,'And one thing',5.0),(6,'linked to the apostles',2.0),(7,'Christmas as old',4.0)]
+norm=lambda x:re.sub(r"[^a-z0-9 ]",'',x.lower().replace('-',' '))
+def at(p,phr,nth=0):
+    W=TL['parts'][p-1]; q=norm(phr).split(); L=[(norm(w).split() or [''])[0] for w,_,_ in W]; H=[i for i in range(len(L)) if L[i:i+len(q)]==q]
+    if not H: print('sound: phrase not found',p,phr); return None
+    return TL['off'][p-1]+W[H[nth]][1]
+for p,(root,mode,bpm,ch,tex) in P.items():
+    o,L=TL['off'][p-1],TL['len'][p-1]+(TL['dur']-TL['voice'] if p==8 else .55); W=TL['parts'][p-1]; B=60/bpm; cuts=[0]
+    for i in range(1,len(W)):
+        if W[i][1]-W[i-1][2]>.38 and W[i][1]-cuts[-1]>24 and L-W[i][1]>16: cuts.append(W[i][1])
+    put(mus,o,dr[0],-12,0,1.0); put(mus,o,pd_((root-12,root-5,root),7.0,700),-19,0,.6); rs=np.random.default_rng(40+p)
+    for si,(s0,s1) in enumerate(zip(cuts,cuts[1:]+[L])):
+        kind=tex[si%len(tex)]; last=p==8 and si==len(cuts)-1; mot=[int(x) for x in rs.choice([0,2,4,2,7,4,1,3],8)]; mot[0]=0; rest=set(rs.choice(np.arange(1,8),3,replace=False).tolist()); bar=4*B; nb=max(2,round((s1-s0)/(2*bar))); cl=(s1-s0)/nb; B2=cl/8
+        for c in range(nb):
+            t=o+s0+c*cl; k=ch[(c+si*2)%len(ch)]
+            if last and c>=nb-2: k=0
+            md=ION if last and c>=nb-2 else mode; tri=[deg(root,md,k+j) for j in(0,2,4)]; lo=tri[0]-12 if tri[0]-12>=33 else tri[0]
+            put(mus,t,pd_((lo,tri[0],tri[1],tri[2]) if kind!='pluck' else (lo,tri[2]),round(cl+1.8,2),700 if kind in('pad','lead') else 560),{'pad':-15.5,'lead':-17,'bell':-18}.get(kind,-19),0,.6)
+            if kind in('pluck','full','pulse'):
+                for j in range(16 if kind!='pulse' else 8):
+                    q=j%8
+                    if q in rest and not(q==4 and c%2): continue
+                    m=deg(root,md,k+mot[q]+(7 if j>=8 and q in(2,6) and c%2 else 0)); st=B2/2 if kind!='pulse' else B2
+                    if kind=='pulse': m=deg(root,md,k+(0,4,0,2,0,4,7,4)[q])
+                    put(mus,t+j*st+rs.uniform(0,.012),pl(m,2.4,int(rs.integers(3))),(-17.5 if kind!='pulse' else -18.5)+rs.uniform(-2,1)+(1.5 if q==0 else 0),-.2+.2*rs.uniform(-1,1),.5)
+            if kind=='bell':
+                for j,m in enumerate((4,2,7,4,9,7)):
+                    if (j+c)%3!=2: put(mus,t+j*cl/6,bl(deg(root+12,md,k+m)),-24+rs.uniform(-2,1),.3*rs.uniform(-1,1),.8)
+            if kind=='lead':
+                sg=(4,3,2) if c%2 else (2,4,1)
+                for j,m in enumerate(sg): put(mus,t+(0,.42,.68)[j]*cl,reed(deg(root+12 if root<48 else root,md,k+m),cl*(.44,.28,.36)[j]),-25,.15,.9)
+            if kind in('full','pulse'):
+                for j,b_ in enumerate('D..tD.t.' if kind=='full' else 'D...t...'):
+                    if b_!='.': put(mus,t+j*B2,dr[0 if b_=='D' else 1],-16.5 if b_=='D' else -28,0 if b_=='D' else .25,.3)
+    if p<8: put(mus,o+L-1.2,pd_((root-12,root,root+7),4.0,500),-24,0,.6)
+env=np.ones(N,'f4')
+for p,phr,d in HUSH:
+    t=at(p,phr)
+    if t is not None:
+        i,j,f=int(t*SR),int((t+d)*SR),int(.8*SR); env[i-f:i]*=np.linspace(1,.18,f); env[i:j]*=.18; env[j:j+2*f]*=np.linspace(.18,1,2*f)
+mus*=env[:,None]
+ir=np.stack([rng.standard_normal(int(SR*2.8))*np.exp(-np.arange(int(SR*2.8))/SR*2.3) for _ in 'LR'],1); ir=np.stack([lp(ir[:,i],4200) for i in (0,1)],1); ir/=np.sqrt((ir**2).sum(0)); rv=lambda w:np.stack([oaconvolve(w[:,i],ir[:,i].astype('f4'))[:N] for i in (0,1)],1).astype('f4'); mus+=rv(wet)*.55; wet[:]=0
 # ---- effects
 def paper(d=.5,br=1.):
     n=int(SR*d); x=bp(rng.standard_normal(n),700*br,6500*br); gr=lp(np.abs(rng.standard_normal(n)),45); t=np.arange(n)/SR; x*=np.sin(np.pi*np.clip(t/d,0,1))**.8*(.4+gr/gr.max()); return x/np.abs(x).max()
@@ -71,13 +125,36 @@ cr=bp(rng.standard_normal(n),350,2400)*(1+.5*lp(rng.standard_normal(n),3)/.01*.0
 for i in range(16): put(fx,65.75+1.25*(1-(1-i/16)**.5)*1.0,tick(),-25,.1)
 for i in range(1,10): put(fx,75.0+2.2*(.5-np.arcsin(1-2*min(.98,i/9))/np.pi),tick(),-24,.2,.3)
 for t in (70.9,71.7,72.9): n=int(SR*.5); q=np.arange(n)/SR; put(fx,t,(np.sin(2*np.pi*(520+60*q)*q)+.6*np.sin(2*np.pi*1290*q))*np.exp(-q*7),-36,0,.6)
+T0=np.arange(len(hv))/SR
+# ---- effects of parts 2-8, chosen by the kind of shot
+def scratch(d):
+    n=int(SR*d); t=np.arange(n)/SR; return bp(rng.standard_normal(n),2000,7000)*(.25+.75*np.clip(np.sin(2*np.pi*(5.5*t+.8*np.sin(t*2.1))),0,1))*np.minimum(1,t/.05)*np.minimum(1,(d-t)/.08)/3
+SH=[x for x in json.load(open(R/'build/shots.json')) if x['part']>1]; lastk=''; cnt={}
+for x in SH:
+    t,k,d=x['a'],x['kind'],x['b']-x['a']; c=cnt[k]=cnt.get(k,-1)+1; pan=float(rng.uniform(-.3,.3)); s_=x.get('src') or ''
+    if k=='art': put(fx,t-.10,paper(.45,.8),-29,pan,.15) if c%2==0 else (put(fx,t-.35,whoosh(1.1,160,1100),-34,pan,.3) if c%4==1 else None)
+    elif k in('fly','ring'): put(fx,t-.15,whoosh(min(3.2,d)),-26,pan,.35)
+    elif k in('stage','line','night','row','shops'):
+        if 'C.anchor' in s_ or 'C.plinth' in s_ or 'C.temple' in s_ or k=='row': put(fx,t+.18,thump(),-22,0,.35)
+        elif c%2==0: put(fx,t+.12,thump(),-27,pan,.3)
+        if 'coin' in s_: put(fx,t+.25,shim(1.4,1900),-40,pan,.6)
+    elif k=='wheel':
+        if 'move' in s_:
+            for i in range(int(min(d-.6,2.6)/.21)): put(fx,t+.4+i*.21,tick(),-34,.15,.2)
+        elif c%2==0: put(fx,t+.3,tick(),-31,.1,.3)
+    elif k in('C.tl','tl','L2'): put(fx,t-.05,whoosh(min(2.4,d),140,1000),-31,pan,.3)
+    elif k=='C.book': put(fx,t+.2,paper(.65),-25,pan,.2)
+    elif k in('C.write','C.month','maths','paper'): put(fx,t+.25,scratch(min(d-.4,2.4)),-31,.1,.1)
+    elif k in('C.folio','C.page'): put(fx,t-.05,paper(.5,.7),-29,pan,.15)
+    elif k=='C.bal': put(fx,t+.2,shim(1.2,900),-37,0,.5)
+E_=[(4,'so it stuck',.75,thump,-22),(4,'cracks appear',0,lambda:bp(rng.standard_normal(int(SR*.5)),300,3500)*np.exp(-np.arange(int(SR*.5))/SR*7),-30),(5,'weak spot',0,lambda:bp(rng.standard_normal(int(SR*.4)),300,3500)*np.exp(-np.arange(int(SR*.4))/SR*8),-31),(8,'those errors',0,lambda:bp(rng.standard_normal(int(SR*.4)),300,3500)*np.exp(-np.arange(int(SR*.4))/SR*8),-31),
+    (7,'shake the trunk',0,lambda:paper(.9,1.6),-27),(8,'hit like',.22,tick,-24),(8,'hit like',.24,lambda:shim(1.3,1700),-34),(8,'share it',.12,tick,-24),(8,'share it',.14,lambda:shim(1.3,1900),-34),(8,'subscribe so',.10,tick,-23),(8,'subscribe so',.13,lambda:shim(2.0,2093),-31)]+[(7,'so that fresh',.5+i*.27,thump,-36) for i in range(7)]
+for p,ph,dt,f,g in E_:
+    t=at(p,ph)
+    if t is not None: put(fx,t+dt,f(),g,0,.3)
+a=at(4,'and set up games')
+if a: 
+    m=min(int(SR*4.6),int(2.3*SR)*2); g=np.concatenate([hv/np.abs(hv).max()*env0 for env0 in (np.minimum(1,T0/.25)*np.minimum(1,(2.3-T0)/.4),)*2]); put(fx,a,g[:m],-26,0,.2)
 fx+=rv(wet)*.5
-# ---- voice, duck, master
-subprocess.run(['ffmpeg','-v','error','-y','-i',str(R/'vo/raw/part1.mp3'),'-ar',str(SR),'-ac','1','-f','f32le',str(A/'vo.f32')],check=True)
-v=np.fromfile(A/'vo.f32','<f4').astype(float); v=np.pad(v,(0,max(0,N-len(v))))[:N]; r=lambda x:np.sqrt((x[np.abs(x)>1e-3]**2).mean())
-e=np.sqrt(np.maximum(0,lfilter([1-np.exp(-1/(SR*.12))],[1,-np.exp(-1/(SR*.12))],v**2))); e=np.clip(e/(r(v)*.5),0,1); e=np.maximum.reduce([np.roll(e,k) for k in (-4800,0,4800,9600)]); e=lfilter([1-np.exp(-1/(SR*.15))],[1,-np.exp(-1/(SR*.15))],e)
-mus*=r(v)*db(-12.5)/r(mus); fx*=db(-1.5)*r(v)/.1; mus*=(1-e*(1-db(-6)))[:,None]; fx*=(1-e*(1-db(-3)))[:,None]; f=np.minimum(1,np.arange(N)[::-1]/(SR*.9))[:,None]; mix=v[:,None]+(mus+fx)*f
-print('voice/music under speech dB',round(20*np.log10(r(v)/np.sqrt((mus[e>.9]**2).mean())),1),'fx',round(20*np.log10(r(v)/r(fx)),1),'peak',round(np.abs(mix).max(),2)); mix/=max(1,np.abs(mix).max()); mix.astype('<f4').tofile(A/'mix.f32')
-c=['ffmpeg','-hide_banner','-y','-f','f32le','-ar',str(SR),'-ac','2','-i',str(A/'mix.f32')]
-o=subprocess.run(c+['-af','loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json','-f','null','-'],capture_output=True,text=True).stderr; j=json.loads(o[o.rindex('{'):o.rindex('}')+1])
-subprocess.run(c+['-v','error','-af',f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=false",'-ar',str(SR),str(A/'mix.wav')],check=True); (A/'vo.f32').unlink(); (A/'mix.f32').unlink()
+np.save(A/'mus.npy',mus); np.save(A/'fx.npy',fx); print('score and effects done',flush=True); del mus,fx,wet
+subprocess.run(['python3' if False else __import__('sys').executable,str(R/'tools/mix.py')],check=True)
