@@ -617,7 +617,9 @@ def build_overlay(P, edit, ch, words, shots, log=print) -> tuple[Path, list[floa
         if s.get("page"):
             if s["page"] not in PAGES:
                 raise PipelineError(f"unknown page {s['page']}")
-            getattr(c, s["page"])(s, s["t0"] - a, s["t1"] - a)
+            # start on the base cut's own frame (1 ms early): rounding the page time apart from the cut showed the bare
+            # dark stage for one frame before the pencil pages (ep10)
+            getattr(c, s["page"])(s, max(0.0, s["f0"] / ch["fps"] - 0.001), s["f1"] / ch["fps"] - 0.001)
     for g in edit.get("text", []):
         if g["kind"] not in TEXT_KINDS:
             raise PipelineError(f"unknown text kind {g['kind']}")

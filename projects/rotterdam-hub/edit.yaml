@@ -224,7 +224,7 @@ shots:
   - {at: "Every time the shipping industry", src: "pd/yt_imS8cU4yvd0.mp4", from: 43.5, move: "none"}
   - {at: "Rotterdam found a way", src: "pd/yt_mn0cA7B9uBg.mp4", from: 22.0, move: "none"}
   - {at: "The Fairland carried 226", page: "photo", src: "archive/fairland.jpg", zoom: 0.05, reuse: "the same ship named again"}
-  - {at: "Today, the port authority says", src: "pd/yt_zgpEdHUUmd8.mp4", crop: [0, 0, 0.88, 0.88], from: 203.5, move: "none"}
+  - {at: "Today, the port authority says", src: "pd/yt_zgpEdHUUmd8.mp4", crop: [0, 0, 0.88, 0.88], from: 205.85, move: "none"}
   - {at: "the first and last port of call", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 478.75, move: "none"}
   - {at: "for some of the world’s largest", src: "pd/yt_imS8cU4yvd0.mp4", from: 31.0, move: "none"}
   - {at: "built to carry the equivalent", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 518.2, move: "none", quick: true}
@@ -289,7 +289,7 @@ shots:
   - {at: "everything that happens next", src: "pd/yt_vlsO_LgLe54.mp4", crop: [0, 0.1, 0.86, 0.86], from: 61.6, move: "none"}
   - {at: "And Rotterdam has four main", src: "broll/px230045.mp4", from: 5.6, move: "none", reuse: "the city as the start of the four routes, four seconds"}
   - {at: "The first is water", src: "broll/pe856209.mp4", from: 20.0, move: "none", reuse: "container barge, an earlier part of the 67-second take"}
-  - {at: "Barges can load large numbers", src: "pd/yt_ptLfo8-d-RY.mp4", from: 203.0, move: "none", crop: [0, 0.02, 0.96, 0.96]}
+  - {at: "Barges can load large numbers", src: "pd/yt_ptLfo8-d-RY.mp4", from: 203.0, move: "none", crop: [0, 0.05, 0.9, 0.9]}
   - {at: "up the Rhine and through", src: "broll/pe27359966.mp4", from: 1.0, move: "none"}
   - {at: "to inland terminals", src: "pd/yt_vlsO_LgLe54.mp4", crop: [0, 0.1, 0.86, 0.86], from: 27.0, move: "none", quick: true}
   - {at: "Places like Duisburg", src: "pd/yt_yU1MYCDVygs.mp4", from: 94.0, move: "none"}
@@ -336,7 +336,8 @@ shots:
     items:
     - {label: Inland waterways, value: 37, text: 37%, color: blue, a: inland waterways accounted}
     - {label: Pipelines, value: 33, text: a third, color: orange, a: pipelines accounted}
-  - {at: "And the fourth highway", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 831.2, move: "none"}
+  - {at: "And the fourth highway", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 829.3, move: "none"}
+  - {at: "people never see", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 833.75, move: "none", quick: "second tank farm"}
   - {at: "Pipelines. The port has around", page: "chapter", n: 6, title: "The industrial machine"}
   - {at: "1,500 kilometers of pipelines", src: "broll/pe31025174.mp4", from: 2.0, move: "none"}
   - {at: "more than 900 miles", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 777.0, move: "none"}
@@ -352,15 +353,16 @@ shots:
   - {at: "all the way to its destination", src: "broll/pe6447409.mp4", from: 6.0, move: "none"}
   - {at: "That’s why Rotterdam doesn’t compete", src: "pd/yt_csNCAz2OJiA.mp4", crop: [0, 0, 0.88, 0.88], from: 730.0, move: "none"}
   - {at: "It competes with an entire", src: "broll/pe15214402.mp4", from: 9.0, move: "none", reuse: "rail, road and water in one frame, later in the take"}
-  - {at: "And those pipelines lead to", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 704.0, move: "none"}
+  - {at: "And those pipelines lead to", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 707.1, move: "none"}
   - {at: "Because Rotterdam isn’t only", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 387.8, move: "none"}
   - {at: "It’s also a giant industrial", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 377.4, move: "none"}
   - {at: "Oil is still enormous here", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 583.0, move: "none"}
-  - {at: "crude oil throughput was", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 821.0, move: "none"}
+  - {at: "crude oil throughput was", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 820.2, move: "none"}
+  - {at: "million tonnes. Some of that", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 824.2, move: "none"}
   - {at: "Some of that oil heads on", src: "broll/px43273.mp4", from: 20.0, move: "none"}
-  - {at: "Some is processed right here", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 1098.0, move: "none"}
+  - {at: "Some is processed right here", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 1100.1, move: "none"}
   - {at: "Shell describes its Pernis site", page: "photo", src: "archive/pernis.jpg", zoom: 0.05}
-  - {at: "able to process around 400,000", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 1104.5, move: "none", reuse: "the refinery itself, further along the quay"}
+  - {at: "able to process around 400,000", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 1105.05, move: "none", reuse: "the refinery itself, further along the quay"}
   - {at: "of crude oil a day", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 1117.05, move: "none"}
   - {at: "Refineries turn crude oil", src: "broll/pe39102373.mp4", from: 24.0, move: "none"}
   - {at: "plus feedstocks for chemical", src: "broll/pe31025169.mp4", from: 3.0, move: "none"}
@@ -394,7 +396,8 @@ shots:
   - {at: "Rotterdam doesn’t just move", src: "pd/yt_csNCAz2OJiA.mp4", crop: [0, 0, 0.88, 0.88], from: 646.0, move: "none"}
   - {at: "In many cases, it begins", src: "broll/pe34174928.mp4", from: 1.0, move: "none"}
   - {at: "into the products Europe needs", src: "broll/pe13422070.mp4", from: 1.0, move: "none"}
-  - {at: "Now, you might ask", src: "pd/yt_zgpEdHUUmd8.mp4", crop: [0, 0, 0.88, 0.88], from: 168.5, move: "none"}
+  - {at: "Now, you might ask", src: "pd/yt_zgpEdHUUmd8.mp4", crop: [0, 0, 0.88, 0.88], from: 170.4, move: "none", quick: true}
+  - {at: "so many of these goods", src: "pd/yt_zgpEdHUUmd8.mp4", crop: [0, 0, 0.88, 0.88], from: 174.7, move: "none"}
   - {at: "and they’re going to other countries", src: "broll/px8357.mp4", from: 3.0, move: "none"}
   - {at: "how does the Netherlands actually", src: "broll/pe28056103.mp4", from: 1.0, move: "none"}
   - {at: "Good question. And it happens", src: "broll/pe39226311.mp4", from: 1.0, move: "none"}
@@ -439,7 +442,7 @@ shots:
     a_dc: into a Dutch distribution
     a_out: in smaller loads
     out: [Berlin, Paris, Vienna, Milan]
-  - {at: "Transport, storage, handling", src: "broll/pe32838797.mp4", from: 3.0, move: "none"}
+  - {at: "Transport, storage, handling", src: "broll/pe32838797.mp4", from: 3.0, move: "none", crop: [0, 0.06, 0.88, 0.88]}
   - {at: "Food is a good example", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 627.0, move: "none", quick: true}
   - {at: "Fresh and frozen products", src: "broll/pe40951870.mp4", from: 6.0, move: "none"}
   - {at: "and temperature-controlled transport", src: "broll/px8764.mp4", from: 0.4, move: "none"}
@@ -601,7 +604,7 @@ shots:
   - {at: "the Rhine fell to unusually", src: "pd/yt_WANkh3JAPNk.mp4", crop: [0, 0.12, 0.88, 0.88], from: 7.5, move: "none"}
   - {at: "BASF, the German chemical giant", page: "photo", src: "archive/basf.jpg", zoom: 0.05}
   - {at: "has a huge site at Ludwigshafen", src: "pd/yt_ptLfo8-d-RY.mp4", from: 132.0, move: "none"}
-  - {at: "on the Rhine. The company said", src: "pd/yt_ptLfo8-d-RY.mp4", from: 180.5, move: "none", crop: [0, 0.02, 0.96, 0.96]}
+  - {at: "on the Rhine. The company said", src: "pd/yt_ptLfo8-d-RY.mp4", from: 180.5, move: "none", crop: [0, 0.05, 0.9, 0.9]}
   - {at: "it was nearly impossible", src: "pd/yt_WANkh3JAPNk.mp4", crop: [0, 0.12, 0.88, 0.88], from: 17.6, move: "none"}
   - {at: "It had to cut production", page: "photo", src: "archive/basf2.jpg", zoom: 0.05}
   - {at: "And BASF said the low water", src: "broll/pe10677858.mp4", from: 2.0, move: "none", reuse: "the same low water, start of the take"}
@@ -643,7 +646,7 @@ shots:
   - {at: "In 2025, Rotterdam’s container", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 489.55, move: "none"}
   - {at: "were struggling with congestion", src: "pd/yt_B_JczjihVxs.mp4", from: 96.8, move: "none"}
   - {at: "There wasn’t enough room", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 512.2, move: "none"}
-  - {at: "and all the containers simply", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 1150.0, move: "none"}
+  - {at: "and all the containers simply", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 1151.4, move: "none"}
   - {at: "So, some transshipment traffic", src: "pd/yt_WHNOzMssfGA.mp4", from: 59.0, move: "none"}
   - {at: "to other ports in the region", src: "pd/yt_imS8cU4yvd0.mp4", from: 72.5, move: "none"}
   - at: Rotterdam’s transshipment volumes fell
@@ -656,9 +659,9 @@ shots:
   - {at: "When space got tight", src: "pd/yt_vlsO_LgLe54.mp4", crop: [0, 0.1, 0.86, 0.86], from: 118.0, move: "none"}
   - {at: "moving between the port and", src: "broll/pe27468746.mp4", from: 4.0, move: "none"}
   - {at: "Terminals are now expanding", src: "pd/yt_qI1MXIsg-KM.mp4", from: 10.25, move: "none"}
-  - {at: "In November 2026, APM Terminals", src: "pd/yt_qI1MXIsg-KM.mp4", from: 34.72, move: "none"}
+  - {at: "November 2026, APM Terminals", src: "pd/yt_qI1MXIsg-KM.mp4", from: 34.97, move: "none"}
   - {at: "announced plans for", src: "pd/yt_uLf0m3ucV3M.mp4", crop: [0.11, 0, 0.78, 0.78], from: 417.0, move: "none", quick: true}
-  - {at: "another expansion at Maasvlakte 2", src: "pd/yt_qI1MXIsg-KM.mp4", from: 18.95, move: "none", hold: "one thought, a few frames over the limit"}
+  - {at: "another expansion at Maasvlakte 2", src: "pd/yt_qI1MXIsg-KM.mp4", from: 19.15, move: "none", hold: "one thought, a few frames over the limit"}
   - {at: "equivalent to about 1.4", src: "pd/yt_qI1MXIsg-KM.mp4", from: 40.0, move: "none"}
   - {at: "still subject to approval", src: "pd/yt_qI1MXIsg-KM.mp4", from: 31.1, move: "none"}
   - {at: "Then there’s the bigger challenge", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 94.0, move: "none"}
@@ -666,19 +669,19 @@ shots:
   - {at: "refining and heavy industry", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 88.0, move: "none"}
   - {at: "and European industry is under", src: "broll/pe6110513.mp4", from: 70.0, move: "none", reuse: "the ironworks, later in the take"}
   - {at: "If Europe uses much less", src: "broll/pe39102373.mp4", from: 38.0, move: "none", reuse: "the pump, a hand lifts the next nozzle"}
-  - {at: "a huge piece of the port’s", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 763.4, move: "none"}
+  - {at: "a huge piece of the port’s", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 766.95, move: "none"}
   - {at: "So, Rotterdam is trying", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 223.0, move: "none"}
   - {at: "old strengths in new ways", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 434.3, move: "none"}
   - {at: A project called Porthos, page: illus, name: p_porthos, a_fac: is building pipelines, a_pipe: from factories in the port, a_field: empty gas fields, a_store: store about 2.5}
   - {at: "The idea is to use", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 716.5, move: "none"}
   - {at: "has spent generations", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 751.3, move: "none"}
   - {at: "connecting industrial companies", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 1025.4, move: "none"}
-  - {at: "enormous quantities of material", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 756.1, move: "none"}
+  - {at: "quantities of material through", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 756.05, move: "none"}
   - {at: "but for a different kind", src: "broll/px370706.mp4", from: 5.0, move: "none"}
   - {at: "But it has been delayed", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 123.2, move: "none"}
   - {at: "the Dutch government said", src: "broll/pe28721436.mp4", from: 1.0, move: "none"}
   - {at: "the project by the end", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 144.7, move: "none"}
-  - {at: "but that realistically", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 988.0, move: "none"}
+  - {at: "that realistically it could", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 988.35, move: "none"}
   - {at: "Projects like this aren’t", src: "broll/pe11498480.mp4", from: 14.0, move: "none"}
   - {at: "The future is still", src: "broll/px221881.mp4", from: 4.0, move: "none"}
   - {at: "Remember those electronics", src: "broll/pe32386623.mp4", from: 9.0, move: "none", reuse: "the electronics from the opening, later in the take"}

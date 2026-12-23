@@ -65,6 +65,7 @@ When you include cargo like oil | Y:tanker at jetty
 coal and iron ore, the balance | pe31406761@22 | reuse=the same coal barges, now named
 - | P:allcargo
 And the fourth highway | Y:pipelines
+people never see | ET@833.75 | quick=second tank farm
 Pipelines. The port has around | C:6 The industrial machine
 1,500 kilometers of pipelines | pe31025174@2
 more than 900 miles | Y:pipe racks
@@ -85,10 +86,11 @@ Because Rotterdam isn’t only | Y:refinery from water
 It’s also a giant industrial | Y:Botlek chemical plants
 Oil is still enormous here | Y:VLCC tanker
 crude oil throughput was | Y:oil tanks
+million tonnes. Some of that | ET@824.2
 Some of that oil heads on | px43273@20
 Some is processed right here | Y:refinery Pernis
 Shell describes its Pernis site | A:pernis
-able to process around 400,000 | ET@1104.5 | reuse=the refinery itself, further along the quay
+able to process around 400,000 | ET@1105.05 | reuse=the refinery itself, further along the quay
 of crude oil a day | ET@1117.05
 Refineries turn crude oil | pe39102373@24
 plus feedstocks for chemical | pe31025169@3
@@ -103,6 +105,7 @@ Rotterdam doesn’t just move | Y:bulk terminal, ore
 In many cases, it begins | pe34174928@1
 into the products Europe needs | pe13422070@1
 Now, you might ask | Y:ship heading out / hub
+so many of these goods | ZG@174.7
 and they’re going to other countries | px8357@3
 how does the Netherlands actually | pe28056103@1
 Good question. And it happens | pe39226311@1
@@ -126,7 +129,7 @@ of the entire Dutch economy | pe27534669@1
 Second, there’s distribution | pe10817415@7
 doesn’t have to send separate | Y:ship leaving / at sea
 - | P:fan
-Transport, storage, handling | pe32838797@3
+Transport, storage, handling | pe32838797@3 | crop=[0,0.06,0.88,0.88]
 Food is a good example | Y:reefer containers
 Fresh and frozen products | pe40951870@6
 and temperature-controlled transport | px8764@0.4

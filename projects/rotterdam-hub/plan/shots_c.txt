@@ -24,7 +24,7 @@ In 2018, after a long | Y:low Rhine 1
 the Rhine fell to unusually | Y:low Rhine 2
 BASF, the German chemical giant | A:basf
 has a huge site at Ludwigshafen | MANN@132
-on the Rhine. The company said | MANN@180.5 | crop=[0,0.02,0.96,0.96]
+on the Rhine. The company said | MANN@180.5 | crop=[0,0.05,0.9,0.9]
 it was nearly impossible | Y:low Rhine barge
 It had to cut production | A:basf2
 And BASF said the low water | pe10677858@2 | reuse=the same low water, start of the take
@@ -57,7 +57,7 @@ to other ports in the region | HULL@72.5
 When space got tight | Y:barge/truck loading
 moving between the port and | pe27468746@4
 Terminals are now expanding | Y:APM MV2 expansion
-In November 2026, APM Terminals | APMX@34.72
+November 2026, APM Terminals | APMX@34.97
 announced plans for | APMT@417
 another expansion at Maasvlakte 2 | Y:APM 3 | hold=one thought, a few frames over the limit
 equivalent to about 1.4 | APMX@40
@@ -74,12 +74,12 @@ old strengths in new ways | ET@434.3
 The idea is to use | ET@716.5
 has spent generations | ET@751.3
 connecting industrial companies | ET@1025.4
-enormous quantities of material | ET@756.1
+quantities of material through | ET@756.05
 but for a different kind | px370706@5
 But it has been delayed | ET@123.2
 the Dutch government said | pe28721436@1
 the project by the end | ET@144.7
-but that realistically | ET@991.5
+that realistically it could | ET@988.35
 Projects like this aren’t | pe11498480@14
 The future is still | px221881@4
 Remember those electronics | pe32386623@9 | reuse=the electronics from the opening, later in the take

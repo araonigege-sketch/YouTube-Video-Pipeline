@@ -8,7 +8,7 @@ So, how did Rotterdam become | TOUR@74
 That’s the first big lesson | TOUR@628.5
 Every time the shipping industry | HULL@43.5
 Rotterdam found a way | MSC@22
-Today, the port authority says | ZG@203.5
+Today, the port authority says | ZG@205.85
 the first and last port of call | ET@478.75
 for some of the world’s largest | HULL@31
 Here’s why size creates | HULL@17.6
@@ -27,7 +27,7 @@ Once the containers are lifted | RWG@65.8
 how do they get there | RWG@73.3
 Here’s a clue | RWG@87.35
 A great seaport handles ships | MSC@12
-Barges can load large numbers | MANN@203 | crop=[0,0.02,0.96,0.96]
+Barges can load large numbers | MANN@203 | crop=[0,0.05,0.9,0.9]
 In June 2007, the Netherlands | BETU@17
 a railway built just for freight | BETU2@15.1
 running about 99 miles from | CAB@18
@@ -37,7 +37,7 @@ But containers are only part | TOUR@640
 So, here’s the key idea | TOUR@721
 That’s why Rotterdam doesn’t compete | TOUR@730
 Rotterdam doesn’t just move | TOUR@645
-Now, you might ask | ZG@168.5
+Now, you might ask | ZG@170.4
 leases out the land | TOUR@456
 But that’s just the company managing | ZG@251.9
 they can be recorded as Dutch | TOUR@687
@@ -67,18 +67,18 @@ and no locks to pass | WHN@49.5
 to inland terminals | VL@27
 And even a container that travels | VL@108
 When you include cargo like oil | ET@805.7
-And the fourth highway | ET@832.5
+And the fourth highway | ET@829.3
 more than 900 miles | ET@777
 carrying crude oil, fuels | ET@67
 Oil can arrive by tanker | ET@700.1
 And according to the port authority | ET@209
 just because it charges the least | ET@498.85
-And those pipelines lead to | ET@704
+And those pipelines lead to | ET@707.1
 Because Rotterdam isn’t only | ET@387.8
 It’s also a giant industrial | ET@377.4
 Oil is still enormous here | ET@583
-crude oil throughput was | ET@821
-Some is processed right here | ET@1098
+crude oil throughput was | ET@820.2
+Some is processed right here | ET@1100.1
 Here’s a simplified chain | ET@639.35
 One company’s presence gives | ET@55.6
 Economists call this clustering | ET@371
@@ -108,10 +108,10 @@ One of Europe’s biggest maritime | ET@468.85
 because a river hundreds of miles | pe27616447@16
 And customers can switch ports | MSC@33
 There wasn’t enough room | ET@512.2
-and all the containers simply | ET@1150
+and all the containers simply | ET@1151.4
 When space got tight | VL@118
-another expansion at Maasvlakte 2 | APMX@18.95
-a huge piece of the port’s | ET@763.4
+another expansion at Maasvlakte 2 | APMX@19.15
+a huge piece of the port’s | ET@766.95
 Getting them to Rotterdam | ZG@180.65
 Ports, rivers, railways | ECT@57.45
 all working together | ECT@65.1

@@ -94,6 +94,8 @@ projects/<slug>/
 - Owner clips: after `tools/reel_scenes.py` (hard cuts) run `tools/find_dissolves.py`; many vlogs dissolve between shots. Then
   `plan/fit.py` (projects/rotterdam-hub/plan: shot list as short text rows → edit.yaml) shifts in-points inside one scene, and
   `tools/edge_flash.py <project>` catches stray first/last frames. Watch for burnt-in captions: shift past them.
+  Before the full render also run `tools/baked_dissolves.py <project>` and look at each suspect: ep10 had 13 shots with a dissolve
+  or a neighbouring scene's frame baked in after the other two checks passed. After changing a crop, look at the clip's LAST frame too.
 
 ## Layout
 - `pipeline/`: core: words.py (phrase→time), hf.py (HyperFrames builder + render), align/, mix.py,
