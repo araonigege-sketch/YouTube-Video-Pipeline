@@ -65,7 +65,7 @@ def backheel(c, sh, t0, t1):
     k_.pose(tb + .9, "facepalm")
     d.pose(tb + .5, "facepalm").feel(tb + .5, "sad")
     s.pose(tc + .1, "facepalm").feel(tc, "sad")
-    pic(c, sh, tl - .15, "law", "Denis Law · United legend", 300, 330, 400, 400, -4)
+    pic(c, sh, tl - .15, "law", "Denis Law, 2011", 300, 330, 400, 400, -4)
     c.item(sh, chip("1974", INK2, 34), 1790, 180, 1, t0 + .2, "pop")
 
 
@@ -105,7 +105,7 @@ def parade75(c, sh, t0, t1):
     for k, (x, lk) in enumerate(((1610, FAN_B), (1770, dict(KID, scarf=RED)))):
         f = char(c, sh, x, 1050, 1.05 if k == 0 else .8, lk, -1, "rest", "grin", t0, t1, 46 + k)
         f.pose(t0 + 1.6 + k * .2, "wave").wave(t0 + 1.9 + k * .2, 4)
-    pic(c, sh, td - .1, "docherty", "Tommy Docherty (photo: 2017)", 290, 330, 400, 380, -4)
+    pic(c, sh, td - .1, "docherty", "Tommy Docherty, 2017", 290, 330, 400, 380, -4)
     label(c, sh, W(c, "first attempt", t0), "FIRST ATTEMPT", 1060, 200, "pill", 60, sfx="ding")
 
 

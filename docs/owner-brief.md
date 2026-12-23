@@ -134,3 +134,7 @@ Update this file whenever the owner gives new standing instructions.
   re-narrated alone comes out ~20 Hz lower). Ep. 7 result: 4.8 pitch accents per 10 s (Matt 4.9, Joe untagged 6.4).
 - **Football scores are read the British way (owner, 2026-12-23): 3–2 is "three-two", never "three to two"**; 0 is "nil".
   voice.py respells every digit–digit score automatically (`scores`), on this and all later videos.
+- **Ep. 7 production notes (2026-12-23):** photo captions now shrink to fit their card (`kit._caption_size`); keep them to
+  about 20 characters so they stay large ("Denis Law, 2011"). Look at every photo scene again once the real photo is in:
+  placeholders hide caption and headroom faults. Wikimedia may answer 429 with a 10-minute `retry-after`: queue the photos
+  first thing, one at a time, and wait as told.

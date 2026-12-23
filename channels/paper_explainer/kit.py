@@ -125,6 +125,15 @@ def _photo_asset(c, path: Path, w: int, h: int, focus=None, head=None, pick=None
     return c.asset(out)
 
 
+def _caption_size(text: str, w: int, size: float = 30) -> float:
+    """Font size at which the caption stays on its card, measured in the real font (2026-12-23: a long caption ran off
+    a 400 px card; placeholders had hidden it)."""
+    from PIL import ImageFont
+    font = ImageFont.truetype(next(Path(__file__).resolve().parents[2].glob("node_modules/@fontsource/nunito/files/nunito-latin-900-normal.woff2")).as_posix(), 100)
+    em = font.getlength(text.upper()) / 100 + .06 * len(text)
+    return round(min(size, (w - 40) / em), 1)
+
+
 def photo(c, sh, t, path, caption, x, y, w=520, h=None, rot=-3, how="drop", focus=None, credit=None, out=None, head=None, pick=None, frac=None):
     """A polaroid: white frame, photo cropped to the window, caption in caps, a strip of tape.
     Cropping is face-aware: every head stays whole with headroom above it (owner 2026-12-18). `focus` ("50% 40%")
@@ -141,7 +150,7 @@ def photo(c, sh, t, path, caption, x, y, w=520, h=None, rot=-3, how="drop", focu
         f'<div id="{i}" class="polaroid" style="width:{w}px;">'
         f'<div class="tape"></div>'
         f'<div class="pwin" style="height:{h}px;"><img src="{src}"/></div>'
-        f'<div class="pcap">{_html.escape(caption)}</div></div></div>')
+        f'<div class="pcap" style="font-size:{_caption_size(caption, w)}px;">{_html.escape(caption)}</div></div></div>')
     if how == "drop":
         # 2026-12-22: start fully above the frame wherever the photo sits (a fixed −900 left a low polaroid's
         # bottom edge peeking in at the top until it dropped)

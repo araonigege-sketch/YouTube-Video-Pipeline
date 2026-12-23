@@ -94,9 +94,10 @@ def desperate(c, sh, t0, t1):
     sh.add(rect(150, 400, 16, 460, DARKWOOD, 4) + rect(674, 400, 16, 460, DARKWOOD, 4) + awning(420, 350, 580, 80, RED) + f'<g transform="translate(420 300)">{sign("UNITED", 280, 68, RED, WHITE, 44)}</g>')
     f = char(c, sh, 330, 1050, 1.02, CFO, 1, "rest", "smile", t0, t1, 11)
     u = player(c, sh, "united", 590, 1050, 1.02, 1, "rest", "flat", 8, 1, t0, t1, 12)
+    c.item(sh, f'<path d="M-74 -32 L44 -32 L80 0 L44 32 L-74 32 Z" fill="{MUSTARD}" {p.S}/><circle cx="54" cy="0" r="7" fill="{WHITE}" {p.S} stroke-width="3"/>' + T("SALE", -14, 12, 34, INK), 590, 875, 1, t0 + .9, "pop")
     c.item(sh, sign("NEEDS CASH", 300, 66, WHITE, BRICK, 44), 420, 488, 1, tk - .2, "pop", sfx="ding")
     for k, (x, lk, o) in enumerate(((1060, RIVAL, "LOW"), (1350, RIVAL2, "LOWER"), (1650, RIVAL3, "LOWEST"))):
-        r = char(c, sh, x + 900, 1050, 1.02, lk, -1, "rest", "smile", t0, t1, 13 + k)
+        r = char(c, sh, x + 1020, 1050, 1.02, lk, -1, "rest", "smile", t0, t1, 13 + k)
         r.walk(te + .15 + k * .15, te + 1.5 + k * .15, x)
         r.look_at(tk + .1 + k * .1, -.9, -.4).pose(td + k * .2, "hips").feel(td + k * .2, "smug")
         c.item(sh, rect(-105, -56, 210, 112, WHITE, 5, 8) + T("OFFER", 0, -10, 34, INK) + T(o, 0, 34, 38, BRICK), x, 440, 1, td + .2 + k * .35, "pop")
