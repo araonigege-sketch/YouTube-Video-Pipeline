@@ -51,8 +51,8 @@ def deliver(P: Path, mb: float = 210, log=print, ahead: bool = False) -> Path | 
     work = P / "build/deliver"
     work.mkdir(parents=True, exist_ok=True)
     budget = mb * 1e6 - frames / FPS * AUDIO_KBPS * 125
-    # ep10: quality 34 cost about 4,480 bytes a frame, and one step changes the size by about 12%
-    crf = min(34.5, max(18.0, round((34 + math.log(4480 * frames / budget) / 0.115) * 2) / 2))
+    # ep10: quality 34 cost about 3,870 bytes a frame, and one step changes the size by about 12%
+    crf = min(34.5, max(18.0, round((34 + math.log(3870 * frames / budget) / 0.115) * 2) / 2))
     with ThreadPoolExecutor(max(1, os.cpu_count() or 1)) as ex:
         ready = [s for s in shots if s["files"]]
         parts = list(ex.map(lambda s: _encode(s["files"], crf, work), sorted(ready, key=lambda s: -s["n"])))   # longest first

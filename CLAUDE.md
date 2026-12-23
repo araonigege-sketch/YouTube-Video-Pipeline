@@ -25,6 +25,8 @@ instructions, channels and decisions from earlier sessions. The owner's standard
   2. Meanwhile the checks: `--check`, `compose --no-render`, `edge_flash`, `baked_dissolves`, `shot_edges` with every sheet looked at.
   3. `compose <project>` (full range), then `python -m pipeline.deliver <project>` → out/<slug>_share.mp4 (~210 MB). A full episode has no joined
      master (add `--master` if one is ever needed): check the delivery copy itself, fix the shots that are wrong, run step 3 again.
+  Measured on ep10 (22:41, 4 CPUs): step 1 from nothing 35 min (sound 2½, graphics 16, delivery encode 17), step 3 after it 1½ min. The old way was
+  85–95 min of render plus 20–22 min of export, and again for every full re-render. Picture compared with the delivered ep10: same frames, same colours.
   Never run other heavy jobs beside it, and look for leftover ffmpeg processes before timing anything.
 
 ## Two kinds of project
