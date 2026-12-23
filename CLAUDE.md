@@ -15,10 +15,17 @@ instructions, channels and decisions from earlier sessions. The owner's standard
 - **New look = model it on the owner's sample video.** Break the sample down (cut rhythm, shot types,
   captions, colour, music) into a channel folder, render a short test, get approval before a full episode.
 
-- **One full render per episode** (owner, 2026-12-23: ep10 took 8 h 20 min, over 2½ h of it avoidable; "not sustainable"). Every check runs before it
-  (`--check`, `compose --no-render`, `edge_flash`, `baked_dissolves`, `shot_edges` with every sheet looked at). Faults found afterwards are patched into the
-  delivery copy (`tools/share_copy.sh`), all in one go before its one encode; never a second full render. One download list per episode. Say up front how
-  long the render will take, and tell the owner at once if it slips.
+- **2.5 hours from script to delivery** (owner, 2026-12-23, after ep10 took 8 h 20 min: "not sustainable"; "the render has to be way faster",
+  quality unchanged). **Flaws are fixed before the video is sent**, however small. One download list per episode, sent as early as possible. Say up front
+  how long the rest will take (leaving out the owner's download time) and tell the owner at once if it slips.
+- **By Design With Joe render flow** (`pipeline/fastrender.py`, `pipeline/deliver.py`; the browser draws only the graphics, footage is never re-rendered,
+  every shot is cached, so a fix costs only its own shot):
+  1. As soon as edit.yaml, the photos and the music exist, even while downloads are missing: `compose <project> --ahead` in the background. Again after
+     each round of changes (runs queue up; unchanged shots are skipped).
+  2. Meanwhile the checks: `--check`, `compose --no-render`, `edge_flash`, `baked_dissolves`, `shot_edges` with every sheet looked at.
+  3. `compose <project>` (full range), then `python -m pipeline.deliver <project>` → out/<slug>_share.mp4 (~210 MB). A full episode has no joined
+     master (add `--master` if one is ever needed): check the delivery copy itself, fix the shots that are wrong, run step 3 again.
+  Never run other heavy jobs beside it, and look for leftover ffmpeg processes before timing anything.
 
 ## Two kinds of project
 
@@ -40,7 +47,7 @@ projects/<slug>/
 4. `python -m pipeline compose <slug> --check` → shot timings + retention warnings. Fix them.
 5. Generate images and animations (prompt style and reference ids are in `channels/<channel>/channel.yaml`).
 6. `python -m pipeline episode <slug> --until 90` → a test section; without `--until` → the full episode.
-   Rendering runs at about 3 minutes per minute of video on 4 CPUs (every CPU is a HyperFrames worker; the
+   Rendering this way runs at about 3–4 minutes per minute of video on 4 CPUs (every CPU is a HyperFrames worker; the
    'auto' setting used too few and took ~5–6). Run it in the background. Before any full render: check that every
    source exists and is a real file (the composer refuses non-image 'photos'), and render the opening 90 s first.
 
@@ -102,7 +109,7 @@ projects/<slug>/
   Before the full render also run `tools/baked_dissolves.py <project>` and look at each suspect: ep10 had 13 shots with a dissolve
   or a neighbouring scene's frame baked in after the other two checks passed. After changing a crop, look at the clip's LAST frame too.
   Then `compose --no-render` and `tools/shot_edges.py <project> <folder>`: look at every sheet BEFORE the full render (ep10's scans missed a burnt-in
-  subtitle, a name bar and half-faded dissolves). A late fix to a few shots needs no full re-render: `tools/share_copy.sh` takes patches (see its header).
+  subtitle, a name bar and half-faded dissolves). A late fix re-renders only its own shots (see the render flow above).
 
 ## Layout
 - `pipeline/`: core: words.py (phrase→time), hf.py (HyperFrames builder + render), align/, mix.py,

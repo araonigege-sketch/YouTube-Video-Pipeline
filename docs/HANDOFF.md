@@ -30,7 +30,7 @@ Where the files disagree, the newest dated owner decision in `docs/owner-brief.m
 ## 2. Setup
 
 **Machine:** Linux or macOS (Windows through WSL2). At least 4 CPU cores and about 15 GB free disk per episode: ~3 GB of
-footage, a ~7 GB render cache in `/tmp/hyperframes-extract-cache-0` and a ~2 GB master.
+footage and ~5 GB of rendered shots in the project's `build/`.
 
 ```bash
 git clone -b by-design-with-joe https://github.com/araonigege-sketch/YouTube-Video-Pipeline.git
@@ -120,20 +120,19 @@ Then loop until clean:
 ### 3.5 Render and check
 1. Set `range: [0, 90]` and render a 90-second test: `python -m channels.by_design_with_joe.compose projects/<slug>`.
    Watch the first seconds of each pencil page: marks must draw **one after another**, never pop in together.
-2. Set `range: [0, <voice length>]` and run the full render in the background. It takes about 3–5 minutes per minute
-   of video on 4 CPUs.
-3. Check the master in `out/`: its duration matches the voice, loudness is −14 LUFS (`ffmpeg -i x.mp4 -af ebur128 -f null -`),
-   and frames sampled across the video look right.
+2. Set `range: [0, <voice length>]` and run `... compose projects/<slug> --ahead` in the background while the checks are made
+   (graphics, sound and most of the delivery encode). Then the same command without `--ahead`: it does only what changed since.
+3. A full episode has no joined master; the checks are done on the delivery copy below: its duration matches the voice,
+   loudness is about −14.6 LUFS (`ffmpeg -i x.mp4 -af ebur128 -f null -`), and frames sampled across the video look right.
 
 ### 3.6 Deliver (every time, without being asked)
-1. `tools/share_copy.sh out/<master>.mp4 out/<slug>_share.mp4`: a ~210 MB 1080p copy (2-pass x264, faststart).
+1. `python -m pipeline.deliver projects/<slug>`: out/<slug>_share.mp4, a ~210 MB 1080p copy. Fix any flaw first, then send.
 2. `python -m channels.by_design_with_joe.describe projects/<slug>` writes `out/description.txt`: title, CHAPTERS
    (0:00 Intro + each chapter card), credits, three hashtags. It must stay **under 5,000 characters**.
 3. Send the owner both files, with a short plain note on what's in the episode and anything that couldn't be sourced.
 4. Add the episode's notes to the By Design With Joe row of `docs/owner-brief.md`, then commit and push.
-5. **Cleanup:** delete the master once the owner has the share copy. Keep the episode's footage until the owner's
-   review is in, then delete `media/pd/*.mp4` and `media/broll/*.mp4` (credits.json and shots.json stay). Delete
-   `/tmp/hyperframes-extract-cache-0` after each render.
+5. **Cleanup:** delete `build/fast`, `build/deliver`, `build/clips` and `build/base` once the owner has the copy and is happy. Keep the episode's footage until the owner's
+   review is in, then delete `media/pd/*.mp4` and `media/broll/*.mp4` (credits.json and shots.json stay).
 
 ---
 
