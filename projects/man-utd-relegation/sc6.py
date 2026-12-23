@@ -34,10 +34,10 @@ def agreement26(c, sh, t0, t1):
 
 
 def old_bonds(c, sh, t0, t1):
-    """The old bonds came with the family's takeover: a photograph, a yellowed bundle, and a date coming closer."""
+    """The old bonds came with the family's takeover: the family's name card, a yellowed bundle, and a date coming closer."""
     archive(sh)
     tr, tg, to = W(c, "refinanced the bonds", t0), W(c, "Glazer family’s", t0), W(c, "due in 2027.", t0)
-    pic(c, sh, tg - .1, "glazer", "Malcolm Glazer, 1959", 1500, 420, 430, 400, 3)
+    c.item(sh, rect(-215, -150, 430, 300, CREAM, 7, 8) + T("THE GLAZER", 0, -20, 58, INK) + T("FAMILY", 0, 50, 58, INK), 1500, 420, 1, tg - .1, "pop", rot=3)
     c.item(sh, f'<g transform="rotate(-3)">{sheet(330, 420, "OLD BONDS", 6, "#EAD9A8", "#7A4A34")}</g>', 930, 590, 1, tr - .1, "pop")
     f = char(c, sh, 430, 1050, 1.3, CFO, 1, "rest", "flat", t0, t1, 6)
     f.pose(tr, "present").look_at(tg, 1, -.4)

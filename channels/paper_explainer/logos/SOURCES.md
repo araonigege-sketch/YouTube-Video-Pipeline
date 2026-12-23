@@ -72,3 +72,4 @@ Added for Football Telly ep. 3 (Bundesliga), 2026-12-17:
 | efl.svg / .png | https://en.wikipedia.org/wiki/File:EFL_Championship_Logo.svg |
 | leeds.svg / .png | https://en.wikipedia.org/wiki/File:Leeds_United_F.C._logo.svg |
 | southampton.svg / .png | https://en.wikipedia.org/wiki/File:FC_Southampton.svg |
+| arsenal.png | https://en.wikipedia.org/wiki/File:Arsenal_FC.svg |
