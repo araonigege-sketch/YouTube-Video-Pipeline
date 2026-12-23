@@ -81,7 +81,7 @@ And in 1944, the occupying | A:port_1945a
 blew up large parts | A:port_1945b
 so the advancing Allies | A:bomb_wijnhaven
 After the war, restoring | A:port_repair
-became one of the top priorities | F:eu_wagon@0.9
+became one of the top priorities | F:eu_wagon@1.2
 in rebuilding the Netherlands | F:eu_wagon@4.35 | reuse=the same wagon being unloaded, the next shot
 But Rotterdam didn’t just rebuild | F:opbouwdag63
 - | P:west1

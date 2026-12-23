@@ -5,7 +5,7 @@ It made new land | pe39979462@32
 The first Maasvlakte was built | A:maasvlakte1
 in the 1960s and early | F:europoort67
 Then, in 2008, work began | APMT@13
-on Maasvlakte 2 | APMT@42.9
+on Maasvlakte 2 | APMT@42.93
 - | P:land
 In the first phase alone | Y:Boskalis sand spraying (rainbowing)
 240 million cubic meters | Y:Boskalis sand landing, bulldozers | reuse=the sand itself, a different moment
@@ -142,7 +142,7 @@ Not every shipment clears | px210123@2
 Some travel on and clear | MANN@212
 And taxes, duties and safety | pe6962695@1
 And that brings us back | pe28056109@0.3
-When goods clear customs in | ET@908.3
+When goods clear customs in | ET@383.15
 they can be recorded as Dutch | Y:terminal containers
 and then as Dutch exports | ET@1187.6
 Eurostat, the EU’s statistics | pe8374065@4

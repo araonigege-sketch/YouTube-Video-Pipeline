@@ -86,6 +86,15 @@ projects/<slug>/
 - fal.ai: NOT used. The owner decided (2026-11-30) no AI-generated images or footage in any video.
 - ElevenLabs voiceovers: `python -m pipeline.eleven <project> [--verify] [--redo N]` (voice + model in episode.yaml `tts:`). Word times come from ElevenLabs alignment, so no `align` step.
 
+- Rijksmuseum pictures (Dutch and world history, prints, maps, 1940s photos): `python -m pipeline.rijks search|sheet|get`. Reads each image's own
+  rights and refuses anything not public domain / CC0 (the catalogue record's CC0 covers the text, not the picture). It has never rate-limited us.
+- US government films (Army, Coast Guard, Marshall Plan) on archive.org `gov.archives.arc.*` are public domain and ffmpeg can seek straight into the
+  file URL: good 1940s–60s footage without downloading whole reels.
+- When Commons refuses this sandbox, send the owner a PC prompt with short names and a credits.csv (template: projects/rotterdam-hub/PC_DOWNLOAD_PROMPT_2.md).
+- Owner clips: after `tools/reel_scenes.py` (hard cuts) run `tools/find_dissolves.py`; many vlogs dissolve between shots. Then
+  `plan/fit.py` (projects/rotterdam-hub/plan: shot list as short text rows → edit.yaml) shifts in-points inside one scene, and
+  `tools/edge_flash.py <project>` catches stray first/last frames. Watch for burnt-in captions: shift past them.
+
 ## Layout
 - `pipeline/`: core: words.py (phrase→time), hf.py (HyperFrames builder + render), align/, mix.py,
   plus the stock-documentary engine (plan, timeline, render, captions).

@@ -225,7 +225,7 @@ shots:
   - {at: "Rotterdam found a way", src: "pd/yt_mn0cA7B9uBg.mp4", from: 22.0, move: "none"}
   - {at: "The Fairland carried 226", page: "photo", src: "archive/bomb_year.jpg", zoom: 0.05, reuse: "the same ship named again"}
   - {at: "Today, the port authority says", src: "pd/yt_zgpEdHUUmd8.mp4", crop: [0, 0, 0.88, 0.88], from: 203.5, move: "none"}
-  - {at: "the first and last port of call", src: "pd/yt_zgpEdHUUmd8.mp4", crop: [0, 0, 0.88, 0.88], from: 222.1, move: "none"}
+  - {at: "the first and last port of call", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 478.75, move: "none"}
   - {at: "for some of the world’s largest", src: "pd/yt_imS8cU4yvd0.mp4", from: 31.0, move: "none"}
   - {at: "built to carry the equivalent", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 518.2, move: "none", quick: true}
   - {at: "more than 24,000 twenty-foot", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 521.85, move: "none"}
@@ -254,7 +254,7 @@ shots:
   - {at: "The first Maasvlakte was built", page: "photo", src: "archive/bomb_year.jpg", zoom: 0.05}
   - {"at": "in the 1960s and early", "page": "photo", "src": "archive/bomb_year.jpg", "reuse": "placeholder"}
   - {at: "Then, in 2008, work began", src: "pd/yt_uLf0m3ucV3M.mp4", crop: [0.11, 0, 0.78, 0.78], from: 13.0, move: "none"}
-  - {at: "on Maasvlakte 2", src: "pd/yt_uLf0m3ucV3M.mp4", crop: [0.11, 0, 0.78, 0.78], from: 42.9, move: "none"}
+  - {at: "on Maasvlakte 2", src: "pd/yt_uLf0m3ucV3M.mp4", crop: [0.11, 0, 0.78, 0.78], from: 42.93, move: "none"}
   - {at: Where the sea had been, page: illus, name: p_land, a_sea: 17 meters deep, a_ship: dredging ships sprayed, a_sand: until new ground, a_up: 'five meters, or'}
   - {at: "In the first phase alone", src: "broll/pe13368021.mp4", from: 6.0, move: "none"}
   - {at: "240 million cubic meters", src: "broll/pe39979462.mp4", from: 8.0, move: "none", reuse: "the sand itself, a different moment"}
@@ -299,7 +299,7 @@ shots:
   - {at: A truck usually carries, page: illus, name: p_queue, a_truck: 0.2, a_one: one forty-foot, a_two: or two twenty-foot, a_barge: A big Rhine container barge, a_off: a long line of trucks}
   - {at: "The second highway is rail", src: "broll/pe41525402.mp4", from: 2.0, move: "none"}
   - {at: "In June 2007, the Netherlands", src: "pd/yt_KBaziA_tTpE.mp4", from: 17.0, move: "none"}
-  - {at: "a railway built just for freight", src: "pd/yt_1LHf34gRbc8.mp4", from: 14.6, move: "none"}
+  - {at: "a railway built just for freight", src: "pd/yt_1LHf34gRbc8.mp4", from: 15.1, move: "none"}
   - {at: "running about 99 miles from", src: "pd/yt_mO-lKk3Lsn4.mp4", crop: [0.06, 0, 0.88, 0.88], from: 18.0, move: "none"}
   - {at: "to the German border", src: "pd/yt_mO-lKk3Lsn4.mp4", crop: [0.06, 0, 0.88, 0.88], from: 39.0, move: "none", quick: true}
   - {at: "On that line, cargo trains", src: "pd/yt_KBaziA_tTpE.mp4", from: 178.0, move: "none"}
@@ -390,7 +390,7 @@ shots:
     - {t: utilities, a: 'utilities, suppliers', color: blue}
     - {t: suppliers, a: suppliers and specialist, color: green}
     - {t: specialist workers, a: specialist workers, color: violet}
-  - {at: "One company’s presence gives", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 620.5, move: "none"}
+  - {at: "One company’s presence gives", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 55.6, move: "none"}
   - {at: "Economists call this clustering", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 371.0, move: "none"}
   - {at: "Rotterdam doesn’t just move", src: "pd/yt_csNCAz2OJiA.mp4", crop: [0, 0, 0.88, 0.88], from: 646.0, move: "none"}
   - {at: "In many cases, it begins", src: "broll/pe34174928.mp4", from: 1.0, move: "none"}
@@ -534,7 +534,7 @@ shots:
   - {at: "Some travel on and clear", src: "pd/yt_ptLfo8-d-RY.mp4", from: 212.0, move: "none"}
   - {at: "And taxes, duties and safety", src: "broll/pe6962695.mp4", from: 1.0, move: "none"}
   - {at: "And that brings us back", src: "broll/pe28056109.mp4", from: 0.3, move: "none"}
-  - {at: "When goods clear customs in", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 908.3, move: "none"}
+  - {at: "When goods clear customs in", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 383.15, move: "none"}
   - {at: "they can be recorded as Dutch", src: "pd/yt_csNCAz2OJiA.mp4", crop: [0, 0, 0.88, 0.88], from: 687.0, move: "none"}
   - {at: "and then as Dutch exports", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 1187.6, move: "none"}
   - {at: "Eurostat, the EU’s statistics", src: "broll/pe8374065.mp4", from: 4.0, move: "none"}
@@ -657,18 +657,18 @@ shots:
   - {at: "When space got tight", src: "pd/yt_vlsO_LgLe54.mp4", crop: [0, 0.1, 0.86, 0.86], from: 118.0, move: "none"}
   - {at: "moving between the port and", src: "broll/pe27468746.mp4", from: 4.0, move: "none"}
   - {at: "Terminals are now expanding", src: "pd/yt_qI1MXIsg-KM.mp4", from: 10.25, move: "none"}
-  - {at: "In November 2026, APM Terminals", src: "pd/yt_qI1MXIsg-KM.mp4", from: 30.6, move: "none"}
+  - {at: "In November 2026, APM Terminals", src: "pd/yt_qI1MXIsg-KM.mp4", from: 34.72, move: "none"}
   - {at: "announced plans for", src: "pd/yt_uLf0m3ucV3M.mp4", crop: [0.11, 0, 0.78, 0.78], from: 417.0, move: "none", quick: true}
-  - {at: "another expansion at Maasvlakte 2", src: "pd/yt_qI1MXIsg-KM.mp4", from: 20.5, move: "none", hold: "one thought, a few frames over the limit"}
-  - {at: "equivalent to about 1.4", src: "pd/yt_qI1MXIsg-KM.mp4", from: 34.0, move: "none"}
-  - {at: "still subject to approval", src: "pd/yt_qI1MXIsg-KM.mp4", from: 41.0, move: "none"}
+  - {at: "another expansion at Maasvlakte 2", src: "pd/yt_qI1MXIsg-KM.mp4", from: 18.95, move: "none", hold: "one thought, a few frames over the limit"}
+  - {at: "equivalent to about 1.4", src: "pd/yt_qI1MXIsg-KM.mp4", from: 40.0, move: "none"}
+  - {at: "still subject to approval", src: "pd/yt_qI1MXIsg-KM.mp4", from: 31.1, move: "none"}
   - {at: "Then there’s the bigger challenge", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 94.0, move: "none"}
   - {at: "Much of Rotterdam’s success was built", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 730.0, move: "none"}
   - {at: "refining and heavy industry", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 88.0, move: "none"}
   - {at: "and European industry is under", src: "broll/pe6110513.mp4", from: 70.0, move: "none", reuse: "the ironworks, later in the take"}
   - {at: "If Europe uses much less", src: "broll/pe39102373.mp4", from: 38.0, move: "none", reuse: "the pump, a hand lifts the next nozzle"}
   - {at: "a huge piece of the port’s", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 763.4, move: "none"}
-  - {at: "So, Rotterdam is trying", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 446.3, move: "none"}
+  - {at: "So, Rotterdam is trying", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 223.0, move: "none"}
   - {at: "old strengths in new ways", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 434.3, move: "none"}
   - {at: A project called Porthos, page: illus, name: p_porthos, a_fac: is building pipelines, a_pipe: from factories in the port, a_field: empty gas fields, a_store: store about 2.5}
   - {at: "The idea is to use", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 716.5, move: "none"}
@@ -683,7 +683,7 @@ shots:
   - {at: "Projects like this aren’t", src: "broll/pe11498480.mp4", from: 14.0, move: "none"}
   - {at: "The future is still", src: "broll/px221881.mp4", from: 4.0, move: "none"}
   - {at: "Remember those electronics", src: "broll/pe32386623.mp4", from: 9.0, move: "none", reuse: "the electronics from the opening, later in the take"}
-  - {at: "Getting them to Rotterdam", src: "pd/yt_zgpEdHUUmd8.mp4", crop: [0, 0, 0.88, 0.88], from: 187.3, move: "none"}
+  - {at: "Getting them to Rotterdam", src: "pd/yt_zgpEdHUUmd8.mp4", crop: [0, 0, 0.88, 0.88], from: 180.65, move: "none"}
   - {at: "They eventually reach shops", src: "broll/pe34141285.mp4", from: 6.0, move: "none", hold: "one thought, a few frames over the limit"}
   - {at: "Ports, rivers, railways", src: "pd/yt_Tw526rXhF_I.mp4", from: 57.45, move: "none"}
   - {at: "roads, warehouses, customs rules", src: "broll/px203501.mp4", from: 1.0, move: "none"}
@@ -757,3 +757,31 @@ text:
   - {at: "BASF, the German chemical giant", dur: 3.4, kind: label, text: "*BASF*, Ludwigshafen", sub: "On the Rhine, 2018"}
   - {at: "by around €250 million", dur: 2.4, kind: big, text: "€250 MILLION", sub: "LOWER 2018 EARNINGS"}
   - {at: "equivalent to about 1.4", dur: 3.2, kind: big, text: "+1.4 MILLION", sub: "TWENTY-FOOT CONTAINERS A YEAR"}
+credits_extra:
+  - ""
+  - "CREATIVE COMMONS VIDEO (CC BY, edited)"
+  - "Ships of Today: youtu.be/qDwUA7gYpWs, youtu.be/zgpEdHUUmd8"
+  - "Greger Ravik: youtu.be/mn0cA7B9uBg, youtu.be/imS8cU4yvd0"
+  - "Broerse Beeld Producties: youtu.be/KBaziA_tTpE, youtu.be/1LHf34gRbc8"
+  - "RN7: youtu.be/vlsO_LgLe54, youtu.be/UTL97XFGbL4"
+  - "City Traveller: youtu.be/csNCAz2OJiA"
+  - "benbruch: youtu.be/WHNOzMssfGA"
+  - "Dronevlieger.nl: youtu.be/mO-lKk3Lsn4"
+  - "Oliver Thol: youtu.be/yU1MYCDVygs"
+  - "John Edwards: youtu.be/ptLfo8-d-RY"
+  - "der Naut: youtu.be/WANkh3JAPNk"
+  - ""
+  - "PRESS FOOTAGE"
+  - "Courtesy of APM Terminals (youtu.be/qI1MXIsg-KM, youtu.be/uLf0m3ucV3M), ECT Rotterdam (youtu.be/Tw526rXhF_I) and Rotterdam World Gateway (youtu.be/B_JczjihVxs)"
+  - ""
+  - "ARCHIVE"
+  - "Paintings, prints, maps and photographs: Rijksmuseum, Amsterdam (public domain)"
+  - "Divide and Conquer (US Army, 1943); Guard Against Sabotage (US Coast Guard, 1955); The Big Picture: The Changed Face of Europe (US Army): public domain"
+  - ""
+  - "SOURCES"
+  - "Port of Rotterdam Authority: facts and figures, throughput and annual results 2025"
+  - "Central Commission for the Navigation of the Rhine: container and modal-split figures"
+  - "Statistics Netherlands (CBS): export value 2024–2025; Rhine freight, August 2026"
+  - "Eurostat: the Rotterdam effect"
+  - "BASF: 2018 results and Rhine low water"
+  - "Shell: Pernis refinery. Portbase: Secure Chain. Porthos: CO2 storage project"

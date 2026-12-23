@@ -57,18 +57,18 @@ to other ports in the region | HULL@72.5
 When space got tight | Y:barge/truck loading
 moving between the port and | pe27468746@4
 Terminals are now expanding | Y:APM MV2 expansion
-In November 2026, APM Terminals | APMX@30.6
+In November 2026, APM Terminals | APMX@34.72
 announced plans for | APMT@417
 another expansion at Maasvlakte 2 | Y:APM 3 | hold=one thought, a few frames over the limit
-equivalent to about 1.4 | APMX@34
-still subject to approval | APMX@41
+equivalent to about 1.4 | APMX@40
+still subject to approval | APMX@31.1
 Then there’s the bigger challenge | ET@84.5
 Much of Rotterdam’s success was built | ET@730
 refining and heavy industry | ET@88
 and European industry is under | pe6110513@70 | reuse=the ironworks, later in the take
 If Europe uses much less | pe39102373@38 | reuse=the pump, a hand lifts the next nozzle
 a huge piece of the port’s | Y:tanker jetties
-So, Rotterdam is trying | ET@446.3
+So, Rotterdam is trying | ET@223
 old strengths in new ways | ET@434.3
 - | P:porthos
 The idea is to use | ET@716.5

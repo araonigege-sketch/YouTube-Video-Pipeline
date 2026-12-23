@@ -9,7 +9,7 @@ That’s the first big lesson | TOUR@628.5
 Every time the shipping industry | HULL@43.5
 Rotterdam found a way | MSC@22
 Today, the port authority says | ZG@203.5
-the first and last port of call | ZG@223.6
+the first and last port of call | ET@478.75
 for some of the world’s largest | HULL@31
 Here’s why size creates | HULL@17.6
 So, if the water is too shallow | HULL@79.4
@@ -29,7 +29,7 @@ Here’s a clue | RWG@87.35
 A great seaport handles ships | MSC@12
 Barges can load large numbers | MANN@203
 In June 2007, the Netherlands | BETU@17
-a railway built just for freight | BETU2@14.6
+a railway built just for freight | BETU2@15.1
 running about 99 miles from | CAB@18
 to the German border | CAB@39
 On that line, cargo trains | BETU@178
@@ -80,7 +80,7 @@ Oil is still enormous here | ET@583
 crude oil throughput was | ET@821
 Some is processed right here | ET@1098
 Here’s a simplified chain | ET@639.35
-One company’s presence gives | ET@620.5
+One company’s presence gives | ET@55.6
 Economists call this clustering | ET@371
 It works more like the owner | ET@547.45
 It builds and maintains | ET@1195.7
@@ -110,9 +110,9 @@ And customers can switch ports | MSC@33
 There wasn’t enough room | ET@512.2
 and all the containers simply | ET@1150
 When space got tight | VL@118
-another expansion at Maasvlakte 2 | APMX@20.5
+another expansion at Maasvlakte 2 | APMX@18.95
 a huge piece of the port’s | ET@763.4
-Getting them to Rotterdam | ZG@187.3
+Getting them to Rotterdam | ZG@180.65
 Ports, rivers, railways | ECT@57.45
 all working together | ECT@65.1
 The Dutch built a better | ET@200
