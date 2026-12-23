@@ -3,8 +3,8 @@
     python -m channels.paper_explainer.voice projects/<slug> [--parts 1,2] [--force]
 
 Respellings {"Written": "Spoken"} for words the voice mispronounces (found with the phoneme check), whole words only:
-channels/paper_explainer/lexicon.json holds the channel-wide ones (e.g. Premier → "Premm-ee-uh": the English league is
-PREM-ee-uh, not the film "premiere"); an episode's vo/lexicon.json adds its own names and wins on a clash.
+channels/paper_explainer/lexicon.json holds the channel-wide ones (e.g. Premier → "PREM-ee-uh": the English league, not the film
+"premiere"; every reading is then checked by ear-model, premier_check.py, because a respelling only nudges the voice); an episode's vo/lexicon.json adds its own names and wins on a clash.
 words.json keeps the written form, so anchors and on-screen text use the real spelling.
 
 Pace (owner 2026-12-21, sample "B"): Joe reads ~11% faster than Matt did, and ElevenLabs' speed setting does nothing on
@@ -42,6 +42,7 @@ SETTINGS = {"stability": 0.52}
 # Never "soft-spoken" in it: the first word group of a paragraph came out whispered (owner heard it at once).
 TAG = "[low, warm, understated, calm and even]"
 GAP = 0.7
+LEGACY = [("Premier", "Premm-ee-uh")]   # respellings earlier takes were read with (replaced 2026-12-23: Joe turned about 1 in 7 into "premiere")
 PACE = {"paragraph": 0.40, "sentence": 0.22, "breath": 0.06}   # seconds added to the voice's own pauses (owner: "B")
 
 
@@ -87,7 +88,7 @@ def words_of(al: dict, off: float, lex: dict | None = None) -> list:
         out.append(cur)
     for w in out:
         w["s"], w["e"] = round(w["s"] + off, 3), round(w["e"] + off, 3)
-        for written, spoken in (lex or {}).items():        # whole words only ("Noo" must not touch "Noon")
+        for written, spoken in [*(lex or {}).items(), *LEGACY]:   # whole words only ("Noo" must not touch "Noon")
             w["w"] = re.sub(rf"(?<![\w-]){re.escape(spoken)}(?![\w-])", written, w["w"])
     split = []                                             # one spoken word for several written ones ("Leeg-uhn" →
     for w in out:                                          # "Ligue 1"): share the word's time between them
@@ -281,6 +282,9 @@ def main():
     (vo / "join.json").write_text(json.dumps({"gap": GAP, "parts": join}, indent=1))
     (Path(a.project) / "words.json").write_text(json.dumps(words))
     print(f"{len(parts)} parts, {len(words)} words, {t - GAP:.2f} s")
+    from .premier_check import check                 # locked pronunciation: a narration with a wrong "Premier" fails here
+    if check(Path(a.project)):
+        sys.exit(1)
 
 
 if __name__ == "__main__":

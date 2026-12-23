@@ -87,7 +87,8 @@ class Char:
                  sleeves: str = "long", legwear: str | None = None, legwear_color: str = INK,
                  socks: str | None = None, shoes: str = "shoes", shoe_color: str = INK,
                  crest: str | None = None, pocket: str | None = None, pin: str | None = None,
-                 cuffs: bool = False, belt: str | None = None):
+                 cuffs: bool = False, belt: str | None = None, skin: str | None = None,
+                 held: dict | None = None):
         Char._seq += 1
         self.c, self.id = c, f"ch{Char._seq}"
         self.x, self.y, self.s, self.face = x, y, s, face
@@ -96,6 +97,12 @@ class Char:
                          beard=beard, sunglasses=sunglasses, number=number, brows=brows, blush=blush, cap=cap,
                          scarf=scarf, sleeves=sleeves, legwear=legwear, legwear_color=legwear_color, socks=socks,
                          shoes=shoes, shoe_color=shoe_color, crest=crest, pocket=pocket, pin=pin, cuffs=cuffs, belt=belt)
+        # acting (ep. 7, 2026-12-23): skin tone; `held` = {"R": svg, "L": svg} props drawn IN the hand (origin = the
+        # palm, up = towards the elbow's far side), so they travel with every gesture and step
+        self.skin = skin or FACE
+        self.held = held or {}
+        self._brow = brows
+        self._gaze = (0.0, 0.0)
         p = POSES[pose]
         self.st = {"armL": tuple(p["armL"]), "armR": tuple(p["armR"]), "legL": p["legL"], "legR": p["legR"],
                    "lean": p["lean"], "head": p["head"], "mouth": mouth, "pos": (x, y, s)}
@@ -119,15 +126,17 @@ class Char:
         lk = self.look
         sleeve = lk["jacket"] or lk["shirt"]
         if lk["sleeves"] == "short":
-            upper = self._limb(0, UPPER, FACE, 13) + self._limb(-2, UPPER * 0.5, sleeve, 20)
-            fore = self._limb(0, FORE, FACE, 13, halo=True)
+            upper = self._limb(0, UPPER, self.skin, 13) + self._limb(-2, UPPER * 0.5, sleeve, 20)
+            fore = self._limb(0, FORE, self.skin, 13, halo=True)
         else:
             upper = self._limb(0, UPPER, sleeve, 18)
             fore = self._limb(0, FORE - 6, sleeve, 17, halo=True)
             if lk["cuffs"] or lk["jacket"]:
                 fore += f'<line x1="0" y1="{FORE - 8}" x2="0" y2="{FORE - 1}" stroke="{lk["shirt"] if lk["jacket"] else FACE}" stroke-width="15" stroke-linecap="butt"/>'
         hand = (f'<circle cx="0" cy="{FORE + 7}" r="17" fill="#F2EAD3"/>'
-                f'<circle cx="0" cy="{FORE + 7}" r="12" fill="{FACE}" stroke="{INK}" stroke-width="4.5"/>')
+                f'<circle cx="0" cy="{FORE + 7}" r="12" fill="{self.skin}" stroke="{INK}" stroke-width="4.5"/>')
+        if side in self.held:                     # the prop sits upright when the arm hangs; the fingers close over it
+            hand = (f'<g transform="translate(0 {FORE + 7})"><g id="{self.id}-held{side}">{self.held[side]}</g></g>' + hand)
         return (f'<g transform="translate({sx} {SHOULDER_Y})"><g id="{self.id}-arm{side}" transform="rotate({_f(sg * sh)})">'
                 f'{upper}<g transform="translate(0 {UPPER})"><g id="{self.id}-fore{side}" transform="rotate({_f(sg * el)})">'
                 f'{fore}{hand}</g></g></g></g>')
@@ -152,7 +161,7 @@ class Char:
         if lw == "trousers":
             body = self._limb(0, L - 16, lc, 24)
         elif lw == "shorts":
-            body = self._limb(0, L - 14, FACE, 14)
+            body = self._limb(0, L - 14, self.skin, 14)
             if lk["socks"]:
                 body += self._limb(L - 70, L - 14, lk["socks"], 19)
             body += self._limb(-4, 48, lc, 30)
@@ -249,21 +258,24 @@ class Char:
             for sx in (-1, 1):
                 if f and sx == -f:
                     continue
-                out.append(f'<ellipse cx="{sx * 60}" cy="6" rx="10" ry="14" fill="{FACE}" stroke="{INK}" stroke-width="5"/>')
+                out.append(f'<ellipse cx="{sx * 60}" cy="6" rx="10" ry="14" fill="{self.skin}" stroke="{INK}" stroke-width="5"/>')
         out.append(self._hair(back=True))
-        out.append(f'<ellipse cx="0" cy="0" rx="{HEAD_RX}" ry="{HEAD_RY}" fill="{FACE}" stroke="{INK}" stroke-width="6"/>')
+        out.append(f'<ellipse cx="0" cy="0" rx="{HEAD_RX}" ry="{HEAD_RY}" fill="{self.skin}" stroke="{INK}" stroke-width="6"/>')
         if lk["blush"]:
             out.append(f'<circle cx="{-34 + dx}" cy="22" r="10" fill="#E9A99A" opacity="0.55"/>'
                        f'<circle cx="{34 + dx}" cy="22" r="10" fill="#E9A99A" opacity="0.55"/>')
-        # eyes (each in its own group so it can blink around its centre)
+        # eyes (each in its own group so it can blink around its centre), inside a gaze group (look())
+        out.append(f'<g id="{i}-gaze" transform="translate(0 0)">')
         for k, sx in enumerate((-1, 1)):
             out.append(f'<g transform="translate({sx * ex + dx} -2)"><g id="{i}-eye{k}" transform="scale(1 1)">'
                        f'<ellipse cx="0" cy="0" rx="6.5" ry="8" fill="{INK}"/></g></g>')
+        out.append("</g>")
         brows = {"calm": (-4, 0), "up": (-10, 0), "angry": (-4, 1), "worry": (-8, -1)}[lk["brows"]]
         for sx in (-1, 1):
             tilt = brows[1] * sx * 10
+            out.append(f'<g id="{i}-browg{0 if sx < 0 else 1}" transform="translate(0 0)">')
             out.append(f'<line x1="{sx * ex + dx - 10}" y1="{-22 + brows[0] - tilt / 2}" x2="{sx * ex + dx + 10}" '
-                       f'y2="{-22 + brows[0] + tilt / 2}" stroke="{INK}" stroke-width="5" stroke-linecap="round" id="{i}-brow{0 if sx < 0 else 1}"/>')
+                       f'y2="{-22 + brows[0] + tilt / 2}" stroke="{INK}" stroke-width="5" stroke-linecap="round" id="{i}-brow{0 if sx < 0 else 1}"/></g>')
         if f:
             out.append(f'<path d="M{dx + 6 * f} 6 q {6 * f} 10 {-2 * f} 14" fill="none" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>')
         if lk["glasses"]:
@@ -345,6 +357,57 @@ class Char:
         self.c.tw(f'tl.set("{self.sel("m-" + a)}",{{attr:{{opacity:0}}}},{t:.3f});'
                   f'tl.set("{self.sel("m-" + b)}",{{attr:{{opacity:1}}}},{t:.3f});')
         self.st["mouth"] = b
+        return self
+
+    BROWS = {"calm": (-4, 0), "up": (-12, 0), "angry": (-2, 1.3), "worry": (-9, -1.2)}
+
+    def brow(self, t: float, shape: str, d: float = 0.18):
+        """Change the eyebrows (calm | up | angry | worry): the quickest way to read a reaction with the sound off."""
+        if shape == self._brow:
+            return self
+        b0 = {"calm": (-4, 0), "up": (-10, 0), "angry": (-4, 1), "worry": (-8, -1)}[self.look["brows"]]
+        ex, dx = 21, 9 * self.face
+        import math
+        def st(name, sx):
+            if name == self.look["brows"] and not getattr(self, "_brow_moved", False):
+                return "translate(0 0)"
+            y, k = self.BROWS[name]
+            rot = math.degrees(math.atan2((k - b0[1]) * sx * 10, 20))
+            cx, cy = sx * ex + dx, -22 + b0[0]
+            return f"translate(0 {_f(y - b0[0])}) rotate({_f(rot)} {_f(cx)} {_f(cy)})"
+        for k, sx in enumerate((-1, 1)):
+            a, b = st(self._brow, sx), st(shape, sx)
+            if a == "translate(0 0)":
+                a = f"translate(0 0) rotate(0 {_f(sx * ex + dx)} {_f(-22 + b0[0])})"
+            if b == "translate(0 0)":
+                b = f"translate(0 0) rotate(0 {_f(sx * ex + dx)} {_f(-22 + b0[0])})"
+            self._tw(f"browg{k}", t, d, a, b)
+        self._brow = shape
+        self._brow_moved = True
+        return self
+
+    def look_at(self, t: float, dx: float = 0, dy: float = 0, d: float = 0.16):
+        """Turn the eyes: dx −1 (left) … 1 (right), dy −1 (up) … 1 (down)."""
+        g = (max(-1, min(1, dx)) * 8.0, max(-1, min(1, dy)) * 7.0)
+        if g != self._gaze:
+            self._tw("gaze", t, d, f"translate({_f(self._gaze[0])} {_f(self._gaze[1])})", f"translate({_f(g[0])} {_f(g[1])})")
+            self._gaze = g
+        return self
+
+    def feel(self, t: float, mood: str):
+        """A whole reaction at once: mouth and brows (happy, worried, shocked, angry, sad, smug, calm)."""
+        m, b = {"happy": ("grin", "up"), "worried": ("frown", "worry"), "shocked": ("o", "up"), "angry": ("frown", "angry"),
+                "sad": ("frown", "worry"), "smug": ("smile", "up"), "calm": ("flat", "calm"), "pleased": ("smile", "calm")}[mood]
+        return self.mouth(t, m).brow(t, b)
+
+    def let_go(self, t: float, side: str = "R", d: float = 0.12):
+        """The hand lets go of its prop (the scene draws where it lands)."""
+        self.c.tw(f'tl.to("{self.sel("held" + side)}",{{opacity:0,duration:{d}}},{t:.3f});')
+        return self
+
+    def take(self, t: float, side: str = "R", d: float = 0.12):
+        """The held prop appears in the hand at t (hidden before)."""
+        self.c.tw(f'tl.set("{self.sel("held" + side)}",{{opacity:0}},0);tl.to("{self.sel("held" + side)}",{{opacity:1,duration:{d}}},{t:.3f});')
         return self
 
     def move(self, t: float, d: float, x=None, y=None, s=None, ease="power2.inOut"):

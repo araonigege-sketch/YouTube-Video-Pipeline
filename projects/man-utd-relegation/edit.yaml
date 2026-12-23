@@ -1,0 +1,30 @@
+# The Brutal Business of a Manchester United Relegation — Football Telly ep. 7. Written by story.py.
+# Hook → theme (after “…afford to stay down.”) → story → CTA (owner's script) → outro. No zooms (owner 2026-12-22).
+range: [0, end]
+inserts:
+  - {after: "could afford to stay down.", file: intro.mp4}
+end_cta: 3.6
+outro: intro.mp4
+shots:
+  - {at: 0, scene: sign_deal, cam: none}
+  - {at: "contract extension", scene: sign_deal, cam: push}
+  - {at: "guaranteeing the club", scene: money_deal, cam: none}
+  - {at: "£900 million,", scene: money_deal, cam: push}
+  - {at: "But buried inside", scene: clause_hunt, cam: push, sfx: whoosh}
+  - {at: "If Manchester United", scene: lift_down, cam: push}
+  - {at: "Adidas can cut", scene: half_cheque, cam: push}
+  - {at: "It can even", scene: terminate, cam: push}
+  - {at: "When United signed", scene: trophy_wall, cam: push}
+  - {at: "That clause probably", scene: formality, cam: push}
+  - {at: "Then, on 20", scene: arsenal_loss, cam: push, sfx: whoosh}
+  - {at: "leaving them with", scene: eleven_points, cam: push}
+  - {at: "That result means", scene: xmas_table, cam: none}
+  - {at: "bottom of the", scene: xmas_table, cam: push}
+  - {at: "The first time in 90", scene: ninety_years, cam: push}
+  - {at: "This was the same club", scene: record_revenue, cam: none, sfx: whoosh}
+  - {at: "had reported the", scene: record_revenue, cam: push}
+  - {at: "Now, as painful", scene: torn_cheque, cam: push}
+  - {at: "there’s another agreement", scene: second_envelope, cam: none}
+  - {at: "that could make", scene: second_envelope, cam: push}
+  - {at: "Because the real", scene: go_down, cam: push}
+  - {at: "It’s whether they", scene: stay_down, cam: push}

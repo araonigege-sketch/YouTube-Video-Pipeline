@@ -46,7 +46,10 @@ Update this file whenever the owner gives new standing instructions.
   building the episode, and respell or re-take where it isn't (phoneme check on each test clip and on the real take).
   **"Premier" (the English league) is PREM-ee-uh, never "premiere" like a film event** (owner, 2026-12-21): left alone
   Joe says "prem-YEER"; the channel-wide respelling list `channels/paper_explainer/lexicon.json` sends it as
-  "Premm-ee-uh". Add every word that needs a respelling for any episode there; one-off names go in the episode's
+  "PREM-ee-uh". **It slipped once (owner, 2026-12-23, ep. 7: 3 of 12 came out "premiere") because a respelling only nudges
+  the voice**: the spelling was sent, the new calm direction shifted the stress, and only the new names had been checked.
+  So `premier_check.py` now hears every "Premier" against the script's count, and voice.py fails on any wrong or missed one.
+  **Any change of voice, tag or model means re-checking every locked pronunciation, not only new names.** Add every word that needs a respelling for any episode there; one-off names go in the episode's
   `vo/lexicon.json`. Joe says Boehly, Atlético, L’Équipe, LaLiga, Ligue 1, Paris Saint-Germain correctly as written.
   **Owner, 2026-12-22: "The new directed voice for Joe sounds better than the original that wasn't guided"**: keep pace B and the respelling lexicon for every episode. Keep "PREM-ee-uh" for USL Premier too. Joe drops or Frenchifies the "1" of "Ligue 1" ("Ligue un", "Ligue"): the channel lexicon sends "Leeg-uhn" (the owner wants the French "Ligue Un"; one spoken word can stand for several written ones and maps back by character share). Fix a slip in one sentence with `python -m channels.paper_explainer.retake projects/<slug> <part> "<sentence>"` (re-narrates only that sentence and splices it at the pauses around it, then re-pace with `voice --parts N`): far cheaper than a whole part.
   **Pace "B" (owner, 2026-12-21):** Joe reads ~11% faster than Matt (161 vs 144 words a minute) and ElevenLabs' speed

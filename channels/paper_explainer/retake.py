@@ -65,7 +65,7 @@ def retake(project: Path, part: int, sentence: str) -> None:
     ch, st, en = al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]
     text = "".join(ch)
     old_lex = {k: v for k, v in lex.items() if v in text}      # the respellings this take was read with
-    legacy = {"Ligue 1": "Ligue One", "Téléfoot": "Tay-lay-foot"}                                 # respellings used by earlier takes
+    legacy = {"Premier": "Premm-ee-uh", "Ligue 1": "Ligue One", "Téléfoot": "Tay-lay-foot"}                                 # respellings used by earlier takes
     olds = [respell(sentence, {k: v for k, v in legacy.items() if v in text})]
     for s in (sentence, respell(sentence, old_lex), respell(sentence, lex), *olds, respell(olds[0], old_lex)):
         if text.count(s) == 1:
