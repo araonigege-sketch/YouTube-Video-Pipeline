@@ -1,0 +1,214 @@
+# Pencil pages, keyed; `at` = where each starts, `to` = where the next shot starts. edit.yaml is built from these.
+effect: {at: "But in the trade statistics", to: "Even though the Dutch", name: p_effect, a_from: 0.2, a_in: "imported those electronics", a_out: "then exported them"}
+rhine:
+  at: "Follow it upstream"
+  to: "That inland territory"
+  name: p_map
+  title: The Rhine
+  title_x: 1240
+  topo: world-atlas/countries-50m.json
+  object: countries
+  fit: [[2.2, 47.0], [12.6, 52.7]]
+  step: 5
+  wipe: 0.8
+  places:
+    - {name: Rotterdam, ll: [4.48, 51.92], label: Rotterdam, color: red, a: 0.5, size: 60, anchor: end, dx: -22, dy: -14}
+    - {name: Ruhr, ll: [7.3, 51.48], label: the Ruhr, color: brown, a: "heartland, the Ruhr", size: 58, dx: 24, dy: -20}
+    - {name: Duisburg, ll: [6.74, 51.44], label: Duisburg, color: blue, a: "Then Duisburg", size: 54, anchor: end, dx: -24, dy: 30}
+    - {name: Cologne, ll: [6.97, 50.94], label: Cologne, color: blue, a: "Cologne. Mannheim", size: 54, dx: 26, dy: 14}
+    - {name: Mannheim, ll: [8.46, 49.49], label: Mannheim, color: blue, a: "Mannheim. All", size: 54, dx: 26, dy: 14}
+    - {name: Basel, ll: [7.6, 47.56], label: "Basel, Switzerland", color: red, a: "to Basel", size: 60, dx: 26, dy: 14}
+  routes:
+    - {legs: [Rotterdam, [4.97, 51.83], [5.45, 51.86], [5.86, 51.85], [6.24, 51.83], [6.6, 51.65], [6.73, 51.46]], a: "Germany’s old coal", dur: 1.1, w: 9, arrow: false}
+    - {legs: [[6.73, 51.46], [6.76, 51.23], [6.97, 50.94], [7.11, 50.74], [7.6, 50.36], [7.76, 50.09], [7.9, 49.97], [8.28, 50.0], [8.38, 49.63], [8.46, 49.49]], a: 6.15, dur: 1.3, w: 9, arrow: false}
+    - {legs: [[8.46, 49.49], [8.45, 49.32], [8.3, 49.02], [7.8, 48.58], [7.57, 48.03], [7.6, 47.56]], a: 8.32, dur: 0.95, w: 9, arrow: false}
+dunecut: {at: "Instead of fighting the old", to: "It didn’t work perfectly", name: p_dunecut, a_old: "old river mouth", a_silt: "cut a brand-new one", a_cut: "straight through the sand", a_name: "the New Waterway opened", year: "1872"}
+west1:
+  at: "It kept pushing west"
+  to: "Huge new basins"
+  name: p_west
+  blocks:
+    - {t: Old city, a: 1.5, color: graphite}
+    - {t: Botlek, y: "1950s", a: "called the Botlek", color: orange}
+    - {t: Europoort, y: "1958–1964", a: "it built Europoort", color: teal}
+draught: {at: "Think of a small rowing boat", to: "So, if the water is too shallow", name: p_draught, a_boat: 0.4, a_friends: "three friends", a_low: "sits lower in the", a_ship: "Load a ship", a_load: "thousands of containers, and", a_word: "is called its draught"}
+west2:
+  at: "Today, the port stretches"
+  to: "roughly 79 feet"
+  name: p_west
+  seed: 1012
+  blocks:
+    - {t: Old city, a: 1.2, color: graphite, size: 50}
+    - {t: Botlek, a: 2.1, color: orange, size: 50}
+    - {t: Europoort, a: 3.0, color: teal, size: 50}
+    - {t: Maasvlakte, a: 3.9, color: red, size: 50}
+  end: {t: "more than 25 miles", a: 5.0}
+land: {at: "Where the sea had been", to: "In the first phase alone", name: p_land, a_sea: "17 meters deep", a_ship: "dredging ships sprayed", a_sand: "until new ground", a_up: "five meters, or"}
+ships:
+  at: "In 2025, about 27,000"
+  to: "A great seaport handles ships"
+  name: p_bars
+  title: Ship calls at Rotterdam, 2025
+  max: 108000
+  items:
+    - {label: Seagoing ships, value: 27000, text: "27,000", color: blue, a: "27,000 seagoing"}
+    - {label: Inland vessels, value: 93000, text: "93,000+", color: orange, a: "93,000 inland"}
+queue: {at: "A truck usually carries", to: "The second highway is rail", name: p_queue, a_truck: 0.2, a_one: "one forty-foot", a_two: "or two twenty-foot", a_barge: "A big Rhine container barge", a_off: "a long line of trucks"}
+split:
+  at: "in 2025, roughly six in ten"
+  to: "But containers are only part"
+  name: p_split
+  title: Containers to and from the hinterland, 2025
+  draw: 0.1
+  groups:
+    - {n: 6, t: road, color: red, a: "containers moving between"}
+    - {n: 3, t: barge, color: blue, a: "three in ten"}
+    - {n: 1, t: rail, color: green, a: "one in ten"}
+allcargo:
+  at: "The same commission says"
+  to: "And the fourth highway"
+  name: p_bars
+  seed: 9
+  title: All cargo, 2024
+  max: 46
+  items:
+    - {label: Inland waterways, value: 37, text: "37%", color: blue, a: "inland waterways accounted"}
+    - {label: Pipelines, value: 33, text: "a third", color: orange, a: "pipelines accounted"}
+chain:
+  at: "Crude oil arrives by tanker and"
+  to: "When related businesses"
+  name: p_chain
+  title: A simplified chain
+  bw: 250
+  size: 50
+  steps:
+    - {t: Tanker, a: 0.7}
+    - {t: Storage, a: "goes into storage"}
+    - {t: Refinery, a: "Pipelines carry it"}
+    - {t: Chemicals, a: "chemical plant next"}
+    - {t: Factories, a: "materials for factories"}
+cluster:
+  at: "When related businesses"
+  to: "One company’s presence"
+  name: p_web
+  centre: {t: Cluster, a: 0.5, color: red}
+  nodes:
+    - {t: pipelines, a: "share pipelines", color: orange}
+    - {t: storage, a: "storage, utilities", color: teal}
+    - {t: utilities, a: "utilities, suppliers", color: blue}
+    - {t: suppliers, a: "suppliers and specialist", color: green}
+    - {t: specialist workers, a: "specialist workers", color: violet}
+owners:
+  at: "The Port of Rotterdam Authority is owned"
+  to: "In 2025, it reported revenue"
+  name: p_split
+  shape: coin
+  title: Who owns the port authority?
+  draw: 0.8
+  groups:
+    - {n: 7, t: City of Rotterdam, color: green, a: "70% by the city"}
+    - {n: 3, t: Dutch state, color: orange, a: "30% by the Dutch"}
+money:
+  at: "In 2025, it reported revenue"
+  to: "But that’s just the company"
+  name: p_sum
+  title: Port authority, 2025
+  rows:
+    - {t: Revenue, r: "≈ €940M", a: 0.8, ra: "940 million"}
+    - {t: Net profit, r: "€266M", a: "a net profit", ra: "266 million", rcolor: green}
+    - {t: Dividends paid, r: "≈ €186M", a: "and paid out", ra: "186 million", rcolor: orange}
+fan: {at: "It can bring one big shipment", to: "Transport, storage, handling", name: p_fan, a_big: 0.2, a_dc: "into a Dutch distribution", a_out: "in smaller loads", out: [Berlin, Paris, Vienna, Milan]}
+market:
+  at: "they can generally move on"
+  to: "Not every shipment clears"
+  name: p_map
+  title: One entry point
+  title_x: 60
+  title_y: 690
+  topo: world-atlas/countries-50m.json
+  object: countries
+  fit: [[-8.5, 39.5], [25.5, 55.5]]
+  step: 3
+  wipe: 0.7
+  places:
+    - {name: Rotterdam, ll: [4.48, 51.92], label: Rotterdam, color: red, a: 1.3, size: 60, anchor: end, dx: -20, dy: -18}
+    - {name: Vienna, ll: [16.37, 48.21], label: Vienna, a: 2.95, size: 46}
+    - {name: Berlin, ll: [13.4, 52.52], label: Berlin, a: 4.25, size: 46}
+    - {name: Paris, ll: [2.35, 48.85], label: Paris, a: 5.55, size: 46, anchor: end, dx: -18}
+    - {name: Milan, ll: [9.19, 45.46], label: Milan, a: 6.85, size: 46}
+    - {name: Warsaw, ll: [21.0, 52.23], label: Warsaw, a: 8.15, size: 46}
+    - {name: Madrid, ll: [-3.7, 40.42], label: Madrid, a: 9.45, size: 46}
+  routes:
+    - {legs: [Rotterdam, Vienna], a: 2.30, dur: 0.5, color: green}
+    - {legs: [Rotterdam, Berlin], a: 3.60, dur: 0.5, color: green}
+    - {legs: [Rotterdam, Paris], a: 4.90, dur: 0.4, color: green}
+    - {legs: [Rotterdam, Milan], a: 6.20, dur: 0.5, color: green}
+    - {legs: [Rotterdam, Warsaw], a: 7.50, dur: 0.5, color: green}
+    - {legs: [Rotterdam, Madrid], a: 8.80, dur: 0.5, color: green}
+coins:
+  at: "every euro of Dutch-made"
+  to: "Thirteen cents doesn’t sound"
+  name: p_coins
+  title: Value for the Dutch economy, per euro exported
+  coins:
+    - {t: Dutch-made goods, cents: 53, color: green, a: 1.0, ra: "53 cents"}
+    - {t: Re-exported goods, cents: 13, color: orange, a: "For re-exported goods", ra: "13 cents"}
+web:
+  at: "It doesn’t move the cargo"
+  to: "Security matters too"
+  name: p_web
+  seed: 1062
+  centre: {t: Portbase, a: 0.3, color: blue}
+  nodes:
+    - {t: shipping lines, a: 1.3, color: red}
+    - {t: terminals, a: 2.25, color: orange}
+    - {t: customs, a: 3.2, color: violet}
+    - {t: trucks, a: 4.15, color: teal}
+    - {t: trains, a: 5.1, color: green}
+    - {t: barges, a: 6.05, color: blue}
+low: {at: "Remember that rowing boat", to: "Costs rise", name: p_low, a_barge: "A barge has the same", a_drop: "gets shallow, it", a_scrape: "scraping the bottom", a_less: "So operators load", a_more: "more trips, more"}
+drop40:
+  at: "inland waterway freight travelling"
+  to: "Trains and trucks can help"
+  name: p_bars
+  seed: 13
+  title: "Inland freight, Netherlands to Germany"
+  max: 124
+  items:
+    - {label: August 2025, value: 100, text: "", color: blue, a: 1.0}
+    - {label: August 2026, value: 60.3, text: "almost −40%", color: red, a: "by almost 40%"}
+antwerp:
+  at: "handled the equivalent of about 13.6"
+  to: "And customers can switch"
+  name: p_bars
+  seed: 14
+  title: "Containers, 2025 (twenty-foot equivalents)"
+  max: 17
+  items:
+    - {label: Antwerp-Bruges, value: 13.6, text: 13.6M, color: violet, a: "13.6 million twenty-foot"}
+    - {label: Rotterdam, value: 14.2, text: 14.2M, color: red, a: "not far behind"}
+updown:
+  at: "Rotterdam’s transshipment volumes fell"
+  to: "When space got tight"
+  name: p_updown
+  title: Rotterdam containers, 2025
+  items:
+    - {t: Transshipment, v: "−16%", up: false, a: 1.0, ra: "about 16%"}
+    - {t: Hinterland, v: "+12%", up: true, a: "while its hinterland", ra: "almost 12%"}
+porthos: {at: "A project called Porthos", to: "The idea is to use", name: p_porthos, a_fac: "is building pipelines", a_pipe: "from factories in the port", a_field: "empty gas fields", a_store: "store about 2.5"}
+edge:
+  at: "On a map, Rotterdam looks"
+  to: "Into German factories"
+  name: p_map
+  seed: 17
+  topo: world-atlas/countries-50m.json
+  object: countries
+  fit: [[-9, 40], [26, 58]]
+  step: 3
+  wipe: 0.8
+  places:
+    - {name: Rotterdam, ll: [4.48, 51.92], label: Rotterdam, color: red, a: "Rotterdam looks like", size: 66, anchor: end, dx: -24, dy: -20}
+  rings:
+    - {place: Rotterdam, r: 130, color: orange, a: "But economically"}
+    - {place: Rotterdam, r: 260, color: orange, a: "it reaches far"}
+    - {place: Rotterdam, r: 400, color: orange, a: "beyond the Netherlands. Into"}

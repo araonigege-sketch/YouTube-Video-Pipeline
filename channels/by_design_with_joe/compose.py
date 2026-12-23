@@ -448,8 +448,8 @@ class Joe(Composition):
 
     def illus(self, s, t0, t1):
         # coloured-pencil pages (sketches.py) first: this channel's illustrations and maths are drawn in pencil
-        from . import case, illus, ports, sketches
-        fn = (getattr(sketches, s["name"], None) or getattr(ports, s["name"], None) or getattr(case, s["name"], None)
+        from . import case, hub, illus, ports, sketches
+        fn = (getattr(sketches, s["name"], None) or getattr(ports, s["name"], None) or getattr(hub, s["name"], None) or getattr(case, s["name"], None)
               or getattr(illus, s["name"]))
         fn(self, s, t0, t1)
 
