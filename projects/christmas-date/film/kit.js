@@ -12,7 +12,7 @@ vertexShader:'varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.
 fragmentShader:`uniform sampler2D m,d;uniform vec2 c,hs,v;uniform float dol,lod,tm,snow,rain,swp,dim,amb;uniform vec4 L;uniform vec3 tint;varying vec2 u;
 float h1(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}float D(vec2 q){return textureLod(d,q,0.).r;}
 void main(){vec2 p=u*2.-1.,b=c+p*hs,V=v+p*hs*dol,q=b;float h=1.;for(int i=0;i<16;i++){q=b-V*(h-.45);if(D(q)>=h)break;h-=.0625;}float lo=h,hi=h+.0625;for(int i=0;i<3;i++){float md=(lo+hi)*.5;vec2 r=b-V*(md-.45);if(D(r)>=md){lo=md;q=r;}else hi=md;}
-vec3 k=textureLod(m,q,lod).rgb;float z=D(q);vec2 e=vec2(.004,0.);vec2 g=vec2(D(q+e.xy)-D(q-e.xy),D(q+e.yx)-D(q-e.yx));vec2 A=vec2(1.7778,1.);vec2 ld=(L.xy-p)*A;k*=1.+clamp(-dot(g,normalize(ld+1e-4))*1.5,-.28,.34);
+vec3 k=textureLod(m,q,lod).rgb;float z=D(q);vec2 e=vec2(.004,0.);vec2 g=vec2(D(q+e.xy)-D(q-e.xy),D(q+e.yx)-D(q-e.yx));vec2 A=vec2(1.7778,1.);vec2 ld=(L.xy-p)*A;k*=1.+clamp(-dot(g,normalize(ld+1e-4))*1.5,-.28,.22)*smoothstep(.20,.05,length(g));
 float f=1.+.035*sin(tm*9.)+.025*sin(tm*15.7);float li=exp(-dot(ld,ld)/(L.z*L.z));k*=mix(1.,amb+(1.32-amb)*li*f,L.w);k*=mix(vec3(1.),vec3(1.07,.985,.87),L.w*.8);
 k+=vec3(1.,.86,.55)*exp(-pow((p.x+p.y*.35-swp)*3.2,2.))*.13*(.4+z);
 if(snow>0.){for(int j=0;j<5;j++){float fj=float(j),zz=.12+.2*fj,s=mix(15.,4.2,fj/4.);vec2 w=p*A*s+vec2(sin(tm*.7+fj*2.)*.5+tm*(.5+.12*fj),tm*(1.5+.35*fj))+fj*17.;vec2 id=floor(w),fr=fract(w)-.5;float rr=h1(id+fj);vec2 of=(vec2(rr,h1(id*1.7+3.))-.5)*.62;float ra=.05+.075*h1(id+9.);float a=smoothstep(ra,ra*.25,length(fr-of))*step(.35,rr);if(z<zz+.18)k=mix(k,vec3(.95,.97,1.),a*.8*snow);}}
