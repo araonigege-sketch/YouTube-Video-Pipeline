@@ -53,7 +53,7 @@ def main():
     cm = json.loads((media / "credits_commons.json").read_text()) if (media / "credits_commons.json").exists() else {}
     from channels.paper_explainer import compose, kit          # the photos the built film actually shows
     compose.build(HERE, log=lambda *a: None)
-    used = set(kit.CREDITS.values())
+    used = {k.split(" ")[0] for k in kit.FRAMING}             # every photo the build cropped and placed
     for name, v in cm.items():
         if v.get("key") in used and (media / f"{v['key']}.jpg").exists():
             lines.append(f"{name.replace('_', ' ')} — {clean(v['artist'])} ({v['license']}) {v['page']}")

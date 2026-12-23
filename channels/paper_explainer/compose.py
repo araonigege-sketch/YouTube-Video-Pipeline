@@ -453,6 +453,9 @@ class Plan:
             at = s_["at"]
             t = self.v(float(at)) if isinstance(at, (int, float)) else self.words.T(at, after=max(0, prev - 1.0)) - 0.08
             t = max(self.a, t)
+            for (_, v, d, _) in self.inserts:      # the scene is up the moment a brand clip ends (2026-12-23: ep. 7 showed
+                if prev < v and 0 < t - (v + d) < 1.0:   # 0.4 s of blank paper between the intro's wipe and the first word)
+                    t = v + d
             shots.append({**s_, "_t": t})
             prev = t
         for k in range(len(shots)):
