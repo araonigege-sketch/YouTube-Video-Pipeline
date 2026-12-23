@@ -27,7 +27,7 @@ S('Christians had plenty',()=>art('light1',[.48,.45,1.15],[.48,.28,1.45],{sweep:
 S('The prophet Malachi',()=>art('malachi',[.48,.55,1.0],[.52,.30,1.05],{sweep:1}));
 S('But for you who fear',()=>art('light2',[.5,.62,1.6],[.5,.38,1.15],{motes:30,L:[0,.25,1.1,.7]}));
 S('will rise with healing',()=>art('sunrise',[.36,.33,2.2],[.40,.30,1.5],{par:.010,dol:.03,motes:36,L:[0,.0,1.1,.8]}));
-S('Christians read that',()=>art('lightworld',[.5,.50,1.0],[.52,.22,1.0],{motes:26}));
+S('Christians read that',()=>art('lightworld',[.5,.35,1.0],[.52,.205,1.0],{motes:26}));
 S('So the case for borrowing',()=>C.bal(t=>mix(0,.30,E(t,w('So the case'),w('goes like',.3)))));
 S('Christians and sun-worshippers',()=>stage({ground:'relief',wall:'aurtri',cam:[[0,-1.6,1.7,6.8,-.6,1.2,0],[1,1.4,1.7,5.8,.4,1.2,0]],items:[nat(-2.5,-.7,1.7,w('Christians',0)),cut('fay1',-1.55,0,1.9,null,{ry:.15}),cut('fay2',-.5,.15,1.9,null,{ry:.1}),cut('fay7',.6,.15,1.9,null,{ry:-.1}),cut('fay4',1.65,0,1.9,null,{ry:-.15}),sol(2.6,-.7,1.7,w('sun-worshippers',0))]}));
 S('The two birthdays',()=>wheel({c:[[0,960,820,1.0,.0],[1,960,1050,1.3,.1]],dots:[[11,25,w('same day',-.2)]],pics:[['medal_sol.png',11,18,w('The two',.2),320],['medal_nat.png',11,31,w('birthdays',.2),320]],pr:600}));
