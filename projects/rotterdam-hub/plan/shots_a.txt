@@ -1,0 +1,122 @@
+# phrase | source[@from] | options     (Y: = slot for an owner clip; A: = archive photo; P: = pencil page; C: = chapter)
+0 | Y:hero, giant container ship entering Rotterdam from the sea | move=push
+company in Austria orders | pe34550530@1
+a shipment of electronics | pe32386623@3
+The containers arrive in Rotterdam | Y:container ship at Maasvlakte terminal
+clear customs | Y:containers stacked / gate in terminal
+and carry on across Europe | pe36162788@4
+- | P:effect
+Even though the Dutch | px230045@1
+and no Dutch shop | pe33073382@1
+It happens so often | pe27495957@13
+The Rotterdam effect | pe30538835@30
+In 2025, Europe’s largest port | Y:aerial Maasvlakte wide
+handled more than 428 million | Y:ship unloading, cranes
+But what makes Rotterdam remarkable | Y:straddle carriers / AGVs
+is what happens to everything | pe15214402@1
+So, how did Rotterdam become | Y:port sailing shot, big ships
+How do the Dutch make | pe33402648@4
+from goods meant for other | pe35929256@1
+And how can a river | pe33209638@3
+put a seaside port under | pe10677858@16
+Let’s find out | Y:ship passing close
+First, let’s look at where | C:1 Where the river meets the sea
+It has two big geographical | pe27534838@92
+The first is the sea | pe13041029@1
+Rotterdam faces the North Sea | pe32156429@1
+close to the main shipping | Y:ships at sea off Hook of Holland
+linking Europe with the rest | Y:Nieuwe Waterweg, ship heading out
+The second is the river | pe27609299@30
+Rotterdam sits where the Rhine | pe30538835@10 | reuse=the river in Rotterdam, a different part of the long take
+which you may know as | pe32326465@26
+And the Rhine is a highway | pe27609301@9
+- | P:rhine
+That inland territory a port | pe27616441@1
+And Rotterdam’s hinterland isn’t just | pe40284349@1
+It’s factories, warehouses | pe32386621@1
+retailers and millions of consumers | pe37617660@10
+across several countries | pe856209@36
+The port authority says barges | pe28988538@3
+in about four days | pe10067904@2
+For much of its history | A:rhine_old
+was Germany. As the Ruhr | pe6110513@44
+its mines and steelworks | pe5121753@2
+needed raw materials coming in | pe31406761@8
+and finished goods going out | pe35980644@1
+Rotterdam could serve both | pe27637721@6
+Rotterdam may be a Dutch | pe40284366@1
+but some of the most important | px197283@2
+And since an 1868 treaty | A:mannheim_act
+the Rhine has guaranteed freedom | px42788@12
+to vessels of all nations | px8818@42
+under shared rules | pe27637716@2
+An international highway | pe27616450@2
+with Rotterdam at its exit | pe30563428@2
+But geography alone didn’t make | C:2 A new way to the sea
+Because for a long time | px217079@4
+Rotterdam is named after a dam | A:old_map
+on a small river, the Rotte | A:old_city
+It grew into a trading town | A:old_harbour
+it hosted one of the six | A:voc_house
+part of the colonial trade | A:voc_ships
+But by the 1800s | A:map_1834
+Its natural routes to the sea | pe41453251@25
+Ships had to take long | A:old_ships
+and Rotterdam was in danger | A:port_1800s
+So, a government engineer named | A:caland
+came up with a bold idea | A:caland_dam
+- | P:dunecut
+It didn’t work perfectly | A:map_1857
+the new channel needed dredging | pe15660444@1
+But it gave Rotterdam a direct | Y:Nieuwe Waterweg, big ship close
+and it has been deepened again | pe40798718@2
+That’s the first big lesson | Y:port at work wide
+A port is never really finished | pe40590891@8
+Then came the Second World War | A:bomb_fire
+On May 14, 1940 | pd/divide_1943.mp4@8
+destroyed much of Rotterdam’s | A:bomb_air
+historic city center | A:bomb_laurens
+And in 1944, the occupying | A:port_1945a
+blew up large parts | A:port_1945b
+so the advancing Allies | A:bomb_rijks
+After the war, restoring | A:port_repair
+became one of the top priorities | A:port_1946
+But Rotterdam didn’t just rebuild | F:opbouwdag63
+- | P:west1
+Huge new basins for oil | F:europoort60
+ore ships and heavy industry | F:tanker68
+And in 1962, Rotterdam handled | F:europoort60
+and overtook New York | A:new_york
+The city’s mayor declared it | A:mayor
+It kept that title until | px59268@1
+Now, here’s an important detail | F:waterweg60
+Rotterdam became the world’s biggest | F:europoort67
+before the container era | F:nelutina
+Its first rise was built | px123143@1
+oil and heavy industry | F:pernis50
+Containers came next | C:3 The boxes arrive
+On May 3, 1966 | A:fairland
+arrived with 226 containers | A:fairland2
+Rotterdam was one of the first | A:ect_old
+and the city’s port management | Y:ECT Delta terminal from the air
+Europe Container Terminals | Y:ECT Delta terminal logo / cranes
+In 1993, it opened what | Y:ECT Delta AGVs
+world’s first automated container terminal | Y:ECT Delta stacking cranes
+So, its container business | Y:tankers and tanks, Europoort
+that was already enormous | Y:Europoort wide
+Every time the shipping industry | Y:giant ship tight
+Rotterdam found a way | Y:tugs with giant ship
+The Fairland carried 226 | A:fairland | reuse=the same ship named again
+Today, the port authority says | Y:giant ship arriving
+the first and last port of call | Y:giant ship arriving 2
+for some of the world’s largest | Y:giant ship deck stacks
+built to carry the equivalent | Y:MSC London class ship
+Here’s why size creates | Y:hull waterline of giant ship
+- | P:draught
+So, if the water is too shallow | Y:ship draught marks / bow
+a giant ship may have to arrive | Y:partly loaded container ship
+or wait for the tide | pe13040829@4
+That’s why Rotterdam kept moving | px230043@1
+- | P:west2
+roughly 79 feet | Y:deep basin, ship turning
+and no locks to pass | Y:open channel, ship sailing straight in

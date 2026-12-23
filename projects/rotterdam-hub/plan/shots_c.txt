@@ -1,0 +1,93 @@
+But moving all that cargo | C:8 The port you can’t see
+Thousands of separate businesses | Y:busy terminal, many vehicles
+from shipping lines and customs | Y:ship + office
+to barge, train and truck | Y:trucks at gate
+A container can be sitting | Y:container stack still
+because the right permission | Y:truck waiting
+So, the Dutch ports use | px14900@2
+- | P:web
+Security matters too | Y:terminal gate / fence
+Import containers used to be | Y:terminal stacks
+often sent by email | px14900@16 | reuse=network lights, end of the take
+In 2025, Portbase said | Y:deep-sea ship
+called the Secure Chain | Y:containers discharged
+Now, only an authorized trucker | pe6685042@10 | reuse=the trucker named here, later in the take
+can collect a container | Y:truck picks up container
+Rotterdam needs two things | Y:wide port
+The cargo itself | Y:cargo close
+and the information that tells | Y:control room / cab
+Now, think back to the Rhine | C:9 When the Rhine runs low
+What happens when it runs low | pe10677887@30
+- | P:low
+Costs rise. And factories | pe19942665@9
+In 2018, after a long | Y:low Rhine 1
+the Rhine fell to unusually | Y:low Rhine 2
+BASF, the German chemical giant | Y:BASF Ludwigshafen from river
+on the Rhine. The company said | Y:BASF 2
+it was nearly impossible | Y:low Rhine barge
+It had to cut production | Y:BASF 3
+And BASF said the low water | pe10677858@2 | reuse=the same low water, start of the take
+The factory hadn’t lost its | Y:BASF 4
+The ocean hadn’t gone anywhere | Y:open sea ship
+Rotterdam could still handle | Y:port working
+But the river connecting them | Y:low Waal
+And it keeps happening | pe33598090@14
+In August 2026, during another | Y:low water Rhine 3
+Statistics Netherlands reported | Y:low water Waal 2
+- | P:drop40
+Trains and trucks can help | pe29202118@4
+but they can’t always replace | px8359@66 | reuse=a different truck in the rain
+One of Europe’s biggest maritime | Y:giant ship at quay
+because a river hundreds of miles | Y:low Rhine 4
+So, can Rotterdam stay | C:10 Can Rotterdam stay on top?
+There’s strong competition | pe31517028@30
+Antwerp-Bruges, in Belgium | pe27009313@2
+- | P:antwerp
+And customers can switch ports | Y:ship leaving port
+In 2025, Rotterdam’s container | Y:crowded terminal
+There wasn’t enough room | Y:stacks full
+and all the containers simply | Y:feeder ship
+So, some transshipment traffic | Y:ship sailing away
+- | P:updown
+When space got tight | Y:barge/truck loading
+moving between the port and | pe27468746@4
+Terminals are now expanding | Y:APM MV2 expansion
+In November 2026, APM Terminals | Y:APM 2
+another expansion at Maasvlakte 2 | Y:APM 3
+equivalent to about 1.4 | Y:APM 4
+Then there’s the bigger challenge | Y:oil tanks dusk
+and European industry is under | pe6110513@70 | reuse=the ironworks, later in the take
+If Europe uses much less | pe39102373@38 | reuse=the pump, a hand lifts the next nozzle
+a huge piece of the port’s | Y:tanker jetties
+So, Rotterdam is trying | Y:Porthos works
+- | P:porthos
+The idea is to use | Y:Porthos dredging 2
+connecting industrial companies | Y:pipelines 3
+but for a different kind | px370706@5
+But it has been delayed | Y:Porthos 3
+the Dutch government said | A:binnenhof
+but that realistically | Y:Porthos 4
+Projects like this aren’t | pe11498480@14
+The future is still | px221881@4
+Remember those electronics | pe32386623@9 | reuse=the electronics from the opening, later in the take
+Getting them to Rotterdam | Y:hero ship arriving again
+They eventually reach shops | pe34141285@6
+Ports, rivers, railways | Y:port quick
+roads, warehouses, customs rules | px203501@1
+all working together | Y:hub
+- | P:edge
+Into German factories, European | pe32386619@0.3 | reuse=factory line, first seconds
+chemical plants and millions | pe28988769@28
+The Dutch built a better | Y:ship in the Nieuwe Waterweg
+Then they built better connections | px79302@16
+And around those connections | Y:industry
+That’s what makes Rotterdam | pe27495957@30 | reuse=the bridge from the far side, later in the take
+Because building another port | Y:cranes
+Building another supply chain | pe35841014@3
+If you were building Europe’s | pe35907896@22 | reuse=container yard, later in the take
+where would you put your | Y:terminal
+Into bigger terminals | Y:big cranes
+or better connections | pe17756518@4
+Let me know in the comments | pe32326465@6 | reuse=the city at the end, start of the take
+And if you want to understand | Y:giant ship
+please like and subscribe | Y:final ship sails out

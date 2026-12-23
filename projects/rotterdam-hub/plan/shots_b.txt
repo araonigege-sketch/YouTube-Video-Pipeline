@@ -1,0 +1,148 @@
+But by the early 2000s | C:4 Making new land
+next to deep water | Y:full terminal, crowded quay
+So, it did what the Dutch | pe32156431@5
+It made new land | pe39979462@32
+The first Maasvlakte was built | A:maasvlakte1
+in the 1960s and early | F:europoort67
+Then, in 2008, work began | Y:Boskalis Maasvlakte 2 dredger
+- | P:land
+In the first phase alone | Y:Boskalis sand spraying (rainbowing)
+240 million cubic meters | Y:Boskalis sand landing, bulldozers
+That’s 160 times the volume | A:kuip
+filled to the brim | A:kuip2
+The result was about 2,000 | A:mv2_air
+nearly eight square miles | F:mv2wind
+Maasvlakte 2 opened to shipping | F:mv2open
+and its first two big container | Y:APM / RWG quay
+both heavily automated | Y:automated cranes, AGVs with no driver
+So, Rotterdam wasn’t just building | Y:terminal and industry on Maasvlakte 2
+It was creating brand-new industrial | pe13395532@2
+But having the deepest berths | Y:biggest cranes
+doesn’t automatically make a port | Y:ship at berth evening
+Because the cargo still needs | Y:trucks leaving terminal
+Let’s go back to those electronics | C:5 Four highways
+They’re heading for shops | pe34550523@31
+Once the containers are lifted | Y:crane lifting container off ship
+how do they get there | Y:container set down on truck / AGV
+Here’s a clue | Y:barge in port with containers
+- | P:ships
+A great seaport handles ships | Y:big ship at quay
+A great supply chain hub | Y:barge + rail + truck in one frame
+And Rotterdam has four main | px230045@6 | reuse=the city as the start of the four routes, four seconds
+The first is water | pe856209@20 | reuse=container barge, an earlier part of the 67-second take
+Barges can load large numbers | Y:barge being loaded
+up the Rhine and through | pe27359966@1
+to inland terminals | Y:duisport terminal
+Places like Duisburg | Y:duisport aerial
+world’s largest inland port | Y:duisport containers
+Here’s a simple way to picture | pe32828684@1
+- | P:queue
+The second highway is rail | pe41525402@2
+In June 2007, the Netherlands | Y:Betuweroute train
+a railway built just for freight | Y:Betuweroute train 2
+running about 99 miles from | Y:cab view leaving Rotterdam
+to the German border | Y:cab view open country
+On that line, cargo trains | Y:Betuweroute train 3
+with passenger trains | pe40590891@1 | reuse=the rail lines into the city, first seconds of the take
+It cost about €4.7 billion | pe32383883@4
+And once trains cross into Germany | px50458@11
+that has its own bottlenecks | pe35907896@2
+The third highway is road | px8358@1
+Trucks can go almost anywhere | pe40883050@2
+They’re vital for shorter trips | pe33966019@1
+urgent cargo, and places | px8359@38
+And even a container that travels | Y:reach stacker loading truck
+usually needs a truck | pe6685042@2
+In fact, road is still | px8358@50 | reuse=a different truck, eight clips joined in one file
+According to the Central Commission | px206635@8
+- | P:split
+But containers are only part | Y:bulk / tanker port
+When you include cargo like oil | Y:tanker at jetty
+coal and iron ore, the balance | pe31406761@22 | reuse=the same coal barges, now named
+- | P:allcargo
+And the fourth highway | Y:pipelines
+Pipelines. The port has around | C:6 The industrial machine
+more than 900 miles | Y:pipe racks
+carrying crude oil, fuels | Y:tank farm
+Oil can arrive by tanker | Y:crude tanker arriving
+and flow by pipe to a refinery | pe38683852@1
+And according to the port authority | Y:tank farm 2
+five more refineries | pe10386895@2
+Belgium and Germany | pe10386895@40 | reuse=night refinery, half a minute later in the take
+So, here’s the key idea | Y:crane lifting single container
+just because it charges the least | Y:container unloaded
+It’s the cheapest option if | pe36634803@2
+all the way to its destination | pe6447409@6
+That’s why Rotterdam doesn’t compete | Y:waterfront of terminal
+It competes with an entire | pe15214402@9 | reuse=rail, road and water in one frame, later in the take
+And those pipelines lead to | Y:pipelines 2
+Because Rotterdam isn’t only | Y:refinery from water
+It’s also a giant industrial | Y:Botlek chemical plants
+Oil is still enormous here | Y:VLCC tanker
+crude oil throughput was | Y:oil tanks
+Some of that oil heads on | px43273@20
+Some is processed right here | Y:refinery Pernis
+Shell describes its Pernis site | A:pernis
+able to process around 400,000 | A:pernis2
+Refineries turn crude oil | pe39102373@24
+plus feedstocks for chemical | pe31025169@3
+which make the ingredients | pe32245122@2
+packaging and countless other | pe32245121@1
+Here’s a simplified chain | Y:tanker + tanks
+- | P:chain
+- | P:cluster
+One company’s presence gives | Y:industrial area wide
+Economists call this clustering | Y:industrial area 2
+Rotterdam doesn’t just move | Y:bulk terminal, ore
+In many cases, it begins | pe34174928@1
+into the products Europe needs | pe13422070@1
+Now, you might ask | Y:ship heading out / hub
+and they’re going to other countries | px8357@3
+how does the Netherlands actually | pe28056103@1
+Good question. And it happens | pe39226311@1
+First, there’s the port authority | C:7 How the Dutch make money
+It doesn’t run every terminal | A:wpc
+It works more like the owner | Y:terminals and factories aerial
+It builds and maintains | Y:quay / patrol boat
+leases out the land | Y:industrial plots
+and charges ships port dues | Y:ship mooring
+Commercial companies run the terminals | Y:APM terminal
+- | P:owners
+- | P:money
+But that’s just the company managing | Y:port authority patrol boat
+According to a study commissioned | pe32326459@0.3
+more than €23 billion | pe32954101@4
+supports around 182,000 jobs | Y:port workers
+of the entire Dutch economy | pe27534669@1
+Second, there’s distribution | pe10817415@7
+doesn’t have to send separate | Y:ship leaving / at sea
+- | P:fan
+Transport, storage, handling | pe32838797@3
+Food is a good example | Y:reefer containers
+Fresh and frozen products | Y:reefer containers 2
+and temperature-controlled transport | px8764@0.4
+Rotterdam is continuing to develop | Y:Maasvlakte empty land / quay
+with cold stores right next | Y:reefer stacks on quay
+Third, there’s the European Union’s | A:eu
+Once goods from outside | Y:customs / containers
+- | P:market
+Not every shipment clears | px210123@2
+And taxes, duties and safety | A:customs
+And that brings us back | pe28056109@0.3
+they can be recorded as Dutch | Y:terminal containers
+Eurostat, the EU’s statistics | A:eurostat
+is part of the reason | px370693@2
+Strictly speaking, that effect | Y:containers passing through
+But Dutch companies also buy | pe4294437@8
+with little or no processing | pe6079419@6
+And here’s where the numbers | pe32383883@8 | reuse=euros again, second half of the clip
+- | P:coins
+Thirteen cents doesn’t sound | px91679@16
+But across hundreds of billions | Y:big ship fully loaded
+In 2024, re-exports generated | pe33402648@12 | reuse=counting euros, later in the take
+That’s a nationwide figure | pe27534838@30 | reuse=Rotterdam from the other side, a minute earlier in the take
+But it shows where the real | Y:cranes at work
+Not in the value of the goods | Y:container close
+but in all the work | pe13422070@8 | reuse=forklift at work, the second shot in the file
+The Netherlands doesn’t need to | pe32386619@4
+It can make money by | pe37617660@1 | reuse=shoppers, start of the take
