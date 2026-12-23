@@ -80,6 +80,7 @@ projects/<slug>/
   rejected it twice), give the owner the list of hosts to add manually in Settings (owner, 2026-12-14).
   Ask only for clips the edit needs (plan the shot list first; no speculative extras).
 - Google Drive connector downloads stop at 10 MB; for bigger owner files use `curl "https://drive.usercontent.google.com/download?id=<id>&export=download&confirm=t"` (link-shared files).
+- Press footage: read the clip's end card before using it. Boskalis films forbid use in any other work, so never use them (2026-12-23).
 - Beat-synced cuts: edit.yaml `beat_snap: 0.18` moves a cut onto a music beat within that window (pipeline/beats.py, librosa; `python -m pipeline.beats <project>`).
 - Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar, clone read-only to /home/user/lemomo-ai/lemo-opuscar): 99 code-drawn film styles; follow a style's STYLE.md when building a new device (our films are ours, no credit needed; don't redistribute its docs).
 - fal.ai: NOT used. The owner decided (2026-11-30) no AI-generated images or footage in any video.
