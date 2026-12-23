@@ -1,0 +1,12 @@
+# media and rebuildable files stay out of git (see README.md)
+build/
+renders/
+audio/
+terrain*/
+media/
+film/img/
+film/lib/
+film/fonts/
+vo/raw/
+vo/heard*.txt
+__pycache__/

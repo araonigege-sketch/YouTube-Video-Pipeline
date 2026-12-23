@@ -1,0 +1,5 @@
+// node tools/stills.mjs <outdir> <scale> t1,t2,... : quick stills through a local server on :8377
+import{createRequire}from'node:module';import fs from'node:fs';const require=createRequire(import.meta.url);let chromium;try{({chromium}=require('playwright'))}catch{({chromium}=createRequire('/')('playwright'))}
+const[,,o,s,ts]=process.argv;fs.mkdirSync(o,{recursive:true});const b=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});const p=await b.newPage();p.on('console',m=>m.type()=='error'||m.type()=='warning'?console.log(m.text().slice(0,300)):0);p.on('pageerror',e=>console.log('ERR',e.message));
+await p.goto('http://localhost:8377/index.html?s='+s);console.log(JSON.stringify(await p.evaluate(()=>window.READY)));
+for(const t of ts.split(',')){const a=Date.now(),d=await p.evaluate(t=>window.at(t),+t);fs.writeFileSync(`${o}/${(+t).toFixed(2).padStart(6,'0')}.jpg`,Buffer.from(d.split(',')[1],'base64'));process.stdout.write(t+':'+(Date.now()-a)+'ms ')}await b.close();
