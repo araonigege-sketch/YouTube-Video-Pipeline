@@ -803,11 +803,11 @@ def run(P: Path, do_render=True, log=print) -> Path:
     a, b = edit["range"]
     out = P / "out" / f"{P.name}_{int(a)}-{int(b)}s.mp4"
     out.parent.mkdir(exist_ok=True)
-    if "--segmented" in sys.argv:                  # optional; see pipeline.hf.render_segmented
-        from pipeline.hf import render_segmented
-        render_segmented(P / "build/hf", out, fps=ch["fps"], quality="high", log=log)
-    else:
+    if "--hyperframes" in sys.argv:                # the old whole-video browser render (4-5x slower), kept as a fallback
         render(P / "build/hf", out, fps=ch["fps"], quality="high", log=log)
+    else:
+        from pipeline import fastrender
+        fastrender.render(P / "build/hf", shots, out, fps=ch["fps"], log=log)
     log(f"rendered {out}")
     return out
 

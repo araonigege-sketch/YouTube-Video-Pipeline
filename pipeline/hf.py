@@ -7,6 +7,7 @@ tween on one paused timeline, so renders are deterministic.
 from __future__ import annotations
 
 import html
+import json
 import re
 import shutil
 import subprocess
@@ -131,6 +132,7 @@ window.__timelines["main"] = tl;
 tl.seek(0);
 </script></body></html>'''
         (self.out / "index.html").write_text(page, encoding="utf-8")
+        (self.out / "parts.json").write_text(json.dumps(dict(css=css, els=self.els, js=self.js, end=end)), encoding="utf-8")   # fastrender
         return self.out / "index.html"
 
 
