@@ -7,7 +7,6 @@ X0, X1, G = 720, 1240, 1000
 
 def bar(c, sh):
     pitch(sh, False, "", INK, .9, None, False, False, 11)
-    sh.add(f'<g transform="translate(1380 96)">{sign("THE EARNINGS TEST", 520, 76, INK, WHITE, 48)}</g>')
     H = 125 * 3.0
     sh.add(rect(X0 - 14, G - 560, 28, 560, WHITE, 6, 4) + rect(X1 - 14, G - 560, 28, 560, WHITE, 6, 4) + rect(X0 - 60, G, 120, 22, INK, 5) + rect(X1 - 60, G, 120, 22, INK, 5)
            + rect(X0 - 40, G - H - 11, X1 - X0 + 80, 22, RED, 5, 8) + "".join(rect(X0 + 30 + k * 100, G - H - 11, 50, 22, WHITE, 0) for k in range(5)))
@@ -26,7 +25,6 @@ def clears(c, sh, t0, t1):
     u.move(t2 - .2, .8, 980, 604, ease="power2.out")
     c.mark(t2)
     label(c, sh, t2 + .1, "£216.4 MILLION", 430, 190, "pill", 80, sfx="cash")
-    c.item(sh, chip("adjusted EBITDA, year to June 2026", INK, 32), 430, 296, 1, W(c, "United reported", t0), "pop")
     b.look_at(t2, -.8, -.8).nod(t2 + .5).feel(t2 + .2, "pleased")
 
 
@@ -40,8 +38,6 @@ def near_zero(c, sh, t0, t1):
     u.look_at(tn, 0, -1).feel(tz, "sad").pose(tz, "shrug")
     b.look_at(tz, -.8, .4).feel(tz + .2, "worried").pose(W(c, "can differ", t0) - .2, "shrug")
     c.item(sh, f'<path d="M0 -8 L0 {-H + 40:.0f} M-22 -34 L0 -8 L22 -34 M-22 {-H + 66:.0f} L0 {-H + 40:.0f} L22 {-H + 66:.0f}" fill="none" stroke="{BRICK}" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>', 1130, G, 1, tg - .5, "fade")
-    label(c, sh, tg - .3, "THE GAP", 960, 230, "tag", 64)
-    c.item(sh, chip("a scenario, not a formal test", INK2, 36), 960, 330, 1, W(c, "That isn’t a formal", t0) + .3, "pop")
 
 
 def sell150(c, sh, t0, t1):
@@ -87,7 +83,7 @@ def excluded(c, sh, t0, t1):
 
 def cant_fill(c, sh, t0, t1):
     """Cash fills one hole in the pitch. The other hole, the earnings hole, stays open."""
-    pitch(sh, False, "OLD TRAFFORD", RED, .9, None, True, False, 12)
+    pitch(sh, False, "OLD TRAFFORD", RED, .9, None, True, False, 12, hoard_at=(330,))
     ts, tw, tg, th = W(c, "Sales would bring", t0), W(c, "lower future wages,", t0), W(c, "The profit from", t0), W(c, "fill the hole.", t0)
     for x, n, col in ((560, "CASH", MONEY), (1360, "EARNINGS", BRICK)):
         sh.add(f'<ellipse cx="{x}" cy="960" rx="270" ry="66" fill="#3B2F26" {p.S}/>')
@@ -95,14 +91,17 @@ def cant_fill(c, sh, t0, t1):
     c.item(sh, f'<ellipse cx="0" cy="0" rx="246" ry="54" fill="{MONEY}"/>' + "".join(f'<g transform="translate({dx} {dy}) scale(.8)">{notes_stack(2, 130)}</g>' for dx, dy in ((-150, 14), (0, 26), (150, 14))), 560, 962, 1, ts + .5, "pop")
     f = char(c, sh, 960, 1050, 1.2, CFO, 0, "rest", "smile", t0, t1, 13)
     f.pose(ts, "pointL").look_at(ts, -.8, .5).feel(ts + .6, "pleased")
-    label(c, sh, tw, "LOWER FUTURE WAGES", 440, 710, "tag", 40)
+    g = player(c, sh, "united", 1690, 1000, .95, 1, "rest", "flat", 8, 1, t0, t1, 14, held={"R": case()})
+    g.walk(tw - .2, tw + 2.0, 2120)
+    c.mark(tw + .3)
+    f.look_at(tw + .3, .9, 0)
     f.pose(tg, "point").look_at(tg, .8, .5).pose(th - .1, "shrug").feel(th, "worried")
     c.item(sh, p.reject_chip(40), 1530, 760, 1, th, "pop")
 
 
 def two_problems(c, sh, t0, t1):
     """Two doors in the corridor: football's bills, and the lenders. One key does not open both."""
-    corridor(sh, "#CBD3CF", "#6B5A48")
+    corridor(sh, "#CBD3CF", "#C4AF89")
     ts, tl, td = W(c, "selling footballers", t0), W(c, "satisfying your lenders", t0), W(c, "two very different", t0)
     sh.add(door(520, 830, 280, 480, RED, "BILLS", RED) + door(1400, 830, 280, 480, INK, "LENDERS", INK))
     f = char(c, sh, 960, 1050, 1.3, CFO, 0, "rest", "flat", t0, t1, 14)
@@ -139,11 +138,14 @@ def drawn(c, sh, t0, t1):
     lv = HH * .5
     lv2 = c.item(sh, rect(-210, -HH * .1, 420, HH * .1, BRICK, 0), X, B - HH * .5, 1, t4 - .4, "fade")
     sh.add(rect(X - 210, B - HH, 420, HH, "none", 8, 16) + "".join(f'<line x1="{X - 210}" y1="{B - HH * k / 4:.0f}" x2="{X - 170}" y2="{B - HH * k / 4:.0f}" {p.S} stroke-width="6"/>' for k in range(1, 4)) + f'<g transform="translate({X} {B - HH - 50})">{sign("LIMIT: £400M", 330, 62, INK, WHITE, 40)}</g>' + rect(X - 250, B, 500, 30, DARKWOOD, 5, 6))
-    label(c, sh, t2 - .1, "£200M", X, B - HH * .25, "card", 72, sfx="ding")
+    l2 = label(c, sh, t2 - .1, "£200M", X, B - HH * .25, "card", 72, sfx="ding")
+    coins_fly(c, sh, tn + 1.0, 880, B - HH + 60, 880, B - HH * .5, 7, .3, .6, 24, 0)
+    c.mark(tn + 1.6)
+    c.hide(l2, t4 - .25)
     label(c, sh, t4 - .1, "£240M", X, B - HH * .55 - 80, "red", 72, sfx="ding")
-    c.item(sh, calendar("SEPTEMBER", "END", .85), 1350, 780, 1, ts - .1, "pop")
-    c.item(sh, calendar("NOVEMBER", "16", .85), 1350, 480, 1, tn - .1, "pop")
-    c.item(sh, chip("interim statements", INK, 30), 1350, 628, 1, W(c, "interim financial", t0), "pop")
+    cs = c.item(sh, calendar("SEPTEMBER", "END", 1), 1350, 600, 1, ts - .1, "pop")
+    c.hide(cs, tn - .15, .1)
+    c.item(sh, calendar("NOVEMBER", "16", 1), 1350, 600, 1, tn - .1, "pop")
     f = char(c, sh, 380, 1050, 1.3, CFO, 1, "rest", "flat", t0, t1, 18)
     b = char(c, sh, 1680, 1050, 1.25, BANKER2, -1, "rest", "flat", t0, t1, 19)
     f.pose(tm, "present").look_at(t2, .8, .1).feel(t4, "worried").pose(t4 + .1, "facepalm")

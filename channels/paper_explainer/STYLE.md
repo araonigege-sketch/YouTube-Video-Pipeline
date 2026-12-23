@@ -63,6 +63,27 @@ palette values and props are our own designs.
 
 Teal does most of the work. At most two accent colours in one shot.
 
+**Backgrounds serve the characters (owner, ep7, 2026-12-23).** People, props and figures must be the strongest things in the frame:
+- Walls, floors, stands and skies are pale and low in saturation (cream, sand, pale sage, pale sky blue). Dark wood, dark grey or
+  saturated brick behind people is out; a warm wall is allowed when the people clearly stand off it (the Christmas living room).
+- Crowds are soft tints on a sand stand, never full-strength dots. Repeated wall logos (press wall) sit at about 30% opacity.
+- A place may have its own colour when that is what the place looks like and the people still pop (the Lagos street).
+- Test: squint at the frame at thumbnail size. If a face, hand or figure sinks into what is behind it, change the background.
+
+## Breathing room (owner, ep7: "a cluttered scene is not aesthetically pleasing… trust the viewers")
+
+- A card or label earns its place only if it gives a figure, date, name or term the picture cannot show. If the narrator says it
+  and the scene acts it, there is no card.
+- One key figure per beat, small enough to leave empty space around it. Several figures at once: write them with the pencil on open
+  sky or wall, with no box, instead of stacking cards.
+- Prefer putting the words on a thing in the scene (a sign over a booth, a line in a document, a scoreboard, a calendar that changes).
+- When a card is removed, replace its beat with something acted (a prop moves, a person reacts), not with another card.
+- Nothing written on a hoarding or board may sit behind a head: place the words in a gap or leave the board blank.
+
+## Voice openings
+
+- No sentence may start soft or whispered. Run `soft_check.py` on the narration and retake what it flags before building the audio.
+
 ## Type
 
 Bold rounded sans-serif caps for pops and numbers (font to be picked during the test from the fonts

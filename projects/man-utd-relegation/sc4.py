@@ -31,16 +31,16 @@ def ninety_avg(c, sh, t0, t1):
 
 def podiums(c, sh, t0, t1):
     """Three plinths with the same shirt on them: Champions League, no Champions League, outside the Premier League."""
-    base(sh, "#C9D3D6", "#7D8A90", 860)
+    base(sh, "#C9D3D6", "#AFB9BB", 860)
     sh.add("".join(lamp(x, 0, 60, INK, False) for x in (330, 860, 1560)))
     t9, t8, t4 = W(c, "£90 million in", t0), W(c, "£80 million without", t0), W(c, "£40 million.", t0)
     tq, to = W(c, "But on Quinn’s", t0), W(c, "Outside the Premier", t0)
     sh_ = lambda col: f'<path d="M-92 14 L-30 0 Q0 24 30 0 L92 14 L122 108 L78 126 L72 84 L72 280 L-72 280 L-72 84 L-78 126 L-122 108 Z" fill="{col}" {p.S}/>{logo("manutd", 38, 92, 48)}{logo("adidas", -38, 92, 32)}'
-    for k, (x, h, t, n, v, st, col) in enumerate(((330, 420, t9, "CHAMPIONS LEAGUE", "£90M", "pill", RED), (860, 373, t8, "NO CHAMPIONS LEAGUE", "£80M", "card", RED), (1560, 187, to, "OUTSIDE THE PREMIER LEAGUE", "≈ £40M", "red", "#A85A5E"))):
+    for k, (x, h, t, n, v, st, col) in enumerate(((330, 420, t9, "CHAMPIONS LEAGUE", "£90M", INK, RED), (860, 373, t8, "NO CHAMPIONS LEAGUE", "£80M", INK, RED), (1560, 187, to, "OUTSIDE THE PREMIER LEAGUE", "≈ £40M", BRICK, "#A85A5E"))):
         c.item(sh, rect(-170, -h, 340, h, WHITE, 6, 6) + rect(-190, -h - 24, 380, 30, "#E3DCC8", 6, 6), x, 1000, 1, (tq + .2 if k == 0 else t - .5), "up", bleed=True)
         c.item(sh, f'<g transform="scale(.82)">{sh_(col)}</g>', x, 1000 - h - 262, 1, (tq + .6 if k == 0 else t - .1), "pop")
         c.item(sh, T(n, 0, 0, 30, INK) if k == 0 else T("WITHOUT", 0, -34, 27, INK) + T("CHAMPIONS LEAGUE", 0, 0, 28, INK) if k == 1 else T("OUTSIDE THE", 0, -34, 27, INK) + T("PREMIER LEAGUE", 0, 0, 27, INK), x, 1000 - h + 60 + (30 if k else 0), 1, t, "fade")
-        label(c, sh, (t9 if k == 0 else t8 if k == 1 else t4) - .05, v, x, 1000 - h + (140, 164, 142)[k], st, 64 if k < 2 else 56, sfx="ding" if k == 2 else None)
+        label(c, sh, (t9 if k == 0 else t8 if k == 1 else t4) - .05, v, x, 1000 - h + (140, 164, 142)[k], "plain", 88 if k < 2 else 72, sfx="ding" if k == 2 else None, color=st)
     q = char(c, sh, 1210, 1060, .95, dict(hair="side", hair_color="#8A7A66", glasses=True, **C.casual("#F3F0E4", "#4A5A6A", collar=INK2)), -1, "rest", "flat", t0, t1, 5)
     q.pose(t9, "pointL").pose(t8, "rest").look_at(t8, -.7, -.2).pose(to, "point").look_at(to, .8, -.2).feel(t4, "worried")
 
@@ -87,8 +87,8 @@ def exposure(c, sh, t0, t1):
     sh.surface = "night"
     for k, x in enumerate((0, 960)):
         night = k == 0
-        sh.add(f'<svg x="{x}" y="0" width="960" height="1080" viewBox="0 0 960 1080">' + rect(0, 0, 960, 1080, NIGHT if night else "#A9B4B6", 0) + f'<g transform="scale(.5 1)">{stand(250, 600, seed=5 + k, night=night, full=1.0 if night else .28, cols=(RED, WHITE, RED, "#E7B7A8") if night else (GREY, SKY, MUSTARD))}</g>'
-               + rect(0, 590, 960, 60, NAVY if night else INK2, 5) + T("CHAMPIONS LEAGUE" if night else "CHAMPIONSHIP", 250, 634, 38, WHITE) + rect(0, 650, 960, 430, "#6FA36A" if night else "#8C9A62", 0)
+        sh.add(f'<svg x="{x}" y="0" width="960" height="1080" viewBox="0 0 960 1080">' + rect(0, 0, 960, 1080, NIGHT if night else "#A9B4B6", 0) + f'<g transform="scale(.5 1)">{stand(250, 600, seed=5 + k, night=night, full=1.0 if night else .28, cols=CROWD if night else (GREY, SKY, MUSTARD))}</g>'
+               + rect(0, 590, 960, 60, NAVY if night else INK2, 5) + T("CHAMPIONS LEAGUE" if night else "CHAMPIONSHIP", 250, 634, 38, WHITE) + rect(0, 650, 960, 430, "#6FA36A" if night else "#9DB07C", 0)
                + ("" if night else "".join(f'<ellipse cx="{cx}" cy="{cy}" rx="{r}" ry="{r * .18}" fill="#8FA9AE"/>' for cx, cy, r in ((220, 980, 130), (700, 900, 110), (560, 1040, 150))))
                + ("".join(f'<path d="M{lx} 60 L{lx - 130} 640 L{lx + 130} 640 Z" fill="#F6E7B0" opacity=".14"/>' + rect(lx - 70, 20, 140, 56, "#F6E7B0", 5, 8) for lx in (170, 790)) if night else "") + "</svg>")
     sh.add('<svg x="968" y="0" width="952" height="1080" viewBox="968 0 952 1080">')
@@ -104,8 +104,6 @@ def exposure(c, sh, t0, t1):
     for q in range(5):
         c.item(sh, rect(-34, -24, 68, 44, BLACK, 4, 6) + f'<circle r="15" fill="#CFE0DC" {p.S} stroke-width="3"/><path d="M0 -54 L14 -30 L-14 -30 Z" fill="{MUSTARD}"/>', (70, 190, 310, 430, 890)[q], 560, 1, tu + .2 + q * .1, "pop")
     c.item(sh, rect(-34, -24, 68, 44, BLACK, 4, 6) + f'<circle r="15" fill="#CFE0DC" {p.S} stroke-width="3"/>', 1420, 560, 1, ts + .2, "pop")
-    label(c, sh, tw - .1, "WORTH FAR MORE", 480, 180, "pill", 58)
-    label(c, sh, ts, "WET SATURDAY", 1440, 180, "card", 54)
 
 
 def adds_up(c, sh, t0, t1):
@@ -119,11 +117,10 @@ def adds_up(c, sh, t0, t1):
     sh.add(rect(1360, 170, 480, 300, INK, 7, 12) + "" + rect(1390, 250, 420, 190, CREAM, 5, 8))
     i = c.item(sh, T("£677.6M", 0, 0, 88, INK), 1600, 376, 1, None)
     a1 = c.item(sh, T("YEAR TO JUNE 2026", 0, 0, 36, WHITE), 1600, 226, 1, None)
-    c.hide(i, tm - .25)
-    c.hide(a1, tm - .25)
-    c.item(sh, T("IN THE CHAMPIONSHIP", 0, 0, 36, WHITE), 1600, 226, 1, tm - .2, "fade", d=.1)
-    c.item(sh, chip("a hypothetical first season", INK2, 32), 1600, 508, 1, W(c, "hypothetical first", t0) - .1, "pop")
-    label(c, sh, tq, "QUINN’S MODEL", 1600, 110, "card", 38)
+    tch = W(c, "in the Championship,", tq)
+    c.hide(i, tch - .15)
+    c.hide(a1, tch - .15)
+    c.item(sh, T("IN THE CHAMPIONSHIP", 0, 0, 36, WHITE), 1600, 226, 1, tch - .05, "fade", d=.1)
     c.item(sh, T("≈ £392M", 0, 0, 92, BRICK), 1600, 376, 1, tm - .15, "pop", sfx="ding")
     k_ = char(c, sh, 1450, 1050, 1.12, CLERK, 1, "rest", "flat", t0, t1, 12)
     f = char(c, sh, 1740, 1050, 1.12, CFO, -1, "rest", "flat", t0, t1, 13)
@@ -135,7 +132,6 @@ def scenario(c, sh, t0, t1):
     """A model on a table, not a crystal ball; and next to last year's stack, a gap of £286 million."""
     office(sh, planner=False, cabinets=False)
     ts, tl, te = W(c, "a scenario,", t0), W(c, "£286 million", t0), W(c, "earned in the year", t0)
-    label(c, sh, ts - .1, "A SCENARIO, NOT A FORECAST", 640, 90, "card", 46)
     # two stacks to scale on one plinth: 677.6 and 392
     sh.add(rect(330, 950, 900, 34, DARKWOOD, 6, 6) + rect(360, 984, 840, 96, "#8E6A48", 6))
     H = lambda v: round(v / 677.6 * 24)
@@ -169,11 +165,11 @@ def cut_costs(c, sh, t0, t1):
 
 def contracts_chained(c, sh, t0, t1):
     """At United the scissors bounce off: the contracts are chained shut."""
-    office(sh, night=True, planner=False)
+    office(sh, night=True, planner=False, win=False)
     ti = W(c, "a lot more", t0)
     for k, x in enumerate((640, 900, 1160)):
         sh.add(f'<g transform="translate({x} 560)">{sheet(210, 290, "CONTRACT", 6, WHITE, RED)}</g>')
-    link = "".join(f'<ellipse cx="{x}" cy="{560 + 26 * math.sin(x / 90):.0f}" rx="30" ry="18" fill="none" stroke="#7D8A90" stroke-width="13"/><ellipse cx="{x}" cy="{560 + 26 * math.sin(x / 90):.0f}" rx="30" ry="18" fill="none" stroke="{INK}" stroke-width="3" opacity=".6"/>' for x in range(560, 1330, 48))
+    link = "".join(f'<ellipse cx="{x}" cy="{560 + 26 * math.sin(x / 90):.0f}" rx="30" ry="18" fill="none" stroke="#7D8A90" stroke-width="13"/><ellipse cx="{x}" cy="{560 + 26 * math.sin(x / 90):.0f}" rx="30" ry="18" fill="none" stroke="{INK}" stroke-width="3" opacity=".6"/>' for x in range(560, 1270, 48))
     c.item(sh, link, 0, 0, 1, t0 + .5, "fade")
     c.item(sh, rect(-52, -20, 104, 90, BRASS, 6, 10) + f'<path d="M-32 -20 L-32 -56 Q0 -96 32 -56 L32 -20" fill="none" {p.S} stroke-width="14"/><circle cx="0" cy="20" r="11" fill="{INK}"/>', 900, 590, 1, t0 + .9, "pop", sfx="thud")
     a = char(c, sh, 380, 1050, 1.3, CFO, 1, "rest", "flat", t0, t1, 16)

@@ -6,8 +6,8 @@ from places import *  # noqa: F401,F403
 
 def projector(c, sh, t0, t1):
     """The host threads a projector; the screen on the wall lights up with the year."""
-    sh.surface = "dark"
-    sh.add(rect(0, 0, 1920, 1080, "#33434B", 0) + rect(0, 850, 1920, 230, "#5A4A3A", 0) + rect(760, 90, 960, 600, BLACK, 6, 8))
+    sh.surface = "wall"
+    sh.add(rect(0, 0, 1920, 1080, "#A9BAC0", 0) + rect(0, 850, 1920, 230, "#B09A78", 0) + f'<line x1="0" y1="850" x2="1920" y2="850" {p.S} stroke-width="5"/>' + rect(760, 90, 960, 600, BLACK, 6, 8))
     on = c.item(sh, rect(784, 114, 912, 552, "#F3E6C4", 0, 4), 0, 0, 1, t0 + .5, "fade")
     beam = c.item(sh, f'<path d="M600 742 L784 114 L784 666 Z" fill="#F6E7B0" opacity=".22"/>', 0, 0, 1, t0 + .5, "fade")
     h = char(c, sh, 300, 1030, 1.35, HOST, 1, "rest", "smile", t0, t1, 1)
@@ -47,7 +47,7 @@ def rel74(c, sh, t0, t1):
 
 def backheel(c, sh, t0, t1):
     """The moment people remember: a City player, back to goal, backheels it in; Denis Law's photograph lands."""
-    pitch(sh, False, "OLD TRAFFORD", "#7A4A34", 1, None, True, True, 4)
+    pitch(sh, False, "OLD TRAFFORD", "#7A4A34", 1, None, True, True, 4, hoard_at=(330,))
     tl, tb, tc = W(c, "Denis Law,", t0), W(c, "backheeling", t0), W(c, "Manchester City", t0)
     sh.add(goal(1430, 800, 1.35))
     k_ = player(c, sh, "united74", 1590, 830, .92, -1, "rest", "o", None, 0, t0, t1, 20, hair="side", shirt="#5C9A57", skin=None)
@@ -66,7 +66,6 @@ def backheel(c, sh, t0, t1):
     d.pose(tb + .5, "facepalm").feel(tb + .5, "sad")
     s.pose(tc + .1, "facepalm").feel(tc, "sad")
     pic(c, sh, tl - .15, "law", "Denis Law, 2011", 300, 330, 400, 400, -4)
-    c.item(sh, chip("1974", INK2, 34), 1790, 180, 1, t0 + .2, "pop")
 
 
 def elsewhere(c, sh, t0, t1):
@@ -82,8 +81,6 @@ def elsewhere(c, sh, t0, t1):
         f.look_at(t0 + .1, .8 if x < 960 else -.8, .6)
         f.feel(tr + .2 + k * .1, "worried")
         f.pose(tg + k * .1, ("facepalm", "shrug", "facepalm", "hips")[k]).feel(tg, "sad")
-    label(c, sh, tr, "RESULTS ELSEWHERE", 960, 150, "tag", 50)
-    label(c, sh, tg - .05, "DOWN REGARDLESS", 960, 250, "red", 50)
 
 
 def parade75(c, sh, t0, t1):
@@ -105,15 +102,16 @@ def parade75(c, sh, t0, t1):
     for k, (x, lk) in enumerate(((1610, FAN_B), (1770, dict(KID, scarf=RED)))):
         f = char(c, sh, x, 1050, 1.05 if k == 0 else .8, lk, -1, "rest", "grin", t0, t1, 46 + k)
         f.pose(t0 + 1.6 + k * .2, "wave").wave(t0 + 1.9 + k * .2, 4)
+    for q in range(3):
+        c.item(sh, "".join(f'<rect x="{(k * 97 + q * 53) % 860 - 430}" y="{(k * 61 + q * 37) % 230 - 115}" width="16" height="10" rx="3" transform="rotate({k * 37} {(k * 97 + q * 53) % 860 - 430} {(k * 61 + q * 37) % 230 - 115})" fill="{[RED, WHITE, MUSTARD][k % 3]}"/>' for k in range(12)), 1060, 380, 1, (ts + .3, tb - .1, tb + .4)[q], "drop")
     pic(c, sh, td - .1, "docherty", "Tommy Docherty, 2017", 290, 330, 400, 380, -4)
-    label(c, sh, W(c, "first attempt", t0), "FIRST ATTEMPT", 1060, 200, "pill", 60, sfx="ding")
 
 
 def office_scene(c, sh, then: bool):
     """The same club office, then and now: only what hangs on the wall changes."""
-    base(sh, "#D9B98C" if then else "#C9D3D6", "#8A6A4E" if then else "#7D8A90", 810, "wood" if then else "wall")
+    base(sh, "#EDE3C8" if then else "#C9D3D6", "#C2AA84" if then else "#AFB9BB", 810, "wood" if then else "wall")
     if then:
-        sh.add("".join(f'<path d="M{x} 0 L{x} 788" stroke="#C9A06A" stroke-width="30" opacity=".5"/>' for x in range(40, 1920, 120)))
+        sh.add("".join(f'<path d="M{x} 0 L{x} 788" stroke="#DCCDA6" stroke-width="30" opacity=".5"/>' for x in range(40, 1920, 120)))
 
 
 def nothing_to_lose(c, sh, t0, t1):
@@ -122,15 +120,16 @@ def nothing_to_lose(c, sh, t0, t1):
     sh.add(sign("1974", 190, 76, INK2, WHITE, 46).join(('<g transform="translate(190 100)">', "</g>")))
     tt = [W(c, "Premier League television", t0), W(c, "Champions League", t0), W(c, "global sponsorship", t0)]
     for k, (x, n, a) in enumerate(((480, "TV DEAL", tt[0]), (960, "CHAMPIONS LEAGUE", tt[1]), (1440, "GLOBAL SPONSORS", tt[2]))):
-        sh.add(f'<rect x="{x - 200}" y="200" width="400" height="230" rx="10" fill="#C9A06A" stroke="{INK}" stroke-width="5" stroke-dasharray="16 14"/><circle cx="{x}" cy="184" r="9" fill="{BRASS}" {p.S} stroke-width="3"/>')
+        sh.add(f'<rect x="{x - 200}" y="200" width="400" height="230" rx="10" fill="#F8F2E2" stroke="{INK}" stroke-width="5" stroke-dasharray="16 14"/><circle cx="{x}" cy="184" r="9" fill="{BRASS}" {p.S} stroke-width="3"/>')
         c.item(sh, T("NO", 0, -20, 60, BRICK) + T(n, 0, 44, 36 if len(n) < 10 else 32, INK), x, 310, 1, a - .15, "pop")
     m = char(c, sh, 700, 1050, 1.3, dict(hair="side", hair_color="#5A4632", **C.executive("camel", tie=RED, pocket=None)), 1, "rest", "flat", t0, t1, 50)
     s = char(c, sh, 1240, 1050, 1.3, dict(CLERK, glasses=True), -1, "rest", "smile", t0, t1, 51)
     sh.add(desk(960, 830, 1000))
-    sh.add(rect(1080, 750, 170, 80, INK2, 5, 8) + rect(1100, 700, 130, 56, WHITE, 4) + rect(620, 772, 80, 58, "#C9D2D4", 5, 10) + f'<path d="M700 790 q 30 -4 26 -30 M640 772 q 20 -30 40 0" fill="none" {p.S} stroke-width="6"/>')
+    c.item(sh, rect(-65, 0, 130, 90, WHITE, 4) + "".join(rect(-45, 14 + q * 16, 90 - q * 14, 6, "#C2CACA", 0, 3) for q in range(2)), 1165, 690, 1, t0 + .7, "up")
+    c.item(sh, "".join(f'<path d="M{x} 0 q -14 -20 0 -40 q 14 -20 0 -40" fill="none" stroke="{WHITE}" stroke-width="8" stroke-linecap="round"/>' for x in (-16, 14)), 662, 750, 1, t0 + 1.9, "fade")
+    sh.add(rect(1080, 750, 170, 80, INK2, 5, 8) + rect(620, 772, 80, 58, "#C9D2D4", 5, 10) + f'<path d="M700 790 q 30 -4 26 -30 M640 772 q 20 -30 40 0" fill="none" {p.S} stroke-width="6"/>')
     for k, a in enumerate(tt):
         m.look_at(a - .1, (-.6, .4, .9)[k], -.9)
-    label(c, sh, t0 + 1.0, "NOT MUCH TO LOSE", 960, 100, "tag", 40)
     m.pose(tt[0], "shrug").pose(tt[1] + .3, "rest").pose(tt[2] + .3, "shrug")
     s.pose(tt[1], "think").pose(tt[2], "shrug").mouth(tt[2], "grin")
 
@@ -248,7 +247,6 @@ def cushion(c, sh, t0, t1):
     b.enter(tc + .15, "drop", .5)
     b.pose(tc + .9, "relaxed").feel(tc + .9, "happy")
     a.look_at(tc + .9, 1, -.2)
-    label(c, sh, W(c, "cushion", t0) + .1, "A CUSHION", 960, 420, "tag", 56)
 
 
 def pipes_crack(c, sh, t0, t1):
@@ -261,4 +259,3 @@ def pipes_crack(c, sh, t0, t1):
     h = char(c, sh, 715, 1060, 1.15, HOST, 1, "rest", "o", t0, t1, 67)
     h.look_at(th - .2, -.4, -.9).feel(th, "worried")
     h.pose(tt - .1, "point").look_at(tt - .1, .9, -.3).mouth(tt, "smile")
-    label(c, sh, tt + .1, "FIRST: TELEVISION", 960, 310, "red", 42)

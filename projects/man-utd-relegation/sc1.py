@@ -45,10 +45,9 @@ def money_deal(c, sh, t0, t1):
     b.look_at(t0 + .4, -.9, .3).pose(tm - .1, "celebrate").feel(tm - .1, "happy")
     b.jump(tm, 40)
     label(c, sh, tm - .1, "£900 MILLION", 860, 560, "pill", 84, sfx="cash")
-    label(c, sh, W(c, "a minimum", t0) - .1, "GUARANTEED MINIMUM", 860, 460, "tag", 40)
     b.pose(tj - .1, "rest").mouth(tj + .1, "smile")
-    c.item(sh, f'<line x1="0" y1="-60" x2="0" y2="-20" {p.S} stroke-width="4"/>' + chip("* CERTAIN ADJUSTMENTS", MUSTARD, 30, INK), 860, 868, 1, tj, "pop")
-    a.look_at(tj, .9, .6).pose(tj - .15, "present")
+    c.item(sh, T("*", 0, 0, 150, BRICK), 1262, 600, 1, tj, "pop")
+    a.look_at(tj, .9, -.2).pose(tj - .15, "present")
 
 
 def clause_hunt(c, sh, t0, t1):
@@ -130,7 +129,7 @@ def terminate(c, sh, t0, t1):
 
 def trophy_wall(c, sh, t0, t1):
     """The corridor of history: framed years since 1974; nobody has seen that word in nearly fifty years."""
-    corridor(sh, "#D9B98C", lamps=False)
+    corridor(sh, "#EDE3C8", lamps=False)
     sh.surface = "wood"
     tn = W(c, "nearly 50 years.", t0)
     for k, yr in enumerate(("1974", "1984", "1994", "2004", "2014", "2023")):
@@ -169,7 +168,7 @@ def formality(c, sh, t0, t1):
 
 def arsenal_loss(c, sh, t0, t1):
     """20 December 2026: rain at Arsenal. The home side celebrate; United's players stand beaten."""
-    pitch(sh, True, "ARSENAL", "#9E2A24", 1, ("#D8372F", WHITE, "#D8372F", "#E7B7A8"))
+    pitch(sh, True, "ARSENAL", "#9E2A24", 1, CROWD)
     tl, ta = W(c, "United lost", t0), W(c, "Arsenal,", t0)
     c.item(sh, calendar("DECEMBER", "20", .85), 230, 350, 1, t0 + .1, "pop")
     sb = X.scoreboard([""], 900, 210)
@@ -179,7 +178,7 @@ def arsenal_loss(c, sh, t0, t1):
         a = player(c, sh, "arsenal", x, y, s, 1, "rest", "smile", 8 + k, k, t0, t1, 20 + k)
         a.pose(tl + .25 + k * .1, "celebrate").mouth(tl + .25, "grin").jump(tl + .5 + k * .15, 50).jump(tl + 1.3 + k * .15, 40)
     for k, (x, y, s) in enumerate(((1180, 1010, 1.1), (1440, 960, 1.0), (1700, 1020, 1.1))):
-        u = player(c, sh, "united", x, y, s, -1, "rest", "flat", 4 + k, k + 1, t0, t1, 24 + k)
+        u = player(c, sh, "united", x, y, s, -1, "rest", "flat", 4 + k, k + 1, t0, t1, 24 + k, shirt=WHITE, legwear_color=BLACK, socks=WHITE)   # change kit: the two teams must read apart
         u.feel(tl + .4, "sad").pose(tl + .5 + k * .2, ("facepalm", "hips", "relaxed")[k])
 
         u.look_at(tl + .6, 0, 1)
@@ -267,7 +266,7 @@ def record_revenue(c, sh, t0, t1):
         c.tw(f'tl.set("#{i}",{{attr:{{transform:"scale(1 0.001)"}}}},{sh.t0:.3f});tl.fromTo("#{i}",{{attr:{{transform:"scale(1 0.001)"}}}},{{attr:{{transform:"scale(1 1)"}},duration:.4,ease:"power2.out",immediateRender:false}},{th - .6 + k * .16:.3f});')
         c.mark(th - .6 + k * .16)
     ch.pose(th - .8, "point").mouth(th, "grin")
-    label(c, sh, th + .4, "RECORD REVENUE", 1060, 200, "pill", 60, sfx="cash")
+    c.handwrite(sh, th + .4, "a record", 985, 590, 84, BRICK, anchor="middle", box=(830, 490, 1160, 625), surface=WHITE)
     cf.pose(th + .4, "celebrate").mouth(th + .4, "grin")
     sh.add("".join(person_bg(x, 1130, 1.1, cc, None, h) for x, cc, h in ((150, INK2, "#22282C"), (330, SKY, "#8A6A3A"), (1330, "#4A5A6A", "#5A4632"), (1780, BRICK, "#22282C"))))
 
@@ -285,7 +284,6 @@ def torn_cheque(c, sh, t0, t1):
     i = c.item(sh, h2, 806, 742, 1, None)
     c.tween(i, ta - .1, .6, "translate(0 0) rotate(0)", "translate(420 6) rotate(7)", "power2.out")
     f.pose(ta - .1, "facepalm").look_at(ta, -.6, .9)
-    c.item(sh, chip("LOST", BRICK, 34), 1290, 640, 1, ta + .4, "pop")
 
 
 def second_envelope(c, sh, t0, t1):
@@ -294,8 +292,7 @@ def second_envelope(c, sh, t0, t1):
     ta, tb, tr = W(c, "another agreement", t0), W(c, "buried inside", t0), W(c, "make relegation", t0)
     for k in range(4):
         x = 1090 + k * 200
-        sh.add(rect(x, 260, 190, 550, "#7D8A90", 6, 4) + "".join(rect(x + 14, 276 + q * 132, 162, 118, "#93A0A5", 5, 4) + rect(x + 60, 322 + q * 132, 70, 16, BLACK, 0, 4) for q in range(4)))
-    sh.add(sign("UNITED’S ACCOUNTS", 640, 78, RED, WHITE, 42).join(('<g transform="translate(1480 200)">', '</g>')))
+        sh.add(rect(x, 260, 190, 550, "#A9B4B8", 6, 4) + "".join(rect(x + 14, 276 + q * 132, 162, 118, "#BCC6C9", 5, 4) + rect(x + 60, 322 + q * 132, 70, 16, BLACK, 0, 4) for q in range(4)))
     dr = rect(1104, 408, 162, 118, "#5E6C72", 5) + rect(1060, 440, 250, 110, "#A9B4B8", 6, 4) + rect(1150, 480, 70, 16, BLACK, 0, 4)
     f = char(c, sh, 760, 1030, 1.45, CFO, 1, "rest", "flat", t0, t1, 49)
     c.item(sh, dr, 0, 0, 1, t0 + .3, "fade")
@@ -306,7 +303,6 @@ def second_envelope(c, sh, t0, t1):
     f.feel(tb, "shocked").look_at(ta, .8, -.2)
     f.pose(tr - .1, "celebrate", .3, armL=(48, -98), armR=(88, 4))
     lamp_ = c.uid("al")
-    label(c, sh, tr, "THE SECOND AGREEMENT", 520, 210, "red", 46, sfx="ding")
     f.brow(tr, "worry").mouth(tr, "frown")
 
 
@@ -323,7 +319,6 @@ def go_down(c, sh, t0, t1):
     c.tween(cab, td - .5, 1.1, "translate(0 0)", "translate(0 530)", "power1.inOut")
     u.move(td - .5, 1.1, y=986, ease="power1.inOut")
     u.feel(td - .4, "worried")
-    label(c, sh, W(c, "simply whether", t0), "AFFORD TO GO DOWN?", 1455, 760, "card", 38)
 
 
 def stay_down(c, sh, t0, t1):
@@ -338,7 +333,7 @@ def stay_down(c, sh, t0, t1):
     sh.add(rect(1118, 760, 60, 110, INK2, 4, 8))
     c.item(sh, f'<path d="M0 -22 L18 8 L-18 8 Z" fill="{BRICK}" {p.S} stroke-width="3"/>', 1148, 794, 1, t0 + .7, "pop")
     sh.add(f'<path d="M1148 850 L1166 822 L1130 822 Z" fill="#7D7866" {p.S} stroke-width="3"/>')
-    label(c, sh, ts - .15, "STAY DOWN?", 1590, 700, "red", 54)
+    label(c, sh, ts - .15, "STAY DOWN?", 1590, 700, "red", 44)
     c.sfx_at(ts, "thud")
     u.feel(ts, "shocked")
     for k, (x, lk) in enumerate(((300, RIVAL), (620, RIVAL3))):

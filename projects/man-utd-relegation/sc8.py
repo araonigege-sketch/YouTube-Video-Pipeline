@@ -8,7 +8,7 @@ TICKET = lambda n="": (f'<path d="M-170 -80 L170 -80 L170 -26 Q140 0 170 26 L170
 
 def escape_door(c, sh, t0, t1):
     """At the end of the lenders' corridor there is an emergency exit, and it takes a ticket."""
-    corridor(sh, "#CBD3CF", "#6B5A48")
+    corridor(sh, "#CBD3CF", "#C4AF89")
     te, tx, tf = W(c, "escape route.", t0), W(c, "claim an exemption", t0), W(c, "fail to qualify", t0)
     sh.add(door(1240, 830, 300, 520, "#4E8A5A", "", INK))
     c.item(sh, sign("ESCAPE ROUTE", 380, 78, MONEY, WHITE, 46), 1240, 220, 1, te - .2, "pop", sfx="ding")
@@ -16,9 +16,9 @@ def escape_door(c, sh, t0, t1):
     f.walk(t0 + .05, t0 + 2.2, 800)
     f.pose(te + .3, "point").feel(te + .3, "happy")
     b = char(c, sh, 1650, 1050, 1.3, BANKER, -1, "rest", "flat", t0, t1, 2)
-    c.item(sh, TICKET(), 480, 430, 1, tx - .1, "pop")
+    c.item(sh, f'<g transform="scale(1.4)">{TICKET()}</g>', 380, 400, 1, tx - .1, "pop")
     b.pose(tx, "pointL")
-    c.item(sh, chip("only if: no Champions League", BRICK, 36), 480, 285, 1, tf - .1, "pop")
+    c.item(sh, T("if no Champions League", 0, 0, 36, INK), 380, 467, 1, tf - .1, "fade")      # the condition is printed on the ticket itself
 
 
 def only_twice(c, sh, t0, t1):
@@ -41,7 +41,7 @@ def only_twice(c, sh, t0, t1):
 
 def second_year(c, sh, t0, t1):
     """The first-season gate lets them through; the second-season gate stays shut."""
-    corridor(sh, "#D9CFB4", "#4F6B73")
+    corridor(sh, "#D9CFB4", "#A9BDC0")
     t1_, tr, tf = W(c, "first season", t0), W(c, "simply rely", t0), W(c, "the following year.", t0)
     sh.add(door(700, 830, 290, 500, "#4E8A5A", "", INK, 1) + door(1500, 830, 290, 500, BRICK, "", INK))
     c.item(sh, sign("FIRST SEASON", 340, 70, MONEY, WHITE, 42), 700, 240, 1, t1_ - .1, "pop")
@@ -66,8 +66,6 @@ def straight_back(c, sh, t0, t1):
         char(c, sh, 250 + k * 380, 440, .6, lk, 1 if k == 0 else -1, "rest", "smile", t0, t1, 8 + k)
     u.pose(tq - .4, "pointL").look_at(tq, -.7, -.9)
     u.pose(tw + .4, "shrug").feel(tw + .4, "worried"); k_.look_at(tq, -.7, -.9).feel(tw, "sad")
-    label(c, sh, tq, "THE BIG QUESTION", 1455, 515, "pill", 46, sfx="ding")
-    label(c, sh, tw, "STILL DOWN?", 465, 830, "red", 60)
 
 
 def crossroads(c, sh, t0, t1):
@@ -83,7 +81,6 @@ def crossroads(c, sh, t0, t1):
     c.item(sh, "".join(rect(-90 + (q % 2) * 30 + k * 62, -20 - q * 34, 58, 30, BRICKRED, 4) for q in range(4) for k in range(3 - (q == 3))), 1590, 560, 1, tr - .1, "pop")
     u = char(c, sh, 960, 1060, 1.1, CHIEF, 0, "rest", "flat", t0, t1, 10)
     u.look_at(tk, -.9, -.4).pose(tk, "pointL").look_at(ts, .9, -.4).pose(ts, "point").pose(tn, "shrug").feel(tn, "worried")
-    label(c, sh, tn - .1, "NEITHER IS GUARANTEED", 960, 200, "card", 56)
 
 
 def desperate(c, sh, t0, t1):
@@ -123,7 +120,7 @@ def wages_heavy(c, sh, t0, t1):
 
 def leeds90(c, sh, t0, t1):
     """Leeds, 2023–24: down from the Premier League, ninety points on the board, and the door above still shut."""
-    pitch(sh, False, "CHAMPIONSHIP", INK2, .92, (WHITE, "#F2C230", WHITE, "#3E63B0"), True, False, 21)
+    pitch(sh, False, "", INK2, .92, (WHITE, "#F2C230", WHITE, "#3E63B0"), True, False, 21)
     tl, t9, tn = W(c, "Leeds United came", t0), W(c, "90 points", t0), W(c, "still didn’t go", t0)
     c.item(sh, crest("efl", 110, True), 1720, 240, 1, t0 + .3, "pop")
     c.item(sh, calendar("SEASON", "2023–24", .95, INK2), 230, 250, 1, W(c, "In the twenty", t0) + .2, "pop")
@@ -135,7 +132,6 @@ def leeds90(c, sh, t0, t1):
         u = player(c, sh, "leeds", x, 1020 + (k % 2) * 20, 1.15, 1 if x < 960 else -1, "rest", "smile", (4, 10, 7, 9)[k], k, t0, t1, 19 + k)
         u.pose(t9 + k * .1, "celebrate").mouth(t9 + k * .1, "grin")
         u.pose(tn + k * .08, ("hips", "facepalm", "shrug", "facepalm")[k]).feel(tn + k * .08, "sad")
-    label(c, sh, tn, "STILL NOT PROMOTED", 960, 470, "red", 52)
 
 
 def wembley_loss(c, sh, t0, t1):
@@ -155,7 +151,7 @@ def wembley_loss(c, sh, t0, t1):
 
 def no_refund(c, sh, t0, t1):
     """A shop counter at Wembley: the chief executive pushes a long receipt across. NO REFUNDS."""
-    base(sh, "#D8CDB2", "#8A6A4E", 820)
+    base(sh, "#D8CDB2", "#C2AA84", 820)
     tb, tn, tf = W(c, "buy your way", t0), W(c, "there’s no refund", t0), W(c, "finish third", t0)
     tu = W(c, "uncomfortable thing", t0)
     sh.add("".join(rect(1120 + k * 210, 330, 180, 26, DARKWOOD, 5) + rect(1140 + k * 210, 210, 60, 120, [RED, INK2, MUSTARD][k], 5, 6) + rect(1212 + k * 210, 240, 60, 90, [WHITE, MONEY, SKY][k], 5, 6) for k in range(3)))
@@ -163,9 +159,10 @@ def no_refund(c, sh, t0, t1):
     k_ = char(c, sh, 1480, 1040, 1.3, dict(CLERK, hair="bun", hair_color="#22282C", skin="#B98A62"), -1, "rest", "smile", t0, t1, 32)
     sh.add(desk(1400, 800, 820))
     u = char(c, sh, 560, 1050, 1.35, CHIEF, 1, "rest", "smile", t0, t1, 33)
-    c.item(sh, notes_stack(5, 140), 1160, 800, 1, tb - .1, "pop")
+    n5 = c.item(sh, notes_stack(5, 140), 1160, 800, 1, tb - .1, "pop")
+    c.tween(n5, tf, .8, "translate(0 0)", "translate(560 0)", "power2.inOut")
+    c.mark(tf)
     c.item(sh, rect(-80, -40, 160, 330, WHITE, 5, 4) + T("RECEIPT", 0, 0, 32, INK) + "".join(rect(-56, 30 + q * 34, 112 - (q % 3) * 24, 10, "#C2CACA", 0, 4) for q in range(6)), 900, 640, 1, tb + .5, "pop")
     u.pose(tu, "present").pose(tn, "facepalm").feel(tn, "shocked")
     c.item(sh, sign("NO REFUNDS", 400, 92, BRICK, WHITE, 60), 1000, 490, 1, tn - .1, "pop", sfx="thud")
     k_.shake_head(tn + .1).pose(tn, "shrug")
-    c.item(sh, chip("finished 3rd, lost at Wembley", INK, 36), 520, 290, 1, tf, "pop")

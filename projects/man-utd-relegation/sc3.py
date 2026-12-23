@@ -56,7 +56,7 @@ def decisions(c, sh, t0, t1):
 
 def news_card(headline, src, w=760, h=470):
     return (f'<rect x="{-w / 2 + 10}" y="{-h / 2 + 12}" width="{w}" height="{h}" rx="8" fill="{INK}" opacity=".18"/>' + rect(-w / 2, -h / 2, w, h, WHITE, 6, 8) + rect(-w / 2, -h / 2, w, 84, INK, 6, 8) + T(src, 0, -h / 2 + 58, 46, WHITE)
-            + "".join(T(l, 0, -h / 2 + 156 + k * 58, 46, INK) for k, l in enumerate(headline)) + "".join(rect(-w / 2 + 50, -h / 2 + 156 + len(headline) * 58 + k * 34 - 20, w - 100 - (k % 3) * 60, 12, "#C9CFCF", 0, 5) for k in range(4)))
+            + "".join(T(l, 0, -h / 2 + 156 + k * 58, 46, INK) for k, l in enumerate(headline)) + "".join(rect(-w / 2 + 50, -h / 2 + 156 + len(headline) * 58 + k * 34 - 20, w - 100 - (k % 3) * 60, 12, "#C9CFCF", 0, 5) for k in range(1)))
 
 
 def stress_test(c, sh, t0, t1):
@@ -65,9 +65,9 @@ def stress_test(c, sh, t0, t1):
     te, tq, tm = W(c, "published by", t0), W(c, "Paul Quinn", t0), W(c, "models United’s", t0)
     a = char(c, sh, 1420, 1050, 1.3, dict(hair="side", hair_color="#8A7A66", glasses=True, **C.casual("#F3F0E4", "#4A5A6A", collar=INK2)), -1, "rest", "flat", t0, t1, 4)
     i = c.item(sh, news_card(["RELEGATION", "STRESS TEST"], "THE ESK"), 560, 420, 1, te - .5, "drop", rot=-3)
-    c.item(sh, chip("1 NOVEMBER 2026", BRICK, 34), 560, 690, 1, W(c, "1 November", t0), "pop")
+    c.item(sh, T("1 November 2026", 0, 0, 38, INK2), 562, 600, 1, W(c, "1 November", t0), "fade", rot=-3)
+    c.handwrite(sh, tq - .1, "by Paul Quinn", 560, 540, 84, BRICK, anchor="middle", box=(250, 455, 870, 585), surface=WHITE)
     a.pose(t0 + .2, "think").look_at(te, -.8, -.4)
-    c.item(sh, sign("BY PAUL QUINN", 330, 60, RED, WHITE, 36), 560, 590, 1, tq - .1, "pop")
     a.pose(tq, "wave").pose(tq + 1, "pointL").mouth(tq, "smile")
 
 
@@ -90,7 +90,7 @@ def dial_fall(c, sh, t0, t1):
 
 def slow_fall(c, sh, t0, t1):
     """The parachute slows the fall, and the feet still reach the mud of a Championship pitch."""
-    pitch(sh, False, "CHAMPIONSHIP", INK2, .5, (SKY, WHITE, MUSTARD, GREY), False, True, 9)
+    pitch(sh, False, "CHAMPIONSHIP", INK2, .5, (SKY, WHITE, MUSTARD, GREY), False, True, 9, hoard_at=(330,))
     ts, tk = W(c, "slow your fall.", t0), W(c, "keep you in the air.", t0)
     g = c.uid("pf")
     sh.add(f'<g id="{g}" transform="translate(0 -420)" data-bleed="1">')
@@ -115,7 +115,6 @@ def matchday(c, sh, t0, t1):
         f = char(c, sh, x, y, (.92 if lk is not KID else .68), lk, 1 if x < 960 else -1, "rest", "smile", t0, t1, 10 + k)
         if k in (0, 3):
             f.pose(t0 + .5 + k * .2, "wave").wave(t0 + .8 + k * .2, 3)
-    label(c, sh, tm - .1, "MATCHDAY INCOME", 960, 130, "pill", 60)
     h = char(c, sh, 260, 1055, 1.25, HOST, 1, "rest", "smile", t0, t1, 20)
     h.pose(tm, "present").pose(tb - .2, "hips").feel(tb, "smug")
 
@@ -146,28 +145,25 @@ def fans_coming(c, sh, t0, t1):
         x1 = 1130 - k * 185
         f = char(c, sh, x1 - 420, 1040, 1.0, lk, 1, "rest", "smile", t0, t1, 30 + k)
         f.walk(t0 + .05, max(t0 + 1.6, min(tk + .5, t1 - .2)), x1)
+    c.item(sh, f'<circle r="20" fill="{MONEY}" {p.S} stroke-width="4"/>', 1500, 542, 1, W(c, "almost certainly", t0), "pop")
+    c.mark(t0 + 2.6)          # the line is still walking in
     rain(c, sh, t0, t1, 30)
-    label(c, sh, tk - .1, "STILL COMING", 960, 130, "tag", 54)
 
 
 def each_match(c, sh, t0, t1):
     """The corporate box: champagne, a premium seat, visitors with suitcases; the price tag hangs on the badge of the division."""
-    base(sh, "#D8CDB2", "#6E4A3A", 830)
+    base(sh, "#E6DCC2", "#C2A98C", 830)
     ti, tb, ts, tv, tp, tw = W(c, "The issue is", t0), W(c, "The corporate boxes,", t0), W(c, "the premium seats,", t0), W(c, "the visitors", t0), W(c, "all of that", t0), W(c, "best teams", t0)
     sh.add(rect(90, 90, 1740, 520, "#BFD6DA", 8, 8) + f'<svg x="94" y="94" width="1732" height="512" viewBox="94 190 1732 512">' + stand(250, 560, seed=4) + rect(0, 540, 1920, 200, "#6FA36A", 0) + "</svg>" + "".join(rect(x, 90, 14, 520, "#EFE6CC", 5) for x in (520, 960, 1400)))
-    c.item(sh, sign("CORPORATE BOX", 330, 62, INK, WHITE, 36), 310, 160, 1, tb - .1, "pop")
     fl = f'<path d="M-15 -62 L15 -62 L9 -20 L-9 -20 Z" fill="#F0D98A" {p.S} stroke-width="4"/><line x1="0" y1="-20" x2="0" y2="12" {p.S} stroke-width="5"/><line x1="-14" y1="12" x2="14" y2="12" {p.S} stroke-width="5"/>'
     a = char(c, sh, 210, 1050, 1.2, RIVAL3, 1, "rest", "smile", t0, t1, 40, held={"R": fl})
     b = char(c, sh, 670, 1050, 1.2, dict(MUM, **C.executive(MONEY, tie=None, pocket=WHITE)), -1, "rest", "grin", t0, t1, 41, held={"L": fl})
-    a.pose(tb, "present"); b.pose(tb, "pointL")
+    a.pose(tb, "present").pose(tw - .1, "holdup").mouth(tw, "grin"); b.pose(tb, "pointL")
     c.item(sh, rect(-100, -170, 200, 130, RED, 6, 18) + rect(-110, -50, 220, 56, "#9A2730", 6, 10) + rect(-130, -100, 30, 100, DARKWOOD, 5, 6) + rect(100, -100, 30, 100, DARKWOOD, 5, 6) + rect(-90, 6, 24, 50, BLACK, 4) + rect(66, 6, 24, 50, BLACK, 4), 1000, 990, 1.1, ts - .1, "up")
-    c.item(sh, sign("PREMIUM SEATS", 320, 58, INK, WHITE, 34), 1000, 745, 1, ts, "pop")
     v1 = char(c, sh, 2100, 1050, 1.2, dict(hair="quiff", hair_color="#22282C", skin="#E3B98E", **C.casual(MUSTARD, "#4A5A6A", scarf=RED)), -1, "rest", "grin", t0, t1, 42)
     v2 = char(c, sh, 2330, 1050, 1.15, dict(hair="long", hair_color="#22282C", skin="#8E5E3E", **C.casual("#5E8FC0", "#22385E", scarf=RED)), -1, "rest", "grin", t0, t1, 43)
     v1.walk(tv - .3, tv + 1.3, 1340); v2.walk(tv - .3, tv + 1.4, 1580)
     c.item(sh, rect(-60, -130, 120, 130, "#3E78A8", 6, 10) + rect(-26, -170, 52, 42, "none", 6, 8) + "".join(f'<circle cx="{x}" cy="6" r="10" fill="{BLACK}"/>' for x in (-40, 40)) + rect(-40, -100, 80, 30, WHITE, 3, 4), 1760, 1042, 1, tv + .4, "right")
-    c.item(sh, sign("FROM ABROAD", 290, 58, INK, WHITE, 34), 1640, 160, 1, tv + .2, "pop")
-    label(c, sh, tw - .2, "ONE OF THE BEST TEAMS IN THE WORLD", 960, 360, "pill", 46)
 
 
 def same_stadium(c, sh, t0, t1):
@@ -181,12 +177,11 @@ def same_stadium(c, sh, t0, t1):
     sh.add(rect(952, 0, 16, 1080, INK, 0))
     c.item(sh, sign("PREMIER LEAGUE", 440, 74, "#4B2A66", WHITE, 46), 480, 90, 1, tp - .1, "pop")
     c.item(sh, sign("CHAMPIONSHIP", 400, 74, INK2, WHITE, 46), 1440, 90, 1, tc - .1, "pop")
-    fans = (FAN_A, MUM, GRANDAD, FAN_C)
+    fans = (FAN_A, MUM, GRANDAD)
     for k, x in enumerate((0, 960)):
         for q, lk in enumerate(fans):
-            f = char(c, sh, x + 150 + q * 220, 1040, .86, lk, 0, "rest", "smile", t0, t1, 50 + q)
+            f = char(c, sh, x + 220 + q * 260, 1040, .86, lk, 0, "rest", "smile", t0, t1, 50 + q)
             f.pose(tf + q * .08, "wave")
-    label(c, sh, t77 - .1, "£7.7 MILLION", 480, 300, "pill", 78, sfx="cash")
-    label(c, sh, t45 - .1, "£4.5 MILLION", 1440, 300, "red", 78, sfx="ding")
-    c.item(sh, chip("a game", INK, 34), 480, 390, 1, t77 + .1, "pop")
-    c.item(sh, chip("a game", INK, 34), 1440, 390, 1, t45 + .1, "pop")
+    # one hand-written line a side on open sky (owner, 2026-12-23: breathing room)
+    c.handwrite(sh, t77 - .1, "£7.7m a game", 480, 330, 124, INK, anchor="middle", box=(60, 190, 910, 400), surface="sky")
+    c.handwrite(sh, t45 - .1, "£4.5m a game", 1440, 330, 124, BRICK, anchor="middle", box=(1010, 190, 1870, 400), surface="sky")

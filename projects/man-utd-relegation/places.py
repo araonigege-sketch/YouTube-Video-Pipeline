@@ -2,7 +2,9 @@
 shot; a few return a `front` layer to add after the characters (table tops, counters)."""
 from common import *  # noqa: F401,F403
 
-WOODWALL, CREAMWALL, BRICKRED = "#A87B52", "#EADFC3", "#B4553F"
+# the home crowd: soft tints on a sand stand, so the red shirts in front stay the strongest colour (owner, 2026-12-23)
+CROWD = ("#D9948A", "#E8C3B6", WHITE, "#C9847C", "#B9CDD0", "#E8C3B6")
+WOODWALL, CREAMWALL, BRICKRED = "#D3B78F", "#EADFC3", "#D08E78"
 
 
 def rect(x, y, w, h, fill, sw=5, rx=0, op=None):
@@ -65,7 +67,7 @@ def shelf_trophies(x, y, w=360, n=3):
 # ---------------------------------------------------------------- Old Trafford
 def boardroom(sh, night=False, rainy=False, screen=None, crest_wall=True, furnish=True):
     """The boardroom at Old Trafford: panelled walls, the window on the stand, the crest, trophies, a red carpet."""
-    base(sh, "#D9B98C", "#A8443B", 800, "wood")
+    base(sh, "#EDE3C8", "#CDB79C", 800, "wood")
     sh.add("".join(rect(20 + k * 192, 470, 168, 296, "none", 4, 6, .35) for k in range(10)) + rect(0, 440, 1920, 16, DARKWOOD, 0, 0, .55))
     if not furnish:                       # a bare wall for scenes that hang their own pictures
         return
@@ -103,35 +105,35 @@ def ot_exterior(sh, night=False, sky=None, plaza=True, wet=False):
     sh.add(o)
 
 
-def stand(y0=250, y1=620, cols=(RED, RED, WHITE, RED, "#E7B7A8", RED), seed=1, night=False, density=1.0, full=1.0, rows=7):
+def stand(y0=250, y1=620, cols=CROWD, seed=1, night=False, density=1.0, full=1.0, rows=7):
     """A full stand of people as dots; `full` = share of seats taken."""
     r = random.Random(seed)
-    o = f'<path d="M-20 {y1} L-20 {y0} Q960 {y0 - 80} 1940 {y0} L1940 {y1} Z" fill="{"#8A3A38" if not night else "#5A2A30"}" {p.S}/>'
+    o = f'<path d="M-20 {y1} L-20 {y0} Q960 {y0 - 80} 1940 {y0} L1940 {y1} Z" fill="{"#E3D6B8" if not night else "#B9B7AE"}" {p.S}/>'
     d = []
     for row in range(rows):
         for j in range(49):
             x = 10 + j * 40 + (row % 2) * 20
             y = y0 + 44 + row * (y1 - y0 - 60) / rows - 40 * math.cos((x - 960) / 1200)
-            d.append(f'<circle cx="{x}" cy="{y:.0f}" r="12" fill="{cols[r.randrange(len(cols))]}"/>' if r.random() < full else f'<rect x="{x - 9}" y="{y - 7:.0f}" width="18" height="16" rx="3" fill="#B0504A" opacity=".8"/>')
+            d.append(f'<circle cx="{x}" cy="{y:.0f}" r="12" fill="{cols[r.randrange(len(cols))]}"/>' if r.random() < full else f'<rect x="{x - 9}" y="{y - 7:.0f}" width="18" height="16" rx="3" fill="#CDBE9C" opacity=".9"/>')
     return o + "".join(d) + f'<path d="M-20 {y0} Q960 {y0 - 80} 1940 {y0}" fill="none" {p.S} stroke-width="9"/>'
 
 
-def pitch(sh, night=True, hoard="OLD TRAFFORD", hoard_col=RED, full=1.0, cols=None, roof=True, muddy=False, seed=1, sky=None):
+def pitch(sh, night=True, hoard="OLD TRAFFORD", hoard_col=RED, full=1.0, cols=None, roof=True, muddy=False, seed=1, sky=None, hoard_at=(960,)):
     """A stadium from pitch level: roof, stand, hoarding, floodlights, striped grass."""
     sh.surface = "pitch"
     sh.add(rect(0, 0, 1920, 1080, sky or (NIGHT if night else "#BFD6DA"), 0))
     for lx in (150, 1770):
         sh.add(f'<line x1="{lx}" y1="300" x2="{lx}" y2="70" {p.S} stroke-width="12"/>' + rect(lx - 80, 24, 160, 64, "#F6E7B0" if night else "#D9D2B8", 5, 8)
                + (f'<path d="M{lx - 80} 88 L{lx + 80} 88 L{lx + (520 if lx < 900 else 120)} 640 L{lx - (120 if lx < 900 else 520)} 640 Z" fill="#F6E7B0" opacity=".10"/>' if night else ""))
-    sh.add(stand(cols=cols or (RED, RED, WHITE, RED, "#E7B7A8", RED), night=night, full=full, seed=seed))
+    sh.add(stand(cols=cols or CROWD, night=night, full=full, seed=seed))
     if roof:
         sh.add(f'<path d="M-20 262 Q960 180 1940 262 L1940 216 Q960 118 -20 216 Z" fill="{"#3B4650" if night else "#DDE3E0"}" {p.S} stroke-width="6"/>')
-    sh.add(rect(-20, 592, 1960, 62, hoard_col, 5) + "".join(T(hoard, x, 637, 38, WHITE) for x in (320, 960, 1600)))
-    g1, g2 = ("#6FA36A", "#679B62") if not muddy else ("#8C9A62", "#83905A")
+    sh.add(rect(-20, 592, 1960, 62, hoard_col, 5) + "".join(T(hoard, x, 637, 38, WHITE) for x in hoard_at))
+    g1, g2 = ("#6FA36A", "#679B62") if not muddy else ("#9DB07C", "#94A873")
     sh.add(rect(0, 654, 1920, 426, g1, 0) + "".join(rect(k * 240, 654, 120, 426, g2, 0) for k in range(9))
            + f'<path d="M0 930 Q960 892 1920 930" fill="none" stroke="{WHITE}" stroke-width="7" opacity=".8"/>')
     if muddy:
-        sh.add("".join(f'<ellipse cx="{x}" cy="{y}" rx="{w}" ry="{w * .16}" fill="#8A6A48" opacity=".75"/>' for x, y, w in ((300, 830, 160), (900, 1020, 230), (1500, 860, 190), (1240, 740, 90))))
+        sh.add("".join(f'<ellipse cx="{x}" cy="{y}" rx="{w}" ry="{w * .16}" fill="#A98F68" opacity=".7"/>' for x, y, w in ((300, 830, 160), (900, 1020, 230), (1500, 860, 190), (1240, 740, 90))))
 
 
 def goal(x, y, s=1.0):
@@ -182,28 +184,28 @@ def lift_cabin(inner="", w=236, h=360):
 # ---------------------------------------------------------------- rooms
 def archive(sh, lit=True):
     """The records room: shelves of numbered boxes to the ceiling, one hanging lamp."""
-    base(sh, "#B99C72", "#7D6A50", 850, "wood", skirt=False)
+    base(sh, "#E9DEC2", "#C6B48F", 850, "wood", skirt=False)
     r = random.Random(8)
     for y in (60, 250, 440, 630):
         for x in range(30, 1900, 128):
             if 640 < x + 60 < 1290 and y > 40:
                 continue
-            col = ["#D9C79C", "#C98A5E", "#9DB0A6", "#D9C79C", "#C7A574"][r.randrange(5)]
-            sh.add(rect(x, y + 28, 112, 132, col, 4, 4) + rect(x + 24, y + 62, 64, 36, WHITE, 3) + f'<circle cx="{x + 56}" cy="{y + 130}" r="8" fill="none" {p.S} stroke-width="4"/>')
-        sh.add(rect(0, y + 160, 660, 20, DARKWOOD, 4) + rect(1290, y + 160, 640, 20, DARKWOOD, 4))
-    sh.add(rect(660, 0, 630, 850, "#A5875E", 5) + rect(740, 110, 470, 240, "#8E714B", 4, 6, .5))
+            col = ["#E4D6B2", "#DDBFA0", "#C3D0C8", "#E4D6B2", "#D9C8A2"][r.randrange(5)]
+            sh.add(f'<rect x="{x}" y="{y + 28}" width="112" height="132" rx="4" fill="{col}" stroke="#A98F68" stroke-width="4"/>' + rect(x + 24, y + 62, 64, 36, WHITE, 0) + f'<circle cx="{x + 56}" cy="{y + 130}" r="8" fill="none" stroke="#A98F68" stroke-width="4"/>')
+        sh.add(rect(0, y + 160, 660, 18, "#B89A70", 0) + rect(1290, y + 160, 640, 18, "#B89A70", 0))
+    sh.add(rect(660, 0, 630, 850, "#F1E8D2", 0))
     if lit:
         sh.add(lamp(975, 0, 120))
 
 
 def office(sh, night=False, win=True, cabinets=True, wall="#C9D3C4", planner=True):
     """The finance office: filing cabinets, a wall planner, a window on the stadium."""
-    base(sh, wall if not night else "#4E626A", "#A98F68", 810, "wall" if not night else "dark")
+    base(sh, wall if not night else "#C3CDD3", "#BCA784", 810, "wall")
     if win:
         sh.add(window_ot(1500, 270, 500, 320, night))
     if cabinets:
         for x in (60, 210):
-            sh.add(rect(x, 420, 140, 390, "#7D8A90", 5, 4) + "".join(rect(x + 14, 434 + k * 94, 112, 82, "#93A0A5", 4, 4) + rect(x + 50, 466 + k * 94, 40, 12, BLACK, 0, 4) for k in range(4)))
+            sh.add(rect(x, 420, 140, 390, "#A9B4B8", 5, 4) + "".join(rect(x + 14, 434 + k * 94, 112, 82, "#BCC6C9", 4, 4) + rect(x + 50, 466 + k * 94, 40, 12, BLACK, 0, 4) for k in range(4)))
     if planner:
         sh.add(rect(430, 110, 360, 250, WHITE, 5, 6) + rect(430, 110, 360, 44, RED, 5, 6) + "".join(rect(446 + (k % 7) * 47, 168 + (k // 7) * 44, 38, 34, "#E9DFC4", 0, 3) for k in range(28)))
 
@@ -251,11 +253,11 @@ def bank_hall(sh, name="BANK"):
 
 
 def press_room(sh, logos=("manutd",), n=5):
-    base(sh, "#2F4048", "#6B5A48", 820, "dark", skirt=False)
+    base(sh, "#C9D3D6", "#B9A98C", 820, "wall", skirt=False)
     sh.add(rect(300, 70, 1320, 600, WHITE, 6, 8))
     for r_ in range(4):
         for k in range(7):
-            sh.add(f'<g transform="translate({400 + k * 187} {150 + r_ * 146})">{logo(logos[(k + r_) % len(logos)], 0, 0, 74, )}</g>')
+            sh.add(f'<g opacity=".3" transform="translate({400 + k * 187} {150 + r_ * 146})">{logo(logos[(k + r_) % len(logos)], 0, 0, 74, )}</g>')
 
 
 def dressing_room(sh, shirts=6):
@@ -267,7 +269,7 @@ def dressing_room(sh, shirts=6):
 def terrace_street(sh, night=False, wet=False, shop=None):
     """A red-brick Manchester terrace, chimneys, the stadium's roof trusses beyond."""
     sh.surface = "night" if night else "sky"
-    sky, br, br2 = (NIGHT, "#5A3A38", "#4E3231") if night else ("#CFDCD8", "#BD6A52", "#B05F49")
+    sky, br, br2 = (NIGHT, "#5A3A38", "#4E3231") if night else ("#CFDCD8", "#E2C6AF", "#DABBA3")
     o = rect(0, 0, 1920, 1080, sky, 0)
     o += "".join(f'<path d="M{x} 300 L{x + 70} 110 L{x + 140} 300" fill="none" stroke="{"#43535C" if night else "#A9BFBE"}" stroke-width="14"/>' for x in (560, 760, 960, 1160)) + f'<path d="M420 300 L1460 300 L1520 360 L360 360 Z" fill="{"#43535C" if night else "#A9BFBE"}"/>'
     for k in range(6):
@@ -323,31 +325,31 @@ def small_ground(sh, wet=True, name="AWAY END", night=False):
     sh.add(rect(0, 0, 1920, 1080, "#AEBFC2" if wet else "#CFE0DC", 0))
     for x in (120, 1780):
         sh.add(f'<line x1="{x}" y1="640" x2="{x}" y2="150" {p.S} stroke-width="9"/>' + rect(x - 46, 110, 92, 46, "#D9D2B8", 4, 5))
-    sh.add(f'<path d="M260 380 L1660 380 L1710 330 L210 330 Z" fill="#7D8A90" {p.S}/>' + rect(260, 380, 1400, 260, "#8FA0A0", 5)
-           + "".join(rect(x, 380, 16, 260, "#5E6C72", 0) for x in (430, 760, 1090, 1420)))
+    sh.add(f'<path d="M260 380 L1660 380 L1710 330 L210 330 Z" fill="#7D8A90" {p.S}/>' + rect(260, 380, 1400, 260, "#E3D6B8", 5)
+           + "".join(rect(x, 380, 16, 260, "#CDBE9C", 0) for x in (430, 760, 1090, 1420)))
     for row in range(4):
         for j in range(33):
             if r.random() < .55:
-                sh.add(f'<circle cx="{290 + j * 42 + (row % 2) * 20}" cy="{430 + row * 52}" r="12" fill="{[RED, WHITE, "#4A5A6A", MUSTARD, RED][r.randrange(5)]}"/>')
-    sh.add(rect(-10, 640, 1940, 50, INK2, 5) + rect(0, 690, 1920, 390, "#86996A", 0) + "".join(rect(k * 240, 690, 120, 390, "#7E9062", 0) for k in range(9)))
+                sh.add(f'<circle cx="{290 + j * 42 + (row % 2) * 20}" cy="{430 + row * 52}" r="12" fill="{CROWD[r.randrange(5)]}"/>')
+    sh.add(rect(-10, 640, 1940, 50, INK2, 5) + rect(0, 690, 1920, 390, "#9DB07C", 0) + "".join(rect(k * 240, 690, 120, 390, "#94A873", 0) for k in range(9)))
     if wet:
         sh.add("".join(f'<ellipse cx="{x}" cy="{y}" rx="{w}" ry="{w * .15}" fill="#A9BFC2" stroke="{INK2}" stroke-width="3" opacity=".9"/>' for x, y, w in ((280, 800, 130), (1580, 830, 170), (960, 1040, 260), (640, 730, 70))))
 
 
 def workshop(sh):
     """A test laboratory: a gauge wall, pipes, a warning lamp."""
-    base(sh, "#BFCBC4", "#8E8468", 810)
-    sh.add("".join(rect(0, y, 1920, 26, "#93A0A5", 4) for y in (60, 120)) + "".join(rect(x, 60, 30, 170, "#93A0A5", 4) for x in (220, 1000, 1640))
+    base(sh, "#CBD6CF", "#BDB08E", 810)
+    sh.add("".join(rect(0, y, 1920, 26, "#AEB9BC", 4) for y in (60, 120)) + "".join(rect(x, 60, 30, 170, "#AEB9BC", 4) for x in (220, 1000, 1640))
            + "".join(f'<circle cx="{x}" cy="250" r="46" fill="{WHITE}" {p.S} stroke-width="5"/><line x1="{x}" y1="250" x2="{x + 24}" y2="226" stroke="{BRICK}" stroke-width="6" stroke-linecap="round"/>' for x in (235, 1655)))
 
 
 def counting_room(sh):
     """The counting room: brick vault, brass pipes from above, a wooden bench."""
     sh.surface = "brick"
-    o = rect(0, 0, 1920, 1080, "#C98F6B", 0)
+    o = rect(0, 0, 1920, 1080, "#E9DDC2", 0)
     for r_ in range(14):
-        o += f'<line x1="0" y1="{r_ * 60}" x2="1920" y2="{r_ * 60}" stroke="#B67B58" stroke-width="4"/>' + "".join(f'<line x1="{x + (r_ % 2) * 80}" y1="{r_ * 60}" x2="{x + (r_ % 2) * 80}" y2="{r_ * 60 + 60}" stroke="#B67B58" stroke-width="4"/>' for x in range(0, 1920, 160))
-    o += rect(0, 840, 1920, 240, "#8A6A4E", 0) + f'<line x1="0" y1="840" x2="1920" y2="840" {p.S} stroke-width="5"/>'
+        o += f'<line x1="0" y1="{r_ * 60}" x2="1920" y2="{r_ * 60}" stroke="#DCCBA8" stroke-width="4"/>' + "".join(f'<line x1="{x + (r_ % 2) * 80}" y1="{r_ * 60}" x2="{x + (r_ % 2) * 80}" y2="{r_ * 60 + 60}" stroke="#DCCBA8" stroke-width="4"/>' for x in range(0, 1920, 160))
+    o += rect(0, 840, 1920, 240, "#C4AF89", 0) + f'<line x1="0" y1="840" x2="1920" y2="840" {p.S} stroke-width="5"/>'
     sh.add(o)
 
 
@@ -357,7 +359,7 @@ def glass_jar(x, base_, w, h, name="", col=INK):
             f'<ellipse cx="{x}" cy="{base_ - h}" rx="{w / 2}" ry="16" fill="{WHITE}" fill-opacity=".35" {p.S} stroke-width="6"/><path d="M{x - w / 2 + 24} {base_ - h + 40} L{x - w / 2 + 24} {base_ - 60}" stroke="{WHITE}" stroke-width="10" stroke-linecap="round" opacity=".6"/>')
 
 
-def corridor(sh, wall="#D8CDB2", carpet="#A8443B", lamps=True):
+def corridor(sh, wall="#D8CDB2", carpet="#C4AF89", lamps=True):
     base(sh, wall, carpet, 830)
     sh.add(rect(0, 0, 1920, 60, "#C9BC9C", 5) + ("".join(lamp(x, 60, 30, BRASS, False) for x in (330, 960, 1590)) if lamps else ""))
 
@@ -392,10 +394,10 @@ def awning(x, y, w=420, h=70, col=RED):
 
 def tv_gallery(sh, lit=True):
     """A broadcaster's control room: a wall of screens, a console."""
-    sh.surface = "dark"
-    sh.add(rect(0, 0, 1920, 1080, "#2A3B44", 0) + rect(0, 860, 1920, 220, "#1F2C33", 0))
-    for r_ in range(3):
-        for k in range(6):
+    sh.surface = "wall"
+    sh.add(rect(0, 0, 1920, 1080, "#C9D3D6", 0) + rect(0, 860, 1920, 220, "#AFB9BB", 0) + f'<line x1="0" y1="860" x2="1920" y2="860" {p.S} stroke-width="5"/>')
+    for r_ in range(2):
+        for k in (0, 1, 2, 3, 4, 5):
             sh.add(rect(110 + k * 290, 60 + r_ * 190, 260, 160, BLACK, 5, 8) + (rect(122 + k * 290, 72 + r_ * 190, 236, 136, "#6FA36A", 0, 4) + f'<line x1="{240 + k * 290}" y1="{72 + r_ * 190}" x2="{240 + k * 290}" y2="{208 + r_ * 190}" stroke="{WHITE}" stroke-width="3" opacity=".7"/><circle cx="{240 + k * 290}" cy="{140 + r_ * 190}" r="22" fill="none" stroke="{WHITE}" stroke-width="3" opacity=".7"/>' if lit else ""))
 
 

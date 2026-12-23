@@ -15,7 +15,6 @@ def sell_pay(c, sh, t0, t1):
     u.walk(ts + .1, ts + 1.8, 1370)
     coins_fly(c, sh, ts + 1.4, 1560, 760, 470, 780, 7, .13, .8, 24, -260)
     c.item(sh, notes_stack(6, 150), 520, 1040, 1, ts + 2.4, "pop")
-    label(c, sh, tb, "WAGE BILL DOWN", 960, 180, "tag", 48)
     s.pose(ts, "present").pose(tp, "fistup").mouth(th, "grin")
     for k in range(2):
         i = c.item(sh, rect(-60, -80, 120, 160, WHITE, 5, 6) + T("BILL", 0, -20, 40, INK), 860 + k * 170, 620, 1, tb + .2 + k * .15, "pop")
@@ -90,7 +89,6 @@ def doctor(c, sh, t0, t1):
     c.item(sh, mon, 1380, 270, 1, None)
     ok = c.item(sh, f'<path d="M-200 10 L-120 10 L-96 -50 L-66 60 L-40 10 L40 10 L64 -50 L94 60 L120 10 L200 10" fill="none" stroke="#7FD08A" stroke-width="9" stroke-linejoin="round"/>', 1380, 270, 1, tk + .5, "fade")
     a.look_at(tw, -.8, .4).feel(tw, "worried")
-    label(c, sh, th - .1, "STAY HEALTHY", 1450, 450, "tag", 44)
     d.nod(th).nod(tc)
     a.pose(th + .3, "relaxed").feel(th + .4, "calm")
     label(c, sh, tc - .1, "COVENANTS", 790, 220, "pill", 74, sfx="ding")
@@ -104,30 +102,30 @@ def ebitda(c, sh, t0, t1):
     sh.add(rect(800, 720, 540, 220, MONEY, 6, 10) + T("EARNINGS", 1070, 854, 76, WHITE))
     for k, (n, t, col, y) in enumerate((("ACCOUNTING COSTS", ta, GREY, 680), ("TAX", tt, "#8FB0B8", 600), ("INTEREST", ti, "#C9A46A", 520))):
         i = c.item(sh, rect(-270, -38, 540, 76, col, 6, 10) + T(n, 0, 16, 44, INK), 1070, y, 1, None)
-        c.tween(i, t - .1, .8, "translate(0 0)", f"translate({500} {(-250, -260, -270)[k]})", "power2.inOut")
+        c.tween(i, t - .1, .8, "translate(0 0)", f"translate({500} {(-90, -95, -100)[k]})", "power2.inOut")
         c.mark(t)
     f = char(c, sh, 400, 1050, 1.3, BANKER2, 1, "rest", "flat", t0, t1, 12)
     c.item(sh, sign("ADJUSTED EBITDA", 620, 100, INK, WHITE, 66), 700, 330, 1, tb - .1, "pop", sfx="ding")
-    c.item(sh, chip("transfer fees, spread over contracts", BRICK, 32), 1510, 510, 1, tc, "pop")
     f.pose(tb, "present").pose(ti - .1, "point").look_at(ti, .8, -.4).look_at(tc, .8, .2)
 
 
 def not_cash(c, sh, t0, t1):
     """It is not the till and not the bottom line. The lender likes it because it shows the engine."""
-    base(sh, "#D9CFB4", "#8A6A4E", 820)
+    base(sh, "#D9CFB4", "#C2AA84", 820)
     tc, tp, tl, th = W(c, "cash flow", t0), W(c, "the profit you see", t0), W(c, "But lenders like", t0), W(c, "underlying business", t0)
     c.item(sh, rect(-130, -190, 260, 190, INK2, 6, 10) + rect(-100, -170, 200, 60, "#CFE0DC", 5, 6) + "".join(rect(-90 + (k % 4) * 48, -90 + (k // 4) * 40, 36, 28, WHITE, 3, 4) for k in range(8)) + T("£", 0, -124, 44, INK), 530, 640, 1, tc - .4, "pop")
     c.item(sh, sign("CASH FLOW", 270, 60, INK, WHITE, 38), 530, 700, 1, tc - .2, "pop")
     c.item(sh, p.reject_chip(36), 660, 460, 1, tc + .3, "pop")
-    c.item(sh, sheet(230, 300, "ACCOUNTS", 4, WHITE) + rect(-90, 74, 180, 50, "#F0D98A", 4, 4) + T("PROFIT", 0, 110, 36, INK), 880, 500, 1, tp - .3, "pop")
-    c.item(sh, p.reject_chip(36), 990, 640, 1, tp + .5, "pop")
-    eng = rect(-230, -160, 460, 190, "#9AA3A8", 7, 14) + "".join(rect(-190 + k * 100, -230, 74, 80, "#7D8A90", 6, 8) for k in range(4)) + T("THE BUSINESS", 0, -50, 50, INK) + f'<circle cx="-250" cy="-60" r="58" fill="{INK2}" {p.S}/><circle cx="-250" cy="-60" r="20" fill="{BRASS}" {p.S} stroke-width="4"/>'
-    c.item(sh, eng, 1540, 720, 1, tl - .1, "up")
-    b = char(c, sh, 1140, 1060, 1.15, BANKER, 1, "rest", "flat", t0, t1, 13)
+    c.item(sh, sheet(230, 300, "ACCOUNTS", 4, WHITE) + rect(-90, 74, 180, 50, "#F0D98A", 4, 4) + T("PROFIT", 0, 110, 36, INK)  , 850, 500, 1, tp - .3, "pop")
+    c.item(sh, p.reject_chip(36), 976, 336, 1, tp + .5, "pop")
+    eng = rect(-230, -160, 460, 190, "#9AA3A8", 7, 14) + "".join(rect(-190 + k * 100, -230, 74, 80, "#7D8A90", 6, 8) for k in range(4)) + T("THE BUSINESS", 18, -50, 46, INK) + f'<circle cx="-250" cy="-60" r="58" fill="{INK2}" {p.S}/><circle cx="-250" cy="-60" r="20" fill="{BRASS}" {p.S} stroke-width="4"/>'
+    c.item(sh, eng, 1610, 720, 1, tl - .1, "up")
+    b = char(c, sh, 1090, 1060, 1.15, BANKER, 1, "rest", "flat", t0, t1, 13)
     b.look_at(tc - .2, -.9, -.4).pose(tl + .3, "present").feel(tl + .4, "pleased").look_at(tl + .2, .8, 0)
+    coins_fly(c, sh, th - .1, 1500, 470, 1760, 470, 7, .16, .6, 24, -150)
+    c.item(sh, notes_stack(4, 130), 1610, 975, 1, th + .5, "pop")
     h = char(c, sh, 210, 1060, 1.15, HOST, 1, "rest", "flat", t0, t1, 14)
     h.shake_head(tc + .4).pose(tp, "shrug")
-    label(c, sh, th, "WHAT IT EARNS", 1540, 400, "tag", 48)
 
 
 def bar_raised(c, sh, t0, t1):
@@ -144,7 +142,6 @@ def bar_raised(c, sh, t0, t1):
     c.item(sh, f'<line x1="{X0}" y1="0" x2="{X1}" y2="0" stroke="{INK}" stroke-width="12" stroke-dasharray="22 14"/>', 0, G - H(65), 1, t6, "fade")
     label(c, sh, t65 - .1, "WAS £65 MILLION", 980, G - H(65) + 58, "card", 48)
     c.item(sh, calendar("ROLLING", "12 MONTHS", .95, INK2), 1590, 270, 1, tr - .1, "pop")
-    c.item(sh, chip("checked every 3 months", BRICK, 34), 1590, 440, 1, tq, "pop")
     u = player(c, sh, "united", 360, 1040, 1.2, 1, "rest", "flat", 7, 1, t0, t1, 15)
     o = char(c, sh, 1590, 1050, 1.15, BANKER, -1, "rest", "flat", t0, t1, 16)
     u.look_at(t1_, .7, -.5).feel(t1_ + .3, "worried").pose(t6, "hips").look_at(t65, .7, .2)
@@ -162,7 +159,6 @@ def credit_line(c, sh, t0, t1):
     coins_fly(c, sh, tb - .1, 1020, 730, 1020, 890, 7, .22, .5, 20, 0)
     c.item(sh, f'<circle r="44" fill="{BRICK}" {p.S}/><path d="M0 -44 L0 44 M-44 0 L44 0" {p.S} stroke-width="7"/>', 1108, 585, 1, None)
     c.item(sh, sheet(190, 250, "TERM LOAN", 4, WHITE, RED), 700, 420, 1, tl - .1, "pop")
-    label(c, sh, tm - .1, "THE SAME EARNINGS TEST", 960, 120, "red", 48)
     f = char(c, sh, 420, 1050, 1.3, CFO, 1, "rest", "flat", t0, t1, 17)
     b = char(c, sh, 1690, 1050, 1.25, BANKER2, -1, "rest", "flat", t0, t1, 18)
     f.pose(tl, "present").pose(tb, "point").feel(tm, "worried").pose(tm + .2, "think")

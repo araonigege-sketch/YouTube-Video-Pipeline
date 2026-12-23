@@ -5,7 +5,7 @@ from places import *  # noqa: F401,F403
 
 def rivals_party(c, sh, t0, t1):
     """Rival directors toast United's relegation, until one of them picks up the television contract."""
-    base(sh, "#5A3E4C", "#3B2B33", 820, "dark")
+    base(sh, "#E9DCD6", "#C2A79C", 820, "wall")
     ts, tc, tl = W(c, "Some Premier League", t0), W(c, "celebrating a United", t0), W(c, "less enthusiastic.", t0)
     sh.add(rect(640, 90, 640, 360, BLACK, 8, 12) + rect(660, 110, 600, 320, WHITE, 0, 4) + rect(660, 110, 600, 60, "#4B2A66", 0) + T("PREMIER LEAGUE", 960, 154, 38, WHITE)
            + "".join(rect(690, 188 + k * 42, 540, 30, "#E3E8E6", 0, 4) for k in range(4)))
@@ -37,7 +37,6 @@ def broadcasters(c, sh, t0, t1):
     sh.add(rect(620, 780, 690, 270, "#4B2A66", 7, 8) + T("PREMIER LEAGUE", 965, 900, 60, WHITE) + T("TV PACKAGE", 965, 976, 48, WHITE))
     e.pose(tb + .2, "present").nod(tp); o.pose(tb + .5, "pointL")
     c.tween(s, tu + .1, .8, "translate(0 0) scale(1.15)", "translate(0 -330) scale(1.15)", "power2.inOut")
-    label(c, sh, tr - .1, "ONE OF ITS BIGGEST BRANDS", 965, 130, "pill", 48)
     e.look_at(tu + .2, .8, -.7).feel(tu + .6, "worried"); o.look_at(tu + .2, -.8, -.7).feel(tr, "worried").pose(tr, "facepalm")
 
 
@@ -54,17 +53,20 @@ def windfall(c, sh, t0, t1):
         f.pose(tw + k * .07, "celebrate" if k % 2 else "wave").mouth(tw, "grin")
     k_.feel(ta, "shocked").pose(tw - .1, "celebrate").mouth(tw - .1, "grin")
     coins_fly(c, sh, tw - .1, 430, 720, 900, 640, 6, .1, .6, 24, -160)
-    label(c, sh, ta, "A HUGE NEW AUDIENCE", 960, 130, "pill", 56)
 
 
 def not_bankrupt(c, sh, t0, t1):
     """Old Trafford still stands: the cups, the supporters, the badge."""
     ot_exterior(sh)
     tb, th, ts, tr = W(c, "automatically bankrupt", t0), W(c, "its history,", t0), W(c, "its supporters", t0), W(c, "recognisable brands in", t0)
-    label(c, sh, tb - .1, "NOT BANKRUPT", 960, 130, "card", 64)
     c.item(sh, rect(-150, -30, 300, 60, DARKWOOD, 6, 6) + "".join(f'<g transform="translate({x} -32) scale(1.5)"><path d="M-26 -92 L26 -92 Q24 -44 6 -38 L6 -20 L20 -20 L20 0 L-20 0 L-20 -20 L-6 -20 L-6 -38 Q-24 -44 -26 -92 Z" fill="{cc}" {p.S} stroke-width="4"/></g>' for x, cc in ((-92, MUSTARD), (0, "#C9D2D4"), (92, MUSTARD))) + T("HISTORY", 0, 14, 38, WHITE), 260, 1010, 1, th - .1, "pop")
+    cl = c.item(sh, sign("CLOSED", 420, 110, INK, WHITE, 72), 960, 690, 1, t0 + .4, "drop")
+    c.tween(cl, tb - .1, .8, "translate(0 0) rotate(0)", "translate(60 700) rotate(22)", "power2.in")
+    c.mark(tb)
     for k, (x, lk) in enumerate(((560, GRANDAD), (740, KID), (930, FAN_A), (1130, MUM), (1330, FAN_C))):
-        f = char(c, sh, x, 1050, 1.0 if lk is not KID else .72, lk, 0, "rest", "smile", t0, t1, 13 + k)
+        f = char(c, sh, x + (-1100 if k < 3 else 1100), 1050, 1.0 if lk is not KID else .72, lk, 0, "rest", "smile", t0, t1, 13 + k)
+        f.walk(tb + .3 + k * .1, tb + 2.0 + k * .1, x)
+        c.mark(tb + 1.6)
         f.pose(ts + k * .08, "celebrate" if k % 2 else "fistup").mouth(ts, "grin")
     c.item(sh, crest("manutd", 190, True), 1640, 850, 1, tr - .3, "pop", sfx="ding")
 
@@ -129,7 +131,9 @@ def rebuild_pay(c, sh, t0, t1):
         q.pose(tc + k * .08, "hips").nod(tc + .3 + k * .1)
     c.item(sh, sign("THE TEAM", 330, 72, RED, WHITE, 46), 1590, 480, 1, tp - .1, "pop")
     coins_fly(c, sh, tp, 1060, 760, 1370, 800, 8, .22, .5, 24, -110)
-    label(c, sh, W(c, "where those finances", t0) - .1, "BACK TO THE PREMIER LEAGUE", 960, 200, "pill", 50)
+    td = W(c, "designed to be.", t0)
+    for k in range(4):
+        c.item(sh, rect(-62, -56, 124, 54, BRICKRED, 5, 3), 330 + k * 130, 816, 1, td - 1.3 + k * .4, "pop")
     u.pose(tr, "pointL").look_at(tr, -.8, .2).pose(tp, "point").look_at(tp, .8, 0).feel(tc, "worried")
 
 
