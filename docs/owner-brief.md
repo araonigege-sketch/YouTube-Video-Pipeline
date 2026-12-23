@@ -138,3 +138,6 @@ Update this file whenever the owner gives new standing instructions.
   about 20 characters so they stay large ("Denis Law, 2011"). Look at every photo scene again once the real photo is in:
   placeholders hide caption and headroom faults. Wikimedia may answer 429 with a 10-minute `retry-after`: queue the photos
   first thing, one at a time, and wait as told.
+- **Ep. 7 delivered 2026-12-23** (14:56, frame check 0 flags, sound 38.6 dB, no zooms); awaiting the owner's notes. Commons
+  full-size files are refused for hours at a time: ask for the standard thumbnail sizes (500px) as its own error page says.
+  American soccer (ep. 2) still has two "premiere" slips (≈1:31, ≈1:57), left alone unless the owner asks.
