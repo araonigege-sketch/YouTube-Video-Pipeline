@@ -57,11 +57,11 @@ def payday(c, sh, t0, t1):
 
 def ucl_rises(c, sh, t0, t1):
     """The annual report opened: a staircase of pay that climbs when the Champions League star lights up."""
-    boardroom(sh)
+    boardroom(sh, crest_wall=False)
     ta, tr, tc = W(c, "The club’s annual report", t0), W(c, "pay rises", t0), W(c, "Champions League.", t0)
     a = char(c, sh, 260, 1050, 1.3, CFO, 1, "rest", "smile", t0, t1, 12)
     c.item(sh, rect(-150, -200, 300, 400, RED, 6, 8) + T("ANNUAL", 0, -90, 50, WHITE) + T("REPORT", 0, -34, 50, WHITE) + f'<g transform="translate(0 80)">{logo("manutd", 0, 0, 130)}</g>', 640, 700, 1, ta - .1, "pop")
-    label(c, sh, t0 + 1.4, "HOW UNITED PLANNED", 960, 340, "card", 42)
+    label(c, sh, t0 + 1.4, "HOW UNITED PLANNED", 1010, 210, "card", 42)
     a.pose(ta, "present")
     sh.add("".join(rect(960 + k * 170, 940 - k * 110, 170, 140 + k * 110, "#E9DFC4" if k % 2 else CREAM, 6) for k in range(4)))
     c.item(sh, sign("CHAMPIONS LEAGUE", 440, 70, NAVY, WHITE, 38), 1520, 430, 1, tr - .4, "pop")
@@ -69,7 +69,7 @@ def ucl_rises(c, sh, t0, t1):
     u.walk(tr - .2, tr + .1, 1045)
     for k in range(3):
         c.item(sh, notes_stack(1 + k * 2, 110), 1215 + k * 170, 830 - k * 110, 1, tr + k * .35, "pop")
-    label(c, sh, tr + .1, "PAY RISES", 1040, 430, "pill", 50)
+    label(c, sh, tr + .1, "PAY RISES", 1045, 400, "pill", 50)
     u.pose(tc - .1, "celebrate").mouth(tc, "grin").jump(tc, 40)
 
 
@@ -98,7 +98,7 @@ def umbrella_flood(c, sh, t0, t1):
     rain(c, sh, t0, t1, 60, 12)
     w = c.uid("fl")
     sh.add(f'<g id="{w}" transform="translate(0 260)" data-bleed="1"><path d="M-40 0 Q80 -30 200 0 T440 0 T680 0 T920 0 T1160 0 T1400 0 T1640 0 T1880 0 T2120 0 L2120 500 L-40 500 Z" fill="#5E8FA8" {p.S} opacity=".93"/></g>')
-    c.tw(f'tl.set("#{w}",{{attr:{{transform:"translate(0 1140)"}}}},{min(sh.t0, tn - .6):.3f});tl.fromTo("#{w}",{{attr:{{transform:"translate(0 1140)"}}}},{{attr:{{transform:"translate(-60 880)"}},duration:1.6,ease:"power1.inOut",immediateRender:false}},{tn - .5:.3f});')
+    c.tw(f'tl.set("#{w}",{{attr:{{transform:"translate(0 1260)"}}}},{min(sh.t0, tn - .6):.3f});tl.fromTo("#{w}",{{attr:{{transform:"translate(0 1260)"}}}},{{attr:{{transform:"translate(-60 880)"}},duration:1.6,ease:"power1.inOut",immediateRender:false}},{tn - .5:.3f});')
     c.mark(tn)
     u.feel(tn + .3, "shocked").look_at(tn + .2, 0, 1)
     c.item(sh, T("RELEGATION", 0, 0, 84, WHITE), 960, 1022, 1, tn + .7, "fade", sfx="whoosh")

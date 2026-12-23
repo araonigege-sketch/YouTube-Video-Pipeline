@@ -241,7 +241,7 @@ def level(c, sh, x, base, w, h0, h1, t, d, col, wave=True):
         h0, t = h1, None
     i = c.uid("lv")
     top = max(h0, h1, 1)
-    sh.add(f'<g transform="translate({x} {base})"><g id="{i}" transform="scale(1 {max(.001, h0 / top):.4f})"><rect x="{-w / 2}" y="{-top}" width="{w}" height="{top}" fill="{col}"/></g></g>')
+    sh.add(f'<g transform="translate({x} {base})"><g id="{i}" data-rest="1" transform="scale(1 {max(.001, h0 / top):.4f})"><rect x="{-w / 2}" y="{-top}" width="{w}" height="{top}" fill="{col}"/></g></g>')
     if t is None:
         return i
     c.tw(f'tl.set("#{i}",{{attr:{{transform:"scale(1 {max(.001, h0 / top):.4f})"}}}},{min(sh.t0, t - .01):.3f});'

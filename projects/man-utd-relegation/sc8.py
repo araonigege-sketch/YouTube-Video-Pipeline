@@ -97,7 +97,7 @@ def desperate(c, sh, t0, t1):
     c.item(sh, sign("NEEDS CASH", 300, 66, WHITE, BRICK, 44), 420, 488, 1, tk - .2, "pop", sfx="ding")
     for k, (x, lk, o) in enumerate(((1060, RIVAL, "LOW"), (1350, RIVAL2, "LOWER"), (1650, RIVAL3, "LOWEST"))):
         r = char(c, sh, x + 900, 1050, 1.02, lk, -1, "rest", "smile", t0, t1, 13 + k)
-        r.walk(te - .1 + k * .15, te + 1.5 + k * .15, x)
+        r.walk(te + .15 + k * .15, te + 1.5 + k * .15, x)
         r.look_at(tk + .1 + k * .1, -.9, -.4).pose(td + k * .2, "hips").feel(td + k * .2, "smug")
         c.item(sh, rect(-105, -56, 210, 112, WHITE, 5, 8) + T("OFFER", 0, -10, 34, INK) + T(o, 0, 34, 38, BRICK), x, 440, 1, td + .2 + k * .35, "pop")
     f.feel(td + .4, "worried").pose(tn, "facepalm")

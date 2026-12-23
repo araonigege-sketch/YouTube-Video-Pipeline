@@ -67,3 +67,8 @@ Added for Football Telly ep. 3 (Bundesliga), 2026-12-17:
 | osasuna.svg / .png | https://en.wikipedia.org/wiki/File:Osasuna_logo.svg |
 | nike.svg / .png | https://commons.wikimedia.org/wiki/File:Logo_NIKE.svg |
 | strasbourg.svg / .png | https://www.rcstrasbourgalsace.fr/wp-content/uploads/2019/07/RCSAlogoOfficiel_vecto_RVB.svg (official club site) |
+| manutd.svg / .png | https://en.wikipedia.org/wiki/File:Manchester_United_FC_crest.svg |
+| premierleague.svg / .png | https://en.wikipedia.org/wiki/File:Premier_League_Logo.svg |
+| efl.svg / .png | https://en.wikipedia.org/wiki/File:EFL_Championship_Logo.svg |
+| leeds.svg / .png | https://en.wikipedia.org/wiki/File:Leeds_United_F.C._logo.svg |
+| southampton.svg / .png | https://en.wikipedia.org/wiki/File:FC_Southampton.svg |

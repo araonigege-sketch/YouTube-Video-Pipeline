@@ -91,7 +91,7 @@ def doctor(c, sh, t0, t1):
     ok = c.item(sh, f'<path d="M-200 10 L-120 10 L-96 -50 L-66 60 L-40 10 L40 10 L64 -50 L94 60 L120 10 L200 10" fill="none" stroke="#7FD08A" stroke-width="9" stroke-linejoin="round"/>', 1380, 270, 1, tk + .5, "fade")
     a.look_at(tw, -.8, .4).feel(tw, "worried")
     label(c, sh, th - .1, "STAY HEALTHY", 1450, 450, "tag", 44)
-    d.pose(tc - .2, "point").nod(th)
+    d.nod(th).nod(tc)
     a.pose(th + .3, "relaxed").feel(th + .4, "calm")
     label(c, sh, tc - .1, "COVENANTS", 790, 220, "pill", 74, sfx="ding")
 

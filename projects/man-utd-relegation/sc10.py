@@ -158,7 +158,7 @@ def table_dont_care(c, sh, t0, t1):
     sh.add(bk)
     g = char(c, sh, 290, 1090, 1.15, GRANDAD, 1, "rest", "flat", t0, t1, 35)
     d = char(c, sh, 500, 1090, 1.2, DAD, 1, "rest", "flat", t0, t1, 36)
-    k_ = char(c, sh, 700, 1090, .85, KID, 1, "rest", "flat", t0, t1, 37)
+    k_ = char(c, sh, 700, 1065, .85, KID, 1, "rest", "flat", t0, t1, 37)
     sh.add(fr)
     for q in (g, d, k_):
         q.look_at(t0 + .3, .9, -.3)

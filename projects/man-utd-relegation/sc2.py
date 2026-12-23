@@ -102,7 +102,7 @@ def parade75(c, sh, t0, t1):
     sh.add(f'<path d="M620 690 L1500 690 L1500 960 L620 960 Z" fill="{RED}" {p.S}/>' + rect(620, 676, 880, 20, WHITE, 5, 6) + rect(640, 800, 840, 70, WHITE, 5, 4) + T("SECOND DIVISION CHAMPIONS", 1060, 848, 42, RED)
            + "".join(rect(660 + k * 136, 716, 116, 66, "#CFE0DC", 4, 6) for k in range(6)) + "".join(f'<circle cx="{x}" cy="966" r="54" fill="{BLACK}" {p.S}/><circle cx="{x}" cy="966" r="22" fill="{GREY}"/>' for x in (790, 1330)) + '</g>')
     c.tw(f'tl.fromTo("#{g}",{{attr:{{transform:"translate(-1500 0)"}}}},{{attr:{{transform:"translate(0 0)"}},duration:2.2,ease:"power2.out",immediateRender:false}},{t0 + .05:.3f});')
-    for k, (x, lk) in enumerate(((1640, FAN_B), (1800, dict(KID, scarf=RED)))):
+    for k, (x, lk) in enumerate(((1610, FAN_B), (1770, dict(KID, scarf=RED)))):
         f = char(c, sh, x, 1050, 1.05 if k == 0 else .8, lk, -1, "rest", "grin", t0, t1, 46 + k)
         f.pose(t0 + 1.6 + k * .2, "wave").wave(t0 + 1.9 + k * .2, 4)
     pic(c, sh, td - .1, "docherty", "Tommy Docherty (photo: 2017)", 290, 330, 400, 380, -4)
@@ -176,6 +176,9 @@ def count_enter(c, sh, t0, t1):
     h.walk(t0 + .05, t0 + 2.0, 715)
     h.pose(th - .1, "present").look_at(th, .6, -.6)
     h.nod(W(c, "makes its", t0)).feel(W(c, "makes its", t0), "happy")
+    for k, (x, *_r) in enumerate(JARS):             # a first coin drops from each pipe while he walks in
+        coins_fly(c, sh, t0 + .7 + k * .7, x, 210, x, 780, 1, .16, .5, 20, 0)
+        c.mark(t0 + .7 + k * .7)
     for k, (x, *_r) in enumerate(JARS):
         coins_fly(c, sh, th + k * .8, x, 210, x, 780, 4, .16, .5, 20, 0)
 
@@ -187,7 +190,7 @@ def total_677(c, sh, t0, t1):
     ty = W(c, "30 June 2026,", t0)
     c.item(sh, calendar("30 JUNE", "2026", .95), 230, 260, 1, ty - .2, "pop")
     sh.add(rect(1290, 90, 520, 340, BLACK, 8, 10))
-    a = c.item(sh, rect(1306, 106, 488, 308, NIGHT, 0, 4) + f'<g transform="translate(1550 300) scale(.52)">{p.stadium(860, crowd=False)}</g>', 0, 0, 1, None)
+    a = c.item(sh, rect(1306, 106, 488, 308, NIGHT, 0, 4) + f'<g transform="translate(1550 404) scale(.5)">{p.stadium(860, crowd=False)}</g>', 0, 0, 1, None)
     c.item(sh, sign("NO EUROPE", 360, 74, BRICK, WHITE, 42), 1550, 176, 1, te + .4, "pop")
     f = char(c, sh, 1330, 1050, 1.3, CFO, -1, "rest", "smile", t0, t1, 61)
     k_ = char(c, sh, 440, 1050, 1.3, CLERK, 1, "rest", "smile", t0, t1, 62)

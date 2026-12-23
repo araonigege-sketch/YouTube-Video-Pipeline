@@ -83,7 +83,7 @@ def second_season(c, sh, t0, t1):
         sh.add(f'<g transform="translate({x} 590)">{sign(n, 320, 58, INK, WHITE, 36)}</g>')
     f = char(c, sh, 500, 1060, .95, CFO, 1, "rest", "flat", t0, t1, 12)
     u = char(c, sh, 1420, 1060, .95, CHIEF, -1, "rest", "flat", t0, t1, 13)
-    label(c, sh, W(c, "years running", te) - .3, "NEVER TWO YEARS RUNNING", 960, 720, "red", 44)
+    label(c, sh, W(c, "years running", te) - .3, "NEVER TWO YEARS RUNNING", 965, 700, "red", 37)
     f.look_at(tp, -.8, -.8).look_at(tl, 0, -.9).feel(tl, "worried").look_at(ta, .8, -.8).pose(te, "facepalm")
     u.look_at(tp, -.9, -.7).feel(tp + .3, "worried").look_at(ta, 0, -.9).look_at(te, .8, -.8).pose(te + .2, "shrug")
 
@@ -153,7 +153,7 @@ def raise_billions(c, sh, t0, t1):
     u.pose(tr, "present").feel(tc, "worried")
     sh.add(rect(840, 860, 860, 36, DARKWOOD, 6, 6))
     for k, (x, lk) in enumerate(((960, BANKER), (1270, BANKER2), (1580, dict(ADI2, hair_color="#22282C", skin="#C99A74")))):
-        i = char(c, sh, x, 1120, 1.05, lk, -1, "rest", "smile", t0, t1, 20 + k)
+        i = char(c, sh, x, 1090, 1.05, lk, -1, "rest", "smile", t0, t1, 20 + k)
         i.feel(tc + .1 + k * .12, ("worried", "calm", "worried")[k]).pose(tc + .2 + k * .12, ("think", "cross", "facepalm")[k])
     sh.add(rect(820, 960, 900, 40, DARKWOOD, 6, 6) + rect(840, 1000, 860, 90, "#8E6A48", 6))
     c.item(sh, chip("raising billions", INK, 38), 340, 330, 1, tr, "pop")
@@ -161,10 +161,10 @@ def raise_billions(c, sh, t0, t1):
 
 def owners(c, sh, t0, t1):
     """Who holds the club: the Glazer family in control; Sir Jim Ratcliffe's INEOS with about 29%, running the football."""
-    boardroom(sh, crest_wall=False)
+    boardroom(sh, crest_wall=False, furnish=False)
     tg, tr, t2, tf = W(c, "The Glazer family", t0), W(c, "Sir Jim Ratcliffe’s", t0), W(c, "around 29%", t0), W(c, "runs the football", t0)
-    if PH("glazer2") or PH("glazer"):
-        pic(c, sh, tg - .1, "glazer2" if PH("glazer2") else "glazer", "The Glazer family", 400, 420, 430, 380, -3)
+    if PH("glazer2"):
+        pic(c, sh, tg - .1, "glazer2", "The Glazer family", 400, 420, 430, 380, -3)
     else:
         c.item(sh, rect(-215, -150, 430, 300, CREAM, 7, 8) + T("THE GLAZER", 0, -20, 58, INK) + T("FAMILY", 0, 50, 58, INK), 400, 400, 1, tg - .1, "pop")
     if PH("ratcliffe"):
@@ -173,7 +173,7 @@ def owners(c, sh, t0, t1):
         c.item(sh, rect(-215, -150, 430, 300, CREAM, 7, 8) + T("SIR JIM", 0, -20, 58, INK) + T("RATCLIFFE", 0, 50, 58, INK), 1510, 400, 1, tr - .1, "pop")
     r, a = 170, 2 * math.pi * .29
     pie = f'<circle r="{r}" fill="{RED}" {p.S} stroke-width="7"/>'
-    c.item(sh, pie + T("CLUB", -40, 40, 44, WHITE), 960, 420, 1, t0 + .4, "pop")
+    c.item(sh, pie + T("CLUB", -34, 92, 44, WHITE), 960, 420, 1, t0 + .4, "pop")
     c.item(sh, f'<path d="M0 0 L0 {-r} A{r} {r} 0 0 1 {r * math.sin(a):.1f} {-r * math.cos(a):.1f} Z" fill="{MUSTARD}" {p.S} stroke-width="7"/>' + T("29%", 74, -52, 44, INK), 960, 420, 1, t2 - .1, "pop", sfx="ding")
     c.item(sh, chip("CONTROL", RED, 42), 400, 700, 1, W(c, "still control", t0), "pop")
     c.item(sh, chip("RUNS THE FOOTBALL", INK, 42), 1510, 700, 1, tf, "pop")

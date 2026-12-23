@@ -63,10 +63,12 @@ def shelf_trophies(x, y, w=360, n=3):
 
 
 # ---------------------------------------------------------------- Old Trafford
-def boardroom(sh, night=False, rainy=False, screen=None, crest_wall=True):
+def boardroom(sh, night=False, rainy=False, screen=None, crest_wall=True, furnish=True):
     """The boardroom at Old Trafford: panelled walls, the window on the stand, the crest, trophies, a red carpet."""
     base(sh, "#D9B98C", "#A8443B", 800, "wood")
     sh.add("".join(rect(20 + k * 192, 470, 168, 296, "none", 4, 6, .35) for k in range(10)) + rect(0, 440, 1920, 16, DARKWOOD, 0, 0, .55))
+    if not furnish:                       # a bare wall for scenes that hang their own pictures
+        return
     sh.add(window_ot(400, 250, 560, 330, night, rainy))
     if crest_wall:
         sh.add(f'<g transform="translate(960 230)">{crest("manutd", 210)}</g>')

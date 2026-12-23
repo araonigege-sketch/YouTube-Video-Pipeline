@@ -57,6 +57,7 @@ def early_entrances(html: str):
     parked inside the frame): every entrance whose start state is not scale 0 must be hidden until its time.
     Checked on the page itself, so it holds for every frame, not only the sampled ones."""
     hidden = set(re.findall(r'tl\.set\("#(\w+)",\{opacity:0\}', html))
+    hidden |= set(re.findall(r'id="(\w+)" data-rest="1"', html))        # meant to be seen in its start state (a level that later moves)
     bad = []
     for m in re.finditer(r'tl\.set\("#(\w+)",\{attr:\{transform:"([^"]*)"\}\},([\d.]+)\);'
                          r'tl\.fromTo\("#\1",[^;]*?immediateRender:false\},([\d.]+)\)', html):

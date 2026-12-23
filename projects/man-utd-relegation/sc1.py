@@ -175,7 +175,7 @@ def arsenal_loss(c, sh, t0, t1):
     sb = X.scoreboard([""], 900, 210)
     sh.add(f'<g transform="translate(960 220)">{rect(-470, -115, 940, 230, BLACK, 8, 16)}<g transform="translate(-350 0)">{crest("arsenal", 130)}</g><g transform="translate(350 0)">{crest("manutd", 130)}</g></g>')
     c.item(sh, T("3 – 2", 0, 48, 140, MUSTARD), 960, 220, 1, tl + .35, "pop", sfx="crowd")
-    for k, (x, y, s) in enumerate(((330, 1040, 1.05), (590, 1000, .95), (130, 990, .9))):
+    for k, (x, y, s) in enumerate(((330, 1040, 1.05), (590, 1000, .95), (155, 990, .9))):
         a = player(c, sh, "arsenal", x, y, s, 1, "rest", "smile", 8 + k, k, t0, t1, 20 + k)
         a.pose(tl + .25 + k * .1, "celebrate").mouth(tl + .25, "grin").jump(tl + .5 + k * .15, 50).jump(tl + 1.3 + k * .15, 40)
     for k, (x, y, s) in enumerate(((1180, 1010, 1.1), (1440, 960, 1.0), (1700, 1020, 1.1))):
@@ -263,8 +263,8 @@ def record_revenue(c, sh, t0, t1):
     sh.add(f'<g transform="translate(1060 720)">{brd}<path d="M-180 190 L-230 300 M180 190 L230 300" {p.S} stroke-width="10"/></g>')
     for k, h in enumerate((90, 130, 160, 220, 300)):
         i = c.uid("rb")
-        sh.add(f'<g transform="translate({880 + k * 82} 838)"><g id="{i}" transform="scale(1 .001)">{rect(-28, -h, 56, h, MUSTARD if k == 4 else SKY, 4, 3)}</g></g>')
-        c.tw(f'tl.set("#{i}",{{attr:{{transform:"scale(1 .001)"}}}},{sh.t0:.3f});tl.fromTo("#{i}",{{attr:{{transform:"scale(1 .001)"}}}},{{attr:{{transform:"scale(1 1)"}},duration:.4,ease:"power2.out",immediateRender:false}},{th - .6 + k * .16:.3f});')
+        sh.add(f'<g transform="translate({880 + k * 82} 838)"><g id="{i}" transform="scale(1 0.001)">{rect(-28, -h, 56, h, MUSTARD if k == 4 else SKY, 4, 3)}</g></g>')
+        c.tw(f'tl.set("#{i}",{{attr:{{transform:"scale(1 0.001)"}}}},{sh.t0:.3f});tl.fromTo("#{i}",{{attr:{{transform:"scale(1 0.001)"}}}},{{attr:{{transform:"scale(1 1)"}},duration:.4,ease:"power2.out",immediateRender:false}},{th - .6 + k * .16:.3f});')
         c.mark(th - .6 + k * .16)
     ch.pose(th - .8, "point").mouth(th, "grin")
     label(c, sh, th + .4, "RECORD REVENUE", 1060, 200, "pill", 60, sfx="cash")
