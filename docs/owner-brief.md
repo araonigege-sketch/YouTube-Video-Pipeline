@@ -118,3 +118,10 @@ Update this file whenever the owner gives new standing instructions.
   `video_watch` to analyse a YouTube sample when the file can't be downloaded.
 - Credits: vidIQ voice 14/1000 chars, music 25/track, b-roll 1/search, video_watch 25; OpenArt Seedream 4.5
   image2image 15, Kling 3 Omni image 10, PixVerse V6 image2video 70. Mention costs before big spends.
+- **Ep. 7, Man Utd relegation (`projects/man-utd-relegation`, started 2026-12-23).** Owner: Serie A (ep. 1) is the closest
+  to the storytelling he wants, to be improved significantly in staging, scene setting and acting; no garbled or
+  mismatched frames, viewers must not miss a detail. Joe "seems to be stressing everything too much": wants calm, warm,
+  seamless. Settings stay as picked; only audio tags may be added. Measured on the same script, Joe makes 30–60% more pitch
+  accents than Matt with less loud/soft contrast. Tag tests (2 takes each): `[soft-spoken, low, gentle, even tone]` per
+  paragraph halves the big stresses and lands on Matt's pitch (127 Hz vs 152 untagged); `[calm, warm]` alone does
+  little for the stressing. voice.py strips [tags] from the timings. Samples sent; the owner's choice is pending.

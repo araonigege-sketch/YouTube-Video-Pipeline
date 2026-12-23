@@ -12,6 +12,9 @@ eleven_v4. So his own pauses are lengthened: +0.40 s at paragraph ends, +0.22 s 
 breaths. Each pause is stretched from its own room tone (no digital silence), and speech is never time-stretched:
 the owner heard a 5% speech stretch as grainy. Result ≈ 151 wpm instead of 159.
 
+Audio tags ("[soft-spoken, low, gentle, even tone] …", eleven_v4) may stand in the part texts: they direct the read, are
+never spoken, and are stripped from the word timings (strip_tags).
+
 Reads vo/part{N}.txt; the raw take goes to vo/raw/part{N}.mp3 + .json, the paced part to vo/part{N}.wav and
 vo/part{N}.json ({"alignments": {"alignment": …}}, character times moved with the pauses); then joins the parts
 (vo/join.json, 0.7 s gaps) into words.json for the composer. episode.yaml `voice:` lists the vo/part{N}.wav files.
@@ -175,6 +178,25 @@ def pace(raw: Path, al: dict, out: Path) -> tuple[dict, list]:
     return moved, cuts
 
 
+def strip_tags(al: dict) -> dict:
+    """Drop [audio tags] from an alignment (they direct the read and are never spoken): the words, pauses, anchors and
+    transcript check must only see the script. The characters after a tag keep their own times."""
+    ch = al["characters"]
+    keep, depth = [], 0
+    for i, c in enumerate(ch):
+        if c == "[":
+            depth += 1
+        elif c == "]" and depth:
+            depth -= 1
+            continue
+        if not depth:
+            keep.append(i)
+    if len(keep) == len(ch):
+        return al
+    return {**al, **{k: [al[k][i] for i in keep] for k in
+                     ("characters", "character_start_times_seconds", "character_end_times_seconds")}}
+
+
 def lexicon(project: Path) -> dict:
     lex = json.loads(CHANNEL_LEXICON.read_text()) if CHANNEL_LEXICON.exists() else {}
     own = project / "vo" / "lexicon.json"
@@ -220,7 +242,7 @@ def main():
                                                       "normalized_alignment": r.get("normalized_alignment")}}))
         if rmp3.exists() and (a.force or a.repace or not wav.exists() or (want and n in want)):
             rj = json.loads(rjs.read_text())
-            al, cuts = pace(rmp3, rj["alignments"]["alignment"], wav)
+            al, cuts = pace(rmp3, strip_tags(rj["alignments"]["alignment"]), wav)
             js.write_text(json.dumps({**rj, "pace": PACE, "alignments": {"alignment": al}}))
             print(f"  paced {f.stem}: {len(cuts)} pauses, +{sum(c[2] for c in cuts):.1f} s")
     # join
