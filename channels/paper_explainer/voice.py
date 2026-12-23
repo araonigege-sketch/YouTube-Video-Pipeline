@@ -40,7 +40,9 @@ SETTINGS = {"stability": 0.52}
 # paragraph (it is acted, never spoken). Tested on ep. 7: pitch 150 → 124 Hz, stresses per second down to the old narrator's level. Keep parts ≤ ~800
 # characters: in longer requests the direction fades and the heavy stressing comes back.
 # Never "soft-spoken" in it: the first word group of a paragraph came out whispered (owner heard it at once).
-TAG = "[low, warm, understated, calm and even]"
+# 2026-12-23, after the owner heard sentences opening "too low… too soft" (3:02, 5:49, 13:33): "low" in the tag did it (32 of 163
+# sentences opened soft). "deep … steady full voice" keeps the same pitch (126 Hz) and calm with half as many; soft_check.py finds the rest.
+TAG = "[deep, warm, understated, calm and even, steady full voice]"
 GAP = 0.7
 LEGACY = [("Premier", "Premm-ee-uh")]   # respellings earlier takes were read with (replaced 2026-12-23: Joe turned about 1 in 7 into "premiere")
 PACE = {"paragraph": 0.40, "sentence": 0.22, "breath": 0.06}   # seconds added to the voice's own pauses (owner: "B")
@@ -282,6 +284,8 @@ def main():
     (vo / "join.json").write_text(json.dumps({"gap": GAP, "parts": join}, indent=1))
     (Path(a.project) / "words.json").write_text(json.dumps(words))
     print(f"{len(parts)} parts, {len(words)} words, {t - GAP:.2f} s")
+    from .soft_check import check as soft            # openings too low or soft (owner, 2026-12-23)
+    soft(Path(a.project))
     from .premier_check import check                 # locked pronunciation: a narration with a wrong "Premier" fails here
     if check(Path(a.project)):
         sys.exit(1)

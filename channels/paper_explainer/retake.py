@@ -54,7 +54,38 @@ def _blend(a: np.ndarray, b: np.ndarray, n: int = int(0.008 * SR)) -> np.ndarray
     return np.concatenate([a[:-n], a[-n:] * (1 - w) + b[:n] * w, b[n:]]) if n else np.concatenate([a, b])
 
 
-def retake(project: Path, part: int, sentence: str) -> None:
+def _from_take(take: Path, sentence: str, forms: list) -> tuple:
+    """(audio, alignment) of one sentence cut from a longer reading (`take`.mp3 + .json), at the pauses around it: a
+    sentence read in its paragraph keeps the paragraph's flow, one read alone comes out lower (2026-12-23)."""
+    y, al = _decode(take.with_suffix(".mp3")), strip_tags(json.loads(take.with_suffix(".json").read_text()))
+    ch, st, en = al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]
+    text = "".join(ch)
+    s = next(x for x in forms if text.count(x) == 1)
+    i0, i1 = text.index(s), text.index(s) + len(s)
+    sil, D = _silences(y), len(y) / SR
+    word = lambda i: next((k + 1 for k in range(i, -1, -1) if ch[k].isspace()), 0)          # start of the word holding i
+    prev = next((k for k in range(i0 - 1, -1, -1) if ch[k].isalnum()), None)
+    last = next(k for k in range(i1 - 1, i0, -1) if ch[k].isalnum())
+    nxt = next((k for k in range(i1, len(ch)) if ch[k].isalnum()), None)
+    longest = lambda c: max(c, key=lambda q: q[1] - q[0]) if c else None
+    p0 = longest([q for q in sil if (st[word(prev)] - .3 if prev is not None else -1) <= q[1] <= st[i0] + .15])
+    p1 = longest([q for q in sil if st[word(last)] - .3 <= q[0] and q[1] <= (st[nxt] if nxt is not None else D) + .15])
+    a = max(p0[1] - .1, p0[0]) if p0 else 0.0
+    b = min(p1[0] + .1, p1[1]) if p1 else D
+    z = np.concatenate([np.zeros(int(.12 * SR), np.float32), y[int(a * SR):int(b * SR)], np.zeros(int(.12 * SR), np.float32)])
+    mv = lambda v: round(v - a + .12, 4)
+    return z, {"characters": ch[i0:i1], "character_start_times_seconds": [mv(v) for v in st[i0:i1]],
+               "character_end_times_seconds": [mv(v) for v in en[i0:i1]]}, y
+
+
+def _speech_level(x: np.ndarray) -> float:
+    n = SR // 20
+    r = np.sqrt(np.mean(x[:len(x) // n * n].reshape(-1, n) ** 2, axis=1))
+    return float(np.sqrt(np.mean(r[r > r.max() * .1] ** 2)))
+
+
+def retake(project: Path, part: int, sentence: str, take: Path | None = None) -> None:
+    """`take`: use this recorded reading (path without suffix) instead of asking for a new one."""
     lex = lexicon(project)
     raw = project / "vo" / "raw"
     js, mp3, flac = raw / f"part{part}.json", raw / f"part{part}.mp3", raw / f"part{part}.flac"
@@ -109,19 +140,28 @@ def retake(project: Path, part: int, sentence: str) -> None:
         p1 = (len(x) / SR, len(x) / SR)
     cut_b, old_off = (p1[0] + p1[1]) / 2, p1[0]
     # the new reading
-    r = tts(direct(respell(sentence, lex)) if tagged else respell(sentence, lex))
-    with tempfile.NamedTemporaryFile(suffix=".mp3") as t:
+    if take:
+        y, nal, whole = _from_take(Path(take), sentence, [sentence, respell(sentence, lex)])
+        g = float(np.clip(_speech_level(x) / _speech_level(whole), 0.5, 2.0))       # reading to reading, never to the old
+        low = 20 * np.log10(_speech_level(y) / _speech_level(whole))
+        if low < -1.5:                                                               # a short, quiet sentence: lift it
+            g *= 10 ** (min(-1.0 - low, 3.0) / 20)
+        r = None                                                                    # sentence: that one may be too soft
+    else:
+        r = tts(direct(respell(sentence, lex)) if tagged else respell(sentence, lex))
+    if r:
+      with tempfile.NamedTemporaryFile(suffix=".mp3") as t:
         t.write(base64.b64decode(r["audio_base64"]))
         t.flush()
         y = _decode(t.name)
-    nal = strip_tags(r["alignment"])
+      nal = strip_tags(r["alignment"])
     while nal["characters"] and nal["characters"][0].isspace():            # the space after the tag
         nal = {**nal, **{k: nal[k][1:] for k in ("characters", "character_start_times_seconds", "character_end_times_seconds")}}
     ysil = _silences(y)
     on = ysil[0][1] if ysil and ysil[0][0] < 0.02 else 0.0
     off = ysil[-1][0] if ysil and ysil[-1][1] >= len(y) / SR - 0.02 else len(y) / SR
     rms = lambda z: float(np.sqrt(np.mean(z ** 2))) + 1e-9
-    g = float(np.clip(rms(x[int(old_on * SR):int(old_off * SR)]) / rms(y[int(on * SR):int(off * SR)]), 0.7, 1.4))
+    g = g if take else float(np.clip(rms(x[int(old_on * SR):int(old_off * SR)]) / rms(y[int(on * SR):int(off * SR)]), 0.7, 1.4))
     speech = y[int(on * SR):int(off * SR)] * g
     l1, l2 = int((old_on - cut_a) * SR), int((cut_b - old_off) * SR)
     quiet = x[int(old_off * SR):int(cut_b * SR)]                    # the old pause's own room tone

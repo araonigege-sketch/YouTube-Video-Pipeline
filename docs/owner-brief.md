@@ -141,3 +141,13 @@ Update this file whenever the owner gives new standing instructions.
 - **Ep. 7 delivered 2026-12-23** (14:56, frame check 0 flags, sound 38.6 dB, no zooms); awaiting the owner's notes. Commons
   full-size files are refused for hours at a time: ask for the standard thumbnail sizes (500px) as its own error page says.
   American soccer (ep. 2) still has two "premiere" slips (≈1:31, ≈1:57), left alone unless the owner asks.
+- **Owner's notes on ep. 7 (2026-12-23), standing for every later episode.** "The staging and acting are massive improvements"
+  (loved: Christmas living room, Lagos, the wages shop). To fix, and to keep in mind from now on:
+  1. **No sentence may open too soft or low** ("still feel like a whisper… No one speaks that way"): heard at 3:02 "Compared with
+     the Premier League", 5:49 "Because the football authority could move", 13:33 "And here's perhaps the strangest part".
+  2. **Colour: subjects first.** The older episodes' palette lets characters stand out, visible and dominant. A set must never swallow
+     or blur the characters, props or texts: keep walls and floors light and quiet behind them. Lagos is the model of a rich set that pops.
+  3. **No clutter; breathing room.** Fewer and smaller text cards. Never put on screen what the picture already shows or the narrator
+     has already said ("trust the viewers": RESULTS ELSEWHERE / DOWN REGARDLESS at 1:44 were needless). Essential figures only, staged
+     so the eye takes them in at once; the pencil can write a figure instead of a big card.
+- American soccer (ep. 2): owner says leave it as it is (2026-12-23).
