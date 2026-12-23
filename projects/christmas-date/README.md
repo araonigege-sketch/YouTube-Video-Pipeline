@@ -21,4 +21,4 @@ Not in git: narration, images, terrain, audio and renders. Put the eight ElevenL
     node tools/shots.mjs && python3 tools/sound.py   # score and effects, then tools/mix.py (levels: MUSIC, FX)
     tools/render.sh 4 && tools/join.sh christmas-date
 
-The render takes about two hours on 4 CPUs and picks up where it stopped. `tools/render.sh 4 12 13` redoes segments 12 and 13. `python3 tools/mix.py` changes only the sound levels. `tools/check.sh 5` makes contact sheets of part 5. The depth and cut-out models go in `build/models/` (Depth Anything V2 Small, BiRefNet lite). `tools/stills.mjs` renders single frames for checking.
+The render takes about two hours on 4 CPUs and picks up where it stopped. `tools/render.sh 4 12 13` redoes segments 12 and 13. `python3 tools/patch.py 7 303.6-308` re-renders only those seconds of segment 7 and splices them in. `python3 tools/mix.py` changes only the sound levels. `tools/check.sh 5` makes contact sheets of part 5. The depth and cut-out models go in `build/models/` (Depth Anything V2 Small, BiRefNet lite). `tools/stills.mjs` renders single frames for checking.
