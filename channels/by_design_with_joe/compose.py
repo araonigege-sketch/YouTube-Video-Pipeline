@@ -190,7 +190,7 @@ def _match(src: Path, start: float, need: float, crop) -> str:
         return ""
     clamp = lambda v, a, b: max(a, min(b, v))  # noqa: E731
     # half-way toward a mid level of ~112, so daylight stays daylight
-    gamma = clamp(1 + 0.5 * (math.log(m / 255) / math.log(112 / 255) - 1), 0.86, 1.2)
+    gamma = clamp(1 + 0.5 * (math.log(m / 255) / math.log(112 / 255) - 1), 0.92, 1.2)
     contrast = clamp(1 + 0.35 * (175 - (H - L)) / 175, 1.0, 1.14)
     satur = 1.0 if s < 6 else clamp(1 + 0.4 * (52 - s) / 52, 0.88, 1.2)
     return f",eq=gamma={gamma:.3f}:contrast={contrast:.3f}:saturation={satur:.3f}"
@@ -220,7 +220,7 @@ def _footage(P: Path, s: dict, n: int, fps: int, ch, clip: Path, width=1920):
             speed, step = max(0.6, (d - 0.1) / secs), 0
     if step:
         pick = f"select='not(mod(n,{step}))'," if step > 1 else ""
-        pts = f"fps={rate:.5f},{pick}setpts=N/({fps}*TB),"
+        pts = f"fps={rate:.5f},{pick}settb=1/{fps},setpts=N,"     # settb first: in the clip's own 1/25 clock the times round and frames repeat
     elif s.get("real") and abs(rate - fps) > 0.1 and rate < 49:
         pts = f"minterpolate=fps={fps}:mi_mode=mci:mc_mode=aobmc:vsbmc=1,"
     else:
@@ -269,7 +269,7 @@ def build_base(P: Path, edit, ch, words, log=print) -> tuple[Path, list[dict]]:
             raise PipelineError(f"shot {i} ({s['at']!r}) has no duration")
         clip = out / f"s{i:03d}.mp4"
         key = short_hash(s.get("src"), s.get("from"), s.get("move"), s.get("speed"), s.get("page"), n, ch["grade"],
-                         ch["motion"], "v3", s.get("look"), s.get("box"), s.get("crop"), s.get("real"), s.get("match"), s.get("bg"))
+                         ch["motion"], "v5", s.get("look"), s.get("box"), s.get("crop"), s.get("real"), s.get("match"), s.get("bg"))
         kf = clip.with_suffix(".key")
         if not (clip.exists() and kf.exists() and kf.read_text() == key):
             if s.get("page") == "split":
