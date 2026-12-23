@@ -202,7 +202,7 @@ shots:
   - {at: "Huge new basins for oil", src: "pd/europoort67.mp4", box: true, from: 12.7, move: "none"}
   - {at: "ore ships and heavy industry", src: "pd/europoort60.mp4", box: true, from: 27.0, move: "none"}
   - {at: "And in 1962, Rotterdam handled", src: "pd/europoort67.mp4", box: true, from: 2.0, move: "none"}
-  - {at: "97 million tonnes", src: "pd/europoort67.mp4", box: true, from: 59.1, move: "none"}
+  - {at: "97 million tonnes", src: "pd/tanker68.mp4", box: true, from: 13.0, move: "none"}
   - {at: "and overtook New York", src: "pd/ny_liberty.mp4", box: true, from: 0.3, move: "none", quick: true}
   - {at: "The city’s mayor declared it", page: "photo", src: "archive/mayor.jpg", zoom: 0.05}
   - {at: "It kept that title until", src: "broll/px59268.mp4", from: 1.0, move: "none"}
@@ -228,7 +228,7 @@ shots:
   - {at: "the first and last port of call", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 478.75, move: "none"}
   - {at: "for some of the world’s largest", src: "pd/yt_imS8cU4yvd0.mp4", from: 31.0, move: "none"}
   - {at: "built to carry the equivalent", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 518.2, move: "none", quick: true}
-  - {at: "more than 24,000 twenty-foot", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 521.85, move: "none"}
+  - {at: "more than 24,000 twenty-foot", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0.12, 0.02, 0.74, 0.74], from: 521.85, move: "none"}
   - {at: "Here’s why size creates", src: "pd/yt_imS8cU4yvd0.mp4", from: 17.6, move: "none"}
   - {at: Think of a small rowing boat, page: illus, name: p_draught, a_boat: 0.4, a_friends: three friends, a_low: sits lower in the, a_ship: Load a ship, a_load: 'thousands of containers, and', a_word: is called its draught}
   - {at: "So, if the water is too shallow", src: "pd/yt_imS8cU4yvd0.mp4", from: 79.4, move: "none"}
@@ -289,7 +289,7 @@ shots:
   - {at: "everything that happens next", src: "pd/yt_vlsO_LgLe54.mp4", crop: [0, 0.1, 0.86, 0.86], from: 61.6, move: "none"}
   - {at: "And Rotterdam has four main", src: "broll/px230045.mp4", from: 5.6, move: "none", reuse: "the city as the start of the four routes, four seconds"}
   - {at: "The first is water", src: "broll/pe856209.mp4", from: 20.0, move: "none", reuse: "container barge, an earlier part of the 67-second take"}
-  - {at: "Barges can load large numbers", src: "pd/yt_ptLfo8-d-RY.mp4", from: 203.0, move: "none"}
+  - {at: "Barges can load large numbers", src: "pd/yt_ptLfo8-d-RY.mp4", from: 203.0, move: "none", crop: [0, 0.02, 0.96, 0.96]}
   - {at: "up the Rhine and through", src: "broll/pe27359966.mp4", from: 1.0, move: "none"}
   - {at: "to inland terminals", src: "pd/yt_vlsO_LgLe54.mp4", crop: [0, 0.1, 0.86, 0.86], from: 27.0, move: "none", quick: true}
   - {at: "Places like Duisburg", src: "pd/yt_yU1MYCDVygs.mp4", from: 94.0, move: "none"}
@@ -338,7 +338,7 @@ shots:
     - {label: Pipelines, value: 33, text: a third, color: orange, a: pipelines accounted}
   - {at: "And the fourth highway", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 831.2, move: "none"}
   - {at: "Pipelines. The port has around", page: "chapter", n: 6, title: "The industrial machine"}
-  - {at: "1,500 kilometers of pipelines", src: "broll/pe39933086.mp4", from: 1.0, move: "none"}
+  - {at: "1,500 kilometers of pipelines", src: "broll/pe31025174.mp4", from: 2.0, move: "none"}
   - {at: "more than 900 miles", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 777.0, move: "none"}
   - {at: "carrying crude oil, fuels", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 67.0, move: "none"}
   - {at: "Oil can arrive by tanker", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 700.1, move: "none"}
@@ -359,7 +359,7 @@ shots:
   - {at: "crude oil throughput was", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 821.0, move: "none"}
   - {at: "Some of that oil heads on", src: "broll/px43273.mp4", from: 20.0, move: "none"}
   - {at: "Some is processed right here", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 1098.0, move: "none"}
-  - {at: "Shell describes its Pernis site", page: "photo", src: "archive/bomb_year.jpg", zoom: 0.05}
+  - {at: "Shell describes its Pernis site", page: "photo", src: "archive/pernis.jpg", zoom: 0.05}
   - {at: "able to process around 400,000", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 1104.5, move: "none", reuse: "the refinery itself, further along the quay"}
   - {at: "of crude oil a day", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 1117.05, move: "none"}
   - {at: "Refineries turn crude oil", src: "broll/pe39102373.mp4", from: 24.0, move: "none"}
@@ -399,7 +399,7 @@ shots:
   - {at: "how does the Netherlands actually", src: "broll/pe28056103.mp4", from: 1.0, move: "none"}
   - {at: "Good question. And it happens", src: "broll/pe39226311.mp4", from: 1.0, move: "none"}
   - {at: "First, there’s the port authority", page: "chapter", n: 7, title: "How the Dutch make money"}
-  - {at: "It doesn’t run every terminal", page: "photo", src: "archive/bomb_year.jpg", zoom: 0.05}
+  - {at: "It doesn’t run every terminal", page: "photo", src: "archive/wpc.jpg", zoom: 0.05}
   - {at: "It works more like the owner", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 547.45, move: "none"}
   - {at: "It builds and maintains", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 1195.7, move: "none"}
   - {at: "leases out the land", src: "pd/yt_csNCAz2OJiA.mp4", crop: [0, 0, 0.88, 0.88], from: 456.0, move: "none", quick: true}
@@ -601,7 +601,7 @@ shots:
   - {at: "the Rhine fell to unusually", src: "pd/yt_WANkh3JAPNk.mp4", crop: [0, 0.12, 0.88, 0.88], from: 7.5, move: "none"}
   - {at: "BASF, the German chemical giant", page: "photo", src: "archive/basf.jpg", zoom: 0.05}
   - {at: "has a huge site at Ludwigshafen", src: "pd/yt_ptLfo8-d-RY.mp4", from: 132.0, move: "none"}
-  - {at: "on the Rhine. The company said", src: "pd/yt_ptLfo8-d-RY.mp4", from: 180.5, move: "none"}
+  - {at: "on the Rhine. The company said", src: "pd/yt_ptLfo8-d-RY.mp4", from: 180.5, move: "none", crop: [0, 0.02, 0.96, 0.96]}
   - {at: "it was nearly impossible", src: "pd/yt_WANkh3JAPNk.mp4", crop: [0, 0.12, 0.88, 0.88], from: 17.6, move: "none"}
   - {at: "It had to cut production", page: "photo", src: "archive/basf2.jpg", zoom: 0.05}
   - {at: "And BASF said the low water", src: "broll/pe10677858.mp4", from: 2.0, move: "none", reuse: "the same low water, start of the take"}
@@ -776,7 +776,7 @@ credits_extra:
   - "ARCHIVE"
   - "Paintings, prints, maps and photographs: Rijksmuseum, Amsterdam (public domain)"
   - "Port photographs 1945–1971: Anefo / Nationaal Archief and Nederlandse Spoorwegen, via Wikimedia Commons (CC0)"
-  - "Newsreels De Europoort groeit (1960) and Europoort (1967): Polygoon / Netherlands Institute for Sound and Vision, CC BY-SA 3.0 NL, edited"
+  - "Newsreels De Europoort groeit (1960), Europoort (1967) and Aankomst grote tanker (1968): Polygoon / Netherlands Institute for Sound and Vision, CC BY-SA 3.0 NL, edited"
   - "Maasvlakte 2 opening (2013): Dutch Ministry of Infrastructure and the Environment (CC0)"
   - "Photos via Wikimedia Commons: Pymouss, Sebleouf, Steven Lek, Rolf Kickuth (CC BY-SA 4.0), Robert Jaarsma (CC BY-SA 2.5), Ikar.us (CC BY 3.0 DE)"
   - "Divide and Conquer (US Army, 1943); Guard Against Sabotage (US Coast Guard, 1955); The Big Picture: The Changed Face of Europe (US Army): public domain"

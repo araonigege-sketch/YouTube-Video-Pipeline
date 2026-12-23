@@ -66,7 +66,7 @@ coal and iron ore, the balance | pe31406761@22 | reuse=the same coal barges, now
 - | P:allcargo
 And the fourth highway | Y:pipelines
 Pipelines. The port has around | C:6 The industrial machine
-1,500 kilometers of pipelines | pe39933086@1
+1,500 kilometers of pipelines | pe31025174@2
 more than 900 miles | Y:pipe racks
 carrying crude oil, fuels | Y:tank farm
 Oil can arrive by tanker | Y:crude tanker arriving

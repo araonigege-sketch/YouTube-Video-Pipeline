@@ -24,7 +24,7 @@ In 2018, after a long | Y:low Rhine 1
 the Rhine fell to unusually | Y:low Rhine 2
 BASF, the German chemical giant | A:basf
 has a huge site at Ludwigshafen | MANN@132
-on the Rhine. The company said | MANN@180.5
+on the Rhine. The company said | MANN@180.5 | crop=[0,0.02,0.96,0.96]
 it was nearly impossible | Y:low Rhine barge
 It had to cut production | A:basf2
 And BASF said the low water | pe10677858@2 | reuse=the same low water, start of the take

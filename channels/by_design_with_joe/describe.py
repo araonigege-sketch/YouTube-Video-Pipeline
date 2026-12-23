@@ -81,6 +81,8 @@ def credits(P: Path) -> str:
                     line = f"{arch[k]['title']}: {arch[k]['credit']} {arch[k]['page']}".rstrip()
                     if line not in lines:                      # the same photo can be used from two downloads
                         lines.append(line)
+    if lines[-1] == "PHOTOS":                         # every archive image is credited in credits_extra instead
+        del lines[-2:]
     if any(str(s.get("src", "")).startswith("ai/") for s in edit["shots"]):
         lines += ["", "AI RECONSTRUCTIONS",
                   "A few shots of events no camera recorded are AI-generated reconstructions (fal.ai: Seedream 4 and Kling 2.1), "

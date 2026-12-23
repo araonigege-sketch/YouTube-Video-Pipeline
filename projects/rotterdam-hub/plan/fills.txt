@@ -27,7 +27,7 @@ Once the containers are lifted | RWG@65.8
 how do they get there | RWG@73.3
 Here’s a clue | RWG@87.35
 A great seaport handles ships | MSC@12
-Barges can load large numbers | MANN@203
+Barges can load large numbers | MANN@203 | crop=[0,0.02,0.96,0.96]
 In June 2007, the Netherlands | BETU@17
 a railway built just for freight | BETU2@15.1
 running about 99 miles from | CAB@18

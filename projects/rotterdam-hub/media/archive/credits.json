@@ -73,11 +73,12 @@
  },
  "port_1945a": {
   "file": "port_1945a.jpg",
-  "title": "Haven verwoest door de oorlog",
-  "license": "Public domain",
-  "artist": "Emmy Eugenie Andriesse (mentioned on object)",
-  "date": "1940 - 1950",
-  "page": "https://id.rijksmuseum.nl/200328765"
+  "title": "Vernielingen Rotterdamse haven, Bestanddeelnr 900-9144.jpg",
+  "license": "CC0",
+  "artist": "Anefo",
+  "date": "1945",
+  "page": "https://commons.wikimedia.org/wiki/File:Vernielingen_Rotterdamse_haven,_Bestanddeelnr_900-9144.jpg",
+  "via": "owner"
  },
  "port_1945b": {
   "file": "port_1945b.jpg",
@@ -371,5 +372,41 @@
   "artist": "anoniem",
   "date": "1941-05-15",
   "page": "https://id.rijksmuseum.nl/200490172"
+ },
+ "port_repair2": {
+  "file": "port_repair2.jpg",
+  "title": "Rotterdam, reportage van de oplevering in het havenbedrijf. Op de terreinen van , Bestanddeelnr 900-9004.jpg",
+  "license": "CC0",
+  "artist": "Hof, […] van 't / Anefo",
+  "date": "1945-10",
+  "page": "https://commons.wikimedia.org/wiki/File:Rotterdam,_reportage_van_de_oplevering_in_het_havenbedrijf._Op_de_terreinen_van_,_Bestanddeelnr_900-9004.jpg",
+  "via": "owner"
+ },
+ "port_1946": {
+  "file": "port_1946.jpg",
+  "title": "Het lossen van sinaasappelkisten in de haven van Rotterdam, NG-2004-40-153.jpg",
+  "license": "CC0",
+  "artist": "Rijksmuseum",
+  "date": "9-jan-1946",
+  "page": "https://commons.wikimedia.org/wiki/File:Het_lossen_van_sinaasappelkisten_in_de_haven_van_Rotterdam,_NG-2004-40-153.jpg",
+  "via": "owner"
+ },
+ "pernis": {
+  "file": "pernis.jpg",
+  "title": "Shell Pernis refinery 2019 5.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Steven Lek",
+  "date": "2019-09-28 18:11:29",
+  "page": "https://commons.wikimedia.org/wiki/File:Shell_Pernis_refinery_2019_5.jpg",
+  "via": "owner"
+ },
+ "wpc": {
+  "file": "wpc.jpg",
+  "title": "World Port Center Rotterdam.jpg",
+  "license": "CC BY-SA 2.5",
+  "artist": "Robert Jaarsma, Netherlands",
+  "date": "2005-05-27",
+  "page": "https://commons.wikimedia.org/wiki/File:World_Port_Center_Rotterdam.jpg",
+  "via": "owner"
  }
 }

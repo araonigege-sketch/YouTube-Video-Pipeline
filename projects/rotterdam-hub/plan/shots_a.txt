@@ -88,7 +88,7 @@ But Rotterdam didn’t just rebuild | F:europoort60@52.4
 Huge new basins for oil | F:europoort67@12.7
 ore ships and heavy industry | F:europoort60@27
 And in 1962, Rotterdam handled | F:europoort67@2
-97 million tonnes | F:europoort67@59.1
+97 million tonnes | F:tanker68@13
 and overtook New York | F:ny_liberty@0.3
 The city’s mayor declared it | A:mayor
 It kept that title until | px59268@1
@@ -114,7 +114,7 @@ Today, the port authority says | Y:giant ship arriving
 the first and last port of call | Y:giant ship arriving 2
 for some of the world’s largest | Y:giant ship deck stacks
 built to carry the equivalent | ET@518.2
-more than 24,000 twenty-foot | ET@521.85
+more than 24,000 twenty-foot | ET@521.85 | crop=[0.12,0.02,0.74,0.74]
 Here’s why size creates | Y:hull waterline of giant ship
 - | P:draught
 So, if the water is too shallow | Y:ship draught marks / bow
