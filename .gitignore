@@ -26,3 +26,8 @@ projects/*/music/*.mp3
 projects/*/media/ai/*.mp4
 projects/*/media/ai/*.jpg
 projects/*/media/archive/**/*.jpg
+projects/*/media/music/
+projects/*/media/**/*.ogv
+projects/*/media/**/*.webm
+projects/*/media/**/*.part
+projects/*/media/**/.api
