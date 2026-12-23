@@ -89,7 +89,7 @@ crude oil throughput was | Y:oil tanks
 Some of that oil heads on | px43273@20
 Some is processed right here | Y:refinery Pernis
 Shell describes its Pernis site | A:pernis
-able to process around 400,000 | A:pernis2
+able to process around 400,000 | ET@1104.5 | reuse=the refinery itself, further along the quay
 of crude oil a day | ET@1117.05
 Refineries turn crude oil | pe39102373@24
 plus feedstocks for chemical | pe31025169@3
