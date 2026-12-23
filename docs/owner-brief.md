@@ -122,6 +122,12 @@ Update this file whenever the owner gives new standing instructions.
   to the storytelling he wants, to be improved significantly in staging, scene setting and acting; no garbled or
   mismatched frames, viewers must not miss a detail. Joe "seems to be stressing everything too much": wants calm, warm,
   seamless. Settings stay as picked; only audio tags may be added. Measured on the same script, Joe makes 30–60% more pitch
-  accents than Matt with less loud/soft contrast. Tag tests (2 takes each): `[soft-spoken, low, gentle, even tone]` per
-  paragraph halves the big stresses and lands on Matt's pitch (127 Hz vs 152 untagged); `[calm, warm]` alone does
-  little for the stressing. voice.py strips [tags] from the timings. Samples sent; the owner's choice is pending.
+  accents than Matt with less loud/soft contrast.
+- **Joe's direction (owner, 2026-12-23: "Let's go with 2", applies to every video from ep. 7):** voice.py puts the tag
+  `[low, warm, understated, calm and even]` before every paragraph (acted, never spoken; stripped from the timings).
+  The owner heard one whispered phrase in the sample: "soft-spoken" in a tag does that at paragraph starts, so never use it.
+  Keep each request ≤ ~800 characters (longer ones drift back to heavy stressing). After narrating, compare two reads word
+  by word for phrases that lose their voice; take a replacement sentence from a full in-context read (a sentence
+  re-narrated alone comes out ~20 Hz lower). Ep. 7 result: 4.8 pitch accents per 10 s (Matt 4.9, Joe untagged 6.4).
+- **Football scores are read the British way (owner, 2026-12-23): 3–2 is "three-two", never "three to two"**; 0 is "nil".
+  voice.py respells every digit–digit score automatically (`scores`), on this and all later videos.

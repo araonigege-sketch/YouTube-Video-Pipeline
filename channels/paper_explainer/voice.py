@@ -36,6 +36,11 @@ VOICE = "RmTt3XX03TONdBWTdl4k"  # Joe (the owner's cloned voice)
 CHANNEL_LEXICON = Path(__file__).with_name("lexicon.json")
 MODEL = "eleven_v4"
 SETTINGS = {"stability": 0.52}
+# Owner 2026-12-23: Joe "seems to be stressing everything too much"; he picked the directed read. The tag stands before every
+# paragraph (it is acted, never spoken). Tested on ep. 7: pitch 150 → 124 Hz, stresses per second down to the old narrator's level. Keep parts ≤ ~800
+# characters: in longer requests the direction fades and the heavy stressing comes back.
+# Never "soft-spoken" in it: the first word group of a paragraph came out whispered (owner heard it at once).
+TAG = "[low, warm, understated, calm and even]"
 GAP = 0.7
 PACE = {"paragraph": 0.40, "sentence": 0.22, "breath": 0.06}   # seconds added to the voice's own pauses (owner: "B")
 
@@ -200,8 +205,24 @@ def strip_tags(al: dict) -> dict:
 def lexicon(project: Path) -> dict:
     lex = json.loads(CHANNEL_LEXICON.read_text()) if CHANNEL_LEXICON.exists() else {}
     own = project / "vo" / "lexicon.json"
+    for f in sorted((project / "vo").glob("part*.txt")):
+        lex.update(scores(f.read_text()))
     lex.update(json.loads(own.read_text()) if own.exists() else {})
     return lex
+
+
+_N = "nil one two three four five six seven eight nine".split()
+_SCORE = re.compile(r"(?<![\d–.-])(\d)[–-](\d)(?![\d%–-]|\.\d| (?:years|months|weeks|days|times|per cent|million|billion))")
+
+
+def scores(text: str) -> dict:
+    """Football scores the British way (owner 2026-12-23): 3–2 is "three-two", never "three to two"; 0 is "nil"."""
+    return {m[0]: f"{_N[int(m[1])]}-{_N[int(m[2])]}" for m in _SCORE.finditer(text)}
+
+
+def direct(text: str) -> str:
+    """The channel's delivery tag before every paragraph that has none of its own."""
+    return "\n\n".join(p if p.lstrip().startswith("[") else f"{TAG} {p}" for p in re.split(r"\n\s*\n", text.strip()))
 
 
 def respell(text: str, lex: dict) -> str:
@@ -231,7 +252,7 @@ def main():
         wav, js = f.with_suffix(".wav"), f.with_suffix(".json")
         if not (want and n not in want) and (a.force or not rmp3.exists()):
             print("generating", f.name, len(f.read_text()), "chars")
-            text = respell(f.read_text().strip(), lex)
+            text = direct(respell(f.read_text().strip(), lex))
             r = tts(text)
             if rmp3.suffix == ".flac":                     # a whole new take replaces the spliced one
                 rmp3.unlink()

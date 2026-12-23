@@ -1,0 +1,55 @@
+{
+ "gap": 0.7,
+ "parts": [
+  {
+   "file": "vo/part1.wav",
+   "start": 0.0,
+   "dur": 78.333
+  },
+  {
+   "file": "vo/part2.wav",
+   "start": 79.033,
+   "dur": 98.068
+  },
+  {
+   "file": "vo/part3.wav",
+   "start": 177.801,
+   "dur": 86.182
+  },
+  {
+   "file": "vo/part4.wav",
+   "start": 264.683,
+   "dur": 79.256
+  },
+  {
+   "file": "vo/part5.wav",
+   "start": 344.638,
+   "dur": 85.965
+  },
+  {
+   "file": "vo/part6.wav",
+   "start": 431.303,
+   "dur": 97.173
+  },
+  {
+   "file": "vo/part7.wav",
+   "start": 529.176,
+   "dur": 94.115
+  },
+  {
+   "file": "vo/part8.wav",
+   "start": 623.991,
+   "dur": 86.08
+  },
+  {
+   "file": "vo/part9.wav",
+   "start": 710.771,
+   "dur": 95.624
+  },
+  {
+   "file": "vo/part10.wav",
+   "start": 807.095,
+   "dur": 78.177
+  }
+ ]
+}

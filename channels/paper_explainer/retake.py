@@ -19,7 +19,7 @@ from pathlib import Path
 
 import numpy as np
 
-from .voice import lexicon, respell, tts
+from .voice import direct, lexicon, respell, strip_tags, tts
 
 SR = 44100
 
@@ -60,7 +60,8 @@ def retake(project: Path, part: int, sentence: str) -> None:
     js, mp3, flac = raw / f"part{part}.json", raw / f"part{part}.mp3", raw / f"part{part}.flac"
     src = flac if flac.exists() else mp3
     rj = json.loads(js.read_text())
-    al = rj["alignments"]["alignment"]
+    tagged = rj.get("tagged") or "[" in "".join(rj["alignments"]["alignment"]["characters"])   # a directed take
+    al = strip_tags(rj["alignments"]["alignment"])
     ch, st, en = al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]
     text = "".join(ch)
     old_lex = {k: v for k, v in lex.items() if v in text}      # the respellings this take was read with
@@ -108,12 +109,14 @@ def retake(project: Path, part: int, sentence: str) -> None:
         p1 = (len(x) / SR, len(x) / SR)
     cut_b, old_off = (p1[0] + p1[1]) / 2, p1[0]
     # the new reading
-    r = tts(respell(sentence, lex))
+    r = tts(direct(respell(sentence, lex)) if tagged else respell(sentence, lex))
     with tempfile.NamedTemporaryFile(suffix=".mp3") as t:
         t.write(base64.b64decode(r["audio_base64"]))
         t.flush()
         y = _decode(t.name)
-    nal = r["alignment"]
+    nal = strip_tags(r["alignment"])
+    while nal["characters"] and nal["characters"][0].isspace():            # the space after the tag
+        nal = {**nal, **{k: nal[k][1:] for k in ("characters", "character_start_times_seconds", "character_end_times_seconds")}}
     ysil = _silences(y)
     on = ysil[0][1] if ysil and ysil[0][0] < 0.02 else 0.0
     off = ysil[-1][0] if ysil and ysil[-1][1] >= len(y) / SR - 0.02 else len(y) / SR
@@ -140,6 +143,7 @@ def retake(project: Path, part: int, sentence: str) -> None:
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
                     "-c:a", "flac", "-sample_fmt", "s32", str(flac)], input=z.astype(np.float32).tobytes(), check=True)
     rj["alignments"] = {"alignment": al2}
+    rj["tagged"] = tagged
     rj.setdefault("retakes", []).append(sentence)
     js.write_text(json.dumps(rj))
     if mp3.exists():
