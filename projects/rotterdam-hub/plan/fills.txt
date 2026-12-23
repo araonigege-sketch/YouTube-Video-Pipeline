@@ -100,7 +100,7 @@ In 2018, after a long | RN@5.7
 the Rhine fell to unusually | WA@7.5
 it was nearly impossible | WA@17.6
 The ocean hadn’t gone anywhere | ET@438
-Rotterdam could still handle | ET@474.65 | crop=[0.05, 0, 0.83, 0.83]
+Rotterdam could still handle | ET@474.65 | crop=[0.05, 0.04, 0.82, 0.82]
 But the river connecting them | pe27637305@3
 In August 2026, during another | VL@135.5
 Statistics Netherlands reported | RN@14.3

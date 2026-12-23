@@ -611,7 +611,7 @@ shots:
   - {at: "by around €250", src: "pd/yt_ptLfo8-d-RY.mp4", from: 262.0, move: "none"}
   - {at: "The factory hadn’t lost its", src: "pd/yt_ptLfo8-d-RY.mp4", from: 242.0, move: "none"}
   - {at: "The ocean hadn’t gone anywhere", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 438.0, move: "none"}
-  - {at: "Rotterdam could still handle", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0.05, 0, 0.83, 0.83], from: 474.65, move: "none"}
+  - {at: "Rotterdam could still handle", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0.05, 0.04, 0.82, 0.82], from: 474.65, move: "none"}
   - {at: "But the river connecting them", src: "broll/pe27637305.mp4", from: 3.0, move: "none"}
   - {at: "And it keeps happening", src: "broll/pe33598090.mp4", from: 14.0, move: "none", quick: true}
   - {at: "In August 2026, during another", src: "pd/yt_vlsO_LgLe54.mp4", crop: [0, 0.1, 0.86, 0.86], from: 135.5, move: "none"}
