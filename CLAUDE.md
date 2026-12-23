@@ -15,6 +15,11 @@ instructions, channels and decisions from earlier sessions. The owner's standard
 - **New look = model it on the owner's sample video.** Break the sample down (cut rhythm, shot types,
   captions, colour, music) into a channel folder, render a short test, get approval before a full episode.
 
+- **One full render per episode** (owner, 2026-12-23: ep10 took 8 h 20 min, over 2½ h of it avoidable; "not sustainable"). Every check runs before it
+  (`--check`, `compose --no-render`, `edge_flash`, `baked_dissolves`, `shot_edges` with every sheet looked at). Faults found afterwards are patched into the
+  delivery copy (`tools/share_copy.sh`), all in one go before its one encode; never a second full render. One download list per episode. Say up front how
+  long the render will take, and tell the owner at once if it slips.
+
 ## Two kinds of project
 
 ### A. Channel episodes (HyperFrames) — e.g. Joel's Notebook
