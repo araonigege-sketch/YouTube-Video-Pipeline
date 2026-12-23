@@ -1,44 +1,4 @@
 {
- "caland": {
-  "file": "caland.jpg",
-  "title": "Pieter Caland.jpg",
-  "license": "Public domain",
-  "artist": "Johannes (Bob) (J.) van Rhijn",
-  "date": "between 1860 and 1870date QS:P,+1850-00-",
-  "page": "https://commons.wikimedia.org/wiki/File:Pieter_Caland.jpg"
- },
- "caland_1876": {
-  "file": "caland_1876.jpg",
-  "title": "Portret van Pieter Caland, RP-F-F00714-DK.jpg",
-  "license": "CC0",
-  "artist": "Rijksmuseum",
-  "date": "1876",
-  "page": "https://commons.wikimedia.org/wiki/File:Portret_van_Pieter_Caland,_RP-F-F00714-DK.jpg"
- },
- "map_1857": {
-  "file": "map_1857.jpg",
-  "title": "Rotterdam en de nieuwe waterweg naar zee, 1857.jpg",
-  "license": "Public domain",
-  "artist": "Unknown authorUnknown author",
-  "date": "between 1857 and 1863date QS:P,+1850-00-",
-  "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_en_de_nieuwe_waterweg_naar_zee,_1857.jpg"
- },
- "map_1834": {
-  "file": "map_1834.jpg",
-  "title": "Kaart van de Rivier de Maas voor Rotterdam ter verklaring van het Ontwerp tot Indijking en Vergroting der Stad, 30 Augustus 1834.jpg",
-  "license": "CC0",
-  "artist": "Martinus Gijsbertus Beijerinck (1787-1854) en Pieter Caland",
-  "date": "1834",
-  "page": "https://commons.wikimedia.org/wiki/File:Kaart_van_de_Rivier_de_Maas_voor_Rotterdam_ter_verklaring_van_het_Ontwerp_tot_Indijking_en_Vergroting_der_Stad,_30_Augustus_1834.jpg"
- },
- "caland_dam": {
-  "file": "caland_dam.jpg",
-  "title": "Doorsnede HvH dam volgens Caland 1865.jpg",
-  "license": "Public domain",
-  "artist": "Pieter Caland",
-  "date": "1865",
-  "page": "https://commons.wikimedia.org/wiki/File:Doorsnede_HvH_dam_volgens_Caland_1865.jpg"
- },
  "bomb_laurens": {
   "file": "bomb_laurens.jpg",
   "title": "Rotterdam, Laurenskerk, na bombardement van mei 1940.jpg",
@@ -46,5 +6,213 @@
   "artist": "Unknown authorUnknown author",
   "date": "1940",
   "page": "https://commons.wikimedia.org/wiki/File:Rotterdam,_Laurenskerk,_na_bombardement_van_mei_1940.jpg"
+ },
+ "rhine_old": {
+  "file": "rhine_old.jpg",
+  "title": "Gezicht op de Rijn bij Reineck",
+  "license": "Public domain",
+  "artist": "Herman Saftleven (eigenhandig gesigneerd)",
+  "date": "1654",
+  "page": "https://id.rijksmuseum.nl/200107968"
+ },
+ "rhine_boat": {
+  "file": "rhine_boat.jpg",
+  "title": "Stoomboot op de Rijn aan de kade",
+  "license": "Public domain",
+  "artist": "David Vermeulen",
+  "date": "c. 1895 - c. 1905",
+  "page": "https://id.rijksmuseum.nl/200494526"
+ },
+ "mannheim_act": {
+  "file": "mannheim_act.jpg",
+  "title": "Kaart van de streek tussen Mannheim en Landau",
+  "license": "Public domain",
+  "artist": "Abraham Allard",
+  "date": "1701 - 1733",
+  "page": "https://id.rijksmuseum.nl/200627791"
+ },
+ "old_map": {
+  "file": "old_map.jpg",
+  "title": "Plattegrond van Rotterdam",
+  "license": "Public domain",
+  "artist": "Romeyn de Hooghe (mentioned on object)",
+  "date": "1694",
+  "page": "https://id.rijksmuseum.nl/200669118"
+ },
+ "old_city": {
+  "file": "old_city.jpg",
+  "title": "Toekomstvisie op rivier de Rotte in Rotterdam met spoorlijn",
+  "license": "Public domain",
+  "artist": "Jan Mesker (mentioned on object)",
+  "date": "1864",
+  "page": "https://id.rijksmuseum.nl/200674349"
+ },
+ "old_harbour": {
+  "file": "old_harbour.jpg",
+  "title": "Haven in Rotterdam in de zestiende eeuw",
+  "license": "Public domain",
+  "artist": "Hendrik Altmann (mentioned on object), Gebroeders J. en H. v",
+  "date": "1830 - 1863",
+  "page": "https://id.rijksmuseum.nl/200289350"
+ },
+ "voc_house": {
+  "file": "voc_house.jpg",
+  "title": "Gezicht op het Oost-Indisch Huis te Rotterdam",
+  "license": "Public domain",
+  "artist": "anoniem",
+  "date": "1710 - 1766",
+  "page": "https://id.rijksmuseum.nl/200715777"
+ },
+ "voc_ships": {
+  "file": "voc_ships.jpg",
+  "title": "Het oorlogsschip Brielle op de Maas voor Rotterdam",
+  "license": "Public domain",
+  "artist": "Ludolf Bakhuysen",
+  "date": "1689",
+  "page": "https://id.rijksmuseum.nl/200108176"
+ },
+ "harbour1858": {
+  "file": "harbour1858.jpg",
+  "title": "Gezicht op schepen en gebouwen in de Oude Haven te Rotterdam",
+  "license": "Public domain",
+  "artist": "Charles-Henri Plaut (mogelijk)",
+  "date": "1858",
+  "page": "https://id.rijksmuseum.nl/200605979"
+ },
+ "old_ships": {
+  "file": "old_ships.jpg",
+  "title": "Gezicht op de Maas bij Rotterdam",
+  "license": "Public domain",
+  "artist": "Cornelia Christina Johanna van Trigt-Hoevenaar (eigenhandig ",
+  "date": "1864 - 1910",
+  "page": "https://id.rijksmuseum.nl/200286661"
+ },
+ "port_1800s": {
+  "file": "port_1800s.jpg",
+  "title": "Gezicht op een haven met windmolens in Rotterdam, vermoedelijk het Boerengat",
+  "license": "Public domain",
+  "artist": "attributed to Adolphe Braun & Cie.",
+  "date": "c. 1870",
+  "page": "https://id.rijksmuseum.nl/200336799"
+ },
+ "caland": {
+  "file": "caland.jpg",
+  "title": "Portret van Pieter Caland",
+  "license": "Public domain",
+  "artist": "Maurits Verveer (mentioned on object)",
+  "date": "1876",
+  "page": "https://id.rijksmuseum.nl/200342396"
+ },
+ "coast1666": {
+  "file": "coast1666.jpg",
+  "title": "Afbeeldinge van de Maes van de stadt Rotterdam tot in zee, met de aengelege steden, en plaetsen, sanden, drooghten, en coersen, soo als die tegen woordigh bevaren wert",
+  "license": "Public domain",
+  "artist": "Joost van Geel",
+  "date": "1666",
+  "page": "https://id.rijksmuseum.nl/200674345"
+ },
+ "hoek1737": {
+  "file": "hoek1737.jpg",
+  "title": "Kaart van het kustgebied tussen Monster en Hoek van Holland",
+  "license": "Public domain",
+  "artist": "anoniem",
+  "date": "1737",
+  "page": "https://id.rijksmuseum.nl/200666770"
+ },
+ "rijnhaven1902": {
+  "file": "rijnhaven1902.jpg",
+  "title": "Toegang tot de Rijnhaven, Rotterdam",
+  "license": "Public domain",
+  "artist": "anoniem",
+  "date": "c. 1902 - in or before 1907",
+  "page": "https://id.rijksmuseum.nl/200412558"
+ },
+ "rijnhaven1910": {
+  "file": "rijnhaven1910.jpg",
+  "title": "Rotterdam - Rijnhaven",
+  "license": "Public domain",
+  "artist": "anoniem",
+  "date": "1910",
+  "page": "https://id.rijksmuseum.nl/200791609"
+ },
+ "westland": {
+  "file": "westland.jpg",
+  "title": "Stoomschip Westland vlak voor het lossen in de haven van Rotterdam",
+  "license": "Public domain",
+  "artist": "anoniem",
+  "date": "c. 1902 - in or before 1907",
+  "page": "https://id.rijksmuseum.nl/200412566"
+ },
+ "bridge1877": {
+  "file": "bridge1877.jpg",
+  "title": "Spoorbrug over de Maas bij Rotterdam, gezien vanaf het Oude Hoofdplein",
+  "license": "Public domain",
+  "artist": "Johann Georg Hameter (mentioned on object)",
+  "date": "1877",
+  "page": "https://id.rijksmuseum.nl/200180144"
+ },
+ "bomb_fire": {
+  "file": "bomb_fire.jpg",
+  "title": "Rotterdam na het bombardement",
+  "license": "Public domain",
+  "artist": "anoniem",
+  "date": "1940 - 1945",
+  "page": "https://id.rijksmuseum.nl/200767523"
+ },
+ "bomb_smoke": {
+  "file": "bomb_smoke.jpg",
+  "title": "Rotterdam na het bombardement",
+  "license": "Public domain",
+  "artist": "anoniem",
+  "date": "1940 - 1945",
+  "page": "https://id.rijksmuseum.nl/200767523"
+ },
+ "bomb_air": {
+  "file": "bomb_air.jpg",
+  "title": "Blussen van brand, na het bombardement, in de Infirmerstraat te Rotterdam",
+  "license": "Public domain",
+  "artist": "attributed to J. Nolte",
+  "date": "c. 1940-05-14",
+  "page": "https://id.rijksmuseum.nl/200336879"
+ },
+ "bomb_ruin1": {
+  "file": "bomb_ruin1.jpg",
+  "title": "Rotterdam na het bombardement",
+  "license": "Public domain",
+  "artist": "anoniem",
+  "date": "1940",
+  "page": "https://id.rijksmuseum.nl/200780211"
+ },
+ "bomb_ruin2": {
+  "file": "bomb_ruin2.jpg",
+  "title": "Ruïnes van Rotterdam na het bombardement",
+  "license": "Public domain",
+  "artist": "anoniem",
+  "date": "1940-05",
+  "page": "https://id.rijksmuseum.nl/200544650"
+ },
+ "bomb_wijnhaven": {
+  "file": "bomb_wijnhaven.jpg",
+  "title": "Ruïnes van Rotterdam na het bombardement",
+  "license": "Public domain",
+  "artist": "anoniem",
+  "date": "1940-05",
+  "page": "https://id.rijksmuseum.nl/200544650"
+ },
+ "bomb_year": {
+  "file": "bomb_year.jpg",
+  "title": "Rotterdam een jaar na het bombardement",
+  "license": "Public domain",
+  "artist": "anoniem",
+  "date": "1941-05-15",
+  "page": "https://id.rijksmuseum.nl/200490172"
+ },
+ "port_1945a": {
+  "file": "port_1945a.jpg",
+  "title": "Haven verwoest door de oorlog",
+  "license": "Public domain",
+  "artist": "Emmy Eugenie Andriesse (mentioned on object)",
+  "date": "1940 - 1950",
+  "page": "https://id.rijksmuseum.nl/200328765"
  }
 }

@@ -1,0 +1,27 @@
+# slot name | Rijksmuseum id | file in scratch | crop x0 y0 x1 y1 (fractions) | grey?
+rhine_old | 200107968 | rhine_reineck | 0.004 0.006 0.996 0.99
+rhine_boat | 200494526 | rhine_boat | .165 .045 .82 .75
+mannheim_act | 200627791 | mannheim_map | .19 .195 .738 .81
+old_map | 200669118 | old_map | .06 .065 .93 .905
+old_city | 200674349 | rotte | .256 .288 .78 .722
+old_harbour | 200289350 | old_harbour | .108 .15 .864 .81
+voc_house | 200715777 | voc_house | .247 .18 .75 .68
+voc_ships | 200108176 | voc_ships | .004 .006 .996 .985
+harbour1858 | 200605979 | harbour1858 | .085 .10 .49 .90
+old_ships | 200286661 | maas_ships | .105 .105 .87 .865
+port_1800s | 200336799 | boerengat | .375 .158 .84 .855
+caland | 200342396 | caland | .35 .17 .705 .77 | grey
+coast1666 | 200674345 | coast1666 | .24 .078 .746 .9
+hoek1737 | 200666770 | hoek1737 | .055 .07 .95 .92
+rijnhaven1902 | 200412558 | rijnhaven1902 | .19 .182 .75 .70
+rijnhaven1910 | 200791609 | rijnhaven1910 | .035 .2 .965 .96
+westland | 200412566 | westland | .172 .208 .732 .72
+bridge1877 | 200180144 | bridge1877 | .033 .195 .96 .795
+bomb_fire | 200767523 | album_a | .156 .115 .437 .325
+bomb_smoke | 200767523 | album_a | .705 .505 .885 .82
+bomb_air | 200336879 | bomb_fire | .06 .055 .93 .90
+bomb_ruin1 | 200780211 | album_b | .45 .605 .815 .9
+bomb_ruin2 | 200544650 | album_c | .676 .14 .95 .35
+bomb_wijnhaven | 200544650 | album_c | .417 .422 .686 .615
+bomb_year | 200490172 | bomb_year | .085 .30 .905 .885
+port_1945a | 200328765 | port_1945 | .18 .118 .885 .68

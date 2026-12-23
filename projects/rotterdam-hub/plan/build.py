@@ -49,6 +49,10 @@ if __name__=='__main__':
             if src.startswith('C:'): n,_,ti=src[2:].partition(' '); s.update(page='chapter',n=int(n),title=ti)
             elif src.startswith('A:'):
                 f=[x for x in glob.glob(str(P/'media/archive'/(src[2:]+'.*')))]
+                if f:
+                    from PIL import Image
+                    try: Image.open(f[0]).verify()
+                    except Exception: f=[]                       # a refusal page saved as .jpg is not a photo
                 if not f: miss.append((round(t,1),src)); continue
                 s.update(page='photo',src='archive/'+Path(f[0]).name,zoom=0.05)
             else:
