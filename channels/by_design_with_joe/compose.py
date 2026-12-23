@@ -25,7 +25,7 @@ Owner rules enforced here: hard cuts only, no SFX, no subtitles, no clip used mo
 warns unless the shot carries `reuse: <why it fits this line too>`)
 (`check` also warns on shots longer than retention.max_shot outside pages), like & subscribe at the end.
 
-  python -m channels.by_design_with_joe.compose <project_dir> [--check | --no-render | --remix]
+  python -m channels.by_design_with_joe.compose <project_dir> [--check | --no-render | --master | --hyperframes]
 """
 from __future__ import annotations
 
@@ -284,8 +284,9 @@ def build_base(P: Path, edit, ch, words, log=print) -> tuple[Path, list[dict]]:
     (out / "list.txt").write_text("\n".join(lines) + "\n")
     base = P / "build/hf/assets/base.mp4"
     base.parent.mkdir(parents=True, exist_ok=True)
-    ffmpeg(["-f", "concat", "-safe", "0", "-i", out / "list.txt", "-c", "copy", base])
-    log(f"base: {len(shots)} shots, {duration(base):.2f}s")
+    if "--hyperframes" in sys.argv:                  # only the old renderer plays one joined file; fastrender uses the clips
+        ffmpeg(["-f", "concat", "-safe", "0", "-i", out / "list.txt", "-c", "copy", base])
+    log(f"base: {len(shots)} shots, {shots[-1]['f1'] / fps:.2f}s")
     return base, shots
 
 
@@ -798,7 +799,8 @@ def run(P: Path, do_render=True, log=print) -> Path:
     _, shots = build_base(P, edit, ch, words, log)
     _, dips = build_overlay(P, edit, ch, words, shots, log)
     a, b = edit["range"]
-    out = P / "out" / f"{P.name}_{int(a)}-{int(b)}s.mp4"
+    full = b - a > 300                               # a full episode is not joined into a 2.5 GB master:
+    out = P / "out" / f"{P.name}_{int(a)}-{int(b)}s.mp4"         # pipeline.deliver encodes straight from the shots
     if not do_render or "--hyperframes" in sys.argv:
         build_audio(P, ep, edit, ch, dips, log)
         if not do_render:
@@ -810,8 +812,8 @@ def run(P: Path, do_render=True, log=print) -> Path:
         from pipeline import fastrender
         with ThreadPoolExecutor(1) as ex:          # the sound mixes (one CPU, ~2.5 min) while the graphics are drawn
             sound = ex.submit(build_audio, P, ep, edit, ch, dips, log)
-            fastrender.render(P / "build/hf", shots, out, fps=ch["fps"], log=log, sound=sound)
-    log(f"rendered {out}")
+            fastrender.render(P / "build/hf", shots, out, fps=ch["fps"], log=log, sound=sound, join=not full or "--master" in sys.argv)
+    log(f"rendered {P.name}")
     return out
 
 

@@ -134,7 +134,8 @@ def p_map(c, s, t0, t1):
         routes[str(k)] = [pl[x] if isinstance(x, str) else x for x in r["legs"]]
     req = {"topo": s.get("topo", "world-atlas/land-50m.json"), "object": s.get("object", "land"),
            "projection": s.get("projection", "mercator"), "fit": s.get("fit"), "box": box, "rotate": s.get("rotate"),
-           "parallels": s.get("parallels"), "points": pl, "routes": routes, "step": s.get("step", 1.0)}
+           "parallels": s.get("parallels"), "points": pl, "routes": routes, "step": s.get("step", 1.0),
+           "keep": [[-500, -500], [2420, 1580]]}          # page pixels plus a wide margin for the camera
     g = geo(req)
     land = " ".join(g["shapes"])
     wipe = f"{sh.gid}wipe"

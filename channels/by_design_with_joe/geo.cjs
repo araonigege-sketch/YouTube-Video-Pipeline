@@ -24,6 +24,8 @@ if (req.fit) {
 } else {
   proj.fitExtent([[bx, by], [bx + bw, by + bh]], feat);
 }
+// Keep only what can come on screen: a detailed map otherwise carries the whole world's coast and every frame redraws it.
+if (req.keep) proj.clipExtent(req.keep);
 const gp = d3.geoPath(proj).digits(1);
 const clip = req.clip !== false;
 const shapes = [];
