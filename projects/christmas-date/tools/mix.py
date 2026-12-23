@@ -3,7 +3,7 @@ MUSIC / FX: how far (dB) the bed and the effects sit under the voice while he sp
 import numpy as np,subprocess,json,re
 from pathlib import Path
 from scipy.signal import lfilter
-MUSIC,FX=24.0,24.0
+MUSIC,FX=24.0,26.0
 R=Path(__file__).resolve().parents[1]; A=R/'audio'; SR=48000; TL=json.load(open(R/'film/words.json')); OFF=TL['off']; DUR=TL['dur']; N=int(SR*DUR); db=lambda g:10**(g/20); L=lambda x:round(float(20*np.log10(x)),1)
 mus=np.load(A/'mus.npy',mmap_mode='r'); fx=np.load(A/'fx.npy',mmap_mode='r'); v=np.zeros(N,'f4'); lv=[]
 for i,o in enumerate(OFF):

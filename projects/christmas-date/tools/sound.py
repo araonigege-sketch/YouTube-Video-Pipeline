@@ -1,6 +1,6 @@
 """Original score + synthesized effects + mix for the whole film. No outside recordings. -> audio/mix.wav (voice, ducked music, sfx), -14 LUFS.
-MUSIC / FX: how far (dB) the bed and the effects sit under the voice while he speaks."""
-MUSIC,FX=24.0,24.0
+Levels are set in tools/mix.py."""
+
 import numpy as np,subprocess,json,functools,re
 from pathlib import Path
 from scipy.signal import butter,sosfilt,lfilter,oaconvolve
