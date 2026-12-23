@@ -57,11 +57,11 @@ to other ports in the region | HULL@72.5
 When space got tight | Y:barge/truck loading
 moving between the port and | pe27468746@4
 Terminals are now expanding | Y:APM MV2 expansion
-November 2026, APM Terminals | APMX@34.97
-announced plans for | APMT@417
-another expansion at Maasvlakte 2 | Y:APM 3 | hold=one thought, a few frames over the limit
-equivalent to about 1.4 | APMX@40
-still subject to approval | APMX@31.1
+November 2026, APM Terminals | APMX@35.25
+authority announced | APMT@417
+expansion at Maasvlakte 2 | Y:APM 3
+equivalent to about 1.4 | APMX@40.42
+containers, still subject | APMX@31.04
 Then there’s the bigger challenge | ET@84.5
 Much of Rotterdam’s success was built | ET@730
 refining and heavy industry | ET@88

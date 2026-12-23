@@ -96,6 +96,8 @@ projects/<slug>/
   `tools/edge_flash.py <project>` catches stray first/last frames. Watch for burnt-in captions: shift past them.
   Before the full render also run `tools/baked_dissolves.py <project>` and look at each suspect: ep10 had 13 shots with a dissolve
   or a neighbouring scene's frame baked in after the other two checks passed. After changing a crop, look at the clip's LAST frame too.
+  Then `compose --no-render` and `tools/shot_edges.py <project> <folder>`: look at every sheet BEFORE the full render (ep10's scans missed a burnt-in
+  subtitle, a name bar and half-faded dissolves). A late fix to a few shots needs no full re-render: `tools/share_copy.sh` takes patches (see its header).
 
 ## Layout
 - `pipeline/`: core: words.py (phrase→time), hf.py (HyperFrames builder + render), align/, mix.py,

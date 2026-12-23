@@ -29,7 +29,7 @@ Here’s a clue | RWG@87.35
 A great seaport handles ships | MSC@12
 Barges can load large numbers | MANN@203 | crop=[0,0.05,0.9,0.9]
 In June 2007, the Netherlands | BETU@17
-a railway built just for freight | BETU2@15.1
+a railway built just for freight | BETU2@15.35
 running about 99 miles from | CAB@18
 to the German border | CAB@39
 On that line, cargo trains | BETU@178
@@ -61,7 +61,7 @@ Europe Container Terminals | ECT@27.25
 In 1993, it opened what | ECT@90
 world’s first automated container terminal | ECT@40.5
 So, its container business | ET@800.7
-that was already enormous | ET@101
+that was already enormous | ET@101.45
 roughly 79 feet | ET@391
 and no locks to pass | WHN@49.5
 to inland terminals | VL@27
@@ -100,7 +100,7 @@ In 2018, after a long | RN@5.7
 the Rhine fell to unusually | WA@7.5
 it was nearly impossible | WA@17.6
 The ocean hadn’t gone anywhere | ET@438
-Rotterdam could still handle | ET@474.65
+Rotterdam could still handle | ET@474.65 | crop=[0.05, 0, 0.83, 0.83]
 But the river connecting them | pe27637305@3
 In August 2026, during another | VL@135.5
 Statistics Netherlands reported | RN@14.3
@@ -110,7 +110,7 @@ And customers can switch ports | MSC@33
 There wasn’t enough room | ET@512.2
 and all the containers simply | ET@1151.4
 When space got tight | VL@118
-another expansion at Maasvlakte 2 | APMX@19.15
+expansion at Maasvlakte 2 | APMX@19.32
 a huge piece of the port’s | ET@766.95
 Getting them to Rotterdam | ZG@180.65
 Ports, rivers, railways | ECT@57.45

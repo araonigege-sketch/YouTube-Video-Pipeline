@@ -4,7 +4,7 @@ So, it did what the Dutch | pe32156431@5
 It made new land | pe39979462@32
 The first Maasvlakte was built | A:maasvlakte1
 in the 1960s and early | F:europoort67@22.2
-Then, in 2008, work began | APMT@13
+Then, in 2008, work began | APMT@11.5
 on Maasvlakte 2 | APMT@42.93
 - | P:land
 In the first phase alone | Y:Boskalis sand spraying (rainbowing)

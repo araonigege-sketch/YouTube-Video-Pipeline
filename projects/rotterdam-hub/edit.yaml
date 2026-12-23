@@ -220,7 +220,7 @@ shots:
   - {at: "In 1993, it opened what", src: "pd/yt_Tw526rXhF_I.mp4", from: 90.0, move: "none", reuse: "the same flight over ECT, seconds later"}
   - {at: "world’s first automated container terminal", src: "pd/yt_Tw526rXhF_I.mp4", from: 40.5, move: "none"}
   - {at: "So, its container business", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 800.7, move: "none"}
-  - {at: "that was already enormous", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 101.0, move: "none"}
+  - {at: "that was already enormous", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 101.45, move: "none"}
   - {at: "Every time the shipping industry", src: "pd/yt_imS8cU4yvd0.mp4", from: 43.5, move: "none"}
   - {at: "Rotterdam found a way", src: "pd/yt_mn0cA7B9uBg.mp4", from: 22.0, move: "none"}
   - {at: "The Fairland carried 226", page: "photo", src: "archive/fairland.jpg", zoom: 0.05, reuse: "the same ship named again"}
@@ -253,7 +253,7 @@ shots:
   - {at: "It made new land", src: "broll/pe39979462.mp4", from: 32.0, move: "none"}
   - {at: "The first Maasvlakte was built", page: "photo", src: "archive/maasvlakte1.jpg", zoom: 0.05}
   - {at: "in the 1960s and early", src: "pd/europoort67.mp4", box: true, from: 22.2, move: "none"}
-  - {at: "Then, in 2008, work began", src: "pd/yt_uLf0m3ucV3M.mp4", crop: [0.11, 0, 0.78, 0.78], from: 13.0, move: "none"}
+  - {at: "Then, in 2008, work began", src: "pd/yt_uLf0m3ucV3M.mp4", crop: [0.11, 0, 0.78, 0.78], from: 11.5, move: "none"}
   - {at: "on Maasvlakte 2", src: "pd/yt_uLf0m3ucV3M.mp4", crop: [0.11, 0, 0.78, 0.78], from: 42.93, move: "none"}
   - {at: Where the sea had been, page: illus, name: p_land, a_sea: 17 meters deep, a_ship: dredging ships sprayed, a_sand: until new ground, a_up: 'five meters, or'}
   - {at: "In the first phase alone", src: "broll/pe13368021.mp4", from: 6.0, move: "none"}
@@ -298,7 +298,7 @@ shots:
   - {at: A truck usually carries, page: illus, name: p_queue, a_truck: 0.2, a_one: one forty-foot, a_two: or two twenty-foot, a_barge: A big Rhine container barge, a_off: a long line of trucks}
   - {at: "The second highway is rail", src: "broll/pe41525402.mp4", from: 2.0, move: "none"}
   - {at: "In June 2007, the Netherlands", src: "pd/yt_KBaziA_tTpE.mp4", from: 17.0, move: "none"}
-  - {at: "a railway built just for freight", src: "pd/yt_1LHf34gRbc8.mp4", from: 15.1, move: "none"}
+  - {at: "a railway built just for freight", src: "pd/yt_1LHf34gRbc8.mp4", from: 15.35, move: "none"}
   - {at: "running about 99 miles from", src: "pd/yt_mO-lKk3Lsn4.mp4", crop: [0.06, 0, 0.88, 0.88], from: 18.0, move: "none"}
   - {at: "to the German border", src: "pd/yt_mO-lKk3Lsn4.mp4", crop: [0.06, 0, 0.88, 0.88], from: 39.0, move: "none", quick: true}
   - {at: "On that line, cargo trains", src: "pd/yt_KBaziA_tTpE.mp4", from: 178.0, move: "none"}
@@ -611,7 +611,7 @@ shots:
   - {at: "by around €250", src: "pd/yt_ptLfo8-d-RY.mp4", from: 262.0, move: "none"}
   - {at: "The factory hadn’t lost its", src: "pd/yt_ptLfo8-d-RY.mp4", from: 242.0, move: "none"}
   - {at: "The ocean hadn’t gone anywhere", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 438.0, move: "none"}
-  - {at: "Rotterdam could still handle", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 474.65, move: "none"}
+  - {at: "Rotterdam could still handle", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0.05, 0, 0.83, 0.83], from: 474.65, move: "none"}
   - {at: "But the river connecting them", src: "broll/pe27637305.mp4", from: 3.0, move: "none"}
   - {at: "And it keeps happening", src: "broll/pe33598090.mp4", from: 14.0, move: "none", quick: true}
   - {at: "In August 2026, during another", src: "pd/yt_vlsO_LgLe54.mp4", crop: [0, 0.1, 0.86, 0.86], from: 135.5, move: "none"}
@@ -658,13 +658,13 @@ shots:
     - {t: Hinterland, v: +12%, up: true, a: while its hinterland, ra: almost 12%}
   - {at: "When space got tight", src: "pd/yt_vlsO_LgLe54.mp4", crop: [0, 0.1, 0.86, 0.86], from: 118.0, move: "none"}
   - {at: "moving between the port and", src: "broll/pe27468746.mp4", from: 4.0, move: "none"}
-  - {at: "Terminals are now expanding", src: "pd/yt_qI1MXIsg-KM.mp4", from: 10.25, move: "none"}
-  - {at: "November 2026, APM Terminals", src: "pd/yt_qI1MXIsg-KM.mp4", from: 34.97, move: "none"}
-  - {at: "announced plans for", src: "pd/yt_uLf0m3ucV3M.mp4", crop: [0.11, 0, 0.78, 0.78], from: 417.0, move: "none", quick: true}
-  - {at: "another expansion at Maasvlakte 2", src: "pd/yt_qI1MXIsg-KM.mp4", from: 19.15, move: "none", hold: "one thought, a few frames over the limit"}
-  - {at: "equivalent to about 1.4", src: "pd/yt_qI1MXIsg-KM.mp4", from: 40.0, move: "none"}
-  - {at: "still subject to approval", src: "pd/yt_qI1MXIsg-KM.mp4", from: 31.1, move: "none"}
-  - {at: "Then there’s the bigger challenge", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 94.0, move: "none"}
+  - {at: "Terminals are now expanding", src: "pd/yt_qI1MXIsg-KM.mp4", crop: [0.01, 0.01, 0.98, 0.98], from: 10.25, move: "none"}
+  - {at: "November 2026, APM Terminals", src: "pd/yt_qI1MXIsg-KM.mp4", crop: [0.01, 0.01, 0.98, 0.98], from: 35.25, move: "none"}
+  - {at: "authority announced", src: "pd/yt_uLf0m3ucV3M.mp4", crop: [0.11, 0, 0.78, 0.78], from: 417.0, move: "none"}
+  - {at: "expansion at Maasvlakte 2", src: "pd/yt_qI1MXIsg-KM.mp4", crop: [0.01, 0.01, 0.98, 0.98], from: 19.32, move: "none"}
+  - {at: "equivalent to about 1.4", src: "pd/yt_qI1MXIsg-KM.mp4", crop: [0.01, 0.01, 0.98, 0.98], from: 40.42, move: "none"}
+  - {at: "containers, still subject", src: "pd/yt_qI1MXIsg-KM.mp4", crop: [0.01, 0.01, 0.98, 0.98], from: 31.04, move: "none"}
+  - {at: "Then there’s the bigger challenge", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 791.1, move: "none"}
   - {at: "Much of Rotterdam’s success was built", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 730.0, move: "none"}
   - {at: "refining and heavy industry", src: "pd/yt_qDwUA7gYpWs.mp4", crop: [0, 0, 0.88, 0.88], from: 88.0, move: "none"}
   - {at: "and European industry is under", src: "broll/pe6110513.mp4", from: 70.0, move: "none", reuse: "the ironworks, later in the take"}
