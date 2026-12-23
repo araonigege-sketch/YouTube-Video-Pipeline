@@ -30,6 +30,8 @@ warns unless the shot carries `reuse: <why it fits this line too>`)
 from __future__ import annotations
 
 import html
+import math
+import subprocess
 
 from channels.by_design_with_joe.typo import esc
 import json
@@ -128,20 +130,102 @@ def _motion(move: str, ch, secs: float) -> str:
     return "null"
 
 
+def _src_fps(src: Path) -> float:
+    if src not in _FPS:
+        r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=avg_frame_rate",
+                            "-of", "csv=p=0", str(src)], capture_output=True, text=True).stdout.strip().strip(",")
+        a, _, b = r.partition("/")
+        try:
+            _FPS[src] = float(a) / float(b or 1)
+        except (ValueError, ZeroDivisionError):
+            _FPS[src] = 0.0
+    return _FPS[src]
+
+
+_FPS: dict[Path, float] = {}
+
+
+def conform(src_fps: float, speed: float, fps: int) -> tuple[float, int]:
+    """Judder-free playback: the speed nearest to the one asked for at which every output frame is a new source frame,
+    evenly spaced (25 fps → 1.2x, 24 → 1.25x, 50 → 0.6x or 1.2x, 60 → 0.5x or 1x). Returns (speed, step); step 0 = none fits.
+    Ep9 played 311 of 365 shots at uneven cadence (25 → 30 fps repeats every fifth frame; slowed clips stutter)."""
+    if not 10 < src_fps < 250:
+        return speed, 0
+    best = min(range(1, 9), key=lambda k: abs(math.log(k * fps / src_fps / speed)))
+    v = best * fps / src_fps
+    return (v, best) if 0.5 <= v / speed <= 1.3 else (speed, 0)
+
+
+def played_speed(P: Path, s: dict, fps: int) -> float:
+    """The speed a footage shot really plays at (after judder-free conforming)."""
+    sp = float(s.get("speed", 1.0))
+    src = P / "media" / str(s.get("src"))
+    if s.get("real") or not src.exists():
+        return sp
+    v, step = conform(_src_fps(src), sp, fps)
+    return v if step else sp
+
+
+def _match(src: Path, start: float, need: float, crop) -> str:
+    """Shot matching: gentle exposure, contrast and colour correction toward a common level, from three frames of the
+    part of the clip that is used. Night, black-and-white and already balanced shots are left (nearly) alone."""
+    from PIL import Image
+    ys, lo, hi, sat = [], [], [], []
+    for k in (0.15, 0.5, 0.85):
+        cf = f"crop=iw*{crop[2]}:ih*{crop[3]}:iw*{crop[0]}:ih*{crop[1]}," if crop else ""
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{start + need * k:.3f}", "-i", str(src), "-frames:v", "1",
+                              "-vf", cf + "scale=96:54", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
+        if len(raw) != 96 * 54 * 3:
+            continue
+        im = Image.frombytes("RGB", (96, 54), raw)
+        y = sorted(im.convert("L").getdata())
+        ys.append(sum(y) / len(y))
+        lo.append(y[len(y) // 50])
+        hi.append(y[-len(y) // 50])
+        sat.append(sum(max(p) - min(p) for p in im.getdata()) / len(y))
+    if not ys:
+        return ""
+    m, L, H, s = (sum(v) / len(v) for v in (ys, lo, hi, sat))
+    if m < 62:                                       # night or deliberately dark
+        return ""
+    clamp = lambda v, a, b: max(a, min(b, v))  # noqa: E731
+    # half-way toward a mid level of ~112, so daylight stays daylight
+    gamma = clamp(1 + 0.5 * (math.log(m / 255) / math.log(112 / 255) - 1), 0.86, 1.2)
+    contrast = clamp(1 + 0.35 * (175 - (H - L)) / 175, 1.0, 1.14)
+    satur = 1.0 if s < 6 else clamp(1 + 0.4 * (52 - s) / 52, 0.88, 1.2)
+    return f",eq=gamma={gamma:.3f}:contrast={contrast:.3f}:saturation={satur:.3f}"
+
+
 def _footage(P: Path, s: dict, n: int, fps: int, ch, clip: Path, width=1920):
     src = P / "media" / s["src"] if not str(s["src"]).startswith("/") else Path(s["src"])
     if not src.exists():
         raise PipelineError(f"missing footage {src}")
     speed = float(s.get("speed", 1.0))
     secs = n / fps
-    need = secs * speed
     start = float(s.get("from", 0.0))
     d = duration(src)
+    rate = _src_fps(src)
+    step = 0
+    if not s.get("real"):                            # `real: true` keeps exact speed (someone talking to camera)
+        v, step = conform(rate, speed, fps)
+        if step and start + secs * v > d - 0.05 and secs * v > d - 0.1:
+            v, step = conform(rate, min(speed, (d - 0.1) / secs) * 0.75, fps)     # short clip: next slower clean speed
+            if step and secs * v > d - 0.05:
+                step = 0
+        speed = v if step else speed
+    need = secs * speed
     if start + need > d - 0.05:                      # never loop: start earlier, then slow down a little
         start = max(0.0, d - need - 0.05)
         if d - 0.05 < need:
-            speed = max(0.6, (d - 0.1) / secs)
-    pts = f"setpts={1 / speed:.4f}*PTS," if abs(speed - 1) > 0.01 else ""
+            speed, step = max(0.6, (d - 0.1) / secs), 0
+    if step:
+        pick = f"select='not(mod(n,{step}))'," if step > 1 else ""
+        pts = f"fps={rate:.5f},{pick}setpts=N/({fps}*TB),"
+    elif s.get("real") and abs(rate - fps) > 0.1 and rate < 49:
+        pts = f"minterpolate=fps={fps}:mi_mode=mci:mc_mode=aobmc:vsbmc=1,"
+    else:
+        pts = f"setpts={1 / speed:.4f}*PTS," if abs(speed - 1) > 0.01 else ""
+    match = "" if s.get("match") is False or s.get("look") or s.get("box") else _match(src, start, need, s.get("crop"))
     if s.get("crop"):                                # crop: [x, y, w, h] as 0–1 fractions (burned-in labels, window frames)
         cx, cy, cw, ch_ = s["crop"]
         pts += f"crop=trunc(iw*{cw}/2)*2:trunc(ih*{ch_}/2)*2:iw*{cx}:ih*{cy},"
@@ -157,7 +241,7 @@ def _footage(P: Path, s: dict, n: int, fps: int, ch, clip: Path, width=1920):
     look = (",eq=brightness=-0.1:saturation=0.55:gamma=0.9:contrast=1.06,colorbalance=rs=-0.12:gs=-0.02:bs=0.16:rm=-0.06:bm=0.1"
             ",vignette=angle=0.62") if s.get("look") == "night" else ""
     # tpad: if a source still runs short, hold its last frame so the timeline can never drift
-    vf = f"{pts}fps={fps},{fit},{mv},{_grade(ch)}{look}{tail},tpad=stop_mode=clone:stop_duration=30,setsar=1,format=yuv420p"
+    vf = f"{pts}fps={fps},{fit},{mv}{match},{_grade(ch)}{look}{tail},tpad=stop_mode=clone:stop_duration=30,setsar=1,format=yuv420p"
     if s.get("box") and width == 1920:
         # news footage (owner: boxed, never full-screen): the clip in a framed window over a blurred, darkened copy
         bw, bh = 1400, 788
@@ -165,7 +249,7 @@ def _footage(P: Path, s: dict, n: int, fps: int, ch, clip: Path, width=1920):
               f"[a]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,boxblur=28:2,eq=brightness=-0.22:saturation=0.8[bg];"
               f"[b]scale={bw}:{bh}:force_original_aspect_ratio=decrease:flags=lanczos,eq=contrast=1.08:saturation=1.05,"
               f"pad=iw+6:ih+6:3:3:color=0xE8E6E1[fg];"
-              f"[bg][fg]overlay=(W-w)/2:(H-h)/2-20,tpad=stop_mode=clone:stop_duration=30,setsar=1,format=yuv420p")
+              f"[bg][fg]overlay=(W-w)/2:(H-h)/2,tpad=stop_mode=clone:stop_duration=30,setsar=1,format=yuv420p")
         ffmpeg(["-ss", f"{start:.3f}", "-i", src, "-filter_complex", vf, "-frames:v", n, "-an", "-c:v", "libx264", "-preset",
                 "veryfast", "-crf", "14", "-r", fps, clip])
         return
@@ -185,7 +269,7 @@ def build_base(P: Path, edit, ch, words, log=print) -> tuple[Path, list[dict]]:
             raise PipelineError(f"shot {i} ({s['at']!r}) has no duration")
         clip = out / f"s{i:03d}.mp4"
         key = short_hash(s.get("src"), s.get("from"), s.get("move"), s.get("speed"), s.get("page"), n, ch["grade"],
-                         ch["motion"], "v2", s.get("look"), s.get("box"), s.get("crop"))
+                         ch["motion"], "v3", s.get("look"), s.get("box"), s.get("crop"), s.get("real"), s.get("match"), s.get("bg"))
         kf = clip.with_suffix(".key")
         if not (clip.exists() and kf.exists() and kf.read_text() == key):
             if s.get("page") == "split":
@@ -624,7 +708,7 @@ def check(P: Path, log=print) -> int:
         segs = reels.get(Path(key).name) if key.startswith("pd/") else None
         if segs:
             a = float(s.get("from", 0))
-            b = a + (s["t1"] - s["t0"]) * float(s.get("speed", 1.0))
+            b = a + (s["t1"] - s["t0"]) * (float(s.get("speed", 1.0)) if s.get("page") else played_speed(P, s, ch["fps"]))
             seg = next((k for k, g in enumerate(segs) if g["s"] - 0.05 <= a < g["e"]), None)
             if seg is None or b > segs[seg]["e"] + 0.05:
                 log(f"!  {s['t0']:7.2f}s  {key} from {a:.1f} to {b:.1f} crosses a scene cut in the reel")
@@ -679,6 +763,15 @@ def check(P: Path, log=print) -> int:
         if s.get("page"):
             continue
         foot += d
+        src = P / "media" / s["src"]
+        if src.exists():
+            v, L = played_speed(P, s, ch["fps"]), duration(src)
+            if float(s.get("from", 0)) + d * v > L + 0.15:
+                log(f"!  {s['t0']:7.2f}s  {s['src']} is {L:.1f}s long: needs {d * v:.1f}s from {s.get('from', 0)} — it would start earlier or slow down")
+                warn += 1
+        else:
+            log(f"!  {s['t0']:7.2f}s  {s['src']} is not downloaded")
+            warn += 1
         if d > r["max_shot"] and not s.get("hold"):
             log(f"!  {s['t0']:7.2f}s  {d:4.1f}s shot ({s['src']}) — longer than {r['max_shot']}s (add `hold: reason` to keep)")
             warn += 1

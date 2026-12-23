@@ -14,7 +14,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from PIL import Image, ImageDraw  # noqa: E402
 
-from channels.by_design_with_joe.compose import load, plan_shots  # noqa: E402
+from channels.by_design_with_joe.compose import load, plan_shots, played_speed  # noqa: E402
 
 P, OUT = Path(sys.argv[1]), sys.argv[2]
 ep, edit, ch, words = load(P)
@@ -43,7 +43,7 @@ for s in shots:
             lab += " MISSING"
     elif s.get("src"):
         f = float(s.get("from", 0))
-        d = (s["t1"] - s["t0"]) * float(s.get("speed", 1))
+        d = (s["t1"] - s["t0"]) * played_speed(P, s, ch["fps"])
         a, b = frame(s["src"], f + 0.3, s.get("crop")), frame(s["src"], f + max(0.4, d - 0.3), s.get("crop"))
     else:
         a = b = Image.new("RGB", (W, H), (60, 50, 40))
