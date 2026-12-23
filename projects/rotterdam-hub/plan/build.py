@@ -8,9 +8,9 @@ rows=[]; prev=0.0; err=0
 SIG=[0,0,0.88,0.88]
 CLIPS={'RWG':('B_JczjihVxs',None),'TOUR':('csNCAz2OJiA',SIG),'MSC':('mn0cA7B9uBg',None),'HULL':('imS8cU4yvd0',None),'ZG':('zgpEdHUUmd8',SIG),
        'BETU':('KBaziA_tTpE',None),'BETU2':('1LHf34gRbc8',None),'CAB':('mO-lKk3Lsn4',[0.06,0,0.88,0.88]),'APMX':('qI1MXIsg-KM',None),'MANN':('ptLfo8-d-RY',None),
-       'ET':('qDwUA7gYpWs',SIG),'ECT':('Tw526rXhF_I',None),'APMT':('uLf0m3ucV3M',[0.11,0,0.78,0.78]),'WA':('WANkh3JAPNk',None),
-       'RN':('UTL97XFGbL4',[0,0.1,0.86,0.86]),'VL':('vlsO_LgLe54',[0,0.1,0.86,0.86])}
-fills={}
+       'ET':('qDwUA7gYpWs',SIG),'ECT':('Tw526rXhF_I',None),'APMT':('uLf0m3ucV3M',[0.11,0,0.78,0.78]),'WA':('WANkh3JAPNk',[0,0.12,0.88,0.88]),
+       'WHN':('WHNOzMssfGA',None),'DUI':('yU1MYCDVygs',None),'RN':('UTL97XFGbL4',[0,0.1,0.86,0.86]),'VL':('vlsO_LgLe54',[0,0.1,0.86,0.86])}
+fills={}; STAND='bomb_year'      # -s: a placeholder picture for archive items that have not arrived (for --check only)
 for ln in open(S/'fills.txt'):
     if ln.strip() and not ln.startswith('#'):
         c=[x.strip() for x in ln.strip().split(' | ')]; fills[c[0]]=(c[1],dict(x.split('=',1) for x in c[2:]))
@@ -27,6 +27,8 @@ for part in 'abc':
         if t<prev or t-prev>25: print('ORDER?',ph,round(prev,1),'->',round(t,1)); err+=1
         prev=t; rows.append((t,ph,src,o))
 for ph in set(fills)-used: print('UNUSED FILL',ph); err+=1
+if (S/'fits.json').exists():                          # in-points shifted by plan/fit.py so the shot stays inside its scene
+    fit=json.loads((S/'fits.json').read_text()); rows=[(t,ph,src.split('@')[0]+f'@{fit[ph]}' if ph in fit else src,o) for t,ph,src,o in rows]
 rows.append((1360.97,'END','',{}))
 if __name__=='__main__':
     Y=0
@@ -53,6 +55,7 @@ if __name__=='__main__':
                     from PIL import Image
                     try: Image.open(f[0]).verify()
                     except Exception: f=[]                       # a refusal page saved as .jpg is not a photo
+                if not f and '-s' in sys.argv: src='A:'+STAND; f=[str(P/'media/archive'/(STAND+'.jpg'))]
                 if not f: miss.append((round(t,1),src)); continue
                 s.update(page='photo',src='archive/'+Path(f[0]).name,zoom=0.05)
             else:
@@ -60,6 +63,7 @@ if __name__=='__main__':
                 if src.startswith('Y:'): miss.append((round(t,1),src)); continue
                 if src.startswith('F:'):
                     f=[x for x in glob.glob(str(P/'media/pd'/(src[2:]+'.*')))]
+                    if not f and '-s' in sys.argv: L.append('  - '+json.dumps(dict(s,page='photo',src=f'archive/{STAND}.jpg',reuse='placeholder'))); continue
                     if not f: miss.append((round(t,1),src)); continue
                     s.update(src='pd/'+Path(f[0]).name,box=True)
                 elif src in CLIPS:

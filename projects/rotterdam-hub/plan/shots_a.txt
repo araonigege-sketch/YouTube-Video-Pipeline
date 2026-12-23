@@ -45,7 +45,8 @@ needed raw materials coming in | pe31406761@8
 and finished goods going out | pe35980644@1
 Rotterdam could serve both | pe27637721@6
 Rotterdam may be a Dutch | pe40284366@1
-but some of the most important | px197283@2
+but some of the most important | pe31532132@1
+in its history were German | px197283@2
 And since an 1868 treaty | A:mannheim_act
 the Rhine has guaranteed freedom | px42788@12
 to vessels of all nations | px8818@42
@@ -59,14 +60,14 @@ on a small river, the Rotte | A:old_city
 It grew into a trading town | A:old_harbour
 it hosted one of the six | A:voc_house
 part of the colonial trade | A:voc_ships
-But by the 1800s | A:map_1834
+But by the 1800s | A:harbour1858
 Its natural routes to the sea | pe41453251@25
 Ships had to take long | A:old_ships
 and Rotterdam was in danger | A:port_1800s
 So, a government engineer named | A:caland
-came up with a bold idea | A:caland_dam
+came up with a bold idea | A:coast1666
 - | P:dunecut
-It didn’t work perfectly | A:map_1857
+It didn’t work perfectly | A:hoek1737
 the new channel needed dredging | pe15660444@1
 But it gave Rotterdam a direct | Y:Nieuwe Waterweg, big ship close
 and it has been deepened again | pe40798718@2
@@ -78,15 +79,17 @@ destroyed much of Rotterdam’s | A:bomb_air
 historic city center | A:bomb_laurens
 And in 1944, the occupying | A:port_1945a
 blew up large parts | A:port_1945b
-so the advancing Allies | A:bomb_rijks
+so the advancing Allies | A:bomb_wijnhaven
 After the war, restoring | A:port_repair
-became one of the top priorities | A:port_1946
+became one of the top priorities | F:eu_wagon@0.9
+in rebuilding the Netherlands | F:eu_wagon@4.35 | reuse=the same wagon being unloaded, the next shot
 But Rotterdam didn’t just rebuild | F:opbouwdag63
 - | P:west1
 Huge new basins for oil | F:europoort60
 ore ships and heavy industry | F:tanker68
 And in 1962, Rotterdam handled | F:europoort60
-and overtook New York | A:new_york
+97 million tonnes | F:tanker68@20
+and overtook New York | F:ny_liberty@0.3
 The city’s mayor declared it | A:mayor
 It kept that title until | px59268@1
 Now, here’s an important detail | F:waterweg60
@@ -100,7 +103,7 @@ arrived with 226 containers | A:fairland2
 Rotterdam was one of the first | A:ect_old
 and the city’s port management | Y:ECT Delta terminal from the air
 Europe Container Terminals | Y:ECT Delta terminal logo / cranes
-In 1993, it opened what | Y:ECT Delta AGVs
+In 1993, it opened what | Y:ECT Delta AGVs | reuse=the same flight over ECT, seconds later
 world’s first automated container terminal | Y:ECT Delta stacking cranes
 So, its container business | Y:tankers and tanks, Europoort
 that was already enormous | Y:Europoort wide
@@ -111,7 +114,7 @@ Today, the port authority says | Y:giant ship arriving
 the first and last port of call | Y:giant ship arriving 2
 for some of the world’s largest | Y:giant ship deck stacks
 built to carry the equivalent | ET@518.2
-more than 24,000 twenty-foot | ET@522.2
+more than 24,000 twenty-foot | ET@521.85
 Here’s why size creates | Y:hull waterline of giant ship
 - | P:draught
 So, if the water is too shallow | Y:ship draught marks / bow

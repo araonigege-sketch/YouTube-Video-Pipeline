@@ -4,7 +4,7 @@ from shipping lines and customs | Y:ship + office
 to barge, train and truck | Y:trucks at gate
 A container can be sitting | Y:container stack still
 because the right permission | Y:truck waiting
-So, the Dutch ports use | px14900@2
+So, the Dutch ports use | px14900@2 | hold=one thought, a few frames over the limit
 - | P:web
 Security matters too | Y:terminal gate / fence
 Import containers used to be | Y:terminal stacks
@@ -22,12 +22,14 @@ What happens when it runs low | pe10677887@30
 Costs rise. And factories | pe19942665@9
 In 2018, after a long | Y:low Rhine 1
 the Rhine fell to unusually | Y:low Rhine 2
-BASF, the German chemical giant | Y:BASF Ludwigshafen from river
-on the Rhine. The company said | Y:BASF 2
+BASF, the German chemical giant | A:basf
+has a huge site at Ludwigshafen | MANN@132
+on the Rhine. The company said | MANN@180.5
 it was nearly impossible | Y:low Rhine barge
-It had to cut production | Y:BASF 3
+It had to cut production | A:basf2
 And BASF said the low water | pe10677858@2 | reuse=the same low water, start of the take
-The factory hadn’t lost its | Y:BASF 4
+by around €250 | MANN@262
+The factory hadn’t lost its | MANN@242
 The ocean hadn’t gone anywhere | Y:open sea ship
 Rotterdam could still handle | Y:port working
 But the river connecting them | Y:low Waal
@@ -37,46 +39,52 @@ Statistics Netherlands reported | Y:low water Waal 2
 - | P:drop40
 Trains and trucks can help | pe29202118@4
 but they can’t always replace | px8359@66 | reuse=a different truck in the rain
+river volumes quickly or | WA@21
 One of Europe’s biggest maritime | Y:giant ship at quay
 because a river hundreds of miles | Y:low Rhine 4
 So, can Rotterdam stay | C:10 Can Rotterdam stay on top?
 There’s strong competition | pe31517028@30
 Antwerp-Bruges, in Belgium | pe27009313@2
 - | P:antwerp
-And customers can switch ports | Y:ship leaving port
-In 2025, Rotterdam’s container | RWG@99.25
-were struggling with congestion | ECT@36.6
+And customers can switch ports | Y:ship leaving port | hold=one thought, a few frames over the limit
+In 2025, Rotterdam’s container | ET@489.55
+were struggling with congestion | RWG@99.2
 There wasn’t enough room | Y:stacks full
 and all the containers simply | Y:feeder ship
-So, some transshipment traffic | Y:ship sailing away
+So, some transshipment traffic | WHN@59
+to other ports in the region | HULL@72.5
 - | P:updown
 When space got tight | Y:barge/truck loading
 moving between the port and | pe27468746@4
 Terminals are now expanding | Y:APM MV2 expansion
 In November 2026, APM Terminals | APMX@30.6
-announced plans for | APMX@36
-another expansion at Maasvlakte 2 | Y:APM 3
-equivalent to about 1.4 | APMX@19.8
+announced plans for | APMT@417
+another expansion at Maasvlakte 2 | Y:APM 3 | hold=one thought, a few frames over the limit
+equivalent to about 1.4 | APMX@34
 still subject to approval | APMX@41
 Then there’s the bigger challenge | ET@84.5
-Much of Rotterdam’s success was built | ET@1121
-and European industry is under | ET@434.4
+Much of Rotterdam’s success was built | ET@730
+refining and heavy industry | ET@88
 and European industry is under | pe6110513@70 | reuse=the ironworks, later in the take
 If Europe uses much less | pe39102373@38 | reuse=the pump, a hand lifts the next nozzle
 a huge piece of the port’s | Y:tanker jetties
-So, Rotterdam is trying | Y:Porthos works
+So, Rotterdam is trying | ET@446.3
+old strengths in new ways | ET@434.3
 - | P:porthos
-The idea is to use | Y:Porthos dredging 2
-connecting industrial companies | Y:pipelines 3
+The idea is to use | ET@716.5
+has spent generations | ET@751.3
+connecting industrial companies | ET@1025.4
+enormous quantities of material | ET@756.1
 but for a different kind | px370706@5
-But it has been delayed | Y:Porthos 3
-the Dutch government said | A:binnenhof
-but that realistically | Y:Porthos 4
+But it has been delayed | ET@123.2
+the Dutch government said | pe28721436@1
+the project by the end | ET@144.7
+but that realistically | ET@991.5
 Projects like this aren’t | pe11498480@14
 The future is still | px221881@4
 Remember those electronics | pe32386623@9 | reuse=the electronics from the opening, later in the take
 Getting them to Rotterdam | Y:hero ship arriving again
-They eventually reach shops | pe34141285@6
+They eventually reach shops | pe34141285@6 | hold=one thought, a few frames over the limit
 Ports, rivers, railways | Y:port quick
 roads, warehouses, customs rules | px203501@1
 all working together | Y:hub
@@ -94,5 +102,6 @@ where would you put your | Y:terminal
 Into bigger terminals | Y:big cranes
 or better connections | pe17756518@4
 Let me know in the comments | pe32326465@6 | reuse=the city at the end, start of the take
-And if you want to understand | Y:giant ship
-please like and subscribe | Y:final ship sails out
+And if you want to understand | ET@508.35
+hidden systems that keep | ET@649.8
+please like and subscribe | ZG@209

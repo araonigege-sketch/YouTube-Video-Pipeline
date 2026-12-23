@@ -4,12 +4,13 @@ So, it did what the Dutch | pe32156431@5
 It made new land | pe39979462@32
 The first Maasvlakte was built | A:maasvlakte1
 in the 1960s and early | F:europoort67
-Then, in 2008, work began | APMT@41.05
-on Maasvlakte 2 | APMT@42.95
+Then, in 2008, work began | APMT@13
+on Maasvlakte 2 | APMT@42.9
 - | P:land
 In the first phase alone | Y:Boskalis sand spraying (rainbowing)
-240 million cubic meters | Y:Boskalis sand landing, bulldozers
-That’s 160 times the volume | A:kuip
+240 million cubic meters | Y:Boskalis sand landing, bulldozers | reuse=the sand itself, a different moment
+That’s 160 times the volume | APMT@137
+football stadium, De | A:kuip
 filled to the brim | A:kuip2
 The result was about 2,000 | A:mv2_air
 nearly eight square miles | F:mv2wind
@@ -18,6 +19,7 @@ and its first two big container | Y:APM / RWG quay
 both heavily automated | Y:automated cranes, AGVs with no driver
 So, Rotterdam wasn’t just building | Y:terminal and industry on Maasvlakte 2
 It was creating brand-new industrial | pe13395532@2
+land, right next to deep | ET@571.9
 But having the deepest berths | Y:biggest cranes
 doesn’t automatically make a port | Y:ship at berth evening
 Because the cargo still needs | Y:trucks leaving terminal
@@ -28,9 +30,9 @@ how do they get there | Y:container set down on truck / AGV
 Here’s a clue | Y:barge in port with containers
 - | P:ships
 A great seaport handles ships | Y:big ship at quay
-A great supply chain hub | ECT@55.15
-everything that happens next | ECT@65.1
-And Rotterdam has four main | px230045@6 | reuse=the city as the start of the four routes, four seconds
+A great supply chain hub | ECT@55.15 | real=true
+everything that happens next | VL@61.6
+And Rotterdam has four main | px230045@5.6 | reuse=the city as the start of the four routes, four seconds
 The first is water | pe856209@20 | reuse=container barge, an earlier part of the 67-second take
 Barges can load large numbers | Y:barge being loaded
 up the Rhine and through | pe27359966@1
@@ -47,6 +49,7 @@ to the German border | Y:cab view open country
 On that line, cargo trains | Y:Betuweroute train 3
 with passenger trains | pe40590891@1 | reuse=the rail lines into the city, first seconds of the take
 It cost about €4.7 billion | pe32383883@4
+more than twice the original | BETU@60
 And once trains cross into Germany | px50458@11
 that has its own bottlenecks | pe35907896@2
 The third highway is road | px8358@1
@@ -64,6 +67,7 @@ coal and iron ore, the balance | pe31406761@22 | reuse=the same coal barges, now
 - | P:allcargo
 And the fourth highway | Y:pipelines
 Pipelines. The port has around | C:6 The industrial machine
+1,500 kilometers of pipelines | pe39933086@1
 more than 900 miles | Y:pipe racks
 carrying crude oil, fuels | Y:tank farm
 Oil can arrive by tanker | Y:crude tanker arriving
@@ -86,6 +90,7 @@ Some of that oil heads on | px43273@20
 Some is processed right here | Y:refinery Pernis
 Shell describes its Pernis site | A:pernis
 able to process around 400,000 | A:pernis2
+of crude oil a day | ET@1117.05
 Refineries turn crude oil | pe39102373@24
 plus feedstocks for chemical | pe31025169@3
 which make the ingredients | pe32245122@2
@@ -113,40 +118,52 @@ Commercial companies run the terminals | Y:APM terminal
 - | P:money
 But that’s just the company managing | Y:port authority patrol boat
 According to a study commissioned | pe32326459@0.3
+the wider port economy | ET@552
 more than €23 billion | pe32954101@4
+in direct and indirect economic | ET@670.3
 supports around 182,000 jobs | Y:port workers
+and accounts for about 2% | TOUR@100
 of the entire Dutch economy | pe27534669@1
 Second, there’s distribution | pe10817415@7
 doesn’t have to send separate | Y:ship leaving / at sea
 - | P:fan
 Transport, storage, handling | pe32838797@3
 Food is a good example | Y:reefer containers
-Fresh and frozen products | Y:reefer containers 2
+Fresh and frozen products | pe40951870@6
 and temperature-controlled transport | px8764@0.4
-Rotterdam is continuing to develop | Y:Maasvlakte empty land / quay
-with cold stores right next | Y:reefer stacks on quay
-Third, there’s the European Union’s | A:eu
-Once goods from outside | VL@76.1
+Rotterdam is continuing to develop | pe6390323@4
+near the Maasvlakte, | APMT@181
+with cold stores right next | TOUR@447
+Third, there’s the European Union’s | pe34900372@1
+Once goods from outside | ET@493.65
 through Dutch customs | RWG@158 | reuse=the Dutch customs sign, on the words Dutch customs
 - | P:market
 Not every shipment clears | px210123@2
-And taxes, duties and safety | A:customs
+Some travel on and clear | MANN@212
+And taxes, duties and safety | pe6962695@1
 And that brings us back | pe28056109@0.3
+When goods clear customs in | ET@908.3
 they can be recorded as Dutch | Y:terminal containers
-Eurostat, the EU’s statistics | A:eurostat
+and then as Dutch exports | ET@1187.6
+Eurostat, the EU’s statistics | pe8374065@4
 is part of the reason | px370693@2
-Strictly speaking, that effect | ECT@27.25
-while passing through | ECT@51.35
+so big in Europe’s trade | VL@93
+Strictly speaking, that effect | TOUR@1250
+while passing through | ECT@20.65
 But Dutch companies also buy | pe4294437@8
 with little or no processing | pe6079419@6
+Statisticians call those | pe7546415@1
 And here’s where the numbers | pe32383883@8 | reuse=euros again, second half of the clip
+According to Statistics Netherlands, in | TOUR@60
 - | P:coins
 Thirteen cents doesn’t sound | px91679@16
-But across hundreds of billions | Y:big ship fully loaded
-In 2024, re-exports generated | pe33402648@12 | reuse=counting euros, later in the take
+But across hundreds of billions | Y:big ship fully loaded | hold=the large figure needs a beat
+In 2024, re-exports generated | pe33402648@12 | reuse=counting euros, later in the take | hold=the large figure needs a beat
+in value for the Dutch | ET@564.55
 That’s a nationwide figure | pe27534838@30 | reuse=Rotterdam from the other side, a minute earlier in the take
 But it shows where the real | Y:cranes at work
 Not in the value of the goods | Y:container close
 but in all the work | pe13422070@8 | reuse=forklift at work, the second shot in the file
 The Netherlands doesn’t need to | pe32386619@4
-It can make money by | pe37617660@1 | reuse=shoppers, start of the take
+It can make money by | VL@79.45
+reach the people who need | pe41447945@1 | crop=[0,0.15,1,0.75]
