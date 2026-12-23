@@ -151,3 +151,5 @@ Update this file whenever the owner gives new standing instructions.
      has already said ("trust the viewers": RESULTS ELSEWHERE / DOWN REGARDLESS at 1:44 were needless). Essential figures only, staged
      so the eye takes them in at once; the pencil can write a figure instead of a big card.
 - American soccer (ep. 2): owner says leave it as it is (2026-12-23).
+- **Ep. 7 revised version delivered 2026-12-23** (14:57): soft openings re-recorded, backgrounds quietened, about 45 repeated cards removed; frame
+  check 0 flags, sound 38.9 dB. The rules are in `channels/paper_explainer/STYLE.md` (colour, breathing room, voice openings). Awaiting the owner's view.
