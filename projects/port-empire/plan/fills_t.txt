@@ -10,7 +10,7 @@
 507.5 | PCTB@61.3
 528.1 | PCTB@58.7
 530.0 | PCTB@64.2
-534.1 | PCTB@23.2 | real=true
+534.1 | PCTB@23.25 | real=true
 536.6 | PCTB@36
 538.1 | PCTA@81
 558.8 | PCTA@47
@@ -108,7 +108,7 @@
 900.7 | LEC@67
 903.4 | LEK@252.3
 923.5 | LEK@247.5
-925.9 | LEK@233.4
+925.9 | LEK@234
 928.3 | LEK@265.95
 1130.1 | LEK@227.3
 1174.4 | LEK@181.6
@@ -152,7 +152,7 @@
 1.9 | CMA@42.5
 3.1 | CMA@5.72
 391.7 | CMA@42.5 | reuse=the opening shot, called back by the line
-392.9 | CMA@50.5 | real=true
+392.9 | CMA@50.55 | real=true
 394.3 | CMA@61.3
 396.7 | CMA@80
 211.4 | KAR@24 | crop=[0.1, 0.05, 0.6, 0.6] | box=true

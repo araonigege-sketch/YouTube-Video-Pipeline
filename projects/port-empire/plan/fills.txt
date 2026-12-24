@@ -10,7 +10,7 @@ to run two container piers | PCTB@32
 for 51% | PCTB@61.3
 after COSCO took control | PCTB@58.7
 its own container ships became | PCTB@64.2
-That’s vertical integration in action | PCTB@23.2 | real=true
+That’s vertical integration in action | PCTB@23.25 | real=true
 Invest in the terminal | PCTB@36
 and build it into your own | PCTA@81
 and in October 2021 | PCTA@47
@@ -108,7 +108,7 @@ The Lekki Deep Sea Port | LEC@206.85
 was commissioned in January 2023 | LEC@67
 at a cost of about $1.5 billion | LEK@252.3
 So, the builder, the investors | LEK@247.5
-the landlord and the terminal | LEK@233.4
+the landlord and the terminal | LEK@234
 aren’t all the same | LEK@265.95
 There are commercial limits too | LEK@227.3
 Add construction contracts | LEK@181.6
@@ -152,7 +152,7 @@ In 2025, COSCO Shipping Ports | HAM@72
 a French shipping company sold | CMA@42.5
 sold its stakes in | CMA@5.72
 Remember that French shipping | CMA@42.5 | reuse=the opening shot, called back by the line
-company from the start | CMA@50.5 | real=true
+company from the start | CMA@50.55 | real=true
 It was CMA CGM | CMA@61.3
 Back in 2013, China Merchants | CMA@80
 Isaac Kardon, a China scholar | KAR@24 | crop=[0.1, 0.05, 0.6, 0.6] | box=true

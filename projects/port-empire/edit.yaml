@@ -181,7 +181,7 @@ shots:
   - {at: "and earns money from the cargo", src: "broll/pe32750414.mp4", from: 11.0, move: "none", reuse: "the box yard, later in the take"}
   - {at: "And sometimes, you don’t even", src: "broll/pe35241817.mp4", from: 2.0, move: "none"}
   - {at: "Remember that French shipping", src: "pd/yt_F4o3zlGKTFw.mp4", crop: [0.06, 0.06, 0.88, 0.88], from: 42.5, move: "none", quick: true, reuse: "the opening shot, called back by the line"}
-  - {at: "company from the start", src: "pd/yt_F4o3zlGKTFw.mp4", crop: [0.06, 0.06, 0.88, 0.88], from: 50.5, move: "none", quick: true, real: true}
+  - {at: "company from the start", src: "pd/yt_F4o3zlGKTFw.mp4", crop: [0.06, 0.06, 0.88, 0.88], from: 50.55, move: "none", quick: true, real: true}
   - {at: "It was CMA CGM", src: "pd/yt_F4o3zlGKTFw.mp4", crop: [0.06, 0.06, 0.88, 0.88], from: 61.3, move: "none"}
   - {at: "Back in 2013, China Merchants", src: "pd/yt_F4o3zlGKTFw.mp4", crop: [0.06, 0.06, 0.88, 0.88], from: 80.0, move: "none"}
   - {at: "CMA CGM’s port investment", src: "broll/pe35145300.mp4", from: 3.0, move: "none"}
@@ -307,7 +307,7 @@ shots:
   - {at: "Researchers at the Paris School", src: "broll/pe26772960.mp4", from: 1.0, move: "none"}
   - {at: "after COSCO took control", src: "pd/yt_1B-kqKslQXY.mp4", crop: [0, 0, 0.88, 0.88], from: 58.7, move: "none"}
   - {at: "its own container ships became", src: "pd/yt_1B-kqKslQXY.mp4", crop: [0, 0, 0.88, 0.88], from: 64.2, move: "none"}
-  - {at: "That’s vertical integration in action", src: "pd/yt_1B-kqKslQXY.mp4", crop: [0, 0, 0.88, 0.88], from: 23.2, move: "none", real: true}
+  - {at: "That’s vertical integration in action", src: "pd/yt_1B-kqKslQXY.mp4", crop: [0, 0, 0.88, 0.88], from: 23.25, move: "none", real: true}
   - {at: "Invest in the terminal", src: "pd/yt_1B-kqKslQXY.mp4", crop: [0, 0, 0.88, 0.88], from: 36.0, move: "none", quick: true}
   - {at: "and build it into your own", src: "pd/yt_vdmzR1OmQgY.mp4", crop: [0, 0, 0.88, 0.88], from: 81.0, move: "none"}
   - {at: "In 2025, the Piraeus Port", src: "pd/yt_YCj5prVcxfQ.mp4", from: 275.0, move: "none"}
@@ -546,7 +546,7 @@ shots:
     - {t: Lagos State, a: Lagos State Government, color: green, size: 46}
     - {t: 'CMA CGM: runs the terminal', a: the French company CMA, color: blue, size: 46}
   - {at: "So, the builder, the investors", src: "pd/yt_x-G6cEuFDJM.mp4", crop: [0.2, 0.16, 0.66, 0.66], from: 247.5, move: "none"}
-  - {at: "the landlord and the terminal", src: "pd/yt_x-G6cEuFDJM.mp4", crop: [0.2, 0.16, 0.66, 0.66], from: 233.4, move: "none"}
+  - {at: "the landlord and the terminal", src: "pd/yt_x-G6cEuFDJM.mp4", crop: [0.2, 0.16, 0.66, 0.66], from: 234.0, move: "none"}
   - {at: "aren’t all the same", src: "pd/yt_x-G6cEuFDJM.mp4", crop: [0.2, 0.16, 0.66, 0.66], from: 265.8, move: "none"}
   - {at: "The commercial logic behind these", page: "chapter", n: 7, title: "More than profit"}
   - {at: "But that alone doesn’t explain", src: "broll/pe29188252.mp4", from: 3.0, move: "none", hold: "one sentence, one picture"}
@@ -691,7 +691,7 @@ shots:
   - {at: "Politics can change", src: "broll/pe36495348.mp4", from: 60.0, move: "none", quick: true, reuse: "the Reichstag dome, a different part of the long take"}
   - {at: "And not even a state-owned", src: "pd/yt_Hx1gmPGKiPE.mp4", crop: [0.06, 0.0, 0.88, 0.88], from: 207.4, move: "none", reuse: "the empty land by the port, a later moment"}
   - {at: "can make a badly placed", src: "broll/pe30086739.mp4", from: 1.0, move: "none"}
-  - {at: "That $815 million transaction", page: "chapter", n: 9, title: "A place inside the network"}
+  - {at: "That $815 million transaction", page: "chapter", n: 9, title: "Inside the network"}
   - {at: "didn’t change a single international", src: "broll/pe31048133.mp4", from: 16.0, move: "none", reuse: "the harbour, later in the shot"}
   - {at: "No new territory appeared", src: "broll/px58151.mp4", from: 14.0, move: "none", reuse: "Beijing, later in the shot"}
   - {at: "But it changed who had", src: "pd/yt_Di7NQrZ4zs4.mp4", from: 129.0, move: "none"}
