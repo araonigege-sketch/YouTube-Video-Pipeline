@@ -15,3 +15,6 @@ vo/chk/
 vo/cuts.txt
 vo/chk_*.txt
 film/clip/
+vo/fix/
+vo/*.wav
+vo/*.mp3

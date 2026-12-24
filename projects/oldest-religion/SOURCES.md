@@ -110,6 +110,7 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | tab1 | Cuneiform tablet: distribution of copper knives | ca. 2600–2350 BCE | The Met 62.70.95 | CC0 |
 | tab10 | Cuneiform tablet: hymn to Marduk | 1st millennium BCE | The Met 86.11.313 | CC0 |
 | tab11 | Cuneiform tablet case impressed with three cylinder seals, for cuneiform tablet 66.246.18a: quittance for a loan in copper | ca. 20th–19th century BCE | The Met 66.245.18b | CC0 |
+| tab12 | Cuneiform tablet: a-she-er gi-ta, balag to Innin/Ishtar | ca. 2nd–1st century BCE | The Met 86.11.286a | CC0 |
 | tab13 | Statue fragment | ca. 2112–2004 BCE | The Met 41.160.185 | CC0 |
 | tab2 | Cuneiform tablet: caravan account | ca. 20th–19th century BCE | The Met 66.245.10 | CC0 |
 | tab4 | Cuneiform tablet: student exercise tablet | ca. 20th–16th century BCE | The Met 86.11.251 | CC0 |
@@ -157,7 +158,6 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | gtfox | [Urfa museum Animal relief sept 2019 4772.jpg](https://commons.wikimedia.org/wiki/File:Urfa_museum_Animal_relief_sept_2019_4772.jpg) | Dosseman | CC BY-SA 4.0 |
 | gtman | [Urfa museum Göbeklitepe Human statue Neolithic Age in 2024 7338.jpg](https://commons.wikimedia.org/wiki/File:Urfa_museum_G%C3%B6beklitepe_Human_statue_Neolithic_Age_in_2024_7338.jpg) | Dosseman | CC BY-SA 4.0 |
 | gtvult | [Vulture Stone, Gobekli Tepe, Sanliurfa, South-east Anatolia, Turkey (cropped).jpg](https://commons.wikimedia.org/wiki/File:Vulture_Stone,_Gobekli_Tepe,_Sanliurfa,_South-east_Anatolia,_Turkey_%28cropped%29.jpg) | Sue Fleckney | CC BY-SA 2.0 |
-| guru | [Guru and DiscipleI.jpg](https://commons.wikimedia.org/wiki/File:Guru_and_DiscipleI.jpg) | Unknown author | Public domain |
 | har2 | [Harappa Ruins - VI - Mounds.jpg](https://commons.wikimedia.org/wiki/File:Harappa_Ruins_-_VI_-_Mounds.jpg) | Hassan Nasir | CC BY-SA 3.0 |
 | hema | [Hematite.jpg](https://commons.wikimedia.org/wiki/File:Hematite.jpg) | DanielCD | CC BY-SA 3.0 |
 | ifehead | [Cabeza de rey (ciudad yoruba).jpg](https://commons.wikimedia.org/wiki/File:Cabeza_de_rey_%28ciudad_yoruba%29.jpg) | No informado | Public domain |
@@ -178,8 +178,9 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | moh3 | [Moen Jo Daro (The Mond of the Deads).jpg](https://commons.wikimedia.org/wiki/File:Moen_Jo_Daro_%28The_Mond_of_the_Deads%29.jpg) | Gaffar772 | CC BY-SA 4.0 |
 | moh5 | [Other side of Moenjodaro by Usman Ghani.jpg](https://commons.wikimedia.org/wiki/File:Other_side_of_Moenjodaro_by_Usman_Ghani.jpg) | Usman.pg | CC BY-SA 3.0 |
 | mothg | [Picture of original Godess.jpg](https://commons.wikimedia.org/wiki/File:Picture_of_original_Godess.jpg) | Quratulain | CC BY-SA 3.0 |
+| muller | [Friedrich Max Müller by Bassano 1883.jpg](https://commons.wikimedia.org/wiki/File:Friedrich_Max_M%C3%BCller_by_Bassano_1883.jpg) | Alexander Bassano | Public domain |
 | nal1 | [Homo naledi hand.jpg](https://commons.wikimedia.org/wiki/File:Homo_naledi_hand.jpg) | Lee Roger Berger research team | CC BY 4.0 |
-| nal2 | [Elife-24232-fig5-v1 LES1 cranium (Homo naledi).jpg](https://commons.wikimedia.org/wiki/File:Elife-24232-fig5-v1_LES1_cranium_%28Homo_naledi%29.jpg) | John Hawks, Marina Elliott, Peter Schmid, Steven E. Churchill, Darryl J. de Ruiter, Eric M. Roberts, Hannah Hilbert-Wolf, Heather M. Garvin | CC BY 4.0 |
+| nalw | [Elife-24232-fig5-v1 LES1 cranium (Homo naledi).jpg](https://commons.wikimedia.org/wiki/File:Elife-24232-fig5-v1_LES1_cranium_%28Homo_naledi%29.jpg) | John Hawks, Marina Elliott, Peter Schmid, Steven E. Churchill, Darryl J. de Ruiter, Eric M. Roberts, Hannah Hilbert-Wolf, Heather M. Garvin | CC BY 4.0 |
 | ninme | [CBS7847 Ninmeshara Penn Museum.jpg](https://commons.wikimedia.org/wiki/File:CBS7847_Ninmeshara_Penn_Museum.jpg) | Masha Stoyanova | CC0 |
 | nipp | [Nippur, Temple of Bel excavation.jpg](https://commons.wikimedia.org/wiki/File:Nippur,_Temple_of_Bel_excavation.jpg) | Hilprecht, H. V. (Hermann Vollrat), 1859-1925 | Public domain |
 | ochc | [Sentier des ocres 1.JPG](https://commons.wikimedia.org/wiki/File:Sentier_des_ocres_1.JPG) | Véronique PAGNIER | Public domain |
@@ -210,7 +211,6 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | wed1 | [(A) Hindu wedding, Saptapadi ritual before Agni Yajna.jpg](https://commons.wikimedia.org/wiki/File:%28A%29_Hindu_wedding,_Saptapadi_ritual_before_Agni_Yajna.jpg) | Symphoney Symphoney | CC BY 2.0 |
 | ww2 | [Jews at Western Wall by Felix Bonfils, 1870s.jpg](https://commons.wikimedia.org/wiki/File:Jews_at_Western_Wall_by_Felix_Bonfils,_1870s.jpg) | Félix Bonfils | Public domain |
 | ww3 | [A man prays at the Western Wall in Jerusalem.jpg](https://commons.wikimedia.org/wiki/File:A_man_prays_at_the_Western_Wall_in_Jerusalem.jpg) | David Shankbone | CC BY 3.0 |
-| yaj1 | [(A) Hindu puja, yajna, yagna, Havanam in progress.jpg](https://commons.wikimedia.org/wiki/File:%28A%29_Hindu_puja,_yajna,_yagna,_Havanam_in_progress.jpg) | Bharat Mudgal | CC BY 2.0 |
 | yaj2 | [Vishnu Yagna Kunda.jpg](https://commons.wikimedia.org/wiki/File:Vishnu_Yagna_Kunda.jpg) | Nvvchar | CC BY-SA 3.0 |
 | yazd | [Zoroastrian Fire Temple in Yazd.JPG](https://commons.wikimedia.org/wiki/File:Zoroastrian_Fire_Temple_in_Yazd.JPG) | Zenith210 | CC BY-SA 3.0 |
 | zig2 | [Zig front right side.JPG](https://commons.wikimedia.org/wiki/File:Zig_front_right_side.JPG) | Kaufingdude | CC BY-SA 3.0 |
@@ -307,6 +307,10 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 - The Parting: 23:27–23:52
 - The Pyre: 0:54–1:25
 - Virtutes Instrumenti: 3:56–5:22
+
+## Document
+
+- UNESCO, *Masterpieces of the Oral and Intangible Heritage of Humanity: Proclamations 2001, 2003 and 2005*, page 46, “The Tradition of Vedic Chanting”: https://ich.unesco.org/doc/src/00010-EN.pdf (short extract shown as a quotation; the page’s photograph is blurred out)
 
 ## Maps and made here
 

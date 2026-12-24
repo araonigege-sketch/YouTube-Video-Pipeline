@@ -7,6 +7,7 @@ the owner's verdict: "Brilliant first episode"). The engine and tools live there
 ## Keep from episode 1
 - A new shot about every 3–4 s, each tied to the exact words it illustrates. No blank frames.
 - Real museum art, manuscripts and maps in moving 3D light; dark parchment-and-gold look (Cinzel + IM Fell English).
+- Stock clips of one place (libraries, shelves, candles): **once per episode**. The owner noticed the library clip used three times.
 - No anachronisms, no picture more than twice, no source credits on screen (they go in the description).
 - Don't depict figures whose depiction is taboo in their own tradition.
 - Never time-stretch the voice. Ends with the animated like & subscribe.
@@ -32,11 +33,18 @@ the owner's verdict: "Brilliant first episode"). The engine and tools live there
 
 ## On-screen text (style approved 2026-12-24: "The text style looks great. We use them when the video calls for them")
 Episode 1 had almost no floating text. Use it only where the moment calls for it: sparing, at most about one every 20–30 s, 2–4 s on
-screen, 1–6 words (quotes a little longer), never over a face, bottom captions zone clear. Four uses only:
+screen, 1–6 words (quotes a little longer), never over a face, bottom captions zone clear. Uses:
 1. **Name card** the first time a person matters: name, role and place, dates.
 2. **Key date or number**, large and gold.
 3. **Translation** beside a Latin, Greek or Hebrew source while it is on screen.
 4. **Verdict** when a claim is settled: "Not proven", "Disputed", "Confirmed".
+5. **Context the viewer would miss** (owner, after episode 2: "The essence of texts on screen is to add contexts and additional information that
+   viewers might miss or find a bit complex"). Every unfamiliar name gets a card as it is spoken, with a plain meaning of up to six words:
+   each scripture (Rigveda, Samaveda…), each people and place, each technical word (Bhakti, fitrah, Animism), each species (Homo naledi).
+   Where names matter this much, the "one every 20–30 s" limit does not apply.
+6. **Name of every religion, large, the moment its passage starts** (Judaism, Buddhism, Jainism, Shinto, Islam…), with one line of context.
+7. **The real document** when the script cites one: get the publisher's own PDF, show the page, and run a marker over the exact words quoted
+   (`doc()` in `projects/oldest-religion/film/parts/p2.js`, `tools/undoc.py`). Blur pictures on the page that belong to someone else.
 No burned-in subtitles; supply an .srt for YouTube captions instead. Never repeat the narration word for word.
 
 ## Narration (owner's rules, 2026-12-24)
@@ -50,6 +58,10 @@ No burned-in subtitles; supply an .srt for YouTube captions instead. Never repea
   and stress marks between slashes, e.g. `/bàbàˈláwō/`, in a short take of the whole sentence. ElevenLabs' own timings can be seconds off
   in IPA takes: `tools/assemble.py` uses Scribe's timings, stops on a mismatch, and joins only in silences. Transcribe the finished file end to end.
 - V4 costs about 0.44 credits per character (a 24-minute script ≈ 12,000 including tags).
+
+- **Whispered lines come from soft directions.** In episode 2 the tag `leaning in` made the line at 3:10 a whisper, and `reflective`/`thoughtful` alone
+  sank others. Add `full clear voice` to every soft tag, then run `tools/whisper_scan.py` on the finished narration: it flags sentences that are
+  quieter or breathier than their neighbours. To replace single sentences without moving anything else: `tools/fix_takes.py` → `fix_pick.py` → `fix_apply.py`.
 
 ## Music
 - Policy: `docs/music.md`. Kevin MacLeod, one track per mood section, 3–4 s crossfades, credit line in the description.

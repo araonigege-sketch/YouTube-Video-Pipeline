@@ -21,7 +21,7 @@ Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution
 “Accralate”, “Angevin”, “Desert City”, “Dhaka”, “Healing”, “Heart of Nowhere”, “Ishikari Lore”, “Long Road Ahead”, “Lord of the Land”, “Mystery Bazaar”, “Night Vigil”, “Ossuary 1 - A Beginning”, “Plaint”, “Shamanistic”, “Tabuk”, “Teller of the Tales”, “Temple of the Manes”, “Tempting Secrets”, “The Parting”, “The Pyre”, “Virtutes Instrumenti”.
 
 PICTURES (Wikimedia Commons; cropped, tinted and animated)
-CC BY 2.0: Bharat Mudgal, Jim Kuhn, Symphoney Symphoney.
+CC BY 2.0: Jim Kuhn, Symphoney Symphoney.
 CC BY 3.0: Brooklyn Museum, David Shankbone, Olaf Tausch, Sailko.
 CC BY 4.0: Bjelica, German Archaeological Institute, photo E. Kücük, John Hawks et al., Lee Roger Berger research team, Mefman00, Wellcome Collection.
 CC BY-SA 2.0: Aidan McRae Thomson, Sue Fleckney, tobeytravels.
@@ -29,4 +29,5 @@ CC BY-SA 3.0: Abhilashdvbk, DanielCD, EhavEliyahu, Hassan Nasir, JordyMeow, Kauf
 CC BY-SA 4.0: Aakashaliraza, Aduagba3687, AKS.9955, Bernard Gagnon, Dosseman, Gaffar772, Hanay, Ms Sarah Welch, Naokijp, Onceinawhile, Osama Shukir Muhammed Amin FRCP(Glasg), Zde, Zhengan, しんぎんぐきゃっと.
 Pictures under a CC BY-SA licence stay under that licence in their changed form. Licences: https://creativecommons.org/licenses/
 Other pictures: public domain and open-access (CC0) collections, including The Metropolitan Museum of Art and the Cleveland Museum of Art.
+Document shown: UNESCO, “Masterpieces of the Oral and Intangible Heritage of Humanity” (2001, 2003, 2005), p. 46: https://ich.unesco.org/doc/src/00010-EN.pdf
 Footage: Pixabay. Maps: Sentinel-2 cloudless 2016 by EOX (contains modified Copernicus Sentinel data 2016), CC BY 4.0; elevation from AWS Terrain Tiles.
