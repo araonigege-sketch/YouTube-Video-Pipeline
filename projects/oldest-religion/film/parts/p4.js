@@ -79,5 +79,5 @@ S('Both are often',()=>cave({cam:[[0,.28,.62,1.5],[1,.34,.58,1.8]],fire:[-.3,.1,
 S('But neither is a single',()=>relic([{k:'watch',h:2.7,ry:[-.5,.35],rz:.12}],{th:'night',cam:[[0,-.3,1.6,6.4,0,1.35,0],[1,.3,1.5,5.2,0,1.3,0]]}));
 S('And neither can',()=>strata({y:[[0,5.7],[1,6.4]],ph:2,items:[['axe2',6.15,.6,220,.2]]}));
 S('So, humans may',()=>C.burial({cam:[[0,.5,.52,1.5],[1,.5,.47,1.15]],body:0,ff:30,who:[[560,190,'sit','teach',0,'long',0,(t,e)=>.5+.5*Math.sin(t)],[760,170,'sit','sit',0,'short',1,0],[1330,190,'teach','sit',1,'short',0,(t,e)=>.5+.5*Math.sin(t*.8)],[1530,185,'sit','sit',1,'bun',0,0]]}));
-S('But most of what',()=>cave({cam:[[0,.5,.47,1.15],[1,.5,.47,1.08]],fire:[0,-.95,.7],k:t=>3*(1-E(t,w('But most of what',.2),w('is gone',.5))),dyn:fireDyn('fire2',90),use:'out',front:(t,e,a)=>{const v=1-E(t,a+.2,a+2.0);glow(W*.5,H*1.02,560,'255,150,60',.55*v);fire(t,a,W*.5,H*.93,620,{a:v,from:90});ground(H*.985,26,3)}}));
+S('But most of what',()=>cave({cam:[[0,.5,.47,1.15],[1,.5,.47,1.08]],fire:[0,-.95,.7],k:t=>3*(1-E(t,w('But most of what',.2),w('is gone',.5))),dyn:fireDyn('fire2',90),use:'out',front:(t,e,a)=>{const v=1-E(t,a+.2,a+2.0);glow(W*.5,H*1.05,1100,'255,84,28',(.42+.05*Math.sin(t*2.3))*E(t,a+.8,a+2.2));glow(W*.5,H*1.02,560,'255,150,60',.55*v);fire(t,a,W*.5,H*.93,620,{a:v,from:90});ground(H*.985,26,3)}}));
 };
