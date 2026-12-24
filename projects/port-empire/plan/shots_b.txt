@@ -101,10 +101,12 @@ And in 2026, AidData said | A:aiddata | scale=1.7 | origin=24% 42% | reuse=the s
 evidence supporting the “debt trap” | pe18993628@14 | reuse=Colombo, later in the shot
 But that more complicated history | pe30935567@14 | reuse=Colombo's skyline, later in the shot | hold=one calm line
 A 99-year concession is | Y:Hambantota aerial 4
+an extraordinarily long commitment | Y:Hambantota
 stretching across generations | px309436@1
 And the story didn’t end | Y:Hambantota ro-ro ship
 In 2025, according to the port’s | Y:Hambantota cars
 Hambantota handled 8.24 million | Y:Hambantota tanker or bulk
+million tonnes of | Y:Hambantota 2
 up from about 3 million | Y:Hambantota aerial 5
 - | P:hbars
 That doesn’t prove the original | Y:Hambantota containers

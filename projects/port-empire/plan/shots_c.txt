@@ -27,11 +27,13 @@ handled more than 3 million | Y:Chancay cranes, ship
 between June and December 2025 | Y:Chancay yard
 And in the first half of 2026 | Y:Chancay containers 2
 was up more than 70% | Y:Chancay COSCO ship
+on the year before | Y:COSCO ship
 But COSCO also reported | Y:Chancay night
 lost about $11 million | pe19909712@20
 Building an impressive port | Y:Chancay aerial 3
 attracting cargo | Y:Chancay cranes 3 | quick=true
 and earning a decent return | Y:Chancay aerial 4
+are three different | Y:Chancay breakwater
 In West Africa, a different | pe30227330@2
 in Lagos, Nigeria | pe33103283@4
 The Lekki Deep Sea Port | Y:Lekki aerial
@@ -42,8 +44,8 @@ So, the builder, the investors | Y:Lekki ship 1
 the landlord and the terminal | Y:Lekki ship 2
 aren’t all the same | Y:Lekki aerial 2
 The commercial logic behind these | C:7 More than profit
-But that alone doesn’t explain | pe29188252@3
-Because a port can be valuable | pe39761624@4
+But that alone doesn’t explain | pe29188252@3 | hold=one sentence, one picture
+Because a port can be valuable | pe39761624@4 | hold=one sentence, one picture
 Critics in the United States | pe29188237@10 | reuse=the Capitol, later in the shot
 usually raise three concerns | pe34900372@1
 Access: could a port run | A:plan1
@@ -83,14 +85,15 @@ COSCO wanted 35% | Y:Hamburg COSCO ship
 a container terminal in Hamburg | px218405@4
 After a government security | pe36495348@8
 it was allowed only 24.99% | Y:Hamburg cranes
-without control | pe39761624@14 | reuse=the Reichstag, later in the shot
+without control | pe39761624@14 | reuse=the Reichstag, later in the shot | hold=one sentence, one picture
 In the United States, when COSCO | A:oocl
 the parent company of the shipping | Y:OOCL ship at PCT
 American authorities required it | pe6581278@5
 to sell OOCL’s terminal | Y:Long Beach terminal 1
 It went to a Macquarie-led | Y:Long Beach terminal 2
 for $1.78 billion | Y:Long Beach terminal 3
-Then there’s Panama | Y:Panama City skyline
+billion. | Y:Long Beach terminal 4
+there’s Panama | Y:Panama City skyline
 - | P:panama
 And remember, CK Hutchison | Y:Hutchison Panama 1
 In March 2025, CK Hutchison | pe2852294@4
@@ -98,7 +101,7 @@ to sell much of its overseas | Y:Hutchison Panama 2
 involving BlackRock and MSC | pe31253152@2
 in a deal valued at about | A:msc2
 Beijing objected | pe33009797@7 | reuse=Tiananmen, last part | quick=true
-and the deal became caught up | pe29188252@10 | reuse=the Capitol street, later in the shot
+and the deal became caught up | pe29188252@10 | reuse=the Capitol street, later in the shot | hold=one sentence, one picture
 between China and the United | px58580@16 | reuse=Beijing at dusk, later in the shot
 Then, in January 2026 | Y:Panama news 1
 ruled Hutchison’s concession unconstitutional | Y:Panama news 2
@@ -134,7 +137,7 @@ reaches far beyond the waterfront | Y:drone over port and city
 So, if your country needed | Y:Lekki or Chancay from the sea
 but couldn’t afford to build | pe35039430@4
 what would you offer | pe8426052@4 | reuse=the signing, last part
-A share of the profits | pe39061007@12 | quick=true | reuse=the counter, later in the shot
+A share of the profits | pe39061007@12 | quick=true | reuse=the counter, later in the shot | hold=one sentence, one picture
 The right to run it | Y:terminal, wide
 Or something more | pe28801855@3 | quick=true
 Let me know in the comments | Y:ship heading out

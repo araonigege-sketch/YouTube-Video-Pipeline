@@ -6,11 +6,11 @@ w=Words.load(P/'words.json'); pg=yaml.safe_load((P/'pages.yaml').read_text())
 rows=[]; prev=0.0; err=0
 # owner clips: alias -> (file, crop that removes a burned-in signature, logo or subtitle)
 SIG=[0,0,0.88,0.88]
-CLIPS={'PCTA':('vdmzR1OmQgY',SIG),'PCTB':('1B-kqKslQXY',SIG),'PIR':('YCj5prVcxfQ',None),'HAM':('GFlXs9i2OKo',None),'XIB':('EugeYL-oVKA',None),'CHI':('2xI8GSWzh-g',None),
-       'CHA':('OR5Q_eAxIlg',None),'CHC':('qEJkHRdidO4',None),'HBT':('Hx1gmPGKiPE',None),'HBF':('HXf7iw8Lbcg',None),'LEK':('x-G6cEuFDJM',None),'LEC':('7vHaI7x-L3M',None),
+CLIPS={'PCTA':('vdmzR1OmQgY',SIG),'PCTB':('1B-kqKslQXY',SIG),'PIR':('YCj5prVcxfQ',None),'HAM':('GFlXs9i2OKo',None),'XIB':('EugeYL-oVKA',None),'CHI':('2xI8GSWzh-g',[0.3, 0.1, 0.68, 0.68]),
+       'CHA':('OR5Q_eAxIlg',[0.09, 0.115, 0.82, 0.82]),'CHC':('qEJkHRdidO4',[0.2, 0.0, 0.8, 0.8]),'HBT':('Hx1gmPGKiPE',[0.06, 0.0, 0.88, 0.88]),'HBF':('HXf7iw8Lbcg',None),'LEK':('x-G6cEuFDJM',[0.2, 0.16, 0.66, 0.66]),'LEC':('7vHaI7x-L3M',[0.2, 0.05, 0.7, 0.7]),
        'DJI':('vFJK-Y7VKr8',None),'LBC':('hBuO0zyiy0U',None),'KIN':('Di7NQrZ4zs4',None),'PPC':('LiX4cg98rXU',None),'COS':('9bYdnv1BvjQ',None),'CMA':('F4o3zlGKTFw',None),
        'SHG':('GSpILkVBKkA',None),'KAR':('TXsvwUPWOzs',None),'ERT':('25dFB6DB_kU',None),'ECO':('2HWM0qVtwMc',None),'AFN':('N5NwE-joZAg',None),'LIN':('DJWdffS9YWQ',None),
-       'RWG':('B_JczjihVxs',None),'SIN':('wQbvLga36hI',None)}
+       'RWG':('B_JczjihVxs',None),'SIN':('wQbvLga36hI',[0.12, 0.15, 0.7, 0.7])}
 fills={}; STAND='xi_indonesia1'      # -s: a placeholder picture for archive items that have not arrived (for --check only)
 for ln in open(S/'fills.txt'):
     if ln.strip() and not ln.startswith('#'):

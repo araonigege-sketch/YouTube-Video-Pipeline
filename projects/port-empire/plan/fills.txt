@@ -1,1 +1,146 @@
-# start phrase of a Y: slot | clip@in-point | options.  Clip aliases are in build.py (CLIPS).
+# made by fills.py from fills_t.txt
+0 | PCTA@18
+a Chinese company gained an indirect | PCTA@90
+China didn’t need to own | PCTA@9.2
+And a terminal doesn’t only | PCTA@98.6
+about $1.67 billion in revenue | PCTB@3.8
+The terminals in its domestic | PCTA@58.2
+the equivalent of about 153 | PCTA@104.2 | hold=the long list of containers, a slow top-down take
+to run two container piers | PCTB@32
+for 51% | PCTB@61.3
+after COSCO took control | PCTB@58.7
+its own container ships became | PCTB@64.2
+That’s vertical integration in action | PCTB@16.6
+Invest in the terminal | PCTB@36
+and build it into your own | PCTA@81
+and in October 2021 | PCTA@47
+the parent company of the shipping | PCTA@64.8
+who owns the infrastructure | PCTA@30
+Let me know in the comments | PCTB@45.5
+There are four main ways | CHC@8.8
+and they can overlap | CHC@23.2
+The money might pay for breakwaters | CHC@57
+or new berths | CHC@11.2
+The second is to build it | CHC@34.6
+the builders and the operators | CHC@85
+all at once | CHI@72.15
+They’re trying to create | pe37287417@5
+Take Chancay, in Peru | CHC@110.4
+Until recently, it was | CHA@6.3
+Here’s a detail many people | CHC@46
+In 2019, COSCO Shipping Ports | CHC@39.5
+The idea was simple | CHC@49.3
+A deep-water port with direct | CHC@64.6
+could cut out slower routes | pe28801896@2
+In November 2024, the Chinese | XIB@316.4
+jointly inaugurated the port | CHI@77.4
+exporter shipping to China | pe30261526@3
+handled more than 3 million | CHI@64.7
+between June and December 2025 | CHA@30.7
+And in the first half of 2026 | CHI@129.1
+But COSCO also reported | CHI@101.5
+Building an impressive port | CHI@68.92
+attracting cargo | CHA@252.95
+and earning a decent return | pe38557069@2
+are three different | CHC@69.6
+So, how was this network | HBT@185
+Which brings us to the most | HBT@203
+Hambantota, in Sri Lanka | HBT@135
+and Chinese companies built it | HBT@147.5
+It opened in 2010 | HBT@79.3
+But it struggled to attract | HBT@143
+Under the agreement, Sri Lanka’s | HBT@19.6
+In 2025, according to the port’s | HBT@100.6
+The case critics point to | DJI@67
+In 2013, China Merchants | DJI@12
+and later helped develop | DJI@100 | crop=[0.14, 0.0, 0.84, 0.84]
+right next to it | DJI@109 | crop=[0.14, 0.0, 0.84, 0.84]
+sitting side by side | DJI@76
+But Djibouti also hosts | DJI@44
+invests in and runs terminals | DJI@84
+in eight container terminals | KIN@15.1
+Jamaica and Rotterdam | KIN@90.5
+Terminal Link | KIN@103.5
+Then, in 2020, Terminal Link | KIN@115
+in eight terminals from CMA | KIN@156.2
+But it changed who had | KIN@129
+The right to run it | KIN@54.5
+or runs a terminal | KIN@111.6
+And a congested terminal | KIN@172.2
+in headline news. Piraeus | PIR@175
+In 2008, COSCO won | PIR@27.3
+the port authority itself | PIR@122
+In 2016, COSCO paid | PIR@140
+and later raised that to 67 | PIR@155
+Greece didn’t hand over Piraeus | PIR@98
+In 2025, the Piraeus Port | PIR@275
+€250.8 million | PIR@47
+and €86.2 million in profit | PIR@192.5
+at the COSCO-run container terminal | PCTB@28.7
+China hasn’t acquired sovereignty | PIR@183
+reaches far beyond the waterfront | PIR@165
+at 168 ports across 90 | PIR@148
+And if you enjoy exploring | PIR@228
+please like this video | pe37287417@30 | reuse=the ship from above, a later part of the take
+A shipping line controls | HAM@27.5
+The first is COSCO | LBC@39.83 | crop=[0.29, 0.05, 0.7, 0.7]
+Now, COSCO’s model has | HAM@88
+Vertical integration | CHA@34.85
+By the time COSCO bought | HAM@45
+It became the sea-based half | HAM@35
+COSCO wanted 35% | HAM@54
+it was allowed only 24.99% | HAM@101
+on the year before | HAM@107
+They included 30% of Rotterdam | RWG@36.1
+one of the terminals | RWG@47.5
+Not the port of Rotterdam | RWG@121.2
+One terminal in it | RWG@69
+and what has actually been | RWG@137.6
+better coordination | CHA@133.5
+They included terminals in Singapore | SIN@20
+in some of the infrastructure | SIN@34
+A Chinese construction company | LEK@131.1
+designs and builds the port | LEK@173.8
+Because a modern port is | LEK@102.8
+takes years to build | LEK@110.6
+Many countries need one | LEK@34.2
+The Lekki Deep Sea Port | LEC@199.95
+was commissioned in January 2023 | LEC@67
+at a cost of about $1.5 billion | LEK@252.3
+So, the builder, the investors | LEK@247.5
+the landlord and the terminal | LEK@233.4
+aren’t all the same | LEK@265
+There are commercial limits too | LEK@227.3
+Add construction contracts | LEK@181.6
+So, if your country needed | LEK@269.3
+to sell OOCL’s terminal | LBC@19.2
+It went to a Macquarie-led | LBC@182.65
+for $1.78 billion | LBC@158.7
+billion. | LBC@192.1
+million tonnes of | HBT@151.9
+The port’s loan repayments | HBT@11.0
+Hambantota handled 8.24 million | HBT@85.6
+where it didn’t hold a controlling | KIN@68.9
+without buying entire ports | SIN@10
+isn’t to buy a port | PCTA@52.8
+And not even a state-owned | LEK@224.75
+But its companies have acquired | PCTA@41.35
+energy and trade all depend | PCTA@75.6
+at just over half | DJI@32 | crop=[0.25, 0.0, 0.72, 0.72]
+that also had Chinese ownership | PCTA@23.1
+oil, copper | PIR@41.6
+The operator invests, pays | PPC@281.9
+Hutchison Ports, owned by | PPC@126
+That difference will matter | PPC@209.9
+The fourth is a long-term | PPC@446.5
+A government or port authority gives | SIN@46
+to run a terminal for a set | PPC@93.2
+there’s Panama | PPC@353.95
+And remember, CK Hutchison | PPC@321.2
+to sell much of its overseas | PPC@229
+in the number of overseas ports | PPC@286.9 | crop=[0.1, 0.3, 0.7, 0.7]
+Multiply deals like that | CHI@26
+was up more than 70% | CHI@59
+Information: port operators can have | RWG@149.0
+And leverage: if a country | PIR@75
+on one foreign partner | DJI@56 | crop=[0.28, 0.0, 0.7, 0.7]

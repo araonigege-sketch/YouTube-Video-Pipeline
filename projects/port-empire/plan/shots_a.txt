@@ -93,7 +93,7 @@ And a terminal doesn’t only | Y:OOCL or other ship at a COSCO terminal
 It earns money from competitors | pe35053248@4 | reuse=a rival's ship (Maersk) at the quay, later part
 In 2025, COSCO Shipping Ports | Y:COSCO Ports terminal, wide
 about $1.67 billion in revenue | Y:PCT cranes at sunset
-and $312 million in profit | pe39061007@2
+and $312 million in profit | pe39061007@2 | hold=one sentence, one picture
 The terminals in its domestic | Y:PCT, ship alongside
 the equivalent of about 153 | Y:containers stacked, PCT
 And more than three-quarters | pe35907908@30 | reuse=the night port, a different part of the long take
@@ -114,7 +114,7 @@ The money might pay for breakwaters | Y:Chancay breakwater
 deeper channels, cranes | pe41736636@3
 or new berths | Y:Chancay or Lekki quay works
 The lender typically expects | pe38471111@6
-but providing a loan alone | pe7841671@1
+but providing a loan alone | pe7841671@1 | hold=one sentence, one picture
 The second is to build it | Y:works, piles or cranes
 A Chinese construction company | Y:Lekki works 1
 designs and builds the port | Y:Lekki works 2
@@ -124,7 +124,7 @@ or runs a terminal | Y:terminal operations
 A minority stake can bring | pe38656963@2
 but usually not control | pe6951392@5 | reuse=the empty table, later in the shot
 A majority stake can bring | pe8426052@1
-depending on the agreements | pe7841671@6 | reuse=the contract, later in the shot
+depending on the agreements | pe7841671@6 | reuse=the contract, later in the shot | hold=one sentence, one picture
 Think of it like owning | pe39312669@1
 You don’t run the kitchen | pe7818021@12 | quick=true
 But depending on the deal | pe37804847@1 | quick=true
