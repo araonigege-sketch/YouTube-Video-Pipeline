@@ -106,7 +106,8 @@ Beijing objected | pe33009797@7 | reuse=Tiananmen, last part | quick=true
 and the deal became caught up | pe29188252@10 | reuse=the Capitol street, later in the shot | hold=one sentence, one picture
 between China and the United | px58580@16 | reuse=Beijing at dusk, later in the shot
 Then, in January 2026 | Y:Panama news 1
-ruled Hutchison’s concession unconstitutional | Y:Panama news 2
+Panama’s Supreme Court | Y:court building
+Hutchison’s concession unconstitutional | Y:Panama news 2
 The government took over | Y:Panama news 3
 and appointed temporary operators | A:balboa
 and Hutchison challenged | pe5396826@0.3

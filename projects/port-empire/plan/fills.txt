@@ -69,7 +69,7 @@ or runs a terminal | KIN@111.6 | crop=[0.1, 0.0, 0.78, 0.78]
 And a congested terminal | KIN@172.2
 in headline news. Piraeus | PIR@175
 In 2008, COSCO won | PIR@27.3
-the port authority itself | PIR@122
+the port authority itself | PIR@122 | reuse=the terminal, a later moment of the long take
 In 2016, COSCO paid | PIR@140
 and later raised that to 67 | PIR@155
 Greece didn’t hand over Piraeus | PIR@98
@@ -98,7 +98,7 @@ One terminal in it | RWG@69
 and what has actually been | RWG@137.6
 better coordination | CHA@133.5
 They included terminals in Singapore | SIN@41.3
-in some of the infrastructure | SIN@58.7
+in some of the infrastructure | SIN@58.7 | reuse=the cranes, a later moment of the take
 A Chinese construction company | LEK@131.1 | crop=[0.3, 0.08, 0.68, 0.68]
 designs and builds the port | LEK@173.8
 Because a modern port is | LEK@102.8 | crop=[0.2, 0.19, 0.64, 0.64]
@@ -133,7 +133,7 @@ The operator invests, pays | PPC@281.9
 Hutchison Ports, owned by | PPC@126
 That difference will matter | PPC@209.9
 The fourth is a long-term | PPC@446.5
-A government or port authority gives | PIR@129
+A government or port authority gives | PIR@129 | reuse=the harbour, a later moment of the long take
 to run a terminal for a set | PPC@93.2
 there’s Panama | PPC@353.95
 And remember, CK Hutchison | PPC@321.2
@@ -176,3 +176,14 @@ becomes much easier to | SHG@120.2
 In August 2025, foreign ministry | LIN@22 | box=true
 said such claims were | LIN@38 | crop=[0.2, 0.05, 0.62, 0.62] | box=true
 sensitive information about | CHA@141
+Then, in January 2026 | ECO@24.6 | crop=[0.0, 0.14, 0.64, 0.64] | box=true
+Panama’s Supreme Court | ECO@15.05 | crop=[0.0, 0.1, 0.76, 0.76] | box=true
+Hutchison’s concession unconstitutional | ECO@135.3 | crop=[0.02, 0.15, 0.63, 0.63] | box=true
+The government took over | ECO@158.6 | crop=[0.24, 0.03, 0.58, 0.58] | box=true
+According to China Merchants Port | HBT@163.84 | real=true
+with China Merchants Port | HBT@13.1
+under a 99-year concession | pe8478946@6.5
+No military activity is allowed | pe35239446@14 | reuse=the warship deck, later in the shot
+A 99-year concession is | pe8471105@8
+an extraordinarily long commitment | pe37127207@6
+can make a badly placed | pe30086739@1

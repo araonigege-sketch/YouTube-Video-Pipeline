@@ -175,7 +175,7 @@ shots:
   - {at: "a seat at the table", src: "broll/pe16478422.mp4", from: 2.0, move: "none", quick: true}
   - {at: "and a good view", src: "broll/pe4253337.mp4", from: 9.0, move: "none"}
   - {at: "The fourth is a long-term", src: "pd/yt_LiX4cg98rXU.mp4", from: 446.5, move: "none"}
-  - {at: "A government or port authority gives", src: "pd/yt_YCj5prVcxfQ.mp4", from: 129.0, move: "none"}
+  - {at: "A government or port authority gives", src: "pd/yt_YCj5prVcxfQ.mp4", from: 129.0, move: "none", reuse: "the harbour, a later moment of the long take"}
   - {at: "to run a terminal for a set", src: "pd/yt_LiX4cg98rXU.mp4", from: 93.2, move: "none"}
   - {at: "The operator invests, pays", src: "pd/yt_LiX4cg98rXU.mp4", from: 281.9, move: "none"}
   - {at: "and earns money from the cargo", src: "broll/pe32750414.mp4", from: 11.0, move: "none", reuse: "the box yard, later in the take"}
@@ -196,7 +196,7 @@ shots:
   - {at: "through a loan and convertible", src: "broll/pe31750574.mp4", from: 5.0, move: "none", reuse: "the money, later in the shot"}
   - {at: "CMA CGM got cash it needed", src: "broll/pe17344781.mp4", from: 44.0, move: "none", reuse: "the CMA CGM ship, further on"}
   - {at: "while its Chinese partner", src: "broll/pe2317680.mp4", from: 24.0, move: "none", reuse: "the harbour, a different part of the long take", hold: "the deal, a slow aerial"}
-  - {"at": "According to China Merchants Port", "src": "pd/pending_158.mp4"}
+  - {at: "According to China Merchants Port", src: "pd/yt_Hx1gmPGKiPE.mp4", crop: [0.06, 0.0, 0.88, 0.88], from: 163.84, move: "none", real: true}
   - at: the deal expanded its global
     page: illus
     name: p_bars
@@ -295,7 +295,7 @@ shots:
     - {label: '2015', value: 3.4, text: 3.4 million, color: red, a: 'about 3.4 million, and'}
   - {at: "Then, during Greece’s debt crisis", src: "broll/pe41576658.mp4", from: 3.0, move: "none"}
   - {at: "the government put a majority", src: "broll/pe36550711.mp4", from: 1.0, move: "none"}
-  - {at: "the port authority itself", src: "pd/yt_YCj5prVcxfQ.mp4", from: 122.0, move: "none"}
+  - {at: "the port authority itself", src: "pd/yt_YCj5prVcxfQ.mp4", from: 122.0, move: "none", reuse: "the terminal, a later moment of the long take"}
   - {at: "In 2016, COSCO paid", src: "pd/yt_YCj5prVcxfQ.mp4", from: 140.0, move: "none"}
   - {at: "for 51%", src: "pd/yt_1B-kqKslQXY.mp4", crop: [0, 0, 0.88, 0.88], from: 61.3, move: "none"}
   - {at: "and later raised that to 67", src: "pd/yt_YCj5prVcxfQ.mp4", from: 155.1, move: "none"}
@@ -371,10 +371,10 @@ shots:
   - {at: "into deep debt trouble", src: "broll/pe18993612.mp4", from: 4.0, move: "none"}
   - {at: "In 2017, Sri Lanka agreed", src: "broll/pe18993615.mp4", from: 2.0, move: "none"}
   - {at: "a deal worth about $1.12 billion", src: "broll/pe8426053.mp4", from: 3.0, move: "none", reuse: "a handshake, later in the shot"}
-  - {"at": "with China Merchants Port", "src": "pd/pending_235.mp4"}
+  - {at: "with China Merchants Port", src: "pd/yt_Hx1gmPGKiPE.mp4", crop: [0.06, 0.0, 0.88, 0.88], from: 13.1, move: "none"}
   - {"at": "It gave the Chinese company", "src": "pd/pending_236.mp4"}
   - {"at": "the port’s commercial operating business", "src": "pd/pending_237.mp4"}
-  - {"at": "under a 99-year concession", "src": "pd/pending_238.mp4"}
+  - {at: "under a 99-year concession", src: "broll/pe8478946.mp4", from: 6.5, move: "none"}
   - {at: "To many critics, this became", src: "broll/pe7592798.mp4", from: 4.0, move: "none"}
   - at: China lends a poor country
     page: illus
@@ -412,12 +412,12 @@ shots:
     - {f: loans, to: owed, a: loans still had, color: red}
   - {at: "Under the agreement, Sri Lanka’s", src: "pd/yt_Hx1gmPGKiPE.mp4", crop: [0.06, 0.0, 0.88, 0.88], from: 19.6, move: "none"}
   - {at: "sole authority over security", src: "broll/pe17628459.mp4", from: 1.0, move: "none"}
-  - {"at": "No military activity is allowed", "src": "pd/pending_252.mp4"}
+  - {at: "No military activity is allowed", src: "broll/pe35239446.mp4", from: 14.0, move: "none", reuse: "the warship deck, later in the shot"}
   - {at: "And in 2026, AidData said", page: "photo", src: "archive/aiddata.jpg", zoom: 0.05, scale: 1.7, origin: "24% 42%", reuse: "the same AidData event, close on its banner"}
   - {at: "evidence supporting the “debt trap”", src: "broll/pe18993628.mp4", from: 14.0, move: "none", reuse: "Colombo, later in the shot"}
   - {at: "But that more complicated history", src: "broll/pe30935567.mp4", from: 14.0, move: "none", reuse: "Colombo's skyline, later in the shot", hold: "one calm line"}
-  - {"at": "A 99-year concession is", "src": "pd/pending_256.mp4"}
-  - {"at": "an extraordinarily long commitment", "src": "pd/pending_257.mp4"}
+  - {at: "A 99-year concession is", src: "broll/pe8471105.mp4", from: 8.0, move: "none"}
+  - {at: "an extraordinarily long commitment", src: "broll/pe37127207.mp4", from: 6.0, move: "none"}
   - {at: "stretching across generations", src: "broll/px309436.mp4", from: 1.0, move: "none"}
   - {"at": "And the story didn’t end", "src": "pd/pending_259.mp4"}
   - {at: "In 2025, according to the port’s", src: "pd/yt_Hx1gmPGKiPE.mp4", crop: [0.06, 0.0, 0.88, 0.88], from: 100.6, move: "none"}
@@ -676,9 +676,10 @@ shots:
   - {at: "Beijing objected", src: "broll/pe33009797.mp4", from: 7.0, move: "none", quick: true, reuse: "Tiananmen, last part"}
   - {at: "and the deal became caught up", src: "broll/pe29188252.mp4", from: 10.0, move: "none", reuse: "the Capitol street, later in the shot", hold: "one sentence, one picture"}
   - {at: "between China and the United", src: "broll/px58580.mp4", from: 16.0, move: "none", reuse: "Beijing at dusk, later in the shot"}
-  - {"at": "Then, in January 2026", "src": "pd/pending_375.mp4"}
-  - {"at": "ruled Hutchison’s concession unconstitutional", "src": "pd/pending_376.mp4"}
-  - {"at": "The government took over", "src": "pd/pending_377.mp4"}
+  - {at: "Then, in January 2026", src: "pd/yt_2HWM0qVtwMc.mp4", from: 24.6, move: "none", crop: [0.0, 0.14, 0.64, 0.64], box: true}
+  - {at: "Panama’s Supreme Court", src: "pd/yt_2HWM0qVtwMc.mp4", from: 15.05, move: "none", quick: true, crop: [0.0, 0.1, 0.76, 0.76], box: true}
+  - {at: "Hutchison’s concession unconstitutional", src: "pd/yt_2HWM0qVtwMc.mp4", from: 135.3, move: "none", crop: [0.02, 0.15, 0.63, 0.63], box: true}
+  - {at: "The government took over", src: "pd/yt_2HWM0qVtwMc.mp4", from: 158.6, move: "none", crop: [0.24, 0.03, 0.58, 0.58], box: true}
   - {at: "and appointed temporary operators", page: "photo", src: "archive/balboa.jpg", zoom: 0.05}
   - {at: "and Hutchison challenged", src: "broll/pe5396826.mp4", from: 0.3, move: "none"}
   - {at: "There are commercial limits too", src: "pd/yt_x-G6cEuFDJM.mp4", crop: [0.2, 0.16, 0.66, 0.66], from: 227.3, move: "none"}
@@ -689,15 +690,15 @@ shots:
   - {at: "Cargo can disappoint", src: "broll/pe3001273.mp4", from: 10.0, move: "none", quick: true}
   - {at: "Politics can change", src: "broll/pe36495348.mp4", from: 60.0, move: "none", quick: true, reuse: "the Reichstag dome, a different part of the long take"}
   - {at: "And not even a state-owned", src: "pd/yt_x-G6cEuFDJM.mp4", crop: [0.2, 0.16, 0.66, 0.66], from: 224.75, move: "none"}
-  - {"at": "can make a badly placed", "src": "pd/pending_388.mp4"}
+  - {at: "can make a badly placed", src: "broll/pe30086739.mp4", from: 1.0, move: "none"}
   - {at: "That $815 million transaction", page: "chapter", n: 9, title: "A place inside the network"}
   - {at: "didn’t change a single international", src: "broll/pe31048133.mp4", from: 16.0, move: "none", reuse: "the harbour, later in the shot"}
   - {at: "No new territory appeared", src: "broll/px58151.mp4", from: 14.0, move: "none", reuse: "Beijing, later in the shot"}
   - {at: "But it changed who had", src: "pd/yt_Di7NQrZ4zs4.mp4", from: 129.0, move: "none"}
-  - {at: "in some of the infrastructure", src: "pd/yt_wQbvLga36hI.mp4", crop: [0.2, 0.0, 0.76, 0.76], from: 58.7, move: "none"}
+  - {at: "in some of the infrastructure", src: "pd/yt_wQbvLga36hI.mp4", crop: [0.2, 0.0, 0.76, 0.76], from: 58.7, move: "none", reuse: "the cranes, a later moment of the take"}
   - {at: "Multiply deals like that", src: "pd/yt_2xI8GSWzh-g.mp4", crop: [0.12, 0.16, 0.62, 0.62], from: 26.0, move: "none"}
   - {at: "Add construction contracts", src: "pd/yt_x-G6cEuFDJM.mp4", crop: [0.2, 0.16, 0.66, 0.66], from: 181.6, move: "none"}
-  - {"at": "long-term concessions and entirely", "src": "pd/pending_396.mp4"}
+  - {"at": "long-term concessions and entirely", "src": "pd/pending_397.mp4"}
   - {at: "And the scale of China’s", src: "pd/yt_GSpILkVBKkA.mp4", crop: [0.14, 0.07, 0.86, 0.86], from: 20.5, move: "none"}
   - {at: "becomes much easier to", src: "pd/yt_GSpILkVBKkA.mp4", crop: [0.14, 0.07, 0.86, 0.86], from: 120.2, move: "none"}
   - {at: "China hasn’t acquired sovereignty", src: "pd/yt_YCj5prVcxfQ.mp4", from: 183.0, move: "none"}

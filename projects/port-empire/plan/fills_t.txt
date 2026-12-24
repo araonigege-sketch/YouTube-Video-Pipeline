@@ -69,7 +69,7 @@
 132.6 | KIN@172.2
 457.0 | PIR@175
 474.8 | PIR@27.3
-500.5 | PIR@122
+500.5 | PIR@122 | reuse=the terminal, a later moment of the long take
 503.2 | PIR@140
 509.5 | PIR@155
 515.4 | PIR@98
@@ -176,3 +176,14 @@
 975.9 | LIN@22 | box=true
 979.9 | LIN@38 | crop=[0.2, 0.05, 0.62, 0.62] | box=true
 959.4 | CHA@141
+1114.5 | ECO@24.6 | crop=[0.0, 0.14, 0.64, 0.64] | box=true
+1117.1 | ECO@15.05 | crop=[0.0, 0.1, 0.76, 0.76] | box=true
+1118.8 | ECO@135.3 | crop=[0.02, 0.15, 0.63, 0.63] | box=true
+1121.7 | ECO@158.6 | crop=[0.24, 0.03, 0.58, 0.58] | box=true
+435.3 | HBT@163.84 | real=true
+674.5 | HBT@13.1
+681.7 | pe8478946@6.5
+733.7 | pe35239446@14 | reuse=the warship deck, later in the shot
+750.1 | pe8471105@8
+752.0 | pe37127207@6
+1151.2 | pe30086739@1
