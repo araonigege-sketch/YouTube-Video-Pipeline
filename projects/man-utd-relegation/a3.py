@@ -9,7 +9,6 @@ def tiny_tv(c, sh, t0, t1):
     c.item(sh, f'<g transform="scale(1.7)">{tv(420, 250, pitch_tv(420, 250))}</g>', 600, 390, 1, None)
     c.item(sh, badge("premierleague", 90), 600, 780, 1, t0 + .15, "pop")
     for k in range(3):
-        c.item(sh, notes_stack(9 - k % 2, 170), 360 + k * 240, 1040 - 20, 1, None) if False else None
     c.item(sh, f'<g transform="scale(.34)">{tv(420, 250, pitch_tv(420, 250))}</g>', 1420, 630, 1, tc, "pop")
     c.item(sh, badge("efl", 110), 1420, 790, 1, tc + .15, "pop")
     pen(c, sh, tt - .1, "tiny", 1420, 480, 130, RED, sfx="scribble")
@@ -46,7 +45,7 @@ def old_decisions(c, sh, t0, t1):
     tp, td = W(c, "still paying", t0), W(c, "decisions", t0)
     for k in range(3):
         s_, _ = big_sheet(360, 480, 6, "CONTRACT")
-        c.item(sh, s_ + f'<g transform="translate(0 150)">{badge("premierleague", 56)}</g>', 420 + k * 540, 470, 1, td - .7 + k * .2, "up", rot=(-4, 2, -2)[k])
+        c.item(sh, s_ + f'<g transform="translate(0 150)">{badge("premierleague", 56)}</g>', 420 + k * 540, 470, 1, min(td - .7, t0 + .3) + k * .2, "up", rot=(-4, 2, -2)[k])
     coins_fly(c, sh, tp, 960, 1060, 960, 640, 5, .18, .5, 34, -60)
     pen(c, sh, tp + .1, "still paying", 960, 960, 150, CREAM)
 
@@ -57,7 +56,7 @@ def overnight(c, sh, t0, t1):
     to = W(c, "overnight.", t0)
     sh.add(rect(0, 860, 1920, 220, "#31505F", 0) + f'<circle cx="1560" cy="230" r="92" fill="{CREAM}"/><circle cx="1524" cy="206" r="82" fill="{X.NIGHT}"/>')
     sh.add(desk(1000, 760, 900, DARKWOOD, "#6E5138"))
-    u = char(c, sh, 420, 1000, 1.35, CFO, 1, "rest", "worried" if False else "flat", t0, t1, 3)
+    u = char(c, sh, 420, 1000, 1.35, CFO, 1, "rest", "flat", t0, t1, 3)
     for k in range(4):
         c.item(sh, sheet(250, 90, "", 2), 880, 720 - k * 40, 1, None)
     c.item(sh, X_clock(), 1220, 640, 1, None)
@@ -236,7 +235,7 @@ def g45(c, sh, t0, t1):
     c.item(sh, ticket("HOME GAME", 760, 380, "#C9C2A6", f'<g transform="translate(-60 40)">{badge("efl", 170)}</g>'), 560, 400, 1, t0 + .05, "left")
     c.item(sh, notes_stack(6, 230), 1420, 760, 1, tv_ - .35, "up")
     pen(c, sh, tv_ - .15, "£4.5m", 1420, 520, 230, RED, sfx="scribble")
-    pen(c, sh, t0 - .5, "per game", 560, 760, 130)
+    pen(c, sh, t0 - 3, "per game", 560, 760, 130)
 
 
 # "Same stadium, same fans, very different price."

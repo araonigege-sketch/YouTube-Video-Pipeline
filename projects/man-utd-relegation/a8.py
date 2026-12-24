@@ -36,7 +36,7 @@ def catch(c, sh, t0, t1):
     bg(sh, "desk")
     t2, tn = W(c, "twice", t0), W(c, "never", t0)
     for k in range(2):
-        c.item(sh, ticket("", 520, 240, MUSTARD, T("EXEMPTION", -46, 22, 58)), 600 + k * 720, 340, 1, t2 - .35 + k * .25, "drop", rot=(-3, 3)[k])
+        c.item(sh, ticket("", 520, 240, MUSTARD, T("EXEMPTION", -46, 22, 58)), 600 + k * 720, 340, 1, t2 - .35 + k * .25, "up", rot=(-3, 3)[k])
     pen(c, sh, W(c, "catch?", t0) - .1, "the catch", 960, 150, 110, CREAM)
     pen(c, sh, t2, "only twice", 960, 640, 180, CREAM, sfx="scribble")
     pen(c, sh, tn, "never two years in a row", 960, 860, 140, CREAM)
@@ -62,7 +62,7 @@ def big_question(c, sh, t0, t1):
     bg(sh, "wall")
     h = char(c, sh, 760, 1000, 1.5, HOST, 0, "rest", "smile", t0, t1, 2)
     tq = W(c, "question", t0)
-    h.pose(t0 + .3, "present").pose(tq - .1, "holdup").feel(tq + .3, "flat") if False else h.pose(t0 + .3, "present").pose(tq - .1, "holdup")
+    h.pose(t0 + .3, "present").pose(tq - .1, "holdup")
     c.item(sh, p.question(340), 1360, 430, 1, tq - .1, "pop", sfx="pop")
 
 

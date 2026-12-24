@@ -150,7 +150,6 @@ def before(c, sh, t0, t1):
         t = W(c, w, t0)
         i = c.item(sh, rect(-280, -110, 560, 110, ("#E4D8B8", SOFT_BLUE, "#D9B8A8")[k], 6, 10) + T(n, 0, -36, 54), 620, 596 - k * 114, 1, None)
         c.hide(i, t + .75, .3)
-        c.strike(sh, t, 620, 542 - k * 114, 470, -6, RED, 14) if False else None
         pen(c, sh, t, "− " + hand, 1080, (580, 440, 300)[k], 120, RED, anchor="start", pencil=(k != 1))
     pen(c, sh, tb - .3, "before…", 1080, 760, 150, anchor="start")
 
@@ -225,7 +224,7 @@ def floor65(c, sh, t0, t1):
     stroke(c, sh, t6 - .4, "M300 730 H1640", .4, INK, 14, 1500)
     pen(c, sh, t6 - .1, "£65m before", 1240, 700, 150)
     stroke(c, sh, t0 - .5, "M300 560 H1640", .3, RED, 14, 1500)
-    pen(c, sh, t0 - .5, "£125m now", 1240, 530, 150, RED)
+    pen(c, sh, t0 - 3, "£125m now", 1240, 530, 150, RED)
 
 
 # "The club’s term loan and its £400 million revolving credit facility," / "which lets United borrow as needed up to that limit,"

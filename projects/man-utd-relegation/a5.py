@@ -22,8 +22,8 @@ def cant_shrink(c, sh, t0, t1):
     te, ts = W(c, "every contract", t0), W(c, "shrink", t0)
     for k, v in enumerate(("£££", "£££", "£££")):
         s_, _ = big_sheet(400, 540, 4, "CONTRACT", "£££")
-        c.item(sh, s_, 420 + k * 540, 440, 1, te - .4 + k * .18, "up", rot=(-3, 1, 3)[k])
-    pen(c, sh, W(c, "can’t do", t0) - .1, "can’t touch these", 960, 900, 150, CREAM)
+        c.item(sh, s_, 420 + k * 540, 440, 1, t0 + .05 + k * .12, "up", rot=(-3, 1, 3)[k])
+    pen(c, sh, max(W(c, "can’t do", t0) - .1, t0 + .75), "can’t touch these", 960, 900, 150, CREAM)
     ring(c, sh, ts, 960, 650, 160, 72, RED, 12)
     ring(c, sh, ts + .25, 412, 650, 160, 72, RED, 12, .45)
     ring(c, sh, ts + .5, 1488, 650, 160, 72, RED, 12, .45)
@@ -68,7 +68,7 @@ def detail(c, sh, t0, t1):
 def checklist(c, sh, t0, t1):
     bg(sh)
     tr, tn = W(c, "pay rises", t0), W(c, "relegation wage", t0)
-    s_, ys = big_sheet(560, 820, 1, "PLAYER CONTRACT") if False else (rect(-276, -404, 580, 840, INK, 0, 10, .15) + rect(-290, -420, 580, 840, WHITE, 6, 10) + T("PLAYER CONTRACT", 0, -330, 48) + rect(-230, -296, 460, 7, INK, 0), None)
+    s_, ys = (rect(-276, -404, 580, 840, INK, 0, 10, .15) + rect(-290, -420, 580, 840, WHITE, 6, 10) + T("PLAYER CONTRACT", 0, -330, 48) + rect(-230, -296, 460, 7, INK, 0), None)
     c.item(sh, s_, 480, 540, 1, t0 + .05, "left")
     sh.add("")
     c.item(sh, badge("ucl", 120), 480, 420, 1, W(c, "contracts", t0), "pop")
@@ -122,7 +122,7 @@ def bought(c, sh, t0, t1):
     for k in range(4):
         x = 390 + k * 380
         q = player(c, sh, "united", x, 1000, 1.25, 0, "rest", "smile", 6 + k, k, t0, t1, 10 + k)
-        c.item(sh, f'<path d="M0 -70 q-20 34 0 62" fill="none" {p.S} stroke-width="4"/>' + rect(-86, -10, 172, 88, WHITE, 5, 12) + T("SOLD", 0, 50, 46, RED) if False else rect(-96, -44, 192, 88, WHITE, 5, 12) + T("£", 0, 24, 62, INK), x, 395, 1, t0 + .4 + k * .12, "drop")
+        c.item(sh, rect(-96, -44, 192, 88, WHITE, 5, 12) + T("£", 0, 24, 62, INK), x, 395, 1, t0 + .4 + k * .12, "drop")
     pen(c, sh, W(c, "already bought.", t0) - .1, "already bought", 960, 220, 150)
 
 

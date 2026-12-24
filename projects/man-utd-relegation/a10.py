@@ -129,8 +129,8 @@ def modern(c, sh, t0, t1):
 def two_jobs(c, sh, t0, t1):
     bg(sh)
     tr, tp, tb = W(c, "rebuild", t0), W(c, "while paying", t0), W(c, "getting it", t0)
-    c.item(sh, notes_stack(3, 200), 330, 600, 1, tr - .2, "drop")
-    c.item(sh, notes_stack(6, 200), 580, 600, 1, tr + .1, "drop")
+    c.item(sh, notes_stack(3, 200), 330, 600, 1, t0 + .25, "drop")
+    c.item(sh, notes_stack(6, 200), 580, 600, 1, t0 + .5, "drop")
     pen(c, sh, tr, "fix the money", 470, 760, 120)
     pen(c, sh, tp - .1, "+", 960, 590, 240, RED)
     for k in range(3):
@@ -161,4 +161,4 @@ def table(c, sh, t0, t1):
     h = char(c, sh, 1560, 1000, 1.45, HOST, -1, "rest", "smile", t0, t1, 60)
     h.look_at(t0 + .2, -.8, -.1).pose(tc, "shrug").pose(tt, "wave").look_at(tt - .1, 0, 0).feel(tt, "happy")
     pen(c, sh, tc, "doesn’t care", 760, 980, 150, RED)
-    pen(c, sh, tt - .1, "thanks!", 1520, 250, 130)
+    pen(c, sh, tt - .4, "thanks!", 1520, 250, 130)

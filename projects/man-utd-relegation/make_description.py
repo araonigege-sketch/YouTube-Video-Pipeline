@@ -12,16 +12,16 @@ sys.path.insert(0, str(HERE.parent.parent))
 from channels.paper_explainer.compose import Plan  # noqa: E402
 
 CHAPTERS = [  # (first shot of the chapter, title)
-    ("sign_deal", "The Adidas clause: what relegation would cost United"),
-    ("projector", "1974: the last time United went down"),
-    ("tv_tiny", "Parachute payments and matchdays"),
+    ("signing", "The Adidas clause: what relegation would cost United"),
+    ("rewind", "1974: the last time United went down"),
+    ("tiny_tv", "Parachute payments and matchdays"),
     ("back_adidas", "Adidas and the £286m hole"),
-    ("move_plate", "The bills that don’t shrink"),
-    ("sell_pay", "The lenders’ earnings test"),
-    ("clears", "The stress test: earnings near zero"),
-    ("escape_door", "The escape route, and the race back up"),
-    ("rule85", "New rules, a £2bn stadium and the owners"),
-    ("rivals_party", "Why rivals might not celebrate"),
+    ("move_crest", "The bills that don’t shrink"),
+    ("sell_players", "The lenders’ earnings test"),
+    ("above", "The stress test: earnings near zero"),
+    ("escape", "The escape route, and the race back up"),
+    ("new_rules", "New rules, a £2bn stadium and the owners"),
+    ("rivals", "Why rivals might not celebrate"),
 ]
 
 

@@ -42,8 +42,8 @@ def both_fall(c, sh, t0, t1):
         sh.add(f'<g transform="translate({x} 880)"><g id="{k}" transform="scale(1 1)">{rect(-150, -h, 300, h, col, 6, 6)}</g></g>')
         c.tw(f'tl.fromTo("#{k}",{{attr:{{transform:"scale(1 1)"}}}},{{attr:{{transform:"scale(1 .55)"}},duration:.7,ease:"power2.in",immediateRender:false}},{t:.3f});')
         c.mark(t)
-    pen(c, sh, t0 - .5, "income", 660, 1000, 130)
-    pen(c, sh, t0 - .5, "squad", 1220, 1000, 130)
+    pen(c, sh, t0 - 3, "income", 660, 1000, 130)
+    pen(c, sh, t0 - 3, "squad", 1220, 1000, 130)
     arrow(c, sh, ti + .1, 660, 240, 660, 480, RED, 0, 14)
     arrow(c, sh, tf + .1, 1220, 320, 1220, 540, RED, 0, 14)
     pen(c, sh, tf + .3, "both fall", 1580, 420, 116, RED)
@@ -157,7 +157,7 @@ def conversation(c, sh, t0, t1):
     b.look_at(tb, -.8, .1).pose(td, "think").shake_head(tc + .3)
     a.feel(tc + .4, "worried")
     pen(c, sh, W(c, "wouldn’t", t0) + .1, "not cancelled", 560, 200, 124)
-    c.item(sh, badge("efl", 150), 960, 420, 1, tc - .2, "drop")
+    c.item(sh, badge("efl", 150), 960, 420, 1, tc - .2, "pop")
     pen(c, sh, td, "a harder sell", 1400, 200, 124, RED)
 
 

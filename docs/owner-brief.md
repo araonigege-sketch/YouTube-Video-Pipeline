@@ -160,3 +160,8 @@ Update this file whenever the owner gives new standing instructions.
 - **Voice (owner, 2026-12-24): back to Joe as in the Italian, German and French episodes** (no delivery tag; everything else was the same).
   Verified: voice.py now sends the identical request to the German episode's. Names and foreign words are still guided every time
   (Premier as locked; German, Turkish, Spanish, Italian and other names): "Those are standards."
+- **Ep. 7 v3 (2026-12-24): the owner took the Man Utd video down and asked for a rebuild "to match the established style and beat it where
+  possible".** Narration re-made with Joe, no delivery tag (INEOS respelled "INN-ee-oss"); all 260 shots restaged on clean paper, desk,
+  corkboard, light scenes and maps: 271 pencil writings, 11 maps, no zooms, no covered faces (frame QA: one false alarm, the ½ beside the
+  torn note). Lagos and the Christmas sofa are kept as the two rich settings, cleaned up. Review also looks at the MIDDLE of every shot
+  (not only its end): that is where empty openings and moving items crossing the pencil show up.

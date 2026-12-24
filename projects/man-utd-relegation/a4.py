@@ -40,7 +40,7 @@ def about_sponsors(c, sh, t0, t1):
     ts = W(c, "sponsors.", t0)
     a = char(c, sh, 1330, 1000, 1.45, ADI, -1, "hips", "flat", t0, t1, 2)
     h.pose(t0 + .2, "present").look_at(ts - .3, .8, 0)
-    a.pose(ts - .2, "rest").feel(ts, "smirk") if False else a.nod(ts, 1)
+    a.nod(ts, 1)
     c.item(sh, crest("adidas", 170, True), 975, 270, 1, ts - .1, "pop")
 
 
@@ -66,7 +66,6 @@ def lagos(c, sh, t0, t1):
     tt, tc = W(c, "throw away", t0), W(c, "because", t0)
     f = char(c, sh, 960, 1010, 1.5, LAGOS_FAN, 0, "rest", "smile", t0, t1, 3)
     f.shake_head(tt - .1).pose(tc - .5, "celebrate").feel(tc - .5, "happy")
-    c.item(sh, crest("manutd", 46), 988, 700, 1, None) if False else None
     pen(c, sh, tt - .2, "keeps the shirt", 900, 240, 150)
 
 
@@ -144,7 +143,7 @@ def scenario(c, sh, t0, t1):
     bg(sh, "wall")
     h = char(c, sh, 520, 1000, 1.45, HOST, 1, "rest", "smile", t0, t1, 4)
     tn = W(c, "not a forecast.", t0)
-    h.pose(t0 + .2, "holdup").feel(tn, "flat") if False else h.pose(t0 + .2, "holdup")
+    h.pose(t0 + .2, "holdup")
     pen(c, sh, t0 + .1, "a scenario,", 1280, 420, 170)
     pen(c, sh, tn - .1, "not a forecast", 1280, 620, 170, RED)
 
@@ -167,7 +166,7 @@ def minus286(c, sh, t0, t1):
 # "Now, losing nearly £300 million would be bad enough."
 def bad_enough(c, sh, t0, t1):
     bg(sh, "wall")
-    u = char(c, sh, 520, 1000, 1.45, CHIEF, 1, "rest", "worried" if False else "flat", t0, t1, 5)
+    u = char(c, sh, 520, 1000, 1.45, CHIEF, 1, "rest", "flat", t0, t1, 5)
     b = char(c, sh, 1400, 1000, 1.45, CFO, -1, "rest", "flat", t0, t1, 6)
     tb = W(c, "bad enough.", t0)
     sh.add(desk(960, 740, 420, DARKWOOD, "#A97F55"))

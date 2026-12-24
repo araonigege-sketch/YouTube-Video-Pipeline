@@ -80,7 +80,7 @@ def painless(c, sh, t0, t1):
     c.tween(i, t0 + .4, .6, "translate(0 0) scale(1)", "translate(500 440) scale(1)", "power2.in")
     c.tween(i, t0 + 1.0, .75, "translate(500 440) scale(1)", "translate(1000 0) scale(1)", "power2.out")
     c.sfx_at(t0 + 1.0, "pop")
-    pen(c, sh, ts, "painless", 960, 260, 150, MONEY if False else INK)
+    pen(c, sh, ts, "painless", 960, 260, 150, INK)
 
 
 # "Under Tommy Docherty, United won the Second Division at the first attempt"
@@ -108,7 +108,7 @@ NEED = (("TV deal", 380), ("Champions League", 560), ("global sponsors", 740))
 
 
 def _icons(k):
-    return (tv(190, 116, f'<g transform="scale(.41)">{pitch_tv()}</g>'), f'<circle r="86" fill="{NAVY}" {p.S}/><g transform="translate(0 0)">{X.logo(L("ucl"), 0, 0, 110)}</g>' if False else rect(-92, -78, 184, 156, WHITE, 5, 14) + logo("ucl", 0, 0, 120),
+    return (tv(190, 116, f'<g transform="scale(.41)">{pitch_tv()}</g>'), rect(-92, -78, 184, 156, WHITE, 5, 14) + logo("ucl", 0, 0, 120),
             f'<circle r="80" fill="{SOFT_BLUE}" {p.S}/><path d="M-78 0 H78 M0 -78 V78 M-52 -58 Q0 -30 52 -58 M-52 58 Q0 30 52 58 M0 -78 Q-60 0 0 78 Q60 0 0 -78" fill="none" {p.S} stroke-width="4"/>')[k]
 
 
@@ -116,7 +116,7 @@ def _icons(k):
 def had_none(c, sh, t0, t1):
     bg(sh)
     c.item(sh, shirt(RED, "", 2.1), 430, 560, 1, t0 + .1, "pop")
-    pen(c, sh, W(c, "1974", t0), "1974", 430, 890, 150)
+    pen(c, sh, W(c, "1974", t0), "1974", 430, 912, 150)
     for k, (w, (txt, y)) in enumerate(zip(("no Premier", "no Champions", "no global"), NEED)):
         t = W(c, w, t0)
         yy = 250 + k * 260
@@ -129,7 +129,7 @@ def has_all(c, sh, t0, t1):
     bg(sh)
     c.item(sh, shirt(RED, f'<g transform="translate(26 -30)">{crest("manutd", 40)}</g>' + T("9", 0, 60, 74, WHITE), 2.1), 430, 560, 1, None)
     ta = W(c, "all three.", t0)
-    pen(c, sh, t0 + .2, "2026", 430, 890, 150)
+    pen(c, sh, t0 + .2, "2026", 430, 912, 150)
     for k, (txt, y) in enumerate(NEED):
         yy = 250 + k * 260
         c.item(sh, _icons(k), 900, yy, 1, t0 + .4 + k * .2, "pop")
@@ -246,7 +246,7 @@ def follow(c, sh, t0, t1):
     for k, (n, col, f) in enumerate(names):
         x = 420 + k * 540
         c.item(sh, notes_stack(round(f * 26), 250), x, 760, 1, None)
-        pen(c, sh, t0 - .5, n, x, 900, 120)
+        pen(c, sh, t0 - 3, n, x, 900, 120)
         d = f"M{x - 60} {760 - f * 26 * 25 - 30:.0f} l40 60 l-36 44 l50 56 l-30 40"
         stroke(c, sh, th - .1 + k * .12, d, .25, RED, 12, 260)
     ring(c, sh, ts, 960, 720, 220, 260, RED, 12)

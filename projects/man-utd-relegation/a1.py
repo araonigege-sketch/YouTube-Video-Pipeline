@@ -40,7 +40,7 @@ def ten_shirts(c, sh, t0, t1):
     for k in range(10):
         x = 175 + k * 175
         y = 330 + 45 * (1 - ((x - 960) / 870) ** 2)
-        c.item(sh, shirt(RED, f'<g transform="translate(0 -14)">{crest("adidas", 26)}</g>' if False else "", .92) + rect(-34, -104, 12, 30, WOOD, 3, 3) + rect(22, -104, 12, 30, WOOD, 3, 3), x, y + 92, 1, t0 + .1 + k * .09, "pop")
+        c.item(sh, shirt(RED, "", .92) + rect(-34, -104, 12, 30, WOOD, 3, 3) + rect(22, -104, 12, 30, WOOD, 3, 3), x, y + 92, 1, t0 + .1 + k * .09, "pop")
     pen(c, sh, W(c, "10-year", t0) + .1, "10 years", 800, 790, 170, sfx=None)
     c.item(sh, crest("adidas", 100, True), 1330, 745, 1, ta - .1, "pop")
 
