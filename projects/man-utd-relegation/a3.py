@@ -91,7 +91,7 @@ def tv_fall(c, sh, t0, t1):
     pen(c, sh, t2 - .1, "£200m+", 1090, 430, 140)
     arrow(c, sh, t5 - .5, 930, 520, 1230, 690, RED, -30)
     pen(c, sh, t5, "£57m", 1680, 850, 160, RED, sfx="scribble")
-    c.item(sh, _chute(.26), 1330, 600, 1, tp, "drop")
+    c.item(sh, _chute(.26), 1330, 600, 1, tp, "pop")
 
 
 # "But a parachute is designed to slow your fall."

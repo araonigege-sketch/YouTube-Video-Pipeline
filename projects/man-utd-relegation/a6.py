@@ -170,7 +170,7 @@ def spread(c, sh, t0, t1):
 def not_same(c, sh, t0, t1):
     bg(sh)
     tc, tp = W(c, "cash flow", t0), W(c, "profit", t0)
-    c.item(sh, notes_stack(8, 300), 500, 640, 1, tc - .4, "pop")
+    c.item(sh, notes_stack(8, 300), 500, 640, 1, min(tc - .4, t0 + .05), "pop")
     c.strike(sh, tc + .3, 500, 540, 420, -22, RED, 20)
     pen(c, sh, tc, "not cash flow", 500, 850, 140, RED)
     s_, ys = big_sheet(380, 520, 6, "ACCOUNTS")

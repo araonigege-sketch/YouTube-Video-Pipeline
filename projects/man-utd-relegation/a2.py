@@ -200,6 +200,7 @@ def not_tv(c, sh, t0, t1):
 def slices(c, sh, t0, t1):
     bg(sh)
     tc, tb, tm = W(c, "commercial", t0), W(c, "compared", t0), W(c, "and £153.5", t0)
+    sh.add(f'<circle cx="960" cy="560" r="350" fill="#E6DBBE" stroke="{INK}" stroke-width="5"/>')      # the empty pie waits for its slices
     pie(c, sh, 960, 560, 350, (.468, .305, .227), (RED, NAVY, MUSTARD), [tc - .2, tb, tm])
     c.item(sh, shirt(WHITE, f'<g transform="translate(0 0)">{crest("adidas", 40)}</g>', .95), 1130, 520, 1, tc, "pop")
     c.item(sh, f'<g transform="scale(.42)">{tv(420, 250, pitch_tv(420, 250))}</g>', 810, 730, 1, tb + .1, "pop")
