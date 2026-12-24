@@ -62,3 +62,14 @@ No burned-in subtitles; supply an .srt for YouTube captions instead. Never repea
   big reveal: The Pyre, Long Road Ahead, Tempting Secrets; reflection and close: Heart of Nowhere, The Parting, Frozen Star.
 - Levels the owner asked for: music about 24 dB under the voice, effects about 28 dB under. Master −14 LUFS.
 - Don't reuse tracks from recent episodes of any channel (`projects/*/music.json`).
+
+## Method from episode 2 (`projects/oldest-religion`) — start the next episode from this folder
+- Shots are data in `film/parts/p1–p8.js`; building blocks: `art` (picture in relief light), `relic` (cut-out object on a lit table), `strata`
+  (the dig), `cave` (shadow play on rock with filmed firelight), `scene` (silhouettes over footage), `clay`, `land`, `doors`, `day`, `clip`.
+- Order that worked: stills of every shot (`tools/check.sh`) → fix → the whole film at quarter size (`S=.25` on `tools/render.mjs`) →
+  `tools/motion.py` (jumps, dark stretches, freezes) → one full render (`tools/render.sh 4`) → `tools/motion.py renders/seg`, `tools/verify.sh`.
+- Music: `tools/fetch_music.py`, then cues with start times and gains in `tools/score.py` (it writes `music.json`). Effects are synthesised in `tools/sound.py`.
+- Credits: `tools/sources.py` writes SOURCES.md and DESCRIPTION.txt from what the film really uses. Captions file: `tools/srt.py`.
+- Cut-outs: run one BiRefNet job at a time and never next to a render (memory). Check every mask by eye; it failed on seals and on gaps under arms.
+- Wikimedia pictures: download the 1,280–2,000 px version from `thumb.wikimedia.org` (allowed since 2026-12-24), one at a time.
+- Look for: gold text over bright pages (dim the page), soft close-ups (keep zoom ≤ about 1.4 on 1,000 px pictures), labels that collide on maps.

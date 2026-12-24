@@ -145,6 +145,7 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | danceg | [Dancing girl of Mohenjo-daro.jpg](https://commons.wikimedia.org/wiki/File:Dancing_girl_of_Mohenjo-daro.jpg) | Gary Todd | CC0 |
 | disk | [Disk of Enheduanna (2).jpg](https://commons.wikimedia.org/wiki/File:Disk_of_Enheduanna_%282%29.jpg) | Mefman00 | CC BY 4.0 |
 | drain | [The drainage system at Lothal 2.JPG](https://commons.wikimedia.org/wiki/File:The_drainage_system_at_Lothal_2.JPG) | Abhilashdvbk | CC BY-SA 3.0 |
+| ebih | [Tablet describing goddess Inanna's battle with the mountain Ebih, Sumerian - Oriental Institute Museum, University of Chicago - DSC07117.JPG](https://commons.wikimedia.org/wiki/File:Tablet_describing_goddess_Inanna%27s_battle_with_the_mountain_Ebih,_Sumerian_-_Oriental_Institute_Museum,_University_of_Chicago_-_DSC07117.JPG) | Daderot | CC0 |
 | faro | [Faravahar on Fire Temple, Yazd.jpg](https://commons.wikimedia.org/wiki/File:Faravahar_on_Fire_Temple,_Yazd.jpg) | Bernard Gagnon | CC BY-SA 4.0 |
 | gt1 | [Göbekli Tepe, Urfa.jpg](https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe,_Urfa.jpg) | Teomancimit | CC BY-SA 3.0 |
 | gt2 | [Göbekli Tepe Pillar.JPG](https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe_Pillar.JPG) | Zhengan | CC BY-SA 4.0 |

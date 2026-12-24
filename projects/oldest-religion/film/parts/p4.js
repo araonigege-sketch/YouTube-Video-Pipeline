@@ -17,7 +17,8 @@ S('People have to agree',()=>C.camp({clip:'milky2',id:41,seed:12,from:100,who:[[
 S('Someone has to',()=>art('gt7',[.4,.5,1.1],[.55,.55,1.4]));
 S('shape and drag',()=>C.haul({n:7,from:180,clip:'cloud1'}));
 S('Whatever this place',()=>pillars({cam:[[0,0,3.0,9.8,0,2.1,0],[1,0,1.9,5.8,0,2.6,0]],sy:.3,from:120}));
-S('The archaeologist who led',()=>art('schm',[.5,.25,1.0],[.5,.22,1.15],{txt:[{t0:w('Klaus Schmidt',-.1),t1:w('He argued',.1),kind:'name',big:['Klaus','Schmidt'],small:['1953–2014'],px:104,x:110,y:300}]}));
+S('The archaeologist who led',()=>art('gt6',[.62,.66,1.75],[.60,.52,1.3],{sweep:1}));
+S('Klaus Schmidt',()=>art('schm',[.5,.25,1.0],[.5,.22,1.15],{txt:[{t0:w('Klaus Schmidt',.15),t1:w('He argued',.1),kind:'name',big:['Klaus','Schmidt'],small:['1953–2014'],px:104,x:110,y:300}]}));
 S('He argued that',()=>pillars({cam:[[0,-1.5,2.2,3.4,-1.4,2.9,0],[1,-1.5,3.3,2.7,-1.5,3.5,0]],sy:.3}));
 S('and farming and',()=>art('harvest',[.3,.3,1.6],[.7,.35,1.7]));
 S("It's a thrilling",()=>art('gt5',[.5,.4,1.1],[.5,.55,1.3]));
@@ -69,12 +70,12 @@ S('that a small-brained',()=>art('nal1',[.35,.5,1.1],[.6,.5,1.35],{L:[-.6,.3,1.2
 S('in a South African',()=>land('zaf',[[0,28.4,-26.6,5.0,-14,46],[1,27.8,-26.05,2.4,6,52]],{ex:3,fog:[.12,.12,.16],dim:1.25,labs:[['Rising Star Cave',27.71,-26.02,w('South African',.2),60]]}));
 S("It's a striking",()=>art('nal2',[.3,.3,1.3],[.68,.3,1.35],{L:[-.4,.4,1.2,.7,.4,.3]}));
 S("But many researchers",()=>clip('cavei',{from:150,z:[1.25,1.08],dim:.25,txt:[{t0:w('so for now',-.05),t1:w('Two words',.15),kind:'verdict',small:['A burial 300,000 years ago?'],big:'Unproven',px:130,y:380}]}));
-S('Two words come up',()=>clip('embers',{from:110,L:0,z:[1.02,1.15]}));
+S('Two words come up',()=>clip('embers',{from:110,L:0,z:[1.02,1.15],over:(t)=>{glow(W*.5,H*1.08,1500,'255,96,30',.55+.06*Math.sin(t*2.3));glow(W*.46,H*1.1,800,'255,170,80',.4+.07*Math.sin(t*3.7))},motes:40,mcol:'255,150,70'}));
 S('Animism, which is',()=>clip('stream3',{z:[1.02,1.12],txt:[{t0:w('Animism',-.05),t1:w('places, rivers',.7),kind:'word',big:'Animism',px:130,y:380}]}));
 S('rivers or the land',()=>clip('gmist',{from:30,z:[1.12,1.02]}));
 S('And shamanism',()=>cave({cam:[[0,.5,.45,1.3],[1,.5,.48,1.55]],fire:[0,-.95,.66],k:3.3,dyn:fireDyn('fire1',20),use:'shaman',sh:(g,t,e)=>{const P=pose('stand','stand',0),q=Math.sin(t*4.2);P.el=[.52,2.35];P.hn=[.86,2.92+.12*q];P.eb=[-.44,2.30];P.hb=[-.74,2.86-.12*q];P.hd=[.10,3.08+.03*q];P.kn=[.24,.92];P.ak=[.12+.05*q,.05];person(g,900,900,205,P,{hair:'long',wrap:1});for(const[x,f,h]of[[330,0,'bun'],[1490,1,'short'],[1690,1,'long']])person(g,x,900,170,pose('sit','teach',.3+.3*Math.sin(t*2+x)),{flip:f,hair:h,wrap:1});g.fillRect(-900,896,3800,600)},front:(t,e,a)=>{glow(W*.5,H*1.02,560,'255,150,60',.55);fire(t,a,W*.5,H*.90,760,{c:'fire1',from:20});ground(H*.985,24,3)},txt:[{t0:w('And shamanism',.1),t1:w('for traditions',.6),kind:'word',big:'Shamanism',px:120,y:300,x:110}]}));
-S('who are believed',()=>clip('smoke2',{z:[1.05,1.25],tint:'#ffd0a0',ta:.4,L:0}));
-S('Both are often',()=>cave({cam:[[0,.28,.62,1.5],[1,.34,.58,1.8]],fire:[-.3,.1,.55],k:2.8,use:'wall2',front:(t,e,a)=>{X.save();X.globalCompositeOperation='multiply';[[.36,.42,120,-.15],[.52,.36,112,.1],[.66,.50,124,.22],[.44,.66,104,-.3]].forEach(([x,y,s,r],i)=>{X.globalAlpha=.85*E(t,a+.2+i*.5,a+.9+i*.5);X.filter='blur(3px)';hand(X,W*x,H*y,s,'#8a2f16',r)});X.restore()}}));
+S('who are believed',()=>clip('smoke2',{from:70,z:[1.05,1.25],tint:'#ffd0a0',ta:.4,L:0}));
+S('Both are often',()=>cave({cam:[[0,.28,.62,1.5],[1,.34,.58,1.8]],fire:[-.3,.1,.55],k:2.8,use:'wall2',front:(t,e,a)=>{X.save();X.globalCompositeOperation='multiply';[[.18,.58,124,-.25],[.35,.30,112,.10],[.60,.64,118,.05],[.74,.36,126,.28]].forEach(([x,y,s,r],i)=>{X.globalAlpha=.85*E(t,a+.2+i*.5,a+.9+i*.5);X.filter='blur(3px)';hand(X,W*x,H*y,s,'#8a2f16',r)});X.restore()}}));
 S('But neither is a single',()=>relic([{k:'watch',h:2.7,ry:[-.5,.35],rz:.12}],{th:'night',cam:[[0,-.3,1.6,6.4,0,1.35,0],[1,.3,1.5,5.2,0,1.3,0]]}));
 S('And neither can',()=>strata({y:[[0,5.7],[1,6.4]],ph:2,items:[['axe2',6.15,.6,220,.2]]}));
 S('So, humans may',()=>C.burial({cam:[[0,.5,.52,1.5],[1,.5,.47,1.15]],body:0,ff:30,who:[[560,190,'sit','teach',0,'long',0,(t,e)=>.5+.5*Math.sin(t)],[760,170,'sit','sit',0,'short',1,0],[1330,190,'teach','sit',1,'short',0,(t,e)=>.5+.5*Math.sin(t*.8)],[1530,185,'sit','sit',1,'bun',0,0]]}));

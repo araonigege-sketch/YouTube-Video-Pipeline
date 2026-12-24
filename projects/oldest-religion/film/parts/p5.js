@@ -2,7 +2,7 @@
 import{common}from'./common.js';
 export default k=>{const{S,w,we,art,clip,relic,land,cave,strata,scene,person,pose,rings,limb,line,rule,glow,ridge,grade,lay,frn,side,K}=k,{X,W,H,E,pr,mix,ease,win,nz,cl,outc,rnd,cv}=K,C=common(k);
 const FG=[.07,.09,.13];
-S(830.98,()=>clip('embers',{from:20,L:0,z:[1.1,1.25],over:(t,a)=>{}}));
+S(830.98,()=>clip('embers',{from:20,L:0,z:[1.1,1.25],over:(t)=>{glow(W*.5,H*1.08,1500,'255,96,30',.55+.06*Math.sin(t*2.3));glow(W*.46,H*1.1,800,'255,170,80',.4+.07*Math.sin(t*3.7))},motes:40,mcol:'255,150,70'}));
 S('Not in the ground',()=>clip('milky2',{from:200,z:[1.18,1.02]}));
 S('Most lists',()=>art('scribe15',[.35,.25,1.5],[.6,.45,1.8],{sweep:1}));
 S('But what about knowledge',()=>C.camp({clip:'sunr2',from:240,id:51,seed:19,y:.80,who:[[.28,150,0,'long',0,0,1],[.38,96,0,'short',1,2],[.62,146,1,'short',0,1,1],[.71,92,1,'tuft',1,3],[.78,148,1,'bun',0,4]]}));

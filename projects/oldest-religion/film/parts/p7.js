@@ -26,7 +26,7 @@ S('working from archaeology',()=>relic([{k:'seal3',h:1.7,p:[-1.3,0,0]},{k:'tab6'
 S('see Israelite religion',()=>art('jeru4',[.35,.5,1.1],[.65,.5,1.25]));
 S('Those are different',()=>art('goldglass',[.5,.5,1.05],[.52,.5,1.35],{L:[-.4,.4,1.2,.7,.4,.3]}));
 S('Judaism is one of',()=>art('ww2',[.35,.5,1.1],[.6,.6,1.4]));
-S('with a people',()=>art('isa',[.2,.5,1.02],[.7,.5,1.12],{sweep:1,txt:[{t0:w('for more than three',-.05),t1:w('Jainism',-.05),kind:'num',big:'3,000+ years',px:140,y:420}]}));
+S('with a people',()=>art('isa',[.2,.5,1.02],[.7,.5,1.12],{sweep:1,dim:t=>1-.48*E(t,w('for more than three',-.3),w('for more than three',.3)),txt:[{t0:w('for more than three',-.05),t1:w('Jainism',-.05),kind:'num',big:'3,000+ years',px:140,y:420}]}));
 S('Jainism',()=>art('jtemp',[.5,.55,1.1],[.5,.3,1.3]));
 S('Jains honour',()=>art('maha4',[.69,.5,1.5],[.70,.42,1.75],{L:[.3,-.2,1.1,.75],txt:[{...T('Mahavira','But in',-.2),kind:'name',big:'Mahavira',small:['about 2,500 years ago'],px:110,y:420}]}));
 S('But in Jain belief',()=>relic([{k:'jina2',h:3.1,ry:[-.45,.35]}],{th:'saffron',cam:[[0,-.4,1.7,6.6,0,1.55,0],[1,.3,1.8,5.2,0,1.7,0]]}));
