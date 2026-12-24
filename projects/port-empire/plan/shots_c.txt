@@ -1,0 +1,143 @@
+Now, some Chinese port projects | C:6 Building new routes
+They’re trying to create | Y:ship at Chancay, sea
+Take Chancay, in Peru | Y:Chancay aerial 1
+about 40 miles north | pe19909718@4
+Until recently, it was | Y:Chancay town
+a quiet fishing town | pe19287940@4 | quick=true
+Here’s a detail many people | Y:Chancay construction 3
+The project started with a Peruvian | pe8382429@4
+In 2019, COSCO Shipping Ports | Y:Chancay works 4
+- | P:volcan
+The idea was simple | Y:Chancay aerial 2 | quick=true
+South America exports huge | pe8382433@6
+and food to Asia | pe9974898@5
+A deep-water port with direct | Y:Chancay breakwater aerial
+could cut out slower routes | Y:Chancay ship at berth
+In November 2024, the Chinese | Y:Xi and Boluarte together
+jointly inaugurated the port | Y:inauguration screen or crowd
+- | P:pacific
+Let’s use an example | pe855230@2
+Imagine a Peruvian blueberry | pe4218140@3
+exporter shipping to China | Y:Chancay containers
+A faster, more reliable voyage | pe6749508@18 | reuse=a ship from above, later in the shot
+means fresher fruit on arrival | pe2542200@2
+and a better chance of selling | pe7034165@1
+Peru’s National Port Authority | pe40922936@10
+handled more than 3 million | Y:Chancay cranes, ship
+between June and December 2025 | Y:Chancay yard
+And in the first half of 2026 | Y:Chancay containers 2
+was up more than 70% | Y:Chancay COSCO ship
+But COSCO also reported | Y:Chancay night
+lost about $11 million | pe19909712@20
+Building an impressive port | Y:Chancay aerial 3
+attracting cargo | Y:Chancay cranes 3 | quick=true
+and earning a decent return | Y:Chancay aerial 4
+In West Africa, a different | pe30227330@2
+in Lagos, Nigeria | pe33103283@4
+The Lekki Deep Sea Port | Y:Lekki aerial
+was commissioned in January 2023 | Y:Lekki commissioning
+at a cost of about $1.5 billion | Y:Lekki cranes
+- | P:lekki
+So, the builder, the investors | Y:Lekki ship 1
+the landlord and the terminal | Y:Lekki ship 2
+aren’t all the same | Y:Lekki aerial 2
+The commercial logic behind these | C:7 More than profit
+But that alone doesn’t explain | pe29188252@3
+Because a port can be valuable | pe39761624@4
+Critics in the United States | pe29188237@10 | reuse=the Capitol, later in the shot
+usually raise three concerns | pe34900372@1
+Access: could a port run | A:plan1
+help the Chinese navy refuel | A:plan2
+Information: port operators can have | Y:terminal office, screens
+about what comes in | pe1085656@3
+what goes out, and for whom | pe7140928@1
+And leverage: if a country | Y:port aerial, dependence
+on one foreign partner | Y:port aerial, dependence 2
+does that give the partner | pe28743038@0.5
+Chinese officials reject many | px57243@7 | reuse=Beijing, later in the shot
+In August 2025, foreign ministry | Y:Lin Jian at the podium 1
+said such claims were | Y:Lin Jian at the podium 2
+The case critics point to | Y:Djibouti city or port aerial
+- | P:djibouti
+In 2013, China Merchants | Y:Djibouti old port
+stake in the Port of Djibouti | A:djibouti_port
+and later helped develop | Y:Doraleh Multipurpose 1
+In 2017, China opened | Y:Chinese base opening 1
+right next to it | Y:Doraleh Multipurpose 2
+That’s a documented example | Y:Chinese base opening 2
+sitting side by side | Y:Doraleh containers
+But Djibouti also hosts | Y:Djibouti port, ships
+belonging to several other | A:lemonnier | scale=1.35 | origin=85% 5%
+including the United States | A:usboat
+AidData found documented Chinese | A:plan3
+such as port visits | A:peaceark
+at just over half | Y:Chinese-financed port, aerial
+that also had Chinese ownership | Y:PCT or Hambantota, ship
+But a naval visit isn’t | A:plan4
+and the figures don’t show | pe35239446@3
+So, there’s a difference between | pe40622108@6
+what researchers worry about | pe36199316@2
+and what has actually been | Y:containers moving
+And the network has real | C:8 The limits
+COSCO wanted 35% | Y:Hamburg COSCO ship
+a container terminal in Hamburg | px218405@4
+After a government security | pe36495348@8
+it was allowed only 24.99% | Y:Hamburg cranes
+without control | pe39761624@14 | reuse=the Reichstag, later in the shot
+In the United States, when COSCO | A:oocl
+the parent company of the shipping | Y:OOCL ship at PCT
+American authorities required it | pe6581278@5
+to sell OOCL’s terminal | Y:Long Beach terminal 1
+It went to a Macquarie-led | Y:Long Beach terminal 2
+for $1.78 billion | Y:Long Beach terminal 3
+Then there’s Panama | Y:Panama City skyline
+- | P:panama
+And remember, CK Hutchison | Y:Hutchison Panama 1
+In March 2025, CK Hutchison | pe2852294@4
+to sell much of its overseas | Y:Hutchison Panama 2
+involving BlackRock and MSC | pe31253152@2
+in a deal valued at about | A:msc2
+Beijing objected | pe33009797@7 | reuse=Tiananmen, last part | quick=true
+and the deal became caught up | pe29188252@10 | reuse=the Capitol street, later in the shot
+between China and the United | px58580@16 | reuse=Beijing at dusk, later in the shot
+Then, in January 2026 | Y:Panama news 1
+ruled Hutchison’s concession unconstitutional | Y:Panama news 2
+The government took over | Y:Panama news 3
+and appointed temporary operators | A:balboa
+and Hutchison challenged | pe5396826@0.3
+There are commercial limits too | Y:quiet terminal
+The Mercator Institute for China | pe35919428@1
+found that in 2024, there was | pe33404996@2
+in the number of overseas ports | Y:port aerial, wide
+owned outright or operated | pe10833098@20
+Cargo can disappoint | pe3001273@10 | quick=true
+Politics can change | pe36495348@60 | quick=true | reuse=the Reichstag dome, a different part of the long take
+And not even a state-owned | Y:empty quay
+can make a badly placed | Y:empty quay 2
+That $815 million transaction | C:9 A place inside the network
+didn’t change a single international | pe31048133@16 | reuse=the harbour, later in the shot
+No new territory appeared | px58151@14 | reuse=Beijing, later in the shot
+But it changed who had | Y:Kingston or RWG
+in some of the infrastructure | Y:Singapore terminal 2
+Multiply deals like that | Y:Chancay aerial 5
+Add construction contracts | Y:Lekki works 5
+long-term concessions and entirely | Y:Hambantota aerial 6
+And the scale of China’s | Y:Yangshan aerial, wide
+becomes much easier to | Y:Yangshan, ships
+China hasn’t acquired sovereignty | Y:Piraeus aerial, last
+But its companies have acquired | Y:COSCO ship, last
+a place inside their transport | pe31025143@8 | reuse=the rail yard, later in the shot
+And in a world where | pe32386614@0
+energy and trade all depend | Y:ship and cranes
+who owns the infrastructure | Y:big ship arriving 2
+reaches far beyond the waterfront | Y:drone over port and city
+So, if your country needed | Y:Lekki or Chancay from the sea
+but couldn’t afford to build | pe35039430@4
+what would you offer | pe8426052@4 | reuse=the signing, last part
+A share of the profits | pe39061007@12 | quick=true | reuse=the counter, later in the shot
+The right to run it | Y:terminal, wide
+Or something more | pe28801855@3 | quick=true
+Let me know in the comments | Y:ship heading out
+And if you enjoy exploring | Y:ship at sea, wake
+please like this video | Y:ship crossing open water
+subscribe to By Design With Joe | pe39045741@12

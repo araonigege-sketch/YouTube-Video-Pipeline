@@ -1,0 +1,150 @@
+# phrase | source[@from] | options     (Y: = slot for an owner clip; A: = archive photo; P: = pencil page; C: = chapter)
+0 | Y:hero, giant OOCL ship arriving at Piraeus | move=push
+a French shipping company sold | Y:CMA CGM tower
+in eight container terminals | Y:Kingston container terminal aerial
+for $815 million | pe38117532@1
+They included terminals in Singapore | Y:Singapore terminal
+Jamaica and Rotterdam | Y:Kingston, CMA CGM ship
+- | P:jv
+a Chinese state-owned business | pe33009797@1
+So, without buying a single | pe35907911@8
+a Chinese company gained an indirect | Y:big ship alongside, PCT
+in terminals on several continents | pe31048133@4
+And that was just one deal | pe19694217@2
+According to AidData | A:aiddata
+Chinese state-directed institutions committed | pe36926188@1
+nearly $24 billion in loans | pe34579099@3
+between 2000 and 2025 for projects | pe35907908@6
+at 168 ports across 90 | Y:Chancay cranes and ships
+That doesn’t mean China owns | pe30261517@4
+So, how was this network | Y:Hambantota or Lekki aerial
+Why did so many countries | pe6951392@1
+And when does a port investment | pe32914872@1
+To understand why China cared | C:1 It started at home
+we need to start at home | px58151@2
+In December 2001 | pe10848132@2
+China joined the World Trade | px172545@30
+giving its fast-growing factories | pe32386569@1
+far easier access to markets | pe27950177@6
+By 2025, China was exporting | Y:Yangshan, wide of cranes
+about $3.77 trillion worth | pe32750414@3
+of goods a year | pe31908976@1
+But trade runs both ways | pe6749508@4
+To make those goods | pe32386606@1
+Chinese factories needed iron ore | px203506@2
+oil, copper | Y:tanker at Hambantota | quick=true
+soybeans and countless | pe9940115@6
+raw materials from abroad | pe31025143@2
+So, China needed ships | pe11336229@1
+carrying finished goods out | Y:Yangshan, ship loading
+and raw materials in | pe30916184@3
+It also built enormous ports | Y:Yangshan aerial
+In 2025, Shanghai was | pe39410948@1
+the world’s busiest container port | Y:Yangshan, another angle
+handling the equivalent of more | Y:Yangshan, close cranes
+And according to the shipping | pe39515881@1
+nine of the world’s 20 | pe35720034@3
+container ports were in China | Y:Yangshan, last
+But here’s the catch | pe34433088@1
+A manufacturer controls its factory | px88223@2
+A shipping line controls | Y:COSCO ship under way
+Neither automatically controls the foreign | pe2317680@6
+where those ships have to stop | pe36656460@1
+And a congested terminal | Y:busy terminal, trucks
+slow cranes or poor connections | pe37916703@8
+can add days and dollars | pe28638117@2
+China didn’t need to own | Y:ship passing, wide
+Most of the world’s trade | pe36179952@6
+through ports owned by someone | pe35053248@1
+But owning a piece of them | pe6952022@3
+better coordination | Y:control room or terminal staff | quick=true
+steadier business relationships | pe8426053@1 | quick=true
+and a share of the money | pe31750574@1
+So, who actually did | C:2 The three names
+There are two main names | pe40156143@2
+and both are state-owned | pe40154354@6
+The first is COSCO | Y:COSCO ship, name on hull
+formed in 2016 when China’s | Y:COSCO merger ceremony
+It runs one of the world’s | A:cosco_galaxy
+and it has a big terminal | Y:COSCO terminal
+The second is China Merchants | px57243@2
+founded in 1872 as a steamship | A:steamer1870
+under the Qing dynasty | A:qing
+Today, its port arm | pe35987650@0
+invests in and runs terminals | Y:China Merchants port, Djibouti or Hambantota
+There’s also a third name | pe5396795@1
+Hutchison Ports, owned by | Y:Hutchison Ports PPC sign or crane
+a privately controlled | A:cheungkong | origin=50% 15%
+publicly listed conglomerate based | pe5538825@1
+It’s not a state company | A:kwaitsing
+That difference will matter | Y:Hutchison terminal, Panama
+In testimony to the US | pe29188237@2
+Isaac Kardon, a China scholar | Y:Kardon at the hearing, name plate
+at the Carnegie Endowment | pe29188235@4
+said these three companies | Y:Kardon speaking
+of the Chinese overseas port | pe31908891@4
+Now, COSCO’s model has | Y:COSCO ship, aerial
+Vertical integration | Y:COSCO ship at berth
+That just means a company takes | pe35907911@40 | reuse=the same dusk port, a different part of the long take
+several stages of the same | pe36179952@30 | reuse=Hamburg, a different part of the long take
+Here’s a simple illustration | px216017@8
+- | P:chain
+And a terminal doesn’t only | Y:OOCL or other ship at a COSCO terminal
+It earns money from competitors | pe35053248@4 | reuse=a rival's ship (Maersk) at the quay, later part
+In 2025, COSCO Shipping Ports | Y:COSCO Ports terminal, wide
+about $1.67 billion in revenue | Y:PCT cranes at sunset
+and $312 million in profit | pe39061007@2
+The terminals in its domestic | Y:PCT, ship alongside
+the equivalent of about 153 | Y:containers stacked, PCT
+And more than three-quarters | pe35907908@30 | reuse=the night port, a different part of the long take
+where it didn’t hold a controlling | Y:cranes, close
+To be fair, this strategy | pe10833092@4
+MSC, Maersk and CMA CGM | A:msc
+all own terminals and logistics | pe31908891@16 | reuse=the CMA CGM ship, further on
+What makes China’s expansion | pe41165816@2
+- | P:combo
+So, how do you build | C:3 Four ways in
+without buying entire ports | Y:port aerial, wide
+There are four main ways | Y:Chancay construction aerial
+and they can overlap | Y:Chancay construction, second
+The first is to finance | px14385@0
+A Chinese lender provides | pe34579099@14 | reuse=a banknote, later in the take
+to a government or company | pe6951979@3
+The money might pay for breakwaters | Y:Chancay breakwater
+deeper channels, cranes | pe41736636@3
+or new berths | Y:Chancay or Lekki quay works
+The lender typically expects | pe38471111@6
+but providing a loan alone | pe7841671@1
+The second is to build it | Y:works, piles or cranes
+A Chinese construction company | Y:Lekki works 1
+designs and builds the port | Y:Lekki works 2
+Its main reward is often | pe34601042@2
+The third is to buy a stake | pe6951977@4
+or runs a terminal | Y:terminal operations
+A minority stake can bring | pe38656963@2
+but usually not control | pe6951392@5 | reuse=the empty table, later in the shot
+A majority stake can bring | pe8426052@1
+depending on the agreements | pe7841671@6 | reuse=the contract, later in the shot
+Think of it like owning | pe39312669@1
+You don’t run the kitchen | pe7818021@12 | quick=true
+But depending on the deal | pe37804847@1 | quick=true
+you might get a share | pe10422116@3
+a seat at the table | pe16478422@2 | quick=true
+and a good view | pe4253337@9
+The fourth is a long-term | Y:port aerial, wide
+A government or port authority gives | Y:Lagos or Panama port
+to run a terminal for a set | Y:Panama Ports terminal
+The operator invests, pays | Y:Panama Ports, cranes
+and earns money from the cargo | pe32750414@11 | reuse=the box yard, later in the take
+And sometimes, you don’t even | pe35241817@2
+Remember that French shipping | Y:CMA CGM tower, Marseille
+It was CMA CGM | Y:CMA CGM tower, close
+Back in 2013, China Merchants | Y:CMA CGM tower, third
+CMA CGM’s port investment | pe35145300@3
+Terminal Link | Y:Kingston terminal
+Then, in 2020, Terminal Link | Y:Kingston aerial
+in eight terminals from CMA | Y:Kingston ship close
+They included 30% of Rotterdam | Y:Rotterdam World Gateway 1
+one of the terminals | Y:Rotterdam World Gateway 2
+Not the port of Rotterdam | Y:Rotterdam wide
+One terminal in it | Y:Rotterdam World Gateway 3

@@ -1,0 +1,209 @@
+# Pencil pages, keyed; `at` = where each starts, `to` = where the next shot starts. edit.yaml is built from these.
+jv:
+  at: "The buyer was a joint venture"
+  to: "a Chinese state-owned business"
+  name: p_tree
+  nodes:
+    jv: {t: Joint venture, x: 960, y: 760, w: 560, h: 170, size: 72, color: orange, a: "joint venture, 51%"}
+    cma: {t: CMA CGM, sub: French shipping company, x: 500, y: 330, w: 560, h: 180, size: 66, color: blue, a: "by the French company"}
+    cmp: {t: China Merchants Port, x: 1420, y: 330, w: 620, h: 180, size: 60, color: red, a: "by China Merchants Port, a"}
+  edges:
+    - {f: cma, to: jv, t: "51%", a: "company itself, and 49%", color: blue, size: 100, dx: -200, dy: 40}
+    - {f: cmp, to: jv, t: "49%", a: "Port, a Chinese state", color: red, size: 100, dx: 60, dy: 40}
+chain:
+  at: "A company owns the ships"
+  to: "And a terminal doesn’t only"
+  name: p_tree
+  seed: 1202
+  title: Vertical integration
+  nodes:
+    ships: {t: Ships, x: 340, y: 520, w: 380, h: 180, size: 78, color: blue, a: "owns the ships"}
+    term: {t: Terminal, x: 960, y: 520, w: 380, h: 180, size: 78, color: orange, a: "owns part of the terminal"}
+    log: {t: Logistics, x: 1580, y: 520, w: 380, h: 180, size: 78, color: green, a: "runs the logistics"}
+  edges:
+    - {f: ships, to: term, a: "where those ships unload", color: graphite}
+    - {f: term, to: log, a: "move cargo inland", color: graphite}
+  notes:
+    - {t: "each part feeds the others", x: 960, y: 810, a: "can feed business", color: red, size: 76}
+combo:
+  at: "the combination: big state-owned"
+  to: "So, how do you build"
+  name: p_web
+  seed: 1203
+  turn: 0.0
+  centre: {t: China, a: 0.2, color: red}
+  nodes:
+    - {t: state-owned operators, a: "big state-owned operators", color: blue}
+    - {t: state-owned builders, a: "state-owned builders and", color: orange}
+    - {t: state-directed lenders, a: "state-directed lenders, all", color: green}
+    - {t: one national strategy, a: "broader national economic", color: violet}
+net:
+  at: "the deal expanded its global"
+  to: "In one transaction"
+  name: p_bars
+  seed: 1204
+  title: "China Merchants Port: countries and regions"
+  max: 30
+  items:
+    - {label: Before the deal, value: 18, text: "18", color: blue, a: "from 18 countries"}
+    - {label: After the deal, value: 25, text: "25", color: red, a: "regions to 25"}
+piraeus_map:
+  at: "Piraeus sits in the eastern"
+  to: "In 2008, COSCO won"
+  name: p_map
+  seed: 1205
+  topo: world-atlas/countries-50m.json
+  object: countries
+  fit: [[8, 27.5], [40, 52]]
+  step: 5
+  wipe: 0.8
+  places:
+    - {name: Piraeus, ll: [23.63, 37.94], label: Piraeus, color: red, a: 0.9, size: 74, anchor: end, dx: -26, dy: 24}
+    - {name: Suez, ll: [32.55, 29.95], label: Suez Canal, color: blue, a: "through the Suez Canal", size: 58, dx: 26, dy: 10}
+    - {name: Belgrade, ll: [20.46, 44.8], label: southeastern Europe, color: green, a: "southeastern and central", size: 54, dx: 24, dy: 40}
+    - {name: Budapest, ll: [19.05, 47.5], label: central Europe, color: green, a: "and central Europe", size: 54, dx: 24, dy: -10}
+  routes:
+    - {legs: [[37.2, 25.2], [34.6, 27.6], Suez, [32.35, 31.3], [30.5, 32.6], [26.5, 34.9], [24.4, 36.6], Piraeus], a: "the shipping lane that connects", dur: 2.0, w: 8, color: blue}
+    - {legs: [Piraeus, [22.9, 39.6], [22.0, 41.9], Belgrade, Budapest], a: "Cargo landing there", dur: 1.4, w: 7, color: green}
+piraeus_bars:
+  at: "In 2010, Piraeus handled"
+  to: "Then, during Greece’s debt crisis"
+  name: p_bars
+  seed: 1206
+  title: "Containers at Piraeus (twenty-foot equivalents)"
+  max: 4.1
+  items:
+    - {label: "2010", value: 0.88, text: "880,000", color: blue, a: "equivalent of about 880,000", note: "ranked 93rd"}
+    - {label: "2015", value: 3.4, text: "3.4 million", color: red, a: "about 3.4 million, and"}
+dates:
+  at: "COSCO was already in Piraeus"
+  to: "It gave it a bigger policy"
+  name: p_dates
+  years: [2007, 2015]
+  points:
+    - {y: 2009, t: COSCO in Piraeus, color: blue, a: "Piraeus by 2009"}
+    - {y: 2013, t: Belt and Road, color: red, a: "The Belt and Road didn’t", up: false}
+rich:
+  at: "About 45% of that financing"
+  to: "So, why do so many countries"
+  name: p_bars
+  seed: 1208
+  title: "Chinese port financing, 2000–2025"
+  max: 66
+  items:
+    - {label: High-income countries, value: 45, text: "45%", color: red, a: 0.7}
+    - {label: Everyone else, value: 55, text: "55%", color: blue, a: "not just poorer"}
+trap:
+  at: "China lends a poor country"
+  to: "But several researchers say"
+  name: p_tree
+  seed: 1209
+  nodes:
+    ch: {t: China, x: 360, y: 540, w: 340, h: 170, size: 74, color: red, a: 0.0}
+    co: {t: Poor country, x: 1480, y: 540, w: 460, h: 170, size: 68, color: blue, a: 0.8}
+    po: {t: Port, x: 1480, y: 860, w: 300, h: 140, size: 68, color: orange, a: "port. But several"}
+  edges:
+    - {f: ch, to: co, t: loan, a: 1.45, color: green, bend: -0.12, size: 74, dx: -70, dy: -100}
+    - {f: po, to: ch, a: 5.75, color: orange, bend: -0.12}
+  notes:
+    - {t: "can’t repay", x: 1480, y: 400, a: "can’t repay", color: red, size: 70}
+swap:
+  at: "And it wasn’t a simple swap"
+  to: "Under the agreement, Sri Lanka’s"
+  name: p_tree
+  seed: 1210
+  title: Two separate things
+  nodes:
+    sale: {t: Port share sale, x: 420, y: 400, w: 540, h: 160, size: 64, color: orange, a: "The money from the share"}
+    fin: {t: "Sri Lanka’s finances", x: 1420, y: 400, w: 640, h: 160, size: 64, color: blue, a: "Sri Lanka’s wider finances"}
+    loans: {t: Construction loans, x: 420, y: 760, w: 540, h: 160, size: 62, color: red, a: "the original Chinese construction"}
+    owed: {t: Still to be repaid, x: 1420, y: 760, w: 640, h: 160, size: 64, color: red, a: "be repaid"}
+  edges:
+    - {f: sale, to: fin, t: "$1.12 billion", a: "sale helped support", color: green, size: 62, dx: -150, dy: -40}
+    - {f: loans, to: owed, a: "loans still had", color: red}
+hbars:
+  at: "Its container traffic jumped"
+  to: "That doesn’t prove the original"
+  name: p_bars
+  seed: 1211
+  title: "Containers at Hambantota (twenty-foot equivalents)"
+  max: 520
+  items:
+    - {label: "2024", value: 53, text: "53,000", color: blue, a: "about 53,000 twenty-foot"}
+    - {label: "2025", value: 428, text: "428,000+", color: red, a: "more than 428,000"}
+volcan:
+  at: "bought 60% of the project"
+  to: "The idea was simple"
+  name: p_split
+  seed: 1212
+  shape: coin
+  title: Who owns the Chancay project?
+  draw: 0.15
+  groups:
+    - {n: 6, t: COSCO Shipping Ports, color: red, a: "of the project company"}
+    - {n: 4, t: Volcan, color: green, a: "and Volcan kept"}
+pacific:
+  at: "COSCO says its direct services"
+  to: "Let’s use an example"
+  name: p_map
+  seed: 1213
+  topo: world-atlas/countries-50m.json
+  object: countries
+  projection: equirectangular
+  rotate: [160, 0]
+  fit: [[100, -42], [-50, 52]]
+  step: 20
+  wipe: 0.7
+  places:
+    - {name: Chancay, ll: [-77.27, -11.56], label: Chancay, color: red, a: "between Chancay and", size: 66, anchor: end, dx: -26, dy: 46}
+    - {name: Shanghai, ll: [121.8, 31.0], label: Shanghai, color: red, a: "and Shanghai to about", size: 66, dx: 26, dy: -20}
+  routes:
+    - {legs: [Chancay, Shanghai], a: "to about 23 days", dur: 1.6, w: 8, color: blue}
+  notes:
+    - {t: about 23 days, x: 960, y: 500, a: "depending on the route", color: blue, size: 84}
+lekki:
+  at: "China Harbour Engineering built it"
+  to: "So, the builder, the investors"
+  name: p_web
+  seed: 1214
+  centre: {t: Lekki Port, a: 0.1, color: red, size: 78}
+  nodes:
+    - {t: "China Harbour: builder, biggest share", a: 0.9, color: orange, size: 46}
+    - {t: "Tolaram, Singapore", a: "Singapore-based Tolaram", color: teal, size: 46}
+    - {t: "Nigerian Ports Authority", a: "Nigerian Ports Authority", color: green, size: 46}
+    - {t: Lagos State, a: "Lagos State Government", color: green, size: 46}
+    - {t: "CMA CGM: runs the terminal", a: "the French company CMA", color: blue, size: 46}
+djibouti:
+  at: "a small country beside"
+  to: "In 2013, China Merchants bought"
+  name: p_map
+  seed: 1215
+  topo: world-atlas/countries-50m.json
+  object: countries
+  fit: [[33, 5], [56, 20]]
+  step: 5
+  wipe: 0.5
+  places:
+    - {name: Djibouti, ll: [43.15, 11.59], label: Djibouti, color: red, a: 0.8, size: 74, anchor: end, dx: -28, dy: 24}
+  notes:
+    - {t: Red Sea, x: 790, y: 330, a: "to the Red Sea", color: blue, size: 66, rot: 55}
+panama:
+  at: "a company owned by CK"
+  to: "And remember, CK Hutchison"
+  name: p_map
+  seed: 1216
+  topo: world-atlas/countries-50m.json
+  object: countries
+  fit: [[-81.2, 8.1], [-78.4, 9.95]]
+  step: 1
+  wipe: 0.6
+  places:
+    - {name: Cristobal, ll: [-79.9, 9.35], label: Cristóbal, color: red, a: "ran container ports", size: 70, dx: 28, dy: -24}
+    - {name: Balboa, ll: [-79.57, 8.95], label: Balboa, color: red, a: "at both ends", size: 70, dx: 30, dy: 34}
+  routes:
+    - {legs: [Cristobal, [-79.92, 9.2], [-79.8, 9.13], [-79.68, 9.07], Balboa], a: "of the Panama Canal", dur: 1.2, w: 8, color: blue, arrow: false}
+  notes:
+    - {t: the canal, x: 640, y: 560, a: "Not the canal", color: blue, size: 60}
+  rings:
+    - {place: Cristobal, r: 62, color: orange, a: "itself. The ports"}
+    - {place: Balboa, r: 62, color: orange, a: "ports beside it"}

@@ -1,0 +1,112 @@
+And it was China Merchants | pe35720034@15 | reuse=Shenzhen, the company's home base, later in the shot
+through a loan and convertible | pe31750574@5 | reuse=the money, later in the shot
+CMA CGM got cash it needed | pe17344781@44 | reuse=the CMA CGM ship, further on
+while its Chinese partner | pe2317680@24 | reuse=the harbour, a different part of the long take | hold=the deal, a slow aerial
+According to China Merchants Port | Y:China Merchants port, Hambantota or Djibouti
+- | P:net
+In one transaction | pe19694217@9 | reuse=the ship on the river, later in the shot
+Sometimes, the quickest way | pe13378859@10
+isn’t to buy a port | Y:ship and terminal
+It’s to buy a piece | pe6952022@13 | reuse=the signing table, later in the shot
+Now, let’s look at the case | C:4 Piraeus: the showcase
+in headline news. Piraeus | Y:Piraeus from the air
+near Athens, in Greece | pe37903885@3
+- | P:piraeus_map
+In 2008, COSCO won | Y:Piraeus piers
+to run two container piers | Y:PCT piers, aerial
+- | P:piraeus_bars
+Then, during Greece’s debt crisis | pe41576658@3
+the government put a majority | pe36550711@1
+the port authority itself | Y:Piraeus passenger port, city
+In 2016, COSCO paid | Y:Piraeus port, cranes
+for 51% | Y:PCT ship
+and later raised that to 67 | Y:Piraeus port drone
+And it’s important to be clear | pe37903900@1
+Greece didn’t hand over Piraeus | Y:Piraeus city aerial
+because it owed money | pe31339170@1
+It was a privatization | pe5737312@1
+sold through Greece’s own state | pe32388963@20
+Researchers at the Paris School | pe26772960@1
+after COSCO took control | Y:PCT cranes
+its own container ships became | Y:OOCL Piraeus ship 1
+That’s vertical integration in action | Y:OOCL Piraeus ship 2
+Invest in the terminal | Y:PCT terminal
+and build it into your own | Y:OOCL Piraeus ship 3
+In 2025, the Piraeus Port | Y:Piraeus harbour, evening
+€250.8 million | Y:Piraeus, sunset 2
+and €86.2 million in profit | Y:Piraeus, sunset 3
+But it hasn’t been without | Y:dockers' strike 1
+Dockworkers’ unions have repeatedly | Y:dockers' strike 2
+over working conditions | Y:dockers' strike 3
+and in October 2021 | Y:PCT cranes, quiet
+at the COSCO-run container terminal | Y:PCT terminal, boxes
+leading to strikes over safety | Y:dockers' strike 4
+By the time COSCO bought | Y:COSCO ship
+this expansion had a new name | px199127@6
+In October 2013, in a speech | pe16891597@2
+to Indonesia’s parliament | A:xi_indonesia1
+President Xi Jinping proposed | A:xi_indonesia2
+“21st Century Maritime Silk Road” | pe34433088@6 | reuse=ships waiting at sea, later in the shot
+It became the sea-based half | Y:ship at sea
+the Belt and Road Initiative | px199127@30 | reuse=the Great Wall, a different part of the long take
+But notice the dates | px58580@4
+- | P:dates
+It gave it a bigger policy | pe40156143@8 | reuse=Beijing, later in the shot
+and a lot more momentum | pe11336229@6 | reuse=the COSCO ship, further on
+And remember those AidData | A:wren
+Here’s the surprise | pe12122308@1 | quick=true
+- | P:rich
+So, why do so many countries | C:5 Why countries say yes
+Because a modern port is | Y:Lekki breakwater works
+takes years to build | Y:Lekki works 3
+and requires specialist engineering | pe32091492@2
+Many countries need one | Y:Lagos city
+Chinese companies can offer | pe2231802@3
+the builders and the operators | Y:Chancay construction, workers
+all at once | Y:finished Chancay | quick=true
+And host governments aren’t passive | pe6951979@14 | reuse=the signing, later in the shot
+their own politics and their own | pe6952135@2
+Which brings us to the most | Y:Hambantota aerial 1
+Hambantota, in Sri Lanka | Y:Hambantota aerial 2
+Hambantota sits on Sri Lanka’s | Y:Hambantota coast
+close to some of the busiest | pe32001787@6
+Sri Lankan political leaders pushed | pe18993617@4
+Chinese lenders financed it | pe18993628@3
+and Chinese companies built it | Y:Hambantota tower
+It opened in 2010 | Y:Hambantota quay
+But it struggled to attract | Y:Hambantota harbour, empty
+And meanwhile, Sri Lanka | pe18993626@2
+into deep debt trouble | pe18993612@4
+In 2017, Sri Lanka agreed | pe18993615@2
+a deal worth about $1.12 billion | pe8426053@3 | reuse=a handshake, later in the shot
+with China Merchants Port | Y:Hambantota port building or sign
+It gave the Chinese company | Y:Hambantota aerial 3
+the port’s commercial operating business | Y:Hambantota cranes
+under a 99-year concession | Y:Hambantota wide
+To many critics, this became | pe7592798@4
+- | P:trap
+But several researchers say | pe18222429@1
+A study published by Chatham House | pe27777771@3
+a London-based think tank | pe12432940@20
+found that Sri Lankan leaders | pe18993612@22 | reuse=Colombo, a different part of the long take
+The port’s loan repayments | Y:Hambantota, ship at quay
+were only a small share | pe30935567@3
+and much of its debt burden | pe38512646@1
+including international bond markets | pe12122310@2
+- | P:swap
+Under the agreement, Sri Lanka’s | Y:Hambantota gate or tower
+sole authority over security | pe17628459@1
+No military activity is allowed | Y:Hambantota harbour, calm
+And in 2026, AidData said | A:aiddata | scale=1.7 | origin=24% 42% | reuse=the same AidData event, close on its banner
+evidence supporting the “debt trap” | pe18993628@14 | reuse=Colombo, later in the shot
+But that more complicated history | pe30935567@14 | reuse=Colombo's skyline, later in the shot | hold=one calm line
+A 99-year concession is | Y:Hambantota aerial 4
+stretching across generations | px309436@1
+And the story didn’t end | Y:Hambantota ro-ro ship
+In 2025, according to the port’s | Y:Hambantota cars
+Hambantota handled 8.24 million | Y:Hambantota tanker or bulk
+up from about 3 million | Y:Hambantota aerial 5
+- | P:hbars
+That doesn’t prove the original | Y:Hambantota containers
+But it does show why | Y:Hambantota ship leaving
+an empty white elephant | Y:Hambantota cranes working
