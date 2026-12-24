@@ -174,3 +174,4 @@ Update this file whenever the owner gives new standing instructions.
   Everything else is good: narration, staging, maps. Workflow, counts and limits: section 2 of `channels/paper_explainer/STYLE.md`
   (pencil = THE figure of the scene, about every 20–30 s; printed = names, places, headings, terms, second-rank figures; otherwise no text).
   v4: 279 pencil writings became 37, with about 115 printed texts, the rest deleted; the narration is unchanged.
+  **v4 delivered 2026-12-24** (15:07, sound 38.8 dB, frame QA 0 flags, no empty stretches), awaiting the owner's view.
