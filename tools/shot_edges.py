@@ -1,6 +1,6 @@
 """Contact sheets with the first and last frame of every owner-clip shot (media/pd/yt_*), read from the built base clips.
 Run after `compose <project> --no-render` and before the full render, and look at every sheet:
-  python tools/shot_edges.py projects/<slug> <out folder> [--all]      (--all: stock clips too)
+  python tools/shot_edges.py projects/<slug> <out folder> [--all]      (--all: stock clips too; --only 12,40: just these)
 Catches what the automatic scans miss (ep10: a Dutch subtitle, a sliding name bar, half-faded dissolves, a tilted dark edge)."""
 import subprocess
 import sys
@@ -22,6 +22,9 @@ def main():
     pre = "" if "--all" in sys.argv else "pd/yt_"
     shots = [(i, s) for i, s in enumerate(plan_shots(edit, words, ch["fps"], P))
              if not s.get("page") and str(s.get("src", "")).startswith(pre)]
+    if "--only" in sys.argv:
+        only = {int(x) for x in sys.argv[sys.argv.index("--only") + 1].split(",")}
+        shots = [(i, s) for i, s in shots if i in only]
 
     def grab(i, s):
         clip, last = P / f"build/base/s{i:03d}.mp4", s["f1"] - s["f0"] - 1

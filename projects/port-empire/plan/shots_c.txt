@@ -78,7 +78,7 @@ such as port visits | A:peaceark
 at just over half | Y:Chinese-financed port, aerial
 that also had Chinese ownership | Y:PCT or Hambantota, ship
 But a naval visit isn’t | A:plan4
-and the figures don’t show | pe35239446@3
+and the figures don’t show | pe35239446@3 | reuse=the warship deck again
 So, there’s a difference between | pe40622108@6
 what researchers worry about | pe36199316@2
 and what has actually been | Y:containers moving

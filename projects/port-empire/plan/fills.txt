@@ -10,7 +10,7 @@ to run two container piers | PCTB@32
 for 51% | PCTB@61.3
 after COSCO took control | PCTB@58.7
 its own container ships became | PCTB@64.2
-That’s vertical integration in action | PCTB@17.3
+That’s vertical integration in action | PCTB@23.2 | real=true
 Invest in the terminal | PCTB@36
 and build it into your own | PCTA@81
 and in October 2021 | PCTA@47
@@ -28,7 +28,7 @@ They’re trying to create | pe37287417@5
 Take Chancay, in Peru | CHC@110.4
 Until recently, it was | CHA@6.3
 Here’s a detail many people | CHC@46
-In 2019, COSCO Shipping Ports | CHC@41.7
+In 2019, COSCO Shipping Ports | CHC@41.85
 The idea was simple | CHC@49.3
 A deep-water port with direct | CHC@64.6
 could cut out slower routes | pe28801896@2
@@ -61,7 +61,7 @@ invests in and runs terminals | DJI@84
 in eight container terminals | KIN@15.3
 Jamaica and Rotterdam | KIN@90.5
 Terminal Link | KIN@103.5
-Then, in 2020, Terminal Link | KIN@115 | crop=[0.0, 0.0, 0.86, 0.86]
+Then, in 2020, Terminal Link | KIN@115 | crop=[0.03, 0.0, 0.83, 0.83]
 in eight terminals from CMA | KIN@156.2
 But it changed who had | KIN@129
 The right to run it | KIN@54.5
@@ -91,13 +91,13 @@ It became the sea-based half | HAM@35
 COSCO wanted 35% | HAM@54
 it was allowed only 24.99% | HAM@101
 on the year before | HAM@107
-They included 30% of Rotterdam | RWG@36.4
-one of the terminals | RWG@47.85
+They included 30% of Rotterdam | RWG@36.55 | real=true
+one of the terminals | RWG@47.7 | real=true
 Not the port of Rotterdam | RWG@121.2
 One terminal in it | RWG@69
 and what has actually been | RWG@137.6
 better coordination | CHA@133.5
-They included terminals in Singapore | SIN@41.3
+They included terminals in Singapore | SIN@41.7
 in some of the infrastructure | SIN@58.7 | reuse=the cranes, a later moment of the take
 A Chinese construction company | LEK@131.1 | crop=[0.3, 0.08, 0.68, 0.68]
 designs and builds the port | LEK@173.8
@@ -123,7 +123,7 @@ Hambantota handled 8.24 million | HBT@85.6
 where it didn’t hold a controlling | KIN@68.9
 without buying entire ports | SIN@54
 isn’t to buy a port | PCTA@71.4
-And not even a state-owned | LEK@224.75
+And not even a state-owned | HBT@207.4 | reuse=the empty land by the port, a later moment
 But its companies have acquired | PCTA@41.35
 energy and trade all depend | PCTA@75.6
 at just over half | DJI@32 | crop=[0.25, 0.0, 0.72, 0.72]
@@ -141,7 +141,7 @@ to sell much of its overseas | PPC@229
 in the number of overseas ports | PPC@117.05
 Multiply deals like that | CHI@26 | crop=[0.12, 0.16, 0.62, 0.62]
 was up more than 70% | CHI@66.05
-Information: port operators can have | RWG@150.5
+Information: port operators can have | SHG@183.6
 And leverage: if a country | PIR@75
 on one foreign partner | DJI@56 | crop=[0.28, 0.0, 0.7, 0.7]
 formed in 2016 when China’s | COS@16.65 | crop=[0.13, 0.13, 0.74, 0.74]
@@ -149,10 +149,10 @@ China’s two biggest state | COS@18.85 | crop=[0.37, 0.135, 0.49, 0.49] | box=t
 and it has a big terminal | COS@343.9 | crop=[0.01, 0.13, 0.52, 0.52] | box=true
 called COSCO Shipping Ports | PCTA@52.7
 In 2025, COSCO Shipping Ports | HAM@72
-a French shipping company sold | CMA@42.3
+a French shipping company sold | CMA@42.5
 sold its stakes in | CMA@5.72
-Remember that French shipping | CMA@42.35 | reuse=the opening shot, called back by the line
-company from the start | CMA@50.6
+Remember that French shipping | CMA@42.5 | reuse=the opening shot, called back by the line
+company from the start | CMA@50.5 | real=true
 It was CMA CGM | CMA@61.3
 Back in 2013, China Merchants | CMA@80
 Isaac Kardon, a China scholar | KAR@24 | crop=[0.1, 0.05, 0.6, 0.6] | box=true
@@ -172,13 +172,13 @@ handling the equivalent of more | SHG@42.8
 million twenty-foot containers | SHG@241.1
 container ports were in China | SHG@32.2
 And the scale of China’s | SHG@20.5
-becomes much easier to | SHG@120.2
+becomes much easier to | SHG@120.35
 In August 2025, foreign ministry | LIN@22 | box=true
 said such claims were | LIN@38 | crop=[0.2, 0.05, 0.62, 0.62] | box=true
 sensitive information about | CHA@141
-Then, in January 2026 | ECO@24.6 | crop=[0.0, 0.14, 0.64, 0.64] | box=true
+Then, in January 2026 | ECO@24.6 | crop=[0.0, 0.1, 0.62, 0.62] | box=true
 Panama’s Supreme Court | ECO@15.05 | crop=[0.0, 0.1, 0.76, 0.76] | box=true
-Hutchison’s concession unconstitutional | ECO@135.3 | crop=[0.02, 0.15, 0.63, 0.63] | box=true
+Hutchison’s concession unconstitutional | ECO@135.3 | crop=[0.02, 0.1, 0.62, 0.62] | box=true
 The government took over | ECO@158.6 | crop=[0.24, 0.03, 0.58, 0.58] | box=true
 According to China Merchants Port | HBT@163.84 | real=true
 with China Merchants Port | HBT@13.1

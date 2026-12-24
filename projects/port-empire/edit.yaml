@@ -7,11 +7,11 @@ beat_snap: 0.18
 
 shots:
   - {at: 0, src: "pd/yt_vdmzR1OmQgY.mp4", crop: [0, 0, 0.88, 0.88], from: 18.0, move: "push"}
-  - {at: "a French shipping company sold", src: "pd/yt_F4o3zlGKTFw.mp4", crop: [0.06, 0.06, 0.88, 0.88], from: 42.3, move: "none", quick: true}
+  - {at: "a French shipping company sold", src: "pd/yt_F4o3zlGKTFw.mp4", crop: [0.06, 0.06, 0.88, 0.88], from: 42.5, move: "none", quick: true}
   - {at: "sold its stakes in", src: "pd/yt_F4o3zlGKTFw.mp4", crop: [0.06, 0.06, 0.88, 0.88], from: 5.72, move: "none", quick: true}
   - {at: "in eight container terminals", src: "pd/yt_Di7NQrZ4zs4.mp4", from: 15.3, move: "none", quick: true}
   - {at: "for $815 million", src: "broll/pe38117532.mp4", from: 1.0, move: "none"}
-  - {at: "They included terminals in Singapore", src: "pd/yt_wQbvLga36hI.mp4", crop: [0.2, 0.0, 0.76, 0.76], from: 41.3, move: "none"}
+  - {at: "They included terminals in Singapore", src: "pd/yt_wQbvLga36hI.mp4", crop: [0.2, 0.0, 0.76, 0.76], from: 41.7, move: "none"}
   - {at: "Jamaica and Rotterdam", src: "pd/yt_Di7NQrZ4zs4.mp4", from: 90.5, move: "none"}
   - at: The buyer was a joint venture
     page: illus
@@ -180,16 +180,16 @@ shots:
   - {at: "The operator invests, pays", src: "pd/yt_LiX4cg98rXU.mp4", from: 281.9, move: "none"}
   - {at: "and earns money from the cargo", src: "broll/pe32750414.mp4", from: 11.0, move: "none", reuse: "the box yard, later in the take"}
   - {at: "And sometimes, you don’t even", src: "broll/pe35241817.mp4", from: 2.0, move: "none"}
-  - {at: "Remember that French shipping", src: "pd/yt_F4o3zlGKTFw.mp4", crop: [0.06, 0.06, 0.88, 0.88], from: 42.35, move: "none", quick: true, reuse: "the opening shot, called back by the line"}
-  - {at: "company from the start", src: "pd/yt_F4o3zlGKTFw.mp4", crop: [0.06, 0.06, 0.88, 0.88], from: 50.6, move: "none", quick: true}
+  - {at: "Remember that French shipping", src: "pd/yt_F4o3zlGKTFw.mp4", crop: [0.06, 0.06, 0.88, 0.88], from: 42.5, move: "none", quick: true, reuse: "the opening shot, called back by the line"}
+  - {at: "company from the start", src: "pd/yt_F4o3zlGKTFw.mp4", crop: [0.06, 0.06, 0.88, 0.88], from: 50.5, move: "none", quick: true, real: true}
   - {at: "It was CMA CGM", src: "pd/yt_F4o3zlGKTFw.mp4", crop: [0.06, 0.06, 0.88, 0.88], from: 61.3, move: "none"}
   - {at: "Back in 2013, China Merchants", src: "pd/yt_F4o3zlGKTFw.mp4", crop: [0.06, 0.06, 0.88, 0.88], from: 80.0, move: "none"}
   - {at: "CMA CGM’s port investment", src: "broll/pe35145300.mp4", from: 3.0, move: "none"}
   - {at: "Terminal Link", src: "pd/yt_Di7NQrZ4zs4.mp4", from: 103.5, move: "none", quick: true}
-  - {at: "Then, in 2020, Terminal Link", src: "pd/yt_Di7NQrZ4zs4.mp4", from: 115.0, move: "none", crop: [0.0, 0.0, 0.86, 0.86]}
+  - {at: "Then, in 2020, Terminal Link", src: "pd/yt_Di7NQrZ4zs4.mp4", from: 115.0, move: "none", crop: [0.03, 0.0, 0.83, 0.83]}
   - {at: "in eight terminals from CMA", src: "pd/yt_Di7NQrZ4zs4.mp4", from: 156.2, move: "none"}
-  - {at: "They included 30% of Rotterdam", src: "pd/yt_B_JczjihVxs.mp4", from: 36.4, move: "none"}
-  - {at: "one of the terminals", src: "pd/yt_B_JczjihVxs.mp4", from: 47.85, move: "none"}
+  - {at: "They included 30% of Rotterdam", src: "pd/yt_B_JczjihVxs.mp4", from: 36.3, move: "none", real: true}
+  - {at: "one of the terminals", src: "pd/yt_B_JczjihVxs.mp4", from: 47.7, move: "none", real: true}
   - {at: "Not the port of Rotterdam", src: "pd/yt_B_JczjihVxs.mp4", from: 121.2, move: "none", quick: true}
   - {at: "One terminal in it", src: "pd/yt_B_JczjihVxs.mp4", from: 69.0, move: "none"}
   - {at: "And it was China Merchants", src: "broll/pe35720034.mp4", from: 15.0, move: "none", reuse: "Shenzhen, the company's home base, later in the shot"}
@@ -307,7 +307,7 @@ shots:
   - {at: "Researchers at the Paris School", src: "broll/pe26772960.mp4", from: 1.0, move: "none"}
   - {at: "after COSCO took control", src: "pd/yt_1B-kqKslQXY.mp4", crop: [0, 0, 0.88, 0.88], from: 58.7, move: "none"}
   - {at: "its own container ships became", src: "pd/yt_1B-kqKslQXY.mp4", crop: [0, 0, 0.88, 0.88], from: 64.2, move: "none"}
-  - {at: "That’s vertical integration in action", src: "pd/yt_1B-kqKslQXY.mp4", crop: [0, 0, 0.88, 0.88], from: 17.3, move: "none"}
+  - {at: "That’s vertical integration in action", src: "pd/yt_1B-kqKslQXY.mp4", crop: [0, 0, 0.88, 0.88], from: 23.2, move: "none", real: true}
   - {at: "Invest in the terminal", src: "pd/yt_1B-kqKslQXY.mp4", crop: [0, 0, 0.88, 0.88], from: 36.0, move: "none", quick: true}
   - {at: "and build it into your own", src: "pd/yt_vdmzR1OmQgY.mp4", crop: [0, 0, 0.88, 0.88], from: 81.0, move: "none"}
   - {at: "In 2025, the Piraeus Port", src: "pd/yt_YCj5prVcxfQ.mp4", from: 275.0, move: "none"}
@@ -444,7 +444,7 @@ shots:
   - {at: "a quiet fishing town", src: "broll/pe19287940.mp4", from: 4.0, move: "none", quick: true}
   - {at: "Here’s a detail many people", src: "pd/yt_qEJkHRdidO4.mp4", crop: [0.2, 0.0, 0.8, 0.8], from: 46.0, move: "none"}
   - {at: "The project started with a Peruvian", src: "broll/pe8382429.mp4", from: 4.0, move: "none"}
-  - {at: "In 2019, COSCO Shipping Ports", src: "pd/yt_qEJkHRdidO4.mp4", crop: [0.2, 0.0, 0.8, 0.8], from: 41.7, move: "none"}
+  - {at: "In 2019, COSCO Shipping Ports", src: "pd/yt_qEJkHRdidO4.mp4", crop: [0.2, 0.0, 0.8, 0.8], from: 41.85, move: "none"}
   - at: bought 60% of the project
     page: illus
     name: p_split
@@ -555,7 +555,7 @@ shots:
   - {at: "usually raise three concerns", src: "broll/pe34900372.mp4", from: 1.0, move: "none"}
   - {at: "Access: could a port run", page: "photo", src: "archive/plan1.jpg", zoom: 0.05}
   - {at: "help the Chinese navy refuel", page: "photo", src: "archive/plan2.jpg", zoom: 0.05}
-  - {at: "Information: port operators can have", src: "pd/yt_B_JczjihVxs.mp4", from: 150.5, move: "none"}
+  - {at: "Information: port operators can have", src: "pd/yt_GSpILkVBKkA.mp4", crop: [0.14, 0.07, 0.86, 0.86], from: 183.6, move: "none"}
   - {at: "sensitive information about", src: "pd/yt_OR5Q_eAxIlg.mp4", crop: [0.11, 0.115, 0.78, 0.78], from: 141.0, move: "none", quick: true}
   - {at: "about what comes in", src: "broll/pe1085656.mp4", from: 3.0, move: "none", quick: true}
   - {at: "what goes out, and for whom", src: "broll/pe7140928.mp4", from: 1.0, move: "none"}
@@ -605,7 +605,7 @@ shots:
   - {at: "at just over half", src: "pd/yt_vFJK-Y7VKr8.mp4", from: 32.0, move: "none", crop: [0.25, 0.0, 0.72, 0.72]}
   - {at: "that also had Chinese ownership", src: "pd/yt_vdmzR1OmQgY.mp4", crop: [0, 0, 0.88, 0.88], from: 23.1, move: "none"}
   - {at: "But a naval visit isn’t", page: "photo", src: "archive/plan4.jpg", zoom: 0.05}
-  - {at: "and the figures don’t show", src: "broll/pe35239446.mp4", from: 3.0, move: "none"}
+  - {at: "and the figures don’t show", src: "broll/pe35239446.mp4", from: 3.0, move: "none", reuse: "the warship deck again"}
   - {at: "So, there’s a difference between", src: "broll/pe40622108.mp4", from: 6.0, move: "none"}
   - {at: "what researchers worry about", src: "broll/pe36199316.mp4", from: 2.0, move: "none", quick: true}
   - {at: "and what has actually been", src: "pd/yt_B_JczjihVxs.mp4", from: 137.6, move: "none"}
@@ -676,9 +676,9 @@ shots:
   - {at: "Beijing objected", src: "broll/pe33009797.mp4", from: 7.0, move: "none", quick: true, reuse: "Tiananmen, last part"}
   - {at: "and the deal became caught up", src: "broll/pe29188252.mp4", from: 10.0, move: "none", reuse: "the Capitol street, later in the shot", hold: "one sentence, one picture"}
   - {at: "between China and the United", src: "broll/px58580.mp4", from: 16.0, move: "none", reuse: "Beijing at dusk, later in the shot"}
-  - {at: "Then, in January 2026", src: "pd/yt_2HWM0qVtwMc.mp4", from: 24.6, move: "none", crop: [0.0, 0.14, 0.64, 0.64], box: true}
+  - {at: "Then, in January 2026", src: "pd/yt_2HWM0qVtwMc.mp4", from: 24.6, move: "none", crop: [0.0, 0.1, 0.62, 0.62], box: true}
   - {at: "Panama’s Supreme Court", src: "pd/yt_2HWM0qVtwMc.mp4", from: 15.05, move: "none", quick: true, crop: [0.0, 0.1, 0.76, 0.76], box: true}
-  - {at: "Hutchison’s concession unconstitutional", src: "pd/yt_2HWM0qVtwMc.mp4", from: 135.3, move: "none", crop: [0.02, 0.15, 0.63, 0.63], box: true}
+  - {at: "Hutchison’s concession unconstitutional", src: "pd/yt_2HWM0qVtwMc.mp4", from: 135.3, move: "none", crop: [0.02, 0.1, 0.62, 0.62], box: true}
   - {at: "The government took over", src: "pd/yt_2HWM0qVtwMc.mp4", from: 158.6, move: "none", crop: [0.24, 0.03, 0.58, 0.58], box: true}
   - {at: "and appointed temporary operators", page: "photo", src: "archive/balboa.jpg", zoom: 0.05}
   - {at: "and Hutchison challenged", src: "broll/pe5396826.mp4", from: 0.3, move: "none"}
@@ -689,7 +689,7 @@ shots:
   - {at: "owned outright or operated", src: "broll/pe10833098.mp4", from: 20.0, move: "none"}
   - {at: "Cargo can disappoint", src: "broll/pe3001273.mp4", from: 10.0, move: "none", quick: true}
   - {at: "Politics can change", src: "broll/pe36495348.mp4", from: 60.0, move: "none", quick: true, reuse: "the Reichstag dome, a different part of the long take"}
-  - {at: "And not even a state-owned", src: "pd/yt_x-G6cEuFDJM.mp4", crop: [0.2, 0.16, 0.66, 0.66], from: 224.75, move: "none"}
+  - {at: "And not even a state-owned", src: "pd/yt_Hx1gmPGKiPE.mp4", crop: [0.06, 0.0, 0.88, 0.88], from: 207.4, move: "none", reuse: "the empty land by the port, a later moment"}
   - {at: "can make a badly placed", src: "broll/pe30086739.mp4", from: 1.0, move: "none"}
   - {at: "That $815 million transaction", page: "chapter", n: 9, title: "A place inside the network"}
   - {at: "didn’t change a single international", src: "broll/pe31048133.mp4", from: 16.0, move: "none", reuse: "the harbour, later in the shot"}
@@ -700,7 +700,7 @@ shots:
   - {at: "Add construction contracts", src: "pd/yt_x-G6cEuFDJM.mp4", crop: [0.2, 0.16, 0.66, 0.66], from: 181.6, move: "none"}
   - {"at": "long-term concessions and entirely", "src": "pd/pending_397.mp4"}
   - {at: "And the scale of China’s", src: "pd/yt_GSpILkVBKkA.mp4", crop: [0.14, 0.07, 0.86, 0.86], from: 20.5, move: "none"}
-  - {at: "becomes much easier to", src: "pd/yt_GSpILkVBKkA.mp4", crop: [0.14, 0.07, 0.86, 0.86], from: 120.2, move: "none"}
+  - {at: "becomes much easier to", src: "pd/yt_GSpILkVBKkA.mp4", crop: [0.14, 0.07, 0.86, 0.86], from: 120.35, move: "none"}
   - {at: "China hasn’t acquired sovereignty", src: "pd/yt_YCj5prVcxfQ.mp4", from: 183.0, move: "none"}
   - {at: "But its companies have acquired", src: "pd/yt_vdmzR1OmQgY.mp4", crop: [0, 0, 0.88, 0.88], from: 41.35, move: "none"}
   - {at: "a place inside their transport", src: "broll/pe31025143.mp4", from: 8.0, move: "none", reuse: "the rail yard, later in the shot"}
