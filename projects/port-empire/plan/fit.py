@@ -21,7 +21,7 @@ def clash(a, x, y):                                     # short scene: one use; 
     return any(x < q + 3.2 and y > p - 3.2 for p, q, _ in used.get(a, []))
 for pas in (0, 1):                                      # first the shots that already fit, then the rest around them
     for (t, ph, src, o), d in rows:
-        a, f = src.split('@'); f = float(f); need = (d + .03) * sp[a]; k, g = scene(a, f)
+        a, f = src.split('@'); f = float(f); need = (d + .03) * (1 if o.get('real') else sp[a]); k, g = scene(a, f)
         if g is None: pas or bad.append((t, ph, src, need, 'no scene')); continue
         ok = f + need <= g['e'] and (o.get('reuse') or not clash(a, f, f + need))
         if ok and not pas: used.setdefault(a, []).append((f, f + need, ph)); continue

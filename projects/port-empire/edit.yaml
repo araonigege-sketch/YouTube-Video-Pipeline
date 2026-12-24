@@ -186,9 +186,9 @@ shots:
   - {at: "Back in 2013, China Merchants", src: "pd/yt_F4o3zlGKTFw.mp4", crop: [0.06, 0.06, 0.88, 0.88], from: 80.0, move: "none"}
   - {at: "CMA CGM’s port investment", src: "broll/pe35145300.mp4", from: 3.0, move: "none"}
   - {at: "Terminal Link", src: "pd/yt_Di7NQrZ4zs4.mp4", from: 103.5, move: "none", quick: true}
-  - {at: "Then, in 2020, Terminal Link", src: "pd/yt_Di7NQrZ4zs4.mp4", from: 115.0, move: "none", crop: [0.03, 0.0, 0.83, 0.83]}
+  - {at: "Then, in 2020, Terminal Link", src: "pd/yt_Di7NQrZ4zs4.mp4", from: 115.0, move: "none", crop: [0.05, 0.0, 0.78, 0.78]}
   - {at: "in eight terminals from CMA", src: "pd/yt_Di7NQrZ4zs4.mp4", from: 156.2, move: "none"}
-  - {at: "They included 30% of Rotterdam", src: "pd/yt_B_JczjihVxs.mp4", from: 36.3, move: "none", real: true}
+  - {at: "They included 30% of Rotterdam", src: "pd/yt_B_JczjihVxs.mp4", from: 36.55, move: "none", real: true}
   - {at: "one of the terminals", src: "pd/yt_B_JczjihVxs.mp4", from: 47.7, move: "none", real: true}
   - {at: "Not the port of Rotterdam", src: "pd/yt_B_JczjihVxs.mp4", from: 121.2, move: "none", quick: true}
   - {at: "One terminal in it", src: "pd/yt_B_JczjihVxs.mp4", from: 69.0, move: "none"}
@@ -676,9 +676,9 @@ shots:
   - {at: "Beijing objected", src: "broll/pe33009797.mp4", from: 7.0, move: "none", quick: true, reuse: "Tiananmen, last part"}
   - {at: "and the deal became caught up", src: "broll/pe29188252.mp4", from: 10.0, move: "none", reuse: "the Capitol street, later in the shot", hold: "one sentence, one picture"}
   - {at: "between China and the United", src: "broll/px58580.mp4", from: 16.0, move: "none", reuse: "Beijing at dusk, later in the shot"}
-  - {at: "Then, in January 2026", src: "pd/yt_2HWM0qVtwMc.mp4", from: 24.6, move: "none", crop: [0.0, 0.1, 0.62, 0.62], box: true}
+  - {at: "Then, in January 2026", src: "pd/yt_2HWM0qVtwMc.mp4", from: 24.6, move: "none", crop: [0.0, 0.05, 0.62, 0.62], box: true}
   - {at: "Panama’s Supreme Court", src: "pd/yt_2HWM0qVtwMc.mp4", from: 15.05, move: "none", quick: true, crop: [0.0, 0.1, 0.76, 0.76], box: true}
-  - {at: "Hutchison’s concession unconstitutional", src: "pd/yt_2HWM0qVtwMc.mp4", from: 135.3, move: "none", crop: [0.02, 0.1, 0.62, 0.62], box: true}
+  - {at: "Hutchison’s concession unconstitutional", src: "pd/yt_2HWM0qVtwMc.mp4", from: 135.3, move: "none", crop: [0.02, 0.06, 0.6, 0.6], box: true}
   - {at: "The government took over", src: "pd/yt_2HWM0qVtwMc.mp4", from: 158.6, move: "none", crop: [0.24, 0.03, 0.58, 0.58], box: true}
   - {at: "and appointed temporary operators", page: "photo", src: "archive/balboa.jpg", zoom: 0.05}
   - {at: "and Hutchison challenged", src: "broll/pe5396826.mp4", from: 0.3, move: "none"}

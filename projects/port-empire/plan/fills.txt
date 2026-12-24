@@ -61,7 +61,7 @@ invests in and runs terminals | DJI@84
 in eight container terminals | KIN@15.3
 Jamaica and Rotterdam | KIN@90.5
 Terminal Link | KIN@103.5
-Then, in 2020, Terminal Link | KIN@115 | crop=[0.03, 0.0, 0.83, 0.83]
+Then, in 2020, Terminal Link | KIN@115 | crop=[0.05, 0.0, 0.78, 0.78]
 in eight terminals from CMA | KIN@156.2
 But it changed who had | KIN@129
 The right to run it | KIN@54.5
@@ -176,9 +176,9 @@ becomes much easier to | SHG@120.35
 In August 2025, foreign ministry | LIN@22 | box=true
 said such claims were | LIN@38 | crop=[0.2, 0.05, 0.62, 0.62] | box=true
 sensitive information about | CHA@141
-Then, in January 2026 | ECO@24.6 | crop=[0.0, 0.1, 0.62, 0.62] | box=true
+Then, in January 2026 | ECO@24.6 | crop=[0.0, 0.05, 0.62, 0.62] | box=true
 Panama’s Supreme Court | ECO@15.05 | crop=[0.0, 0.1, 0.76, 0.76] | box=true
-Hutchison’s concession unconstitutional | ECO@135.3 | crop=[0.02, 0.1, 0.62, 0.62] | box=true
+Hutchison’s concession unconstitutional | ECO@135.3 | crop=[0.02, 0.06, 0.6, 0.6] | box=true
 The government took over | ECO@158.6 | crop=[0.24, 0.03, 0.58, 0.58] | box=true
 According to China Merchants Port | HBT@163.84 | real=true
 with China Merchants Port | HBT@13.1
