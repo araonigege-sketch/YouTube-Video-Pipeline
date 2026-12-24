@@ -19,7 +19,9 @@ if (req.parallels && proj.parallels) proj.parallels(req.parallels);
 const [bx, by, bw, bh] = req.box;
 if (req.fit) {
   const [[a, b], [c, d]] = req.fit;
-  const poly = { type: "Feature", geometry: { type: "Polygon", coordinates: [[[a, b], [a, d], [c, d], [c, b], [a, b]]] } };
+  // a rotated map (across the Pacific) is fitted by its corner points: a polygon that wide would close the other way round
+  const poly = req.rotate ? { type: "MultiPoint", coordinates: [[a, b], [a, d], [c, d], [c, b]] }
+    : { type: "Feature", geometry: { type: "Polygon", coordinates: [[[a, b], [a, d], [c, d], [c, b], [a, b]]] } };
   proj.fitExtent([[bx, by], [bx + bw, by + bh]], poly);
 } else {
   proj.fitExtent([[bx, by], [bx + bw, by + bh]], feat);

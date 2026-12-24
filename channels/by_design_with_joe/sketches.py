@@ -40,13 +40,13 @@ def p_bars(c, s, t0, t1):
         h = (Y0 - Y1) * it["value"] / vmax
         x = X0 + slot * k + (slot - bw) / 2
         color = it.get("color", "blue")
-        dur = max(0.6, min(1.6, h / 380))
+        dur = it.get("dur", max(0.6, min(1.6, h / 380)))
         sh.lines([[(x, Y0), (x, Y0 - h)], [(x, Y0 - h), (x + bw, Y0 - h)], [(x + bw, Y0 - h), (x + bw, Y0)]], color, tb, 0.7, w=4.2)
         sh.hatch([(x, Y0), (x, Y0 - h), (x + bw, Y0 - h), (x + bw, Y0)], color, tb + 0.72, dur, "up")
         sh.text(it.get("text", str(it["value"])), x + bw / 2, Y0 - h - 28, color, tb + 0.75 + dur, size=72, weight=700, anchor="middle")
         sh.text(it["label"], x + bw / 2, Y0 + 72, "graphite", tb + 0.2, size=50, weight=600, anchor="middle")
         if it.get("note"):
-            sh.text(it["note"], x + bw / 2, Y0 + 124, "grey", tb + 0.5, size=36, weight=500, anchor="middle")
+            sh.text(it["note"], x + bw / 2, Y0 + 130, "graphite", tb + 0.5, size=46, weight=600, anchor="middle")
     if "ring" in s:
         k = s["ring"]
         it = items[k]

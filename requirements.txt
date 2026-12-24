@@ -10,3 +10,4 @@ pocketsphinx>=5
 # YouTube footage (licence-checked wrapper: python -m pipeline.yt)
 yt-dlp>=2026.11
 librosa>=0.10          # beat-synced cuts (pipeline/beats.py)
+brotli            # woff2 fonts for the drawings

@@ -17,11 +17,11 @@ shots:
     name: p_tree
     nodes:
       jv: {t: Joint venture, x: 960, y: 760, w: 560, h: 170, size: 72, color: orange, a: 'joint venture, 51%'}
-      cma: {t: CMA CGM, sub: French shipping company, x: 500, y: 330, w: 560, h: 180, size: 66, color: blue, a: by the French company}
-      cmp: {t: China Merchants Port, x: 1420, y: 330, w: 620, h: 180, size: 60, color: red, a: 'by China Merchants Port, a'}
+      cma: {t: CMA CGM, sub: French shipping company, x: 500, y: 330, w: 560, h: 180, size: 66, color: blue, a: 51% owned by}
+      cmp: {t: China Merchants Port, x: 1420, y: 330, w: 620, h: 180, size: 60, color: red, a: and 49% by}
     edges:
-    - {f: cma, to: jv, t: 51%, a: 'company itself, and 49%', color: blue, size: 100, dx: -200, dy: 40}
-    - {f: cmp, to: jv, t: 49%, a: 'Port, a Chinese state', color: red, size: 100, dx: 60, dy: 40}
+    - {f: cma, to: jv, t: 51%, a: by the French, color: blue, size: 100, dx: -200, dy: 40}
+    - {f: cmp, to: jv, t: 49%, a: by China Merchants Port, color: red, size: 100, dx: 60, dy: 40}
   - {at: "a Chinese state-owned business", src: "broll/pe33009797.mp4", from: 1.0, move: "none"}
   - {at: "So, without buying a single", src: "broll/pe35907911.mp4", from: 8.0, move: "none"}
   - {"at": "a Chinese company gained an indirect", "src": "pd/pending_9.mp4"}
@@ -200,7 +200,7 @@ shots:
     max: 30
     items:
     - {label: Before the deal, value: 18, text: '18', color: blue, a: from 18 countries}
-    - {label: After the deal, value: 25, text: '25', color: red, a: regions to 25}
+    - {label: After the deal, value: 25, text: '25', color: red, a: and regions to, dur: 0.45}
   - {at: "In one transaction", src: "broll/pe19694217.mp4", from: 9.0, move: "none", reuse: "the ship on the river, later in the shot"}
   - {at: "Sometimes, the quickest way", src: "broll/pe13378859.mp4", from: 10.0, move: "none"}
   - {"at": "isn’t to buy a port", "src": "pd/pending_157.mp4"}
@@ -342,7 +342,7 @@ shots:
     max: 66
     items:
     - {label: High-income countries, value: 45, text: 45%, color: red, a: 0.7}
-    - {label: Everyone else, value: 55, text: 55%, color: blue, a: not just poorer}
+    - {label: Everyone else, value: 55, text: 55%, color: blue, a: 'countries, not just', dur: 0.45}
   - {at: "So, why do so many countries", page: "chapter", n: 5, title: "Why countries say yes"}
   - {"at": "Because a modern port is", "src": "pd/pending_208.mp4"}
   - {"at": "takes years to build", "src": "pd/pending_209.mp4"}
@@ -378,10 +378,10 @@ shots:
     nodes:
       ch: {t: China, x: 360, y: 540, w: 340, h: 170, size: 74, color: red, a: 0.0}
       co: {t: Poor country, x: 1480, y: 540, w: 460, h: 170, size: 68, color: blue, a: 0.8}
-      po: {t: Port, x: 1480, y: 860, w: 300, h: 140, size: 68, color: orange, a: port. But several}
+      po: {t: Port, x: 1480, y: 860, w: 300, h: 140, size: 68, color: orange, a: takes the port}
     edges:
     - {f: ch, to: co, t: loan, a: 1.45, color: green, bend: -0.12, size: 74, dx: -70, dy: -100}
-    - {f: po, to: ch, a: 5.75, color: orange, bend: -0.12}
+    - {f: po, to: ch, a: port. But several, color: orange, bend: -0.12}
     notes:
     - {t: can’t repay, x: 1480, y: 400, a: can’t repay, color: red, size: 70}
   - {at: "But several researchers say", src: "broll/pe18222429.mp4", from: 1.0, move: "none"}
@@ -401,7 +401,7 @@ shots:
       sale: {t: Port share sale, x: 420, y: 400, w: 540, h: 160, size: 64, color: orange, a: The money from the share}
       fin: {t: Sri Lanka’s finances, x: 1420, y: 400, w: 640, h: 160, size: 64, color: blue, a: Sri Lanka’s wider finances}
       loans: {t: Construction loans, x: 420, y: 760, w: 540, h: 160, size: 62, color: red, a: the original Chinese construction}
-      owed: {t: Still to be repaid, x: 1420, y: 760, w: 640, h: 160, size: 64, color: red, a: still had to be repaid}
+      owed: {t: Still to be repaid, x: 1420, y: 760, w: 640, h: 160, size: 64, color: red, a: be repaid}
     edges:
     - {f: sale, to: fin, t: $1.12 billion, a: sale helped support, color: green, size: 62, dx: -150, dy: -40}
     - {f: loans, to: owed, a: loans still had, color: red}
@@ -461,7 +461,7 @@ shots:
     seed: 1213
     topo: world-atlas/countries-50m.json
     object: countries
-    projection: equirectangular
+    projection: equirect
     rotate: [160, 0]
     fit:
     - [100, -42]
@@ -484,16 +484,26 @@ shots:
       color: red
       a: and Shanghai to about
       size: 66
-      dx: 26
-      dy: -20
+      anchor: middle
+      dx: 60
+      dy: 92
     routes:
-    - legs: [Chancay, Shanghai]
+    - legs:
+      - Chancay
+      - [-92, -3]
+      - [-115, 9]
+      - [-145, 22]
+      - [-175, 30]
+      - [160, 33]
+      - [142, 32.5]
+      - [130, 30.3]
+      - Shanghai
       a: to about 23 days
       dur: 1.6
       w: 8
       color: blue
     notes:
-    - {t: about 23 days, x: 960, y: 500, a: depending on the route, color: blue, size: 84}
+    - {t: about 23 days, x: 760, y: 760, a: depending on the route, color: blue, size: 84}
   - {at: "Let’s use an example", src: "broll/pe855230.mp4", from: 2.0, move: "none"}
   - {at: "Imagine a Peruvian blueberry", src: "broll/pe4218140.mp4", from: 3.0, move: "none", quick: true}
   - {"at": "exporter shipping to China", "src": "pd/pending_281.mp4"}
@@ -619,16 +629,16 @@ shots:
       color: red
       a: ran container ports
       size: 70
-      dx: 28
-      dy: -24
+      dx: 84
+      dy: -30
     - name: Balboa
       ll: [-79.57, 8.95]
       label: Balboa
       color: red
       a: at both ends
       size: 70
-      dx: 30
-      dy: 34
+      dx: 84
+      dy: 40
     routes:
     - legs:
       - Cristobal
@@ -644,8 +654,8 @@ shots:
     notes:
     - {t: the canal, x: 640, y: 560, a: Not the canal, color: blue, size: 60}
     rings:
-    - {place: Cristobal, r: 62, color: orange, a: The ports beside}
-    - {place: Balboa, r: 62, color: orange, a: beside it. And}
+    - {place: Cristobal, r: 62, color: orange, a: itself. The ports}
+    - {place: Balboa, r: 62, color: orange, a: ports beside it}
   - {"at": "And remember, CK Hutchison", "src": "pd/pending_355.mp4"}
   - {at: "In March 2025, CK Hutchison", src: "broll/pe2852294.mp4", from: 4.0, move: "none"}
   - {"at": "to sell much of its overseas", "src": "pd/pending_357.mp4"}
@@ -742,3 +752,29 @@ text:
   - {at: "for $1.78 billion", dur: 2.6, kind: big, text: "$1.78 BILLION", sub: "LONG BEACH TERMINAL, 2019"}
   - {at: "in a deal valued at about", dur: 3.0, kind: big, text: "$23 BILLION", sub: "ANNOUNCED MARCH 2025"}
   - {at: "The Mercator Institute for China", dur: 3.2, kind: label, text: "*MERICS*, Berlin", sub: "Mercator Institute for China Studies"}
+
+credits_extra:
+  - ""
+  - "CREATIVE COMMONS VIDEO (CC BY, edited)"
+  - "Greece in Focus: youtu.be/YCj5prVcxfQ"
+  - "Niels Hebling: youtu.be/GFlXs9i2OKo"
+  - "Presidencia de la República del Perú: youtu.be/EugeYL-oVKA"
+  - "Rico de Cuna: youtu.be/2xI8GSWzh-g"
+  - "Plus TV Africa: youtu.be/7vHaI7x-L3M"
+  - "Khaldoun Khouli: youtu.be/wQbvLga36hI"
+  - ""
+  - "PRESS FOOTAGE"
+  - "Courtesy of PCT S.A., COSCO SHIPPING, COSCO SHIPPING (North America), Puerto de Chancay, Hambantota International Port, Lekki Deep Sea Port, Djibouti Ports and Free Zones Authority, Port of Long Beach, Kingston Freeport Terminal, Hutchison Ports PPC, CMA CGM and Rotterdam World Gateway"
+  - "Short news excerpts: ERT, Eco TV Panamá, africanews, China Daily, CGTN Documentary; hearing of the US House Homeland Security subcommittee"
+  - ""
+  - "ARCHIVE AND PHOTOS"
+  - "19th-century photographs of Shanghai and Hong Kong: Rijksmuseum, Amsterdam (public domain)"
+  - "Photos via Flickr: AidData, APEC 2013 (CC BY 2.0); Tim Wang, uituit, Steven Byles, kees torn, Ken Lund, Naval Surface Warriors, Craig Stanfill (CC BY-SA 2.0); hans m., US Navy Medicine, US Department of Defense, US Department of State (public domain)"
+  - ""
+  - "SOURCES"
+  - "AidData, William & Mary: Chinese port financing 2000–2025"
+  - "Isaac Kardon, testimony to the US House, 2025"
+  - "COSCO Shipping Ports, China Merchants Port and Piraeus Port Authority: results"
+  - "Chatham House: Debunking the Myth of Debt-trap Diplomacy"
+  - "Hambantota International Port Group: 2025 volumes. Peru’s National Port Authority: Chancay traffic"
+  - "MERICS: China’s overseas port network"
