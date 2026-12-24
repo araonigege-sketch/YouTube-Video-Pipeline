@@ -129,8 +129,8 @@ def modern(c, sh, t0, t1):
 def two_jobs(c, sh, t0, t1):
     bg(sh)
     tr, tp, tb = W(c, "rebuild", t0), W(c, "while paying", t0), W(c, "getting it", t0)
-    c.item(sh, notes_stack(3, 200), 330, 600, 1, t0 + .25, "drop")
-    c.item(sh, notes_stack(6, 200), 580, 600, 1, t0 + .5, "drop")
+    c.item(sh, notes_stack(3, 200), 330, 600, 1, None)
+    c.item(sh, notes_stack(6, 200), 580, 600, 1, t0 + .3, "drop")
     pen(c, sh, tr, "fix the money", 470, 760, 120)
     pen(c, sh, tp - .1, "+", 960, 590, 240, RED)
     for k in range(3):
