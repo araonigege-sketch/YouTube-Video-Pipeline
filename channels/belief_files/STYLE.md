@@ -42,7 +42,8 @@ No burned-in subtitles; supply an .srt for YouTube captions instead. Never repea
 - **Check every word** before building: `tools/check_vo.py` (Scribe vs script, stray sounds, gaps), then read back the joined file.
 - **Yoruba words are written as they must sound.** Tag the paragraph `native Yoruba speaker, Yoruba words with their true Yoruba tones`; score
   tones with `tools/yoscore.py` (accent = high, grave = low, unmarked = mid). If a word still slips into English melody, write it in IPA with tone
-  marks between slashes, e.g. `/bābāláwō/`, `/īfá/`, in a short take. Join takes only in silences (`tools/assemble.py`).
+  and stress marks between slashes, e.g. `/bàbàˈláwō/`, in a short take of the whole sentence. ElevenLabs' own timings can be seconds off
+  in IPA takes: `tools/assemble.py` uses Scribe's timings, stops on a mismatch, and joins only in silences. Transcribe the finished file end to end.
 - V4 costs about 0.44 credits per character (a 24-minute script ≈ 12,000 including tags).
 
 ## Music

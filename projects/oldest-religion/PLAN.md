@@ -1,5 +1,5 @@
 # Episode 2 — What Is the Oldest Religion in the World?
-Narration: `vo/narration.wav`, 23:44, ElevenLabs V4, word timings in `film/words.json`. Awaiting the owner's ear before building.
+Narration: `vo/narration.wav`, 23:42, ElevenLabs V4, word timings in `film/words.json`. Awaiting the owner's ear before building.
 
 ## Idea that ties it together: we dig downwards
 One continuous descent through the ground. Each chapter is a deeper layer with its own light, colour and materials, so no tabletop, no dial.
@@ -11,10 +11,10 @@ One continuous descent through the ground. Each chapter is a deeper layer with i
 | 4 Göbekli Tepe, the 24-hour clock, the caves | 9:42 | Hilltop pillars under stars; one day as a moving sky; the cave again | cold night blue → ochre |
 | 5 Aboriginal Australia | 13:42 | Coastline with the sea rising; lava-flow channels at Budj Bim | red earth, eel-water green |
 | 6 Ifá | 16:16 | Carved wood tray, palm nuts, indigo cloth | indigo and warm wood |
-| 7 Living ancient faiths | 17:45 | Five doorways, each opening on its own light | one colour each |
-| 8 The answers | 21:09 | Climbing back up through every layer; ends on the cave handprint of light | dawn |
+| 7 Living ancient faiths | 17:43 | Five doorways, each opening on its own light | one colour each |
+| 8 The answers | 21:07 | Climbing back up through every layer; ends on the cave handprint of light | dawn |
 
-## Living scenes (proposed; need the owner's OK, credits)
+## Living scenes (proposed; need the owner's OK: up to 1,500 OpenArt credits of 3,521, two short clips per scene)
 1. The burial in the cave, about 100,000 years ago (hands, ochre, firelight; faces in shadow). Opening, and callback at the end.
 2. A grandfather teaching a child to chant by a dawn fire. "Imagine learning a song from your grandfather."
 3. Enheduanna in the moon temple at Ur, pressing her name into clay.

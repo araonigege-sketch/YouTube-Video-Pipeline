@@ -1,25 +1,18 @@
-"""Per-syllable tone and vowel check for the Yoruba words. yoscore.py <stem>...  H/M/L targets come from the tone marks."""
-import sys,json,subprocess,unicodedata as U,numpy as np,parselmouth,re
-VOW=set(U.normalize('NFC','aeiouAEIOUẹọàáèéìíòóùúāīōūɛɔ'))
-def syl(w):
-    r=[];p=0
-    for i,c in enumerate(w):
-        if c in VOW: r.append((p,i+1)); p=i+1
-    return r
-W={U.normalize('NFC',k):v for k,v in {'Ifá':'MH','Yorùbá':'MLH','babaláwo':'MMHM','odù':'ML','ẹsẹ':'MM','īfá':'MH','jōɾùbá':'MLH','bābāláwō':'MMHM','ōdù':'ML','ɛsɛ':'MM'}.items()}
-for stem in sys.argv[1:]:
-    pcm=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',stem+'.mp3','-ac','1','-ar','16000','-f','f64le','-'],capture_output=True).stdout); snd=parselmouth.Sound(pcm,16000)
-    pi=snd.to_pitch_ac(0.005,60,voicing_threshold=.3,pitch_ceiling=320); T=pi.xs(); F=pi.selected_array['frequency']; fo=snd.to_formant_burg(maximum_formant=5000)
-    a=json.load(open(stem+'.json'))['alignment']; s=U.normalize('NFC',''.join(a['characters'])); same=len(s)==len(a['characters']); A=a['character_start_times_seconds']; B=a['character_end_times_seconds']; ok=tot=0; out=[]
-    for w,t in W.items():
-        for m in re.finditer(w,s):
-            v=[]; f1=[]
-            for x,y in syl(w):
-                p,q=A[m.start()+x],B[m.start()+y-1]; k=(T>=p+(q-p)*.35)&(T<=q+.03)&(F>0); v.append(12*np.log2(np.median(F[k])/100) if k.sum()>3 else np.nan); f1.append(fo.get_value_at_time(1,p+(q-p)*.7))
-            g=True; r={'L':0,'M':1,'H':2}
-            for i in range(1,len(v)):
-                d=v[i]-v[i-1]
-                if np.isnan(d): continue
-                e=r[t[i]]-r[t[i-1]]; good=(d>.7) if e>0 else (d<-.7) if e<0 else abs(d)<3.5; tot+=1; ok+=bool(good); g&=bool(good)
-            out.append(f"{w}{'✓' if g else '✗'} "+'/'.join('?' if np.isnan(z) else f'{z:.0f}' for z in v)+(f" F1 {f1[0]:.0f},{f1[1]:.0f}" if t=='MM' else ''))
-    print(stem.split('/')[-1],f'{ok}/{tot}',' · '.join(out),'' if same else 'ALIGN?')
+"""Tone check for the Yoruba words, on Scribe's word timings (ElevenLabs' own drift with IPA). yoscore.py <stem>...
+Prints semitones per syllable; targets come from the tone marks (accent high, grave low, unmarked mid)."""
+import sys,subprocess,numpy as np,parselmouth,os
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from align_check import scribe
+W={'ifa':('MH',[.38]),'yoruba':('MLH',[.36,.66]),'babalawo':('MMHM',[.27,.5,.77]),'odu':('ML',[.4]),'ese':('MM',[.45])}
+for st in sys.argv[1:]:
+    p=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',st+'.mp3','-ac','1','-ar','16000','-f','f64le','-'],capture_output=True).stdout); P=parselmouth.Sound(p,16000).to_pitch_ac(.005,65,voicing_threshold=.3,octave_jump_cost=.6,pitch_ceiling=280); T=P.xs(); F=P.selected_array['frequency']; o=[];ok=tot=0
+    for w,a,b in scribe(st):
+        if w not in W: continue
+        t,c=W[w]; c=[0]+c+[1]; v=[]
+        for x,y in zip(c,c[1:]):
+            q=F[(T>=a+(b-a)*(x+.15*(y-x)))&(T<=a+(b-a)*y)&(F>0)]; v.append(12*np.log2(np.median(q)/110) if len(q)>2 else np.nan)
+        r=dict(L=0,M=1,H=2); g=[]
+        for i in range(1,len(v)):
+            d=v[i]-v[i-1]; e=r[t[i]]-r[t[i-1]]
+            if not np.isnan(d): g.append(d>.7 if e>0 else d<-.7 if e<0 else abs(d)<3.5)
+        ok+=sum(g); tot+=len(g); o.append(f"{w}@{a:.1f}{'✓' if all(g) else '✗'} "+'/'.join('?' if np.isnan(z) else f'{z:.1f}' for z in v))
+    print(st.split('/')[-1],f'{ok}/{tot}',' · '.join(o))
