@@ -8,7 +8,6 @@ def tiny_tv(c, sh, t0, t1):
     tc, tt = W(c, "Championship", t0), W(c, "tiny.", t0)
     c.item(sh, f'<g transform="scale(1.7)">{tv(420, 250, pitch_tv(420, 250))}</g>', 600, 390, 1, None)
     c.item(sh, badge("premierleague", 90), 600, 780, 1, t0 + .15, "pop")
-    for k in range(3):
     c.item(sh, f'<g transform="scale(.34)">{tv(420, 250, pitch_tv(420, 250))}</g>', 1420, 630, 1, tc, "pop")
     c.item(sh, badge("efl", 110), 1420, 790, 1, tc + .15, "pop")
     pen(c, sh, tt - .1, "tiny", 1420, 480, 130, RED, sfx="scribble")
