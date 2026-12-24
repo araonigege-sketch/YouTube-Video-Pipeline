@@ -51,7 +51,7 @@ Update this file whenever the owner gives new standing instructions.
 - API keys live in the environment's secrets, never in chat or in the repository.
 - Code lives on GitHub. Media (images, recordings, renders) is not committed: back it up before a session ends.
   Silk Road media: the owner's kit page (private link held by the owner) has the illustrations, PixVerse clips and Milly's recordings.
-- The cloud sandbox blocks some hosts (YouTube, jsdelivr, incompetech); Wikimedia rate-limits it. Use vidIQ
+- The cloud sandbox blocks some hosts (YouTube, jsdelivr); Wikimedia rate-limits it. Use vidIQ
   `video_watch` to analyse a YouTube sample when the file can't be downloaded.
 - Credits: vidIQ voice 14/1000 chars, music 25/track, b-roll 1/search, video_watch 25; OpenArt Seedream 4.5
   image2image 15, Kling 3 Omni image 10, PixVerse V6 image2video 70. Mention costs before big spends.

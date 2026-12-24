@@ -21,7 +21,7 @@ Check the licence on the file's own page (Wikimedia Commons file page, the
 ## Sources (in order of preference)
 1. **Wikimedia Commons** (`commons.wikimedia.org`): every file has a machine-readable licence. Kevin MacLeod and many other composers are there.
 2. **Internet Archive** (`archive.org`): only items whose `licenseurl` is CC BY / CC0 / public domain.
-3. **incompetech.com** (Kevin MacLeod, CC BY 4.0).
+3. **incompetech.com** (Kevin MacLeod, CC BY 4.0): reachable since 2026-12-24. Searchable catalogue: `/music/royalty-free/pieces.json`.
 4. **vidIQ generated music**: when nothing fits, or for a custom mood or length.
    (Pixabay Music blocks automated downloads.)
 

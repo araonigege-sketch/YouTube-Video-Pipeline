@@ -38,7 +38,12 @@ No burned-in subtitles; supply an .srt for YouTube captions instead. Never repea
 
 ## Music
 - Policy: `docs/music.md`. Kevin MacLeod, one track per mood section, 3–4 s crossfades, credit line in the description.
-- Full albums are on archive.org as `Kevin-MacLeod_<Album>_2014_FullAlbum`. Those pages carry **no licence field**, so confirm each
-  track's CC BY licence on incompetech.com or its Wikimedia Commons page first. Ignore the `kevin-macleod-*` uploads marked BY-ND.
+- Get tracks from **incompetech.com** (allowed since 2026-12-24). Catalogue with mood, tempo and instruments for 1,443 pieces:
+  `https://incompetech.com/music/royalty-free/pieces.json`; files: `/music/royalty-free/mp3-royaltyfree/<filename>` (320 kbps).
+  His FAQ states the licence and credit: `Title Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0`.
+- Starting shortlist, unused in earlier projects (picked from his descriptions, not yet judged by ear):
+  sacred or old church: Virtutes Instrumenti, Virtutes Vocis (from 11th-century sacred music), Rites, Night Vigil;
+  ancient world: Temple of the Manes, Mystery Bazaar, Lord of the Land, Angevin; investigation: Oppressive Gloom, Intrepid, Plaint;
+  big reveal: The Pyre, Long Road Ahead, Tempting Secrets; reflection and close: Heart of Nowhere, The Parting, Frozen Star.
 - Levels the owner asked for: music about 24 dB under the voice, effects about 28 dB under. Master −14 LUFS.
 - Don't reuse tracks from recent episodes of any channel (`projects/*/music.json`).
