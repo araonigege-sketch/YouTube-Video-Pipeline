@@ -1,0 +1,7 @@
+title: "How China Quietly Built a Global Port Empire"
+hashtags: ["#china", "#shipping", "#ports"]
+channel: by_design_with_joe
+script_doc: https://docs.google.com/document/d/1h0-TpZqQWp18CG4C1AGKczD-sQjTF7wuHtD2vI4CPOs
+tts: {voice: XA3P1cj7XJexe6Zq0ATX, voice_name: "Dan - Friendly, Relaxed & Real", model: eleven_v4, say: {Chancay: Chankai}}
+voice:
+  - {file: vo/vo.wav, text: vo/vo.txt}

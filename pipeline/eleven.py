@@ -69,7 +69,9 @@ def decode(mp3: Path):
     return np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
 
 
-def build(P: Path, voice, model, gap=0.45, lead=0.25, redo=(), settings=None):
+def build(P: Path, voice, model, gap=0.45, lead=0.25, redo=(), settings=None, say=None):
+    """`say` (episode.yaml tts.say): {script word: respelling the voice reads}; words.json keeps the script's spelling."""
+    say = say or {}
     paras = [re.sub(r"\s+", " ", p).strip() for p in (P / "vo/vo.txt").read_text().split("\n\n") if p.strip()]
     parts = P / "vo/parts"
     parts.mkdir(parents=True, exist_ok=True)
@@ -78,18 +80,25 @@ def build(P: Path, voice, model, gap=0.45, lead=0.25, redo=(), settings=None):
     for i, text in enumerate(paras):
         prev = " ".join(paras[max(0, i - 2):i])[-1000:] or None
         nxt = paras[i + 1][:500] if i + 1 < len(paras) else None
-        key = hashlib.sha1(json.dumps([text, prev, nxt, voice, model, settings]).encode()).hexdigest()[:12]
+        spoken = text
+        for a, b in say.items():
+            spoken = spoken.replace(a, b)
+        key = hashlib.sha1(json.dumps([spoken, prev, nxt, voice, model, settings]).encode()).hexdigest()[:12]
         mp3, js = parts / f"p{i:02d}.mp3", parts / f"p{i:02d}.json"
         meta = json.loads(js.read_text()) if js.exists() else {}
         if meta.get("key") != key or i in redo or not mp3.exists():
-            d = tts(text, voice, model, prev, nxt, settings)
+            d = tts(spoken, voice, model, prev, nxt, settings)
             mp3.write_bytes(base64.b64decode(d["audio_base64"]))
             meta = {"key": key, "text": text, "alignment": d["alignment"]}
             js.write_text(json.dumps(meta))
             used += len(text)
             print(f"  p{i:02d} generated ({len(text)} chars)")
         x = decode(mp3)
-        words += words_from_alignment(meta["alignment"], t)
+        ws = words_from_alignment(meta["alignment"], t)
+        for x_ in ws:
+            for a, b in say.items():
+                x_["w"] = x_["w"].replace(b, a)
+        words += ws
         out += [x, np.zeros(int(gap * SR), np.float32)]
         t += len(x) / SR + gap
     y = np.concatenate(out)
@@ -134,6 +143,6 @@ if __name__ == "__main__":
     ep = yaml.safe_load((P / "episode.yaml").read_text())
     tv = ep.get("tts", {})
     build(P, a.voice or tv["voice"], a.model or tv.get("model", "eleven_v4"), a.gap,
-          redo={int(x) for x in a.redo.split(",") if x}, settings=tv.get("settings"))
+          redo={int(x) for x in a.redo.split(",") if x}, settings=tv.get("settings"), say=tv.get("say"))
     if a.verify:
         verify(P)
