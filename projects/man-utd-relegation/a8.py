@@ -33,7 +33,7 @@ def catch(c, sh, t0, t1):
     bg(sh, "desk")
     t2, tn = W(c, "twice", t0), W(c, "never", t0)
     for k in range(2):
-        c.item(sh, ticket("", 520, 240, MUSTARD, T("EXEMPTION", -46, 22, 58)), 600 + k * 720, 340, 1, t2 - .35 + k * .25, "up", rot=(-3, 3)[k])
+        c.item(sh, ticket("", 520, 240, MUSTARD, T("EXEMPTION", -46, 22, 58)), 600 + k * 720, 340, 1, t2 - .25 if k else t0 + .15, "up", rot=(-3, 3)[k])
     pen(c, sh, t2, "only twice", 960, 640, 150, CREAM, sfx="scribble")
     printed(c, sh, tn, "NEVER TWO YEARS IN A ROW", 960, 821, 48, "red")
 
