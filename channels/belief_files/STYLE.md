@@ -27,14 +27,23 @@ the owner's verdict: "Brilliant first episode"). The engine and tools live there
    next to the full-quality master.
 - After publishing: match the dips in the owner's retention graph to the shot and line on screen, and update this file.
 
-## On-screen text — PROPOSED, awaiting the owner's OK
-Episode 1 had text only on props (book pages, dial, ruler, map names) and almost no floating text. Proposal: sparing, about one every 20–30 s, 2–4 s on
+## On-screen text (style approved 2026-12-24: "The text style looks great. We use them when the video calls for them")
+Episode 1 had almost no floating text. Use it only where the moment calls for it: sparing, at most about one every 20–30 s, 2–4 s on
 screen, 1–6 words (quotes a little longer), never over a face, bottom captions zone clear. Four uses only:
 1. **Name card** the first time a person matters: name, role and place, dates.
 2. **Key date or number**, large and gold.
 3. **Translation** beside a Latin, Greek or Hebrew source while it is on screen.
 4. **Verdict** when a claim is settled: "Not proven", "Disputed", "Confirmed".
 No burned-in subtitles; supply an .srt for YouTube captions instead. Never repeat the narration word for word.
+
+## Narration (owner's rules, 2026-12-24)
+- **Always ElevenLabs `eleven_v4`** (never turbo or another version), voice "Olumide", stability 0.45. The script's words are never changed;
+  direction goes in square-bracket tags, one per paragraph plus a few at turns. Avoid a bare `[clear]`: V4 clears its throat.
+- **Check every word** before building: `tools/check_vo.py` (Scribe vs script, stray sounds, gaps), then read back the joined file.
+- **Yoruba words are written as they must sound.** Tag the paragraph `native Yoruba speaker, Yoruba words with their true Yoruba tones`; score
+  tones with `tools/yoscore.py` (accent = high, grave = low, unmarked = mid). If a word still slips into English melody, write it in IPA with tone
+  marks between slashes, e.g. `/bābāláwō/`, `/īfá/`, in a short take. Join takes only in silences (`tools/assemble.py`).
+- V4 costs about 0.44 credits per character (a 24-minute script ≈ 12,000 including tags).
 
 ## Music
 - Policy: `docs/music.md`. Kevin MacLeod, one track per mood section, 3–4 s crossfades, credit line in the description.
