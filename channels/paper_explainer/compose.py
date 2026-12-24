@@ -195,6 +195,7 @@ class PE(Composition):
              style: str = "plain", how: str = "pop", rot: float = 0, sfx: str | None = None, out: float | None = None,
              weight: int = 900, spacing: float = 0.01) -> str:
         """A keyword pop: bold rounded caps centred on (x, y). style: plain | pill (mustard) | tag (ink) | card (paper)."""
+        self.printed = [*getattr(self, "printed", []), t]        # check(): both lettering systems must be there
         i = self.uid("t")
         est = len(html.unescape(re.sub(r"<[^>]+>", "", txt))) * size * 0.68 + {"plain": 0}.get(style, 80)
         x = min(max(x, 50 + est / 2), 1870 - est / 2) if est < 1820 else 960
@@ -586,18 +587,26 @@ def check(c: PE, log=print) -> list[str]:
     # owner 2026-12-24: the pencil and the maps are the channel's identity (ep. 7 had 7 writings and no map; viewers noticed)
     from channels.paper_explainer import geo
     wr = sorted({round(t, 1) for t in getattr(c, "writings", [])})
+    pr = sorted({round(t, 1) for t in getattr(c, "printed", [])})
     total = body[-1].t1 if body else 1.0
     every = total / max(1, len(wr))
     if total > 240:
         if every > r["pencil_every"]:
             warns.append(f"pencil: {len(wr)} writings, one every {every:.0f}s (want one every {r['pencil_every']}s or more often)")
+        if every < r["pencil_rarest"]:
+            warns.append(f"pencil: {len(wr)} writings, one every {every:.0f}s: too many (owner 2026-12-24: it loses its magic; want at least {r['pencil_rarest']}s between them on average)")
+        for a_, b_, c_ in zip(wr, wr[1:], wr[2:]):
+            if c_ - a_ < r["pencil_three"]:
+                warns.append(f"pencil: three writings within {c_ - a_:.0f}s ({a_:.0f}–{c_:.0f}s); keep the one that matters")
+        if len(pr) < len(wr):
+            warns.append(f"printed text: {len(pr)} cards for {len(wr)} pencil writings; names, places, headings and terms are PRINTED")
         pts = [0.0, *wr, total]
         for a_, b_ in zip(pts, pts[1:]):
             if b_ - a_ > r["pencil_gap"]:
                 warns.append(f"pencil: nothing written {a_:.0f}–{b_:.0f}s")
         if len(geo.DRAWN) < r["maps_min"]:
             warns.append(f"maps: {len(geo.DRAWN)} drawn (want at least {r['maps_min']})")
-    log(f"pencil: {len(wr)} writings, one every {every:.0f}s; maps drawn: {len(geo.DRAWN)}")
+    log(f"pencil: {len(wr)} writings, one every {every:.0f}s; printed texts: {len(pr)}; maps drawn: {len(geo.DRAWN)}")
     lens = [sh.t1 - sh.t0 for sh in body]
     log(f"{len(body)} shots, average {sum(lens) / len(lens):.2f}s, longest {max(lens):.2f}s; {len(c.sfx)} SFX cues")
     for w in warns:

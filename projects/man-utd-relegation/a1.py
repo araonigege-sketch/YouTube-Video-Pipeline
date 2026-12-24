@@ -28,7 +28,7 @@ def signing(c, sh, t0, t1):
     ts = W(c, "signed", t0)
     a.pose(ts - .25, "point").look_at(ts - .3, .7, .4)
     b.nod(ts, 2)
-    pen(c, sh, t0 + .25, "2023", 960, 230, 150, sfx="scribble")
+    pen(c, sh, t0 + .25, "2023", 960, 230, 130, sfx="scribble")
 
 
 # "a 10-year contract extension with Adidas,"
@@ -41,7 +41,7 @@ def ten_shirts(c, sh, t0, t1):
         x = 175 + k * 175
         y = 330 + 45 * (1 - ((x - 960) / 870) ** 2)
         c.item(sh, shirt(RED, "", .92) + rect(-34, -104, 12, 30, WOOD, 3, 3) + rect(22, -104, 12, 30, WOOD, 3, 3), x, y + 92, 1, t0 + .1 + k * .09, "pop")
-    pen(c, sh, W(c, "10-year", t0) + .1, "10 years", 800, 790, 170, sfx=None)
+    printed(c, sh, W(c, "10-year", t0) + .1, "10-YEAR DEAL", 800, 770, 48)
     c.item(sh, crest("adidas", 100, True), 1330, 745, 1, ta - .1, "pop")
 
 
@@ -50,7 +50,7 @@ def cheque_900(c, sh, t0, t1):
     bg(sh, "desk")
     cheque(c, sh, t0 + .05, "MAN UNITED", "900 million", 960, 470, 1.25, "10 years, minimum", "ADIDAS", W(c, "£900", t0) - .1, how="left")
     ts = W(c, "subject to", t0)
-    pen(c, sh, ts + .1, "* subject to adjustments", 960, 930, 92, CREAM)
+    printed(c, sh, ts + .1, "SUBJECT TO ADJUSTMENTS", 960, 904, 38, "pill")
 
 
 # "But buried inside that agreement is a rather interesting clause."
@@ -64,7 +64,6 @@ def clause(c, sh, t0, t1):
     m = c.item(sh, p.magnifier(120), 960, 540, 1, t0 + .5, "pop")
     move(c, m, t0 + .9, ti - t0 - 1.0, -120, -260, 0, y - 540)
     arrow(c, sh, ti + .15, 1560, 420, 1330, y - 20, RED, 40)
-    pen(c, sh, ti + .3, "this one", 1600, 370, 110, CREAM)
 
 
 # "If Manchester United ever find themselves playing outside the Premier League,"
@@ -90,7 +89,7 @@ def cut_half(c, sh, t0, t1):
     sc = c.item(sh, scissors(1.5), 960, 60, 1, t0 + .05, "drop", rot=90)
     c.tween(sc, th - .1, .5, "translate(0 0) scale(1)", "translate(480 0) scale(1)")
     c.hide(sc, th + .5, .2)
-    pen(c, sh, W(c, "50%.", t0) - .1, "−50%", 1230, 480, 230, RED, sfx="scribble")
+    pen(c, sh, W(c, "50%.", t0) - .1, "−50%", 1230, 480, 200, RED, sfx="scribble")
 
 
 # "It can even terminate the entire agreement by giving one full season’s notice."
@@ -104,7 +103,7 @@ def notice(c, sh, t0, t1):
     e = c.item(sh, envelope(230, 150, f'<g transform="translate(0 28)">{crest("adidas", 44)}</g>'), hx + 70, hy, 1, tt - .25, "pop")
     slide(c, e, tt + .5, .7, 0, 0, 1115 - hx - 70, 0)
     ch.pose(tt + .9, "shrug").feel(tt + .9, "worried")
-    pen(c, sh, W(c, "one full", t0), "1 season’s notice", 960, 250, 140, RED)
+    printed(c, sh, W(c, "one full", t0), "ONE SEASON’S NOTICE", 960, 211, 52, "red")
 
 
 # "When United signed that deal, they hadn’t been relegated in nearly 50 years."
@@ -116,7 +115,6 @@ def fifty_years(c, sh, t0, t1):
     c.item(sh, p.calendar("2023", "", 230, 200, RED) + f'<g transform="translate(0 34)">{crest("adidas", 46)}</g>', 1650, 480, 1, t0 + .3, "pop")
     for k in range(6):
         c.item(sh, f'<g transform="scale(.62)">{Y.trophy("big", [MUSTARD, "#C9D2D4"][k % 2])}</g>', 520 + k * 178, 620, 1, tr + .1 + k * .1, "pop")
-    pen(c, sh, tn - .1, "nearly 50 years", 960, 860, 170, sfx="scribble")
 
 
 # "That clause probably seemed like a formality."
@@ -130,7 +128,6 @@ def formality(c, sh, t0, t1):
     b.pose(t0 + .4, "shake")
     slide(c, sheet_, t0 + .3, .5, 0, 0, 0, -330)
     a.nod(t0 + 1.0, 2)
-    pen(c, sh, tf - .15, "just a formality", 960, 160, 100)
 
 
 # "Then, on 20 December 2026," / "United lost 3–2 at Arsenal,"
@@ -143,7 +140,7 @@ def to_arsenal(c, sh, t0, t1):
     c.item(sh, crest("manutd", 100, True), mx, my, 1, None)
     route(c, sh, g, "manchester-london", t0 + .6, 1.0)
     c.item(sh, crest("arsenal", 110, True), lx, ly, 1, tl - .1, "pop")
-    pen(c, sh, tl + .15, "Arsenal 3–2", 1530, 610, 128, RED, sfx="scribble")
+    printed(c, sh, tl + .15, "ARSENAL 3–2", 1530, 574, 52, "red")
 
 
 # "leaving them with 11 points from 16 games."
@@ -152,23 +149,22 @@ def eleven(c, sh, t0, t1):
     t16 = W(c, "16", t0)
     for k in range(16):
         c.item(sh, p.football(62), 330 + (k % 8) * 180, 330 + (k // 8) * 180, 1, t0 + .1 + k * .07, "pop")
-    pen(c, sh, W(c, "11", t0) - .05, "11 points", 700, 790, 190, RED, sfx="scribble")
-    pen(c, sh, t16, "16 games", 1330, 790, 120)
+    pen(c, sh, W(c, "11", t0) - .05, "11 points", 700, 790, 170, RED, sfx="scribble")
+    printed(c, sh, t16, "16 GAMES", 1330, 756, 48)
 
 
 # "That result means the Red Devils are firmly rooted to the bottom"
 def rooted(c, sh, t0, t1):
     bg(sh)
     tr = W(c, "firmly", t0)
-    sh.add(rect(1000, 50, 560, 980, WHITE, 6, 12))
+    sh.add(rect(680, 50, 560, 980, WHITE, 6, 12))
     for k in range(19):
         y = 76 + k * 46
-        sh.add(T(str(k + 1), 1052, y + 28, 28, INK2) + rect(1096, y + 6, 26, 28, [SKY, MUSTARD, "#8FB0B8", "#9DB07C", "#C9A47A"][k % 5], 3, 5) + rect(1144, y + 12, [250, 200, 290, 220][k % 4], 16, INK2, 0, 8, .28) + rect(1486, y + 12, 40, 16, INK2, 0, 8, .45))
-    sh.add(rect(1000, 950, 560, 80, "#F1C9BE", 6, 12) + T("20", 1056, 1006, 44, RED))
-    i = c.item(sh, crest("manutd", 104, True), 1260, 990, 1, None)
+        sh.add(T(str(k + 1), 732, y + 28, 28, INK2) + rect(776, y + 6, 26, 28, [SKY, MUSTARD, "#8FB0B8", "#9DB07C", "#C9A47A"][k % 5], 3, 5) + rect(824, y + 12, [250, 200, 290, 220][k % 4], 16, INK2, 0, 8, .28) + rect(1166, y + 12, 40, 16, INK2, 0, 8, .45))
+    sh.add(rect(680, 950, 560, 80, "#F1C9BE", 6, 12) + T("20", 736, 1006, 44, RED))
+    i = c.item(sh, crest("manutd", 104, True), 940, 990, 1, None)
     c.tween(i, t0 + .1, max(.8, tr - t0), "translate(0 -900) scale(1)", "translate(0 0) scale(1)", "bounce.out")
     c.sfx_at(tr - .1, "thud")
-    pen(c, sh, W(c, "bottom", t0) - .1, "bottom", 560, 900, 200, RED)
 
 
 def _room(sh):
@@ -201,8 +197,7 @@ def ninety(c, sh, t0, t1):
     sh.add(f)
     k_.look_at(t0 + .1, -.8, -.3)
     g.shake_head(t0 + .4, 3).pose(t0 + .3, "present")
-    pen(c, sh, t0 + .25, "first time in", 1190, 300, 110, RED, sfx=None, d=.45)
-    pen(c, sh, W(c, "90", t0), "90 years", 1190, 460, 170, RED, sfx="scribble")
+    printed(c, sh, W(c, "90", t0) - .4, "FIRST TIME IN 90 YEARS", 1190, 330, 52, "red")
 
 
 # "This was the same club that, three months earlier,"
@@ -214,7 +209,6 @@ def three_months(c, sh, t0, t1):
         x = 390 + k * 380
         c.item(sh, p.calendar(n, "", 310, 290, RED if k in (0, 3) else INK2) + (f'<g transform="translate(0 44)">{crest("manutd", 110)}</g>' if k in (0, 3) else ""), x, 470, 1, (t0 + .1) if k == 3 else tq + (2 - k) * .16, "pop")
     arrow(c, sh, tq + .1, 1530, 700, 420, 700, BRICK, 130, 11, .55)
-    pen(c, sh, tq + .1, "3 months earlier", 960, 950, 110)
 
 
 # "had reported the highest revenue in its history."
@@ -226,7 +220,7 @@ def record(c, sh, t0, t1):
         c.item(sh, notes_stack(n, 190), 380 + k * 250, 880, 1, t0 + .05 + k * .14, "pop")
     top = c.item(sh, notes_stack(17, 230), 1660 - 30, 880, 1, th - .25, "up")
     c.item(sh, crest("manutd", 130, True), 1630, 340, 1, th + .1, "pop")
-    pen(c, sh, th, "highest ever", 830, 380, 190, sfx="scribble")
+    printed(c, sh, th, "RECORD REVENUE", 830, 327, 52)
 
 
 # "Now, as painful as losing half your Adidas money might sound,"
@@ -237,7 +231,6 @@ def half_left(c, sh, t0, t1):
     sh.defs.append(f'<clipPath id="{k}"><path d="M-300 -200 L0 -200 L-24 -120 L20 -60 L-20 10 L22 70 L-10 200 L-300 200 Z"/></clipPath>')
     c.item(sh, f'<g clip-path="url(#{k})">{note(560, 260, crest("adidas", 54))}</g>', 1390, 620, 1.3, t0 + .15, "pop")
     u.look_at(t0 + .3, .9, .1).pose(t0 + .4, "present").feel(W(c, "painful", t0), "worried")
-    pen(c, sh, W(c, "half", t0), "½", 1690, 660, 280, RED)
 
 
 # "there’s another agreement buried inside United’s accounts"
@@ -251,7 +244,6 @@ def second_agreement(c, sh, t0, t1):
     sh.defs.append(f'<clipPath id="{k}"><rect x="1040" y="0" width="900" height="1080"/></clipPath>')
     sh.add(f'<g clip-path="url(#{k})"><g transform="translate(1310 560)"><g id="{i}" data-bleed="1" transform="translate(0 0) scale(1)">{s_}</g></g></g>')
     c.tween(i, tb - .2, .8, "translate(-560 0) scale(1)", "translate(0 0) scale(1)", "power2.out")
-    pen(c, sh, W(c, "another", t0), "another agreement", 1400, 150, 110, CREAM)
 
 
 # "that could make relegation considerably more complicated."
@@ -280,7 +272,6 @@ def go_down(c, sh, t0, t1):
     i = c.item(sh, crest("manutd", 190, True), 580, 280, 1, None)
     c.tween(i, tg - .1, .7, "translate(0 0) scale(1)", "translate(460 220) scale(1)", "bounce.out")
     c.sfx_at(tg + .15, "thud")
-    pen(c, sh, W(c, "afford", t0) - .1, "go down?", 1400, 300, 170)
 
 
 # "It’s whether they could afford to stay down."
@@ -292,4 +283,4 @@ def stay_down(c, sh, t0, t1):
     i = c.item(sh, crest("manutd", 190, True), 1040, 500, 1, None)
     c.tween(i, t0 + .3, .45, "translate(0 0) scale(1)", "translate(-90 -130) scale(1)", "power2.out")
     c.tween(i, t0 + .8, .5, "translate(-90 -130) scale(1)", "translate(0 0) scale(1)", "bounce.out")
-    pen(c, sh, W(c, "stay", t0) - .15, "stay down?", 1400, 300, 190, RED, sfx="scribble")
+    pen(c, sh, W(c, "stay", t0) - .15, "stay down?", 1400, 300, 170, RED, sfx="scribble")

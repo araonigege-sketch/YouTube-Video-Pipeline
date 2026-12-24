@@ -10,7 +10,6 @@ def tiny_tv(c, sh, t0, t1):
     c.item(sh, badge("premierleague", 90), 600, 780, 1, t0 + .15, "pop")
     c.item(sh, f'<g transform="scale(.34)">{tv(420, 250, pitch_tv(420, 250))}</g>', 1420, 630, 1, tc, "pop")
     c.item(sh, badge("efl", 110), 1420, 790, 1, tc + .15, "pop")
-    pen(c, sh, tt - .1, "tiny", 1420, 480, 130, RED, sfx="scribble")
 
 
 def _chute(k=1.0, txt="", col="#8E7AA8"):
@@ -34,8 +33,7 @@ def chute(c, sh, t0, t1):
     c.item(sh, shield(SKY, 190), 700, 800, 1, None)
     sh.add("</g>")
     c.tw(f'tl.fromTo("#{g}",{{attr:{{transform:"translate(0 -220)"}}}},{{attr:{{transform:"translate(0 0)"}},duration:{t1 - t0:.2f},ease:"power1.out",immediateRender:false}},{t0:.3f});')
-    pen(c, sh, tp - .1, "parachute", 1450, 470, 150)
-    pen(c, sh, tp + .75, "payments", 1450, 620, 150, pencil=False)
+    printed(c, sh, tp - .1, "PARACHUTE PAYMENTS", 1450, 500, 48)
 
 
 # "They exist because a club that goes down is still paying for decisions it made with Premier League money,"
@@ -46,7 +44,6 @@ def old_decisions(c, sh, t0, t1):
         s_, _ = big_sheet(360, 480, 6, "CONTRACT")
         c.item(sh, s_ + f'<g transform="translate(0 150)">{badge("premierleague", 56)}</g>', 420 + k * 540, 470, 1, min(td - .7, t0 + .3) + k * .2, "up", rot=(-4, 2, -2)[k])
     coins_fly(c, sh, tp, 960, 1060, 960, 640, 5, .18, .5, 34, -60)
-    pen(c, sh, tp + .1, "still paying", 960, 960, 150, CREAM)
 
 
 # "and it can’t undo those decisions overnight."
@@ -60,7 +57,6 @@ def overnight(c, sh, t0, t1):
         c.item(sh, sheet(250, 90, "", 2), 880, 720 - k * 40, 1, None)
     c.item(sh, X_clock(), 1220, 640, 1, None)
     u.look_at(t0 + .1, .9, .2).pose(t0 + .3, "present").feel(to, "worried").pose(to, "facepalm")
-    pen(c, sh, W(c, "can’t undo", t0), "can’t undo it", 900, 300, 160, CREAM)
 
 
 def X_clock():
@@ -74,9 +70,7 @@ def the_esk(c, sh, t0, t1):
     s_, ys = big_sheet(680, 880, 6, "")
     k = sh.surface
     c.item(sh, rect(-354, -424, 700, 880, INK, 0, 10, .15) + rect(-350, -440, 700, 880, WHITE, 6, 10) + T("THE ESK", 0, -330, 84) + rect(-280, -290, 560, 8, INK, 0) + T("STRESS TEST", 0, -200, 62, INK2)
-           + f'<path d="M-240 -90 L-60 -60 L90 120 L240 330" fill="none" stroke="{BRICK}" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>' + f'<path d="M-250 -120 V360 H260" fill="none" {p.S} stroke-width="8"/>', 600, 540, 1, t0 + .15, "up", rot=-3)
-    pen(c, sh, W(c, "1 November", t0) - .1, "1 November 2026", 1430, 520, 118, CREAM)
-    pen(c, sh, t0 + .7, "independent", 1430, 360, 118, CREAM)
+           + f'<path d="M-240 -90 L-60 -60 L90 120 L240 330" fill="none" stroke="{BRICK}" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>' + f'<path d="M-250 -120 V360 H260" fill="none" {p.S} stroke-width="8"/>', 960, 540, 1, t0 + .15, "up", rot=-3)
 
 
 # "the analyst Paul Quinn models United’s annual broadcasting income falling" / "from more than £200 million to around £57 million, parachute included."
@@ -87,10 +81,10 @@ def tv_fall(c, sh, t0, t1):
     c.item(sh, f'<g transform="scale(.7)">{tv(420, 250, pitch_tv(420, 250))}</g>', 260, 300, 1, None)
     c.item(sh, rect(-150, -600, 300, 600, MONEY, 6, 6), 720, 900, 1, t0 + 1.0, "up")
     c.item(sh, rect(-150, -170, 300, 170, BRICK, 6, 6), 1330, 900, 1, t5 - .3, "up")
-    pen(c, sh, tq - .1, "Paul Quinn’s model", 1300, 180, 110)
-    pen(c, sh, t2 - .1, "£200m+", 1090, 430, 140)
+    printed(c, sh, tq - .1, "TV INCOME · PAUL QUINN’S MODEL", 1300, 149, 42)
+    printed(c, sh, t2 - .1, "£200M+", 1090, 391, 64, "plain")
     arrow(c, sh, t5 - .5, 930, 520, 1230, 690, RED, -30)
-    pen(c, sh, t5, "£57m", 1680, 850, 160, RED, sfx="scribble")
+    pen(c, sh, t5, "£57m", 1680, 850, 150, RED, sfx="scribble")
     c.item(sh, _chute(.26), 1330, 600, 1, tp, "pop")
 
 
@@ -102,7 +96,6 @@ def slows(c, sh, t0, t1):
     sh.add(f'<g transform="translate(700 400)">{_chute(.95, "£")}</g><g transform="translate(700 800)">{crest("manutd", 170, True)}</g></g>')
     c.tw(f'tl.fromTo("#{g}",{{attr:{{transform:"translate(0 -260)"}}}},{{attr:{{transform:"translate(0 20)"}},duration:{t1 - t0:.2f},ease:"none",immediateRender:false}},{t0:.3f});')
     ts = W(c, "slow", t0)
-    pen(c, sh, ts, "slower fall", 1510, 500, 130)
 
 
 # "It isn’t designed to keep you in the air."
@@ -110,10 +103,9 @@ def lands(c, sh, t0, t1):
     bg(sh, "grass", horizon=800)
     tk = W(c, "keep you", t0)
     g = c.uid("pl")
-    sh.add(f'<g id="{g}" transform="translate(0 -300)"><g transform="translate(700 560)">{_chute(.8, "£")}</g><g transform="translate(700 900)">{crest("manutd", 170, True)}</g></g>')
+    sh.add(f'<g id="{g}" transform="translate(0 -300)"><g transform="translate(960 560)">{_chute(.8, "£")}</g><g transform="translate(960 900)">{crest("manutd", 170, True)}</g></g>')
     c.tw(f'tl.fromTo("#{g}",{{attr:{{transform:"translate(0 -330)"}}}},{{attr:{{transform:"translate(0 0)"}},duration:{tk - t0:.2f},ease:"power1.in",immediateRender:false}},{t0:.3f});')
     c.sfx_at(tk, "thud")
-    pen(c, sh, tk, "still lands", 1500, 480, 150, RED)
 
 
 # "Then there’s matchday income." / "And this is where you might push back a little."
@@ -127,14 +119,13 @@ def matchday(c, sh, t0, t1):
     c.item(sh, ticket("", 210, 110, MUSTARD, f'<g transform="translate(-28 0)">{crest("manutd", 50)}</g>'), hx + 90, hy, 1, t0 + .3, "pop")
     h = char(c, sh, 1560, 1000, 1.35, HOST, -1, "rest", "smile", t0, t1, 5)
     h.pose(tp - .1, "shrug").feel(tp, "happy")
-    pen(c, sh, W(c, "matchday", t0), "matchday", 960, 270, 170)
+    printed(c, sh, W(c, "matchday", t0), "MATCHDAY INCOME", 960, 222, 52)
 
 
 # "Old Trafford isn’t going anywhere,"
 def old_trafford(c, sh, t0, t1):
     bg(sh, "cork")
-    pic(c, sh, t0 + .05, "oldtrafford", "Old Trafford", 760, 520, 1060, 560, -2)
-    pen(c, sh, W(c, "isn’t going", t0) + .1, "still here", 1590, 540, 130, INK)
+    pic(c, sh, t0 + .05, "oldtrafford", "Old Trafford", 960, 520, 1060, 560, -2)
 
 
 # "and because the Championship has 24 teams," / "United would actually get four extra home league games a season."
@@ -144,10 +135,9 @@ def teams24(c, sh, t0, t1):
     cols = (SKY, MUSTARD, "#9DB07C", "#C98B5E", "#8E7AA8", "#8FB0B8")
     for k in range(24):
         c.item(sh, shield(cols[(k * 5 + k // 8) % 6], 84) if k != 11 else crest("manutd", 80, True), 200 + (k % 6) * 140, 230 + (k // 6) * 150, 1, t0 + .1 + k * .03, "pop")
-    pen(c, sh, t24 - .1, "24 teams", 550, 940, 150)
     for k in range(4):
         c.item(sh, ticket("HOME GAME", 420, 110, MUSTARD), 1450, 230 + k * 150, 1, tf - .1 + k * .14, "right")
-    pen(c, sh, tf + .1, "+4 home games", 1450, 940, 130, INK, sfx="scribble")
+    pen(c, sh, tf + .1, "+4", 1450, 940, 170, INK, sfx="scribble")
 
 
 # "Surely that money would hold up?"
@@ -156,7 +146,6 @@ def hold_up(c, sh, t0, t1):
     h = char(c, sh, 760, 1000, 1.45, HOST, 1, "rest", "smile", t0, t1, 6)
     c.item(sh, notes_stack(9, 260), 1330, 1000, 1, None)
     h.look_at(t0 + .1, .8, 0).pose(t0 + .2, "present").pose(W(c, "hold up?", t0), "shrug")
-    pen(c, sh, W(c, "hold up?", t0) - .1, "right?", 1330, 560, 170)
 
 
 # "Well, partly. The fans would almost certainly keep coming."
@@ -168,15 +157,14 @@ def keep_coming(c, sh, t0, t1):
         x = 760 - k * 200
         f = char(c, sh, x - 330, 1040, 1.08, lk, 1, "rest", "smile", t0, t1, 7 + k)
         f.walk(t0 + .05, max(t0 + 2.2, t1 - .5), x)
-    pen(c, sh, tf + .2, "still coming", 480, 270, 150)
 
 
 # "The issue is what each match is worth."
 def each_match(c, sh, t0, t1):
     bg(sh)
     tw = W(c, "worth.", t0)
-    c.item(sh, ticket("MAN UNITED v …", 1000, 470, MUSTARD, f'<g transform="translate(-60 30)">{crest("manutd", 170, True)}</g>'), 960, 440, 1, t0 + .05, "drop", rot=-3)
-    pen(c, sh, tw - .3, "worth £… ?", 960, 890, 190, RED)
+    c.item(sh, ticket("HOME GAME", 1000, 470, MUSTARD, f'<g transform="translate(-60 30)">{crest("manutd", 170, True)}</g>'), 680, 480, 1, t0 + .05, "drop", rot=-3)
+    printed(c, sh, tw - .2, "= £ ?", 1500, 480, 130, "plain")
 
 
 # "The corporate boxes, the premium seats,"
@@ -189,8 +177,6 @@ def boxes(c, sh, t0, t1):
     seat = rect(-90, -230, 180, 200, RED, 6, 24) + rect(-104, -50, 208, 60, RED, 6, 16) + rect(-124, -110, 34, 120, DARKWOOD, 5, 10) + rect(90, -110, 34, 120, DARKWOOD, 5, 10) + rect(-70, 10, 20, 60, INK, 4) + rect(50, 10, 20, 60, INK, 4) + f'<g transform="translate(0 -140)">{crest("manutd", 74)}</g>'
     for k in range(2):
         c.item(sh, seat, 1240 + k * 300, 570, 1.1, ts - .1 + k * .15, "pop")
-    pen(c, sh, t0 + .3, "boxes", 560, 840, 150)
-    pen(c, sh, ts + .05, "best seats", 1390, 840, 150)
 
 
 # "the visitors who fly in from abroad,"
@@ -212,7 +198,6 @@ def best_team(c, sh, t0, t1):
     c.item(sh, ticket("", 860, 400, MUSTARD, f'<g transform="translate(-100 0)">{crest("manutd", 200, True)}</g>'), 580, 480, 1, t0 + .05, "pop", rot=-3)
     for k in range(5):
         c.item(sh, p.sparkle_star(56, MUSTARD) + f'<path d="M0 -56 Q8 -8 56 0 Q8 8 0 56 Q-8 8 -56 0 Q-8 -8 0 -56 Z" fill="none" {p.S} stroke-width="5"/>', 1180 + k * 135, 400, 1, tb - .3 + k * .1, "pop")
-    pen(c, sh, tb, "world’s best", 1450, 610, 130)
     tag = f'<path d="M0 0 q -30 90 -10 150" fill="none" {p.S} stroke-width="5"/><g transform="translate(-10 200)">' + rect(-120, -56, 240, 112, WHITE, 6, 14) + T("£££", 0, 26, 74, INK) + "</g>"
     c.item(sh, tag, 520, 690, 1, W(c, "priced", t0), "drop")
 
@@ -223,8 +208,7 @@ def g77(c, sh, t0, t1):
     tv_ = W(c, "£7.7", t0)
     c.item(sh, ticket("HOME GAME", 760, 380, MUSTARD, f'<g transform="translate(-60 40)">{badge("premierleague", 120)}</g>'), 560, 400, 1, t0 + .05, "left")
     c.item(sh, notes_stack(11, 230), 1420, 760, 1, tv_ - .4, "up")
-    pen(c, sh, tv_ - .1, "£7.7m", 1420, 400, 230, INK, sfx="scribble")
-    pen(c, sh, t0 + .5, "per game", 560, 760, 130)
+    pen(c, sh, tv_ - .1, "£7.7m", 1420, 400, 200, INK, sfx="scribble")
 
 
 # "A Championship one, around £4.5 million."
@@ -233,8 +217,7 @@ def g45(c, sh, t0, t1):
     tv_ = W(c, "£4.5", t0)
     c.item(sh, ticket("HOME GAME", 760, 380, "#C9C2A6", f'<g transform="translate(-60 40)">{badge("efl", 170)}</g>'), 560, 400, 1, t0 + .05, "left")
     c.item(sh, notes_stack(6, 230), 1420, 760, 1, tv_ - .35, "up")
-    pen(c, sh, tv_ - .15, "£4.5m", 1420, 520, 230, RED, sfx="scribble")
-    pen(c, sh, t0 - 3, "per game", 560, 760, 130)
+    pen(c, sh, tv_ - .15, "£4.5m", 1420, 520, 200, RED, sfx="scribble")
 
 
 # "Same stadium, same fans, very different price."
@@ -246,5 +229,5 @@ def same_same(c, sh, t0, t1):
         for q, col in enumerate((RED, "#4A5A6A", RED, "#5C9A57")):
             c.item(sh, person_bg(0, 0, .8, col, (None, "#B98A62", None, None)[q], ("#5A4632", "#22282C", "#8A6A3A", "#22282C")[q]), x - 210 + q * 140, 740, 1, tf - .1 + q * .05, "pop")
     sh.add(f'<line x1="960" y1="150" x2="960" y2="960" stroke="{INK}" stroke-width="6" stroke-dasharray="4 20" stroke-linecap="round"/>')
-    pen(c, sh, tp - .1, "£7.7m", 500, 930, 170)
-    pen(c, sh, tp + .4, "£4.5m", 1420, 930, 170, RED)
+    printed(c, sh, tp - .1, "£7.7M", 500, 882, 56, "card")
+    printed(c, sh, tp + .4, "£4.5M", 1420, 882, 56, "red")

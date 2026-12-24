@@ -17,10 +17,10 @@ def above(c, sh, t0, t1):
     _chart(sh)
     c.item(sh, rect(-170, -649, 340, 649, MONEY, 6, 6), 620, BASE, 1, t0 + .2, "up")
     stroke(c, sh, t0 - .5, "M300 525 H1640", .3, RED, 14, 1500)
-    pen(c, sh, t0 - 3, "£125m floor", 1260, 640, 130, RED)
-    c.item(sh, p.tick(90), 1260, 400, 1, tm - .1, "pop")
-    pen(c, sh, W(c, "In the year", t0) + .3, "year to June 2026", 1260, 810, 110)
-    pen(c, sh, t2 - .1, "£216.4m", 1080, 230, 190, INK, sfx="scribble")
+    printed(c, sh, t0 - 3, "£125M MINIMUM", 1260, 604, 44, "red")
+    c.item(sh, p.tick(90), 1260, 410, 1, tm - .1, "pop")
+    printed(c, sh, W(c, "In the year", t0) + .3, "ADJUSTED EBITDA · YEAR TO JUNE 2026", 1260, 90, 38)
+    pen(c, sh, t2 - .1, "£216.4m", 1260, 270, 160, INK, sfx="scribble")
 
 
 # "But in Quinn’s relegation scenario, that number doesn’t fall to £125 million." / "It falls to around zero."
@@ -42,13 +42,12 @@ def to_zero(c, sh, t0, t1):
             c.mark(tf - .2)
         c.sfx_at(tz + .2, "thud")
     stroke(c, sh, t0 - .5, "M300 525 H1640", .3, RED, 14, 1500)
-    pen(c, sh, t0 - 3, "£125m floor", 1330, 480, 130, RED)
-    pen(c, sh, t0 + .5, "Quinn’s scenario", 1330, 230, 120)
-    pen(c, sh, tz - .1, "around zero", 1330, 860, 150, RED, sfx="scribble")
-    pen(c, sh, W(c, "isn’t a formal", t0), "not a formal test", 960, 1020, 96)
+    printed(c, sh, t0 - 3, "£125M MINIMUM", 1330, 444, 44, "red")
+    printed(c, sh, t0 + .5, "QUINN’S SCENARIO", 1330, 196, 44)
+    printed(c, sh, W(c, "isn’t a formal", t0) + .2, "NOT A FORMAL TEST", 1330, 640, 40, "pill")
+    pen(c, sh, tz - .1, "around zero", 1330, 860, 140, RED, sfx="scribble")
     arrow(c, sh, tg - .5, 620, 710, 620, 560, RED, 0, 13, .3)
     arrow(c, sh, tg - .3, 620, 710, 620, 868, RED, 0, 13, .3)
-    pen(c, sh, tg - .1, "the gap", 850, 700, 150, RED)
 
 
 # "Now, you might be thinking that United could simply sell £150 million worth of footballers" / "and sort the whole thing out."
@@ -59,8 +58,7 @@ def sell150(c, sh, t0, t1):
     h.look_at(t0 + .3, .8, -.4)
     for k in range(4):
         c.item(sh, shirt(RED, f'<g transform="translate(26 -34)">{crest("manutd", 34)}</g>', 1.05) + f'<g transform="translate(0 150)">{rect(-70, -30, 140, 60, WHITE, 5, 10)}{T("£", 0, 20, 48)}</g>', 900 + k * 260, 560, 1, W(c, "simply sell", t0) - .2 + k * .12, "pop")
-    pen(c, sh, t1_ - .1, "£150m", 1290, 340, 200, INK, sfx="scribble")
-    pen(c, sh, ts, "job done?", 1290, 960, 140, RED)
+    printed(c, sh, t1_ - .1, "£150M", 1290, 284, 60)
     h.pose(ts, "shrug")
 
 
@@ -73,7 +71,6 @@ def pay_bills(c, sh, t0, t1):
         x = 420 + k * 540
         c.item(sh, s_, x, 430, 1, None if k == 0 else t0 + .1 * k, "up", rot=(-3, 2, -2)[k])
         c.item(sh, p.tick(110), x, 470, 1, tp - .2 + k * .2, "pop")
-    pen(c, sh, tp, "bills paid", 960, 900, 170, CREAM)
 
 
 # "But profits from selling players" / "are excluded from this particular calculation."
@@ -81,14 +78,13 @@ def excluded(c, sh, t0, t1):
     bg(sh)
     te = W(c, "excluded", t0)
     s_ = rect(-346, -424, 720, 880, INK, 0, 10, .15) + rect(-360, -440, 720, 880, WHITE, 6, 10) + T("WHAT COUNTS", 0, -330, 58) + rect(-280, -290, 560, 8, INK, 0)
-    c.item(sh, s_, 640, 540, 1, None)
-    for k, n in enumerate(("TV", "matchdays", "sponsors")):
-        pen(c, sh, t0 + .15 + k * .28, n, 380, 390 + k * 130, 105, INK, anchor="start", surface="cream", pencil=(k == 0), d=.25)
-        c.item(sh, p.tick(52), 890, 360 + k * 130, 1, t0 + .4 + k * .28, "pop")
-    pen(c, sh, W(c, "selling", t0) + .2, "player sales", 380, 790, 96, INK, anchor="start", surface="cream", pencil=False)
-    c.item(sh, cross(66), 935, 760, 1, te, "pop")
-    stroke(c, sh, te + .05, "M370 760 Q600 740 830 756", .35, RED, 13, 520)
-    pen(c, sh, te + .2, "don’t count", 1430, 780, 150, RED)
+    c.item(sh, s_, 960, 540, 1, None)
+    for k, n in enumerate(("TV", "MATCHDAY", "SPONSORS")):
+        printed(c, sh, t0 + .15 + k * .28, n, 910, 360 + k * 130, 52, "plain")
+        c.item(sh, p.tick(52), 1210, 360 + k * 130, 1, t0 + .4 + k * .28, "pop")
+    printed(c, sh, W(c, "selling", t0) + .2, "PLAYER SALES", 910, 760, 52, "plain", col=INK)
+    c.item(sh, cross(66), 1255, 760, 1, te, "pop")
+    stroke(c, sh, te + .05, "M690 760 Q920 740 1150 756", .35, RED, 13, 520)
 
 
 # "Sales would bring in cash" / "and could lower future wages, which genuinely matters."
@@ -98,12 +94,12 @@ def helps(c, sh, t0, t1):
     c.item(sh, shirt(RED, f'<g transform="translate(26 -34)">{crest("manutd", 36)}</g>', 1.5), 330, 460, 1, t0 + .05, "pop")
     arrow(c, sh, tc - .3, 530, 470, 720, 470, INK, 0, 14)
     c.item(sh, notes_stack(8, 230), 890, 570, 1, tc - .1, "up")
-    pen(c, sh, tc, "+ cash", 890, 760, 150)
+    printed(c, sh, tc, "CASH", 890, 718, 46)
     for k in range(2):
         i = c.item(sh, notes_stack(4, 230), 1470, 570 - k * 104, 1, tl - .4, "pop")
         if k:
             c.tween(i, tl + .4, .5, "translate(0 0) scale(1)", "translate(0 -800) scale(1)", "power2.in")
-    pen(c, sh, tl + .1, "− wages", 1470, 760, 150)
+    printed(c, sh, tl + .1, "WAGES", 1470, 718, 46)
 
 
 # "The profit from the sale itself, though, can’t fill the hole."
@@ -116,7 +112,6 @@ def cant_fill(c, sh, t0, t1):
     i = c.item(sh, sack("£", 2.4), 430, 600, 1, t0 + .1, "drop")
     c.tween(i, tc - .3, .5, "translate(0 0) scale(1)", "translate(170 -10) scale(1)")
     c.item(sh, "".join(rect(q * 90 - 40, -46, 80, 40, WHITE if q % 2 else RED, 4) for q in range(9)) + rect(-60, -6, 860, 18, INK, 0, 4), 910, 616, 1, tc - .1, "drop")
-    pen(c, sh, tc + .1, "can’t fill this", 1270, 360, 150, RED)
 
 
 # "Which means that selling footballers and satisfying your lenders" / "can be two very different problems."
@@ -128,7 +123,6 @@ def two_problems(c, sh, t0, t1):
     c.item(sh, bank_front(.95), 1400, 640, 1, tl - .3, "pop")
     c.item(sh, p.tick(74), 790, 330, 1, ts + .4, "pop")
     c.item(sh, cross(90), 1740, 260, 1, tl + .3, "pop")
-    pen(c, sh, t2 - .1, "two different problems", 960, 910, 160)
 
 
 # "So what if United fell short?" / "The club’s own filings say lenders could refuse to extend further credit."
@@ -141,8 +135,7 @@ def refuse(c, sh, t0, t1):
     u.pose(t0 + .3, "present").look_at(t0 + .3, .8, 0)
     b.shake_head(tr).pose(tr - .1, "cross").look_at(t0 + .4, -.8, 0)
     u.feel(tr + .3, "worried")
-    pen(c, sh, W(c, "fell short?", t0) - .1, "fell short?", 420, 270, 130)
-    pen(c, sh, tr + .1, "no more credit", 1250, 250, 150, RED)
+    printed(c, sh, tr + .1, "NO MORE CREDIT", 1250, 208, 50, "red")
 
 
 # "In practice, United might have to negotiate a waiver," / "potentially on worse terms," / "and lean harder on the owners."
@@ -151,10 +144,8 @@ def waiver(c, sh, t0, t1):
     tw, tt, to = W(c, "waiver,", t0), W(c, "worse", t0), W(c, "lean", t0)
     s_, ys = big_sheet(560, 780, 7, "WAIVER")
     c.item(sh, s_, 560, 540, 1, min(tw - .6, t0 + .3), "up", rot=-2)
-    pen(c, sh, tw, "a waiver", 1380, 330, 150, CREAM)
-    pen(c, sh, tt - .1, "worse terms", 1380, 520, 150, CREAM)
+    printed(c, sh, tt - .1, "WORSE TERMS", 1380, 478, 46, "red")
     ring(c, sh, tt + .2, 560, 540 + ys[4], 260, 50, RED, 13)
-    pen(c, sh, to, "ask the owners", 1380, 710, 150, CREAM)
 
 
 # "And that credit matters. At the end of September 2026," / "£200 million drawn" / "and by 16 November, …" / "it was £240 million."
@@ -177,11 +168,10 @@ def drawn(c, sh, t0, t1):
     lev(t2 - .5, .8, 0, .5)
     lev(t4 - .4, .7, .5, .6)
     sh.add(f'<line x1="{X0 - W_ / 2 - 40}" y1="{B - H}" x2="{X0 + W_ / 2 + 60}" y2="{B - H}" stroke="{INK}" stroke-width="8" stroke-dasharray="18 14"/>')
-    pen(c, sh, t0 + .4, "£400m limit", 1130, B - H + 40, 120)
-    pen(c, sh, W(c, "September", t0) - .1, "September:", 820, B - H * .5 + 40, 110, INK, anchor="start")
-    pen(c, sh, t2 - .1, "£200m", 1370, B - H * .5 + 40, 150, INK, anchor="start", sfx="scribble")
-    pen(c, sh, tn, "16 November:", 820, B - H * .6 - 90, 110, RED, anchor="start")
-    pen(c, sh, t4 - .1, "£240m", 1420, B - H * .6 - 90, 150, RED, anchor="start", sfx="scribble")
+    printed(c, sh, t0 + .4, "£400M LIMIT", 1050, B - H + 40 - 34, 42)
+    printed(c, sh, W(c, "September", t0) - .1, "SEPTEMBER · £200M", 1090, B - H * .5 + 40 - 31, 42, "card")
+    printed(c, sh, tn, "16 NOVEMBER", 1000, B - H * .6 - 90 - 31, 42)
+    pen(c, sh, t4 - .1, "£240m", 1225, B - H * .6 - 84, 140, RED, anchor="start", sfx="scribble")
 
 
 # "By the way, if you want more stories about the money behind the game," / "please like this video and subscribe to Football Telly."
@@ -190,7 +180,6 @@ def cta(c, sh, t0, t1):
     tl, ts = W(c, "like this video", t0), W(c, "subscribe to", t0)
     h = char(c, sh, 640, 1000, 1.5, HOST, 1, "rest", "smile", t0, t1, 20)
     h.pose(t0 + .4, "present")
-    pen(c, sh, W(c, "money behind", t0) - .1, "the money behind the game", 1130, 200, 120)
     c.item(sh, rect(-220, -62, 440, 124, INK, 7, 62) + f'<path d="M-150 -4 L-128 -4 L-108 -44 Q-90 -44 -92 -22 L-94 -8 L-62 -8 Q-50 -4 -54 8 L-62 38 Q-66 46 -76 46 L-126 46 L-150 40 Z" fill="{WHITE}"/>' + T("LIKE", 60, 20, 60, WHITE), 1380, 430, 1, tl - .1, "pop", sfx="pop")
     c.item(sh, rect(-250, -62, 500, 124, RED, 7, 62) + T("SUBSCRIBE", 0, 20, 62, WHITE), 1380, 610, 1, ts - .1, "pop", sfx="ding")
     h.pose(tl, "point").mouth(ts, "grin").pose(ts + .6, "wave")

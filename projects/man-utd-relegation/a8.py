@@ -14,7 +14,6 @@ def escape(c, sh, t0, t1):
     c.mark(te - .2)
     c.item(sh, rect(-120, -46, 240, 92, MONEY, 6, 10) + T("EXIT", 0, 24, 66, WHITE), 1320, 160, 1, None)
     u.look_at(te - .3, .9, -.1).feel(te + .1, "happy")
-    pen(c, sh, te, "a way out?", 560, 250, 150)
 
 
 # "The agreement governing United’s bonds" / "allows the club to claim an exemption from the earnings requirement" / "if they fail to qualify for the Champions League."
@@ -25,10 +24,8 @@ def exemption(c, sh, t0, t1):
     c.item(sh, s_, 340, 500, 1, t0 + .1, "left", rot=-3)
     arrow(c, sh, tx - .4, 580, 500, 700, 500, INK, 0, 13)
     c.item(sh, ticket("", 620, 280, MUSTARD, T("EXEMPTION", -50, 24, 72)), 1060, 500, 1, tx - .1, "pop", rot=-3)
-    pen(c, sh, W(c, "earnings requirement", t0), "skip the test", 1060, 800, 150)
     c.item(sh, badge("ucl", 170), 1630, 500, 1, tf - .1, "pop")
     c.strike(sh, tf + .5, 1630, 500, 330, -35, RED, 18)
-    pen(c, sh, tf + .3, "if…", 1630, 330, 130)
 
 
 # "The catch? They can only use it twice during the life of those bonds," / "and never in consecutive financial years."
@@ -37,9 +34,8 @@ def catch(c, sh, t0, t1):
     t2, tn = W(c, "twice", t0), W(c, "never", t0)
     for k in range(2):
         c.item(sh, ticket("", 520, 240, MUSTARD, T("EXEMPTION", -46, 22, 58)), 600 + k * 720, 340, 1, t2 - .35 + k * .25, "up", rot=(-3, 3)[k])
-    pen(c, sh, W(c, "catch?", t0) - .1, "the catch", 960, 150, 110, CREAM)
-    pen(c, sh, t2, "only twice", 960, 640, 180, CREAM, sfx="scribble")
-    pen(c, sh, tn, "never two years in a row", 960, 860, 140, CREAM)
+    pen(c, sh, t2, "only twice", 960, 640, 150, CREAM, sfx="scribble")
+    printed(c, sh, tn, "NEVER TWO YEARS IN A ROW", 960, 821, 48, "red")
 
 
 # "So even if United could use that exemption to get through a first season in the Championship," / "they couldn’t simply rely on it again the following year."
@@ -48,13 +44,12 @@ def season2(c, sh, t0, t1):
     tf, tc = W(c, "first season", t0), W(c, "couldn’t", t0)
     for k, x in enumerate((510, 1410)):
         sh.add(rect(x - 330, 260, 660, 440, WHITE, 6, 16))
-        pen(c, sh, (tf - .4, W(c, "again", t0) - .3)[k], ("season 1", "season 2")[k], x, 210, 140, INK if k == 0 else RED)
+        printed(c, sh, (tf - .4, W(c, "again", t0) - .3)[k], ("SEASON 1", "SEASON 2")[k], x, 185, 50, ("tag", "red")[k])
     tk = ticket("", 440, 200, MUSTARD, T("EXEMPTION", -44, 18, 44))
     c.item(sh, tk, 510, 420, 1, t0 + .7, "drop", rot=-3)
     c.item(sh, p.tick(90), 510, 610, 1, tf + .2, "pop")
     c.item(sh, f'<g opacity=".35">{tk}</g>', 1410, 420, 1, tc - .1, "fade")
     c.item(sh, cross(100), 1410, 600, 1, tc + .2, "pop")
-    pen(c, sh, tc + .5, "not again", 1410, 860, 150, RED)
 
 
 # "Which brings us to the most important question in this whole story."
@@ -75,7 +70,7 @@ def stay_down8(c, sh, t0, t1):
     c.tween(i, t0 + .3, .5, "translate(0 0) scale(1)", "translate(0 -210) scale(1)", "power2.out")
     c.tween(i, t0 + .8, .5, "translate(0 -210) scale(1)", "translate(0 0) scale(1)", "power2.in")
     c.sfx_at(t0 + 1.2, "thud")
-    pen(c, sh, ts - .1, "and if not?", 1100, 270, 180, RED)
+    pen(c, sh, ts - .1, "and if not?", 1100, 270, 150, RED, sfx="scribble")
 
 
 # "A relegated United would face a horrible choice." / "Keep their expensive squad and gamble on immediate promotion," / "or sell players and rebuild…" / "Neither guarantees anything."
@@ -90,10 +85,9 @@ def choice(c, sh, t0, t1):
     die = lambda pips: rect(-62, -62, 124, 124, WHITE, 6, 20) + "".join(f'<circle cx="{a}" cy="{b}" r="11" fill="{INK}"/>' for a, b in pips)
     for k in range(3):
         c.item(sh, rect(-92, -46, 184, 92, ("#9DB07C", MUSTARD, SKY)[k], 6, 8), (1320, 1520, 1420)[k], (690, 690, 596)[k], 1, W(c, "rebuild", t0) - .2 + k * .16, "drop")
-    pen(c, sh, W(c, "gamble", t0) - .1, "keep & gamble", 490, 860, 135)
+    printed(c, sh, W(c, "gamble", t0) - .1, "KEEP AND GAMBLE", 490, 822, 44)
     c.item(sh, die(((-30, -30), (30, 30), (0, 0))), 780, 640, 1, W(c, "gamble", t0), "drop", rot=12)
-    pen(c, sh, W(c, "rebuild", t0), "sell & rebuild", 1420, 860, 135)
-    pen(c, sh, tn, "no guarantees", 960, 1025, 150, RED)
+    printed(c, sh, W(c, "rebuild", t0), "SELL AND REBUILD", 1420, 822, 44)
 
 
 # "And selling isn’t as simple as it sounds." / "Every club in Europe would know United needed cash,"
@@ -107,8 +101,7 @@ def buyers_map(c, sh, t0, t1):
         c.item(sh, crest(lg, 88, True), q[0], q[1], 1, te - .1 + k * .1, "pop")
         route(c, sh, g, f"manchester-{a}", te + .7 + k * .06, .5, RED, 7)
     c.item(sh, crest("manutd", 140, True), x, y, 1, None)
-    pen(c, sh, W(c, "as simple", t0) - .1, "not so simple", 325, 420, 92)
-    pen(c, sh, tn, "needs cash", 320, 620, 112, RED)
+    printed(c, sh, tn, "NEEDS CASH", 320, 589, 44, "red")
 
 
 # "and when buyers know you’re desperate, they have rather more negotiating power."
@@ -121,9 +114,9 @@ def bargain(c, sh, t0, t1):
     c.item(sh, shirt(RED, f'<g transform="translate(26 -34)">{crest("manutd", 34)}</g>', 1.1), 960, 640, 1, None)
     b.pose(t0 + .3, "hips").look_at(t0 + .3, .8, 0)
     u.feel(td, "worried").pose(tn, "facepalm")
-    pen(c, sh, t0 + .2, "£££", 960, 260, 190)
+    printed(c, sh, t0 + .2, "£££", 960, 207, 120, "plain")
     c.strike(sh, td, 960, 215, 420, -8, RED, 18)
-    pen(c, sh, tn - .2, "£", 960, 460, 170, RED)
+    printed(c, sh, tn - .2, "£", 960, 412, 110, "plain", col=RED)
 
 
 # "Some of the most expensive players might be hard to sell at all," / "because few clubs could afford their wages."
@@ -136,9 +129,7 @@ def wages_hard(c, sh, t0, t1):
     for k, col in enumerate((SKY, MUSTARD, "#9DB07C")):
         c.item(sh, shield(col, 130), 1090 + k * 270, 600, 1, tf - .1 + k * .1, "pop")
         c.item(sh, notes_stack(5, 190), 1090 + k * 270, 900, 1, tf + .15 + k * .1, "up")
-    pen(c, sh, th, "hard to sell", 1300, 270, 150, RED)
-    pen(c, sh, t0 + .7, "wages", 660, 1020, 110)
-    pen(c, sh, W(c, "afford", t0), "can’t match it", 1360, 1020, 110)
+    printed(c, sh, t0 + .7, "WAGES", 660, 989, 42)
 
 
 # "Then there’s the football. In the 2023–24 season, Leeds United came down from the Premier League," / "collected 90 points and still didn’t go up."
@@ -147,11 +138,11 @@ def leeds_map(c, sh, t0, t1):
     tl, t9, ts = W(c, "Leeds", t0), W(c, "90", t0), W(c, "still", t0)
     x, y = g["points"]["leeds"]
     c.item(sh, crest("leeds", 160, True), x, y, 1, tl - .1, "drop")
-    pen(c, sh, W(c, "season,", t0) - .5, "2023–24", 1540, 250, 130)
+    printed(c, sh, W(c, "season,", t0) - .5, "2023–24", 1540, 214, 46)
     c.item(sh, badge("premierleague", 100), 1540, 390, 1, W(c, "came down", t0) - .1, "pop")
     arrow(c, sh, W(c, "came down", t0) + .5, 1540, 490, 1540, 610, RED, 0, 14, .3)
-    pen(c, sh, t9 - .1, "90 points", 1530, 760, 150, sfx="scribble")
-    pen(c, sh, ts + .1, "still not up", 1520, 930, 120, RED)
+    pen(c, sh, t9 - .1, "90 points", 1530, 760, 140, sfx="scribble")
+    printed(c, sh, ts + .1, "NOT PROMOTED", 1520, 896, 46, "red")
 
 
 # "They lost the play-off final at Wembley to Southampton."
@@ -163,7 +154,7 @@ def wembley_map(c, sh, t0, t1):
         x, y = g["points"][a]
         c.item(sh, crest(a, 150, True), x - (0 if k == 0 else 60), y + (0 if k == 0 else 50), 1, None if k == 0 else tw - .4, "pop")
     pin(c, sh, g, "wembley", tw - .1, s=.8)
-    pen(c, sh, tw, "Wembley", 1540, 300, 150)
+    printed(c, sh, tw, "PLAY-OFF FINAL · WEMBLEY", 1540, 258, 42)
     c.item(sh, crest("southampton", 110, True), 1360, 470, 1, ts - .1, "pop")
     c.item(sh, p.tick(62), 1530, 470, 1, ts + .1, "pop")
     c.item(sh, crest("leeds", 110, True), 1360, 650, 1, ts + .3, "pop")
@@ -174,9 +165,8 @@ def wembley_map(c, sh, t0, t1):
 def no_refund(c, sh, t0, t1):
     bg(sh, "desk")
     tn, t3, tw = W(c, "no refund", t0), W(c, "third", t0), W(c, "Wembley.", t0)
-    s_ = rect(-246, -424, 520, 880, INK, 0, 0, .15) + f'<path d="M-260 -440 H260 V430 l-43 26 l-43 -26 l-43 26 l-43 -26 l-44 26 l-43 -26 l-43 26 l-43 -26 l-43 26 l-43 -26 l-43 26 l-46 -26 Z" fill="{WHITE}" {p.S}/>' + T("RECEIPT", 0, -340, 64) + "".join(T(n, -200 + 14 * len(n), -200 + k * 120, 46) + T("£££", 150, -200 + k * 120, 46) for k, n in enumerate(("PLAYERS", "WAGES", "FEES"))) + rect(-200, 110, 400, 8, INK, 0)
-    c.item(sh, s_, 560, 540, 1, t0 + .1, "up", rot=-3)
-    pen(c, sh, W(c, "buy your", t0), "buying promotion", 1370, 300, 135, CREAM)
-    pen(c, sh, tn, "NO REFUND", 560, 790, 100, RED, surface="cream", sfx="scribble")
-    pen(c, sh, t3 - .1, "3rd place", 1370, 560, 150, CREAM)
-    pen(c, sh, tw - .1, "lost at Wembley", 1370, 750, 135, CREAM)
+    s_ = rect(-246, -424, 520, 880, INK, 0, 0, .15) + f'<path d="M-260 -440 H260 V430 l-43 26 l-43 -26 l-43 26 l-43 -26 l-44 26 l-43 -26 l-43 26 l-43 -26 l-43 26 l-43 -26 l-43 26 l-46 -26 Z" fill="{WHITE}" {p.S}/>' + T("RECEIPT", 0, -340, 64) + rect(-200, 110, 400, 8, INK, 0)
+    c.item(sh, s_, 960, 540, 1, t0 + .1, "up", rot=-3)
+    for k, n in enumerate(("PLAYERS", "WAGES", "FEES")):
+        c.item(sh, T(n, -200 + 14 * len(n), -200 + k * 120, 46) + T("£££", 150, -200 + k * 120, 46), 960, 540, 1, t0 + .8 + k * .9, "fade", rot=-3)
+    pen(c, sh, tn, "NO REFUND", 960, 790, 100, RED, surface="cream", sfx="scribble")

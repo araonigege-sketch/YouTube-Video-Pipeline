@@ -168,3 +168,9 @@ Update this file whenever the owner gives new standing instructions.
   **v3 delivered 2026-12-24** (15:07, sound 39.0 dB), awaiting the owner's view. After rendering, run
   `python3 -m channels.paper_explainer.blank_check <film>`: it lists every stretch where the page sits empty. Fix the scene and re-render only
   that stretch (cut at the section's keyframes, join by stream copy).
+- **Owner's notes on ep. 7 v3 (2026-12-24): the pencil was used far too often** ("That's the only issue here… What makes the pencil so great is because
+  we only bring it up sparingly. When we use it too many times, it becomes ordinary and loses the magic"), also for things that needed no text, and
+  the normal printed lettering had vanished. "It is the combination of both systems that make our videos great… We need that consistent branding."
+  Everything else is good: narration, staging, maps. Workflow, counts and limits: section 2 of `channels/paper_explainer/STYLE.md`
+  (pencil = THE figure of the scene, about every 20–30 s; printed = names, places, headings, terms, second-rank figures; otherwise no text).
+  v4: 279 pencil writings became 37, with about 115 printed texts, the rest deleted; the narration is unchanged.

@@ -37,6 +37,12 @@ def pen(c, sh, t, txt, x, y, size=100, col=INK, anchor="middle", sfx=None, **kw)
     return c.handwrite(sh, t, txt, x, y, size, col, anchor=anchor, sfx=sfx, **kw)
 
 
+def printed(c, sh, t, txt, x, y, size=44, style="tag", col=INK, rot=0):
+    """PRINTED text, the channel's normal lettering: a name, a place, a chart heading, a term, a qualifier, or what a
+    pencilled figure means. style: tag (teal) | card (white) | pill (mustard) | red | plain. (x, y) = centre."""
+    return c.text(sh, t, txt, x, y, size, col, style, rot=rot)
+
+
 def stroke(c, sh, t, d, dur=.5, col=BRICK, w=9, L=2600, op=None):
     """A pencil line that draws itself (rings, arrows, brackets)."""
     i = c.uid("st")
@@ -70,8 +76,7 @@ def cheque(c, sh, t, payee, amount, x=960, y=500, s=1.05, memo="", header="", wr
     c.item(sh, X.cheque(payee, 1100, 440, memo, header, cur="£"), x, y, s, t, how)
     bx = (x + 262 * s, y - 118 * s, x + 496 * s, y - 42 * s)
     if write_t is not None:
-        pen(c, sh, write_t, "£" + amount, x - 330 * s, y + 42 * s, 92 * s, col, anchor="start", surface="cream", d=.8, sfx="scribble")
-        pen(c, sh, write_t + .9, amount, bx[0], y - 60 * s, 62 * s, col, anchor="start", box=bx, surface="cream", d=.4, pencil=False)
+        pen(c, sh, write_t, amount, bx[0], y - 60 * s, 62 * s, col, anchor="start", box=bx, surface="cream", d=.8, sfx="scribble")
 
 
 def note(w=640, h=290, inner="", col="#86B07F"):

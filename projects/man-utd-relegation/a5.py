@@ -23,7 +23,6 @@ def cant_shrink(c, sh, t0, t1):
     for k, v in enumerate(("£££", "£££", "£££")):
         s_, _ = big_sheet(400, 540, 4, "CONTRACT", "£££")
         c.item(sh, s_, 420 + k * 540, 440, 1, t0 + .05 + k * .12, "up", rot=(-3, 1, 3)[k])
-    pen(c, sh, max(W(c, "can’t do", t0) - .1, t0 + .75), "can’t touch these", 960, 900, 150, CREAM)
     ring(c, sh, ts, 960, 650, 160, 72, RED, 12)
     ring(c, sh, ts + .25, 412, 650, 160, 72, RED, 12, .45)
     ring(c, sh, ts + .5, 1488, 650, 160, 72, RED, 12, .45)
@@ -37,7 +36,7 @@ def wages(c, sh, t0, t1):
     for k, (col, sk, hr) in enumerate(looks):
         c.item(sh, person_bg(0, 0, 1.25, col, sk, hr), 260 + k * 280, 470, 1, t0 + .1 + k * .1, "pop")
         c.item(sh, envelope(150, 96, T("£", 0, 22, 62), flap=False), 260 + k * 280, 560, 1, t3 - .6 + k * .08, "drop")
-    pen(c, sh, t3 - .1, "£302m", 960, 880, 250, RED, sfx="scribble")
+    pen(c, sh, t3 - .1, "£302m", 960, 880, 200, RED, sfx="scribble")
 
 
 # "That covers everyone at the club, though the players are the biggest part."
@@ -50,7 +49,7 @@ def everyone(c, sh, t0, t1):
         x = 520 + k * 440
         tk = t0 + .2 + k * .25 if k < 2 else tp - .25
         c.item(sh, notes_stack(v, 260), x, 850, 1, tk, "up")
-        pen(c, sh, tk + .3, n, x, 980, 120, RED if k == 2 else INK)
+        printed(c, sh, tk + .3, n.upper(), x, 935, 44)
     c.item(sh, shirt(RED, f'<g transform="translate(26 -34)">{crest("manutd", 36)}</g>', 1.1), 1400, 330, 1, tp, "pop")
 
 
@@ -60,7 +59,6 @@ def detail(c, sh, t0, t1):
     b = c.item(sh, book("ANNUAL REPORT", 480, 600, RED, f'<g transform="translate(14 -60)">{crest("manutd", 210, True)}</g>'), 660, 530, 1, t0 + .1, "up", rot=-4)
     m = c.item(sh, p.magnifier(130), 1240, 420, 1, W(c, "detail", t0) - .2, "pop")
     move(c, m, W(c, "detail", t0) + .3, 1.6, 0, 0, -330, 120)
-    pen(c, sh, W(c, "planned", t0), "the plan?", 1500, 900, 150, CREAM)
 
 
 # "The club’s annual report says most first-team contracts" / "include pay rises linked to playing in the Champions League."
@@ -73,9 +71,9 @@ def checklist(c, sh, t0, t1):
     sh.add("")
     c.item(sh, badge("ucl", 120), 480, 420, 1, W(c, "contracts", t0), "pop")
     c.item(sh, badge("efl", 150), 480, 760, 1, tn - .3, "pop")
-    pen(c, sh, tr, "+ pay rise", 1190, 460, 150, INK)
+    printed(c, sh, tr, "PAY RISE", 1190, 418, 46)
     c.item(sh, p.tick(90), 1640, 410, 1, tr + .7, "pop")
-    pen(c, sh, tn + .2, "− pay cut?", 1190, 800, 150, RED)
+    printed(c, sh, tn + .2, "PAY CUT", 1190, 758, 46, "red")
     c.item(sh, cross(90), 1640, 750, 1, tn + .8, "pop")
 
 
@@ -87,7 +85,8 @@ def jazeera(c, sh, t0, t1):
     s_, ys = big_sheet(560, 820, 6, "PLAYER CONTRACT", )
     c.item(sh, s_ + rect(-250, 130, 500, 250, WHITE, 0), 1340, 540, 1, t0 + .5, "up", rot=2)
     c.item(sh, rect(-225, -70, 450, 140, "none", 7, 12).replace('fill="none"', f'fill="none" stroke-dasharray="20 16"'), 1326, 790, 1, tn - .4, "fade")
-    pen(c, sh, tn + .1, "nothing here", 1326, 818, 76, RED, surface="cream")
+    c.item(sh, badge("efl", 112), 1230, 787, 1, tn - .2, "pop", rot=2)
+    c.item(sh, cross(74), 1420, 793, 1, tn + .5, "pop")
 
 
 # "If that’s right, a club that planned carefully for missing the Champions League"
@@ -100,20 +99,18 @@ def umbrella(c, sh, t0, t1):
     hx, hy = hand_xy(760, 1000, 1.45, "holdup")
     c.item(sh, g, hx, hy + 60, .8, t0 + .2, "pop")
     rain(c, sh, t0, t1, 26)
-    pen(c, sh, tp, "ready for rain", 1500, 400, 116)
     c.item(sh, badge("ucl", 110) + f'<path d="M-90 -76 L90 76 M90 -76 L-90 76" stroke="{RED}" stroke-width="16" stroke-linecap="round" opacity=".85"/>', 1500, 600, 1, W(c, "missing", t0), "pop")
 
 
 # "never really planned for this."
 def flood(c, sh, t0, t1):
     bg(sh, "grey")
-    u = char(c, sh, 760, 1000, 1.45, CHIEF, 0, "holdup", "flat", t0, t1, 3)
+    u = char(c, sh, 960, 1000, 1.45, CHIEF, 0, "holdup", "flat", t0, t1, 3)
     u.feel(t0 + .1, "worried")
-    hx, hy = hand_xy(760, 1000, 1.45, "holdup")
+    hx, hy = hand_xy(960, 1000, 1.45, "holdup")
     sh.add(f'<g transform="translate({hx} {hy + 60}) scale(.8)"><line x1="0" y1="40" x2="0" y2="-320" {p.S} stroke-width="12"/><path d="M-320 -250 Q-260 -480 0 -490 Q260 -480 320 -250 Q240 -300 160 -250 Q80 -300 0 -250 Q-80 -300 -160 -250 Q-240 -300 -320 -250 Z" fill="{SKY}" {p.S}/></g>')
     rain(c, sh, t0, t1, 26)
     level(c, sh, 960, 1090, 2000, 0, 330, t0 + .05, 1.6, "#5F8FA3")
-    pen(c, sh, W(c, "never", t0), "not for this", 1470, 430, 140, RED)
 
 
 # "Then there are the players United have already bought."
@@ -123,7 +120,6 @@ def bought(c, sh, t0, t1):
         x = 390 + k * 380
         q = player(c, sh, "united", x, 1000, 1.25, 0, "rest", "smile", 6 + k, k, t0, t1, 10 + k)
         c.item(sh, rect(-96, -44, 192, 88, WHITE, 5, 12) + T("£", 0, 24, 62, INK), x, 395, 1, t0 + .4 + k * .12, "drop")
-    pen(c, sh, W(c, "already bought.", t0) - .1, "already bought", 960, 220, 150)
 
 
 # "Transfer fees are usually paid in installments," / "so the cash is owed on a schedule of its own."
@@ -134,7 +130,6 @@ def instalments(c, sh, t0, t1):
         x = 330 + k * 420
         c.item(sh, p.calendar(str(2025 + k), "", 300, 280, INK2 if k else RED), x, 400, 1, t0 + .1 + k * .12, "pop")
         c.item(sh, notes_stack(4, 180), x, 520, 1, ti - .3 + k * .16, "drop")
-    pen(c, sh, ti - .1, "a bit each year", 960, 760, 150)
     arrow(c, sh, tc, 330, 880, 1600, 880, INK, 40, 11, .8)
 
 
@@ -150,9 +145,9 @@ def owed_map(c, sh, t0, t1):
         q = g["points"][s]
         c.item(sh, coin(34), q[0], q[1], 1, t0 + .95 + k * .13, "pop")
     c.item(sh, crest("manutd", 130, True), x, y, 1, None)
-    pen(c, sh, t3 - .1, "£375m owed", 345, 560, 128, INK, sfx="scribble")
-    pen(c, sh, t2 - .1, "£218m", 330, 750, 150, RED, sfx="scribble")
-    pen(c, sh, W(c, "within a year.", t0) - .1, "within a year", 330, 860, 100, RED, pencil=False)
+    pen(c, sh, t3 - .1, "£375m", 345, 540, 150, INK, sfx="scribble")
+    printed(c, sh, t3 - .1 + .7, "OWED FOR TRANSFERS", 345, 620, 38)
+    printed(c, sh, t2 - .1, "£218M DUE WITHIN A YEAR", 330, 708, 38, "red")
 
 
 # "And finally, there’s the actual debt:" / "£689 million of borrowings at the same date."
@@ -163,8 +158,8 @@ def debt(c, sh, t0, t1):
     ln = "".join(f'<ellipse cx="{k * 56}" cy="{abs(k - 3.5) * -9 + 30:.0f}" rx="34" ry="{20 if k % 2 else 12}" fill="none" stroke="#4E5D62" stroke-width="13"/>' for k in range(8))
     c.item(sh, ln, 640, 720, 1, td - .3, "right")
     c.item(sh, f'<circle r="260" fill="#33434A" {p.S} stroke-width="8"/><path d="M-170 -120 Q-110 -200 -10 -210" fill="none" stroke="#6E8087" stroke-width="16" stroke-linecap="round"/>', 1320, 640, 1, td - .1, "drop")
-    pen(c, sh, t6 - .1, "£689m", 1320, 690, 170, CREAM, sfx="scribble", surface="night")
-    pen(c, sh, W(c, "borrowings", t0), "borrowed", 1320, 260, 150, RED)
+    pen(c, sh, t6 - .1, "£689m", 1320, 690, 150, CREAM, sfx="scribble", surface="night")
+    printed(c, sh, W(c, "borrowings", t0), "BORROWINGS", 1320, 218, 48)
 
 
 # "So the bank doesn’t get relegated." / "The clubs waiting for their transfer money don’t get relegated." / "Only Manchester United does."
@@ -178,9 +173,8 @@ def only_united(c, sh, t0, t1):
     c.item(sh, bank_front(.78), 400, 558, 1, None)
     for k, col in enumerate((SKY, MUSTARD, "#9DB07C")):
         c.item(sh, shield(col, 116), 820 + k * 140, 480, 1, None)
+    c.item(sh, p.tick(70), 400, 700, 1, W(c, "doesn’t", t0) + .3, "pop")
+    c.item(sh, p.tick(70), 960, 700, 1, W(c, "don’t get", t0) + .3, "pop")
     m = c.item(sh, crest("manutd", 220, True), 1520, 425, 1, None)
     c.tween(m, tu + .35, .7, "translate(0 0) scale(1)", "translate(0 420) scale(1)", "bounce.out")
     c.sfx_at(tu + .7, "thud")
-    pen(c, sh, W(c, "doesn’t", t0) - .1, "stays", 400, 740, 150)
-    pen(c, sh, W(c, "don’t get", t0) - .1, "stay", 960, 740, 150)
-    pen(c, sh, tu + .5, "down", 1150, 960, 160, RED)

@@ -18,25 +18,45 @@ the maps**. Measured in the finished films:
 - *Light scenes*: a plain wall and floor, or pale sky and skyline, with one to four people and one or two props. No furnished rooms by default.
 - *Rich settings* like Lagos and Christmas (ep. 7) are welcome as an occasional highlight, drawn as cleanly as the rest.
 
-**2. The pencil, exactly as used there.**
-- It writes on the narrator's word: the figure, date, place or short verdict ("€12.27", "28 May 2003", "11 in a row", "quietly ironic").
-- One to four words, Caveat, large (80–130 px), beside or under the object it is about, in open space with no box round it.
-- Teal by default; **red for the twist** or the painful number; cream or mustard on dark; on crowds, pitches and coastlines a taped note.
-- It fills in things on screen: the amount on a cheque, the price on a ticket, a checklist line by line, the value over a bar, a sum worked
-  out in steps (€320m for 10% → × 10 → = €3.2 billion), a caption beside a polaroid.
-- The pencil itself is seen: it comes in, rides the writing edge for ~0.6 s, and leaves. The writing stays until the cut.
-- At least one writing every ~27 s on average, never 90 s without one. Key figures are WRITTEN; they are not printed on cards.
+**2. Two kinds of lettering, always together: PRINTED for the ordinary, the PENCIL for the moment.** (owner, 2026-12-24, on ep. 7 v3:
+"You used the pencil too many times… What makes the pencil so great is because we only bring it up sparingly… It is the combination of
+both systems that make our videos great.") Counted in the finished films:
+
+| | Length | Pencil writings | Printed cards |
+|---|---|---|---|
+| Serie A | 929 s | 88 (every ~10 s, the most we ever used) | 169 |
+| Bundesliga | 1115 s | 43 (every ~26 s) | 255 |
+| Ligue 1 | 991 s | 33 (every ~30 s) | 54 |
+| American soccer | 958 s | 48 (every ~20 s) | 260 |
+| Man Utd v3 (rejected) | 908 s | 279 (every ~3 s) | 0 |
+| Man Utd v4 | 908 s | 37 (every ~24 s) | about 115 |
+
+For every text, ask in this order:
+1. *Does the viewer need it?* If the picture shows it or the narrator has just said it, leave it out. Most scenes need no text, or one.
+   Never label a visible object (boxes, a ticket, a bank, a shirt) or caption a feeling ("still here", "painless", "worth more").
+2. *Is it THE figure of the scene* (the sum, the percentage, the count, the key date), an amount filled in on a cheque or receipt, or a rare
+   dry verdict ("stay down?", "only twice", "someone pays")? Then the **pencil**: one writing per scene, 1–3 words, 130–200 px, red for the painful
+   one. Aim for one every 20–30 s over the film, never three within 9 s.
+3. *Everything else is printed* (`printed()` in the kit, `c.text`): names and places, chart headings ("LIGUE 1 CLUB REVENUES"), what a pencilled
+   figure means (£375m + OWED FOR TRANSFERS), terms (COVENANTS), qualifiers (NOT A FORECAST, RECORD), bar labels, and every second-rank figure.
+   36–52 px; teal tag by default, red for bad news, mustard pill for a condition or date, white card for a neutral fact, plain on charts.
+
+- **The signature pairing is a printed label plus one pencilled figure.** In a comparison the ordinary number is printed and the one that matters is
+  pencilled (£90M, £80M, then a red £40m).
+- A figure is pencilled once. When it comes back later it is printed (£125m, then "£125M MINIMUM").
+- When a text goes, centre what is left; do not leave the picture on one side beside a hole.
+- The pencil itself is seen: it comes in, rides the writing edge for ~0.6 s and leaves. The writing stays until the cut.
 
 **3. The maps, exactly as used there.** Real geography (geo.py) on cream paper, thin teal coastlines, the country in the story filled
 (green, mustard, pale blue), everything else sand. Then one action: a pin drops, arcs fly out, a dotted route grows, SOLD tags land, money
-bags travel. One label at most, plus a pencil note in open sea. Any place, distance, foreign owner, broadcaster territory, transfer or
+bags travel. One printed label at most; a pencil figure in open sea only when it is the figure of the scene. Any place, distance, foreign owner, broadcaster territory, transfer or
 "abroad" in the script is a map. At least 4 map scenes per episode; a story in one city still has fans, owners and rivals elsewhere.
 
 **4. The one thing to improve: nothing may cover a face.** The benchmark films have ~10 such spots (Serie A: LEGA SERIE A on the board member,
 0:02; Bundesliga: ANYONE CAN BUY SHARES over two buyers, 1:50; the TOP FLIGHT? bubbles, 5:56). QA now flags FACE COVERED. Thought bubbles
 sit clear above the hair, cards go in the empty side of the frame.
 
-`compose --check` warns when the pencil or the maps go missing; QA fails a covered face. Do not "improve" the look beyond this unless the owner asks.
+`compose --check` warns when the pencil is missing OR overused, when printed text is missing, and when the maps go missing; QA fails a covered face. Do not "improve" the look beyond this unless the owner asks.
 
 Animated 2D explainer for money, business and self-improvement topics. Modelled on the owner's sample,
 LITTLE BIT BETTER, "Once You Learn To Copy, You'll Never Lack Money Again [PART #4]"
@@ -111,7 +131,7 @@ Teal does most of the work. At most two accent colours in one shot.
 
 - A card or label earns its place only if it gives a figure, date, name or term the picture cannot show. If the narrator says it
   and the scene acts it, there is no card.
-- One key figure per beat, small enough to leave empty space around it. Several figures at once: write them with the pencil on open
+- One key figure per beat, small enough to leave empty space around it. Several figures at once: print them and pencil only the one that matters, on open
   sky or wall, with no box, instead of stacking cards.
 - Prefer putting the words on a thing in the scene (a sign over a booth, a line in a document, a scoreboard, a calendar that changes).
 - When a card is removed, replace its beat with something acted (a prop moves, a person reacts), not with another card.
