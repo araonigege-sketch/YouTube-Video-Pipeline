@@ -1,0 +1,62 @@
+indusseal	Indus seal Harappan stamp seal
+cylseal	cylinder seal goddess Akkadian
+inanna	Ishtar Inanna goddess
+nanna	moon god crescent cylinder seal
+sumer	Sumerian worshiper statue
+cuneiform	cuneiform tablet Sumerian account
+sumhead	Akkadian ruler head
+egyptra	Ra Horakhty falcon
+osiris	Osiris statue
+pyrtext	Egyptian relief hieroglyphs Old Kingdom
+bookdead	Book of the Dead papyrus
+egtemple	Egypt pyramid Giza photograph
+vishnu	Vishnu sculpture
+shiva	Shiva Nataraja
+durga	Durga painting
+krishna	Krishna painting
+indra	Indra
+agni	Agni
+brahmin	Hindu priest ritual fire painting
+wedding	Hindu wedding painting
+sage	ascetic teaching pupils India painting
+ganges	Varanasi Benares Ganges
+devi	Devi goddess manuscript
+jina	Jain Jina Mahavira
+jainms	Kalpasutra Jain manuscript
+parshva	Parshvanatha
+buddha	Buddha Shakyamuni Gandhara
+budbirth	Buddha enlightenment scene
+shintodeity	Shinto deity
+kasuga	Kasuga shrine mandala deer
+amaterasu	Amaterasu sun goddess
+torii	shrine torii woodblock
+quran	Qur'an folio
+quran2	Qur'an manuscript bifolium Kufic
+mosque	mosque painting interior
+torah	Torah
+hebrewbible	Hebrew Bible manuscript
+abraham	Abraham covenant print
+moses	Moses tablets of the law
+jerusalem	Jerusalem photograph
+genesis	Adam and Eve Seth
+enosh	Bible Genesis page printed
+yoruba	Yoruba
+ifa	Ifa divination
+ife	Yoruba diviner staff
+african	African shrine figure ancestor
+persia	Achaemenid Persian relief
+fire	fire altar Sasanian coin
+rome	Roman ruins view Piranesi
+rome2	Romulus Remus she-wolf
+stars	night sky stars print
+flood	great wave sea
+cave	cave landscape painting
+fire2	campfire night painting
+burial	entombment burial grave
+oldman	grandfather child
+farming	harvest farming Egypt
+quarry	quarry stone workers building pyramid
+medms	medieval manuscript English scribe
+venus	fertility figurine terracotta goddess
+london	market town England
+christ	Christ teaching apostles

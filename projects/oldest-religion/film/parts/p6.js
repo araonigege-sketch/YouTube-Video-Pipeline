@@ -1,0 +1,33 @@
+// Part 6: Ifá and the libraries of memory
+import{common}from'./common.js';
+export default k=>{const{S,w,we,art,clip,relic,land,cave,strata,tray,grid,doors,scene,person,pose,rings,line,rule,glow,ridge,grade,lay,frn,side,K}=k,{X,W,H,E,pr,mix,ease,win,nz,cl,outc,rnd}=K,C=common(k);
+S(984.45,()=>land('old',[[0,60,-6,3.6,24,48],[1,19,4,2.5,0,56]],{ex:16,fog:[.05,.06,.10],dim:.95}));
+S('holds many distinct',()=>relic([['afr1',2.5,-3.0],['afr4',2.6,-1.05],['afr5',2.0,.95],['afr3',2.7,2.85]].map(([n,h,x],i)=>({k:n,h,p:[x,0,i%2?-.3:.1],at:w('holds many',i*.32-.2)})),{th:'ochre',cam:[[0,-.8,1.6,8.0,0,1.3,0],[1,.6,1.5,7.2,0,1.3,0]]}));
+S('Take Ifá',()=>tray({pw:w('Take Ifá',-.4),z:[1.0,1.16],x:330,txt:[{t0:w('Ifá',-.05),t1:w('from the',.7),kind:'word',big:'Ifá',px:230,x:130,y:450}]}));
+S('the Yorùbá people',()=>land('nga',[[0,6.0,7.6,6.0,-14,46],[1,4.4,7.6,3.6,4,54]],{ex:4,fog:[.10,.12,.15],dim:1.25,over:(t,pj,a)=>{const v=E(t,a+.3,a+.9),p=pj(4.35,7.65);glow(p[0],p[1],340,'255,180,80',.38*v);line('Yorùbáland',p[0],p[1],88,v,{al:'center',font:k.GF,col:'#ffe3a2'})}}));
+S('Ifá is a system',()=>art('ikin',[.42,.5,1.15],[.55,.55,1.5],{L:[-.4,.4,1.2,.7,.3,.2]}));
+S('guided by trained',()=>relic([{k:'irok2',h:3.4,ry:[-.5,.4],rz:.22}],{th:'indigo',cam:[[0,1.3,1.7,7.0,1.3,1.7,0],[1,1.1,2.1,5.4,1.1,2.1,0]],txt:[{t0:w('babaláwo',-.1),t1:w('Its sacred',.3),kind:'word',big:'babaláwo',px:130,small:['“father of the secrets”'],x:1010,y:420,sd:'r'}]}));
+S('Its sacred body',()=>grid({t:[w('Its sacred',-.2),w('two hundred and',1.4)],x:380,z:[.98,1.04],txt:[{t0:w('two hundred and',-.05),t1:w('Each contains',0),kind:'num',big:'256',px:240,small:['odù'],x:120,y:430,sd:0}]}));
+S('Each contains verses',()=>tray({marks:['1211','2112'],t:[w('Each contains',.1),w('Each contains',2.8)],pw:900,z:[1.12,1.26],x:300,txt:[{t0:w('ẹsẹ Ifá',-.1),t1:w('According to',.25),kind:'word',big:'ẹsẹ Ifá',px:150,small:['the verses'],x:120,y:430}]}));
+S('there are around eight',()=>grid({t:[0,.1],x:0,z:[2.6,1.7]}));
+S('and the number keeps',()=>scene((t,e,a)=>{const n=420,z=mix(1.25,.95,e);X.save();X.translate(W/2,H/2);X.scale(z,z);for(let i=0;i<n;i++){const q=i*2.39996+t*.03,r=25*Math.sqrt(i)*1.05,v=E(t,a-.6+i*.007,a-.3+i*.007);if(v<=0)continue;const x=Math.cos(q)*r*1.5,y=Math.sin(q)*r;X.globalAlpha=v*(.55+.45*Math.sin(t*2+i));X.fillStyle=i%7?'#e9c98f':'#ffd97a';X.fillRect(x-2.5,y-9,5,18);if(i%2)X.fillRect(x+6,y-9,5,18)}X.restore();glow(W/2,H/2,700,'255,170,80',.25)},{bg:'#0b0a1c',use:'grow',motes:20}));
+S('A babaláwo spends',()=>C.lesson({clip:'sunr2',from:120,id:6,y:.80,x:.32,s:[235,255]}));
+S('So how old is',()=>relic([{k:'opon2',h:3.0,ry:[-.55,.35],rz:.10}],{th:'indigo',cam:[[0,-.4,1.7,6.9,0,1.5,0],[1,.3,1.7,5.6,0,1.55,0]]}));
+S("Its earliest written",()=>art('opon1',[.4,.45,1.1],[.6,.5,1.4],{L:[-.5,.4,1.2,.65,.4,.2]}));
+S('because so much of',()=>relic([{k:'agere',h:3.0,ry:[-.5,.4]}],{th:'saffron',cam:[[0,-.4,1.7,6.8,0,1.5,0],[1,.3,1.7,5.3,0,1.7,0]]}));
+S('traditionally preserved',()=>tray({marks:['2121','1222'],t:[w('traditionally preserved',-.6),w('passed down',1.0)],pw:900,z:[1.35,1.18]}));
+S("And that's the point",()=>art('latbib',[.4,.5,1.15],[.55,.55,1.35],{L:[0,-.2,1.1,.7]}));
+S("you've lost a source",()=>scene((t,e,a,b)=>{const q=k.L['art:pap4'];K.cover(q.im,.5,.5,1.05+.08*e);const p=ease(pr(t,a+.05,b+.2));const y=H*(1.12-1.25*p);X.save();const g=X.createLinearGradient(0,y-160,0,y+40);g.addColorStop(0,'rgba(20,6,2,0)');g.addColorStop(.7,'rgba(24,8,3,.85)');g.addColorStop(1,'rgba(6,3,2,1)');X.fillStyle=g;X.fillRect(0,y-160,W,H*1.6);X.restore();glow(W*.5,y,900,'255,120,30',.6);lay('fireline',t,a,W*.5,y-H*.36,W*1.12,{a:1});const g2=X.createLinearGradient(0,y-110,0,y+50);g2.addColorStop(0,'rgba(8,3,1,0)');g2.addColorStop(1,'rgba(8,3,1,1)');X.fillStyle=g2;X.fillRect(0,y-110,W,H*1.6)},{need:['art:pap4'],use:'pap4',dyn:(t,a)=>[frn('fireline',t,a)]}));
+// a row of keepers, each holding a light; then the lights go out one by one
+const keep=(o)=>scene((t,e,a)=>{const y=H*.86;ridge(y+6,14,63,'#060508');for(let i=0;i<9;i++){const x=W*(.10+.10*i),s=[150,158,146,162,152,140,156,148,160][i],P=pose('stand','look',.3+.3*Math.sin(t*.7+i));P.el=[.30,2.02];P.hn=[.60,2.20+.03*Math.sin(t*1.2+i)];const off=o.out==null||[1,2,4,5,7,8].indexOf(i)<0?0:E(t,o.out+[0,0,.4,0,.9,1.3,0,1.8,2.3][i],o.out+.7+[0,0,.4,0,.9,1.3,0,1.8,2.3][i]);X.globalAlpha=1-off*.88;person(X,x,y+16,s,P,{hair:['short','long','bun','turban','short','long','turban','bun','short'][i],wrap:1,col:'#060508'});X.globalAlpha=1;const v=1-off;if(v>.02){const hx=x+s*.70,hy=y+16-s*2.42;glow(hx,hy,190,'255,190,90',.75*v*(1+.08*nz(t*7+i)));glow(hx,hy,36,'255,246,214',v)}}},{clip:'stars1',from:o.from||0,z:[1.1,1.2],use:'keep'+(o.from||0),tint:'#5b6fb0',ta:.5,motes:16});
+S('But if a whole',()=>keep({}));
+S('losing those people',()=>keep({out:w('losing those people',.1),from:100}));
+S('no library ever held',()=>clip('lib',{from:200,z:[1.02,1.14],dim:.25}));
+S("No written record",()=>relic([{k:'ifehead',h:3.2,ry:[-.6,.3]}],{th:'indigo',cam:[[0,-.3,1.7,6.7,0,1.6,0],[1,.2,1.9,5.2,0,1.9,0]]}));
+S('Sometimes it just',()=>relic([{k:'ifabag',h:3.1,ry:[-.35,.35],rz:.08,p:[0,.2,0],fly:1}],{th:'indigo',cam:[[0,.4,1.7,6.6,0,1.7,0],[1,-.3,1.6,5.4,0,1.5,0]]}));
+S('So, written records',()=>relic([{k:'tab4',h:2.8,ry:[-.4,.35],rz:.16}],{th:'lapis',cam:[[0,-.4,1.6,6.6,0,1.35,0],[1,.3,1.5,5.4,0,1.4,0]]}));
+S('and Egypt',()=>art('weigh',[.35,.55,1.35],[.62,.55,1.6]));
+S('Living memory may',()=>C.camp({clip:'milky',from:220,id:61,seed:29,who:[[.29,150,0,'turban',0,0,1],[.39,94,0,'tuft',1,2],[.61,150,1,'bun',0,1,1],[.70,146,1,'short',0,3]]}));
+S('harder to date',()=>art('rv2',[.7,.6,2.0],[.4,.5,1.7],{L:[.5,.4,1.2,.7]}));
+S('But there are other',()=>{const a=w('But there are other');return doors({pics:[['faro',.5,.42,1.5,'255,170,80',a+.2],['tor3',.56,.45,1.15,'255,226,170',a+.55],['jina6',.70,.5,1.8,'255,120,90',a+.9],['bud2',.5,.45,1.1,'255,206,120',a+1.25],['itsu1',.5,.45,1.2,'255,130,90',a+1.6]],go:[0,a+3.1,a+4.6]})});
+};

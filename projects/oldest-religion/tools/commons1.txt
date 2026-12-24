@@ -1,0 +1,54 @@
+gob1	Category:Göbekli Tepe
+gob3	Category:Reliefs in Göbekli Tepe
+gob4	Category:Pillars in Göbekli Tepe
+enhed	Category:Disk of Enheduanna
+pashupati	Category:Pashupati seal
+gbath	Category:Great Bath (Mohenjo-daro)
+mohenjo	Category:Mohenjo-daro
+harappa	Category:Harappa
+indusseal	Category:Indus seals
+unas1	Category:Pyramid of Unas
+unas2	Category:Pyramid texts in the pyramid of Unas
+merneptah	Category:Merneptah Stele
+sargon	Category:Bronze head of an Akkadian ruler
+urzig	Category:Ziggurat of Ur
+budj1	Category:Budj Bim
+budj2	Category:Lake Condah
+qafzeh	Category:Qafzeh Cave
+skhul	Category:Es Skhul
+tinshemet	Category:Tinshemet Cave
+kesh	Category:Kesh temple hymn
+ifa1	Category:Opon Ifá
+ifa2	Category:Ifá
+ifa3	Category:Babalawo
+schmidt	Category:Klaus Schmidt (archaeologist)
+marshall	Category:John Marshall (archaeologist)
+naledi	Category:Homo naledi
+yajna	Category:Yajna
+veda1	Category:Rigveda manuscripts
+veda2	Category:Vedic chant
+hinduwed	Category:Hindu wedding ceremonies
+varanasi	Category:Ghats in Varanasi
+kojiki	Category:Kojiki
+gathas	Category:Avesta
+zorofire	Category:Fire Temple of Yazd
+faravahar	Category:Faravahar
+bodhgaya	Category:Mahabodhi Temple
+fushimi	Category:Fushimi Inari-taisha
+itsuku	Category:Itsukushima Shrine torii
+isaiah	Category:Great Isaiah Scroll
+wall	Category:Western Wall
+torah	Category:Torah scrolls
+birmq	Category:Birmingham Quran manuscript
+osun	Category:Osun-Osogbo
+adire	Category:Adire
+arnhem	Category:Arnhem Land
+nullarbor	Category:Bunda Cliffs
+kakadu	Category:Kakadu National Park
+beowulf	Category:Beowulf manuscript
+standard	Category:Standard of Ur
+uruk	Category:Uruk
+nippur	Category:Nippur
+ochre	Category:Ochre
+gommat	Category:Gommateshwara statue
+tirth	Category:Tirthankaras

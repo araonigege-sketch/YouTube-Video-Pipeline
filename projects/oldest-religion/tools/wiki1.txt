@@ -1,0 +1,61 @@
+gob	Göbekli Tepe
+enhed	Enheduanna
+pashu	Pashupati seal
+gbath	Great Bath, Mohenjo-daro
+mohenjo	Mohenjo-daro
+harappa	Harappa
+indus	Indus Valley Civilisation
+iscript	Indus script
+marshall	John Marshall (archaeologist)
+kesh	Kesh temple hymn
+sargon	Sargon of Akkad
+ur	Ur
+urzig	Ziggurat of Ur
+uruk	Uruk
+nippur	Nippur
+unas	Pyramid of Unas
+pyrtext	Pyramid Texts
+merneptah	Merneptah Stele
+budj	Budj Bim
+budj2	Budj Bim heritage areas
+gund	Gunditjmara
+madj	Madjedbebe
+dreaming	The Dreaming
+aborig	Aboriginal Australians
+qafzeh	Skhul and Qafzeh hominins
+qafzeh2	Mount Precipice
+tinsh	Tinshemet Cave
+naledi	Homo naledi
+rising	Rising Star Cave
+schmidt	Klaus Schmidt (archaeologist)
+ifa	Ifá
+opon	Opon Ifá
+babal	Babalawo
+osun	Osun-Osogbo
+ife	Ife
+adire	Adire (textile art)
+rigveda	Rigveda
+vedic	Vedic chant
+yajna	Yajna
+hwed	Hindu wedding
+upan	Upanishads
+varuna	Varuna
+kojiki	Kojiki
+shinto	Shinto
+itsu	Itsukushima Shrine
+avesta	Avesta
+gathas	Gathas
+zoro	Zoroastrianism
+parsi	Parsis
+yazd	Yazd Atash Behram
+mahavira	Mahavira
+parshva	Parshvanatha
+isaiah	Isaiah Scroll
+wwall	Western Wall
+torah	Sefer Torah
+birm	Birmingham Quran manuscript
+beowulf	Nowell Codex
+oldeng	Old English
+ochre	Ochre
+shaman	Shamanism
+animism	Animism
