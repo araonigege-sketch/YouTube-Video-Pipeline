@@ -73,3 +73,6 @@ No burned-in subtitles; supply an .srt for YouTube captions instead. Never repea
 - Cut-outs: run one BiRefNet job at a time and never next to a render (memory). Check every mask by eye; it failed on seals and on gaps under arms.
 - Wikimedia pictures: download the 1,280–2,000 px version from `thumb.wikimedia.org` (allowed since 2026-12-24), one at a time.
 - Look for: gold text over bright pages (dim the page), soft close-ups (keep zoom ≤ about 1.4 on 1,000 px pictures), labels that collide on maps.
+- After the low-resolution pass also list near-black stretches (a line should never start on an almost empty frame) and look at the maps at full size: the
+  satellite mosaic has hard tone steps over northern India (`tools/seams.py` removes them). Use only the 2016 Sentinel-2 cloudless layer (CC BY); later years are non-commercial.
+- Delivery: `tools/join.sh <name>` (master) then `tools/small.sh <name>` (two-pass copy under 400 MB).

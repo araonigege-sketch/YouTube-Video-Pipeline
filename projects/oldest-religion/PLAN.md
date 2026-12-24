@@ -34,4 +34,4 @@ their marks: Ifá, babaláwo, odù, ẹsẹ Ifá. Verdicts: "Undeciphered" (Indu
 - 24-hour clock checked: Göbekli Tepe 21:12, Kesh hymn 22:53, Buddhism 23:24, Christianity 23:31, Islam 23:40.
 
 ## Music
-Kevin MacLeod shortlist per layer in `channels/belief_files/STYLE.md`; owner hears the choices before the mix.
+21 Kevin MacLeod tracks (CC BY 4.0), cued in `tools/score.py`; list in `music.json`.
