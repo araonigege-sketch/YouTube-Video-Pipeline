@@ -307,9 +307,9 @@ class PE(Composition):
         if note and not done and t > sh.t0 + 0.02:
             self.tw(f'tl.set("#{i}n",{{opacity:0}},{sh.t0:.3f});tl.to("#{i}n",{{opacity:1,duration:0.2}},{t - 0.25:.3f});')
         if done:
-            self.tw(f'tl.set("#{i}r",{{attr:{{width:{W + 20:.0f}}}}},{sh.t0:.3f});')
+            self.tw(f'tl.set("#{i}r",{{attr:{{width:{W + 14 + size * 0.3:.0f}}}}},{sh.t0:.3f});')
             return i
-        self.tw(f'tl.fromTo("#{i}r",{{attr:{{width:0}}}},{{attr:{{width:{W + 20:.0f}}},duration:{d:.3f},ease:"none",immediateRender:false}},{t:.3f});'
+        self.tw(f'tl.fromTo("#{i}r",{{attr:{{width:0}}}},{{attr:{{width:{W + 14 + size * 0.3:.0f}}},duration:{d:.3f},ease:"none",immediateRender:false}},{t:.3f});'
                 + (f'tl.set("#{i}r",{{attr:{{width:0}}}},{sh.t0:.3f});' if t >= sh.t0 else ""))
         if pencil:
             ty = y - size * 0.25

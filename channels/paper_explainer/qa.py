@@ -143,12 +143,12 @@ def pencil_overlaps(html: str):
     return bad
 
 
-def run(P: Path, shot_range=None, log=print):
+def run(P: Path, shot_range=None, log=print, tag=""):
     from channels.paper_explainer.compose import Plan
     P = Path(P)
     pl = Plan(P)
     build = P / "build"
-    out = P / "work" / "qa"          # outside build/: the renderer packages all of build/ (2 GB cap)
+    out = P / "work" / ("qa" + tag)          # outside build/: the renderer packages all of build/ (2 GB cap)
     out.mkdir(parents=True, exist_ok=True)
     samples = []
     for k, s in enumerate(pl.shots):
@@ -255,4 +255,4 @@ if __name__ == "__main__":
         lo, hi = a[a.index("--shots") + 1].split("-")
         rng = (int(lo), int(hi))
     sys.path.insert(0, str(HERE.parent.parent))
-    run(Path(a[0]), rng)
+    run(Path(a[0]), rng, tag=f"_{rng[0]}" if rng else "")   # ranges run side by side, each in its own folder

@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-for _m in ("sc1", "sc2", "sc3", "sc4", "sc5", "sc6", "sc7", "sc8", "sc9", "sc10"):
+for _m in tuple(f"a{k}" for k in range(1, 11)):
     try:
         _mod = __import__(_m)
     except ModuleNotFoundError as e:

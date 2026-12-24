@@ -32,7 +32,7 @@ for _k, _v in {
 
 
 def L(name):
-    for f in (C.LOGOS / f"{name}.png", MEDIA / f"{name}.png"):
+    for f in (C.LOGOS / f"{name}.png", MEDIA / f"{name}.png", MEDIA / f"{name}.svg"):
         if f.exists() and f.stat().st_size > 200:
             return f
     return None
