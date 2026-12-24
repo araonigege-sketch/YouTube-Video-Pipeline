@@ -3,9 +3,10 @@ import{common}from'./common.js';
 export default k=>{const{S,w,we,art,clip,relic,land,cave,strata,tray,doors,scene,person,pose,rings,line,rule,glow,ridge,grade,lay,frn,side,hand,K}=k,{X,W,H,E,pr,mix,ease,win,nz,cl,outc,rnd}=K,C=common(k),FG=[.08,.10,.14];
 const T=(a,b,d=.2)=>({t0:w(a,-.1),t1:w(b,d)});
 // the name of a religion, written as it is first spoken
+const H2=(c,a,t1)=>({...c,t0:w(a,-1.6),t1});
 const N=(a,b,big,small,o={})=>({t0:w(a,-.02),t1:w(b,.05),kind:'word',big,px:150,small,y:400,...o});
-S(1072.4,()=>art('faro',[.5,.34,1.5],[.5,.40,1.18],{motes:18,txt:[N('Zoroastrianism','the ancient faith','Zoroastrianism',[],{px:118,x:120,y:170,sd:'t',sa:.75,to:.5})]}));
-S('the ancient faith',()=>land('ira',[[0,54,33.5,15,-14,42],[1,54,32.4,10,4,52]],{ex:7,fog:FG,dim:1.05,over:(t,pj,a)=>{const v=E(t,a+.1,a+.7),p=pj(54,33);line('Iran',p[0],p[1],150,v,{al:'center',font:'Cz',col:'#ffe3a2',ls:10})}}));
+S(1072.4,()=>art('faro',[.5,.34,1.5],[.5,.40,1.18],{motes:18,txt:[N('Zoroastrianism','the ancient faith','Zoroastrianism',[],{px:118,x:120,y:170,t1:w('the ancient faith',.5),sd:'t',sa:.75,to:.5})]}));
+S('the ancient faith',()=>land('ira',[[0,54,33.5,15,-14,42],[1,54,32.4,10,4,52]],{txt:[H2(N('the ancient faith','the ancient faith','Zoroastrianism',[],{px:118,x:120,y:170,sd:'t',sa:.75,to:.5}),'the ancient faith',w('Iran Its',.05))],ex:7,fog:FG,dim:1.05,over:(t,pj,a)=>{const v=E(t,a+.1,a+.7),p=pj(54,33);line('Iran',p[0],p[1],150,v,{al:'center',font:'Cz',col:'#ffe3a2',ls:10})}}));
 S('Its oldest hymns',()=>art('aves1',[.3,.5,1.15],[.62,.5,1.35],{sweep:1,txt:[{...T('the Gathas','are linked',.6),kind:'word',big:'the Gathas',px:130,y:420}]}));
 S('are linked to',()=>clip('iran1',{z:[1.02,1.14],txt:[{...T('Zarathustra','and their',.2),kind:'name',big:'Zarathustra',px:120,y:420}]}));
 S('and their language',()=>scene((t,e,a)=>{const p=ease(pr(t,a+.05,a+1.5)),d=(n,sx,cx,cy,z)=>{const q=k.L['art:'+n],s=Math.max(W/2/q.w,H/q.h)*z,ox=sx*(1-p)*320;X.save();X.beginPath();X.rect(sx<0?0:W/2,0,W/2,H);X.clip();const mx=sx<0?W/4:W*.75;X.drawImage(q.im,mx+ox-cx*q.w*s,H/2-cy*q.h*s,q.w*s,q.h*s);X.fillStyle=sx<0?'rgba(40,14,0,.18)':'rgba(0,10,40,.10)';X.fillRect(0,0,W,H);X.restore()};d('aves2',-1,.5,.5,1.05+.08*e);d('rv3',1,.5,.5,1.05+.08*e);const g=X.createLinearGradient(W/2-60,0,W/2+60,0);g.addColorStop(0,'rgba(8,4,2,0)');g.addColorStop(.5,'rgba(8,4,2,.95)');g.addColorStop(1,'rgba(8,4,2,0)');X.fillStyle=g;X.fillRect(W/2-60,0,120,H);X.globalAlpha=.55*p;X.save();X.globalCompositeOperation='screen';glow(W/2,H*.5,500,'255,190,100',.5*p);X.restore();X.globalAlpha=1;X.save();const sh=X.createLinearGradient(0,0,0,H*.30);sh.addColorStop(0,'rgba(10,5,2,.92)');sh.addColorStop(.55,'rgba(10,5,2,.78)');sh.addColorStop(1,'rgba(10,5,2,0)');X.globalAlpha=E(t,a+.7,a+1.3);X.fillStyle=sh;X.fillRect(0,0,W,H*.30);X.restore();line('Avestan',W*.25,H*.12,70,E(t,a+.9,a+1.4),{al:'center',font:'Cz',col:'#fff0cc'});line('Vedic Sanskrit',W*.75,H*.12,70,E(t,a+1.2,a+1.7),{al:'center',font:'Cz',col:'#fff0cc'})},{need:['art:aves2','art:rv3'],use:'aves2',bg:'#0b0705',motes:14}));
@@ -16,8 +17,8 @@ S('Estimates swing',()=>scene((t,e,a)=>{const x0=W*.17,x1=W*.83,y=H*.56,v=E(t,a-
 S('Which shows that even',()=>art('persep2',[.35,.45,1.1],[.6,.45,1.35]));
 S('It survives today',()=>art('yazd',[.5,.45,1.1],[.5,.4,1.4]));
 S('and among the Parsis',()=>art('parsi1',[.5,.30,1.0],[.5,.42,1.2],{L:[0,-.3,1.1,.75],txt:[{t0:w('the Parsis',-.05),t1:w('Judaism',-.1),kind:'word',big:'the Parsis',px:104,small:['Zoroastrians who left','Iran for India'],y:380}]}));
-S('Judaism. The',()=>art('tor1',[.5,.38,1.05],[.5,.34,1.5],{motes:20,txt:[N('Judaism','The oldest mention','Judaism',['the faith of the','Jewish people'])]}));
-S('The oldest mention',()=>land('lev',[[0,35.0,31.8,3.6,-10,42],[1,35.1,31.8,2.6,6,50]],{ex:2.6,fog:FG,tint:[.95,.93,.88],dim:.95}));
+S('Judaism. The',()=>art('tor1',[.5,.38,1.05],[.5,.34,1.5],{motes:20,txt:[N('Judaism','The oldest mention','Judaism',['the faith of the','Jewish people'],{t1:w('The oldest mention',.5)})]}));
+S('The oldest mention',()=>land('lev',[[0,35.0,31.8,3.6,-10,42],[1,35.1,31.8,2.6,6,50]],{txt:[H2(N('The oldest mention','The oldest mention','Judaism',['the faith of the','Jewish people']),'The oldest mention',w('outside the Bible',.75))],ex:2.6,fog:FG,tint:[.95,.93,.88],dim:.95}));
 S('black granite slab',()=>art('mern1',[.5,.35,1.05],[.52,.52,1.5],{L:[0,-.2,1.1,.8]}));
 S('the Merneptah',()=>art('mern3',[.5,.45,1.05],[.5,.40,1.3],{txt:[{...T('around 1208','A pharaoh',.2),kind:'num',big:'1208 BC',px:150,small:['the Merneptah Stele'],y:330}]}));
 S('A pharaoh boasts',()=>art('mern2',[.2,.5,1.02],[.75,.5,1.12],{L:[-.7,.4,1.2,.75,.7,.3]}));
@@ -29,8 +30,8 @@ S('see Israelite religion',()=>art('jeru4',[.35,.5,1.1],[.65,.5,1.25]));
 S('Those are different',()=>art('goldglass',[.5,.5,1.05],[.52,.5,1.35],{L:[-.4,.4,1.2,.7,.4,.3]}));
 S('Judaism is one of',()=>art('ww2',[.35,.5,1.1],[.6,.6,1.4]));
 S('with a people',()=>art('isa',[.2,.5,1.02],[.7,.5,1.12],{sweep:1,dim:t=>1-.48*E(t,w('for more than three',-.3),w('for more than three',.3)),txt:[{t0:w('for more than three',-.05),t1:w('Jainism',-.05),kind:'num',big:'3,000+ years',px:140,y:420}]}));
-S('Jainism',()=>art('jtemp',[.5,.55,1.1],[.5,.3,1.3],{txt:[N('Jainism','Jains honour','Jainism',['non-violence towards','every living thing'])]}));
-S('Jains honour',()=>art('maha4',[.69,.5,1.5],[.70,.42,1.75],{L:[.3,-.2,1.1,.75],txt:[{...T('Mahavira','But in',-.2),kind:'name',big:'Mahavira',small:['about 2,500 years ago'],px:110,y:420}]}));
+S('Jainism',()=>art('jtemp',[.5,.55,1.1],[.5,.3,1.3],{txt:[N('Jainism','Jains honour','Jainism',['non-violence towards','every living thing'],{t1:w('Jains honour',.5)})]}));
+S('Jains honour',()=>art('maha4',[.69,.5,1.5],[.70,.42,1.75],{L:[.3,-.2,1.1,.75],txt:[H2(N('Jains honour','Jains honour','Jainism',['non-violence towards','every living thing']),'Jains honour',w('Mahavira',.1)),{...T('Mahavira','But in',.12),kind:'name',big:'Mahavira',small:['about 2,500 years ago'],px:110,y:420}]}));
 S('But in Jain belief',()=>relic([{k:'jina2',h:3.1,ry:[-.45,.35]}],{th:'saffron',cam:[[0,-.4,1.7,6.6,0,1.55,0],[1,.3,1.8,5.2,0,1.7,0]]}));
 S('He was the last of',()=>art('tirt20',[.5,.18,1.05],[.5,.80,1.05],{L:[0,0,1.2,.8],txt:[{...T('twenty-four','And historians',-.1),kind:'num',big:'24',small:['great teachers'],px:260,y:400}]}));
 S('And historians generally',()=>relic([{k:'parsh1',h:3.6,ry:[-.5,.35]}],{th:'ochre',cam:[[0,.4,1.8,7.0,0,1.8,0],[1,-.3,2.5,4.7,0,2.6,0]]}));
@@ -45,8 +46,8 @@ S('Its sacred stories',()=>art('koj1',[.70,.45,1.15],[.32,.5,1.35],{L:[.3,-.2,1.
 S('But nobody thinks',()=>clip('toriis',{z:[1.02,1.14]}));
 S("That's just when",()=>art('scribejp',[.45,.5,1.25],[.50,.52,1.6]));
 S('And then there are',()=>C.braid({id:7,clip:'dust',from:60,d:3}));
-S('Islam, for example',()=>clip('mosq',{z:[1.02,1.12],txt:[N('Islam for example','As a community','Islam',['Arabic for “submission”'])]}));
-S('As a community',()=>art('birm',[.28,.4,1.2],[.70,.55,1.3],{sweep:1,txt:[{...T('seventh century','But in',.2),kind:'num',big:['7th','century'],px:140,y:330}]}));
+S('Islam, for example',()=>clip('mosq',{z:[1.02,1.12],txt:[N('Islam for example','As a community','Islam',['Arabic for “submission”'],{t1:w('As a community',.5)})]}));
+S('As a community',()=>art('birm',[.28,.4,1.2],[.70,.55,1.3],{sweep:1,txt:[H2(N('As a community','As a community','Islam',['Arabic for “submission”']),'As a community',w('seventh century',-.1)),{...T('seventh century','But in',.2),kind:'num',big:['7th','century'],px:140,y:330}]}));
 S('But in Islamic',()=>art('mosque2',[.5,.5,1.1],[.45,.55,1.45]));
 S("The Qur'an, in",()=>art('quran1',[.35,.35,1.3],[.6,.6,1.45],{sweep:1,txt:[{t0:w('verse thirty',-.1),t1:w('the fitrah',-.1),kind:'num',big:'30:30',px:170,small:['the Qur’an, surah and verse'],y:400}]}));
 // a light inside each person

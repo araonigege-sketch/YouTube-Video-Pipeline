@@ -42,7 +42,7 @@ screen, 1–6 words (quotes a little longer), never over a face, bottom captions
    viewers might miss or find a bit complex"). Every unfamiliar name gets a card as it is spoken, with a plain meaning of up to six words:
    each scripture (Rigveda, Samaveda…), each people and place, each technical word (Bhakti, fitrah, Animism), each species (Homo naledi).
    Where names matter this much, the "one every 20–30 s" limit does not apply.
-6. **Name of every religion, large, the moment its passage starts** (Judaism, Buddhism, Jainism, Shinto, Islam…), with one line of context.
+6. **Name of every religion, large, the moment its passage starts** (Judaism, Buddhism, Jainism, Shinto, Islam…), with one line of context. Hold it at least 2.5 s: let it carry over the cut (`H2` in `p7.js`).
 7. **The real document** when the script cites one: get the publisher's own PDF, show the page, and run a marker over the exact words quoted
    (`doc()` in `projects/oldest-religion/film/parts/p2.js`, `tools/undoc.py`). Blur pictures on the page that belong to someone else.
 No burned-in subtitles; supply an .srt for YouTube captions instead. Never repeat the narration word for word.
