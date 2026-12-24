@@ -170,6 +170,9 @@ def run(P: Path, shot_range=None, log=print):
         k, found = int(rep["k"][:-1]), rep["found"]
         before = earlier.get(rep["k"][:-1], {})
         bg = np.asarray(Image.open(out / f"bg_{k}b.png").convert("RGB"))
+        for b in [x for x in found if x["kind"] == "cover" and x["frac"] > 0.08]:      # owner 2026-12-24
+            flags.append((k, "FACE COVERED", b, f"{b['by']} {b['text'] or b['id']!r} hides {b['frac']:.0%} of a face"))
+        found = [x for x in found if x["kind"] != "cover"]
         for b in found:
             area = (b["x1"] - b["x0"]) * (b["y1"] - b["y0"])
             if b.get("bleed") or b["kind"] == "item" and (area > 0.55 * FW * FH or b["x1"] - b["x0"] > 1750):

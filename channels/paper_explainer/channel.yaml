@@ -26,6 +26,9 @@ retention:
   max_shot: 6.0           # owner brief: a new shot every 5–6 s at most (most are 2–4 s)
   max_hold: 7.0           # host-to-camera beats only
   max_static: 3.0         # owner brief: something new on screen at least every ~3 s
+  pencil_every: 27        # owner 2026-12-24: the pencil is branding. Serie A writes every ~10 s, Bundesliga every ~26 s, ep. 7 every 128 s
+  pencil_gap: 90          # longest stretch without any pencil writing, seconds
+  maps_min: 4             # maps are branding too: Bundesliga 5 map scenes, Serie A 20, ep. 7 none
 
 motion:
   pop_ease: "back.out(2.2)"

@@ -126,7 +126,7 @@ Update this file whenever the owner gives new standing instructions.
   mismatched frames, viewers must not miss a detail. Joe "seems to be stressing everything too much": wants calm, warm,
   seamless. Settings stay as picked; only audio tags may be added. Measured on the same script, Joe makes 30–60% more pitch
   accents than Matt with less loud/soft contrast.
-- **Joe's direction (owner, 2026-12-23: "Let's go with 2", applies to every video from ep. 7):** voice.py puts the tag
+- **WITHDRAWN 2026-12-24 (see the last entry): no delivery tag any more.** Joe's direction, used for ep. 7 only (owner, 2026-12-23: "Let's go with 2"): voice.py puts the tag
   `[low, warm, understated, calm and even]` before every paragraph (acted, never spoken; stripped from the timings).
   The owner heard one whispered phrase in the sample: "soft-spoken" in a tag does that at paragraph starts, so never use it.
   Keep each request ≤ ~800 characters (longer ones drift back to heavy stressing). After narrating, compare two reads word
@@ -153,3 +153,10 @@ Update this file whenever the owner gives new standing instructions.
 - American soccer (ep. 2): owner says leave it as it is (2026-12-23).
 - **Ep. 7 revised version delivered 2026-12-23** (14:57): soft openings re-recorded, backgrounds quietened, about 45 repeated cards removed; frame
   check 0 flags, sound 38.9 dB. The rules are in `channels/paper_explainer/STYLE.md` (colour, breathing room, voice openings). Awaiting the owner's view.
+- **Ep. 7 is live and viewers did not take to it (owner, 2026-12-24).** Comments: it drifted from the channel's identity; the pencil barely
+  showed; the maps were gone; fewer views. **Serie A and Bundesliga are the benchmark again**: minimal, uncluttered, pencil, maps. Improve only
+  the few spots where cards cover faces, "but that's it". Settings like Lagos and Christmas are fine if clean and in the same interface.
+  Measured rules: top of `channels/paper_explainer/STYLE.md`.
+- **Voice (owner, 2026-12-24): back to Joe as in the Italian, German and French episodes** (no delivery tag; everything else was the same).
+  Verified: voice.py now sends the identical request to the German episode's. Names and foreign words are still guided every time
+  (Premier as locked; German, Turkish, Spanish, Italian and other names): "Those are standards."

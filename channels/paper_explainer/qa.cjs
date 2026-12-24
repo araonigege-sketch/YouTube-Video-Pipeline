@@ -52,6 +52,37 @@ const fs = require('fs');
         const written = r ? +r.getAttribute('width') : 1;
         if (written > 2) add('writing', e, { color: e.getAttribute('fill'), text: e.textContent.slice(0, 40) });
       });
+      // owner 2026-12-24: cards must never cover a character's face. Look at a grid of points over each face and find
+      // what is painted on top there: anything that is not part of a character, and shows, covers it.
+      const hitAll = document.getElementById('qa-hit') || document.head.appendChild(Object.assign(document.createElement('style'), { id: 'qa-hit' }));
+      hitAll.textContent = '#' + clip + ' * { pointer-events: auto !important; }';
+      root.querySelectorAll('g[id$="-head"]').forEach(h => {
+        if (!shown(h)) return;
+        const r = h.getBoundingClientRect();
+        if (r.width < 20) return;
+        const by = {};
+        let n = 0;
+        for (let i = 0; i < 7; i++) for (let j = 0; j < 7; j++) {
+          const x = r.left + r.width * (0.2 + 0.1 * i), y = r.top + r.height * (0.3 + 0.09 * j);
+          if (x < 0 || y < 0 || x > 1919 || y > 1079) continue;
+          n++;
+          for (const el of document.elementsFromPoint(x, y)) {
+            if (!root.contains(el) || el === root || el.tagName === 'svg' || !shown(el)) continue;
+            if (el.closest('g[id$="-pos"]')) break;                         // the character itself (or another one)
+            if (el.closest('g[id^="pc"]')) continue;                        // the pencil passing by
+            const box = el.closest('.txi, .polaroid, .newscard, g[id^="hw"], text[id^="hw"], g[id^="i"]');
+            if (!box) continue;                                             // the set
+            const q = getComputedStyle(el);
+            if (el instanceof SVGElement && q.fill === 'none' && q.stroke === 'none') continue;
+            const key = box.id || box.className;
+            by[key] = by[key] || { n: 0, text: (box.textContent || '').trim().slice(0, 40), kind: box.matches('g[id^="i"]') ? 'item' : 'card' };
+            by[key].n++;
+            break;
+          }
+        }
+        for (const [k, v] of Object.entries(by)) if (n) out.push({ kind: 'cover', id: k, by: v.kind, text: v.text, frac: v.n / n, x0: r.left, y0: r.top, x1: r.right, y1: r.bottom });
+      });
+      hitAll.textContent = '';
       return out;
     }, s);
     await pg.screenshot({ path: path.join(outDir, `f_${s.k}.png`) });

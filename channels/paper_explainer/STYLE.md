@@ -1,5 +1,43 @@
 # Football Telly (folder: paper_explainer): style rules
 
+## THE BENCHMARK: Serie A and Bundesliga (owner, 2026-12-24) — this section wins over everything below
+
+Ep. 7 (Man Utd) drifted: fans commented that it had left the channel's identity, and it drew fewer views. The owner: go back to the
+Serie A and Germany videos. "The fans love it and we shouldn't break the flow." What they recognise is **minimalism, the pencil and
+the maps**. Measured in the finished films:
+
+| | Serie A | Bundesliga | Ep. 7 (the drift) |
+|---|---|---|---|
+| Pencil writings | 88, one every ~10 s | 43, one every ~26 s | 7, one every ~128 s |
+| Map scenes | 20 | 5 | 0 |
+| Screen time on plain paper, desk, corkboard or map | ~43% | ~61% | none: full sets throughout |
+
+**1. The clean frame.** Mix two kinds of frame, never only full sets:
+- *Clean frames* (about half the film): cream paper, wooden desk or corkboard, with ONE idea on it (a stack of notes, a pie, two bars, a
+  cheque, a ticket, a row of shields, one polaroid) and at least half the frame empty. This is where money, numbers and comparisons live.
+- *Light scenes*: a plain wall and floor, or pale sky and skyline, with one to four people and one or two props. No furnished rooms by default.
+- *Rich settings* like Lagos and Christmas (ep. 7) are welcome as an occasional highlight, drawn as cleanly as the rest.
+
+**2. The pencil, exactly as used there.**
+- It writes on the narrator's word: the figure, date, place or short verdict ("€12.27", "28 May 2003", "11 in a row", "quietly ironic").
+- One to four words, Caveat, large (80–130 px), beside or under the object it is about, in open space with no box round it.
+- Teal by default; **red for the twist** or the painful number; cream or mustard on dark; on crowds, pitches and coastlines a taped note.
+- It fills in things on screen: the amount on a cheque, the price on a ticket, a checklist line by line, the value over a bar, a sum worked
+  out in steps (€320m for 10% → × 10 → = €3.2 billion), a caption beside a polaroid.
+- The pencil itself is seen: it comes in, rides the writing edge for ~0.6 s, and leaves. The writing stays until the cut.
+- At least one writing every ~27 s on average, never 90 s without one. Key figures are WRITTEN; they are not printed on cards.
+
+**3. The maps, exactly as used there.** Real geography (geo.py) on cream paper, thin teal coastlines, the country in the story filled
+(green, mustard, pale blue), everything else sand. Then one action: a pin drops, arcs fly out, a dotted route grows, SOLD tags land, money
+bags travel. One label at most, plus a pencil note in open sea. Any place, distance, foreign owner, broadcaster territory, transfer or
+"abroad" in the script is a map. At least 4 map scenes per episode; a story in one city still has fans, owners and rivals elsewhere.
+
+**4. The one thing to improve: nothing may cover a face.** The benchmark films have ~10 such spots (Serie A: LEGA SERIE A on the board member,
+0:02; Bundesliga: ANYONE CAN BUY SHARES over two buyers, 1:50; the TOP FLIGHT? bubbles, 5:56). QA now flags FACE COVERED. Thought bubbles
+sit clear above the hair, cards go in the empty side of the frame.
+
+`compose --check` warns when the pencil or the maps go missing; QA fails a covered face. Do not "improve" the look beyond this unless the owner asks.
+
 Animated 2D explainer for money, business and self-improvement topics. Modelled on the owner's sample,
 LITTLE BIT BETTER, "Once You Learn To Copy, You'll Never Lack Money Again [PART #4]"
 (https://youtu.be/KJSSvOY1UOk, 12:31). Broken down on 2026-12-15 from vidIQ `video_watch`, the transcript
@@ -41,8 +79,7 @@ palette values and props are our own designs.
 4. **A prop and icon library** drawn in the same line style (money stack, coin, crown, book, magnifier,
    light bulb, gears, puzzle, phone, laptop, keyboard keys, calendar, chart, gas station, shop, house,
    briefcase, trophy), so metaphors are fast to build and always on-style.
-5. **Real people** become simple teal caricatures (hair, glasses, signature clothing), the same way the
-   sample does it. No photos.
+5. **Real people** are real photos (taped polaroids, credited), never drawn when a usable photo exists (owner).
 6. **Sound:** a light, licence-checked acoustic bed (`docs/music.md`) and a small set of soft pop,
    whoosh and ding SFX, kept quiet. This channel uses SFX; Mr. Davos does not. Don't mix the two.
 7. **Ending:** the owner's rule, a like & subscribe prompt drawn in this style, with the host waving.
@@ -96,8 +133,15 @@ style. Several options will be sketched in the test for the owner to pick from.
 
 ## Voice
 
-Warm, confident male narrator at a brisk pace. Default: the approved vidIQ "George" voice
-(`JBFqnCBsd6RMkjVDRZzb`), unless the owner supplies a recording.
+The owner's ElevenLabs voice "Joe", exactly as in the Italian, German and French episodes (owner, 2026-12-24): `eleven_v4`, stability
+0.52, no delivery tag, pace B, 0.7 s between parts (`voice.py`). Only pronunciation is guided:
+
+1. Before narrating, list every name and foreign word in the script (people, clubs, places, sponsors, terms: German, Turkish, Spanish,
+   Italian, French…) and find how it is really said.
+2. Read the list with Joe, check it, and respell what he gets wrong (`lexicon.json` for the channel, `vo/lexicon.json` for one episode).
+   Any new respelling of a name goes to the owner as a short clip first.
+3. After narrating, check them again in the real take and re-read single sentences with `retake.py`.
+4. Locked: "Premier" = PREM-ee-uh (`premier_check.py` stops the build), "Ligue 1" = Ligue Un, scores "three-two" and "nil".
 
 
 ## Owner decisions after the pilot (2026-12-16) — these override anything above
@@ -105,8 +149,8 @@ Warm, confident male narrator at a brisk pace. Default: the approved vidIQ "Geor
 **Channel:** Football Telly — football business and economics. Prestige, not entertainment.
 
 1. **Direct it like an animated film.** Every beat is *staged*: a place (boardroom, street, pitch, living room,
-   press conference) and people doing something. A viewer with the sound off must follow the story. Icons on
-   blank paper are the exception (close-ups, maps), not the rule. Keep continuity of sets and cast across shots.
+   press conference) and people doing something. A viewer with the sound off must follow the story. Clean
+   paper frames carry the figures and comparisons (see THE BENCHMARK at the top). Keep continuity of sets and cast across shots.
 2. **Maps are a signature.** The owner loves them: use real geography (geo.py) whenever places matter.
 3. **Logos are in.** Club crests, league, stadium, broadcaster and brand logos on kits, signs, screens and
    cards, so every party is instantly recognisable (`logos/`, sources in `logos/SOURCES.md`). Use them
@@ -183,7 +227,8 @@ Warm, confident male narrator at a brisk pace. Default: the approved vidIQ "Geor
   episodes were brilliant. This got 5 times worse while trying to improve."
 - So: every shot is a full wide view of its staged scene, as in episodes 1–4, with only the gentle `cam:` push/pull.
   The composer refuses `frame:`/`to:`. Variety comes from changing scenes, sets and acting, never from zooming in.
-- Stage each beat as an acted scene in a real place (as eps 1–4 did), never an infographic on a blank page.
+- Mix acted scenes with clean paper frames as eps 1 and 3 did (THE BENCHMARK, top). The "every beat a full set" reading of this rule
+  is what made ep. 7 lose the channel's look.
 - Check frames at full size (not thumbnails) before rendering: blur and bad crops do not show in a contact sheet.
 - Small marks only: a thin strike and a small red chip, never a big red X stamp.
 - Places stay true: Paris scenes use `stage.paris_street()` (Eiffel Tower, Haussmann façades), never the Milan skyline.

@@ -7,10 +7,12 @@ import subprocess
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+DRAWN: set = set()      # the maps this film drew (compose.check: an episode without maps is off-brand)
 
 
 def project(spec: dict) -> dict:
     key = hashlib.sha1(json.dumps(spec, sort_keys=True).encode()).hexdigest()[:12]
+    DRAWN.add(key)
     cache = HERE / "cache" / f"geo_{key}.json"
     if cache.exists():
         return json.loads(cache.read_text())

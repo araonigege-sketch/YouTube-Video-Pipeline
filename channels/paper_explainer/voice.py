@@ -36,13 +36,9 @@ VOICE = "RmTt3XX03TONdBWTdl4k"  # Joe (the owner's cloned voice)
 CHANNEL_LEXICON = Path(__file__).with_name("lexicon.json")
 MODEL = "eleven_v4"
 SETTINGS = {"stability": 0.52}
-# Owner 2026-12-23: Joe "seems to be stressing everything too much"; he picked the directed read. The tag stands before every
-# paragraph (it is acted, never spoken). Tested on ep. 7: pitch 150 → 124 Hz, stresses per second down to the old narrator's level. Keep parts ≤ ~800
-# characters: in longer requests the direction fades and the heavy stressing comes back.
-# Never "soft-spoken" in it: the first word group of a paragraph came out whispered (owner heard it at once).
-# 2026-12-23, after the owner heard sentences opening "too low… too soft" (3:02, 5:49, 13:33): "low" in the tag did it (32 of 163
-# sentences opened soft). "deep … steady full voice" keeps the same pitch (126 Hz) and calm with half as many; soft_check.py finds the rest.
-TAG = "[deep, warm, understated, calm and even, steady full voice]"
+# No delivery tag (owner, 2026-12-24): back to Joe exactly as in the Italian, German and French episodes, which sent the script
+# alone. Ep. 7 alone was read with a tag before every paragraph ("[deep, warm, understated, …]"). Leave this empty unless he asks.
+TAG = ""
 GAP = 0.7
 LEGACY = [("Premier", "Premm-ee-uh")]   # respellings earlier takes were read with (replaced 2026-12-23: Joe turned about 1 in 7 into "premiere")
 PACE = {"paragraph": 0.40, "sentence": 0.22, "breath": 0.06}   # seconds added to the voice's own pauses (owner: "B")
@@ -224,7 +220,9 @@ def scores(text: str) -> dict:
 
 
 def direct(text: str) -> str:
-    """The channel's delivery tag before every paragraph that has none of its own."""
+    """The channel's delivery tag (none since 2026-12-24) before every paragraph that has none of its own."""
+    if not TAG:
+        return text.strip()
     return "\n\n".join(p if p.lstrip().startswith("[") else f"{TAG} {p}" for p in re.split(r"\n\s*\n", text.strip()))
 
 

@@ -277,6 +277,8 @@ class PE(Composition):
             d = max(0.35, min(d, se - need - t))
             if t + d > se - need:
                 t = max(sh.t0 + 0.1, se - need - d)
+        if not done and t >= sh.t0:
+            self.writings = [*getattr(self, "writings", []), t]      # check(): is the pencil present enough?
         if done or t < sh.t0:
             pencil = False
         # owner 2026-12-16: one pencil at a time. It is on screen from t − 0.42 to t + d + 0.6; a writing that would
@@ -581,6 +583,21 @@ def check(c: PE, log=print) -> list[str]:
     for k, f in kit.FRAMING.items():
         if f["headroom"] is not None and f["headroom"] < kit.HEADROOM * 0.6:
             warns.append(f"photo {k}: only {f['headroom']:.0%} headroom above the head (want {kit.HEADROOM:.0%}) — use the uncropped original or a wider shot")
+    # owner 2026-12-24: the pencil and the maps are the channel's identity (ep. 7 had 7 writings and no map; viewers noticed)
+    from channels.paper_explainer import geo
+    wr = sorted({round(t, 1) for t in getattr(c, "writings", [])})
+    total = body[-1].t1 if body else 1.0
+    every = total / max(1, len(wr))
+    if total > 240:
+        if every > r["pencil_every"]:
+            warns.append(f"pencil: {len(wr)} writings, one every {every:.0f}s (want one every {r['pencil_every']}s or more often)")
+        pts = [0.0, *wr, total]
+        for a_, b_ in zip(pts, pts[1:]):
+            if b_ - a_ > r["pencil_gap"]:
+                warns.append(f"pencil: nothing written {a_:.0f}–{b_:.0f}s")
+        if len(geo.DRAWN) < r["maps_min"]:
+            warns.append(f"maps: {len(geo.DRAWN)} drawn (want at least {r['maps_min']})")
+    log(f"pencil: {len(wr)} writings, one every {every:.0f}s; maps drawn: {len(geo.DRAWN)}")
     lens = [sh.t1 - sh.t0 for sh in body]
     log(f"{len(body)} shots, average {sum(lens) / len(lens):.2f}s, longest {max(lens):.2f}s; {len(c.sfx)} SFX cues")
     for w in warns:
