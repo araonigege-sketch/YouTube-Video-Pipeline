@@ -14,10 +14,11 @@ One continuous descent through the ground. Each chapter is a deeper layer with i
 | 7 Living ancient faiths | 17:43 | Five doorways, each opening on its own light | one colour each |
 | 8 The answers | 21:07 | Climbing back up through every layer; ends on the cave handprint of light | dawn |
 
-## Living scenes (proposed; need the owner's OK: up to 1,500 OpenArt credits of 3,521, two short clips per scene)
-1. The burial in the cave, about 100,000 years ago (hands, ochre, firelight; faces in shadow). Opening, and callback at the end.
-2. A grandfather teaching a child to chant by a dawn fire. "Imagine learning a song from your grandfather."
-3. Enheduanna in the moon temple at Ur, pressing her name into clay.
+## Living scenes (no AI generation: owner's rule, 2026-12-24)
+1. The burial in the cave. Built 3D cave lit by real filmed firelight; the burial told in shadows on the rock wall; red ochre as falling powder. Opening, and callback at the end.
+2. A grandfather teaching a child to chant. Two figures as cut-out shadow play against a real filmed dawn fire; the chant travels between them as rings of light.
+3. Enheduanna. The real disk that carries her image, turning in lamplight; a reed stylus presses her name into 3D clay, wedge by wedge, from the real signs.
+Footage: Pixabay (filter `isAiGenerated` = false, then look at every clip: many are 3D animation or game footage) and Internet Archive (check each licence; no NC or ND).
 
 ## Big moments (picture slows, music drops)
 - "Names." (after the unreadable Indus seals) · "Whose name survives" (Enheduanna) · the 24-hour day reaching 11 at night · "What happens to us when we die?"

@@ -12,3 +12,5 @@ film/art/
 film/cut/
 __pycache__/
 vo/chk/
+vo/cuts.txt
+vo/chk_*.txt

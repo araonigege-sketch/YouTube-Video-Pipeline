@@ -11,12 +11,15 @@ the owner's verdict: "Brilliant first episode"). The engine and tools live there
 - Don't depict figures whose depiction is taboo in their own tradition.
 - Never time-stretch the voice. Ends with the animated like & subscribe.
 
+- **No AI-generated pictures, video or music on this channel** (owner, 2026-12-24). Applies to stock too: on Pixabay use only
+  `isAiGenerated` = false and check each clip by eye. The one exception is the Olumide narration, which the owner asks for.
+
 ## Improvements agreed with the owner after episode 1 (2026-12-24) — apply from episode 2
 1. **Repeat the props less.** Dial, medals, timeline ruler and brown tabletop came back too often. Each recurring prop: at most
    one chapter as the main device, plus one short callback. Every chapter gets its own setting, light and colour;
    write these in the shot plan before building anything.
-2. **Bring people to life.** Two or three proper scenes per episode (a scribe copying, a bishop reading aloud) with
-   movement, light and atmosphere, not only a camera moving over a still. Get the owner's OK before spending credits on them.
+2. **Bring people to life, without AI.** Two or three proper scenes per episode with movement, light and atmosphere: real filmed
+   footage (fire, hands, clay, places), real objects in 3D, shadow play and hand-built animation.
 3. **Bigger moments.** Three or four standout shots per episode: the picture slows, the music drops, the reveal lands. The owner
    may mark the lines in the script; otherwise propose them with the shot plan.
 4. **Simpler hard parts.** One clear diagram per argument, built up step by step on the same canvas, with a short
@@ -39,6 +42,8 @@ No burned-in subtitles; supply an .srt for YouTube captions instead. Never repea
 ## Narration (owner's rules, 2026-12-24)
 - **Always ElevenLabs `eleven_v4`** (never turbo or another version), voice "Olumide", stability 0.45. The script's words are never changed;
   direction goes in square-bracket tags, one per paragraph plus a few at turns. Avoid a bare `[clear]`: V4 clears its throat.
+  **Never direct it to whisper**: no `hushed`, `quiet`, `leaning in`, `gentle` (the owner rejected them); write `full clear voice`. Check with
+  `tools/voice_check.py` and `tools/sent_check.py`. Join takes only between sentences and in true silence, then run `tools/joins.sh`.
 - **Check every word** before building: `tools/check_vo.py` (Scribe vs script, stray sounds, gaps), then read back the joined file.
 - **Yoruba words are written as they must sound.** Tag the paragraph `native Yoruba speaker, Yoruba words with their true Yoruba tones`; score
   tones with `tools/yoscore.py` (accent = high, grave = low, unmarked = mid). If a word still slips into English melody, write it in IPA with tone
