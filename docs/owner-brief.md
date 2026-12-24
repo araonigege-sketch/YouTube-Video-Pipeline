@@ -165,3 +165,6 @@ Update this file whenever the owner gives new standing instructions.
   corkboard, light scenes and maps: 271 pencil writings, 11 maps, no zooms, no covered faces (frame QA: one false alarm, the ½ beside the
   torn note). Lagos and the Christmas sofa are kept as the two rich settings, cleaned up. Review also looks at the MIDDLE of every shot
   (not only its end): that is where empty openings and moving items crossing the pencil show up.
+  **v3 delivered 2026-12-24** (15:07, sound 39.0 dB), awaiting the owner's view. After rendering, run
+  `python3 -m channels.paper_explainer.blank_check <film>`: it lists every stretch where the page sits empty. Fix the scene and re-render only
+  that stretch (cut at the section's keyframes, join by stream copy).
