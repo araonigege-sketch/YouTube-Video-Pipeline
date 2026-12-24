@@ -1,6 +1,7 @@
 # phrase | source[@from] | options     (Y: = slot for an owner clip; A: = archive photo; P: = pencil page; C: = chapter)
 0 | Y:hero, giant OOCL ship arriving at Piraeus | move=push
 a French shipping company sold | Y:CMA CGM tower
+sold its stakes in | Y:Marseille port
 in eight container terminals | Y:Kingston container terminal aerial
 for $815 million | pe38117532@1
 They included terminals in Singapore | Y:Singapore terminal
@@ -42,6 +43,7 @@ It also built enormous ports | Y:Yangshan aerial
 In 2025, Shanghai was | pe39410948@1
 the world’s busiest container port | Y:Yangshan, another angle
 handling the equivalent of more | Y:Yangshan, close cranes
+million twenty-foot containers | Y:Yangshan, stacks
 And according to the shipping | pe39515881@1
 nine of the world’s 20 | pe35720034@3
 container ports were in China | Y:Yangshan, last
@@ -65,8 +67,10 @@ There are two main names | pe40156143@2
 and both are state-owned | pe40154354@6
 The first is COSCO | Y:COSCO ship, name on hull
 formed in 2016 when China’s | Y:COSCO merger ceremony
+China’s two biggest state | Y:COSCO merger ceremony 2
 It runs one of the world’s | A:cosco_galaxy
 and it has a big terminal | Y:COSCO terminal
+called COSCO Shipping Ports | Y:COSCO terminal 2
 The second is China Merchants | px57243@2
 founded in 1872 as a steamship | A:steamer1870
 under the Qing dynasty | A:qing
@@ -138,6 +142,7 @@ The operator invests, pays | Y:Panama Ports, cranes
 and earns money from the cargo | pe32750414@11 | reuse=the box yard, later in the take
 And sometimes, you don’t even | pe35241817@2
 Remember that French shipping | Y:CMA CGM tower, Marseille
+company from the start | Y:CMA CGM tower 2
 It was CMA CGM | Y:CMA CGM tower, close
 Back in 2013, China Merchants | Y:CMA CGM tower, third
 CMA CGM’s port investment | pe35145300@3

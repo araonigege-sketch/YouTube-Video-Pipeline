@@ -51,6 +51,7 @@ usually raise three concerns | pe34900372@1
 Access: could a port run | A:plan1
 help the Chinese navy refuel | A:plan2
 Information: port operators can have | Y:terminal office, screens
+sensitive information about | Y:control room screens
 about what comes in | pe1085656@3
 what goes out, and for whom | pe7140928@1
 And leverage: if a country | Y:port aerial, dependence
@@ -65,6 +66,7 @@ In 2013, China Merchants | Y:Djibouti old port
 stake in the Port of Djibouti | A:djibouti_port
 and later helped develop | Y:Doraleh Multipurpose 1
 In 2017, China opened | Y:Chinese base opening 1
+first overseas military base | Y:base 1b
 right next to it | Y:Doraleh Multipurpose 2
 That’s a documented example | Y:Chinese base opening 2
 sitting side by side | Y:Doraleh containers

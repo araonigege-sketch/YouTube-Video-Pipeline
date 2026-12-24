@@ -3,14 +3,14 @@
 a Chinese company gained an indirect | PCTA@90
 China didn’t need to own | PCTA@9.2
 And a terminal doesn’t only | PCTA@98.6
-about $1.67 billion in revenue | PCTB@3.8
+about $1.67 billion in revenue | PCTA@114.5
 The terminals in its domestic | PCTA@58.2
 the equivalent of about 153 | PCTA@104.2 | hold=the long list of containers, a slow top-down take
 to run two container piers | PCTB@32
 for 51% | PCTB@61.3
 after COSCO took control | PCTB@58.7
 its own container ships became | PCTB@64.2
-That’s vertical integration in action | PCTB@16.6
+That’s vertical integration in action | PCTB@17.3
 Invest in the terminal | PCTB@36
 and build it into your own | PCTA@81
 and in October 2021 | PCTA@47
@@ -22,23 +22,23 @@ and they can overlap | CHC@23.2
 The money might pay for breakwaters | CHC@57
 or new berths | CHC@11.2
 The second is to build it | CHC@34.6
-the builders and the operators | CHC@85
+the builders and the operators | CHC@85.4
 all at once | CHI@72.15
 They’re trying to create | pe37287417@5
 Take Chancay, in Peru | CHC@110.4
 Until recently, it was | CHA@6.3
 Here’s a detail many people | CHC@46
-In 2019, COSCO Shipping Ports | CHC@39.5
+In 2019, COSCO Shipping Ports | CHC@41.7
 The idea was simple | CHC@49.3
 A deep-water port with direct | CHC@64.6
 could cut out slower routes | pe28801896@2
 In November 2024, the Chinese | XIB@316.4
 jointly inaugurated the port | CHI@77.4
 exporter shipping to China | pe30261526@3
-handled more than 3 million | CHI@64.7
+handled more than 3 million | CHI@129.1
 between June and December 2025 | CHA@30.7
-And in the first half of 2026 | CHI@129.1
-But COSCO also reported | CHI@101.5
+And in the first half of 2026 | CHI@101.45
+But COSCO also reported | HAM@113.6
 Building an impressive port | CHI@68.92
 attracting cargo | CHA@252.95
 and earning a decent return | pe38557069@2
@@ -58,14 +58,14 @@ right next to it | DJI@109 | crop=[0.14, 0.0, 0.84, 0.84]
 sitting side by side | DJI@76
 But Djibouti also hosts | DJI@44
 invests in and runs terminals | DJI@84
-in eight container terminals | KIN@15.1
+in eight container terminals | KIN@15.3
 Jamaica and Rotterdam | KIN@90.5
 Terminal Link | KIN@103.5
-Then, in 2020, Terminal Link | KIN@115
+Then, in 2020, Terminal Link | KIN@115 | crop=[0.0, 0.0, 0.86, 0.86]
 in eight terminals from CMA | KIN@156.2
 But it changed who had | KIN@129
 The right to run it | KIN@54.5
-or runs a terminal | KIN@111.6
+or runs a terminal | KIN@111.6 | crop=[0.1, 0.0, 0.78, 0.78]
 And a congested terminal | KIN@172.2
 in headline news. Piraeus | PIR@175
 In 2008, COSCO won | PIR@27.3
@@ -91,38 +91,38 @@ It became the sea-based half | HAM@35
 COSCO wanted 35% | HAM@54
 it was allowed only 24.99% | HAM@101
 on the year before | HAM@107
-They included 30% of Rotterdam | RWG@36.1
-one of the terminals | RWG@47.5
+They included 30% of Rotterdam | RWG@36.4
+one of the terminals | RWG@47.85
 Not the port of Rotterdam | RWG@121.2
 One terminal in it | RWG@69
 and what has actually been | RWG@137.6
 better coordination | CHA@133.5
-They included terminals in Singapore | SIN@20
-in some of the infrastructure | SIN@34
-A Chinese construction company | LEK@131.1
+They included terminals in Singapore | SIN@41.3
+in some of the infrastructure | SIN@58.7
+A Chinese construction company | LEK@131.1 | crop=[0.3, 0.08, 0.68, 0.68]
 designs and builds the port | LEK@173.8
-Because a modern port is | LEK@102.8
-takes years to build | LEK@110.6
+Because a modern port is | LEK@102.8 | crop=[0.2, 0.19, 0.64, 0.64]
+takes years to build | LEK@110.6 | crop=[0.2, 0.19, 0.64, 0.64]
 Many countries need one | LEK@34.2
-The Lekki Deep Sea Port | LEC@199.95
+The Lekki Deep Sea Port | LEC@206.85
 was commissioned in January 2023 | LEC@67
 at a cost of about $1.5 billion | LEK@252.3
 So, the builder, the investors | LEK@247.5
 the landlord and the terminal | LEK@233.4
-aren’t all the same | LEK@265
+aren’t all the same | LEK@265.95
 There are commercial limits too | LEK@227.3
 Add construction contracts | LEK@181.6
-So, if your country needed | LEK@269.3
+So, if your country needed | LEK@269.45
 to sell OOCL’s terminal | LBC@19.2
 It went to a Macquarie-led | LBC@182.65
-for $1.78 billion | LBC@158.7
+for $1.78 billion | LBC@159.5
 billion. | LBC@192.1
 million tonnes of | HBT@151.9
 The port’s loan repayments | HBT@11.0
 Hambantota handled 8.24 million | HBT@85.6
 where it didn’t hold a controlling | KIN@68.9
-without buying entire ports | SIN@10
-isn’t to buy a port | PCTA@52.8
+without buying entire ports | SIN@54
+isn’t to buy a port | PCTA@71.4
 And not even a state-owned | LEK@224.75
 But its companies have acquired | PCTA@41.35
 energy and trade all depend | PCTA@75.6
@@ -133,14 +133,46 @@ The operator invests, pays | PPC@281.9
 Hutchison Ports, owned by | PPC@126
 That difference will matter | PPC@209.9
 The fourth is a long-term | PPC@446.5
-A government or port authority gives | SIN@46
+A government or port authority gives | PIR@129
 to run a terminal for a set | PPC@93.2
 there’s Panama | PPC@353.95
 And remember, CK Hutchison | PPC@321.2
 to sell much of its overseas | PPC@229
-in the number of overseas ports | PPC@286.9 | crop=[0.1, 0.3, 0.7, 0.7]
-Multiply deals like that | CHI@26
-was up more than 70% | CHI@59
-Information: port operators can have | RWG@149.0
+in the number of overseas ports | PPC@117.05
+Multiply deals like that | CHI@26 | crop=[0.12, 0.16, 0.62, 0.62]
+was up more than 70% | CHI@66.05
+Information: port operators can have | RWG@150.5
 And leverage: if a country | PIR@75
 on one foreign partner | DJI@56 | crop=[0.28, 0.0, 0.7, 0.7]
+formed in 2016 when China’s | COS@16.65 | crop=[0.13, 0.13, 0.74, 0.74]
+China’s two biggest state | COS@18.85 | crop=[0.37, 0.135, 0.49, 0.49] | box=true
+and it has a big terminal | COS@343.9 | crop=[0.01, 0.13, 0.52, 0.52] | box=true
+called COSCO Shipping Ports | PCTA@52.7
+In 2025, COSCO Shipping Ports | HAM@72
+a French shipping company sold | CMA@42.3
+sold its stakes in | CMA@5.72
+Remember that French shipping | CMA@42.35 | reuse=the opening shot, called back by the line
+company from the start | CMA@50.6
+It was CMA CGM | CMA@61.3
+Back in 2013, China Merchants | CMA@80
+Isaac Kardon, a China scholar | KAR@24 | crop=[0.1, 0.05, 0.6, 0.6] | box=true
+said these three companies | KAR@100 | crop=[0.1, 0.05, 0.6, 0.6] | box=true
+In 2017, China opened | AFN@18.3 | crop=[0.13, 0.13, 0.74, 0.74] | box=true
+first overseas military base | AFN@21.3 | crop=[0.13, 0.13, 0.74, 0.74] | box=true
+That’s a documented example | AFN@13.1 | crop=[0.13, 0.13, 0.74, 0.74] | box=true
+But it hasn’t been without | ERT@30 | crop=[0.12, 0.0, 0.76, 0.76] | box=true
+Dockworkers’ unions have repeatedly | ERT@42.6 | crop=[0.12, 0.0, 0.76, 0.76] | box=true
+over working conditions | ERT@21.5 | crop=[0.12, 0.0, 0.76, 0.76] | box=true
+leading to strikes over safety | ERT@95.5 | crop=[0.12, 0.0, 0.76, 0.76] | box=true
+By 2025, China was exporting | SHG@23.55
+carrying finished goods out | SHG@4.75
+It also built enormous ports | SHG@253.2
+the world’s busiest container port | SHG@74.7
+handling the equivalent of more | SHG@42.8
+million twenty-foot containers | SHG@241.1
+container ports were in China | SHG@32.2
+And the scale of China’s | SHG@20.5
+becomes much easier to | SHG@120.2
+In August 2025, foreign ministry | LIN@22 | box=true
+said such claims were | LIN@38 | crop=[0.2, 0.05, 0.62, 0.62] | box=true
+sensitive information about | CHA@141
