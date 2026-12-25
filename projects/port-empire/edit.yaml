@@ -34,7 +34,7 @@ shots:
   - {at: "between 2000 and 2025 for projects", src: "broll/pe35907908.mp4", from: 6.0, move: "none"}
   - {at: "at 168 ports across 90", src: "pd/yt_YCj5prVcxfQ.mp4", from: 148.0, move: "none"}
   - {at: "That doesn’t mean China owns", src: "broll/pe30261517.mp4", from: 4.0, move: "none"}
-  - {at: "So, how was this network", src: "pd/yt_Hx1gmPGKiPE.mp4", crop: [0.06, 0.0, 0.88, 0.88], from: 185.0, move: "none"}
+  - {at: "So, how was this network", src: "broll/pe34043267.mp4", from: 10.0, move: "none"}
   - {at: "Why did so many countries", src: "broll/pe6951392.mp4", from: 1.0, move: "none"}
   - {at: "And when does a port investment", src: "broll/pe32914872.mp4", from: 1.0, move: "none"}
   - {at: "To understand why China cared", page: "chapter", n: 1, title: "It started at home"}
@@ -360,7 +360,7 @@ shots:
   - {at: "their own politics and their own", src: "broll/pe6952135.mp4", from: 2.0, move: "none"}
   - {at: "Which brings us to the most", src: "pd/yt_Hx1gmPGKiPE.mp4", crop: [0.06, 0.0, 0.88, 0.88], from: 203.0, move: "none"}
   - {at: "Hambantota, in Sri Lanka", src: "pd/yt_Hx1gmPGKiPE.mp4", crop: [0.06, 0.0, 0.88, 0.88], from: 135.0, move: "none"}
-  - {"at": "Hambantota sits on Sri Lanka’s", "src": "pd/pending_224.mp4"}
+  - {at: "Hambantota sits on Sri Lanka’s", src: "pd/yt_Hx1gmPGKiPE.mp4", crop: [0.06, 0.0, 0.88, 0.88], from: 184.1, move: "none"}
   - {at: "close to some of the busiest", src: "broll/pe32001787.mp4", from: 6.0, move: "none"}
   - {at: "Sri Lankan political leaders pushed", src: "broll/pe18993617.mp4", from: 4.0, move: "none"}
   - {at: "Chinese lenders financed it", src: "broll/pe18993628.mp4", from: 3.0, move: "none"}
@@ -372,8 +372,8 @@ shots:
   - {at: "In 2017, Sri Lanka agreed", src: "broll/pe18993615.mp4", from: 2.0, move: "none"}
   - {at: "a deal worth about $1.12 billion", src: "broll/pe8426053.mp4", from: 3.0, move: "none", reuse: "a handshake, later in the shot"}
   - {at: "with China Merchants Port", src: "pd/yt_Hx1gmPGKiPE.mp4", crop: [0.06, 0.0, 0.88, 0.88], from: 13.1, move: "none"}
-  - {"at": "It gave the Chinese company", "src": "pd/pending_236.mp4"}
-  - {"at": "the port’s commercial operating business", "src": "pd/pending_237.mp4"}
+  - {at: "It gave the Chinese company", src: "broll/pe28801586.mp4", from: 1.0, move: "none", crop: [0.2, 0.3, 0.7, 0.7]}
+  - {at: "the port’s commercial operating business", src: "broll/pe33825830.mp4", from: 15.0, move: "none"}
   - {at: "under a 99-year concession", src: "broll/pe8478946.mp4", from: 6.5, move: "none"}
   - {at: "To many critics, this became", src: "broll/pe7592798.mp4", from: 4.0, move: "none"}
   - at: China lends a poor country
@@ -419,11 +419,12 @@ shots:
   - {at: "A 99-year concession is", src: "broll/pe8471105.mp4", from: 8.0, move: "none"}
   - {at: "an extraordinarily long commitment", src: "broll/pe37127207.mp4", from: 6.0, move: "none"}
   - {at: "stretching across generations", src: "broll/px309436.mp4", from: 1.0, move: "none"}
-  - {"at": "And the story didn’t end", "src": "pd/pending_259.mp4"}
-  - {at: "In 2025, according to the port’s", src: "pd/yt_Hx1gmPGKiPE.mp4", crop: [0.06, 0.0, 0.88, 0.88], from: 100.6, move: "none"}
+  - {at: "And the story", src: "pd/yt_Hx1gmPGKiPE.mp4", crop: [0.06, 0.0, 0.88, 0.88], from: 76.92, move: "none", quick: "a glimpse of the port at work", real: true}
+  - {at: "didn’t end in 2017", src: "broll/pe19073572.mp4", from: 5.0, move: "none"}
+  - {at: "In 2025, according to the port’s", src: "broll/pe7393809.mp4", from: 9.0, move: "none"}
   - {at: "Hambantota handled 8.24 million", src: "pd/yt_Hx1gmPGKiPE.mp4", crop: [0.06, 0.0, 0.88, 0.88], from: 85.6, move: "none", quick: true}
   - {at: "million tonnes of", src: "pd/yt_Hx1gmPGKiPE.mp4", crop: [0.06, 0.0, 0.88, 0.88], from: 151.9, move: "none"}
-  - {"at": "up from about 3 million", "src": "pd/pending_263.mp4"}
+  - {at: "up from about 3 million", src: "broll/pe16993708.mp4", from: 6.0, move: "none"}
   - at: Its container traffic jumped
     page: illus
     name: p_bars
@@ -433,9 +434,10 @@ shots:
     items:
     - {label: '2024', value: 53, text: '53,000', color: blue, a: 'about 53,000 twenty-foot'}
     - {label: '2025', value: 428, text: '428,000+', color: red, a: 'more than 428,000'}
-  - {"at": "That doesn’t prove the original", "src": "pd/pending_265.mp4"}
-  - {"at": "But it does show why", "src": "pd/pending_266.mp4"}
-  - {"at": "an empty white elephant", "src": "pd/pending_267.mp4"}
+  - {at: "That doesn’t prove the original", src: "pd/yt_Hx1gmPGKiPE.mp4", crop: [0.06, 0.0, 0.88, 0.88], from: 138.35, move: "none", real: true, reuse: "the land by the port, a later moment"}
+  - {at: "But it does show", src: "pd/yt_Hx1gmPGKiPE.mp4", crop: [0.06, 0.0, 0.88, 0.88], from: 78.13, move: "none", quick: "a glimpse of the port at work", real: true}
+  - {at: "why calling Hambantota", src: "pd/yt_Hx1gmPGKiPE.mp4", crop: [0.0, 0.12, 0.72, 0.72], from: 8.98, move: "none", quick: "a glimpse of the port at work", real: true, reuse: "the harbour from another side"}
+  - {at: "an empty white elephant", src: "pd/yt_Hx1gmPGKiPE.mp4", crop: [0.06, 0.0, 0.88, 0.88], from: 100.5, move: "none", real: true}
   - {at: "Now, some Chinese port projects", page: "chapter", n: 6, title: "Building new routes"}
   - {at: "They’re trying to create", src: "broll/pe37287417.mp4", from: 5.0, move: "none"}
   - {at: "Take Chancay, in Peru", src: "pd/yt_qEJkHRdidO4.mp4", crop: [0.2, 0.0, 0.8, 0.8], from: 110.4, move: "none"}
@@ -698,7 +700,7 @@ shots:
   - {at: "in some of the infrastructure", src: "pd/yt_wQbvLga36hI.mp4", crop: [0.2, 0.0, 0.76, 0.76], from: 58.7, move: "none", reuse: "the cranes, a later moment of the take"}
   - {at: "Multiply deals like that", src: "pd/yt_2xI8GSWzh-g.mp4", crop: [0.12, 0.16, 0.62, 0.62], from: 26.0, move: "none"}
   - {at: "Add construction contracts", src: "pd/yt_x-G6cEuFDJM.mp4", crop: [0.2, 0.16, 0.66, 0.66], from: 181.6, move: "none"}
-  - {"at": "long-term concessions and entirely", "src": "pd/pending_397.mp4"}
+  - {at: "long-term concessions and entirely", src: "broll/pe26893767.mp4", from: 9.0, move: "none"}
   - {at: "And the scale of China’s", src: "pd/yt_GSpILkVBKkA.mp4", crop: [0.14, 0.07, 0.86, 0.86], from: 20.5, move: "none"}
   - {at: "becomes much easier to", src: "pd/yt_GSpILkVBKkA.mp4", crop: [0.14, 0.07, 0.86, 0.86], from: 120.35, move: "none"}
   - {at: "China hasn’t acquired sovereignty", src: "pd/yt_YCj5prVcxfQ.mp4", from: 183.0, move: "none"}

@@ -103,12 +103,14 @@ But that more complicated history | pe30935567@14 | reuse=Colombo's skyline, lat
 A 99-year concession is | Y:Hambantota aerial 4
 an extraordinarily long commitment | Y:Hambantota
 stretching across generations | px309436@1
-And the story didn’t end | Y:Hambantota ro-ro ship
+And the story | Y:Hambantota heavy cargo | quick=a glimpse of the port at work
+didn’t end in 2017 | Y:car carrier
 In 2025, according to the port’s | Y:Hambantota cars
 Hambantota handled 8.24 million | Y:Hambantota tanker or bulk
 million tonnes of | Y:Hambantota 2
 up from about 3 million | Y:Hambantota aerial 5
 - | P:hbars
 That doesn’t prove the original | Y:Hambantota containers
-But it does show why | Y:Hambantota ship leaving
+But it does show | Y:Hambantota cruise ship | quick=a glimpse of the port at work
+why calling Hambantota | Y:Hambantota harbour | quick=a glimpse of the port at work
 an empty white elephant | Y:Hambantota cranes working

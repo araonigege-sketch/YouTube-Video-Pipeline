@@ -43,14 +43,12 @@ Building an impressive port | CHI@68.92
 attracting cargo | CHA@252.95
 and earning a decent return | pe38557069@2
 are three different | CHC@69.6
-So, how was this network | HBT@185
 Which brings us to the most | HBT@203
 Hambantota, in Sri Lanka | HBT@135
 and Chinese companies built it | HBT@147.5
 It opened in 2010 | HBT@79.3
 But it struggled to attract | HBT@143
 Under the agreement, Sri Lanka’s | HBT@19.6
-In 2025, according to the port’s | HBT@100.6
 The case critics point to | DJI@67
 In 2013, China Merchants | DJI@12
 and later helped develop | DJI@100 | crop=[0.14, 0.0, 0.84, 0.84]
@@ -187,3 +185,16 @@ No military activity is allowed | pe35239446@14 | reuse=the warship deck, later 
 A 99-year concession is | pe8471105@8
 an extraordinarily long commitment | pe37127207@6
 can make a badly placed | pe30086739@1
+So, how was this network | pe34043267@10
+Hambantota sits on Sri Lanka’s | HBT@184.1
+It gave the Chinese company | pe28801586@1 | crop=[0.2, 0.3, 0.7, 0.7]
+the port’s commercial operating business | pe33825830@15
+And the story | HBT@76.92 | real=true
+didn’t end in 2017 | pe19073572@5
+In 2025, according to the port’s | pe7393809@9
+up from about 3 million | pe16993708@6
+That doesn’t prove the original | HBT@138.35 | real=true | reuse=the land by the port, a later moment
+But it does show | HBT@78.13 | real=true
+why calling Hambantota | HBT@8.98 | real=true | crop=[0.0, 0.12, 0.72, 0.72] | reuse=the harbour from another side
+an empty white elephant | HBT@100.5 | real=true
+long-term concessions and entirely | pe26893767@9
