@@ -1,0 +1,54 @@
+nativity	Nativity	Geboorte van Christus
+adoshep	Adoration of the Shepherds	Aanbidding door de herders
+magi	Adoration of the Magi	Aanbidding door de koningen
+magij	Journey of the Magi	Reis van de drie koningen
+annshep	Annunciation to the Shepherds	Verkondiging aan de herders
+flight	Flight into Egypt	Vlucht naar Egypte
+massacre	Massacre of the Innocents	Kindermoord te Bethlehem
+dream	Dream of Joseph	Droom van Jozef
+visit	Visitation	Visitatie
+zach	Zacharias angel	Zacharias
+present	Presentation in the Temple	Presentatie in de tempel
+simeon	Simeon	Simeon
+hanna	Anna prophetess	Hanna
+matth	Saint Matthew evangelist	Evangelist Matteüs
+luke	Saint Luke evangelist	Evangelist Lucas
+paul	Saint Paul	Paulus
+jesse	Tree of Jesse	Boom van Jesse
+david	King David	Koning David
+solomon	Solomon	Salomo
+nathan	Bathsheba	Batseba
+ruth	Ruth	Ruth en Boaz
+tamar	Tamar Judah	Juda en Tamar
+rahab	Rahab	Rachab
+herod	Herod	Herodes
+august	Augustus	Keizer Augustus
+tibsib	Augustus Tiburtine Sibyl	Tiburtijnse Sibille
+moses	Finding of Moses	Vinden van Mozes
+bush	Moses burning bush	Brandende braambos
+pharaoh	Pharaoh	Farao
+isaiah	Isaiah	Jesaja
+hosea	Hosea	Hosea
+jerem	Jeremiah	Jeremia
+rachel	Rachel	Rachel
+hannah	Hannah Samuel	Samuel
+josephus	Flavius Josephus	Josephus
+francis	Saint Francis	Franciscus van Assisi
+inn	inn	herberg
+stable	stable interior	stal
+wedding	peasant wedding	bruiloft
+scribe	scribe writing	schrijver
+bethl	Bethlehem	Bethlehem
+naz	Nazareth	Nazareth
+jeru	Jerusalem	Jeruzalem
+egypt	Egypt Nile	Nijl
+shepherd	shepherd flock night	herder met schapen
+samar	Good Samaritan	Barmhartige Samaritaan
+supper	Last Supper	Laatste Avondmaal
+star	star kings	Ster van Bethlehem
+creche	creche	kerstkribbe
+adam	Adam and Eve	Adam en Eva
+abraham	Abraham	Abraham
+jacob	Jacob	Jakob
+ascen	Christ apostles mission	Zending van de apostelen
+ahaz	Ahaz	Achaz

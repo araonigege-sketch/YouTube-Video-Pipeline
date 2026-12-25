@@ -1,0 +1,60 @@
+plond	Papyrus London 904 census edict
+priene	Priene calendar inscription
+priene2	Priene ruins temple Athena
+priene3	Kalenderinschrift Priene
+quirin	Quirinius inscription Lapis Tiburtinus
+herodium	Category:Herodium
+herodcoin	Herod the Great coin
+archcoin	Herod Archelaus coin
+masada	Masada northern palace aerial
+greccio	Greccio presepe Giotto
+greccio2	Santuario di Greccio
+greccio3	Benozzo Gozzoli Greccio
+oxass	sarcophagus nativity ox donkey 4th century
+stilicho	sarcophagus of Stilicho
+priscilla	Catacomb of Priscilla Magi Madonna
+grotto	Grotto of the Nativity Bethlehem star
+nativchurch	Church of the Nativity Bethlehem
+naziew	Nazareth 19th century photograph
+naz2	Nazareth ancient house excavation
+bethold	Bethlehem 19th century photochrom
+isascroll	Great Isaiah Scroll
+isascroll2	1QIsa Isaiah scroll column
+sinait	Codex Sinaiticus page
+vatic	Codex Vaticanus page
+p46	Papyrus 46
+p4	Papyrus 4 Luke
+p75	Papyrus 75 Luke
+p1	Papyrus 1 Matthew
+josephus	Josephus Antiquities manuscript
+josephus2	Josephus Jewish Antiquities Fouquet
+eusebius	Eusebius Ecclesiastical History manuscript
+africanus	Julius Africanus papyrus Kestoi
+primaporta	Augustus of Prima Porta
+arapacis	Ara Pacis relief
+augcoins	Augustus aureus coin
+matcodex	Gospel of Matthew Greek manuscript genealogy
+lukecodex	Gospel of Luke Greek minuscule manuscript beginning
+kellsgen	Book of Kells genealogy Luke
+kellsmat	Book of Kells Matthew Chi Rho
+jessewin	Jesse Tree window Chartres
+manger	stone manger trough Megiddo
+magisarc	Adoration of the Magi sarcophagus
+magiraven	Ravenna mosaic three magi Sant'Apollinare Nuovo
+quranmar	Quran surah Maryam manuscript
+birmingham	Birmingham Quran manuscript
+chora	Chora church census Quirinius mosaic
+chora2	Chora church mosaic journey to Bethlehem
+templemodel	Second Temple model Jerusalem Holyland
+creche1	Neapolitan presepe figures
+creche2	presepe napoletano San Martino
+creche3	Nativity scene figures wood carved
+presepe	Weihnachtskrippe Figuren
+qimage	ancient Roman census relief Domitius Ahenobarbus
+taxrel	Roman relief tax payment
+levir	Ruth Boaz sandal
+palmdate	date palm fruit cluster
+paleohouse	first century house manger Palestine
+massacre	Massacre of the Innocents painting
+flightpa	Flight into Egypt painting night
+journeym	Journey of the Magi painting

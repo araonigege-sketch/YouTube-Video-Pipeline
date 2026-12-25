@@ -1,0 +1,15 @@
+"""Chosen real clips -> film/clip/<key>/%03d.jpg frames at 30 fps 1920x1080 (every frame decoded once so the render is deterministic). clips.tsv: key id start dur [fps]"""
+import json,sys,subprocess
+from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor
+R=Path(__file__).resolve().parents[1]; V={str(v['id']):v for v in json.load(open(R/'media/cand/v.json'))}; M=R/'media/clip'; M.mkdir(exist_ok=True); F=R/'film/clip'; F.mkdir(exist_ok=True); C={}
+def one(l):
+    k,i,s,d=l.split()[:4]; v=V[i]; f=M/f'{i}.mp4'; C[k]=[i,v['user'],v['page']]
+    if not f.exists(): subprocess.run(['curl','-sSL','-m','200','-A','youtube-video-pipeline/1.0','-o',str(f),v['u']],check=True)
+    o=F/k
+    if not o.exists(): o.mkdir(); subprocess.run(['ffmpeg','-v','error','-ss',s,'-t',d,'-i',str(f),'-vf','fps=30,scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080','-q:v','3','-start_number','0',str(o/'%03d.jpg')])
+    return k,len(list(o.glob('*.jpg')))
+L=[l for l in (R/'tools/clips.tsv').read_text().splitlines() if l.strip()]
+with ThreadPoolExecutor(3) as e:
+    for r in e.map(one,L): print(*r,end=' · ',flush=True)
+json.dump(C,open(M/'credits.json','w'),indent=0); print('END')

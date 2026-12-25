@@ -1,0 +1,41 @@
+// Part 8: Matthew's purpose. Nile gold and night: the Exodus story shows through.
+import{common,MC,LC,TC}from'./common.js';
+export default k=>{const{S,w,we,art,clip,relic,land,scene,line,rule,glow,grade,person,pose,walk,ridge,K}=k,{X,W,H,E,pr,mix,ease,win,cl,rnd,nz}=K,C=common(k),{T,name,word,num,held,quote,stage,two,doc,pair,court,flightS,star,road,PL,R2}=C;let h;
+S(null,()=>art('mat1',[.40,.42,1.05],[.36,.34,1.35],{L:[-.1,-.1,1.2,.65]}));
+S("If Herod's massacre",()=>court({id:6,king:1240,cam:[[0,.55,.45,1.2],[1,.62,.42,1.7]]}));
+S("Put Matthew's story",()=>art('nilec',[.35,.45,1.1],[.60,.48,1.25],{L:[.1,0,1.3,.55],txt:[{t0:w('Exodus',-.2),t1:w('A ruler',.1),kind:'word',big:'Exodus',small:['the second book of the Bible:','Israel’s escape from Egypt'],px:130,x:120,y:300}]}));
+S('A ruler orders',()=>art('mosph',[.32,.30,1.15],[.28,.24,1.5],{L:[-.2,-.1,1.1,.75],txt:[{t0:w('Hebrew baby',-.1),t1:w('A special',.0),kind:'name',big:'Pharaoh',small:['the king of Egypt'],px:100,x:1130,y:560}]}));
+S('A special child',()=>art('mosf2',[.55,.50,1.1],[.42,.66,1.5],{L:[-.1,.2,1.1,.7],tint:[1.03,.95,.84],dim:.92}));
+S('His life becomes',()=>relic([{k:'redsea2',h:3.2,ry:[-.3,.3],rz:.12}],{th:'lapis',cam:[[0,-.4,1.8,6.2,0,1.6,0],[1,.4,1.8,4.6,0,1.6,0]]}));
+S("That's Moses",()=>art('moses2',[.5,.24,1.0],[.5,.20,1.25],{L:[0,-.1,1.1,.65],txt:[name("That's Moses",'And there','Moses',['who led Israel','out of Egypt'],{px:130,x:110,y:390,t1:w('And there',.1)})]}));
+S('And there are striking',()=>two(['mosf2',.45,.62,1.7],['flight9',.40,.52,1.3],{use:'echo',lab:['Moses','Jesus'],px:92,t0:w('striking echoes',-.1)}));
+S('The echo is even',()=>doc('dmatt',[[820,1250,1.15],[820,1400,1.4]],{id:'e'}));
+S('In Exodus, God',()=>art('burn1',[.35,.70,1.15],[.28,.74,1.5],{L:[-.3,.3,1.1,.8]}));
+S('for all those who',()=>{const a=w('for all those',0);return pair({ref:'Exodus 4:19',lines:['… for all those who','*wanted to kill you','*have died.'],t0:a-.2,t:[a,w('wanted to',-.05),w('have died',-.05)]},{ref:'Matthew 2:20',lines:['… because those who were','*trying to kill the child','*are dead.'],t0:w('In Matthew',-.1),t:[w('because those',-.05),w('trying to kill',-.05),w('are dead',-.05)]},{m:w('are dead',.1),px:72,id:'ex',clip:'reddune',dk:.72})});
+S("That doesn't prove",()=>art('mat2',[.5,.27,1.0],[.5,.30,1.2],{L:[0,0,1.2,.6]}));
+S('A real event can',()=>flightS({id:4,clip:'dates2',from:40,x:.20,s:128,v:52,lit:0}));
+S("But Matthew's account",()=>two(['redsea3',.5,.55,1.2],['flight3',.5,.42,1.05],{use:'see'}));
+S('And then there are',()=>art('prophets',[.55,.40,1.05],[.60,.35,1.35],{L:[.1,-.1,1.2,.6],tint:[1.03,.95,.84],dim:.92}));
+S('Again and again',()=>doc('dheb',[[1700,1500,.70],[1800,1700,.85]],{id:'s',txt:[]}));
+S('The virgin birth',()=>art('isa1',[.5,.30,1.05],[.5,.26,1.35],{L:[0,-.2,1.2,.65],tint:[1.03,.95,.84],dim:.86,txt:[name('Isaiah','Bethlehem and','Isaiah',['a prophet in','Jerusalem, 700s BC'],{px:116,x:110,y:390,t0:w('The virgin',.2)})]}));
+S('Bethlehem and Micah',()=>vil2());
+S('Rachel weeping',()=>art('rachel1',[.62,.30,1.25],[.60,.26,1.5],{L:[.1,-.2,1.2,.6],tint:[1.03,.95,.84],dim:.86,txt:[name('Rachel','and Jeremiah','Rachel',['ancestral mother','of Israel'],{px:110,x:110,y:390,t1:w('and Jeremiah',.1)})]}));
+S('and Jeremiah',()=>art('jer1',[.55,.42,1.1],[.58,.40,1.5],{L:[0,-.1,1.0,.8],dim:1.25,txt:[{t0:w('and Jeremiah',.0),t1:w('And this one',.0),kind:'name',big:'Jeremiah',small:['who saw Jerusalem fall'],px:104,x:110,y:300}]}));
+S('And this one',()=>art('hosea1',[.45,.40,1.35],[.52,.40,1.8],{sweep:1,txt:[name('Hosea','I called my','Hosea',['a prophet, 700s BC'],{px:120,x:1080,y:430,t0:w('And this one',.4)})]}),-.45);
+S('I called my Son',()=>art('flight4',[.62,.50,1.0],[.68,.48,1.12],{L:[.2,0,1.3,.75],txt:[quote('I called',w("Here's what",-.1),['“I called my Son','out of Egypt.”'],'Hosea 11:1',{x:150,y:320,sd:0,px:108,sp:122})]}));
+S("Here's what makes",()=>relic([{k:'hosea2',h:3.3,ry:[-.35,.3],rz:.1}],{th:'indigo',cam:[[0,-.3,1.8,6.0,0,1.7,0],[1,.3,1.9,4.7,0,1.75,0]]}));
+S("isn't originally a",()=>scene((t,e,a)=>{const y=H*.80;ridge(y+6,20,44,'#0a0605');const u=t-a;for(let r=0;r<2;r++)for(let i=0;i<15;i++){const s=[70,112][r],x=W*(1.02-.075*i)+u*[22,38][r]-60*r-W*.05,yy=y+[2,46][r];person(X,x,yy,s*(.92+.16*rnd(i+r*20)),walk(u*[3.4,3.8][r]+i*1.3,.14,0),{hair:['long','turban','short','bun'][(i+r)%4],beard:(i+r)%4==1,wrap:1,child:i%6==4,col:['#160d0b','#080504'][r]})}},{clip:'judsun',from:40,use:'exo',motes:30,z:[1.05,1.12],text:1,txt:[{t0:w('the nation',-.1),t1:w('Matthew takes',.0),kind:'word',big:'the nation of Israel',small:['leaving Egypt in the exodus'],px:96,x:130,y:150,sd:0}]}));
+S('Matthew takes it',()=>art('flight6',[.5,.45,1.05],[.62,.36,1.35],{L:[.2,-.2,1.2,.7],txt:[{t0:w('applies it to',-.2),t1:w('Scholars call',.0),kind:'word',big:'one child',px:110,x:120,y:160,sd:0}]}));
+S('Scholars call this',()=>art('redsea3',[.42,.50,1.1],[.55,.62,1.35],{dim:.42,tint:[1.03,.95,.84],txt:[{t0:w('typology',-.2),t1:w('Like a song',.0),kind:'word',big:'typology',small:['reading someone new through','the shape of an older story'],px:170,x:240,y:380,sd:0}]}));
+// a melody drawn as a line; then the same shape returns in a new colour
+S('Like a song',()=>scene((t,e,a,b)=>{const f=x=>70*Math.sin(x*6.3)+44*Math.sin(x*12.6+1)+30*Math.sin(x*25),dr=(y,c,g,p,lab)=>{if(p<=0)return;for(const[m,al]of[[20,.12],[9,.30],[4,1]]){X.strokeStyle=c;X.globalAlpha=al;X.lineWidth=m;X.lineCap='round';X.beginPath();for(let i=0;i<=200*p;i++){const u=i/200,x=W*(.10+.80*u),yy=y+f(u)*(1+.05*Math.sin(t*3+u*9));i?X.lineTo(x,yy):X.moveTo(x,yy)}X.stroke()}X.globalAlpha=1;for(let i=0;i<14;i++){const u=(i+.5)/14;if(u<p){const x=W*(.10+.80*u),yy=y+f(u);glow(x,yy,60,g,.7);X.fillStyle='#fff5dc';X.beginPath();X.ellipse(x,yy,12,9,-.4,0,7);X.fill()}}line(lab,W*.10,y-150,52,cl(p*4),{font:'Cz',col:c})};dr(H*.36,'#e0b25e','255,200,110',ease(pr(t,a,w('older song',.4))),'the older story');dr(H*.72,MC,'255,140,100',ease(pr(t,w('older song',-.1),b+.1)),'the new one')},{clip:'dust',from:30,use:'mel',text:1,motes:20}));
+S("For Matthew, Jesus",()=>art('mat9',[.42,.40,1.15],[.45,.36,1.4],{L:[0,-.1,1.2,.65],tint:[1.03,.95,.84],dim:.9}));
+S('He lives it again',()=>flightS({id:5,clip:'sunr2',from:20,x:.24,s:140,v:48,lit:0}));
+S('And the magi fit',()=>relic([{k:'cking3',h:2.7,p:[-1.6,0,0],ry:[.1,.4]},{k:'cking5',h:2.8,p:[.1,0,-.3],ry:[.1,.4]},{k:'cking4',h:2.7,p:[1.7,0,0],ry:[0,.35]}],{th:'saffron',cam:[[0,-.7,1.7,7.2,0,1.5,0],[1,.6,1.7,6.0,0,1.5,0]]}));
+S('Foreigners from the',()=>art('magi1',[.5,.48,1.05],[.42,.55,1.4],{L:[-.1,.1,1.2,.65]}));
+S('while the king',()=>court({id:7,king:1300,who:[[380,192,1,0,1]],cam:[[0,.5,.46,1.1],[1,.64,.42,1.5]]}));
+S('By the end of',()=>relic([{k:'apost',h:3.4,ry:[-.35,.35]}],{th:'saffron',cam:[[0,-.5,2.0,6.4,0,1.8,0],[1,.4,2.1,5.2,0,1.9,0]]}));
+S('to all nations',()=>land('med',[[0,28,34.5,6.0,-4,68],[1,25,36.2,7.8,3,72]],{ex:7,fog:[.08,.10,.14],tint:[1,.88,.78],over:(t,pj,a)=>{const J=[35.2,31.8];[[12.5,41.9],[23.7,38],[29,41],[31.2,30],[36.2,36.2],[14,33],[33.4,35.1],[20,40.5],[39.5,37],[10.2,36.8]].forEach((q,i)=>road(t,pj,[J,[(J[0]+q[0])/2+(i%2?1.5:-1.5),(J[1]+q[1])/2+1.2],q],E(t,a+.1+i*.1,a+1.4+i*.1),'#f2c766'))}}),.25);
+S('Foreign visitors are',()=>art('magi7',[.5,.66,1.35],[.5,.72,1.75],{L:[0,.2,1.1,.7]}));
+function vil2(){return land('jud',[[0,35.21,31.75,2.2,-8,48],[1,35.20,31.71,1.3,6,40]],{ex:2,tint:[.95,.84,.78],labs:[['Bethlehem',35.202,31.705,w('Bethlehem',0),56]],txt:[{t0:w('Micah',-.2),t1:w('Rachel',.0),kind:'name',big:'Micah',small:['a prophet, 700s BC'],px:120,x:110,y:300}]})}
+};

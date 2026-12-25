@@ -88,3 +88,10 @@ No burned-in subtitles; supply an .srt for YouTube captions instead. Never repea
 - After the low-resolution pass also list near-black stretches (a line should never start on an almost empty frame) and look at the maps at full size: the
   satellite mosaic has hard tone steps over northern India (`tools/seams.py` removes them). Use only the 2016 Sentinel-2 cloudless layer (CC BY); later years are non-commercial.
 - Delivery: `tools/join.sh <name>` (master) then `tools/small.sh <name>` (two-pass copy under 400 MB).
+
+## Added in episode 3 (`projects/two-christmas-stories`) — start the next episode from this folder
+- `film/parts/common.js`: `two` (two pictures side by side), `doc` (real page with a marker), `medal`, `tree`, `stage` (figures from one set), `ghost` (fade a figure as one piece).
+- **Every card must be readable.** `node tools/cards.mjs` lists cards that are up too briefly; `film.js` brings a card up earlier in its shot, or holds it over the
+  cut. A name must never stay up over a picture of someone else: add it to the `NO` list in `film.js`, and look at `node tools/over.mjs` times.
+- `tools/more.py` searches Cleveland and Chicago for open pictures; `node tools/shots.mjs` counts how often each picture is used (limit two; recurring sets excepted).
+- `tools/big.sh "t1,t2"` shows a few frames large; `tools/peek.py key,key` shows pictures by key.

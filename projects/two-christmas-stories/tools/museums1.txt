@@ -1,0 +1,78 @@
+creche_king	Neapolitan crèche king
+creche_shep	Neapolitan crèche shepherd
+creche_angel	Neapolitan crèche angel
+creche_animal	crèche ox donkey
+creche_holy	crèche Virgin Mary Child Joseph figure
+creche_magi	creche figure procession of the magi
+nativity	Nativity
+adoshep	Adoration of the Shepherds
+adomagi	Adoration of the Magi
+magi_journey	Journey of the Magi
+annunc	Annunciation
+annshep	Annunciation to the Shepherds
+flight	Flight into Egypt
+restflight	Rest on the Flight into Egypt
+massacre	Massacre of the Innocents
+herod	Herod
+dreamjoseph	Dream of Joseph angel
+visitation	Visitation Mary Elizabeth
+zechariah	Zacharias angel Temple
+birthbaptist	Birth of Saint John the Baptist
+presentation	Presentation in the Temple
+simeon	Simeon Christ child
+anna	Anna the prophetess
+circum	Circumcision Christ
+stmatthew	Saint Matthew evangelist
+stluke	Saint Luke evangelist
+stmark	Saint Mark evangelist
+stjohn	Saint John evangelist writing
+stpaul	Saint Paul writing epistles
+evang	four evangelists gospel book
+jesse	Tree of Jesse
+ancestors	Ancestors of Christ
+abraham	Abraham
+david	King David harp
+solomon	King Solomon
+adam	Adam and Eve
+ruth	Ruth and Boaz
+tamar	Judah and Tamar
+rahab	Rahab spies
+bathsheba	Bathsheba
+augustus	Augustus emperor portrait marble
+romancoin	Augustus coin aureus
+romanrelief	Roman relief procession
+romantax	Roman tax collector
+papyrus	papyrus Greek letter Roman Egypt
+mummyport	Fayum mummy portrait
+moses	finding of Moses
+mosesphar	Moses Pharaoh
+exodus	Crossing of the Red Sea
+bushmoses	Moses burning bush
+isaiah	prophet Isaiah
+hosea	prophet Hosea
+jeremiah	prophet Jeremiah
+rachel	Rachel weeping
+hannah	Hannah Samuel temple
+francis	Saint Francis of Assisi
+quran	Qur'an folio Kufic
+quran2	Qur'an manuscript illuminated
+torah	Torah scroll
+hebrewbible	Hebrew Bible manuscript
+gospelbook	Gospel manuscript illuminated
+bethlehem	Bethlehem
+nazareth	Nazareth
+jerusalem	Jerusalem view
+egyptview	Egypt Nile view palm
+manger	manger stable cattle
+inn	inn
+lastsupper	Last Supper
+samaritan	Good Samaritan inn
+wedding	village wedding feast
+census	numbering at Bethlehem census
+josephus	Josephus Jewish War
+greatcomm	Christ appearing to the apostles
+handel	shepherds night
+bookofhours	Book of Hours nativity
+sarcoph	early Christian sarcophagus nativity
+datepalm	date palm
+nativityicon	Nativity icon cave
