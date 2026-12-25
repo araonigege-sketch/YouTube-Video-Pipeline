@@ -1,0 +1,35 @@
+// Part 12: Africa. Salt, gold, a map from Majorca, mud-brick towers, coral towns.
+import{common,PC,BC,GC,RC,SC_}from'./common.js';
+export default k=>{const{S,w,we,art,clip,relic,land,scene,line,rule,glow,grade,TC,K}=k,{X,W,H,E,pr,mix,ease,cl,rnd}=K,C=common(k),{T,name,word,num,note,quote,power,geo,tl,two,yrs,tag,doc,belief,lights}=C;
+const WA=['Nigeria','Niger','Mali','Senegal','Guinea','Burkina Faso','Mauritania','Gambia','Ghana','Ivory Coast','Côte d’Ivoire','Benin','Sierra Leone'];
+S(null,()=>clip('mudtown',{z:[1.02,1.14]}));
+S('Islam crossed the Sahara',()=>land('wld',[[0,0,24,3.0,-3,54],[1,0,24,2.8,3,53]],{ex:4,fog:[.10,.08,.07],tint:[1.0,.94,.84],routes:[[[[-4.3,31.3],[-4.9,27.5],[-4.0,23.0],[-3.2,19.5],[-3.0,16.8]],GC,{d:1.4}],[[[10.2,36.8],[9.5,33],[9.5,30.1],[9.8,24.5],[8.0,17.0],[0.0,16.3]],GC,{d:1.6}],[[[-4.3,31.3],[-9.5,27],[-10.4,20.5],[-8.0,15.8]],GC,{d:1.4,dash:1}]],labs:[['Sijilmasa',-4.3,31.3,w('Islam crossed',.1),46],['Tunis',10.2,36.8,w('Islam crossed',.3),46],['Timbuktu',-3.0,16.77,w('commercial networks',.2),52,'l'],['Gao',0.05,16.27,w('commercial networks',.5),44]]}));
+S('carrying gold, salt',()=>clip('camt',{z:[1.02,1.12],txt:[word('carrying gold','In some places',['gold, salt'],['and faith'],{px:120,t1:w('and other goods',.5)})]}));
+S('In some places, Muslim',()=>clip('gobar',{z:[1.02,1.1]}));
+S('An eleventh-century',()=>clip('cord',{z:[1.02,1.12],txt:[name('An eleventh-century','describes a','al-Bakri',['geographer in Córdoba,','writing in 1068'],{px:110,t1:w('describes a capital',.8)})]}));
+S('describes a capital',()=>power([[0,-6,16.5,3.6,-4,54],[1,-6.4,16.2,3.2,4,52]],{tile:'wafr',tint:[1.05,1.05,1.0],who:'ghana',yr:1060,sub:'the old Empire of Ghana',labs:[['Koumbi Saleh',-7.97,15.77,w('a capital',-.1),60]]}));
+// the capital in two settlements, one with mosques
+S('separate settlements',()=>scene((t,e,a,b)=>{const y=H*.76,c='#080503';X.fillStyle=c;X.fillRect(-50,y,W+100,H);const hut=(x,s)=>{X.beginPath();X.moveTo(x-60*s,y+4);X.lineTo(x-52*s,y-70*s);X.quadraticCurveTo(x,y-170*s,x+52*s,y-70*s);X.lineTo(x+60*s,y+4);X.fill()},box=(x,w_,h)=>{X.fillRect(x-w_/2,y-h,w_,h+6)},v=E(t,a+.1,a+.7),v2=E(t,w('including one',-.2),w('including one',.5));X.fillStyle=c;for(const[x,s]of[[.12,1],[.19,1.25],[.26,.9],[.33,1.1],[.155,.8],[.295,.75]])hut(W*x,s);X.fillStyle=c;for(const[x,q,h]of[[.62,150,110],[.69,190,150],[.78,170,120],[.86,150,100],[.92,130,130]])box(W*x,q,h);box(W*.74,64,280);for(let i=0;i<3;i++)X.fillRect(W*.74-52,y-250+i*70,104,8);glow(W*.225,y-60,300,'255,170,90',.45*v);glow(W*.76,y-80,mix(200,420,v2),'255,205,130',.35+.35*v2);X.fillStyle='#ffd28a';for(const x of[.61,.67,.71,.79,.87])X.fillRect(W*x,y-56,16,28);line('the king’s town',W*.225,H*.34,66,v,{al:'center',font:'Cz',col:GC});line('the Muslims’ town',W*.75,H*.24,66,v2,{al:'center',font:'Cz',col:BC})},{clip:'dusk',from:150,use:'ghana2',tint:'#c07a3a',ta:.35,motes:16,L:0,z:[1.04,1.12]}));
+S('Islamic commercial practices',()=>relic([{k:'astro2',h:2.7,p:[0,.2,0],ry:[-.4,.3]}],{th:'ochre',cam:[[0,-.3,1.7,6.0,0,1.5,0],[1,.3,1.8,4.9,0,1.55,0]]}));
+S('and information stretching',()=>art('mecca3',[.5,.45,1.1],[.5,.5,1.3],{}));
+S('Often it was rulers',()=>clip('emirs',{z:[1.02,1.12]}));
+S('while many rural',()=>clip('huts',{z:[1.02,1.1]}));
+S('In 1324, Mansa',()=>power([[0,14,21,5.2,-3,56],[1,15,21.5,5.0,3,55]],{tile:'emp',id:'m',pre:[{k:'mali',c:TC.rust,a:1}],routes:[[[[-8.0,12.6],[-3.4,15.6],[-3.0,19.5],[1.0,24.5],[9.5,29.5],[22,30.5],[31.23,30.05]],GC,{d:2.2}],[[[31.23,30.05],[34.4,29.2],[36.6,25.6],[39.83,21.42]],GC,{d:.9}]],labs:[['Mali',-8.0,12.6,w('emperor of Mali',-.4),58],['Cairo',31.23,30.05,w('began his',-.1),50],['Mecca',39.83,21.42,w('pilgrimage to',-.3),58]],txt:[{t0:w('In 1324',.0),t1:w('About fifty',-.1),kind:'num',big:'1324',small:['the pilgrimage of Mansa Musa'],px:110,x:120,y:170}]}));
+S('About fifty years',()=>art('catM',[.4,.5,1.05],[.55,.55,1.35],{txt:[name('Catalan Atlas','showed him','Catalan Atlas',['1375'],{px:96,t0:w('called the',-.1),t1:w('holding up',-.1)})]}));
+S('showed him on his',()=>art('catZ',[.5,.5,1.1],[.55,.45,1.6],{}));
+S('The gold is what',()=>art('catZ',[.6,.4,2.2],[.6,.4,2.6],{id:'g'}));
+S('But the real story',()=>art('djing',[.4,.5,1.05],[.6,.45,1.3],{txt:[note('But the real','Not every chapter',['the Djinguereber mosque, Timbuktu,','founded in the 1320s'],{y:770,t1:w('faith, scholarship',.0)})]}));
+S('a world of faith',()=>art('tim4',[.45,.45,1.1],[.6,.55,1.35],{txt:[note('a world of','Not every',['manuscripts of Timbuktu'],{y:790})]}));
+S('Not every chapter',()=>clip('camw',{z:[1.02,1.12]}));
+S('In 1804, the scholar',()=>power([[0,8,11.5,3.2,-4,52],[1,8,11.3,2.9,4,50]],{tile:'wafr',tint:[1.05,1.05,1.0],id:'s1',labs:[['Hausa cities',8.52,12.0,w('Hausa rulers',-.3),56],['Degel',5.2,13.3,w('In 1804',.3),46]],txt:[{t0:w('Usman dan',-.2),t1:w('The movement',-.1),kind:'name',big:'Usman dan Fodio',small:['scholar and preacher, 1804'],px:84,x:120,y:200}]}));
+S('The movement eventually',()=>power([[0,8,10.5,3.6,-4,52],[1,8.4,10.2,3.3,4,50]],{tile:'wafr',tint:[1.05,1.05,1.0],id:'s2',who:'sokoto',yr:1810,tag:0,labs:[['Sokoto',5.24,13.06,w('the Sokoto',-.1),62],['Kano',8.52,12.0,w('northern Nigeria',-.4),50]],txt:[{t0:w('the Sokoto',.0),t1:w('But by then',-.1),kind:'name',big:'Sokoto Caliphate',small:['19th century'],px:78,x:120,y:170}]}));
+S("what's now northern Nigeria",()=>clip('kano1',{z:[1.02,1.12]}));
+S('But by then',()=>tl({id:'w',a0:1000,a1:1900,step:100,marks:[[1068,'1068','a Muslim town in Ghana',w('But by then',.1),GC,1],[1324,'1324','Mansa Musa',w('for centuries',-.6),GC,1.9],[1804,'1804','the jihad',w('But by then',.1),PC,1]],span:[[1068,1804,'more than 700 years',w('present in parts',-.2),w('carried through',.2),BC,190]],dk:.7}));
+S('carried through trade',()=>relic([{k:'hausa',h:2.6,p:[0,.1,0],ry:[-.3,.25]}],{th:'indigo',cam:[[0,-.2,1.5,5.8,0,1.35,0],[1,.3,1.6,4.8,0,1.4,0]]}));
+S('And along the East',()=>land('wld',[[0,41,0,2.6,-4,54],[1,41,-3,2.2,4,52]],{ex:4,fog:[.05,.07,.10],tint:[.95,.95,.9],labs:[['Mogadishu',45.3,2.04,w('Swahili',-.4),44],['Mombasa',39.67,-4.05,w('Swahili',-.1),44],['Zanzibar',39.2,-6.16,w('trading towns',-.1),44],['Kilwa',39.5,-8.95,w('Kilwa',-.2),62]]}));
+S('became important centres',()=>art('kilB',[.5,.55,1.05],[.5,.45,1.35],{txt:[num('became important','with their','1572',['Kilwa, in a European print'],{px:110,y:240,t1:w('Muslim life',.4)})]}));
+S('with their own language',()=>clip('zanz',{z:[1.02,1.12]}));
+S('architecture and',()=>art('kil1',[.5,.5,1.05],[.5,.5,1.3],{txt:[note('architecture and','The faith arrived',['inside the Great Mosque of Kilwa'],{y:790})]}));
+S('The faith arrived',()=>clip('touba',{z:[1.0,1.08]}));
+S('Africans made it',()=>belief([[0,14,9,5.2,-4,62],[1,14,8,4.9,4,60]],{key:0,r:19,p:(t,i,lo,la)=>lo>-19&&lo<51.5&&la<18&&!(lo>43&&la>12.5)?E(t,w('Africans',-.2)+.5*rnd(i),w('Africans',.3)+.5*rnd(i)):.1}));
+};

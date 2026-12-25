@@ -1,0 +1,72 @@
+kaaba	Mecca Great Mosque view
+medina	Medina mosque view
+dalail	Dalail al-Khayrat
+quranleaf	Qur’an folio
+quranbif	Bifolium Qur’an Kufic
+mihrab	mihrab tile
+mosquelamp	mosque lamp
+dinar	dinar Umayyad
+dirham	dirham Arab-Sasanian
+coinis	Islamic gold coin
+heraclius	Heraclius coin solidus
+byzcoin	Byzantine solidus
+byzjewel	Byzantine silver 7th century
+byzmosaic	Byzantine mosaic floor
+byzcross	Byzantine cross
+coptic	Coptic textile
+copticpaint	Coptic icon
+sasking	Sasanian king plate
+sasanian	Sasanian
+khosrow	Khusrau coin
+shahnama	Shahnama battle
+shahnama2	Shahnameh Rustam Sa’d Qadisiyya
+armor	Turkish armor helmet mail
+sword	Islamic sword saber
+camelart	camel caravan
+camelfig	camel figure
+papyrus	papyrus Arabic document
+papgreek	papyrus Greek letter
+astrolabe	astrolabe
+scholars	Islamic scholars manuscript
+maqamat	Arabic manuscript illustrated physician Dioscorides
+calligraphy	Arabic calligraphy
+orientmarket	Cairo bazaar market
+orientmosque	mosque Cairo painting
+desertpaint	Arab encampment desert
+mughal	Mughal emperor
+mughalcourt	Akbar
+jahangir	Jahangir
+delhi	Delhi Qutb Minar
+bengal	Bengal
+riceasia	rice planting
+java	Java batik
+indonesia	Sumatra textile
+junk	ship Indian Ocean boat
+mali	Mali Djenne
+mansa	Mali equestrian
+hausa	Hausa Nigeria
+swahili	Swahili Kenya
+ottoman	Ottoman sultan
+ottomanship	Ottoman Istanbul
+iznik	Iznik tile
+samarkand	Samarkand
+timurid	Timurid manuscript
+mongol	Mongol
+ilkhan	Ilkhanid
+baghdad	Baghdad
+sufi	Sufi dervish
+dervish	dervishes dancing
+market	scales weights balance
+alhambra	Alhambra
+spainis	Hispano-Moresque
+prayerrug	prayer rug
+penbox	pen box inkwell
+fatimid	Fatimid
+syriac	Syriac manuscript
+ethiop	Ethiopian manuscript gospel
+boxers	boxing match
+horsearab	Arab horsemen
+damascus	Damascus
+jerusalem	Dome of the Rock Jerusalem
+nishapur	Nishapur bowl
+ivory	Umayyad ivory

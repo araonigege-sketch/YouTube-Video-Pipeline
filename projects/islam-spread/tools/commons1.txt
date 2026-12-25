@@ -1,0 +1,50 @@
+perf558	PERF 558 papyrus
+perf	Arabic papyrus 643 sheep receipt
+abdmalik	Abd al-Malik dinar
+arabsas	Arab-Sasanian coin
+arabbyz	Arab-Byzantine coin
+medinaold	Medina Prophet Mosque 1880s photograph Sadiq Bey
+meccaold	Mecca Kaaba 1880s photograph
+yarmouk	Yarmouk River valley
+yarmuk2	Category:Battle of Yarmouk
+qadis	Battle of al-Qadisiyyah manuscript
+nahavand	Nahavand Iran
+merv	Merv ruins Sultan Kala
+ctesiphon	Taq Kasra
+chalced	Council of Chalcedon Surikov
+fustat	Fustat ruins
+amr	Amr ibn al-As mosque
+kufa	Great Mosque of Kufa
+basra	Basra old photograph
+catalan	Catalan Atlas Mansa Musa
+catalan2	Category:Catalan Atlas
+pasai	Malik al-Salih gravestone Samudera Pasai
+pasai2	Category:Samudera Pasai Sultanate
+demak	Demak Great Mosque
+kumbi	Koumbi Saleh
+timbuktu	Timbuktu manuscripts
+djenne	Great Mosque of Djenné
+sankore	Sankore mosque
+sokoto	Sokoto Caliphate
+fodio	Usman dan Fodio
+kilwa	Kilwa Kisiwani Great Mosque
+kilwa2	Kilwa Braun Hogenberg
+swahili	Lamu old town
+siege1258	Siege of Baghdad 1258
+ghazan	Ghazan conversion Islam
+ghazan2	Category:Ghazan
+jami	Jami al-tawarikh
+maqship	Maqamat al-Hariri ship Wasiti
+maqam	Maqamat al-Hariri Wasiti library
+samanid	Samanid Mausoleum
+bukhara	Kalyan minaret Bukhara
+registan	Registan Samarkand
+karakhanid	Karakhanid
+umayyad	Umayyad Mosque Damascus
+domerock	Dome of the Rock
+koutoubia	Koutoubia Mosque
+tinmel	Tinmel Mosque
+maimon	Maimonides autograph
+maimon2	Maimonides statue Cordoba
+benezra	Ben Ezra Synagogue
+geniza	Cairo Geniza

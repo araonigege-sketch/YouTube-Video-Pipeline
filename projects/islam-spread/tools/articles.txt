@@ -1,0 +1,120 @@
+perf	PERF 558
+perf	Category:PERF 558
+coins	Gold dinar
+coins	Abd al-Malik ibn Marwan
+coins	Category:Coins of Abd al-Malik ibn Marwan
+coins	Arab-Sasanian coinage
+coins	Category:Arab-Byzantine coins
+coins	Umayyad coinage reform
+mecca	Category:Mecca in the 1880s
+mecca	Great Mosque of Mecca
+mecca	Kaaba
+medina	Prophet's Mosque
+yar	Battle of the Yarmuk
+yar	Yarmouk River
+qad	Battle of al-Qadisiyyah
+nah	Battle of Nahavand
+yaz	Yazdegerd III
+merv	Merv
+ctes	Taq Kasra
+her	Heraclius
+khos	Khosrow II
+bswar	Byzantine–Sasanian War of 602–628
+chal	Council of Chalcedon
+fus	Fustat
+fus	Mosque of Amr ibn al-As
+kufa	Great Mosque of Kufa
+bas	Basra
+cat	Catalan Atlas
+cat	Mansa Musa
+cat	Category:Catalan Atlas
+pas	Samudera Pasai Sultanate
+pas	Category:Malikussaleh
+pas	Al-Salih of Samudera Pasai
+dem	Demak Great Mosque
+kum	Koumbi Saleh
+kum	Ghana Empire
+tim	Timbuktu Manuscripts
+tim	Timbuktu
+dje	Great Mosque of Djenné
+tim	Sankoré Madrasah
+sok	Sokoto Caliphate
+sok	Usman dan Fodio
+kil	Kilwa Kisiwani
+kil	Great Mosque of Kilwa
+swa	Swahili coast
+bag	Siege of Baghdad (1258)
+gha	Ghazan
+jam	Jami al-tawarikh
+maq	Maqamat al-Hariri
+maq	Yahya ibn Mahmud al-Wasiti
+sam	Samanid Mausoleum
+buk	Po-i-Kalyan
+reg	Registan
+kar	Kara-Khanid Khanate
+umm	Umayyad Mosque
+dom	Dome of the Rock
+kou	Kutubiyya Mosque
+tin	Tinmal Mosque
+alm	Almohad Caliphate
+mai	Maimonides
+gen	Cairo Geniza
+ben	Ben Ezra Synagogue
+rel	Partition of Bengal (1947)
+rel	Islam in South Asia
+qut	Qutb Minar
+bge	Sixty Dome Mosque
+bge	Bengal Sultanate
+adi	Adina Mosque
+sun	Sundarbans
+ric	Agriculture in Bangladesh
+stc	Saint Catherine's Monastery
+stc	Ashtiname of Muhammad
+syr	Church of the East
+syr	Ishoʿyahb III
+han	Hanging Church
+cop	Copts
+cop	Coptic Orthodox Church
+tal	Battle of Talas
+poi	Battle of Tours
+tar	Tariq ibn Ziyad
+cor	Mosque–Cathedral of Córdoba
+kai	Great Mosque of Kairouan
+sam2	Great Mosque of Samarra
+del	Delhi Sultanate
+dho	Dhow
+sal	Trans-Saharan trade
+sal	Azalai
+idr	Tabula Rogeriana
+ibn	Ibn Hawqal
+sul	Süleymaniye Mosque
+ott	Ottoman Empire
+ist	Istiqlal Mosque, Jakarta
+ban	Baiturrahman Grand Mosque
+nik	John of Nikiû
+umr	Umar II
+mad	Hegra (Mada'in Salih)
+hij	Hijrah
+haj	Hajj
+yem	Yemenite Jews
+zor	Zoroastrianism in Iran
+mev	Mevlevi Order
+kuf	Kufic
+bir	Birmingham Quran manuscript
+wis	House of Wisdom
+ind	Indian Ocean trade
+nab	Nabataean Kingdom
+bul	Biographical dictionary
+ara	Pre-Islamic Arabia
+gho	Ghassanids
+lak	Lakhmid kingdom
+rid	Ridda Wars
+ilk	Ilkhanate
+indo	Islam in Indonesia
+afr	Islam in Africa
+wal	Wali Sanga
+tan	Kilwa Sultanate
+mal	Mali Empire
+muh	Mughal Empire
+sin	Sinan
+egy	Muslim conquest of Egypt

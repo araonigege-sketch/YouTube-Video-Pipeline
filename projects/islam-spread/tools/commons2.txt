@@ -1,0 +1,45 @@
+relig1909	Prevailing religions 1909 Imperial Gazetteer India
+qutb	Qutb Minar
+bagerhat	Sixty Dome Mosque
+bengalrice	Bangladesh rice planting
+sundar	Sundarbans river
+rennell	Rennell map Bengal
+adina	Adina Mosque
+stcath	Saint Catherine Monastery Sinai
+ashtiname	Ashtiname of Muhammad
+syrlet	Syriac manuscript
+hangchurch	Hanging Church Cairo
+coptmon	Coptic monastery Egypt
+talas	Talas river
+talasb	Battle of Talas
+poitiers	Battle of Poitiers 732
+taqb	Tariq Gibraltar
+cordoba	Mosque Cathedral of Cordoba interior
+kairouan	Great Mosque of Kairouan
+samarra	Malwiya minaret Samarra
+delhisult	Delhi Sultanate
+dhow	Dhow sailing Zanzibar
+saltcar	salt caravan Sahara
+ghanaemp	al-Bakri manuscript
+idrisi	Tabula Rogeriana
+oldmapwor	Ibn Hawqal map
+suleym	Süleymaniye Mosque
+istiqlal	Istiqlal Mosque Jakarta prayer
+demakint	Baiturrahman Grand Mosque
+biodict	Arabic biographical dictionary manuscript
+ibnkhal	Ibn Khallikan manuscript
+dhahabi	manuscript Arabic colophon isnad
+nikiu	John of Nikiu
+heraclcoin	Heraclius solidus
+khosrow	Khosrow II coin
+umar2	Umar II coin
+ummap	Umayyad
+madain	Mada'in Saleh
+hijaz	Hejaz mountains
+meccapan	Mecca panorama 1845
+yemenj	Yemenite Jews
+zoroas	Fire temple Iran
+tekke	Mevlevi whirling dervishes
+qurkuf	Kufic Quran
+birmq	Birmingham Quran manuscript
+ibnbatt	Hajj caravan

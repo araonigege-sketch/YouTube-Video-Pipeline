@@ -108,3 +108,14 @@ No burned-in subtitles; supply an .srt for YouTube captions instead. Never repea
 4. **Footage: Pexels as well as Pixabay.** Search with vidIQ `vidiq_find_broll` (1 credit, 4 clips, orientation `landscape`; the owner approved the searches), then
    `python -m pipeline.broll pexels ...` to register, compare and fetch. Look at the preview first, 1080p or better only. Credit the photographers in the description.
    The channel's no-AI rule stands: vidIQ is only for searching stock, never for generating.
+
+## Added in episode 4 (`projects/islam-spread`) — start the next episode from this folder
+- **Territory maps:** `power(cam,{yr,byz,sas,labs,routes})` grows or shrinks an empire by year with a glowing front; `belief(cam,{p})` lights one dot per million believers
+  (`tools/dots.py`, `film/dots.json`). Territories are built by `tools/realm.py`. For a slow change (a few years) fix `yr` or the front glows too strongly.
+- **Living places:** `town` (windows light up as people convert), `harbour`, `gate`, `ring` (shadows on a fire-lit wall), `tl` (timeline with spans), `geo` (geometric pattern for scripture).
+- **Faith subjects:** no picture of Muhammad, his family or companions; no figures for the prophets in a passage on Muslim belief. A scripture page is never labelled with a verse it does not
+  show: put the verse on the pattern background, with its number.
+- Date every painting from its file page before captioning it (the "1258" siege of Baghdad was painted in the 1430s). African bronzes and carvings are often unclothed: check them.
+- Captions that name a picture (small text low in the frame) leave with that picture; `film.js` does this by itself. Look for brand names in stock footage.
+- Wikimedia: ask for the 1,920 px version; when it answers 429 with `retry-after: 1`, that size is refused for the file, so ask for the original. Honour 600 s waits.
+- Render only what is ready: `SKIP='34|35' tools/render.sh 4`.
