@@ -190,7 +190,6 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | giza | Ludovic Delot | https://www.pexels.com/video/stunning-sunset-over-great-pyramid-of-giza-41326884/ |
 | gobar | Sadiq Hashim | https://www.pexels.com/video/ancient-mud-tower-in-african-village-39628588/ |
 | gong | Joko_Narimo | https://pixabay.com/videos/id-146052/ |
-| gran | Werner Pfennig | https://www.pexels.com/video/grandmother-giving-cookies-to-her-grandchild-6482699/ |
 | gur | nicedy85 | https://pixabay.com/videos/id-80965/ |
 | horses | Turkuphoto | https://pixabay.com/videos/id-386858/ |
 | hour2 | Joe_hackney | https://pixabay.com/videos/id-113733/ |
