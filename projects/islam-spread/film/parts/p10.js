@@ -27,7 +27,7 @@ S('If conquest alone',()=>power([[0,80,21.5,6.4,-4,54],[1,80,22,6.0,4,52]],{tile
 S("It doesn't. Much",()=>power([[0,80,22,6.2,4,52],[1,80,22.5,5.8,-2,52]],{tile:'ind',id:'x',tag:0,who:'mughal',yr:1690,ca:.55,over:(t,pj,a)=>{lights(t,pj,(t,i,lo,la,n)=>IN.includes(n)?E(t,a+.2+.5*rnd(i),a+.8+.5*rnd(i)):0,{r:20});tag(t,'2020','where Muslims live, over the old empire',120,170,E(t,a+.1,a+.6),BC,100)}}));
 S('Much of India remained',()=>clip('var2',{z:[1.02,1.1]}));
 S('including regions around',()=>clip('taj',{z:[1.02,1.12]}));
-S("Instead, some of South",()=>power([[0,79.5,25,4.5,0,50],[1,79.8,25.3,4.2,0,50]],{tile:'ind',id:'y',tag:0,who:'mughal',yr:1690,ca:.32,labs:[['western Punjab',72.4,30.8,w('western Punjab',-.3),62,'d'],['eastern Bengal',90.4,24.2,w('eastern Bengal',-.3),62,'d'],['Delhi',77.2,28.6,w('further from',-.3),46]],over:(t,pj,a)=>lights(t,pj,(t,i,lo,la,n)=>IN.includes(n)?((lo<74.6||lo>88)?1:.28):0,{r:19,a:.7})}));
+S("Instead, some of South",()=>power([[0,79.5,25,4.5,0,50],[1,79.8,25.3,4.2,0,50]],{tile:'ind',id:'y',tag:0,who:'mughal',yr:1690,ca:.32,labs:[['western Punjab',72.4,30.8,w('western Punjab',-.3),62,'d'],['eastern Bengal',90.4,24.2,w('eastern Bengal',-.3),62,'d'],['Delhi',77.2,28.6,w('further from',-.3),46]],plate:.7,under:(t,pj,a)=>lights(t,pj,(t,i,lo,la,n)=>IN.includes(n)?((lo<74.6||lo>88)?1:.28):0,{r:19,a:.7})}));
 S('in regions such as',()=>doc('gaz',[[930,700,.98],[930,660,1.06]],{id:'g',r0:.0,r1:.0,txt:[note('in regions such','And to understand',['Where Muslims lived, 1901: darkest in the west and the far east','the Imperial Gazetteer of India, 1909'],{y:120,sd:'t',sa:.8})]}));
 S('And to understand why',()=>clip('bangb',{z:[1.02,1.12]}));
 S('historians have had',()=>art('beng1',[.35,.5,1.1],[.6,.5,1.35],{}));
