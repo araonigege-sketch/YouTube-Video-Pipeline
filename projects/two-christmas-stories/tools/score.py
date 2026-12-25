@@ -8,7 +8,8 @@ CUES=[('Crypto',0,29,0,1),('River of Io',26.8,91,4,0),('Darkest Child',89,206,0,
  ('Suonatore di Liuto',354.8,455.5,0,0),('Silent Night',453,488.5,2,0),('Hidden Past',486.3,629.5,2,0),('Dreams Become Real',627.3,745.5,4,0),('Minstrel Guild',743.2,785.5,2,-1),
  ('Bittersweet',783.2,829,4,0),('Midnight Tale',826.8,901.5,2,0),('Lachaim',899.6,919,2,1),('Anguish',916.6,955,3,0),('Rites',952.8,1036,3,0),('Ascending the Vale',1033.8,1073,4,0),
  ('Evening Fall (Harp)',1070.8,1118.5,3,0),('Sovereign',1116.2,1161,5,0),('Bathed in the Light',1158.6,1215,4,0),('Meditation Impromptu 01',1212.8,1312.5,3,0),('Drone in D',1310.4,1364,20,0),
- ('Immersed',1361.8,1406,8,0),('At Rest',1403.8,1502.5,3,0),('Silent Night',1499.6,DUR,37,1)]
+  ('Immersed',1361.8,1406,8,0),('At Rest',1403.8,1502.5,3,0),('Silent Night',1499.6,DUR,37,1)]
+CUES=[(t,a+.36*(a>730),b+.36*(b>730 and b!=DUR),o,l) for t,a,b,o,l in CUES]   # the re-recorded sentence at 12:06 is .36 s longer
 def load(t):
     x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',str(R/f'media/music/{t}.mp3'),'-ar',str(SR),'-ac','2','-f','f32le','-'],capture_output=True,check=True).stdout,'<f4').reshape(-1,2)
     h=SR//10; m=len(x)//h; e=np.sqrt((x[:m*h].reshape(m,h*2)**2).mean(1))+1e-5; k=np.hanning(91); k/=k.sum(); s=np.sqrt(np.convolve(np.pad(e**2,45,'edge'),k,'valid')); ref=np.sqrt(np.median(e**2)); g=np.clip((ref/s)**.65,.35,4)
