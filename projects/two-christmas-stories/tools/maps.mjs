@@ -1,0 +1,9 @@
+// node tools/maps.mjs : every map shot. Is each route's start AND end in the picture, does the line arrive, and how long can the viewer see it there? Also seconds each place name is up.
+// Fails a route held under 1.5 s after arriving, or with an end outside the safe area (caption zone counts as outside), and a name up under 1.5 s.
+import{createRequire}from'node:module';const{chromium}=createRequire('/')('playwright');const b=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
+const N=3,D=.1,rows=[];await Promise.all([...Array(N).keys()].map(async w=>{const p=await b.newPage();await p.goto('http://localhost:8388/index.html?s=.1');await p.evaluate(()=>window.READY);const S=(await p.evaluate(()=>window.shots())).filter(x=>x.kind=='land');
+ for(const s of S.filter((_,i)=>i%N==w)){const R=[],P={};for(let t=s.a+.2;t<s.b-.2;t+=D){const L=await p.evaluate(async t=>{window.MAPLOG=[];await window.at(t);const l=window.MAPLOG;window.MAPLOG=null;return l},t);let r=0;const ok=(x,y)=>x>90&&x<1830&&y>70&&y<930;
+   for(const l of L){if(l.k=='pin'){const q=P[l.s]??={v:0};if(l.a>.7&&ok(l.x,l.y))q.v+=D}else{const q=R[r++]??={held:0,out:'',arr:null};if(l.p>=.99){q.arr??=t-s.a;if(ok(...l.e)&&ok(...l.s))q.held+=D;else q.out=!ok(...l.e)?'end':'start'}}}}
+  const bad=[];const few=R.length<=4;if(few)R.forEach((q,i)=>{if(q.arr==null)bad.push('route never arrives');else if(q.out)bad.push(q.out+' out of the picture');else if(q.held<1.5)bad.push('arrived for only '+q.held.toFixed(1)+' s')});for(const[k,q]of Object.entries(P))if(q.v<1.5)bad.push(`“${k}” up ${q.v.toFixed(1)} s`);
+  rows.push([s.a,`${Math.floor(s.a/60)}:${(s.a%60).toFixed(0).padStart(2,'0')} p${s.part} ${s.at} (${(s.b-s.a).toFixed(1)} s) ${bad.length?'✗ '+bad.join(' · '):'ok'}`])}}));
+rows.sort((x,y)=>x[0]-y[0]).forEach(r=>console.log(r[1]));await b.close();

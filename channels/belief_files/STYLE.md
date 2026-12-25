@@ -95,3 +95,16 @@ No burned-in subtitles; supply an .srt for YouTube captions instead. Never repea
   cut. A name must never stay up over a picture of someone else: add it to the `NO` list in `film.js`, and look at `node tools/over.mjs` times.
 - `tools/more.py` searches Cleveland and Chicago for open pictures; `node tools/shots.mjs` counts how often each picture is used (limit two; recurring sets excepted).
 - `tools/big.sh "t1,t2"` shows a few frames large; `tools/peek.py key,key` shows pictures by key.
+
+## Owner's notes after episode 3 (2026-12-25) — apply to every new episode
+1. **Maps: both ends of a journey must be seen, and stay up.** Use `land(k, cam, {routes:[[points,colour]], labs:[...]})` in `film/kit.js`: the camera frames every
+   named place and both ends of each route for the whole shot, the line arrives early and holds at least 1.5 s, and names come up in time to be read. Give a journey map
+   3 s or more (start it earlier with the last argument of `S`). `node tools/maps.mjs` must print `ok` for every map. Use a map tile wider than the route
+   (`lvw` covers Egypt to Galilee) so the edge of the map never shows. Add new ones in `tools/land.py`.
+2. **No nudity, even in art.** No bare bodies, breasts or buttocks, no unclothed infants or cherubs, in paintings, prints, statues or embroidery. Choose clothed or swaddled
+   versions first; crop only when nothing is left at either end of the pan. Subjects to watch: Massacre of the Innocents, Adam and Eve, Bathsheba, Eve, the Christ child, baby Moses,
+   putti around prophets, sibyls, Greek and Roman statues. Run `tools/modest.py`, look at every sheet before the full render.
+3. **New pictures and footage in each episode when possible.** A few repeats are fine, not a habit: `tools/fresh.py` lists them.
+4. **Footage: Pexels as well as Pixabay.** Search with vidIQ `vidiq_find_broll` (1 credit, 4 clips, orientation `landscape`; the owner approved the searches), then
+   `python -m pipeline.broll pexels ...` to register, compare and fetch. Look at the preview first, 1080p or better only. Credit the photographers in the description.
+   The channel's no-AI rule stands: vidIQ is only for searching stock, never for generating.

@@ -9,7 +9,7 @@ S('And many of the',()=>relic([{k:'cman',h:2.7,p:[-2.0,0,0],ry:[0,.4]},{k:'cking
 S('Other differences are',()=>clip('ruins',{from:200,z:[1.06,1.18],dim:.7}));
 S("The census doesn't",()=>gap({id:9,h:1,q:1,g:w('reign on',-.2),gl:'still a gap',tl:1,clip:'columns',from:240}));
 S('Attempts to combine',()=>tree({id:20,g:{adam:1,trunk:1,mat:1,luk:1,jes:1},n:{abra:1,david:1,sol:1,nat:1,jac:1,heli:1,jos:1,jes:1},cam:[[.62,.56,1.35],[.5,.56,1.08]]}));
-S('and the journeys to',()=>land('jud',[[0,35.05,32.25,5.4,-8,56],[1,35.15,32.22,5.3,4,50]],{ex:2,over:(t,pj,a)=>{road(t,pj,R1,E(t,a,a+1.4),LC);road(t,pj,[[34.0,31.12],[34.55,31.45],[34.92,31.95],[35.08,32.35],PL.naz],E(t,a+.5,a+2.2),MC)},labs:[['Nazareth',35.297,32.702,w('and the journeys',.1),52],['Bethlehem',35.202,31.705,w('and the journeys',.2),48]]}));
+S('and the journeys to',()=>land('lvw',[[0,35.05,32.25,1.69,-8,56],[1,35.15,32.22,1.66,4,50]],{ex:2,routes:[[R1,LC],[[[34.0,31.12],[34.55,31.45],[34.92,31.95],[35.08,32.35],PL.naz],MC]],labs:[['Nazareth',35.297,32.702,w('and the journeys',.1),52],['Bethlehem',35.202,31.705,w('and the journeys',.2),48]]}));
 S('And even Bethlehem',()=>art('jbeth2',[.35,.36,1.2],[.55,.30,1.35],{L:[0,-.1,1.2,.6]}));
 S('But the clearest',()=>relic([{k:'mat3',h:3.0,p:[-1.35,0,0],ry:[.1,.3]},{k:'luk3',h:3.0,p:[1.35,0,0],ry:[-.1,-.3]}],{th:'saffron',cam:[[0,-.3,1.8,7.2,0,1.55,0],[1,.3,1.8,5.8,0,1.6,0]]}));
 S('Matthew introduces Jesus',()=>art('magi6',[.55,.42,1.3],[.48,.40,1.6],{L:[0,-.1,1.1,.75],txt:[{t0:w('the promised king',-.1),t1:w('whose life connects',.2),kind:'verdict',small:['Matthew'],big:['the promised king'],px:92,x:120,y:760,sd:'l'}]}));

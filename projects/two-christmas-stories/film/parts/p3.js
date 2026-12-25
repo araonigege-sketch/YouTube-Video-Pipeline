@@ -15,7 +15,7 @@ S('Mary sings',()=>art('visit3',[.42,.35,1.15],[.42,.40,1.5],{L:[0,-.1,1.2,.6]})
 S("In Luke, this is Mary's",()=>stage({only:['mary','joseph'],pos:{mary:[-.75,0,.3],joseph:[1.35,0,-.4]},th:'lapis',star:0,dim:(q,t)=>q=='joseph'?1-.72*E(t,w('Mary’s story',-.2),w('the way',.3)):1.1,cam:[[0,.5,1.5,6.0,0,1.05,0],[1,-.6,1.5,4.6,-.5,1.0,0]]}));
 S('Then a decree',()=>relic([{k:'augaur',h:2.9,p:[1.15,.05,0],ry:[-.55,.3],rz:.10}],{th:'night',cam:[[0,-.2,1.6,6.4,.1,1.5,0],[1,.2,1.6,5.2,.2,1.5,0]],txt:[name('Augustus','orders a census','Augustus',['on his own','gold coin'],{px:110,t1:w('orders a census',.3)})]}));
 S('orders a census',()=>relic([{k:'pap1',h:3.2,p:[1.2,0,0],ry:[-.4,.25],rz:.06}],{th:'soil',cam:[[0,-.1,1.7,6.2,.1,1.6,0],[1,.2,1.8,5.2,.3,1.7,0]],txt:[word('census','so Joseph','census',['an official count of','people and property'],{px:140})]}));
-S('so Joseph takes',()=>land('jud',[[0,35.18,32.30,4.84,8,54],[1,35.20,32.02,4.40,-6,48]],{ex:2,over:(t,pj,a)=>road(t,pj,R1,E(t,a+.1,a+2.8),LC),labs:[['Nazareth',35.297,32.702,w('so Joseph',.1),50],['Bethlehem',35.202,31.705,w('to Bethlehem',-.1),54]]}));
+S('so Joseph takes',()=>land('lvw',[[0,35.18,32.3,1.51,8,54],[1,35.2,32.02,1.38,-6,48]],{ex:2,routes:[[R1,LC]],labs:[['Nazareth',35.297,32.702,w('so Joseph',.1),50],['Bethlehem',35.202,31.705,w('to Bethlehem',-.1),54]]}));
 S("because he's descended",()=>art('david4',[.5,.45,1.05],[.48,.50,1.35],{L:[0,-.1,1.2,.6],txt:[{t0:w('King David',-.2),t1:w('And there',.1),kind:'name',big:'King David',small:['Israel’s great king,','born in Bethlehem'],px:92,x:120,y:400}]}));
 S('And there',()=>art('jbeth2',[.55,.40,1.1],[.48,.30,1.4],{L:[0,-.1,1.2,.6]}),.3);
 S('She gave birth',()=>art('nat6',[.5,.66,1.35],[.5,.62,1.15],{dim:.5,L:[0,.1,1.2,.7],txt:[quote('She gave birth',w('and laid him',.05),['She gave birth to her firstborn son.','She wrapped him snugly','in strips of cloth …'],'Luke 2:7',{x:300,y:370,sd:0,px:84})]}));
@@ -44,7 +44,7 @@ let LT;const list=()=>{LT=LT||[IT.map(q=>w(q[1],-.05)),w("That's a lot",-.1)];co
 S('counted eleven',()=>art('nat2',[.5,.5,1.05],[.5,.55,1.25],{dim:.9,txt:[num('eleven','Both name','11',['points of agreement'],{px:260,t1:w('Both name',-.15)})]}));
 S('Both name the',()=>art('nat2',[.62,.6,1.35],[.66,.58,1.6],{dim:.85,over:(()=>{const f=list();return t=>f(t)})()}),.2);
 S('Both say Joseph was',()=>art('jpr1',[.70,.38,1.0],[.70,.40,1.12],{dim:.7,over:(()=>{const f=(()=>{return list()})();return t=>f(t)})()}));
-S('Both put the birth',()=>land('jud',[[0,35.6,32.15,6.88,0,60],[1,35.55,32.2,6.05,4,56]],{ex:2,dim:.8,labs:[['Bethlehem',35.202,31.705,w('Bethlehem',-.1),46],['Nazareth',35.297,32.702,w('Nazareth',-.1),46]],over:(()=>{const f=list();return t=>f(t)})()}));
+S('Both put the birth',()=>land('jud',[[0,35.6,32.15,6.88,0,60],[1,35.55,32.2,6.05,4,56]],{zone:[960,110,1800,890],ex:2,dim:.8,labs:[['Bethlehem',35.202,31.705,w('Bethlehem',-.1),46],['Nazareth',35.297,32.702,w('Nazareth',-.1),46]],over:(()=>{const f=list();return t=>f(t)})()}));
 S("That's a lot of common",()=>art('nat9',[.45,.45,1.2],[.55,.48,1.5],{L:[.0,.0,.9,.9],dim:1.5}));
 S("Maybe the differences",()=>two(['mat7',.5,.38,1.05],['luk7',.40,.58,1.5],{use:'t3'}));
 S('Maybe some of them',()=>relic([{k:'cpiper',h:2.9,p:[-1.3,0,0]},{k:'cox',h:1.6,p:[1.2,0,.1]}],{th:'lime',cam:[[0,-.3,1.5,6.6,0,1.3,0],[1,.4,1.5,5.8,0,1.3,0]]}));

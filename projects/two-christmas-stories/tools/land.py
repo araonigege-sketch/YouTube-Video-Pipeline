@@ -5,7 +5,7 @@ from concurrent.futures import ThreadPoolExecutor
 from PIL import Image,ImageFilter
 from scipy import ndimage as nd
 R=Path(__file__).resolve().parents[1]; O=R/'film/img'; O.mkdir(exist_ok=True)
-B=dict(jud=(33.7,30.95,36.7,33.35,10,12),med=(8,27,42,45,6,7),lev=(33.2,30.8,36.8,33.8,9,10),ind=(62,4,94,38,6,8),mes=(40,28.5,51,37.5,7,8),egy=(27,24,36,32.5,7,8),tur=(35.5,35,42,39.5,8,9),aus=(108,-46,157,-8,6,6),vic=(140.6,-39.3,144.4,-36.8,9,10),nga=(0.5,3.5,11,12,7,8),ira=(43,24,64,41,6,7),jap=(127,30,146,46,6,7),zaf=(22,-31,34,-22,7,8),old=(-12,-42,156,58,3,4))
+B=dict(lvw=(30.4,28.6,40.0,35.8,9,10),jud=(33.7,30.95,36.7,33.35,10,12),med=(8,27,42,45,6,7),lev=(33.2,30.8,36.8,33.8,9,10),ind=(62,4,94,38,6,8),mes=(40,28.5,51,37.5,7,8),egy=(27,24,36,32.5,7,8),tur=(35.5,35,42,39.5,8,9),aus=(108,-46,157,-8,6,6),vic=(140.6,-39.3,144.4,-36.8,9,10),nga=(0.5,3.5,11,12,7,8),ira=(43,24,64,41,6,7),jap=(127,30,146,46,6,7),zaf=(22,-31,34,-22,7,8),old=(-12,-42,156,58,3,4))
 def xy(lo,la,z): n=2**z; return (lo+180)/360*n,(1-math.asinh(math.tan(math.radians(la)))/math.pi)/2*n
 def get(u):
     for k in range(5):
@@ -22,7 +22,7 @@ def shade(z,k,az,al): gy,gx=np.gradient(z*k); s=np.arctan(np.hypot(gx,gy)); a=np
 def one(k):
     if (O/f'land_{k}_h.png').exists(): return
     *b,dz,iz=B[k]; dem=np.asarray(mosaic('https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png',dz,b),float); h=dem[...,0]*256+dem[...,1]+dem[...,2]/256-32768
-    im=mosaic('https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg',iz,b); f=min(1,(5600 if k=='jud' else 3800)/max(im.size)); im=im.resize((round(im.width*f),round(im.height*f)),Image.LANCZOS); W,H=im.size
+    im=mosaic('https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg',iz,b); f=min(1,(7600 if k=='lvw' else 5600 if k=='jud' else 3800)/max(im.size)); im=im.resize((round(im.width*f),round(im.height*f)),Image.LANCZOS); W,H=im.size
     hh=np.asarray(Image.fromarray(h.astype('f4')).resize((W,H),Image.BICUBIC)); px=(b[2]-b[0])*111000*math.cos(math.radians((b[1]+b[3])/2))/W; ex=min(9,max(1.2,px/130))
     sat=np.asarray(im,'f4')/255; sh=shade(nd.gaussian_filter(hh,1),ex/px,math.radians(140),math.radians(38)); sh2=shade(nd.gaussian_filter(hh,6),ex*1.6/px,math.radians(140),math.radians(38)); l=(.30+1.05*sh+.35*(sh2-.6))[...,None]
     g=sat.mean(2,keepdims=True); c=np.clip(g+(sat-g)*1.18,0,1)**.88*np.array([1.05,.985,.90])*l*1.0; c=np.where(c>.62,.62+.36*(1-np.exp(-(c-.62)/.36)),c); dep=np.clip(-hh/4500,0,1)[...,None]**.5; bs=shade(nd.gaussian_filter(np.minimum(hh,0),3),ex*.8/px,math.radians(140),math.radians(45))[...,None]
@@ -31,6 +31,6 @@ def one(k):
     if k=='aus': # keep land-coloured sea floor to 150 m so the drowned plain can be shown dry
         shelf=np.clip((hh+150)/20,0,1)[...,None]*(hh<=0)[...,None]; dry=np.array([.52,.40,.25])*(.35+1.0*sh[...,None]); s=s*(1-shelf)+dry*shelf
     c=c*(1-m)+s*m; Image.fromarray((np.clip(c,0,1)*255).astype('uint8')).save(O/f'land_{k}.jpg',quality=92)
-    w=1152 if k=='aus' else 768; hs=np.asarray(Image.fromarray(nd.gaussian_filter(hh,max(1,W/w/2)).astype('f4')).resize((w,round(w*H/W)),Image.BILINEAR)); v=np.clip(hs+11000,0,65535).astype('u2'); Image.fromarray(np.dstack([v>>8,v&255,v*0]).astype('uint8')).save(O/f'land_{k}_h.png')
+    w=1152 if k in('aus','lvw') else 768; hs=np.asarray(Image.fromarray(nd.gaussian_filter(hh,max(1,W/w/2)).astype('f4')).resize((w,round(w*H/W)),Image.BILINEAR)); v=np.clip(hs+11000,0,65535).astype('u2'); Image.fromarray(np.dstack([v>>8,v&255,v*0]).astype('uint8')).save(O/f'land_{k}_h.png')
     mm=lambda la:math.asinh(math.tan(math.radians(la))); json.dump(dict(W=b[0],S=b[1],E=b[2],N=b[3]),open(O/f'land_{k}.json','w')); print(k,W,H,flush=True)
 for k in sys.argv[1:] or B: one(k)
