@@ -122,3 +122,4 @@ No burned-in subtitles; supply an .srt for YouTube captions instead. Never repea
 - Map edges: every map lies on the wide world sheet `land_bg` (kit.js), so no picture may show the end of a map. Check with `tools/edges.mjs` after moving a camera on a map near the border of its own sheet.
 - Stock clips: view four frames across the stretch used, not only the first (a bare-chested swimmer drifted into a sailing clip in episode 4).
 - True colours: `tools/art.py` tints one-ink prints and old photographs only. Silver, steel and pale parchment score as "grey" too: add them to its exception list. Objects with fine threads (scales) stay whole photographs, never cut-outs.
+- **One-frame faults:** after rendering, run `tools/flash.py` on every segment and look at each frame it names (a title that blinks, a map triangle drawn wrongly for 1/30 s). `tools/mend.sh <frame>` re-renders only the key-frame group around it.
