@@ -2,7 +2,7 @@
 import{common,PC,BC,GC,RC,SC_}from'./common.js';
 export default k=>{const{S,w,we,art,clip,relic,land,scene,cave,line,rule,glow,grade,TC,K}=k,{X,W,H,E,pr,mix,ease,cl}=K,C=common(k),{T,name,word,num,note,quote,power,geo,tl,two,yrs,tag,doc,town}=C;
 const{person,pose,walk}=k;
-S(null,()=>relic([{k:'bal2',h:2.9,ry:[-.4,.3]}],{th:'ember',cam:[[0,-.4,1.7,6.6,0,1.4,0],[1,.4,1.8,5.4,0,1.4,0]]}));
+S(null,()=>art('bal2',[.50,.55,1.12],[.62,.50,1.45],{tint:[1.0,.86,.70],L:[.2,-.1,.95,.95],amb:.12}));
 S('Depending on when',()=>art('pap3',[.5,.6,1.3],[.5,.4,1.1],{id:'y',dim:.5,over:t=>{[['no more jizya','no more jizya'],['better access to government jobs','better access'],['new chances of marriage','new opportunities'],['a place in the ruling community','a place in the']].forEach(([s,p],i)=>line('✓  '+s,230,H*.27+i*118,76,E(t,w(p,-.1),w(p,.35)),{col:'#e6f5dc'}))}}));
 S("Though it didn't wipe",()=>art('dam3',[.4,.5,1.05],[.6,.45,1.3],{dim:.8,txt:[word('Taxes on land','And here','land tax',['could stay, Muslim or not'],{px:120,t1:w('convert or not',.4)})]}));
 S("And here's the twist",()=>relic([{k:'bwt',h:2.4,ry:[.5,-.4]}],{th:'ochre',cam:[[0,.4,1.5,6.0,0,1.2,0],[1,-.3,1.6,4.8,0,1.2,0]]}));

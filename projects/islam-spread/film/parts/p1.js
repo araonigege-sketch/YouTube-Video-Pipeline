@@ -27,7 +27,7 @@ S('And the biggest',()=>belief([[0,112,2,3.4,-4,58],[1,115,-2,2.4,4,50]],{p:(t,i
 S('is a place the early',()=>clip('indomq2',{z:[1.02,1.12]}));
 S("So something doesn't",()=>belief([[0,60,20,7.4,-3,66],[1,62,18,7.0,3,66]],{key:0,ter:[{k:'caliph',c:TC.rust,yr:()=>750,a:.7}],p:()=>1}));
 S('Was military conquest',()=>art('bat4',[.5,.28,1.5],[.5,.62,1.7],{L:[0,0,1.2,.6]}));
-S("Or was Islam's",()=>clip('dhow3',{z:[1.02,1.12]}));
+S("Or was Islam's",()=>clip('dhow3',{z:[1.33,1.38],c:[.38,.42]}));
 S('teaching and religious',()=>art('learn1',[.5,.6,1.2],[.5,.45,1.5],{L:[0,0,1.2,.6]}));
 S('What if both',()=>geo({id:'a',g:1}));
 S("To find out",()=>clip('earth',{z:[1.0,1.08]}));

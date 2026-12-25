@@ -119,3 +119,6 @@ No burned-in subtitles; supply an .srt for YouTube captions instead. Never repea
 - Captions that name a picture (small text low in the frame) leave with that picture; `film.js` does this by itself. Look for brand names in stock footage.
 - Wikimedia: ask for the 1,920 px version; when it answers 429 with `retry-after: 1`, that size is refused for the file, so ask for the original. Honour 600 s waits.
 - Render only what is ready: `SKIP='34|35' tools/render.sh 4`.
+- Map edges: every map lies on the wide world sheet `land_bg` (kit.js), so no picture may show the end of a map. Check with `tools/edges.mjs` after moving a camera on a map near the border of its own sheet.
+- Stock clips: view four frames across the stretch used, not only the first (a bare-chested swimmer drifted into a sailing clip in episode 4).
+- True colours: `tools/art.py` tints one-ink prints and old photographs only. Silver, steel and pale parchment score as "grey" too: add them to its exception list. Objects with fine threads (scales) stay whole photographs, never cut-outs.

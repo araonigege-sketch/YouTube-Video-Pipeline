@@ -23,7 +23,7 @@ def art(k,s):
     q=max(1,min(w,h)/1500); im=im.resize((round(w/q),round(h/q)),Image.LANCZOS) if q>1 else im
     if min(im.size)<1000: f=1000/min(im.size); im=im.resize((round(im.width*f),round(im.height*f)),Image.LANCZOS).filter(ImageFilter.UnsharpMask(2,60,2))
     a=np.asarray(im,'f4'); small=np.asarray(im.resize((200,200)),'f4'); ab=small-small.mean(2,keepdims=True); sat=np.abs(ab-ab.mean((0,1))).mean()
-    if sat<4.2 and k not in ('ishl','ishs','jnik','gaz','gazf','perfr','perfv'): # single-ink print or drawing: warm paper near, cool air far, brown ink
+    if sat<4.2 and k not in ('ishl','ishs','jnik','gaz','gazf','perfr','perfv','catZ',*'sword1 sword2 helm1 helm2 bal2 sasK arsas bsil1 crossA'.split()): # single-ink print or drawing: warm paper near, cool air far, brown ink
         g=np.asarray(ImageOps.autocontrast(im.convert('L'),cutoff=(1,2)),'f4')/255; dd=np.asarray(D.resize(im.size,Image.BICUBIC),'f4')/255; dd=nd.gaussian_filter(dd,12)[...,None]
         near,mid,far=np.array([252,224,170.]),np.array([240,214,178.]),np.array([176,202,206.]); pap=np.where(dd>.45,mid+(near-mid)*np.clip((dd-.45)/.55,0,1),far+(mid-far)*np.clip(dd/.45,0,1)); ink=np.array([40,22,14.]); a=ink+(pap-ink)*(g[...,None]**.92)
     Image.fromarray(np.clip(a,0,255).astype('uint8')).save(A/f'{k}.jpg',quality=90); print(k,im.size,round(float(sat),1),flush=True)

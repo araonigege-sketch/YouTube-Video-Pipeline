@@ -4,10 +4,10 @@ export default k=>{const{S,w,we,art,clip,relic,land,scene,line,rule,glow,grade,T
 const IN=['India','Pakistan','Bangladesh'];
 S(null,()=>relic([{k:'sword2',h:4.0,p:[0,-.1,0],ry:[.35,-.25]}],{th:'ember',cam:[[0,.5,1.9,7.2,0,1.9,0],[1,-.3,2.0,6.0,0,2.0,0]]}));
 S("And they're right",()=>art('bat7',[.5,.35,1.1],[.5,.6,1.35],{}));
-S("So let's give",()=>relic([{k:'bal2',h:2.9,ry:[.4,-.3]}],{th:'indigo',cam:[[0,.3,1.6,6.2,0,1.4,0],[1,-.3,1.7,5.2,0,1.4,0]]}));
+S("So let's give",()=>art('bal2',[.68,.5,1.9],[.55,.5,1.2],{tint:[.80,.90,1.05],L:[.2,-.1,.95,.95],amb:.12}));
 S('The conquests themselves',()=>art('bat1',[.5,.35,1.15],[.5,.55,1.4],{dim:.62,txt:[word('The conquests','Second-class','the conquests were wars',[],{px:78,t1:w('Second-class',-.05)})]}));
 S('Second-class status',()=>art('pap1',[.55,.6,1.3],[.4,.45,1.1],{id:'k',txt:[word('Second-class','And there were','taxes and status',['pressure, without a sword'],{px:88,t1:w('to your throat',.3)})]}));
-S('And there were times',()=>clip('embers',{z:[1.0,1.1],txt:[word('conversion really','One particularly',['sometimes, conversion','really was forced'],[],{px:78,t0:w('And there were',.3),t1:w('One particularly',-.05)})]}));
+S('And there were times',()=>clip('embers',{from:75,z:[1.0,1.1],txt:[word('conversion really','One particularly',['sometimes, conversion','really was forced'],[],{px:78,t0:w('And there were',.3),t1:w('One particularly',-.05)})]}));
 S('One particularly severe',()=>power([[0,-3,34,4.0,-6,56],[1,-2,34.5,3.6,4,54]],{who:'almohad',yr:1200,sub:'the Almohad dynasty',labs:[['Marrakesh',-7.99,31.63,w('Almohad',.2),52],['Seville',-5.98,37.39,w('and Spain',-.2),52]]}));
 S('from the twelfth',()=>clip('kout',{z:[1.02,1.12],txt:[note('from the twelfth','Under Almohad',['an Almohad minaret,','Marrakesh'],{y:770})]}));
 S('Under Almohad rule',()=>art('tin1',[.5,.45,1.05],[.5,.5,1.35],{dim:.7,over:t=>{[['convert','to convert',.34],['leave','leave or',.50],['or risk death','risk death',.66]].forEach(([s,p,y])=>line(s,W/2,H*y,110,E(t,w(p,-.1),w(p,.3)),{al:'center',font:'Cz',col:y>.6?'#ffb487':'#f7efdc'}))}}));

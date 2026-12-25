@@ -111,11 +111,13 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | herc | Heraclius 610-641.jpg | CNG Coins | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Heraclius_610-641.jpg |
 | idr2 | 89v 90r نزهة المشتاق Arabe 2221 BNF.jpg | unknown copyist | Public domain | https://commons.wikimedia.org/wiki/File:89v_90r_%D9%86%D8%B2%D9%87%D8%A9_%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%A7%D9%82_Arabe_2221_BNF.jpg |
 | kash | Dīwān Lughāt al-Turk (original).jpg | 13th century author | Public domain | https://commons.wikimedia.org/wiki/File:D%C4%ABw%C4%81n_Lugh%C4%81t_al-Turk_(original).jpg |
+| kil1 | Great Mosque Kilwa Interior.jpg | Khalidsalewa | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Great_Mosque_Kilwa_Interior.jpg |
 | kufan | Close-up of Kufic Quranic Manuscript.jpg | Bebo12321 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Close-up_of_Kufic_Quranic_Manuscript.jpg |
 | mada | Mada'in Saleh 2017.jpg | Ahmad AlHasanat | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Mada%27in_Saleh_2017.jpg |
 | maim | Maimonides-mishna.jpg | Maimonides | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Maimonides-mishna.jpg |
 | manas | 43-manasses-chronicle.jpg | Original: Constantine Manasses | Public domain | https://commons.wikimedia.org/wiki/File:43-manasses-chronicle.jpg |
 | mongr | DiezAlbumsArmedRiders I.jpg | unknown / (of the reproduction) Staatsbibliothek Berlin/Schacht | Public domain | https://commons.wikimedia.org/wiki/File:DiezAlbumsArmedRiders_I.jpg |
+| mongs | Mongol soldiers by Rashid al-Din 1305.JPG | Rashid al-Din | Public domain | https://commons.wikimedia.org/wiki/File:Mongol_soldiers_by_Rashid_al-Din_1305.JPG |
 | nahav | Castle Nahavend by Eugène Flandin.jpg | Eugène Flandin | Public domain | https://commons.wikimedia.org/wiki/File:Castle_Nahavend_by_Eug%C3%A8ne_Flandin.jpg |
 | nest1 | Rabban Hormizd Monastery - view from below (1).jpg | Hardscarf | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Rabban_Hormizd_Monastery_-_view_from_below_(1).jpg |
 | perfr | PERF 558, recto.jpg | Ancient receipt (Life time: c. 643) | Public domain | https://commons.wikimedia.org/wiki/File:PERF_558,_recto.jpg |
@@ -124,6 +126,7 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | piero | Piero della Francesca 021.jpg | Piero della Francesca | Public domain | https://commons.wikimedia.org/wiki/File:Piero_della_Francesca_021.jpg |
 | salih | Makam Sultan Malik As-Shalih (Malikussaleh).jpg | Iqbalhafidh | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Makam_Sultan_Malik_As-Shalih_(Malikussaleh).jpg |
 | sama | UZ Bukhara Samanid-mausoleum.jpg | Apfel51 | Public domain | https://commons.wikimedia.org/wiki/File:UZ_Bukhara_Samanid-mausoleum.jpg |
+| samar | 001124-MalwiyaMosque-Samerra-IMG 7824-2.jpg | Safa.daneshvar | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:001124-MalwiyaMosque-Samerra-IMG_7824-2.jpg |
 | sanv | Sanvitale03.jpg | Roger Culos | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Sanvitale03.jpg |
 | seyso | Education (T-S K5.13) (cropped).jpg | Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Education_(T-S_K5.13)_(cropped).jpg |
 | stcath | David Roberts - Convent of St. Catherine with Mount Horeb - 1927.90 - Cleveland Museum of Art.jpg | David Roberts | CC0 | https://commons.wikimedia.org/wiki/File:David_Roberts_-_Convent_of_St._Catherine_with_Mount_Horeb_-_1927.90_-_Cleveland_Museum_of_Art.jpg |
@@ -135,7 +138,6 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | umm2 | Damascus Umayyad Mosque interior 1502.jpg | Dosseman | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Damascus_Umayyad_Mosque_interior_1502.jpg |
 | umm4 | Damascus Barada Panel of Umayyad Mosque 8131.jpg | Dosseman | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Damascus_Barada_Panel_of_Umayyad_Mosque_8131.jpg |
 | umm5 | Great Mosque Damascus, north side, Francis Bedford 1862.jpg | Francis Bedford | Public domain | https://commons.wikimedia.org/wiki/File:Great_Mosque_Damascus,_north_side,_Francis_Bedford_1862.jpg |
-| urmia | Mar Toma church urmia.jpg | Mar Sharb | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Mar_Toma_church_urmia.jpg |
 | wis1 | Maqamat hariri.jpg | Zereshk | Public domain | https://commons.wikimedia.org/wiki/File:Maqamat_hariri.jpg |
 
 ## Video footage (Pexels Licence and Pixabay Content Licence)
