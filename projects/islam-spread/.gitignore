@@ -18,3 +18,4 @@ film/clip/
 vo/fix/
 vo/*.wav
 vo/*.mp3
+tools/_*
