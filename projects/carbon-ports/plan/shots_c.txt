@@ -19,7 +19,7 @@ in the period studied in 2026 | PCTA@109
 Port Said moved into first | Y:East Port Said, ship and cranes
 And in March 2025, hubs | Y:news, Port Said giant ship
 overtook EU ports in eastern | Y:Tahya Misr terminal, ship
-Egypt’s own numbers are striking | pe34610802@1
+Egypt’s own numbers are striking | SCT@452.28 | real=true
 In the financial year ending | Y:East Port Said yard
 East Port Said handled the equivalent | Y:East Port Said cranes, ship
 5.9 million twenty-foot containers | Y:East Port Said, box
@@ -28,6 +28,7 @@ and its transshipment traffic | Y:East Port Said, ship side
 in a single year. Its main | Y:East Port Said aerial
 Its main terminal, run | Y:news, SCCT inauguration
 opened a $500 million expansion | Y:news, SCCT new berth
+in late 2025 Then | Y:news, SCCT inauguration, red carpet
 Then, in February 2026 | Y:news, Damietta launch
 a brand-new terminal opened | Y:Damietta terminal aerial
 The first ship to call was | Y:Hapag-Lloyd ship bow
@@ -48,10 +49,11 @@ Hapag-Lloyd called it its dedicated | Y:Hapag-Lloyd ship
 dedicated strategic transshipment hub | Y:Hapag-Lloyd ship 2
 for the eastern Mediterranean. The | pe32964406@3
 The competition was already | Y:Damietta ship arriving
-Europe’s carbon rules simply | pe17116628@1
+Europe’s carbon rules simply | HAM@10
 the financial environment it would | pe38597882@1
 Which is why the stakes | C:6 What Europe stands to lose
-What Europe stands to lose | RWG@182.8 | real=true
+What Europe stands to lose | RWG@183.3
+isn’t just containers It’s | RWG@187.9
 It’s connectivity. The | RWG@80
 The Observatory found the share | Y:Puertos del Estado, reading
 the share of long-haul imports | Y:Valencia from above

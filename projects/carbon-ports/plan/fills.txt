@@ -60,7 +60,7 @@ in a single year. Its main | SCT@686.65
 13,117 twenty-foot containers | CEO@48.1
 And this investment was announced | CEO@55.5
 Hapag-Lloyd called it its dedicated | HLC@5.35 | real=true
-dedicated strategic transshipment hub | TAH@103
+dedicated strategic transshipment hub | TAH@103 | reuse=the same crane, now from above the quay
 long before 2024. In | SCT@539.65
 neighbouring transshipment ports subject | SCT@574.6
 Its proposals include lowering | TAH@121
@@ -91,3 +91,8 @@ The Observatory, established by | PDE@17.2 | real=true
 by Spain’s national port authority | PDE@13.9
 has since raised stronger concerns | PDE@52.65 | real=true
 concerns and warns that some | PDE@58.75
+Port Said moved into first | pd/yt_OaX3fZ6mnw0.mp4@27.0 | real=true
+5.9 million twenty-foot containers | SCT@627.2
+Its main terminal, run | pd/yt_OaX3fZ6mnw0.mp4@30.2 | real=true
+opened a $500 million expansion | SCT@554.3
+in late 2025 Then | pd/yt_OaX3fZ6mnw0.mp4@24.8 | real=true

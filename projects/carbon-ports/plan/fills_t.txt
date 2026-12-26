@@ -60,7 +60,7 @@
 717.2 | CEO@48.1
 754.4 | CEO@55.5
 761.0 | HLC@5.35 | real=true
-762.6 | TAH@103
+762.6 | TAH@103 | reuse=the same crane, now from above the quay
 912.0 | SCT@539.65
 965.6 | SCT@574.6
 974.7 | TAH@121
@@ -92,3 +92,8 @@
 924.1 | PDE@13.9
 926.2 | PDE@52.65 | real=true
 927.5 | PDE@58.75
+669.1 | pd/yt_OaX3fZ6mnw0.mp4@27.0 | real=true
+688.0 | SCT@627.2
+699.5 | pd/yt_OaX3fZ6mnw0.mp4@30.2 | real=true
+702.4 | SCT@554.3
+704.9 | pd/yt_OaX3fZ6mnw0.mp4@24.8 | real=true

@@ -45,7 +45,7 @@ the risk of ships avoiding European | Y:ship passing Gibraltar
 to be negligible. That’s not | A:berl_flags2
 That’s not necessarily a story | Y:crew or port workers
 It’s a story about how the design | pe8847932@3
-the financial incentives behind | pe30882814@0.2
+the financial incentives behind | pe30882814@0.95
 Now, let’s go back to that | Y:Maersk ship aerial
 - | P:mecl
 By 2025, the service had been | Y:APM Terminals Tanger, Maersk ship
