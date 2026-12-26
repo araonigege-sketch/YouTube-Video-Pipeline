@@ -1,0 +1,155 @@
+Now, Morocco’s advantage | C:5 Egypt opens its hubs
+At the other end, Egypt | Y:East Port Said aerial
+Egypt has been building something | Y:Damietta aerial
+Egypt controls the Suez Canal | Y:Suez, Maersk ship in the canal
+one of the most important shipping | Y:Suez, ship from above
+between Asia and Europe. Piraeus | Y:Suez, ship and tug
+Piraeus, in Greece, was | PIR@14
+one of Europe’s great gateways | PCTB@17
+As we saw in our China episode | PCTA@1
+COSCO turned it into one | PCTB@4
+- | P:detour
+Across the region, the shift | PIR@290
+By the Observatory’s measure of | Y:Puertos del Estado, papers
+Piraeus’s share of the eastern | PIR@69
+from about a third in 2022 | PIR@211
+to just 13% in the period | PIR@239
+in the period studied in 2026 | PCTB@54
+Port Said moved into first | Y:East Port Said, ship and cranes
+And in March 2025, hubs | Y:news, Port Said giant ship
+overtook EU ports in eastern | Y:Tahya Misr terminal, ship
+Egypt’s own numbers are striking | pe34610802@1
+In the financial year ending | Y:East Port Said yard
+East Port Said handled the equivalent | Y:East Port Said cranes, ship
+5.9 million twenty-foot containers | Y:East Port Said, box
+More than 93% of that was transshipment | Y:East Port Said, crane cab
+and its transshipment traffic | Y:East Port Said, ship side
+in a single year. Its main | Y:East Port Said aerial
+Its main terminal, run | Y:news, SCCT inauguration
+opened a $500 million expansion | Y:news, SCCT new berth
+Then, in February 2026 | Y:news, Damietta launch
+a brand-new terminal opened | Y:Damietta terminal aerial
+The first ship to call was | Y:Hapag-Lloyd ship bow
+with capacity equivalent to 13,117 | Y:Hapag-Lloyd ship side
+13,117 twenty-foot containers | Y:Hapag-Lloyd ship from above
+When fully developed, the terminal | Y:Damietta quay, cranes
+an annual handling capacity | Y:Damietta yard
+up to 3.3 million twenty-foot | Y:Damietta cranes above
+and roughly 80% of its traffic | Y:news, Damietta ship
+And here’s the detail I find | Y:Damietta aerial, sea side
+- | P:owners
+So some of the companies best | A:hapaghaus2
+to compete with Europe’s hubs | pe36593165@2
+are European companies. And | HAM@60
+And this investment was announced | Y:Hapag-Lloyd office or bridge
+before shipping entered Europe’s | pe17116833@2
+Hapag-Lloyd called it its dedicated | Y:Hapag-Lloyd ship
+for the eastern Mediterranean. The | pe32964406@3
+The competition was already | Y:Damietta ship arriving
+Europe’s carbon rules simply | pe17116628@1
+the financial environment it would | pe38597882@1
+Which is why the stakes | C:6 What Europe stands to lose
+What Europe stands to lose | RWG@170.5
+It’s connectivity. The | RWG@80
+The Observatory found the share | Y:Puertos del Estado, reading
+delivered directly to EU ports | PCTA@4.8
+- | P:direct
+So while western European hubs | pe6190779@1
+some of their relay business | Y:Algeciras stacks and ship
+in direct connections was particularly | PCTB@39
+Direct connections are a big part | RWG@84
+Lose them, and the dominoes | RWG@114.5
+More cargo arrives via hubs | Y:Port Said or Tanger Med ship at quay
+That can mean more handling | RWG@77
+more waiting and more complexity | px209900@3
+And over time, that can mean | pe4293548@4
+and less revenue and investment | RWG@125
+There may even be a second | pe14566219@1
+On the freight corridor between | Y:GNV ferry aerial
+- | P:ferries
+It suggests carbon costs on shipping | Y:GNV ferry stern
+nudging some cargo back | pe7183495@2
+though it stops short of calling | pe35044753@3
+But let’s keep this in proportion | pe32386609@8
+Europe’s ports aren’t emptying | RWG@100
+Rotterdam’s container throughput | RWG@106
+and Hamburg’s grew 7.3 | pe32914871@1
+Algeciras still handled the equivalent | A:algeciras1
+4.74 million twenty-foot containers | Y:Algeciras MSC ship
+A port can grow and still | pe13372582@1
+if its rivals grow faster | Y:Tanger Med drone
+Now, you might be wondering | C:7 Was it really the carbon rules?
+caused all this. Not on | pe35976554@4
+- | P:cape
+Lloyd’s List credits much | Y:news, Port Said ship
+to its role as a relay hub | Y:news, Red Sea crisis
+The big shipping alliances redrew | Y:Gemini ships
+And North Africa’s ports were | Y:Tanger Med construction
+long before 2024. In | Y:Port Said old terminal
+In March 2025, the European | A:berl_front | reuse=the Commission's own report, the same building closer | crop=[0.2,0.1,0.6,0.6]
+found no significant evidence | pe6700020@3
+The Observatory, established by | Y:Puertos del Estado building
+has since raised stronger concerns | Y:Puertos del Estado speaker
+some of these changes are becoming | Y:Tanger Med stacks
+Europe’s carbon rules didn’t create | Y:Damietta aerial
+But for some shipping arrangements | pe29903737@2
+the carbon costs associated with | pe7710745@8 | reuse=the bill again
+instead of European ports. And | Y:Valencia aerial
+And the timing matters | pe15665134@5
+Shipping lines were redesigning | Y:Maersk Hapag ships aerial
+just as a new financial | pe34263260@1
+to operate outside Europe was | Y:Tanger Med, sunset
+The European Commission has already | C:8 Europe responds
+On December 10, 2026 | pe34900372@2
+Damietta and Abu Qir, joined | Y:Damietta terminal
+the EU’s list of neighbouring | A:berl_curve | reuse=the Commission's list | crop=[0.05,0.2,0.62,0.62]
+neighbouring transshipment ports subject | Y:Port Said yard
+The Commission has also proposed | pe6952133@3
+though that isn’t law yet | pe19858837@1
+Its proposals include lowering | Y:Egyptian terminal, stacks
+transshipment threshold from 65 | Y:Damietta stacks
+introducing additional criteria based | Y:cranes, Tanger Med
+and temporarily reducing carbon | Y:big ship alongside
+for certain large container ships | Y:mega-ship aerial
+But these proposals come with | A:hemi_flags
+The World Shipping Council, which | Y:big carriers' ships
+argues that listing ports based | Y:Tanger Med crane line
+risks penalising neighbouring countries | pe34615768@0.3
+simply for developing competitive | Y:Damietta new cranes
+A European Parliament committee | A:hemi_side | reuse=the Parliament again, a tighter crop | crop=[0.1,0.1,0.6,0.6]
+reduction in allowance obligations. The | pe18937210@4
+The environmental campaign group | pe13040829@4
+and estimates it could leave | Y:mega-ship aerial, open sea
+12% of the shipping emissions | Y:ship from above, open sea
+without a corresponding allowance | px34128@3
+At an assumed carbon price | pe38597877@1
+around €920 million a year | pe6963487@6 | reuse=the shipping bill again, a later moment
+in foregone carbon revenue | pe855388@5.5 | reuse=the allowance revenue again, a later moment
+The difficult part is protecting | RWG@92
+without weakening the financial | px159022@6
+And the organisations debating | pe8716442@3
+disagree on how to do | A:hemi_flags | reuse=the lawmakers, closer | crop=[0.2,0.2,0.62,0.62]
+Negotiations are continuing, and | pe28743038@1
+quite different from what’s currently | pe8716784@2
+- | P:apart
+When those two drift apart | Y:ship in the canal from above
+shipping lines get one more | pe5302853@6
+And Morocco and Egypt spent | Y:Tanger Med aerial
+building ports that can compete | Y:East Port Said cranes
+for the world’s biggest ships | Y:mega-ship aerial
+The central design problem is | A:berl_wide | reuse=the Commission, wider | crop=[0.0,0.0,0.75,0.75]
+Europe wants shipping companies | pe34900371@6
+But its carbon rules can also | px3816@30 | reuse=euro notes again, a later moment
+for companies that reorganise | Y:ship turning, tug
+Those are two very different | Y:container ship and small ship
+On some of the routes that moved | Y:Maersk ship at sea
+the European carbon bill disappeared | pe19807067@4
+Whether the ships actually became | Y:ship stern and funnel
+Because moving emissions somewhere | Y:mega-ship going away
+isn’t the same achievement | Y:mega-ship wake or stern
+So, if you were designing | A:hemi_wide | reuse=the question is for the lawmakers | crop=[0.15,0.15,0.7,0.7]
+for an industry that sails | Y:ship aerial, open sea
+how would you stop companies | Y:Strait, ships passing
+moving their operations | Y:Tanger Med, ship leaving
+I’d be interested to hear how | Y:Maersk ship at sea aerial
+Thanks for watching | pe37287417@20

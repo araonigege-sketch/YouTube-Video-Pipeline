@@ -1,0 +1,159 @@
+Imagine running a shipping company. Europe charges you for the carbon your ships emit, and in 2026, that charge hit full strength. Then you discover you could cut your bill without replacing a single engine. Just a different port.
+
+That’s roughly what happened with a Maersk service. It stopped calling at Algeciras, in Spain, and used Tanger Med instead, across the Strait of Gibraltar in Morocco. Spain’s state ports body estimates the old route represented about €33 million a year in European carbon allowance revenue. After the change, it says, the service fell outside the system entirely.
+
+It isn’t just Morocco. Egypt is opening giant new hubs, and some international shipping services now transfer their cargo there instead of in Europe.
+
+Did Europe’s carbon rules push mega-ships to North Africa? And if they did, whose fault is that?
+
+Start with what Europe was trying to do.
+
+Ships burn huge amounts of fuel. Cleaner fuels and new engines are expensive. So in 2024, Europe brought shipping into its Emissions Trading System. Big ships calling at ports in the EU, plus Norway and Iceland, now have to hand in permits to cover certain greenhouse gas emissions. One permit covers one tonne of carbon dioxide, or its equivalent in other gases.
+
+It’s often called a carbon tax. Technically, it’s a cap-and-trade market. The number of permits is limited, and their price moves up and down. But for a shipping line, it works like a bill.
+
+That bill was phased in. Shipping lines had to cover 40% of their covered emissions in 2024, 70% in 2025, and from 2026, the full amount, handing in the permits the following year. In 2026, the system also started counting methane and nitrous oxide, two other greenhouse gases that ships release.
+
+Carriers passed it on. Hapag-Lloyd told customers to expect its carbon surcharge to rise by about 45% in 2026.
+
+But Europe can’t charge for the whole planet. So it uses a split. A voyage between two covered European ports is charged in full. A voyage between a covered port and one outside the system is charged at half. And a voyage between two ports outside the system generally isn’t charged at all.
+
+Notice what that rule is built around. Not where the cargo comes from. Not where it’s going. It’s built around the ship’s voyage and which ports it calls at.
+
+And in container shipping, where a ship stops is a choice.
+
+So, let’s put you in charge of the network. Round numbers, just for illustration.
+
+You run a mega-ship carrying containers from Asia to the western Mediterranean. Most of those boxes are bound for Spain.
+
+Option one: sail straight to an EU port. Say the trip releases 10,000 tonnes of carbon dioxide. Half of it is charged. That’s 5,000 tonnes. At an assumed carbon price of €80 a tonne, roughly €400,000.
+
+Option two: stop just short, at a hub outside the EU, and use a smaller feeder ship to carry the same Europe-bound cargo across. The big ship’s voyage is a little shorter, so say it releases 9,000 tonnes. None of that is charged, because its voyage remains outside the European system. Assume the feeder service can move all the relevant cargo while releasing another 1,200 tonnes. How much of that is charged depends on the feeder’s exact route. But let’s assume Europe charges every tonne. That’s about €96,000.
+
+So your carbon bill falls by around €300,000, roughly three-quarters.
+
+But add up the emissions. Option one: 10,000 tonnes. Option two: 10,200. The option with the lower carbon bill is slightly dirtier.
+
+That’s the heart of this story. A carbon bill and a carbon footprint aren’t the same thing. Your footprint depends on the greenhouse gases your ships release. Your bill also depends on where they stop.
+
+Now, that’s only the carbon bill. The switch itself isn’t free. Moving boxes between ships means extra handling, storage, feeder costs, potentially more time and the risk of missed connections. That’s why not every service has moved.
+
+But there’s one kind of cargo where the maths is brutal. Containers that were never going to Europe at all.
+
+Picture a container travelling from China to the United States, swapped onto a second ship in the Mediterranean. If the swap happens in Algeciras, and neither ship has another European stop on its relevant voyage, both long voyages are charged at half. If the swap happens at Tanger Med, and those voyages remain entirely outside the European system, the European carbon bill is zero.
+
+Same cargo. Same two ships. But changing which side of a strait, about nine miles wide at its narrowest, the box changes ships on can transform the carbon bill.
+
+And this is where the evidence is strongest. The EU ETS Observatory, a monitoring project set up by Spain’s state ports body, found that this kind of pure relay transshipment has roughly halved at the EU’s western Mediterranean hubs since 2023. Down 51%. Over the same period, it grew 5% at Tanger Med.
+
+European port operators had warned about precisely this problem.
+
+When the rules were being written, Mediterranean ports warned that shipping lines could simply move their hubs next door. So Brussels added a safeguard. In 2023, it named two neighbouring ports outside the EU, Tanger Med and East Port Said in Egypt, as special cases. To qualify, a port had to be within 300 nautical miles of an EU port, about 345 miles. More than 65% of its container traffic had to be transshipment. And its country couldn’t already effectively apply equivalent carbon pricing measures at that port.
+
+If a container ship travelling from Asia to Europe stops at one of those listed hubs along the way, that stop is ignored when calculating its carbon liability. The ship still pays for half of its long voyage.
+
+But that safeguard addresses one problem: the same ship adding a stop. It doesn’t necessarily prevent the other: splitting the route between two ships. If the containers move to a different ship, the big ship may never reach Europe. And for relay cargo that was never going to Europe, the safeguard cannot bring two entirely non-European voyages into the system.
+
+Changing a stop and changing a whole network are two very different things. And years earlier, in 2021, the European Commission’s own impact assessment had judged the risk of ships avoiding European ports to be negligible.
+
+That’s not necessarily a story about a sneaky industry. It’s a story about how the design of a regulation can change the financial incentives behind a shipping network.
+
+Now, let’s go back to that Maersk service.
+
+It’s called MECL, and it links India and the Middle East with the US East Coast. It used to call at Algeciras, using Spain as a relay point.
+
+By 2025, the service had been reorganised around Tanger Med instead of Algeciras. The Observatory estimated that this placed around €33 million in annual carbon allowance revenue outside the European system.
+
+Notice what kind of cargo that is. Much of it moves between South Asia, the Middle East and America. Europe wasn’t necessarily selling them anything. It was selling a place to change ships. And Morocco could sell that too.
+
+But here’s the twist. Maersk said removing the westbound Algeciras call would cut transit times by about five days. And the company told the Spanish news agency EFE that the decision was driven by commercial reasons unrelated to Europe’s carbon rules.
+
+Whatever the motive, the regulatory result was the same. A service that used to fall inside Europe’s carbon pricing system no longer does.
+
+Morocco didn’t become competitive because Europe put a price on carbon. It had already spent years becoming competitive. The carbon rules introduced one more financial consideration.
+
+The numbers show how ready it was. Tanger Med began operating in 2007. By 2020, it was already handling more containers than Valencia or Algeciras. In 2025, it handled the equivalent of more than 11 million twenty-foot containers, up 8.4%. That’s more than Spain’s two biggest container ports combined.
+
+It’s also where the giants go. In 2025, Tanger Med welcomed 1,319 mega-ships longer than 290 metres, about 950 feet, up from 1,217 the year before. In July 2026, one of the largest container ships in the world called there: the CMA CGM Notre-Dame, with capacity equivalent to about 24,000 twenty-foot containers. It’s the biggest ship under the French flag.
+
+The ship still calls at major European ports. But the fact that Morocco can accommodate ships of this size shows just how seriously European terminals must take the competition.
+
+And when Maersk and Hapag-Lloyd rebuilt their joint network around a handful of hubs in 2025, Tanger Med was one of them.
+
+By the way, if you’re enjoying this side of shipping, where one line in a regulation can influence the movements of some of the biggest ships on Earth, that’s exactly what we explore on this channel. Subscribing is an easy way to catch the next one.
+
+Now, Morocco’s advantage is at one end of the Mediterranean. At the other end, Egypt has been building something equally significant.
+
+Egypt controls the Suez Canal, one of the most important shipping connections between Asia and Europe.
+
+Piraeus, in Greece, was supposed to be one of Europe’s great gateways from Asia. As we saw in our China episode, COSCO turned it into one of the busiest ports in the Mediterranean.
+
+But the Observatory tracked one deep-sea service that used Piraeus as its first Mediterranean hub in 2023. By 2025, Port Said had taken that role. Piraeus was now reached indirectly, by a feeder ship, via Egypt.
+
+Across the region, the shift is bigger. By the Observatory’s measure of long-haul gateway traffic, Piraeus’s share of the eastern Mediterranean fell from about a third in 2022 and 2023 to just 13% in the period studied in 2026. Port Said moved into first place. And in March 2025, hubs outside the EU overtook EU ports in eastern Mediterranean transshipment.
+
+Egypt’s own numbers are striking. In the financial year ending June 2026, East Port Said handled the equivalent of 5.9 million twenty-foot containers. More than 93% of that was transshipment, and its transshipment traffic grew by around 41% in a single year. Its main terminal, run by Maersk’s port company, opened a $500 million expansion in late 2025.
+
+Then, in February 2026, a brand-new terminal opened at Damietta. The first ship to call was Hapag-Lloyd’s Essen Express, with capacity equivalent to 13,117 twenty-foot containers. When fully developed, the terminal will have an annual handling capacity equivalent to up to 3.3 million twenty-foot containers, and roughly 80% of its traffic is expected to be transshipment.
+
+And here’s the detail I find most revealing. Look at who owns it. Hapag-Lloyd, a German shipping line, holds 39%. EUROGATE, a German terminal operator, and Contship Italia, from Italy, hold most of the rest.
+
+So some of the companies best placed to compete with Europe’s hubs are European companies.
+
+And this investment was announced in May 2022, before shipping entered Europe’s carbon pricing system. Hapag-Lloyd called it its dedicated strategic transshipment hub for the eastern Mediterranean.
+
+The competition was already coming. Europe’s carbon rules simply changed the financial environment it would arrive in.
+
+Which is why the stakes are bigger than a few lost port calls.
+
+What Europe stands to lose isn’t just containers. It’s connectivity. The Observatory found the share of long-haul imports delivered directly to EU ports in the eastern Mediterranean fell from about 68% to 50% between 2023 and 2025.
+
+Interestingly, the same measure improved from about 69% to 73% in the western Mediterranean. So while western European hubs were losing some of their relay business, the deterioration in direct connections was particularly pronounced in the east.
+
+Direct connections are a big part of what makes a port valuable. Lose them, and the dominoes can start to fall. More cargo arrives via hubs outside the EU. That can mean more handling, more waiting and more complexity. And over time, that can mean higher costs for European businesses, and less revenue and investment for European ports.
+
+There may even be a second paradox. On the freight corridor between Spain and Italy, the Observatory found that the share of freight going by ferry rather than by road fell from 49.4% in 2023 to an estimated 44.5% in 2025. It suggests carbon costs on shipping may be nudging some cargo back onto the road, though it stops short of calling that proven.
+
+But let’s keep this in proportion. Europe’s ports aren’t emptying. Rotterdam’s container throughput grew 3.1% in 2025, and Hamburg’s grew 7.3%. Algeciras still handled the equivalent of 4.74 million twenty-foot containers. A port can grow and still lose ground, if its rivals grow faster.
+
+Now, you might be wondering whether the carbon rules really caused all this.
+
+Not on their own. Conflict around the Red Sea disrupted the Suez route from late 2023, pushing ships around Africa and scrambling the whole region. Lloyd’s List credits much of Port Said’s recent growth to its role as a relay hub during that crisis. The big shipping alliances redrew their networks in 2025. And North Africa’s ports were investing long before 2024.
+
+In March 2025, the European Commission’s first monitoring report found no significant evidence of evasion. The Observatory, established by Spain’s national port authority, has since raised stronger concerns and warns that some of these changes are becoming structural.
+
+Europe’s carbon rules didn’t create its rivals. But for some shipping arrangements, they reduced the carbon costs associated with using those rivals instead of European ports.
+
+And the timing matters. Shipping lines were redesigning their networks just as a new financial reason to operate outside Europe was getting harder to ignore.
+
+The European Commission has already responded to the risk.
+
+On December 10, 2026, two more Egyptian ports, Damietta and Abu Qir, joined the EU’s list of neighbouring transshipment ports subject to special treatment.
+
+The Commission has also proposed going further, though that isn’t law yet. Its proposals include lowering the transshipment threshold from 65% to 50%, introducing additional criteria based on the location and capabilities of nearby ports, and temporarily reducing carbon allowance obligations for certain large container ships involved in transshipment.
+
+But these proposals come with trade-offs of their own. The World Shipping Council, which represents the big carriers, argues that listing ports based on their facilities risks penalising neighbouring countries simply for developing competitive infrastructure.
+
+A European Parliament committee has backed a broader reduction in allowance obligations. The environmental campaign group Transport & Environment modelled that version and estimates it could leave about 12% of the shipping emissions currently covered by the system without a corresponding allowance obligation. At an assumed carbon price of €85 a tonne, that would mean around €920 million a year in foregone carbon revenue.
+
+The difficult part is protecting European port competitiveness without weakening the financial incentive to cut emissions. And the organisations debating these proposals disagree on how to do it.
+
+Negotiations are continuing, and the final rules could look quite different from what’s currently being proposed.
+
+A shipping company’s carbon bill and the carbon its ships produce aren’t necessarily the same thing. One depends on how much pollution the ships release. The other also depends on where they go, and which parts of their voyages fall inside Europe’s rules.
+
+When those two drift apart, shipping lines get one more thing to optimise. And Morocco and Egypt spent years building ports that can compete for the world’s biggest ships.
+
+The central design problem is clear. Europe wants shipping companies to reduce their emissions. But its carbon rules can also create a financial reward for companies that reorganise their routes.
+
+Those are two very different achievements.
+
+On some of the routes that moved, the European carbon bill disappeared. Whether the ships actually became any cleaner is a different question.
+
+Because moving emissions somewhere else isn’t the same achievement as reducing them.
+
+So, if you were designing a carbon price for an industry that sails across international borders, how would you stop companies from simply moving their operations outside its reach?
+
+I’d be interested to hear how you would solve that problem.
+
+Thanks for watching.

@@ -1,0 +1,223 @@
+# Pencil pages: one cue per mark, at least 0.6 s apart. `at` = first words, `to` = words where the next shot starts.
+phase:
+  at: "That bill was phased in"
+  to: "In 2026, the system also"
+  name: p_bars
+  seed: 1301
+  title: "Share of covered emissions a line must pay for"
+  max: 118
+  items:
+    - {label: "2024", value: 40, text: "40%", color: blue, a: "40% of their covered"}
+    - {label: "2025", value: 70, text: "70%", color: orange, a: "70% in 2025"}
+    - {label: "2026", value: 100, text: "100%", color: red, a: "and from 2026"}
+voyages:
+  at: "So it uses a split"
+  to: "Notice what that rule"
+  name: p_map
+  seed: 1302
+  topo: world-atlas/countries-50m.json
+  object: countries
+  fit: [[-14, 26], [44, 48]]
+  step: 5
+  wipe: 0.6
+  places:
+    - {name: Algeciras, ll: [-5.43, 36.13], label: Algeciras, color: blue, a: "voyage between two covered", size: 58, anchor: end, dx: -24, dy: -14}
+    - {name: Piraeus, ll: [23.63, 37.94], label: Piraeus, color: blue, a: "covered European ports", size: 58, dx: 22, dy: -14}
+    - {name: Suez, ll: [32.55, 29.95], label: "from Asia", color: orange, a: "a covered port and one outside", size: 54, anchor: end, dx: -34, dy: 74}
+    - {name: Tanger, ll: [-5.5, 35.89], hidden: true}
+    - {name: PortSaid, ll: [32.35, 31.3], hidden: true}
+  routes:
+    - {legs: [Algeciras, [0.5, 37.6], [8, 38.6], [11.5, 37.6], [16, 36.4], [21, 36.2], Piraeus], a: "is charged in full", dur: 1.0, w: 8, color: blue, label: "100%", lx: 900, ly: 470, size: 92}
+    - {legs: [[37.5, 25.0], [34.6, 27.6], Suez, PortSaid, [28.5, 33.4], [25.5, 35.4], Piraeus], a: "outside the system is charged at half", dur: 1.0, w: 8, color: orange, label: "50%", lx: 1390, ly: 560, size: 92}
+    - {legs: [Tanger, [0, 36.2], [6, 37.4], [11.2, 37.2], [15, 35.0], [22, 33.8], [29, 32.4], PortSaid], a: "between two ports outside the system", dur: 1.1, w: 8, color: green, label: "0%", lx: 960, ly: 900, la: "charged at all", size: 92}
+one:
+  at: "Say the trip releases 10,000"
+  to: "Option two: stop just short"
+  name: p_sum
+  seed: 1303
+  title: "Option one: sail straight to an EU port"
+  rows:
+    - {t: "one trip:", r: "10,000 tonnes of CO₂", a: 1.0, ra: "10,000 tonnes of carbon"}
+    - {t: "half is charged:", r: "5,000 tonnes", a: "Half of it is", ra: "5,000 tonnes", rcolor: orange}
+    - {t: "5,000 × €80 =", r: "€400,000", a: "At an assumed carbon price", ra: "roughly €400,000", rcolor: red}
+  box: [{row: 2, a: "€400,000. Option two"}]
+two:
+  at: "so say it releases 9,000"
+  to: "How much of that is charged"
+  name: p_tree
+  seed: 1304
+  title: "Option two: stop just short"
+  nodes:
+    asia: {t: Asia, x: 270, y: 560, w: 300, h: 150, size: 66, color: graphite, a: 1.2}
+    hub: {t: Hub outside the EU, x: 960, y: 560, w: 560, h: 170, size: 60, color: orange, a: "tonnes. None of that"}
+    spain: {t: Spain, x: 1650, y: 560, w: 300, h: 150, size: 66, color: blue, a: "Assume the feeder service"}
+  edges:
+    - {f: asia, to: hub, a: "is charged, because", color: green, bend: -0.1}
+    - {f: hub, to: spain, a: "can move all the relevant", color: red, bend: -0.1}
+  notes:
+    - {t: "mega-ship", x: 560, y: 380, a: "its voyage remains", color: graphite, size: 58}
+    - {t: "9,000 t: not charged", x: 560, y: 790, a: "the European system", color: green, size: 66}
+    - {t: "feeder", x: 1370, y: 380, a: "cargo while releasing", color: graphite, size: 58}
+    - {t: "+1,200 t", x: 1370, y: 790, a: "1,200 tonnes", color: red, size: 80}
+tonnes:
+  at: "But add up the emissions"
+  to: "The option with the lower carbon"
+  name: p_bars
+  seed: 1305
+  title: "Carbon dioxide released (tonnes)"
+  max: 12400
+  items:
+    - {label: Option one, value: 10000, text: "10,000", color: blue, a: "Option one: 10,000", dur: 0.7}
+    - {label: Option two, value: 10200, text: "10,200", color: red, a: "Option two: 10,200", dur: 0.7}
+relay:
+  at: "If the swap happens in Algeciras"
+  to: "Same cargo."
+  name: p_tree
+  seed: 1306
+  nodes:
+    c1: {t: China, x: 260, y: 330, w: 300, h: 140, size: 62, color: graphite, a: 0.1}
+    al: {t: Algeciras, sub: "in the EU", x: 960, y: 330, w: 440, h: 170, size: 66, color: blue, a: "in Algeciras"}
+    u1: {t: United States, x: 1640, y: 330, w: 420, h: 140, size: 58, color: graphite, a: "has another European stop"}
+    c2: {t: China, x: 260, y: 760, w: 300, h: 140, size: 62, color: graphite, a: "If the swap happens at"}
+    tm: {t: Tanger Med, sub: "outside it", x: 960, y: 760, w: 440, h: 170, size: 64, color: orange, a: "at Tanger Med"}
+    u2: {t: United States, x: 1640, y: 760, w: 420, h: 140, size: 58, color: graphite, a: "remain entirely outside"}
+  edges:
+    - {f: c1, to: al, a: "and neither ship", color: red, t: "50%", ta: "long voyages are charged", size: 76, dx: -70, dy: -34}
+    - {f: al, to: u1, a: "on its relevant voyage", color: red, t: "50%", ta: "at half. If the", size: 76, dx: -70, dy: -34}
+    - {f: c2, to: tm, a: "Med, and those", color: green, t: "0%", ta: "European carbon bill is zero", size: 76, dx: -50, dy: -34}
+    - {f: tm, to: u2, a: "European system, the", color: green, t: "0%", ta: "is zero", size: 76, dx: -50, dy: -34}
+halved:
+  at: "has roughly halved at the EU’s"
+  to: "European port operators had warned"
+  name: p_updown
+  seed: 1307
+  title: "Pure relay cargo since 2023"
+  items:
+    - {t: "EU western Med hubs", v: "−51%", up: false, a: "western Mediterranean hubs since", ra: "Down 51%"}
+    - {t: "Tanger Med", v: "+5%", up: true, a: "Over the same period", ra: "5% at Tanger Med"}
+ignored:
+  at: "If a container ship travelling"
+  to: "But that safeguard addresses"
+  name: p_map
+  seed: 1308
+  topo: world-atlas/countries-50m.json
+  object: countries
+  fit: [[2, 22], [46, 46]]
+  step: 5
+  wipe: 0.6
+  places:
+    - {name: PortSaid, ll: [32.35, 31.3], label: East Port Said, color: orange, a: "one of those listed", size: 60, dx: 30, dy: -16}
+    - {name: Genoa, ll: [8.93, 44.4], label: EU port, color: blue, a: "liability. The ship", size: 60, anchor: start, dx: 26, dy: -20}
+  routes:
+    - {legs: [[41.5, 16.5], [38, 22], [34.6, 27.6], [32.55, 29.95], PortSaid], a: "from Asia to Europe", dur: 1.0, w: 8, color: blue, arrow: false}
+    - {legs: [PortSaid, [27, 33.8], [20, 36.0], [16.4, 37.4], [15.6, 38.2], [12, 40.5], [9.6, 43], Genoa], a: "The ship still pays", dur: 1.1, w: 8, color: blue}
+  notes:
+    - {t: "this stop is ignored", x: 1330, y: 800, a: "that stop is ignored", color: red, size: 62}
+    - {t: "still pays for 50%", x: 560, y: 760, a: "half of its long voyage", color: blue, size: 78}
+mecl:
+  at: "It’s called MECL"
+  to: "By 2025, the service had been"
+  name: p_map
+  seed: 1309
+  topo: world-atlas/countries-50m.json
+  object: countries
+  fit: [[-79, 6], [78, 13]]
+  step: 10
+  wipe: 0.6
+  places:
+    - {name: India, ll: [72.8, 18.9], label: India, color: orange, a: "it links India", size: 62, anchor: end, dx: -10, dy: 100}
+    - {name: Gulf, ll: [55.05, 25.0], label: Middle East, color: orange, a: "the Middle East with", size: 56, anchor: start, dx: -40, dy: -40}
+    - {name: NY, ll: [-74.0, 40.5], label: US East Coast, color: blue, a: "US East Coast", size: 62, dx: 10, dy: -52}
+    - {name: Algeciras, ll: [-5.43, 36.13], label: Algeciras, color: red, a: "call at Algeciras", size: 62, anchor: end, dx: -48, dy: 72}
+  routes:
+    - {legs: [India, [60, 17], [52, 14.6], [44.6, 12.1], [42.6, 13.6], [38, 21.5], [34.4, 27.6], [32.5, 30.5], [32, 32], [22, 34.6], [11.3, 37.6], [2, 37.2], Algeciras, [-12, 36.6], [-40, 41], [-66, 41], NY], a: "It used to call at", dur: 1.5, w: 7, color: blue}
+  rings:
+    - {place: Algeciras, r: 46, color: red, a: "relay point"}
+detour:
+  at: "But the Observatory tracked one"
+  to: "Across the region"
+  name: p_map
+  seed: 1310
+  topo: world-atlas/countries-50m.json
+  object: countries
+  fit: [[14, 26], [42, 41]]
+  step: 5
+  wipe: 0.6
+  places:
+    - {name: Piraeus, ll: [23.63, 37.94], label: Piraeus, color: blue, a: "used Piraeus as its first", size: 68, anchor: end, dx: -28, dy: 10}
+    - {name: PortSaid, ll: [32.35, 31.3], label: Port Said, color: red, a: "By 2025, Port Said", size: 68, dx: 34, dy: -14}
+    - {name: Canal, ll: [32.38, 31.2], hidden: true}
+  routes:
+    - {legs: [[37.2, 26.0], [34.6, 27.6], [32.55, 29.95], Canal, [30.4, 32.8], [26.8, 35.0], [24.6, 36.6], Piraeus], a: "first Mediterranean hub", dur: 1.2, w: 8, color: blue, label: "2023", lx: 690, ly: 600, size: 80}
+    - {legs: [PortSaid, [29.6, 34.6], [27.4, 35.9], [25.2, 37.0], Piraeus], a: "by a feeder ship", dur: 1.1, w: 6, color: red, label: "feeder", lx: 1130, ly: 470, size: 72}
+  rings:
+    - {place: PortSaid, r: 60, color: red, a: "had taken that role"}
+owners:
+  at: "Look at who owns it"
+  to: "So some of the companies"
+  name: p_tree
+  seed: 1311
+  nodes:
+    dact: {t: "Damietta’s new terminal", x: 960, y: 800, w: 760, h: 170, size: 66, color: orange, a: 0.2}
+    hl: {t: Hapag-Lloyd, sub: Germany, suba: "a German shipping line", x: 340, y: 330, w: 460, h: 190, size: 66, color: red, a: "it? Hapag-Lloyd"}
+    eg: {t: EUROGATE, sub: Germany, suba: "a German terminal operator", x: 960, y: 330, w: 440, h: 190, size: 66, color: blue, a: "EUROGATE, a German"}
+    cs: {t: Contship Italia, sub: Italy, suba: "from Italy", x: 1590, y: 330, w: 500, h: 190, size: 62, color: green, a: "and Contship Italia"}
+  edges:
+    - {f: hl, to: dact, t: "39%", a: "shipping line, holds", ta: "39%. EUROGATE", color: red, size: 88, dx: -170, dy: 40}
+    - {f: eg, to: dact, a: "terminal operator, and", color: blue}
+    - {f: cs, to: dact, a: "hold most of the", color: green}
+direct:
+  at: "fell from about 68%"
+  to: "So while western European hubs"
+  name: p_bars
+  seed: 1312
+  title: "Long-haul imports delivered straight to EU ports"
+  max: 88
+  items:
+    - {label: "East, 2023", value: 68, text: "68%", color: blue, a: "about 68%", dur: 0.6}
+    - {label: "East, 2025", value: 50, text: "50%", color: red, a: "50% between 2023", dur: 0.6}
+    - {label: "West, 2023", value: 69, text: "69%", color: blue, a: "improved from about 69%", dur: 0.6}
+    - {label: "West, 2025", value: 73, text: "73%", color: green, a: "73% in the western", dur: 0.6}
+ferries:
+  at: "found that the share of freight"
+  to: "It suggests carbon costs"
+  name: p_bars
+  seed: 1313
+  title: "Spain–Italy freight going by ferry"
+  max: 60
+  items:
+    - {label: "2023", value: 49.4, text: "49.4%", color: blue, a: "49.4% in 2023"}
+    - {label: "2025 (estimate)", value: 44.5, text: "44.5%", color: red, a: "44.5% in 2025", dur: 0.7}
+cape:
+  at: "Conflict around the Red Sea"
+  to: "Lloyd’s List credits much"
+  name: p_map
+  seed: 1314
+  topo: world-atlas/countries-110m.json
+  object: countries
+  fit: [[-30, -38], [85, 55]]
+  step: 10
+  wipe: 0.5
+  places:
+    - {name: Suez, ll: [32.5, 30.0], label: Suez Canal, color: red, a: "the Suez route", size: 58, dx: 40, dy: -20}
+  routes:
+    - {legs: [[76, 5], [58, 11.5], [47, 12.0], [43.2, 13], [38, 21.5], [34.4, 27.6], Suez, [31, 32.6], [18, 35.6], [8, 38.2], [-4, 36], [-10, 37.5], [-10.5, 44], [-4, 49]], a: "Red Sea disrupted", dur: 0.9, w: 6, color: blue, arrow: false}
+    - {legs: [[76, 5], [58, -14], [40, -32], [22, -37], [10, -28], [-8, -2], [-19, 14], [-18, 28], [-11, 40], [-6, 48.5]], a: "pushing ships around Africa", dur: 1.4, w: 8, color: orange}
+  rings:
+    - {place: Suez, r: 58, color: red, a: "from late 2023"}
+apart:
+  at: "A shipping company’s carbon bill"
+  to: "When those two drift apart"
+  name: p_tree
+  seed: 1315
+  nodes:
+    bill: {t: "The carbon bill", x: 1360, y: 760, w: 560, h: 170, size: 70, color: red, a: "carbon bill and"}
+    foot: {t: "The carbon released", x: 480, y: 760, w: 620, h: 170, size: 66, color: graphite, a: "the carbon its ships"}
+    much: {t: "How much ships burn", x: 480, y: 330, w: 640, h: 160, size: 60, color: orange, a: "One depends on"}
+    where: {t: "Where they go", x: 1360, y: 330, w: 520, h: 160, size: 66, color: blue, a: "The other also depends"}
+  edges:
+    - {f: much, to: foot, a: "pollution the ships release", color: orange}
+    - {f: much, to: bill, a: "also depends on where", color: orange}
+    - {f: where, to: bill, a: "and which parts of", color: blue}
+  notes:
+    - {t: "≠", x: 920, y: 790, a: "the same thing. One", color: red, size: 130}

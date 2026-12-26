@@ -1,0 +1,45 @@
+text:
+  - {at: "represented about €33 million a year", dur: 3.0, kind: big, text: "€33 MILLION", sub: "CARBON REVENUE A YEAR, SPAIN'S ESTIMATE"}
+  - {at: "Hapag-Lloyd told customers", dur: 3.0, kind: label, text: "*Hapag-Lloyd*", sub: "Germany's biggest container line"}
+  - {at: "by about 45% in 2026", dur: 2.6, kind: big, text: "+45%", sub: "HAPAG-LLOYD'S CARBON SURCHARGE, 2026"}
+  - {at: "about €96,000", dur: 2.4, kind: big, text: "€96,000", sub: "1,200 TONNES × €80"}
+  - {at: "falls by around €300,000", dur: 2.6, kind: big, text: "−€300,000", sub: "ROUGHLY THREE-QUARTERS OFF THE BILL"}
+  - {at: "about nine miles wide", dur: 2.4, kind: big, text: "9 MILES", sub: "THE STRAIT AT ITS NARROWEST"}
+  - {at: "The EU ETS Observatory", dur: 3.2, kind: label, text: "EU ETS *Observatory*", sub: "Set up by Puertos del Estado, Spain"}
+  - {at: "300 nautical miles of an", dur: 2.8, kind: big, text: "300 NAUTICAL MILES", sub: "FROM AN EU PORT, AT MOST"}
+  - {at: "More than 65% of its", dur: 2.8, kind: big, text: "65%+", sub: "OF ITS CONTAINERS MUST BE TRANSSHIPMENT"}
+  - {at: "around €33 million in annual", dur: 2.8, kind: big, text: "€33 MILLION", sub: "A YEAR, OUTSIDE THE EUROPEAN SYSTEM"}
+  - {at: "by about five days", dur: 2.0, kind: big, text: "−5 DAYS", sub: "MAERSK'S REASON"}
+  - {at: "Tanger Med began operating in 2007", dur: 2.8, kind: big, text: "2007", sub: "TANGER MED OPENS"}
+  - {at: "11 million twenty-foot containers", dur: 3.4, kind: big, text: "11 MILLION+", sub: "TWENTY-FOOT CONTAINERS, 2025 (+8.4%)"}
+  - {at: "1,319 mega-ships longer", dur: 2.8, kind: big, text: "1,319", sub: "MEGA-SHIPS IN 2025, UP FROM 1,217"}
+  - {at: "the CMA CGM Notre-Dame", dur: 2.6, kind: label, text: "CMA CGM *Notre-Dame*", sub: "About 24,000 twenty-foot containers"}
+  - {at: "just 13% in the period", dur: 2.6, kind: big, text: "13%", sub: "PIRAEUS'S SHARE, FROM ABOUT A THIRD"}
+  - {at: "5.9 million twenty-foot containers", dur: 2.8, kind: big, text: "5.9 MILLION", sub: "TWENTY-FOOT CONTAINERS, YEAR TO JUNE 2026"}
+  - {at: "around 41% in a single", dur: 2.4, kind: big, text: "+41%", sub: "TRANSSHIPMENT IN ONE YEAR"}
+  - {at: "$500 million expansion", dur: 2.6, kind: big, text: "$500 MILLION", sub: "THE EXPANSION, LATE 2025"}
+  - {at: "Hapag-Lloyd’s Essen Express", dur: 2.6, kind: label, text: "*Essen* Express", sub: "First ship at Damietta's new terminal"}
+  - {at: "3.3 million twenty-foot containers", dur: 2.8, kind: big, text: "3.3 MILLION", sub: "TWENTY-FOOT CONTAINERS A YEAR, FULLY BUILT"}
+  - {at: "announced in May 2022", dur: 2.4, kind: big, text: "MAY 2022", sub: "20 MONTHS BEFORE THE CARBON RULES"}
+  - {at: "grew 3.1% in 2025", dur: 2.0, kind: big, text: "+3.1%", sub: "ROTTERDAM, 2025"}
+  - {at: "Hamburg’s grew 7.3%", dur: 2.0, kind: big, text: "+7.3%", sub: "HAMBURG, 2025"}
+  - {at: "4.74 million twenty-foot containers", dur: 2.4, kind: big, text: "4.74 MILLION", sub: "TWENTY-FOOT CONTAINERS, ALGECIRAS"}
+  - {at: "On December 10, 2026", dur: 2.4, kind: big, text: "DECEMBER 10, 2026", sub: "TWO MORE PORTS JOIN THE LIST"}
+  - {at: "from 65% to 50%", dur: 2.6, kind: big, text: "65% → 50%", sub: "THE PROPOSED THRESHOLD"}
+  - {at: "The World Shipping Council", dur: 2.8, kind: label, text: "World *Shipping* Council", sub: "Speaks for the big carriers"}
+  - {at: "The environmental campaign group", dur: 2.8, kind: label, text: "Transport & *Environment*", sub: "Campaign group, Brussels"}
+  - {at: "about 12% of the shipping", dur: 2.6, kind: big, text: "12%", sub: "OF COVERED SHIPPING EMISSIONS"}
+  - {at: "around €920 million a year", dur: 2.8, kind: big, text: "€920 MILLION", sub: "A YEAR, AT €85 A TONNE"}
+
+credits_extra:
+  - ""
+  - "CREATIVE COMMONS VIDEO (CC BY, edited)"
+  - "Greece in Focus: youtu.be/YCj5prVcxfQ"
+  - "Niels Hebling: youtu.be/GFlXs9i2OKo"
+  - ""
+  - "SOURCES"
+  - "EU ETS Observatory, Puertos del Estado: reports on container traffic"
+  - "European Commission: ETS maritime monitoring report 2025; list of neighbouring transshipment ports"
+  - "Tanger Med Port Authority: 2025 activity"
+  - "Hapag-Lloyd: Damietta Alliance Container Terminals; APM Terminals: Suez Canal Container Terminal"
+  - "EFE, Lloyd’s List, Seatrade Maritime, Splash247, Transport & Environment, World Shipping Council"

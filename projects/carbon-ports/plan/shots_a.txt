@@ -1,0 +1,83 @@
+# phrase | source[@from] | options     (Y: = slot for an owner clip; X: = slot for stock still to pick; A: = photo; P: = pencil page; C: = chapter)
+0 | Y:hero, giant ship at sea, Notre-Dame or Pantheon | move=push
+Europe charges you for the carbon | pe11336544@3
+and in 2026, that charge | A:berl_flags
+Then you discover you could cut | Y:mega-ship alongside, cranes
+without replacing a single engine | A:engineroom
+Just a different port | Y:Tanger Med wide aerial
+That’s roughly what happened | Y:Maersk ship under way
+It stopped calling at Algeciras | Y:Algeciras cranes and ship
+and used Tanger Med instead | Y:Tanger Med, ship alongside
+across the Strait of Gibraltar in | pe28309097@3
+Spain’s state ports body | Y:Puertos del Estado building
+represented about €33 million | Y:Algeciras stacks
+in European carbon allowance revenue | pe855388@2
+After the change, it says | Y:Maersk ship, Tanger Med
+the service fell outside the system | pe28496106@0.3
+It isn’t just Morocco | Y:Tanger Med drone, cranes
+Egypt is opening giant new hubs | Y:Damietta terminal aerial
+and some international shipping services | Y:East Port Said cranes
+transfer their cargo there instead | Y:Damietta, box lifted
+Did Europe’s carbon rules push | Y:big ship in the Suez canal
+And if they did, whose fault | A:berl_curve
+Start with what Europe was | C:1 A price on carbon
+Ships burn huge amounts of fuel | Y:ship engine or funnel, ship at sea
+Cleaner fuels and new engines | pe38286597@1
+So in 2024, Europe brought shipping | pe30156205@2
+into its Emissions Trading System | pe9939406@5
+Big ships calling at ports | pe6190787@3
+plus Norway and Iceland | pe11709533@2
+now have to hand in permits | pe9034416@2
+to cover certain greenhouse gas | px88239@2
+One permit covers one tonne | pe4404096@4
+or its equivalent in other | pe5123350@10
+It’s often called a carbon tax | pe7710745@2
+Technically, it’s a cap-and-trade | pe7578613@4
+The number of permits is limited | A:berl_front
+and their price moves up | pe38783510@3
+But for a shipping line | pe6963487@1
+- | P:phase
+In 2026, the system also started | Y:big ship funnel, stern aerial
+counting methane and nitrous oxide | pe26736801@4
+two other greenhouse gases that | px262186@4
+Carriers passed it on | Y:Hapag-Lloyd ship
+Hapag-Lloyd told customers to expect | A:hapaghaus
+its carbon surcharge to rise | Y:Hapag-Lloyd boxes and ship
+by about 45% in 2026 | Y:Hapag-Lloyd ship aerial
+But Europe can’t charge | pe11168210@2
+- | P:voyages
+Notice what that rule is built | pe5302860@2
+Not where the cargo comes from | pe27275220@4
+It’s built around the ship’s voyage | Y:ship under way, aerial
+and which ports it calls at | pe6190794@4
+And in container shipping, where | Y:ship meeting tugs
+So, let’s put you in charge | C:2 You run the network
+Round numbers, just for illustration | pe8135802@2
+You run a mega-ship carrying | Y:mega-ship head on
+from Asia to the western Mediterranean | Y:mega-ship aerial, sea
+Most of those boxes are bound | Y:Valencia port aerial
+Option one: sail straight | Y:ship entering Valencia
+- | P:one
+Option two: stop just short | Y:Tanger Med, wide
+at a hub outside the EU | Y:Tanger Med, cranes from above
+and use a smaller feeder | pe28647987@3
+to carry the same Europe-bound | Y:crane with a box
+The big ship’s voyage is a little | Y:big ship from above
+- | P:two
+How much of that is charged | pe9364259@4
+But let’s assume Europe charges | pe8479058@3
+That’s about €96,000 | px3816@8
+So your carbon bill falls | Y:mega-ship bow
+roughly three-quarters | pe31949451@0.5
+- | P:tonnes
+The option with the lower carbon | pe37098574@1
+That’s the heart of this story | pe39925713@1
+A carbon bill and a carbon | pe40155725@4
+Your footprint depends on the greenhouse | Y:ship at sea with smoke
+Your bill also depends on where | Y:ship alongside, terminal
+Now, that’s only the carbon bill | pe16000995@2
+The switch itself isn’t free | pe33637804@1
+Moving boxes between ships means | Y:spreader and box
+storage, feeder costs, potentially | pe4292902@3
+and the risk of missed connections | pe35385393@4
+That’s why not every service | Y:MSC at Algeciras

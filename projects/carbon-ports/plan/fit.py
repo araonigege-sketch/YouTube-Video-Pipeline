@@ -1,0 +1,40 @@
+"""Fit every owner-clip shot inside one scene of its reel. Shots whose scene is long enough get a shifted in-point (written to
+plan/fits.json, read by build.py); the rest are listed with spare scenes from the same clip.  python3 plan/fit.py"""
+import json, sys
+from pathlib import Path
+sys.argv = ['x']; S = Path(__file__).resolve().parent; P = S.parent
+sys.path.insert(0, str(S)); sys.path.insert(0, str(P.parent.parent))
+(S / 'fits.json').write_text('{}')
+import build as b
+from channels.by_design_with_joe.compose import played_speed
+R = json.load(open(P / 'media/pd/shots.json')); fits = {}; used = {}; bad = []
+rows = [(r, n[0] - r[0]) for r, n in zip(b.rows, b.rows[1:]) if r[2].split('@')[0] in b.CLIPS]
+sp = {a: played_speed(P, {'src': f'pd/yt_{f}.mp4'}, 30) for a, (f, _) in b.CLIPS.items()}
+def scene(a, t):
+    for k, g in enumerate(R.get(f'yt_{b.CLIPS[a][0]}.mp4', [])):
+        if g['s'] - .05 <= t < g['e']: return k, g
+    return None, None
+def clash(a, x, y):                                     # short scene: one use; long take (>20 s): 3 s between moments
+    k, g = scene(a, x + .01)
+    if g is None: return True
+    if g['e'] - g['s'] <= 20: return any(g['s'] - .05 <= p < g['e'] - .05 for p, q, _ in used.get(a, []))
+    return any(x < q + 3.2 and y > p - 3.2 for p, q, _ in used.get(a, []))
+for pas in (0, 1):                                      # first the shots that already fit, then the rest around them
+    for (t, ph, src, o), d in rows:
+        a, f = src.split('@'); f = float(f); need = (d + .03) * (1 if o.get('real') else sp[a]); k, g = scene(a, f)
+        if g is None: pas or bad.append((t, ph, src, need, 'no scene')); continue
+        ok = f + need <= g['e'] and (o.get('reuse') or not clash(a, f, f + need))
+        if ok and not pas: used.setdefault(a, []).append((f, f + need, ph)); continue
+        if pas and not any(u[2] == ph for u in used.get(a, [])):
+            c = [x / 10 for x in range(int(g['s'] * 10) + 1, int((g['e'] - need) * 10))]
+            c = [x for x in c if not clash(a, x, x + need)]
+            if c: x = min(c, key=lambda v: abs(v - f)); fits[ph] = x; used.setdefault(a, []).append((x, x + need, ph))
+            else: bad.append((t, ph, src, need, f'scene {g["s"]:.1f}-{g["e"]:.1f}'))
+(S / 'fits.json').write_text(json.dumps(fits, ensure_ascii=False, indent=0)); print(len(fits), 'shifted')
+# a scene shorter than the 3 s guard around long takes, or already used in a short scene, counts as one use
+for t, ph, src, need, why in sorted(bad): print(f'{t:7.1f} {ph[:42]:42} {src:12} needs {need:.1f}  {why}')
+al = sorted({x[2].split('@')[0] for x in bad})
+for a in b.CLIPS:
+    sc = R.get(f'yt_{b.CLIPS[a][0]}.mp4', [])
+    fr = [f"{g['s']:.1f}-{g['e']:.1f}" for g in sc if g['e'] - g['s'] >= 2.2 and not clash(a, g['s'], g['e'])]
+    if a in al: print('spare', a, f'x{sp[a]:.2f}', ' '.join(fr))

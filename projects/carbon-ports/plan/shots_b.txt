@@ -1,0 +1,101 @@
+But there’s one kind of cargo | C:3 Cargo that never stops in Europe
+Containers that were never going | pe6595356@4
+Picture a container travelling | Y:box lifted onto ship
+from China to the United States | pe27950179@6
+swapped onto a second ship | Y:Tanger Med, two ships at the quay
+- | P:relay
+Same cargo. Same two ships | Y:two ships side by side
+But changing which side of a strait | Y:Strait, bay of Algeciras
+about nine miles wide | pe40401456@1
+the box changes ships on | Y:Tanger Med crane and box
+And this is where the evidence | Y:Algeciras quay
+The EU ETS Observatory | Y:Puertos del Estado meeting
+a monitoring project set up | Y:Puertos del Estado screens
+found that this kind of pure relay | Y:Algeciras box moves
+- | P:halved
+European port operators had warned | Y:news, Algeciras port president warns
+had warned about precisely this problem | Y:Algeciras press conference, reporters
+When the rules were being written | A:hemi_side
+Mediterranean ports warned that shipping | Y:Algeciras or Valencia aerial
+could simply move their hubs | Y:Tanger Med wide
+So Brussels added a safeguard | pe17816359@4
+In 2023, it named two neighbouring | A:berl_wide
+Tanger Med and East Port Said | Y:East Port Said crane line
+To qualify, a port had | Y:Tanger Med from the sea
+within 300 nautical miles | pe13375650@4
+about 345 miles | Y:ship bridge or radar
+More than 65% of its container | Y:cranes and stacks, Tanger Med
+And its country couldn’t already | pe34713169@3
+equivalent carbon pricing measures | pe9374446@1
+- | P:ignored
+But that safeguard addresses one | Y:ship berthing
+the same ship adding a stop | Y:Maersk ship at a quay
+It doesn’t necessarily prevent | pe39677083@3
+splitting the route between two | Y:two ships in port
+If the containers move to a different | Y:box from ship, close
+the big ship may never reach | Y:mega-ship from astern
+And for relay cargo that was | pe12122307@4
+the safeguard cannot bring two | A:ep_glass
+into the system. Changing a stop | Y:ship leaving Algeciras
+and changing a whole network are | Y:terminal by night
+And years earlier, in 2021 | A:berl_street
+the European Commission’s own impact | pe8348320@2
+the risk of ships avoiding European | Y:ship passing Gibraltar
+to be negligible. That’s not | A:berl_flags2
+That’s not necessarily a story | Y:crew or port workers
+It’s a story about how the design | pe8847932@3
+the financial incentives behind | pe30882814@0.2
+Now, let’s go back to that | Y:Maersk ship aerial
+- | P:mecl
+By 2025, the service had been | Y:APM Terminals Tanger, Maersk ship
+had been reorganised around Tanger | Y:Tanger Med quay, Maersk ship
+The Observatory estimated that | Y:Puertos del Estado table
+around €33 million in annual | pe8479058@11 | reuse=the carbon money again, a later moment
+outside the European system. Notice | pe37234247@4
+Notice what kind of cargo that is | pe30262137@6
+Much of it moves between South Asia | pe41169975@4
+the Middle East and America | pe11336233@2
+Europe wasn’t necessarily selling | px28303@4
+It was selling a place to change | Y:Algeciras cranes above
+And Morocco could sell that too | Y:Tanger Med aerial sunset
+But here’s the twist | Y:Maersk bow
+removing the westbound Algeciras call | Y:Maersk ship in Algeciras
+would cut transit times by about | pe37223255@6
+And the company told the Spanish | pe39108087@2
+that the decision was driven | Y:Maersk executive, announcement
+unrelated to Europe’s carbon rules | pe10956356@2
+Whatever the motive, the regulatory | A:ep_flags
+A service that used to fall | Y:Maersk ship leaving
+no longer does. Morocco didn’t | Y:Maersk ship, open water
+Morocco didn’t become competitive | C:4 Morocco was ready
+It had already spent years | Y:Tanger Med under construction
+The carbon rules introduced one | A:berl_curve | reuse=the Commission again, a different crop | crop=[0.3,0.2,0.6,0.6]
+The numbers show how ready | Y:Tanger Med control room
+Tanger Med began operating in 2007 | Y:Tanger Med first cranes
+By 2020, it was already handling | Y:Tanger Med stacks top-down
+than Valencia or Algeciras | Y:Valencia cranes
+In 2025, it handled the equivalent | Y:Tanger Med quay full
+twenty-foot containers, up 8.4 | Y:straddle carrier or truck, Tanger Med
+That’s more than Spain’s two | Y:Valencia or Algeciras aerial
+It’s also where the giants go | Y:news, giant ship at Tanger Med
+In 2025, Tanger Med welcomed | Y:Maersk mega-ship aerial
+1,319 mega-ships longer than | Y:mega-ship at Tanger Med
+longer than 290 metres, about | Y:mega-ship side, along the hull
+up from 1,217 the year before | Y:Tanger Med cranes sky
+In July 2026, one of the largest | Y:news, Notre-Dame at Tanger Med
+container ships in the world called | Y:news, Notre-Dame arriving
+the CMA CGM Notre-Dame, with | Y:Notre-Dame bow, Suez
+equivalent to about 24,000 | Y:Notre-Dame side
+It’s the biggest ship under | Y:Notre-Dame stern, flag
+The ship still calls at major | pe31908891@8
+But the fact that Morocco can | Y:news, Notre-Dame, tugs
+ships of this size shows just | Y:Notre-Dame in canal
+how seriously European terminals | Y:Algeciras cranes, MSC
+And when Maersk and Hapag-Lloyd | Y:Maersk and Hapag-Lloyd CEOs
+their joint network around a handful | Y:Hapag-Lloyd and Maersk ships
+Tanger Med was one of them | Y:Tanger Med with Maersk ship
+By the way, if you’re enjoying | pe11306567@10
+where one line in a regulation | A:hemi_wide
+the movements of some of the biggest | Y:big ship aerial
+that’s exactly what we explore | Y:container ship, crane, night
+Subscribing is an easy way | pe38117532@2
