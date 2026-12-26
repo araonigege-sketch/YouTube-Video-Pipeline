@@ -660,6 +660,9 @@ def build_overlay(P, edit, ch, words, shots, log=print) -> tuple[Path, list[floa
         if mention:
             ts = float(mention[-1]["s"]) - 1.2 - a
             c.subscribe(ts, min(end, ts + 5.0))
+        # ep12's script asks mid-video: the video still ends on the card (owner's rule)
+        if b >= words.words[-1]["e"] and (not mention or mention[-1]["s"] - a < end - 60):
+            c.subscribe(end - 5.2, end)
     for n in edit.get("nudges", []):               # owner, 2026-11-26: two mid-video like & subscribe nudges
         t0 = resolve(words, n, 0.0, 0.0) - a
         if 0 <= t0 < end - 1:
