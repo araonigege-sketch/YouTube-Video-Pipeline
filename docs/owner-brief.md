@@ -181,3 +181,5 @@ Update this file whenever the owner gives new standing instructions.
   what Joe says against it. Ep. 8: Sané "Sah-nay" (the owner’s ruling, 2026-12-26: S, not the German Z), Salah Arabic "Sah-laah", Leão Portuguese "Lee-aow", Vinčić Slovene "Vinchitch",
   Osimhen Nigerian "Oh-sim-hen", Napoli Italian "Nah-poh-lee", Gündoğdu Turkish "Gündohdu" (silent ğ); Joe says Galatasaray, Fenerbahçe, Beşiktaş,
   Trabzonspor, Yıldırım, Koca ("Koja"), Ankaragücü, Meler, Asensio, Ederson, Marseille and beIN correctly as written.
+  Staged 2026-12-26: 266 shots, 34 pencil writings, 142 printed texts, 12 maps, frame QA 0 flags, sound 38.1 dB. Real photos for eleven people;
+  Aziz Yıldırım and Faruk Koca are shown by name only (no usable photo reached; `media/wiki/yildirim.jpg` / `koca.jpg` are picked up if added).
