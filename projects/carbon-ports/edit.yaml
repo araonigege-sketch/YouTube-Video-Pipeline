@@ -575,7 +575,7 @@ shots:
   - {at: "in a single year. Its main", src: "pd/yt_l_E1WqOpUPo.mp4", crop: [0.156, 0, 0.688, 0.86], from: 686.65, move: "none"}
   - {at: "Its main terminal, run", src: "pd/yt_OaX3fZ6mnw0.mp4", box: true, from: 30.2, move: "none", real: true}
   - {at: "opened a $500 million expansion", src: "pd/yt_l_E1WqOpUPo.mp4", crop: [0.156, 0, 0.688, 0.86], from: 554.3, move: "none"}
-  - {at: "in late 2025 Then", src: "pd/yt_OaX3fZ6mnw0.mp4", box: true, from: 24.8, move: "none", real: true}
+  - {at: "in late 2025 Then", src: "pd/yt_OaX3fZ6mnw0.mp4", box: true, from: 34.0, move: "none"}
   - {"at": "Then, in February 2026", "src": "pd/pending_219.mp4"}
   - {at: "a brand-new terminal opened", src: "pd/yt_sOhnO_BDPFY.mp4", crop: [0, 0, 0.83, 0.83], from: 133.0, move: "none"}
   - {"at": "The first ship to call was", "src": "pd/pending_221.mp4"}
