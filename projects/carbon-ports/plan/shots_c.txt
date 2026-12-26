@@ -11,6 +11,7 @@ COSCO turned it into one | PCTA@91.8
 - | P:detour
 Across the region, the shift | PIR@290
 By the Observatory’s measure of | Y:Puertos del Estado, papers
+long-haul gateway traffic | Y:Puertos del Estado, listening
 Piraeus’s share of the eastern | PIR@69
 from about a third in 2022 | PIR@211
 to just 13% in the period | PIR@239
@@ -53,6 +54,7 @@ Which is why the stakes | C:6 What Europe stands to lose
 What Europe stands to lose | RWG@182
 It’s connectivity. The | RWG@80
 The Observatory found the share | Y:Puertos del Estado, reading
+the share of long-haul imports | Y:Valencia from above
 delivered directly to EU ports | PCTA@13
 - | P:direct
 So while western European hubs | pe6190779@1
@@ -67,6 +69,7 @@ And over time, that can mean | pe4293548@4
 and less revenue and investment | HAM@103
 There may even be a second | pe14566219@1
 On the freight corridor between | Y:GNV ferry aerial
+Spain and Italy | Y:GNV ferry aerial 2
 - | P:ferries
 It suggests carbon costs on shipping | Y:GNV ferry stern
 nudging some cargo back | pe7183495@2
@@ -91,7 +94,9 @@ long before 2024. In | Y:Port Said old terminal
 In March 2025, the European | A:berl_front | reuse=the Commission's own report, the same building closer | crop=[0.2,0.1,0.6,0.6]
 found no significant evidence | pe6700020@3
 The Observatory, established by | Y:Puertos del Estado building
+by Spain’s national port authority | Y:Puertos del Estado ministers
 has since raised stronger concerns | Y:Puertos del Estado speaker
+concerns and warns that some | Y:Puertos del Estado, speaker
 some of these changes are becoming | Y:Tanger Med stacks
 Europe’s carbon rules didn’t create | Y:Damietta aerial
 But for some shipping arrangements | pe29903737@2

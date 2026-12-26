@@ -42,11 +42,11 @@ It’s built around the ship’s voyage | CEO@71.65
 You run a mega-ship carrying | NDS@46.7
 to carry the same Europe-bound | SCT@606.1
 The big ship’s voyage is a little | MED@91.9 | real=true | reuse=the ship from above, second look
-Moving boxes between ships means | SCT@603.1 | real=true
-But changing which side of a strait | pe40401456@1
+Moving boxes between ships means | SCT@603.0 | real=true
+But changing which side of a strait | pe40401453@0.5
 about 345 miles | CEO@66.0
 If the containers move to a different | MED@25.0 | real=true
-the risk of ships avoiding European | pe28309097@4
+the risk of ships avoiding European | pe28309097@10 | reuse=the strait again, later in the same pass
 That’s not necessarily a story | SCT@313.7
 that the decision was driven | CEO@7.0
 And when Maersk and Hapag-Lloyd | CEO@24.5
@@ -66,4 +66,28 @@ neighbouring transshipment ports subject | SCT@574.6
 Its proposals include lowering | TAH@121
 building ports that can compete | SCT@493.1
 On some of the routes that moved | CEO@36.7
-how would you stop companies | pe40401453@1
+how would you stop companies | pe40401453@4.6 | reuse=the strait returns for the closing thought
+Spain’s state ports body | PDE@37.95 | real=true
+Most of those boxes are bound | VAL@78.8
+Option one: sail straight | VAL@155.0 | real=true
+straight to an EU port | VAL@7.2 | real=true
+The EU ETS Observatory | PDE@68.35 | real=true
+a monitoring project set up | VAL@178.6
+by Spain’s state ports body | PDE@39.93 | real=true
+The Observatory estimated that | PDE@54.5 | real=true
+than Valencia or Algeciras | VAL@163.7
+It’s also where the giants go | pd/yt_sepaWPEe_CY.mp4@2.2
+In July 2026, one of the largest | pd/yt_sepaWPEe_CY.mp4@10.12 | real=true
+container ships in the world called | pd/yt_sepaWPEe_CY.mp4@13.45
+But the fact that Morocco can | pd/yt_sepaWPEe_CY.mp4@165.3 | real=true
+By the Observatory’s measure of | PDE@35.85 | real=true
+long-haul gateway traffic | PDE@57.03 | real=true
+The Observatory found the share | PDE@50.7 | real=true
+the share of long-haul imports | VAL@157.95 | real=true
+On the freight corridor between | GNV@4.75 | quick=true
+Spain and Italy | pe34631355@3
+It suggests carbon costs on shipping | GNV@61.4
+The Observatory, established by | PDE@17.2 | real=true
+by Spain’s national port authority | PDE@13.9
+has since raised stronger concerns | PDE@52.65 | real=true
+concerns and warns that some | PDE@58.75

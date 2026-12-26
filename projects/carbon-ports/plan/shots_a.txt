@@ -10,6 +10,7 @@ It stopped calling at Algeciras | Y:Algeciras cranes and ship
 and used Tanger Med instead | Y:Tanger Med, ship alongside
 across the Strait of Gibraltar in | pe28309097@3
 Spain’s state ports body | Y:Puertos del Estado building
+estimates the old route | Y:Puertos del Estado, chair
 represented about €33 million | Y:Algeciras stacks
 in European carbon allowance revenue | pe855388@2
 After the change, it says | Y:Maersk ship, Tanger Med
@@ -58,6 +59,7 @@ You run a mega-ship carrying | Y:mega-ship head on
 from Asia to the western Mediterranean | Y:mega-ship aerial, sea
 Most of those boxes are bound | Y:Valencia port aerial
 Option one: sail straight | Y:ship entering Valencia
+straight to an EU port | Y:Valencia yard and crane
 - | P:one
 Option two: stop just short | Y:Tanger Med, wide
 at a hub outside the EU | Y:Tanger Med, cranes from above
