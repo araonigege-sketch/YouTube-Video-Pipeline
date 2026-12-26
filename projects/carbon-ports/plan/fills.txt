@@ -82,7 +82,7 @@ container ships in the world called | pd/yt_sepaWPEe_CY.mp4@13.45
 But the fact that Morocco can | pd/yt_sepaWPEe_CY.mp4@165.3 | real=true
 By the Observatory’s measure of | PDE@35.85 | real=true
 long-haul gateway traffic | PDE@57.03 | real=true
-The Observatory found the share | PDE@50.7 | real=true
+The Observatory found the share | PDE@65.45 | real=true
 the share of long-haul imports | VAL@157.95 | real=true
 On the freight corridor between | GNV@4.75 | quick=true
 Spain and Italy | pe34631355@3

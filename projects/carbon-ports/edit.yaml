@@ -612,7 +612,7 @@ shots:
   - {at: "Which is why the stakes", page: "chapter", n: 6, title: "What Europe stands to lose"}
   - {at: "What Europe stands to lose", src: "pd/yt_B_JczjihVxs.mp4", from: 182.0, move: "none"}
   - {at: "It’s connectivity. The", src: "pd/yt_B_JczjihVxs.mp4", from: 80.0, move: "none", quick: true}
-  - {at: "The Observatory found the share", src: "pd/yt_b0Hxwmrbpgg.mp4", from: 50.7, move: "none", quick: true, real: true}
+  - {at: "The Observatory found the share", src: "pd/yt_b0Hxwmrbpgg.mp4", from: 65.45, move: "none", quick: true, real: true}
   - {at: "the share of long-haul imports", src: "pd/yt_HUdzt0DM02c.mp4", crop: [0, 0.18, 0.82, 0.82], from: 157.95, move: "none", real: true}
   - {at: "delivered directly to EU ports", src: "pd/yt_vdmzR1OmQgY.mp4", crop: [0, 0, 0.88, 0.88], from: 12.3, move: "none"}
   - at: fell from about 68%
