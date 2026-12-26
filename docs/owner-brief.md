@@ -175,3 +175,9 @@ Update this file whenever the owner gives new standing instructions.
   (pencil = THE figure of the scene, about every 20–30 s; printed = names, places, headings, terms, second-rank figures; otherwise no text).
   v4: 279 pencil writings became 37, with about 115 printed texts, the rest deleted; the narration is unchanged.
   **v4 delivered 2026-12-24** (15:07, sound 38.8 dB, frame QA 0 flags, no empty stretches), awaiting the owner's view.
+- **Ep. 8, Turkish football (`projects/turkish-football`, "Turkish Football Is Completely Out of Control", started 2026-12-26).**
+  **Names follow their real origin, not the country of the story** (owner: "names like Salah and Sané are not Turkish. So check the origin of
+  names to know how to direct Joe"). For every name: find the person's own language, look up the documented pronunciation, respell toward it, and check
+  what Joe says against it. Ep. 8: Sané German "Zah-nay" (z), Salah Arabic "Sah-laah", Leão Portuguese "Lee-aow", Vinčić Slovene "Vinchitch",
+  Osimhen Nigerian "Oh-sim-hen", Napoli Italian "Nah-poh-lee", Gündoğdu Turkish "Gündohdu" (silent ğ); Joe says Galatasaray, Fenerbahçe, Beşiktaş,
+  Trabzonspor, Yıldırım, Koca ("Koja"), Ankaragücü, Meler, Asensio, Ederson, Marseille and beIN correctly as written.
