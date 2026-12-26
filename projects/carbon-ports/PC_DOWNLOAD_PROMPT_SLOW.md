@@ -5,7 +5,7 @@ Paste everything below the line into the same Claude Code session on your PC. It
 My connection is slow today, so please change the YouTube download job for Google Drive folder
 "By Design With Joe/ep12-carbon-ports". Let the clip that is downloading now finish, then stop the old list and use only this one:
 
-- Skip any video that is already fully downloaded in the folder. Do not download d3a8Dsjl09Y any more: it is no longer needed.
+- Skip any video that is already fully downloaded in the folder. Do not download d3a8Dsjl09Y or oJF2ZRAnrQI: they are no longer needed.
 - Maximum 1080p, picture only, no sound. For a whole video:
   `yt-dlp -f "bv*[height<=1080][ext=mp4]/bv*[height<=1080]" --remux-video mp4 -o "<folder>/yt_%(id)s.%(ext)s" <url>`
 - Where a time range is given, download only that part, by adding `--download-sections "*START-END"` (seconds). For the video with
@@ -23,7 +23,7 @@ My connection is slow today, so please change the YouTube download job for Googl
 6. https://www.youtube.com/watch?v=TIaJ4BM5ZXs   whole
 7. https://www.youtube.com/watch?v=b0Hxwmrbpgg   0-75
 8. https://www.youtube.com/watch?v=OaX3fZ6mnw0   0-60
-9. https://www.youtube.com/watch?v=oJF2ZRAnrQI   0-125
+9. https://www.youtube.com/watch?v=HG4IvMu08ZU   whole
 10. https://www.youtube.com/watch?v=rH1zMfxL3jE   60-180
 11. https://www.youtube.com/watch?v=sepaWPEe_CY   0-85
 12. https://www.youtube.com/watch?v=FoVeseAxEQI   0-100

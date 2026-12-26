@@ -90,6 +90,8 @@ projects/<slug>/
   clips + timestamps here, the owner downloads them on their computer into Drive, then fetch from Drive.
   Don't hand the owner a list to download by hand: write a paste-ready prompt for a Claude Code session on their PC
   (template: projects/container-ports/PC_DOWNLOAD_PROMPT.md) that checks each licence and downloads into Drive.
+  Before a clip goes on the list, print its channel (`yt-dlp --print channel`): only the port's, company's or government's own channel counts as
+  press footage. Ep12's first list had two films by an independent drone creator ("Report of Algeciras"); they were dropped, not used.
   Hosts a task needs are proposed through the environment approval prompt first; if that request fails (the service has
   rejected it twice), give the owner the list of hosts to add manually in Settings (owner, 2026-12-14).
   Ask only for clips the edit needs (plan the shot list first; no speculative extras).
