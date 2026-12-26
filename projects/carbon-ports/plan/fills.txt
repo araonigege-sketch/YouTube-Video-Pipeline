@@ -1,5 +1,5 @@
 # made by fills.py from fills_t.txt
-0 | HLC@0.6
+0 | HLC@1.7 | real=true
 and used Tanger Med instead | MED@95.6
 Did Europe’s carbon rules push | SUE@10
 at a hub outside the EU | MED@91.5
@@ -18,3 +18,16 @@ if its rivals grow faster | MED@5.2
 to its role as a relay hub | pd/yt_Y7-d30filLE.mp4@23.5
 When those two drift apart | PAN@47.9
 Because moving emissions somewhere | SUE@42.6 | reuse=ship leaving, a later moment of the same take
+Egypt is opening giant new hubs | TAH@13
+Egypt has been building something | TAH@340
+a brand-new terminal opened | TAH@133
+When fully developed, the terminal | TAH@94
+an annual handling capacity | TAH@113.5
+up to 3.3 million twenty-foot | TAH@65
+And here’s the detail I find | TAH@41
+Europe’s carbon rules didn’t create | TAH@22
+Damietta and Abu Qir, joined | TAH@46
+transshipment threshold from 65 | TAH@32
+simply for developing competitive | TAH@288
+And North Africa’s ports were | TMD@183 | box=true
+It had already spent years | TMD@17 | box=true

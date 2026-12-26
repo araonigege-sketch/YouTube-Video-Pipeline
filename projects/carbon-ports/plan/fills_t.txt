@@ -18,3 +18,16 @@
 902.8 | pd/yt_Y7-d30filLE.mp4@23.5
 1072.4 | PAN@47.9
 1109.0 | SUE@42.6 | reuse=ship leaving, a later moment of the same take
+40.5 | TAH@13
+614.4 | TAH@340
+709.6 | TAH@133
+721.4 | TAH@94
+723.3 | TAH@113.5
+725.7 | TAH@65
+733.6 | TAH@41
+932.4 | TAH@22
+962.3 | TAH@46
+976.7 | TAH@32
+1005.2 | TAH@288
+910.0 | TMD@183 | box=true
+512.9 | TMD@17 | box=true
