@@ -183,3 +183,5 @@ Update this file whenever the owner gives new standing instructions.
   Trabzonspor, Yıldırım, Koca ("Koja"), Ankaragücü, Meler, Asensio, Ederson, Marseille and beIN correctly as written.
   Staged 2026-12-26: 266 shots, 34 pencil writings, 142 printed texts, 12 maps, frame QA 0 flags, sound 38.1 dB. Real photos for eleven people;
   Aziz Yıldırım and Faruk Koca are shown by name only (no usable photo reached; `media/wiki/yildirim.jpg` / `koca.jpg` are picked up if added).
+  **Delivered 2026-12-26** (17:12, sound 37.9 dB, frame QA 0 flags, no empty stretches), awaiting the owner's view. Lesson: the first render had ten shots
+  that opened on an empty page for 1–2 s. Put the first item on the page within ~0.1 s of the shot's start, whatever word it illustrates.
