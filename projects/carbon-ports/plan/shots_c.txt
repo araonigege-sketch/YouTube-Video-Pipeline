@@ -44,6 +44,7 @@ are European companies. And | HAM@60
 And this investment was announced | Y:Hapag-Lloyd office or bridge
 before shipping entered Europe’s | pe17116833@2
 Hapag-Lloyd called it its dedicated | Y:Hapag-Lloyd ship
+dedicated strategic transshipment hub | Y:Hapag-Lloyd ship 2
 for the eastern Mediterranean. The | pe32964406@3
 The competition was already | Y:Damietta ship arriving
 Europe’s carbon rules simply | pe17116628@1

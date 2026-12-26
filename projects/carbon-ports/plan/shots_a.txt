@@ -44,6 +44,7 @@ Carriers passed it on | Y:Hapag-Lloyd ship
 Hapag-Lloyd told customers to expect | A:hapaghaus
 its carbon surcharge to rise | Y:Hapag-Lloyd boxes and ship
 by about 45% in 2026 | Y:Hapag-Lloyd ship aerial
+2026 But | Y:Hapag-Lloyd ship at sea
 But Europe can’t charge | pe11168210@2
 - | P:voyages
 Notice what that rule is built | pe5302860@2

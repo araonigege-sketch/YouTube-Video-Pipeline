@@ -144,7 +144,7 @@
   "h": 1080
  },
  "pe28309097": {
-  "credit": "David Pickup |  Advertising & Marketing  \ud83c\uddec\ud83c\udde7 (Pexels)",
+  "credit": "David Pickup (Pexels)",
   "page": "https://www.pexels.com/video/28309097/",
   "w": 1920,
   "h": 1080
@@ -644,6 +644,12 @@
  "px28303": {
   "credit": "caelan (Pixabay)",
   "page": "https://pixabay.com/videos/id-28303/",
+  "w": 1920,
+  "h": 1080
+ },
+ "pe40401453": {
+  "credit": "Ludovic Delot (Pexels)",
+  "page": "https://www.pexels.com/video/40401453/",
   "w": 1920,
   "h": 1080
  }
