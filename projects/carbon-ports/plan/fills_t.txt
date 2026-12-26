@@ -119,5 +119,83 @@
 715.7 | pe36839329@24 | reuse=another stretch of the take, her name filling the frame
 1096.4 | pe39364482@10
 1111.2 | pe40145888@10.4 | reuse=only the wake is left
-1081.4 | pe26893760@27.5
-1104.6 | pe35888034@2
+1081.4 | pe26893760@27.5 | reuse=the bridge end
+1104.6 | pe35888034@2 | reuse=her stern and funnel, the point of the line
+9.1 | PCTB@45.6 | real=true
+13.8 | PCTB@20.9 | real=true
+15.3 | A40@129.3 | real=true
+16.8 | HGA@6.2 | real=true
+18.4 | HGA@18.2
+28.3 | A40@329.9 | real=true
+33.7 | SUE@34.25 | real=true
+38.8 | HDN@60.5 | box=true
+190.5 | PCTA@41.4
+225.3 | pe35801157@24
+268.6 | PCTB@31.8
+282.5 | A40@164.72 | real=true
+284.0 | A40@12.12 | real=true
+303.4 | HGA@26.5
+314.4 | A40@168.4 | real=true
+316.1 | A40@180.25 | real=true
+323.1 | A40@18.68 | real=true
+324.2 | A40@178.25 | real=true
+337.4 | ZAD@87.7 | box=true | real=true
+338.9 | ZAD@96.1 | box=true
+343.9 | HGA@11.2
+346.5 | TMD@150 | box=true
+356.0 | TMD@10.5 | box=true
+358.0 | SCT@462 | real=true
+360.5 | PCTB@56.45 | real=true
+367.6 | MED@40.2 | real=true
+369.6 | PCTB@58.45 | real=true
+391.4 | PCTA@52.8
+394.1 | pe6618035@16
+399.0 | pe29904000@15
+413.1 | PCTA@75.7
+440.7 | pe36838174@8
+454.4 | MED@50.6 | real=true
+456.2 | HDN@10.7 | box=true
+458.5 | A40@213.75 | real=true
+478.2 | HGA@22.3 | real=true | reuse=the same terminal, now over its cranes
+480.6 | TMD@159 | box=true | reuse=the same cranes from the sea side
+483.1 | CEO@13.25 | real=true
+485.2 | HGA@0.15 | real=true
+503.0 | pe35888034@28 | reuse=the Maersk ship, further down the river
+505.5 | A40@217.66 | real=true
+506.9 | A40@210.35 | real=true
+522.7 | HDN@67.5 | box=true
+526.1 | MED@27.87 | real=true
+527.5 | MED@34.5 | real=true
+531.8 | MED@65.55 | real=true
+533.6 | HDN@6.45 | box=true | reuse=straight down on the yard, before the turn
+539.5 | A40@323.95 | real=true
+540.7 | VAL@22.0 | real=true
+541.9 | ZAD@112 | box=true
+546.5 | HDN@28.5 | box=true
+555.9 | PCTA@57.5
+582.6 | A40@146.84 | real=true
+584.0 | A40@174.9 | real=true
+592.8 | HDN@2.0 | box=true
+603.4 | pe35907909@18 | reuse=the night port, a different ship
+671.8 | HCJ@11.4 | box=true | real=true
+675.5 | TAH@72
+694.3 | SCT@500
+707.0 | RHZ@98.2 | box=true
+729.0 | RHZ@116.2 | box=true | hold=one move along the trucks
+767.2 | TAH@86
+807.0 | PCTA@28.6
+820.8 | TAH@302
+876.2 | ZAD@45.05 | box=true | real=true
+877.6 | HGA@14.8 | real=true | reuse=the same quay, a later stretch
+899.6 | HCJ@22.6 | box=true
+929.1 | PCTA@64.2
+941.6 | PCTA@97.6
+946.1 | CEO@43.33 | real=true
+950.0 | TAH@312
+980.6 | pe32747073@20
+983.0 | PCTA@80.8
+986.0 | pe26893760@9 | reuse=the bow end of the ship this time
+1000.1 | TMD@103 | box=true
+1077.4 | TMD@190 | box=true
+1122.4 | pe36838174@42 | reuse=she is leaving now
+1125.4 | pe2943126@14

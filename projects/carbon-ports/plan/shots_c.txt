@@ -83,6 +83,7 @@ grew 3.1% in 2025 | RWG@36.85
 and Hamburg’s grew 7.3 | pe32914871@1
 Algeciras still handled the equivalent | A:algeciras1
 4.74 million twenty-foot containers | Y:Algeciras MSC ship
+million twenty-foot containers | Y:4.74 million twenty-foot containers
 A port can grow and still | pe13372582@1
 if its rivals grow faster | Y:Tanger Med drone
 Now, you might be wondering | C:7 Was it really the carbon rules?
@@ -118,6 +119,7 @@ though that isn’t law yet | pe19858837@1
 Its proposals include lowering | Y:Egyptian terminal, stacks
 transshipment threshold from 65 | Y:Damietta stacks
 introducing additional criteria based | Y:cranes, Tanger Med
+the location and capabilities | Y:introducing additional criteria based
 and temporarily reducing carbon | Y:big ship alongside
 for certain large container ships | Y:mega-ship aerial
 But these proposals come with | A:hemi_flags

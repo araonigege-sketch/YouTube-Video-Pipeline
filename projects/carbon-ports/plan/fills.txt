@@ -119,5 +119,83 @@ The first ship to call was | pe39631757@0.3 | crop=[0,0.26,0.7,0.7]
 with capacity equivalent to 13,117 | pe36839329@24 | reuse=another stretch of the take, her name filling the frame
 Those are two very different | pe39364482@10
 isn’t the same achievement | pe40145888@10.4 | reuse=only the wake is left
-for the world’s biggest ships | pe26893760@27.5
-Whether the ships actually became | pe35888034@2
+for the world’s biggest ships | pe26893760@27.5 | reuse=the bridge end
+Whether the ships actually became | pe35888034@2 | reuse=her stern and funnel, the point of the line
+Then you discover you could cut | PCTB@45.6 | real=true
+Just a different port | PCTB@20.9 | real=true
+That’s roughly what happened | A40@129.3 | real=true
+with a Maersk service | HGA@6.2 | real=true
+It stopped calling at Algeciras | HGA@18.2
+represented about €33 million | A40@329.9 | real=true
+After the change, it says | SUE@34.25 | real=true
+It isn’t just Morocco | HDN@60.5 | box=true
+Option two: stop just short | PCTA@41.4
+So your carbon bill falls | pe35801157@24
+That’s why not every service | PCTB@31.8
+swapped onto a second ship | A40@164.72 | real=true
+in the Mediterranean | A40@12.12 | real=true
+Same cargo. Same two ships | HGA@26.5
+And this is where the evidence | A40@168.4 | real=true
+is strongest | A40@180.25 | real=true
+found that this kind of pure relay | A40@18.68 | real=true
+pure relay transshipment | A40@178.25 | real=true
+European port operators had warned | ZAD@87.7 | box=true | real=true
+had warned about precisely this problem | ZAD@96.1 | box=true
+Mediterranean ports warned that shipping | HGA@11.2
+could simply move their hubs | TMD@150 | box=true
+Tanger Med and East Port Said | TMD@10.5 | box=true
+in Egypt as special | SCT@462 | real=true
+To qualify, a port had | PCTB@56.45 | real=true
+More than 65% of its container | MED@40.2 | real=true
+container traffic had to | PCTB@58.45 | real=true
+But that safeguard addresses one | PCTA@52.8
+the same ship adding a stop | pe6618035@16
+splitting the route between two | pe29904000@15
+into the system. Changing a stop | PCTA@75.7
+Now, let’s go back to that | pe36838174@8
+By 2025, the service had been | MED@50.6 | real=true
+had been reorganised around Tanger | HDN@10.7 | box=true
+instead of Algeciras | A40@213.75 | real=true
+It was selling a place to change | HGA@22.3 | real=true | reuse=the same terminal, now over its cranes
+And Morocco could sell that too | TMD@159 | box=true | reuse=the same cranes from the sea side
+But here’s the twist | CEO@13.25 | real=true
+removing the westbound Algeciras call | HGA@0.15 | real=true
+A service that used to fall | pe35888034@28 | reuse=the Maersk ship, further down the river
+carbon pricing system | A40@217.66 | real=true
+no longer does. Morocco didn’t | A40@210.35 | real=true
+Tanger Med began operating in 2007 | HDN@67.5 | box=true
+By 2020, it was already handling | MED@27.87 | real=true
+already handling more | MED@34.5 | real=true
+In 2025, it handled the equivalent | MED@65.55 | real=true
+the equivalent of more than | HDN@6.45 | box=true | reuse=straight down on the yard, before the turn
+That’s more than Spain’s two | A40@323.95 | real=true
+two biggest container | VAL@22.0 | real=true
+ports combined | ZAD@112 | box=true
+In 2025, Tanger Med welcomed | HDN@28.5 | box=true
+up from 1,217 the year before | PCTA@57.5
+how seriously European terminals | A40@146.84 | real=true
+terminals must take the | A40@174.9 | real=true
+Tanger Med was one of them | HDN@2.0 | box=true
+that’s exactly what we explore | pe35907909@18 | reuse=the night port, a different ship
+And in March 2025, hubs | HCJ@11.4 | box=true | real=true
+overtook EU ports in eastern | TAH@72
+and its transshipment traffic | SCT@500
+Then, in February 2026 | RHZ@98.2 | box=true
+and roughly 80% of its traffic | RHZ@116.2 | box=true | hold=one move along the trucks
+The competition was already | TAH@86
+some of their relay business | PCTA@28.6
+More cargo arrives via hubs | TAH@302
+4.74 million twenty-foot containers | ZAD@45.05 | box=true | real=true
+million twenty-foot containers | HGA@14.8 | real=true | reuse=the same quay, a later stretch
+Lloyd’s List credits much | HCJ@22.6 | box=true
+some of these changes are becoming | PCTA@64.2
+instead of European ports. And | PCTA@97.6
+Shipping lines were redesigning | CEO@43.33 | real=true
+to operate outside Europe was | TAH@312
+introducing additional criteria based | pe32747073@20
+the location and capabilities | PCTA@80.8
+and temporarily reducing carbon | pe26893760@9 | reuse=the bow end of the ship this time
+argues that listing ports based | TMD@103 | box=true
+And Morocco and Egypt spent | TMD@190 | box=true
+moving their operations | pe36838174@42 | reuse=she is leaving now
+I’d be interested to hear how | pe2943126@14

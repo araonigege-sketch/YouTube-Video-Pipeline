@@ -7,7 +7,7 @@ rows=[]; prev=0.0; err=0
 # owner clips: alias -> (file, crop that removes a burned-in signature, logo or subtitle)
 SIG=[0,0,0.88,0.88]
 CR=[0,0,0.88,0.88]
-CLIPS={'A40':('2OGCm36pgv4',[0.12,0.1,0.76,0.76]),'MED':('JU3jKsjVSms',None),'TMD':('VgBuoPTp4to',[0.11,0.05,0.88,0.88]),'LOR':('goY3U2ZMKmU',None),'HGA':('HG4IvMu08ZU',None),'NDS':('TIaJ4BM5ZXs',None),
+CLIPS={'HDN':('HDN0fY5AHCU',None),'HCJ':('HcJWHGtqpt8',[0,0.02,1,0.703]),'RHZ':('rH1zMfxL3jE',[0.11,0,0.78,0.78]),'ZAD':('ZaD0DcMSIDk',None),'A40':('2OGCm36pgv4',[0.1,0.104,0.79,0.79]),'MED':('JU3jKsjVSms',None),'TMD':('VgBuoPTp4to',[0.11,0.05,0.88,0.88]),'LOR':('goY3U2ZMKmU',None),'HGA':('HG4IvMu08ZU',None),'NDS':('TIaJ4BM5ZXs',None),
        'SUE':('B6edmI3r-Yo',[0.1,0.1,0.9,0.9]),'PAN':('vDSTyuvQvWg',None),'TAH':('sOhnO_BDPFY',[0,0,0.83,0.83]),'SCT':('l_E1WqOpUPo',[0.156,0,0.688,0.86]),'CEO':('FoVeseAxEQI',[0.07,0,0.86,0.86]),'VAL':('HUdzt0DM02c',[0,0.18,0.82,0.82]),
        'GNV':('DuyGVZa8ADw',None),'PDE':('b0Hxwmrbpgg',None),'HLC':('oxA2vc2KUOs',CR),
        'PCTA':('vdmzR1OmQgY',SIG),'PCTB':('1B-kqKslQXY',SIG),'PIR':('YCj5prVcxfQ',None),'HAM':('GFlXs9i2OKo',None),'RWG':('B_JczjihVxs',None),'CMA':('F4o3zlGKTFw',[0.06,0.06,0.88,0.88])}
