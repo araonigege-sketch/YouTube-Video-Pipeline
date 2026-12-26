@@ -279,8 +279,8 @@ shots:
   - {at: "So Brussels added a safeguard", src: "broll/pe17816359.mp4", from: 4.0, move: "none"}
   - {at: "In 2023, it named two neighbouring", page: "photo", src: "archive/berl_wide.jpg", zoom: 0.05}
   - {at: "Tanger Med and East Port Said", src: "pd/yt_VgBuoPTp4to.mp4", crop: [0.11, 0.05, 0.88, 0.88], from: 10.5, move: "none", box: true}
-  - {at: "in Egypt as special", src: "pd/yt_l_E1WqOpUPo.mp4", crop: [0.156, 0, 0.688, 0.86], from: 462.0, move: "none", real: true}
-  - {at: "To qualify, a port had", src: "pd/yt_1B-kqKslQXY.mp4", crop: [0, 0, 0.88, 0.88], from: 56.45, move: "none", real: true}
+  - {at: "in Egypt as special", src: "pd/yt_l_E1WqOpUPo.mp4", crop: [0.156, 0, 0.688, 0.86], from: 468.52, move: "none", real: true}
+  - {at: "To qualify, a port had", src: "pd/yt_1B-kqKslQXY.mp4", crop: [0, 0, 0.88, 0.88], from: 49.25, move: "none", real: true}
   - {at: "within 300 nautical miles", src: "broll/pe13375650.mp4", from: 4.0, move: "none"}
   - {at: "about 345 miles", src: "pd/yt_FoVeseAxEQI.mp4", crop: [0.07, 0, 0.86, 0.86], from: 66.0, move: "none"}
   - {at: "More than 65% of its container", src: "pd/yt_JU3jKsjVSms.mp4", from: 40.2, move: "none", real: true}
@@ -465,15 +465,14 @@ shots:
   - {at: "already handling more", src: "pd/yt_JU3jKsjVSms.mp4", from: 34.5, move: "none", real: true}
   - {at: "than Valencia or Algeciras", src: "pd/yt_HUdzt0DM02c.mp4", crop: [0, 0.18, 0.82, 0.82], from: 163.7, move: "none"}
   - {at: "In 2025, it handled the equivalent", src: "pd/yt_JU3jKsjVSms.mp4", from: 65.55, move: "none", real: true}
-  - {at: "the equivalent of more than", src: "pd/yt_HDN0fY5AHCU.mp4", from: 6.45, move: "none", box: true, reuse: "straight down on the yard, before the turn"}
+  - {at: "the equivalent of more than", src: "broll/pe29904000.mp4", from: 34.0, move: "none", reuse: "the other end of the quay, boxes only"}
   - {at: "twenty-foot containers, up 8.4", src: "pd/yt_JU3jKsjVSms.mp4", from: 30.9, move: "none", real: true}
   - {at: "That’s more than Spain’s two", src: "pd/yt_2OGCm36pgv4.mp4", crop: [0.1, 0.104, 0.79, 0.79], from: 323.95, move: "none", quick: true, real: true}
-  - {at: "two biggest container", src: "pd/yt_HUdzt0DM02c.mp4", crop: [0, 0.18, 0.82, 0.82], from: 22.0, move: "none", quick: true, real: true}
-  - {at: "ports combined", src: "pd/yt_ZaD0DcMSIDk.mp4", from: 112.0, move: "none", box: true}
+  - {at: "two biggest container", src: "pd/yt_HUdzt0DM02c.mp4", crop: [0, 0.18, 0.82, 0.82], from: 78.6, move: "none", reuse: "Valencia is named here, the other end of the move"}
   - {at: "It’s also where the giants go", src: "pd/yt_sepaWPEe_CY.mp4", box: true, from: 2.2, move: "none"}
-  - {at: "In 2025, Tanger Med welcomed", src: "pd/yt_HDN0fY5AHCU.mp4", from: 28.5, move: "none", box: true}
+  - {at: "In 2025, Tanger Med welcomed", src: "pd/yt_HDN0fY5AHCU.mp4", from: 27.95, move: "none", box: true}
   - {at: "1,319 mega-ships longer than", src: "pd/yt_B6edmI3r-Yo.mp4", crop: [0.1, 0.1, 0.9, 0.9], from: 0.1, move: "none"}
-  - {at: "longer than 290 metres, about", src: "pd/yt_TIaJ4BM5ZXs.mp4", from: 28.6, move: "none", real: true}
+  - {at: "longer than 290 metres, about", src: "pd/yt_vdmzR1OmQgY.mp4", crop: [0, 0, 0.88, 0.88], from: 82.4, move: "none", real: true}
   - {at: "up from 1,217 the year before", src: "pd/yt_vdmzR1OmQgY.mp4", crop: [0, 0, 0.88, 0.88], from: 57.5, move: "none"}
   - {at: "In July 2026, one of the largest", src: "pd/yt_sepaWPEe_CY.mp4", box: true, from: 10.12, move: "none", real: true}
   - {at: "container ships in the world called", src: "pd/yt_sepaWPEe_CY.mp4", box: true, from: 13.45, move: "none"}
@@ -483,7 +482,7 @@ shots:
   - {at: "The ship still calls at major", src: "broll/pe31908891.mp4", from: 8.0, move: "none"}
   - {at: "But the fact that Morocco can", src: "pd/yt_sepaWPEe_CY.mp4", box: true, from: 165.3, move: "none", real: true}
   - {at: "ships of this size shows just", src: "pd/yt_TIaJ4BM5ZXs.mp4", from: 36.62, move: "none"}
-  - {at: "how seriously European terminals", src: "pd/yt_2OGCm36pgv4.mp4", crop: [0.1, 0.104, 0.79, 0.79], from: 146.84, move: "none", quick: true, real: true}
+  - {at: "how seriously European terminals", src: "pd/yt_2OGCm36pgv4.mp4", crop: [0.1, 0.104, 0.79, 0.79], from: 215.95, move: "none", quick: true, real: true}
   - {at: "terminals must take the", src: "pd/yt_2OGCm36pgv4.mp4", crop: [0.1, 0.104, 0.79, 0.79], from: 174.9, move: "none", real: true}
   - {at: "And when Maersk and Hapag-Lloyd", src: "pd/yt_FoVeseAxEQI.mp4", crop: [0.07, 0, 0.86, 0.86], from: 24.5, move: "none"}
   - {at: "their joint network around a handful", src: "pd/yt_FoVeseAxEQI.mp4", crop: [0.07, 0, 0.86, 0.86], from: 45.6, move: "none", real: true}
@@ -580,12 +579,12 @@ shots:
   - {at: "Port Said moved into first", src: "pd/yt_OaX3fZ6mnw0.mp4", box: true, from: 27.0, move: "none", real: true}
   - {at: "And in March 2025, hubs", src: "pd/yt_HcJWHGtqpt8.mp4", crop: [0, 0.02, 1, 0.703], from: 11.4, move: "none", box: true, real: true}
   - {at: "overtook EU ports in eastern", src: "pd/yt_sOhnO_BDPFY.mp4", crop: [0, 0, 0.83, 0.83], from: 72.0, move: "none"}
-  - {at: "Egypt’s own numbers are striking", src: "pd/yt_l_E1WqOpUPo.mp4", crop: [0.156, 0, 0.688, 0.86], from: 452.28, move: "none", real: true}
+  - {at: "Egypt’s own numbers are striking", src: "pd/yt_l_E1WqOpUPo.mp4", crop: [0.156, 0, 0.688, 0.86], from: 590.1, move: "none", real: true}
   - {at: "In the financial year ending", src: "pd/yt_l_E1WqOpUPo.mp4", crop: [0.156, 0, 0.688, 0.86], from: 611.7, move: "none"}
   - {at: "East Port Said handled the equivalent", src: "pd/yt_l_E1WqOpUPo.mp4", crop: [0.156, 0, 0.688, 0.86], from: 595.65, move: "none", real: true}
   - {at: "5.9 million twenty-foot containers", src: "pd/yt_l_E1WqOpUPo.mp4", crop: [0.156, 0, 0.688, 0.86], from: 627.2, move: "none"}
   - {at: "More than 93% of that was transshipment", src: "pd/yt_l_E1WqOpUPo.mp4", crop: [0.156, 0, 0.688, 0.86], from: 298.4, move: "none"}
-  - {at: "and its transshipment traffic", src: "pd/yt_l_E1WqOpUPo.mp4", crop: [0.156, 0, 0.688, 0.86], from: 500.0, move: "none"}
+  - {at: "and its transshipment traffic", src: "pd/yt_l_E1WqOpUPo.mp4", crop: [0.156, 0, 0.688, 0.86], from: 80.7, move: "none", real: true}
   - {at: "in a single year. Its main", src: "pd/yt_l_E1WqOpUPo.mp4", crop: [0.156, 0, 0.688, 0.86], from: 686.65, move: "none"}
   - {at: "Its main terminal, run", src: "pd/yt_OaX3fZ6mnw0.mp4", box: true, from: 30.2, move: "none", real: true}
   - {at: "opened a $500 million expansion", src: "pd/yt_l_E1WqOpUPo.mp4", crop: [0.156, 0, 0.688, 0.86], from: 554.3, move: "none"}
@@ -673,7 +672,7 @@ shots:
   - {at: "grew 3.1% in 2025", src: "pd/yt_B_JczjihVxs.mp4", from: 36.7, move: "none"}
   - {at: "and Hamburg’s grew 7.3", src: "broll/pe32914871.mp4", from: 1.0, move: "none"}
   - {at: "Algeciras still handled the equivalent", page: "photo", src: "archive/algeciras1.jpg", zoom: 0.05}
-  - {at: "4.74 million twenty-foot containers", src: "pd/yt_ZaD0DcMSIDk.mp4", from: 45.05, move: "none", quick: true, box: true, real: true}
+  - {at: "4.74 million twenty-foot containers", src: "pd/yt_2OGCm36pgv4.mp4", crop: [0.1, 0.104, 0.79, 0.79], from: 192.65, move: "none", quick: true, real: true}
   - {at: "million twenty-foot containers", src: "pd/yt_HG4IvMu08ZU.mp4", from: 14.8, move: "none", real: true, reuse: "the same quay, a later stretch"}
   - {at: "A port can grow and still", src: "broll/pe13372582.mp4", from: 1.0, move: "none"}
   - {at: "if its rivals grow faster", src: "pd/yt_JU3jKsjVSms.mp4", from: 43.15, move: "none", real: true}
@@ -754,7 +753,7 @@ shots:
   - {at: "the carbon costs associated with", src: "broll/pe7710745.mp4", from: 8.0, move: "none", reuse: "the bill again"}
   - {at: "instead of European ports. And", src: "pd/yt_vdmzR1OmQgY.mp4", crop: [0, 0, 0.88, 0.88], from: 97.6, move: "none"}
   - {at: "And the timing matters", src: "broll/pe15665134.mp4", from: 5.0, move: "none"}
-  - {at: "Shipping lines were redesigning", src: "pd/yt_FoVeseAxEQI.mp4", crop: [0.07, 0, 0.86, 0.86], from: 43.33, move: "none", real: true}
+  - {at: "Shipping lines were redesigning", src: "pd/yt_1B-kqKslQXY.mp4", crop: [0, 0, 0.88, 0.88], from: 11.85, move: "none", real: true}
   - {at: "just as a new financial", src: "broll/pe34263260.mp4", from: 1.0, move: "none"}
   - {at: "to operate outside Europe was", src: "pd/yt_sOhnO_BDPFY.mp4", crop: [0, 0, 0.83, 0.83], from: 312.0, move: "none"}
   - {at: "The European Commission has already", page: "chapter", n: 8, title: "Europe responds"}
@@ -767,7 +766,7 @@ shots:
   - {at: "Its proposals include lowering", src: "pd/yt_sOhnO_BDPFY.mp4", crop: [0, 0, 0.83, 0.83], from: 121.0, move: "none"}
   - {at: "transshipment threshold from 65", src: "pd/yt_sOhnO_BDPFY.mp4", crop: [0, 0, 0.83, 0.83], from: 32.0, move: "none"}
   - {at: "introducing additional criteria based", src: "broll/pe32747073.mp4", from: 20.0, move: "none"}
-  - {at: "the location and capabilities", src: "pd/yt_vdmzR1OmQgY.mp4", crop: [0, 0, 0.88, 0.88], from: 80.8, move: "none"}
+  - {at: "the location and capabilities", src: "pd/yt_vdmzR1OmQgY.mp4", crop: [0, 0, 0.88, 0.88], from: 71.35, move: "none"}
   - {at: "and temporarily reducing carbon", src: "broll/pe26893760.mp4", from: 9.0, move: "none", reuse: "the bow end of the ship this time"}
   - {at: "for certain large container ships", src: "pd/yt_B6edmI3r-Yo.mp4", crop: [0.1, 0.1, 0.9, 0.9], from: 26.2, move: "none", reuse: "the same pass, further down the ship"}
   - {at: "But these proposals come with", page: "photo", src: "archive/hemi_flags.jpg", zoom: 0.05}
@@ -868,10 +867,10 @@ credits_extra:
   - "Hapag-Lloyd: youtu.be/oxA2vc2KUOs"
   - ""
   - "PRESS AND GOVERNMENT FOOTAGE, COURTESY OF"
-  - "Tanger Med, APM Terminals, Maersk, Suez Canal Container Terminal, Hapag-Lloyd, Suez Canal Authority, Egyptian Ministry of Transport, Valenciaport, Puertos del Estado, GNV, CMA CGM, Piraeus Container Terminal, Rotterdam World Gateway"
+  - "Tanger Med, APM Terminals Algeciras, Maersk, Suez Canal Container Terminal, Hapag-Lloyd, Suez Canal Authority, Egyptian Ministry of Transport, Port of Algeciras, Valenciaport, Puertos del Estado, GNV, CMA CGM, Piraeus Container Terminal, Rotterdam World Gateway"
   - ""
   - "NEWS EXCERPTS"
-  - "Medi1TV, CBC Egypt"
+  - "Medi1TV, CBC Egypt, eXtra News, Onda Algeciras TV, Reuters"
   - ""
   - "PHOTOS (Flickr, CC BY / CC BY-SA 2.0, edited)"
   - "Jim Killock, Fred Romero, Sébastien Bertrand, Tom Parnell, Cha già José, Maltesen, Guilhem Vellut, Steve Cadman, Sergei Gussev, jgmorard, Ken Lund, Aah-Yeah; hans m. (public domain)"

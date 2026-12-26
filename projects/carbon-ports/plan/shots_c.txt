@@ -19,7 +19,7 @@ in the period studied in 2026 | PCTA@109
 Port Said moved into first | Y:East Port Said, ship and cranes
 And in March 2025, hubs | Y:news, Port Said giant ship
 overtook EU ports in eastern | Y:Tahya Misr terminal, ship
-Egypt’s own numbers are striking | SCT@452.28 | real=true
+Egypt’s own numbers are striking | SCT@590.1 | real=true
 In the financial year ending | Y:East Port Said yard
 East Port Said handled the equivalent | Y:East Port Said cranes, ship
 5.9 million twenty-foot containers | Y:East Port Said, box

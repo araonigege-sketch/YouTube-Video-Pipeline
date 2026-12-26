@@ -114,7 +114,7 @@
 109.1 | pe26893765@4.6
 248.3 | pe37967231@0.3 | crop=[0.08,0.3,0.62,0.62]
 252.2 | pe10455400@13.6
-552.0 | NDS@28.6 | real=true
+552.0 | PCTA@82.4 | real=true
 712.4 | pe39631757@0.3 | crop=[0,0.26,0.7,0.7]
 715.7 | pe36839329@24 | reuse=another stretch of the take, her name filling the frame
 1096.4 | pe39364482@10
@@ -144,8 +144,8 @@
 343.9 | HGA@11.2
 346.5 | TMD@150 | box=true
 356.0 | TMD@10.5 | box=true
-358.0 | SCT@462 | real=true
-360.5 | PCTB@56.45 | real=true
+358.0 | SCT@468.52 | real=true
+360.5 | PCTB@49.25 | real=true
 367.6 | MED@40.2 | real=true
 369.6 | PCTB@58.45 | real=true
 391.4 | PCTA@52.8
@@ -167,33 +167,32 @@
 526.1 | MED@27.87 | real=true
 527.5 | MED@34.5 | real=true
 531.8 | MED@65.55 | real=true
-533.6 | HDN@6.45 | box=true | reuse=straight down on the yard, before the turn
+533.6 | pe29904000@34 | reuse=the other end of the quay, boxes only
 539.5 | A40@323.95 | real=true
-540.7 | VAL@22.0 | real=true
-541.9 | ZAD@112 | box=true
-546.5 | HDN@28.5 | box=true
+540.7 | VAL@78.6 | reuse=Valencia is named here, the other end of the move
+546.5 | HDN@27.95 | box=true
 555.9 | PCTA@57.5
-582.6 | A40@146.84 | real=true
+582.6 | A40@215.95 | real=true
 584.0 | A40@174.9 | real=true
 592.8 | HDN@2.0 | box=true
 603.4 | pe35907909@18 | reuse=the night port, a different ship
 671.8 | HCJ@11.4 | box=true | real=true
 675.5 | TAH@72
-694.3 | SCT@500
+694.3 | SCT@80.7 | real=true
 707.0 | RHZ@98.2 | box=true
 729.0 | RHZ@116.2 | box=true | hold=one move along the trucks
 767.2 | TAH@86
 807.0 | PCTA@28.6
 820.8 | TAH@302
-876.2 | ZAD@45.05 | box=true | real=true
+876.2 | A40@192.65 | real=true
 877.6 | HGA@14.8 | real=true | reuse=the same quay, a later stretch
 899.6 | HCJ@22.6 | box=true
 929.1 | PCTA@64.2
 941.6 | PCTA@97.6
-946.1 | CEO@43.33 | real=true
+946.1 | PCTB@11.85 | real=true
 950.0 | TAH@312
 980.6 | pe32747073@20
-983.0 | PCTA@80.8
+983.0 | PCTA@71.35
 986.0 | pe26893760@9 | reuse=the bow end of the ship this time
 1000.1 | TMD@103 | box=true
 1077.4 | TMD@190 | box=true
