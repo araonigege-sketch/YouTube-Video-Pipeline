@@ -233,11 +233,11 @@ def shrink(c, sh, t0, t1):
 def third_below(c, sh, t0, t1):
     _chart(c, sh, 3)
     ta = W(c, "almost", t0)
-    printed(c, sh, W(c, "88%", t0), "+88%", 1160, B - 330, 50, "tag")
+    printed(c, sh, W(c, "88%", t0), "+88%", 1130, B - 330, 50, "tag")
     ring(c, sh, W(c, "2016.", t0) - .1, 540, B + 52, 110, 50, RED, 9)
     sh.add(f'<path d="M660 {B - 580} H1600" stroke="{INK2}" stroke-width="6" stroke-dasharray="18 16"/>')
     arrow(c, sh, ta - .2, 1380, B - 575, 1380, B - 410, RED, 0, 15, .4)
-    pen(c, sh, ta + .1, "a third less", 1380, B - 580 - 90, 130, RED, sfx="scribble")
+    pen(c, sh, ta + .1, "almost a third less", 1330, B - 580 - 95, 120, RED, sfx="scribble")
 
 
 # "The French comparison also says as much about France’s own television troubles as it does about Turkey’s strength."

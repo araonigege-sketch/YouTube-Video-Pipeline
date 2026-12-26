@@ -44,11 +44,11 @@ def chairman(c, sh, t0, t1):
 def from_to(c, sh, t0, t1):
     bg(sh, "cork")
     tb, tp = W(c, "borrowing", t0), W(c, "putting", t0)
-    pic(c, sh, tb - .5, "vincic", "Slavko Vinčić", 480, 460, 480, 460, -3)
+    pic(c, sh, tb - .5, "vincic", "Slavko Vinčić", 480, 420, 480, 460, -3)
     printed(c, sh, W(c, "one derby", t0) - .1, "ONE DERBY", 480, 860, 52, "card")
-    arrow(c, sh, tp - .4, 830, 460, 1080, 460, CREAM, 0, 16, .4)
-    pic(c, sh, tp + .05, "taylor", "Anthony Taylor", 1440, 460, 480, 460, 3)
-    pen(c, sh, W(c, "in charge", t0) - .1, "in charge", 1440, 870, 150, RED, sfx="scribble")
+    arrow(c, sh, tp - .4, 830, 420, 1080, 420, CREAM, 0, 16, .4)
+    pic(c, sh, tp + .05, "taylor", "Anthony Taylor", 1440, 420, 480, 460, 3)
+    pen(c, sh, W(c, "in charge", t0) - .1, "in charge", 1440, 915, 130, RED, sfx="scribble")
 
 
 # "That matters for the business, too."

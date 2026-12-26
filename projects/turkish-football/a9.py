@@ -115,7 +115,7 @@ def to_players(c, sh, t0, t1):
     player(c, sh, "ref", 480, 1000, 1.35, 1, "rest", "frown", None, 0, t0, t1, 1)
     q = player(c, sh, "bjk", 1240, 1000, 1.35, -1, "rest", "smile", "8", 1, t0, t1, 2)
     q2 = player(c, sh, "ts", 1560, 1000, 1.35, -1, "rest", "smile", "5", 2, t0, t1, 3)
-    m = c.item(sh, p.magnifier(190), 480, 560, 1, None)
+    m = c.item(sh, p.magnifier(100), 480, 720, 1, None)
     move(c, m, tr - .7, 1.0, 0, 0, 760, 0)
     q.feel(tr + .3, "worried"); q2.feel(tr + .5, "worried")
 
@@ -203,7 +203,7 @@ SUITS = (dict(hair="side", hair_color="#5A4632", **C.executive("grey", tie=NAVY)
 # "Then it reached the boardrooms."
 def boardrooms(c, sh, t0, t1):
     s = _table(c, sh, t0, t1, SUITS)
-    m = c.item(sh, p.magnifier(170), 390, 520, 1, t0 + .1, "left")
+    m = c.item(sh, p.magnifier(80), 390, 725, 1, t0 + .1, "left")
     move(c, m, t0 + .7, 1.1, 0, 0, 760, 0)
     for k, q in enumerate(s):
         q.feel(t0 + .7 + k * .25, "worried")
@@ -226,7 +226,7 @@ def off448(c, sh, t0, t1):
     bg(sh)
     tp, t4, tc = W(c, "provisionally", t0), W(c, "448", t0), W(c, "current", t0)
     printed(c, sh, t0 + .2, "SEPTEMBER 2026", 330, 100, 42, "pill")
-    _suits(c, sh, 0, 448, "#7F9A9A", tp)
+    _suits(c, sh, 0, 448, "#7F9A9A", t0 + .5)
     pen(c, sh, t4 - .05, "448", 700, 190, 170, RED, sfx="scribble")
     printed(c, sh, tc, "OFFICIALS SUSPENDED", 1230, 170, 50, "red")
     printed(c, sh, W(c, "placed bets", t0), "SAID TO HAVE PLACED BETS IN OFFICE", 960, 985, 42, "plain")

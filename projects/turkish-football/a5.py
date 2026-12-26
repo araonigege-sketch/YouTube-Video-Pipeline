@@ -155,7 +155,7 @@ def fifty(c, sh, t0, t1):
     bg(sh, "desk")
     ta = W(c, "around", t0)
     cheque(c, sh, t0 + .02, "GALATASARAY", "50 million", 960, 540, 1.35, "FLORYA ADVANCE", "PROPERTY DEAL", ta - .1, "up", INK, "$")
-    printed(c, sh, ta + .9, "FIFTY MILLION DOLLARS", 745, 584, 46, "plain")
+    printed(c, sh, ta + .9, "FIFTY MILLION DOLLARS", 775, 584, 46, "plain")
 
 
 # "It used that money to clear what was left of its debt under the bank restructuring agreement."

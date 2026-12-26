@@ -191,7 +191,7 @@ def yildirim(c, sh, t0, t1):
     if PH("yildirim"):
         pic(c, sh, ty - .2, "yildirim", "Aziz Yıldırım", 960, 520, 600, 600, -2)
     else:
-        c.item(sh, rect(-430, -230, 860, 460, WHITE, 6, 10) + logo("fenerbahce", 0, -70, 230) + T("AZİZ YILDIRIM", 0, 150, 72), 960, 540, 1, ty - .2, "drop", rot=-2)
+        c.item(sh, rect(-430, -230, 860, 460, WHITE, 6, 10) + logo("fenerbahce", 0, -70, 230) + T("AZİZ YILDIRIM", 0, 150, 72), 960, 540, 1, t0 + .15, "drop", rot=-2)
 
 
 # "had included a promise to sign two leading strikers in his campaign."
