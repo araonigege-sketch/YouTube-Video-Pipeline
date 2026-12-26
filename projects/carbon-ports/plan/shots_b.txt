@@ -8,6 +8,7 @@ Same cargo. Same two ships | Y:two ships side by side
 But changing which side of a strait | Y:Strait, bay of Algeciras
 about nine miles wide | pe40401456@1
 the box changes ships on | Y:Tanger Med crane and box
+transform the carbon bill | Y:Tanger Med, Maersk box
 And this is where the evidence | Y:Algeciras quay
 The EU ETS Observatory | Y:Puertos del Estado meeting
 a monitoring project set up | Y:Puertos del Estado screens

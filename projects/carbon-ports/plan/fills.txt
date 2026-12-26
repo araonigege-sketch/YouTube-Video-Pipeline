@@ -16,7 +16,7 @@ one of the most important shipping | SUE@20
 between Asia and Europe. Piraeus | SUE@38
 if its rivals grow faster | MED@43.15 | real=true
 to its role as a relay hub | pd/yt_Y7-d30filLE.mp4@23.5
-When those two drift apart | PAN@47.9
+When those two drift apart | pe39364485@20
 Because moving emissions somewhere | SUE@42.6 | reuse=ship leaving, a later moment of the same take
 Egypt is opening giant new hubs | TAH@13
 Egypt has been building something | TAH@340
@@ -96,3 +96,17 @@ Port Said moved into first | pd/yt_OaX3fZ6mnw0.mp4@27.0 | real=true
 Its main terminal, run | pd/yt_OaX3fZ6mnw0.mp4@30.2 | real=true
 opened a $500 million expansion | SCT@554.3
 in late 2025 Then | pd/yt_OaX3fZ6mnw0.mp4@34.0
+And in container shipping, where | pe36839329@9
+from Asia to the western Mediterranean | PAN@47.97 | real=true
+the box changes ships on | MED@86.05 | real=true
+transform the carbon bill | MED@73.75 | real=true
+and changing a whole network are | pe35907909@48
+1,319 mega-ships longer than | SUE@0.1
+the movements of some of the biggest | NDS@50.4 | real=true
+The big shipping alliances redrew | pe26893755@1
+for certain large container ships | SUE@26.2 | reuse=the same pass, further down the ship
+The World Shipping Council, which | pe6595363@8
+and estimates it could leave | pe6190780@2
+12% of the shipping emissions | pe40145888@4.5
+for companies that reorganise | pe35888032@15
+for an industry that sails | pe37339158@11

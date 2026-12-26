@@ -16,7 +16,7 @@
 622.8 | SUE@38
 882.5 | MED@43.15 | real=true
 902.8 | pd/yt_Y7-d30filLE.mp4@23.5
-1072.4 | PAN@47.9
+1072.4 | pe39364485@20
 1109.0 | SUE@42.6 | reuse=ship leaving, a later moment of the same take
 40.5 | TAH@13
 614.4 | TAH@340
@@ -97,3 +97,17 @@
 699.5 | pd/yt_OaX3fZ6mnw0.mp4@30.2 | real=true
 702.4 | SCT@554.3
 704.9 | pd/yt_OaX3fZ6mnw0.mp4@34.0
+156.2 | pe36839329@9
+168.8 | PAN@47.97 | real=true
+310.4 | MED@86.05 | real=true
+312.5 | MED@73.75 | real=true
+415.8 | pe35907909@48
+549.0 | SUE@0.1
+600.5 | NDS@50.4 | real=true
+905.9 | pe26893755@1
+989.3 | SUE@26.2 | reuse=the same pass, further down the ship
+996.7 | pe6595363@8
+1018.3 | pe6190780@2
+1020.0 | pe40145888@4.5
+1093.5 | pe35888032@15
+1116.9 | pe37339158@11
