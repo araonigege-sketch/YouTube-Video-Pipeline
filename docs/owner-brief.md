@@ -178,6 +178,6 @@ Update this file whenever the owner gives new standing instructions.
 - **Ep. 8, Turkish football (`projects/turkish-football`, "Turkish Football Is Completely Out of Control", started 2026-12-26).**
   **Names follow their real origin, not the country of the story** (owner: "names like Salah and Sané are not Turkish. So check the origin of
   names to know how to direct Joe"). For every name: find the person's own language, look up the documented pronunciation, respell toward it, and check
-  what Joe says against it. Ep. 8: Sané German "Zah-nay" (z), Salah Arabic "Sah-laah", Leão Portuguese "Lee-aow", Vinčić Slovene "Vinchitch",
+  what Joe says against it. Ep. 8: Sané "Sah-nay" (the owner’s ruling, 2026-12-26: S, not the German Z), Salah Arabic "Sah-laah", Leão Portuguese "Lee-aow", Vinčić Slovene "Vinchitch",
   Osimhen Nigerian "Oh-sim-hen", Napoli Italian "Nah-poh-lee", Gündoğdu Turkish "Gündohdu" (silent ğ); Joe says Galatasaray, Fenerbahçe, Beşiktaş,
   Trabzonspor, Yıldırım, Koca ("Koja"), Ankaragücü, Meler, Asensio, Ederson, Marseille and beIN correctly as written.
