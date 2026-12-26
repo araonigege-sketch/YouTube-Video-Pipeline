@@ -186,7 +186,7 @@ shots:
   - {at: "at a hub outside the EU", src: "pd/yt_JU3jKsjVSms.mp4", from: 91.5, move: "none"}
   - {at: "and use a smaller feeder", src: "broll/pe28647987.mp4", from: 3.0, move: "none", quick: true}
   - {at: "to carry the same Europe-bound", src: "pd/yt_l_E1WqOpUPo.mp4", crop: [0.156, 0, 0.688, 0.86], from: 606.1, move: "none"}
-  - {at: "The big ship’s voyage is a little", src: "pd/yt_JU3jKsjVSms.mp4", from: 91.9, move: "none", real: true, reuse: "the ship from above, second look"}
+  - {at: "The big ship’s voyage is a little", src: "broll/pe26893767.mp4", from: 24.5, move: "none"}
   - at: so say it releases 9,000
     page: illus
     name: p_tree
@@ -350,7 +350,7 @@ shots:
   - {at: "splitting the route between two", src: "broll/pe29904000.mp4", from: 15.0, move: "none"}
   - {at: "If the containers move to a different", src: "pd/yt_JU3jKsjVSms.mp4", from: 25.0, move: "none", real: true}
   - {at: "the big ship may never reach", src: "pd/yt_B6edmI3r-Yo.mp4", crop: [0.1, 0.1, 0.9, 0.9], from: 5.0, move: "none"}
-  - {at: "And for relay cargo that was", src: "broll/pe12122307.mp4", from: 4.0, move: "none"}
+  - {at: "And for relay cargo that was", src: "broll/pe36233044.mp4", from: 11.0, move: "none"}
   - {at: "the safeguard cannot bring two", page: "photo", src: "archive/ep_glass.jpg", zoom: 0.05}
   - {at: "into the system. Changing a stop", src: "pd/yt_vdmzR1OmQgY.mp4", crop: [0, 0, 0.88, 0.88], from: 75.7, move: "none"}
   - {at: "and changing a whole network are", src: "broll/pe35907909.mp4", from: 48.0, move: "none"}
@@ -500,7 +500,7 @@ shots:
   - {at: "one of the most important shipping", src: "pd/yt_B6edmI3r-Yo.mp4", crop: [0.1, 0.1, 0.9, 0.9], from: 20.0, move: "none"}
   - {at: "between Asia and Europe. Piraeus", src: "pd/yt_B6edmI3r-Yo.mp4", crop: [0.1, 0.1, 0.9, 0.9], from: 38.0, move: "none"}
   - {at: "Piraeus, in Greece, was", src: "pd/yt_YCj5prVcxfQ.mp4", from: 14.0, move: "none"}
-  - {at: "one of Europe’s great gateways", src: "pd/yt_1B-kqKslQXY.mp4", crop: [0, 0, 0.88, 0.88], from: 17.0, move: "none"}
+  - {at: "one of Europe’s great gateways", src: "pd/yt_1B-kqKslQXY.mp4", crop: [0, 0, 0.88, 0.88], from: 28.6, move: "none", real: true}
   - {at: "As we saw in our China episode", src: "pd/yt_vdmzR1OmQgY.mp4", crop: [0, 0, 0.88, 0.88], from: 1.0, move: "none", quick: true}
   - {at: "COSCO turned it into one", src: "pd/yt_vdmzR1OmQgY.mp4", crop: [0, 0, 0.88, 0.88], from: 91.8, move: "none"}
   - at: But the Observatory tracked one
@@ -577,7 +577,7 @@ shots:
   - {at: "to just 13% in the period", src: "pd/yt_YCj5prVcxfQ.mp4", from: 46.0, move: "none"}
   - {at: "in the period studied in 2026", src: "pd/yt_vdmzR1OmQgY.mp4", crop: [0, 0, 0.88, 0.88], from: 109.0, move: "none"}
   - {at: "Port Said moved into first", src: "pd/yt_OaX3fZ6mnw0.mp4", box: true, from: 27.0, move: "none", real: true}
-  - {at: "And in March 2025, hubs", src: "pd/yt_HcJWHGtqpt8.mp4", crop: [0, 0.02, 1, 0.703], from: 11.4, move: "none", box: true, real: true}
+  - {at: "And in March 2025, hubs", src: "pd/yt_HcJWHGtqpt8.mp4", crop: [0.025, 0.02, 0.95, 0.703], from: 11.4, move: "none", box: true, real: true}
   - {at: "overtook EU ports in eastern", src: "pd/yt_sOhnO_BDPFY.mp4", crop: [0, 0, 0.83, 0.83], from: 72.0, move: "none"}
   - {at: "Egypt’s own numbers are striking", src: "pd/yt_l_E1WqOpUPo.mp4", crop: [0.156, 0, 0.688, 0.86], from: 590.1, move: "none", real: true}
   - {at: "In the financial year ending", src: "pd/yt_l_E1WqOpUPo.mp4", crop: [0.156, 0, 0.688, 0.86], from: 611.7, move: "none"}
@@ -736,8 +736,8 @@ shots:
       color: orange
     rings:
     - {place: Suez, r: 58, color: red, a: from late 2023}
-  - {at: "Lloyd’s List credits much", src: "pd/yt_HcJWHGtqpt8.mp4", crop: [0, 0.02, 1, 0.703], from: 22.6, move: "none", box: true}
-  - {at: "to its role as a relay hub", src: "pd/yt_Y7-d30filLE.mp4", box: true, from: 23.5, move: "none"}
+  - {at: "Lloyd’s List credits much", src: "pd/yt_HcJWHGtqpt8.mp4", crop: [0.025, 0.02, 0.95, 0.703], from: 22.6, move: "none", box: true}
+  - {at: "to its role as a relay hub", src: "pd/yt_Y7-d30filLE.mp4", box: true, from: 23.5, move: "none", crop: [0.185, 0.02, 0.72, 0.72]}
   - {at: "The big shipping alliances redrew", src: "broll/pe26893755.mp4", from: 1.0, move: "none"}
   - {at: "And North Africa’s ports were", src: "pd/yt_VgBuoPTp4to.mp4", crop: [0.11, 0.05, 0.88, 0.88], from: 183.0, move: "none", box: true}
   - {at: "long before 2024. In", src: "pd/yt_l_E1WqOpUPo.mp4", crop: [0.156, 0, 0.688, 0.86], from: 539.65, move: "none"}

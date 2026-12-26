@@ -5,7 +5,7 @@ Egypt controls the Suez Canal | Y:Suez, Maersk ship in the canal
 one of the most important shipping | Y:Suez, ship from above
 between Asia and Europe. Piraeus | Y:Suez, ship and tug
 Piraeus, in Greece, was | PIR@14
-one of Europe’s great gateways | PCTB@17
+one of Europe’s great gateways | PCTB@28.6 | real=true
 As we saw in our China episode | PCTA@1
 COSCO turned it into one | PCTA@91.8
 - | P:detour

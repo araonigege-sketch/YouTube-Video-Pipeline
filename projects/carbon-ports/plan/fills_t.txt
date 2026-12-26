@@ -15,7 +15,7 @@
 620.5 | SUE@20
 622.8 | SUE@38
 882.5 | MED@43.15 | real=true
-902.8 | pd/yt_Y7-d30filLE.mp4@23.5
+902.8 | pd/yt_Y7-d30filLE.mp4@23.5 | crop=[0.185,0.02,0.72,0.72]
 1072.4 | pe39364485@20
 1109.0 | SUE@42.6 | reuse=ship leaving, a later moment of the same take
 40.5 | TAH@13
@@ -41,7 +41,7 @@
 151.9 | CEO@71.65
 166.3 | NDS@46.7
 196.4 | SCT@606.1
-199.5 | MED@91.9 | real=true | reuse=the ship from above, second look
+199.5 | pe26893767@24.5
 260.4 | SCT@603.0 | real=true
 306.0 | pe40401453@0.5
 365.4 | CEO@66.0
