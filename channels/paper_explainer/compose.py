@@ -43,6 +43,10 @@ INK, PAPER = PAL["ink"], PAL["paper"]
 FONT = ROOT / "node_modules/@fontsource/nunito/files"
 FONTS = {"nunito-900.woff2": FONT / "nunito-latin-900-normal.woff2",
          "nunito-800.woff2": FONT / "nunito-latin-800-normal.woff2",
+         # Turkish letters (ş ğ ı İ) and the lira sign, ep. 8
+         "nunito-ext-900.woff2": FONT / "nunito-latin-ext-900-normal.woff2",
+         "nunito-ext-800.woff2": FONT / "nunito-latin-ext-800-normal.woff2",
+         "caveat-ext-700.woff2": ROOT / "node_modules/@fontsource/caveat/files/caveat-latin-ext-700-normal.woff2",
          "caveat-700.woff2": ROOT / "node_modules/@fontsource/caveat/files/caveat-latin-700-normal.woff2",
          "caveat-600.woff2": ROOT / "node_modules/@fontsource/caveat/files/caveat-latin-600-normal.woff2"}
 
@@ -374,6 +378,9 @@ CSS = f"""
 @font-face {{ font-family: Nunito; font-weight: 800; src: url(assets/fonts/nunito-800.woff2) format('woff2'); }}
 @font-face {{ font-family: Caveat; font-weight: 700; src: url(assets/fonts/caveat-700.woff2) format('woff2'); }}
 @font-face {{ font-family: Caveat; font-weight: 600; src: url(assets/fonts/caveat-600.woff2) format('woff2'); }}
+@font-face {{ font-family: Nunito; font-weight: 900; src: url(assets/fonts/nunito-ext-900.woff2) format('woff2'); unicode-range: U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0; }}
+@font-face {{ font-family: Nunito; font-weight: 800; src: url(assets/fonts/nunito-ext-800.woff2) format('woff2'); unicode-range: U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0; }}
+@font-face {{ font-family: Caveat; font-weight: 700; src: url(assets/fonts/caveat-ext-700.woff2) format('woff2'); unicode-range: U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0; }}
 video.brand {{ position:absolute; inset:0; width:1920px; height:1080px; object-fit:cover; z-index:50; background:#000; }}
 html, body {{ margin:0; padding:0; background:{PAPER}; }}
 #root {{ position:relative; width:1920px; height:1080px; overflow:hidden; background:{PAPER}; font-family:Nunito, sans-serif; }}

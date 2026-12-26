@@ -1,0 +1,16 @@
+[
+    ("made_of", "So what is that 108", [], "whoosh"),
+    ("not_bank", "Here’s the surprise.", [], None),
+    ("filings", "According to figures", [], None),
+    ("seven", "only about 7.7", ["around 7%"], None),
+    ("payables", "The biggest item,", [], None),
+    ("owed", "money owed for", [], None),
+    ("advance", "The second biggest,", [], None),
+    ("future_money", "It’s money the clubs", [], None),
+    ("in_advance", "Payments for executive", ["sponsorship and"], None),
+    ("early", "There’s nothing wrong", [], None),
+    ("borrowed_season", "The risk comes when", [], None),
+    ("full_picture", "And even 108", [], None),
+    ("future_wages", "It doesn’t include", ["for services they"], None),
+    ("vs_income", "Against all of that,", ["the four clubs reported"], None),
+]

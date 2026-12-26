@@ -1,0 +1,57 @@
+{
+ "osimhen": {
+  "name": "Victor Osimhen",
+  "credit": "UEFA (official player portrait)",
+  "url": "https://www.uefa.com/uefachampionsleague/clubs/players/250132987--victor-osimhen/"
+ },
+ "sane": {
+  "name": "Leroy Sané",
+  "credit": "UEFA (official player portrait)",
+  "url": "https://www.uefa.com/uefachampionsleague/clubs/players/250063984--leroy-sane/"
+ },
+ "leao": {
+  "name": "Rafael Leão",
+  "credit": "UEFA (official player portrait)",
+  "url": "https://www.uefa.com/uefachampionsleague/clubs/players/250089228--rafael-leao/"
+ },
+ "ederson": {
+  "name": "Ederson",
+  "credit": "UEFA (official player portrait)",
+  "url": "https://www.uefa.com/uefachampionsleague/clubs/players/250073809--ederson/"
+ },
+ "asensio": {
+  "name": "Marco Asensio",
+  "credit": "UEFA (official player portrait)",
+  "url": "https://www.uefa.com/uefachampionsleague/clubs/players/250080570--marco-asensio/"
+ },
+ "greenwood": {
+  "name": "Mason Greenwood",
+  "credit": "UEFA (official player portrait)",
+  "url": "https://www.uefa.com/uefachampionsleague/clubs/players/250116767--mason-greenwood/"
+ },
+ "salah": {
+  "name": "Mohamed Salah",
+  "credit": "UEFA (official player portrait)",
+  "url": "https://www.uefa.com/uefaeuropaleague/clubs/players/250052469--mohamed-salah/"
+ },
+ "vincic": {
+  "name": "Slavko Vinčić",
+  "credit": "UEFA.com",
+  "url": "https://www.uefa.com/news-media/news/028d-1b02f33cf962-46a6930fe664-1000/"
+ },
+ "taylor": {
+  "name": "Anthony Taylor",
+  "credit": "UEFA.com (background extended at the top)",
+  "url": "https://www.uefa.com/news-media/news/0281-1822d05b6566-e44973c10b3b-1000/"
+ },
+ "meler": {
+  "name": "Halil Umut Meler",
+  "credit": "UEFA.com",
+  "url": "https://www.uefa.com/under17/news/0252-0cda398e0f7e-1b517f91fb4b-1000/"
+ },
+ "gundogdu": {
+  "name": "Ferhat Gündoğdu",
+  "credit": "Turkish Football Federation (tff.org)",
+  "url": "https://www.tff.org/default.aspx?pageID=248&ftxtID=48151"
+ }
+}

@@ -1,0 +1,16 @@
+[
+    ("rational", "To be fair,", [], "whoosh"),
+    ("pays_euros", "The Champions League pays", [], None),
+    ("audience", "and it puts a club", [], None),
+    ("earned", "Galatasaray earned €273.6", ["in the twenty twenty-four"], None),
+    ("money_league", "enough to rank 21st", [], None),
+    ("four_titles", "The following season,", [], None),
+    ("only_profit", "reached the Champions League round", ["and was the only one"], None),
+    ("chairs", "But several clubs can", ["Not all of them"], None),
+    ("rules", "There are rules,", [], None),
+    ("limits", "The Turkish federation sets", [], None),
+    ("uefa_fine", "In June 2026, UEFA", [], None),
+    ("squad_costs", "after its squad costs", ["well above the"], None),
+    ("appeal", "The club announced that", [], None),
+    ("push", "But rules struggle when", [], None),
+]

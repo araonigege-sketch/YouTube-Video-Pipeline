@@ -1,0 +1,273 @@
+# Turkish Football Is Completely Out of Control — Football Telly ep. 8 (Serie A / Bundesliga benchmark). Written by story.py.
+range: [0, end]
+inserts:
+  - {after: "solve the problem?", file: intro.mp4}
+end_cta: 3.6
+outro: intro.mp4
+shots:
+  - {at: 0, scene: to_napoli, cam: push}
+  - {at: "€75 million for", scene: osimhen75, cam: none}
+  - {at: "the most expensive", scene: record_buy, cam: pull}
+  - {at: "Add the salary,", scene: extras, cam: none}
+  - {at: "the club promised", scene: extras, cam: push}
+  - {at: "and the figures it", scene: bill159, cam: push}
+  - {at: "Now consider the", scene: economy, cam: none, sfx: whoosh}
+  - {at: "By August 2026,", scene: four_companies, cam: pull}
+  - {at: "had accumulated 108", scene: weight108, cam: none}
+  - {at: "equivalent to nearly", scene: two_bn, cam: push}
+  - {at: "Three of those four", scene: three_lost, cam: none}
+  - {at: "The country’s football", scene: ref_bets, cam: none, sfx: whoosh}
+  - {at: "that more than a quarter", scene: ref_bets, cam: push}
+  - {at: "More than a thousand", scene: players_queue, cam: none}
+  - {at: "And yet, in November", scene: rights_won, cam: push, sfx: whoosh}
+  - {at: "with a bid worth", scene: twice, cam: none}
+  - {at: "Normally, you’d expect", scene: pockets, cam: pull}
+  - {at: "Turkish football keeps", scene: finds_more, cam: none}
+  - {at: "So where is all", scene: where_from, cam: push}
+  - {at: "And why does it never", scene: leaking, cam: none}
+  - {at: "To answer that,", scene: currency, cam: pull, sfx: whoosh}
+  - {at: "In December 2012,", scene: lira2012, cam: none}
+  - {at: "By December 2026, it cost", scene: lira2026, cam: push}
+  - {at: "Over that period,", scene: lost95, cam: none}
+  - {at: "That matters because", scene: two_boats, cam: pull}
+  - {at: "Much of their income,", scene: in_lira, cam: none}
+  - {at: "But international transfer", scene: in_euros, cam: none}
+  - {at: "are priced in euros.", scene: in_euros, cam: push}
+  - {at: "Imagine being paid", scene: landlord, cam: none, sfx: whoosh}
+  - {at: "Even if the rent", scene: rent_same, cam: pull}
+  - {at: "Turkish clubs face", scene: mismatch, cam: none}
+  - {at: "It isn’t total.", scene: tickets_rise, cam: push}
+  - {at: "and UEFA prize money", scene: foreign_income, cam: none}
+  - {at: "But a player can", scene: same_words, cam: none}
+  - {at: "without a single", scene: same_words, cam: push}
+  - {at: "So what is that 108", scene: made_of, cam: none, sfx: whoosh}
+  - {at: "Here’s the surprise.", scene: not_bank, cam: push}
+  - {at: "According to figures", scene: filings, cam: none}
+  - {at: "only about 7.7", scene: seven, cam: none}
+  - {at: "around 7%", scene: seven, cam: push}
+  - {at: "The biggest item,", scene: payables, cam: none}
+  - {at: "money owed for", scene: owed, cam: push}
+  - {at: "The second biggest,", scene: advance, cam: none}
+  - {at: "It’s money the clubs", scene: future_money, cam: pull}
+  - {at: "Payments for executive", scene: in_advance, cam: none}
+  - {at: "sponsorship and", scene: in_advance, cam: push}
+  - {at: "There’s nothing wrong", scene: early, cam: push}
+  - {at: "The risk comes when", scene: borrowed_season, cam: none}
+  - {at: "And even 108", scene: full_picture, cam: pull}
+  - {at: "It doesn’t include", scene: future_wages, cam: none}
+  - {at: "for services they", scene: future_wages, cam: push}
+  - {at: "Against all of that,", scene: vs_income, cam: none}
+  - {at: "the four clubs reported", scene: vs_income, cam: push}
+  - {at: "Now, you might reasonably", scene: spend_less, cam: none, sfx: whoosh}
+  - {at: "would want to", scene: spend_less, cam: push}
+  - {at: "But that overlooks", scene: overlooks, cam: pull}
+  - {at: "Spending less becomes", scene: rivals, cam: none}
+  - {at: "Galatasaray, Fenerbahçe, Beşiktaş and Trabzonspor", scene: four_map, cam: push}
+  - {at: "each run a football", scene: listed, cam: none}
+  - {at: "But the clubs that control", scene: members, cam: pull}
+  - {at: "And the members elect", scene: elect, cam: none}
+  - {at: "A president promising", scene: restraint, cam: push}
+  - {at: "will struggle to excite", scene: striker, cam: none}
+  - {at: "At an ordinary business,", scene: genius, cam: none}
+  - {at: "might be considered", scene: genius, cam: push}
+  - {at: "At a football club desperate", scene: no_ambition, cam: none}
+  - {at: "Look at Fenerbahçe,", scene: since2014, cam: push}
+  - {at: "Between September 2025", scene: three_presidents, cam: none}
+  - {at: "The man elected", scene: yildirim, cam: pull}
+  - {at: "had included a promise", scene: two_strikers, cam: none}
+  - {at: "But ambition needs", scene: locked_money, cam: none, sfx: whoosh}
+  - {at: "Turkey’s biggest clubs", scene: locked_money, cam: push}
+  - {at: "After the lira crisis", scene: crisis2018, cam: none}
+  - {at: "the country’s banks agreed", scene: restructure, cam: pull}
+  - {at: "It wasn’t written off.", scene: more_time, cam: none}
+  - {at: "but the banks could take", scene: straight_out, cam: push}
+  - {at: "Fenerbahçe’s vice-president", scene: half_income, cam: none}
+  - {at: "half of the club’s", scene: half_income, cam: push}
+  - {at: "Then, one by one,", scene: way_out, cam: pull}
+  - {at: "Trabzonspor cleared its", scene: out_two, cam: none}
+  - {at: "Galatasaray followed", scene: out_two, cam: push}
+  - {at: "Fenerbahçe paid off", scene: out_three, cam: push}
+  - {at: "four years ahead", scene: ahead, cam: none}
+  - {at: "Galatasaray’s route is", scene: route_map, cam: pull}
+  - {at: "The club put its old", scene: florya, cam: none}
+  - {at: "and received an advance", scene: fifty, cam: push}
+  - {at: "It used that money", scene: clear_rest, cam: none}
+  - {at: "That’s smart asset", scene: smart, cam: pull}
+  - {at: "But it’s worth being", scene: land_value, cam: none}
+  - {at: "Developing land", scene: land_value, cam: push}
+  - {at: "It isn’t football income,", scene: only_once, cam: push}
+  - {at: "Still, the effect", scene: effect, cam: none}
+  - {at: "meant the club could", scene: own_income, cam: pull}
+  - {at: "And the big clubs", scene: did_that, cam: none}
+  - {at: "In the summer of 2025,", scene: gs_signings, cam: push, sfx: whoosh}
+  - {at: "Fenerbahçe answered with", scene: fb_signings, cam: none}
+  - {at: "A year later, Fenerbahçe", scene: greenwood, cam: none}
+  - {at: "€39 million for", scene: greenwood, cam: push}
+  - {at: "and Galatasaray committed", scene: leao, cam: none}
+  - {at: "Even Trabzonspor,", scene: ts_loss, cam: none}
+  - {at: "had lost nearly", scene: ts_loss, cam: push}
+  - {at: "signed Mohamed Salah", scene: salah, cam: none}
+  - {at: "guaranteeing him", scene: salah, cam: push}
+  - {at: "By March 2026,", scene: net_spend, cam: none}
+  - {at: "and the Saudi Pro League had", scene: net_spend, cam: push}
+  - {at: "And there’s a cost", scene: small_print, cam: none}
+  - {at: "Turkey is often described", scene: low_tax, cam: push}
+  - {at: "because top-flight clubs", scene: withhold20, cam: none}
+  - {at: "But that isn’t necessarily", scene: final_bill, cam: pull}
+  - {at: "In 2026, any player", scene: threshold, cam: none}
+  - {at: "around €96,000,", scene: threshold, cam: push}
+  - {at: "has to file an annual", scene: tax_return, cam: push}
+  - {at: "The tax already withheld", scene: credited, cam: none}
+  - {at: "And when a player", scene: club_covers, cam: none}
+  - {at: "the club may", scene: club_covers, cam: push}
+  - {at: "In other words,", scene: fifteen, cam: none}
+  - {at: "€15 million is not", scene: real_cost, cam: push}
+  - {at: "To be fair,", scene: rational, cam: none, sfx: whoosh}
+  - {at: "The Champions League pays", scene: pays_euros, cam: pull}
+  - {at: "and it puts a club", scene: audience, cam: none}
+  - {at: "Galatasaray earned €273.6", scene: earned, cam: none}
+  - {at: "in the twenty twenty-four", scene: earned, cam: push}
+  - {at: "enough to rank 21st", scene: money_league, cam: none}
+  - {at: "The following season,", scene: four_titles, cam: pull}
+  - {at: "reached the Champions League round", scene: only_profit, cam: none}
+  - {at: "and was the only one", scene: only_profit, cam: push}
+  - {at: "But several clubs can", scene: chairs, cam: none}
+  - {at: "Not all of them", scene: chairs, cam: push}
+  - {at: "There are rules,", scene: rules, cam: none}
+  - {at: "The Turkish federation sets", scene: limits, cam: pull}
+  - {at: "In June 2026, UEFA", scene: uefa_fine, cam: none}
+  - {at: "after its squad costs", scene: squad_costs, cam: none}
+  - {at: "well above the", scene: squad_costs, cam: push}
+  - {at: "The club announced that", scene: appeal, cam: none}
+  - {at: "But rules struggle when", scene: push, cam: pull}
+  - {at: "When winning carries", scene: weight, cam: none, sfx: whoosh}
+  - {at: "every refereeing decision", scene: decision, cam: push}
+  - {at: "And in Turkey,", scene: tug, cam: none}
+  - {at: "has become almost as", scene: tug, cam: push}
+  - {at: "The warning signs", scene: warnings, cam: pull}
+  - {at: "In December 2023,", scene: ankara, cam: none}
+  - {at: "ran onto the pitch", scene: onto_pitch, cam: push}
+  - {at: "and punched the referee,", scene: meler, cam: none}
+  - {at: "The federation suspended", scene: suspended, cam: pull}
+  - {at: "Koca was later sentenced", scene: sentenced, cam: none}
+  - {at: "In April 2024,", scene: under19, cam: none}
+  - {at: "against Galatasaray in", scene: under19, cam: push}
+  - {at: "then walked off", scene: walked_off, cam: none}
+  - {at: "And in February 2025,", scene: backs, cam: none}
+  - {at: "two clubs that agree", scene: backs, cam: push}
+  - {at: "both asked for", scene: both_ask, cam: none}
+  - {at: "The federation brought in", scene: vincic, cam: push}
+  - {at: "who had refereed", scene: ucl_final, cam: none}
+  - {at: "Turkish football had grown", scene: importing, cam: pull}
+  - {at: "Now its two biggest", scene: import_ref, cam: none}
+  - {at: "Then came the discovery", scene: discovery, cam: push, sfx: whoosh}
+  - {at: "On 27 October 2025,", scene: findings, cam: none}
+  - {at: "its investigation into", scene: findings, cam: push}
+  - {at: "Of 571 active", scene: dots571, cam: pull}
+  - {at: "371 had betting", scene: dots371, cam: none}
+  - {at: "152 had actually", scene: dots152, cam: push}
+  - {at: "The federation went on", scene: ban149, cam: none}
+  - {at: "ending their refereeing", scene: careers, cam: pull}
+  - {at: "There’s an important distinction", scene: distinction, cam: none}
+  - {at: "breaking the rules on", scene: distinction, cam: push}
+  - {at: "These figures were", scene: first_two, cam: push}
+  - {at: "Two weeks later,", scene: to_players, cam: none}
+  - {at: "On 10 November 2025,", scene: ref1024, cam: none}
+  - {at: "footballers for disciplinary", scene: ref1024, cam: push}
+  - {at: "27 of them from", scene: top27, cam: none}
+  - {at: "So many players", scene: pegs, cam: push}
+  - {at: "that the federation asked", scene: ask_fifa, cam: none}
+  - {at: "so clubs could fill", scene: gaps, cam: pull}
+  - {at: "FIFA refused.", scene: refused, cam: none}
+  - {at: "Then it reached", scene: boardrooms, cam: push}
+  - {at: "At the end of September", scene: off448, cam: none}
+  - {at: "448 current and", scene: off448, cam: push}
+  - {at: "it said had placed", scene: off448, cam: pull}
+  - {at: "In October, 147", scene: off147, cam: none}
+  - {at: "The disciplinary committee", scene: off147, cam: push}
+  - {at: "Meanwhile, in early", scene: separate_inv, cam: none}
+  - {at: "the head of Turkish", scene: gundogdu, cam: push}
+  - {at: "And in December 2026, a member", scene: board_member, cam: none}
+  - {at: "the man responsible", scene: board_member, cam: push}
+  - {at: "was detained and", scene: custody, cam: none}
+  - {at: "as part of an investigation", scene: custody, cam: push}
+  - {at: "These are separate cases.", scene: separate_cases, cam: none}
+  - {at: "the criminal investigations", scene: separate_cases, cam: push}
+  - {at: "and together they", scene: travelled, cam: none}
+  - {at: "But they show", scene: travelled, cam: push}
+  - {at: "So who replaced", scene: empty_chair, cam: none, sfx: whoosh}
+  - {at: "In August 2026,", scene: taylor_map, cam: pull}
+  - {at: "one of the best-known", scene: taylor_pl, cam: none}
+  - {at: "On 20 October,", scene: chairman, cam: push}
+  - {at: "Turkish football had gone from", scene: from_to, cam: none}
+  - {at: "to putting an Englishman", scene: from_to, cam: push}
+  - {at: "That matters for", scene: business, cam: pull}
+  - {at: "Fans, sponsors and", scene: payers, cam: none}
+  - {at: "A film can", scene: film, cam: push}
+  - {at: "Football is selling", scene: ticket_sale, cam: none}
+  - {at: "It’s selling the belief", scene: undecided, cam: pull}
+  - {at: "By the way,", scene: cta, cam: none}
+  - {at: "consider subscribing to", scene: cta, cam: push}
+  - {at: "There’s a business story", scene: scoreline, cam: push}
+  - {at: "Now, given everything", scene: nervous, cam: none, sfx: whoosh}
+  - {at: "to be rather nervous", scene: nervous, cam: push}
+  - {at: "Which makes what happened", scene: november, cam: pull}
+  - {at: "In 2016, Turkish", scene: deal2016, cam: none}
+  - {at: "for $500 million", scene: deal2016, cam: push}
+  - {at: "one of the richest", scene: richest, cam: push}
+  - {at: "But part of that", scene: part_lira, cam: none}
+  - {at: "As the currency weakened,", scene: fell, cam: none}
+  - {at: "and the value of the league’s", scene: fell, cam: push}
+  - {at: "By March 2024,", scene: deal2024, cam: none}
+  - {at: "they fetched", scene: deal2024, cam: push}
+  - {at: "Then, on 30 November", scene: bein, cam: none}
+  - {at: "owner of the Turkish", scene: bein, cam: push}
+  - {at: "won the rights to Turkey’s", scene: two_divisions, cam: none}
+  - {at: "at $342 million", scene: deal342, cam: pull}
+  - {at: "That’s 88% more", scene: up88, cam: none}
+  - {at: "and $1.71 billion", scene: up88, cam: push}
+  - {at: "Turkcell pushed it", scene: auction, cam: none}
+  - {at: "before pulling out.", scene: auction, cam: push}
+  - {at: "Eight days later,", scene: france, cam: none}
+  - {at: "at an average of", scene: france, cam: push}
+  - {at: "On paper, Turkish", scene: on_paper, cam: pull}
+  - {at: "But this is where", scene: not_alike, cam: none}
+  - {at: "The Turkish one covers", scene: covers_two, cam: push}
+  - {at: "And only half of it", scene: half_half, cam: none}
+  - {at: "The other half is", scene: half_half, cam: push}
+  - {at: "That offers some", scene: protection, cam: pull}
+  - {at: "But if the lira", scene: shrink, cam: none}
+  - {at: "the dollar value of", scene: shrink, cam: push}
+  - {at: "And even after an", scene: third_below, cam: none}
+  - {at: "almost a third", scene: third_below, cam: push}
+  - {at: "The French comparison also", scene: french_trouble, cam: none}
+  - {at: "as it does about", scene: french_trouble, cam: push}
+  - {at: "So why is a", scene: why_pay, cam: pull}
+  - {at: "Turkey has an enormous,", scene: huge_audience, cam: none}
+  - {at: "Istanbul’s rivalries sell", scene: rivalries, cam: push}
+  - {at: "and live football", scene: heart, cam: none}
+  - {at: "Turkish football hadn’t", scene: still_leaks, cam: pull}
+  - {at: "It had secured another", scene: patch, cam: none}
+  - {at: "So, is Turkish football", scene: verdict, cam: push, sfx: whoosh}
+  - {at: "Three of the big four", scene: three_free, cam: none}
+  - {at: "Galatasaray has shown", scene: gs_shows, cam: none}
+  - {at: "compete in Europe", scene: gs_shows, cam: push}
+  - {at: "The federation has gone", scene: in_public, cam: none}
+  - {at: "and handed its", scene: outsider, cam: push}
+  - {at: "From 2027,", scene: tv2027, cam: none}
+  - {at: "And in 2032,", scene: euro2032, cam: pull}
+  - {at: "That money could", scene: rely_less, cam: none}
+  - {at: "Or it could simply", scene: next_round, cam: push}
+  - {at: "Because more income", scene: incentives, cam: none}
+  - {at: "There are football leagues", scene: envy, cam: none}
+  - {at: "to have what Turkish", scene: envy, cam: push}
+  - {at: "Clubs with enormous", scene: identities, cam: none}
+  - {at: "Supporters who care", scene: supporters, cam: push}
+  - {at: "Stadiums capable of", scene: atmosphere, cam: none}
+  - {at: "Turkey doesn’t need", scene: culture, cam: pull}
+  - {at: "What it needs is", scene: protect, cam: none}
+  - {at: "Because you can spend", scene: buy_player, cam: push}
+  - {at: "You can negotiate a", scene: buy_tv, cam: none}
+  - {at: "You can bring some", scene: buy_names, cam: pull}
+  - {at: "But there’s one thing", scene: cant_buy, cam: none}
+  - {at: "The belief that the result", scene: on_the_pitch, cam: push}

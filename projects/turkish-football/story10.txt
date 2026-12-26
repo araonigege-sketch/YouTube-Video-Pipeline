@@ -1,0 +1,14 @@
+[
+    ("empty_chair", "So who replaced", [], "whoosh"),
+    ("taylor_map", "In August 2026,", [], None),
+    ("taylor_pl", "one of the best-known", [], None),
+    ("chairman", "On 20 October,", [], None),
+    ("from_to", "Turkish football had gone from", ["to putting an Englishman"], None),
+    ("business", "That matters for", [], None),
+    ("payers", "Fans, sponsors and", [], None),
+    ("film", "A film can", [], None),
+    ("ticket_sale", "Football is selling", [], None),
+    ("undecided", "It’s selling the belief", [], None),
+    ("cta", "By the way,", ["consider subscribing to"], None),
+    ("scoreline", "There’s a business story", [], None),
+]

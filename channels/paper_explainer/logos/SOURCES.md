@@ -73,3 +73,9 @@ Added for Football Telly ep. 3 (Bundesliga), 2026-12-17:
 | leeds.svg / .png | https://en.wikipedia.org/wiki/File:Leeds_United_F.C._logo.svg |
 | southampton.svg / .png | https://en.wikipedia.org/wiki/File:FC_Southampton.svg |
 | arsenal.png | https://en.wikipedia.org/wiki/File:Arsenal_FC.svg |
+| besiktas / fenerbahce / galatasaray / marseille / napoli / trabzonspor .png | img.uefa.com team logos (official UEFA site) |
+| tff.png / superlig.png | https://www.tff.org (official federation site) |
+| ucl.svg / uefa.svg | img.uefa.com (official UEFA site) |
+| spl.svg | https://www.spl.com.sa/en/assets/spl-logo.svg (official site; needs a dark card) |
+| bein.svg | https://www.beinsports.com (official site) |
+| deloitte.svg / fifa.svg / ligue1.svg | same files as in the Serie A and Ligue 1 episodes |

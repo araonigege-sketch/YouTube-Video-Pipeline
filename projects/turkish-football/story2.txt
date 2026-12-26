@@ -1,0 +1,15 @@
+[
+    ("currency", "To answer that,", [], "whoosh"),
+    ("lira2012", "In December 2012,", [], None),
+    ("lira2026", "By December 2026, it cost", [], None),
+    ("lost95", "Over that period,", [], None),
+    ("two_boats", "That matters because", [], None),
+    ("in_lira", "Much of their income,", [], None),
+    ("in_euros", "But international transfer", ["are priced in euros."], None),
+    ("landlord", "Imagine being paid", [], "whoosh"),
+    ("rent_same", "Even if the rent", [], None),
+    ("mismatch", "Turkish clubs face", [], None),
+    ("tickets_rise", "It isn’t total.", [], None),
+    ("foreign_income", "and UEFA prize money", [], None),
+    ("same_words", "But a player can", ["without a single"], None),
+]

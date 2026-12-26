@@ -1,0 +1,17 @@
+[
+    ("spend_less", "Now, you might reasonably", ["would want to"], "whoosh"),
+    ("overlooks", "But that overlooks", [], None),
+    ("rivals", "Spending less becomes", [], None),
+    ("four_map", "Galatasaray, Fenerbahçe, Beşiktaş and Trabzonspor", [], None),
+    ("listed", "each run a football", [], None),
+    ("members", "But the clubs that control", [], None),
+    ("elect", "And the members elect", [], None),
+    ("restraint", "A president promising", [], None),
+    ("striker", "will struggle to excite", [], None),
+    ("genius", "At an ordinary business,", ["might be considered"], None),
+    ("no_ambition", "At a football club desperate", [], None),
+    ("since2014", "Look at Fenerbahçe,", [], None),
+    ("three_presidents", "Between September 2025", [], None),
+    ("yildirim", "The man elected", [], None),
+    ("two_strikers", "had included a promise", [], None),
+]

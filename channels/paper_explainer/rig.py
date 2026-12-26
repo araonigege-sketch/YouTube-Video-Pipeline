@@ -190,6 +190,8 @@ class Char:
             bars = "".join(f'<rect x="{x0 + k * 24 + 6}" y="{y0}" width="12" height="{h}" fill="{lk["pattern_color"] or INK}"/>'
                            for k in range(4))
             out.append(f'<g clip-path="url(#{i}-tc)">{bars}</g>')
+        if lk["pattern"] == "halves":            # Galatasaray (ep. 8)
+            out.append(f'<g clip-path="url(#{i}-tc)"><rect x="0" y="{y0}" width="{w / 2}" height="{h}" fill="{lk["pattern_color"] or INK}"/></g>')
         if lk["pattern"] == "hoops":
             bars = "".join(f'<rect x="{x0}" y="{y0 + k * 34 + 14}" width="{w}" height="14" fill="{lk["pattern_color"] or INK}"/>'
                            for k in range(4))
