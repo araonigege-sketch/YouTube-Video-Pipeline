@@ -99,7 +99,7 @@ def _three(c, sh, on, t=(None, None, None), dim=()):
 
 # "There’s an important distinction here. Holding a betting account, breaking the rules on betting," / "and fixing a match are three very different things."
 def distinction(c, sh, t0, t1):
-    _three(c, sh, 3, (W(c, "Holding", t0) - .1, W(c, "breaking", t0) - .1, W(c, "fixing", t0) - .1))
+    _three(c, sh, 3, (t0 + .1, W(c, "breaking", t0) - .1, W(c, "fixing", t0) - .1))
 
 
 # "These figures were about the first two."

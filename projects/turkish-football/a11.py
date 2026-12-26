@@ -29,7 +29,7 @@ def nervous(c, sh, t0, t1):
 # "Which makes what happened in November 2026 all the more interesting."
 def november(c, sh, t0, t1):
     bg(sh)
-    c.item(sh, calendar("NOV", "2026", 2.6, RED), 960, 540, 1, W(c, "November", t0) - .3, "drop")
+    c.item(sh, calendar("NOV", "2026", 2.6, RED), 960, 540, 1, t0 + .05, "drop")
     ring(c, sh, W(c, "interesting.", t0) - .3, 960, 610, 400, 190, RED, 12)
 
 
@@ -101,7 +101,7 @@ def two_divisions(c, sh, t0, t1):
     bg(sh)
     tt, tf = W(c, "top two", t0), W(c, "five", t0)
     for k, tx in enumerate(("FIRST DIVISION", "SECOND DIVISION")):
-        c.item(sh, rect(-430, -72, 860, 144, (RED, SOFT_BLUE)[k], 6, 14) + T(tx, 60, 20, 56, (WHITE, INK)[k]) + f'<g transform="translate(-340 0)">{p.football(46)}</g>', 960, 260 + k * 180, 1, tt - .1 + k * .25, "left")
+        c.item(sh, rect(-430, -72, 860, 144, (RED, SOFT_BLUE)[k], 6, 14) + T(tx, 60, 20, 56, (WHITE, INK)[k]) + f'<g transform="translate(-340 0)">{p.football(46)}</g>', 960, 260 + k * 180, 1, t0 + .05 + k * .35, "left")
     for k in range(5):
         c.item(sh, rect(-120, -110, 240, 220, WHITE, 6, 12) + rect(-120, -110, 240, 70, INK2, 6, 12) + f'<g transform="translate(0 34)">{tv(130, 78, pitch_tv(130, 78), stand=False)}</g>', 400 + k * 280, 780, 1, tf - .1 + k * .16, "pop")
 
@@ -286,7 +286,7 @@ def rivalries(c, sh, t0, t1):
 def heart(c, sh, t0, t1):
     bg(sh)
     th = W(c, "heart", t0)
-    i = c.item(sh, f'<path d="M0 250 C-420 -20 -300 -330 -110 -270 C-40 -250 -10 -200 0 -170 C10 -200 40 -250 110 -270 C300 -330 420 -20 0 250 Z" fill="{RED}" {p.S} stroke-width="9"/><g transform="translate(0 -40)">{p.football(92)}</g>', 960, 480, 1, th - .4, "pop")
+    i = c.item(sh, f'<path d="M0 250 C-420 -20 -300 -330 -110 -270 C-40 -250 -10 -200 0 -170 C10 -200 40 -250 110 -270 C300 -330 420 -20 0 250 Z" fill="{RED}" {p.S} stroke-width="9"/><g transform="translate(0 -40)">{p.football(92)}</g>', 960, 480, 1, t0 + .02, "pop")
     c.tween(i, th + .3, .3, "translate(0 0) scale(1)", "translate(0 0) scale(1.06)", "sine.inOut", repeat=5, yoyo=True)
     printed(c, sh, W(c, "Digiturk’s", t0) - .1, "DIGITURK", 960, 860, 60, "card")
 

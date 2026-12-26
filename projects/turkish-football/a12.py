@@ -192,7 +192,7 @@ def buy_tv(c, sh, t0, t1):
 def buy_names(c, sh, t0, t1):
     bg(sh, "cork")
     for k, (key, cap) in enumerate((("salah", "Mohamed Salah"), ("sane", "Leroy Sané"), ("leao", "Rafael Leão"))):
-        pic(c, sh, W(c, "most famous", t0) - .5 + k * .45, key, cap, 400 + k * 560, 530, 440, 520, (-3, 1, 3)[k])
+        pic(c, sh, t0 + .05 + k * .7, key, cap, 400 + k * 560, 530, 440, 520, (-3, 1, 3)[k])
 
 
 # "But there’s one thing a football competition can’t simply go out and buy when it runs short."

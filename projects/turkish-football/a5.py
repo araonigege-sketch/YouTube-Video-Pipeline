@@ -184,7 +184,7 @@ def land_value(c, sh, t0, t1):
     bg(sh)
     tr, ta = W(c, "releases", t0), W(c, "already", t0)
     plot = f'<path d="M-230 -70 H170 L250 70 H-310 Z" fill="#8DB183" {p.S}/><path d="M-30 -70 V70 M-205 -52 H150 L212 52 H-262 Z" fill="none" stroke="{WHITE}" stroke-width="6"/><path d="M-310 70 V120 H250 V70" fill="#B08D62" {p.S}/>'
-    c.item(sh, plot, 520, 560, 1.15, W(c, "precise", t0) - .1, "pop")
+    c.item(sh, plot, 520, 560, 1.15, t0 + .02, "pop")
     c.item(sh, p.magnifier(120), 720, 470, 1, W(c, "what it is", t0) - .1, "pop")
     arrow(c, sh, tr - .2, 850, 560, 1090, 560, INK, 0, 16, .5)
     c.item(sh, sack("$", 2.0), 1370, 720, 1, tr + .25, "pop")

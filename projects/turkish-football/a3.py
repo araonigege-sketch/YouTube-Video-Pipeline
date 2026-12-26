@@ -32,7 +32,7 @@ def filings(c, sh, t0, t1):
     tf = W(c, "own filings,", t0)
     for k, n in enumerate(CLUBS):
         s_ = rect(-170, -230, 340, 460, WHITE, 6, 6) + logo(n, 0, -130, 130) + "".join(rect(-120, -30 + q * 48, (240, 240, 150, 240, 180)[q], 14, INK2, 0, 7, .35) for q in range(5))
-        c.item(sh, s_, 330 + k * 420, 590, 1, tf - 1.5 + k * .28, "up", rot=(-3, 1, -1, 3)[k])
+        c.item(sh, s_, 330 + k * 420, 590, 1, t0 + .05 + k * .3, "up", rot=(-3, 1, -1, 3)[k])
     printed(c, sh, W(c, "Anadolu", t0), "ANADOLU AGENCY", 960, 190, 50, "card")
 
 
@@ -146,7 +146,7 @@ def future_wages(c, sh, t0, t1):
     printed(c, sh, tf + .2, "FUTURE WAGES", 960, 910, 50, "pill")
     for k in range(4):
         s_ = rect(-165, -220, 330, 440, WHITE, 6, 6) + T("WAGES", 0, -140, 54) + T("€", 0, -50, 76, RED) + "".join(rect(-115, 0 + q * 46, (230, 230, 140, 180)[q], 14, INK2, 0, 7, .35) for q in range(4))
-        c.item(sh, s_, 330 + k * 420, 470, 1, (tf, tf + .5, tp + .2, ts)[k] - .15, "up", rot=(-2, 2, -1, 2)[k])
+        c.item(sh, s_, 330 + k * 420, 470, 1, (t0 + .15, tf + .35, tp + .05, ts - .15)[k], "up", rot=(-2, 2, -1, 2)[k])
 
 
 # "Against all of that, the four clubs reported annual income of around 58 billion lira."

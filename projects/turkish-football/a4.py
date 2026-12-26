@@ -200,5 +200,5 @@ def two_strikers(c, sh, t0, t1):
     tt = W(c, "two leading", t0)
     st = lambda n: kit_shirt("fb", n, 2.6)
     for k in range(2):
-        c.item(sh, st("9"), 660 + k * 600, 500, 1, tt - .15 + k * .35, "drop")
+        c.item(sh, st("9"), 660 + k * 600, 500, 1, (t0 + .02, tt - .1)[k], "drop")
     printed(c, sh, W(c, "campaign.", t0) - .3, "CAMPAIGN PROMISE", 960, 860, 50, "pill")

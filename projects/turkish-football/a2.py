@@ -70,7 +70,7 @@ def in_lira(c, sh, t0, t1):
     bg(sh)
     tl = W(c, "earned", t0)
     for k, w in enumerate(("tickets,", "season tickets", "domestic")):
-        c.item(sh, _icon(k), 400 + k * 560, 330, 1, W(c, w, t0) - .15, "pop")
+        c.item(sh, _icon(k), 400 + k * 560, 330, 1, (W(c, w, t0) - .15) if k else t0 + .02, "pop")
         arrow(c, sh, tl - .3 + k * .1, 400 + k * 560, 470, 760 + k * 200, 640, INK, 0, 9, .35)
     c.item(sh, note(660, 290, "", None, "₺"), 960, 820, 1, tl, "up")
 
