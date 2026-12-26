@@ -1,0 +1,20 @@
+# time | clip@second | options   (→ fills.txt with plan/fills.py)
+0.0 | HLC@1.7 | real=true
+21.0 | MED@95.6
+48.7 | SUE@10
+193.0 | MED@91.5
+278.8 | MED@59.0
+403.7 | SUE@5.0
+520.0 | MED@77.6
+536.1 | MED@30.9 | real=true
+564.8 | NDS@5.9
+568.1 | NDS@40.8
+571.8 | NDS@16.0
+580.4 | NDS@36.5
+618.2 | PAN@32.9
+620.5 | SUE@20
+622.8 | SUE@38
+882.5 | MED@5.2
+902.8 | pd/yt_Y7-d30filLE.mp4@23.5
+1072.4 | PAN@47.9
+1109.0 | SUE@42.6 | reuse=ship leaving, a later moment of the same take

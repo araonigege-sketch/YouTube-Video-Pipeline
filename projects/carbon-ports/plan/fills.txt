@@ -1,2 +1,20 @@
 # made by fills.py from fills_t.txt
-
+0 | HLC@0.6
+and used Tanger Med instead | MED@95.6
+Did Europe’s carbon rules push | SUE@10
+at a hub outside the EU | MED@91.5
+Picture a container travelling | MED@59.0
+the big ship may never reach | SUE@5.0
+The numbers show how ready | MED@77.6
+twenty-foot containers, up 8.4 | MED@30.9 | real=true
+the CMA CGM Notre-Dame, with | NDS@5.9
+equivalent to about 24,000 | NDS@40.8
+It’s the biggest ship under | NDS@16.0
+ships of this size shows just | NDS@36.5
+Egypt controls the Suez Canal | PAN@32.9
+one of the most important shipping | SUE@20
+between Asia and Europe. Piraeus | SUE@38
+if its rivals grow faster | MED@5.2
+to its role as a relay hub | pd/yt_Y7-d30filLE.mp4@23.5
+When those two drift apart | PAN@47.9
+Because moving emissions somewhere | SUE@42.6 | reuse=ship leaving, a later moment of the same take
