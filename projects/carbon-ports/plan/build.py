@@ -7,7 +7,7 @@ rows=[]; prev=0.0; err=0
 # owner clips: alias -> (file, crop that removes a burned-in signature, logo or subtitle)
 SIG=[0,0,0.88,0.88]
 CR=[0,0,0.88,0.88]
-CLIPS={'MED':('JU3jKsjVSms',None),'TMD':('VgBuoPTp4to',None),'LOR':('goY3U2ZMKmU',None),'ALM':('d3a8Dsjl09Y',CR),'BAY':('oJF2ZRAnrQI',None),'NDS':('TIaJ4BM5ZXs',None),
+CLIPS={'A40':('2OGCm36pgv4',[0.12,0.1,0.76,0.76]),'MED':('JU3jKsjVSms',None),'TMD':('VgBuoPTp4to',None),'LOR':('goY3U2ZMKmU',None),'ALM':('d3a8Dsjl09Y',CR),'BAY':('oJF2ZRAnrQI',None),'NDS':('TIaJ4BM5ZXs',None),
        'SUE':('B6edmI3r-Yo',None),'PAN':('vDSTyuvQvWg',None),'TAH':('sOhnO_BDPFY',CR),'SCT':('l_E1WqOpUPo',None),'CEO':('FoVeseAxEQI',None),'VAL':('HUdzt0DM02c',[0,0.12,0.88,0.88]),
        'GNV':('DuyGVZa8ADw',None),'PDE':('b0Hxwmrbpgg',None),'HLC':('oxA2vc2KUOs',CR),
        'PCTA':('vdmzR1OmQgY',SIG),'PCTB':('1B-kqKslQXY',SIG),'PIR':('YCj5prVcxfQ',None),'HAM':('GFlXs9i2OKo',None),'RWG':('B_JczjihVxs',None),'CMA':('F4o3zlGKTFw',[0.06,0.06,0.88,0.88])}
