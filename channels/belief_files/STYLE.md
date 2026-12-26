@@ -123,3 +123,5 @@ No burned-in subtitles; supply an .srt for YouTube captions instead. Never repea
 - Stock clips: view four frames across the stretch used, not only the first (a bare-chested swimmer drifted into a sailing clip in episode 4).
 - True colours: `tools/art.py` tints one-ink prints and old photographs only. Silver, steel and pale parchment score as "grey" too: add them to its exception list. Objects with fine threads (scales) stay whole photographs, never cut-outs.
 - **One-frame faults:** after rendering, run `tools/flash.py` on every segment and look at each frame it names (a title that blinks, a map triangle drawn wrongly for 1/30 s). `tools/mend.sh <frame>` re-renders only the key-frame group around it.
+- **Script questions come first:** check every fact, quotation and count in the script against its source before recording, and send the owner all doubts in one message then, never after the render.
+- **Delivery:** the owner cannot reliably download large files from the chat. Always put the under-400 MB film in the owner's vidIQ library (`vidiq_video_upload`, free) and give that link, tested by downloading it back.
