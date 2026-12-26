@@ -69,7 +69,7 @@ A service that used to fall | Y:Maersk ship leaving
 no longer does. Morocco didn’t | Y:Maersk ship, open water
 Morocco didn’t become competitive | C:4 Morocco was ready
 It had already spent years | Y:Tanger Med under construction
-The carbon rules introduced one | A:berl_curve | reuse=the Commission again, a different crop | crop=[0.3,0.2,0.6,0.6]
+The carbon rules introduced one | A:berl_flags | reuse=the Commission again, closer on the flags | crop=[0.2,0.2,0.62,0.62]
 The numbers show how ready | Y:Tanger Med control room
 Tanger Med began operating in 2007 | Y:Tanger Med first cranes
 By 2020, it was already handling | Y:Tanger Med stacks top-down

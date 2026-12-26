@@ -173,7 +173,7 @@ shots:
     seed: 1303
     title: 'Option one: sail straight to an EU port'
     rows:
-    - {t: 'one trip:', r: '10,000 tonnes of CO₂', a: 1.0, ra: '10,000 tonnes of carbon'}
+    - {t: 'one trip:', r: '10,000 tonnes of CO₂', a: 0.5, ra: '10,000 tonnes of carbon'}
     - {t: 'half is charged:', r: '5,000 tonnes', a: Half of it is, ra: '5,000 tonnes', rcolor: orange}
     - {t: '5,000 × €80 =', r: '€400,000', a: At an assumed carbon price, ra: 'roughly €400,000', rcolor: red}
     box:
@@ -240,12 +240,12 @@ shots:
       u1: {t: United States, x: 1640, y: 330, w: 420, h: 140, size: 58, color: graphite, a: has another European stop}
       c2: {t: China, x: 260, y: 760, w: 300, h: 140, size: 62, color: graphite, a: If the swap happens at}
       tm: {t: Tanger Med, sub: outside it, x: 960, y: 760, w: 440, h: 170, size: 64, color: orange, a: at Tanger Med}
-      u2: {t: United States, x: 1640, y: 760, w: 420, h: 140, size: 58, color: graphite, a: remain entirely outside}
+      u2: {t: United States, x: 1640, y: 760, w: 420, h: 140, size: 58, color: graphite, a: 'outside the European system, the'}
     edges:
     - {f: c1, to: al, a: and neither ship, color: red, t: 50%, ta: long voyages are charged, size: 76, dx: -70, dy: -34}
     - {f: al, to: u1, a: on its relevant voyage, color: red, t: 50%, ta: at half. If the, size: 76, dx: -70, dy: -34}
-    - {f: c2, to: tm, a: 'Med, and those', color: green, t: 0%, ta: European carbon bill is zero, size: 76, dx: -50, dy: -34}
-    - {f: tm, to: u2, a: 'European system, the', color: green, t: 0%, ta: is zero, size: 76, dx: -50, dy: -34}
+    - {f: c2, to: tm, a: those voyages remain, color: green, t: 0%, ta: European carbon bill is zero, size: 76, dx: -50, dy: -34}
+    - {f: tm, to: u2, a: 'system, the European', color: green, t: 0%, ta: is zero, size: 76, dx: -50, dy: -34}
   - {"at": "Same cargo. Same two ships", "src": "pd/pending_88.mp4"}
   - {"at": "But changing which side of a strait", "src": "pd/pending_89.mp4"}
   - {at: "about nine miles wide", src: "broll/pe40401456.mp4", from: 1.0, move: "none"}
@@ -393,7 +393,7 @@ shots:
       ll: [-5.43, 36.13]
       label: Algeciras
       color: red
-      a: call at Algeciras
+      a: Algeciras, using Spain
       size: 62
       anchor: end
       dx: -48
@@ -445,7 +445,7 @@ shots:
   - {"at": "no longer does. Morocco didn’t", "src": "pd/pending_150.mp4"}
   - {at: "Morocco didn’t become competitive", page: "chapter", n: 4, title: "Morocco was ready"}
   - {"at": "It had already spent years", "src": "pd/pending_152.mp4"}
-  - {at: "The carbon rules introduced one", page: "photo", src: "archive/berl_curve.jpg", zoom: 0.05, reuse: "the Commission again, a different crop", crop: [0.3, 0.2, 0.6, 0.6]}
+  - {at: "The carbon rules introduced one", page: "photo", src: "archive/berl_flags.jpg", zoom: 0.05, reuse: "the Commission again, closer on the flags", crop: [0.2, 0.2, 0.62, 0.62]}
   - {"at": "The numbers show how ready", "src": "pd/pending_154.mp4"}
   - {"at": "Tanger Med began operating in 2007", "src": "pd/pending_155.mp4"}
   - {"at": "By 2020, it was already handling", "src": "pd/pending_156.mp4"}
@@ -484,7 +484,7 @@ shots:
   - {at: "Piraeus, in Greece, was", src: "pd/yt_YCj5prVcxfQ.mp4", from: 14.0, move: "none"}
   - {at: "one of Europe’s great gateways", src: "pd/yt_1B-kqKslQXY.mp4", crop: [0, 0, 0.88, 0.88], from: 17.0, move: "none"}
   - {at: "As we saw in our China episode", src: "pd/yt_vdmzR1OmQgY.mp4", crop: [0, 0, 0.88, 0.88], from: 1.0, move: "none", quick: true}
-  - {at: "COSCO turned it into one", src: "pd/yt_1B-kqKslQXY.mp4", crop: [0, 0, 0.88, 0.88], from: 4.0, move: "none"}
+  - {at: "COSCO turned it into one", src: "pd/yt_vdmzR1OmQgY.mp4", crop: [0, 0, 0.88, 0.88], from: 91.8, move: "none"}
   - at: But the Observatory tracked one
     page: illus
     name: p_map
@@ -556,7 +556,7 @@ shots:
   - {at: "Piraeus’s share of the eastern", src: "pd/yt_YCj5prVcxfQ.mp4", from: 69.0, move: "none"}
   - {at: "from about a third in 2022", src: "pd/yt_YCj5prVcxfQ.mp4", from: 211.0, move: "none"}
   - {at: "to just 13% in the period", src: "pd/yt_YCj5prVcxfQ.mp4", from: 239.0, move: "none"}
-  - {at: "in the period studied in 2026", src: "pd/yt_1B-kqKslQXY.mp4", crop: [0, 0, 0.88, 0.88], from: 54.0, move: "none"}
+  - {at: "in the period studied in 2026", src: "pd/yt_vdmzR1OmQgY.mp4", crop: [0, 0, 0.88, 0.88], from: 109.0, move: "none"}
   - {"at": "Port Said moved into first", "src": "pd/pending_200.mp4"}
   - {"at": "And in March 2025, hubs", "src": "pd/pending_201.mp4"}
   - {"at": "overtook EU ports in eastern", "src": "pd/pending_202.mp4"}
@@ -603,10 +603,10 @@ shots:
   - {at: "Europe’s carbon rules simply", src: "broll/pe17116628.mp4", from: 1.0, move: "none"}
   - {at: "the financial environment it would", src: "broll/pe38597882.mp4", from: 1.0, move: "none"}
   - {at: "Which is why the stakes", page: "chapter", n: 6, title: "What Europe stands to lose"}
-  - {at: "What Europe stands to lose", src: "pd/yt_B_JczjihVxs.mp4", from: 170.5, move: "none"}
+  - {at: "What Europe stands to lose", src: "pd/yt_B_JczjihVxs.mp4", from: 182.0, move: "none"}
   - {at: "It’s connectivity. The", src: "pd/yt_B_JczjihVxs.mp4", from: 80.0, move: "none", quick: true}
   - {"at": "The Observatory found the share", "src": "pd/pending_236.mp4"}
-  - {at: "delivered directly to EU ports", src: "pd/yt_vdmzR1OmQgY.mp4", crop: [0, 0, 0.88, 0.88], from: 4.8, move: "none"}
+  - {at: "delivered directly to EU ports", src: "pd/yt_vdmzR1OmQgY.mp4", crop: [0, 0, 0.88, 0.88], from: 12.3, move: "none"}
   - at: fell from about 68%
     page: illus
     name: p_bars
@@ -620,14 +620,14 @@ shots:
     - {label: 'West, 2025', value: 73, text: 73%, color: green, a: 73% in the western, dur: 0.6}
   - {at: "So while western European hubs", src: "broll/pe6190779.mp4", from: 1.0, move: "none"}
   - {"at": "some of their relay business", "src": "pd/pending_240.mp4"}
-  - {at: "in direct connections was particularly", src: "pd/yt_1B-kqKslQXY.mp4", crop: [0, 0, 0.88, 0.88], from: 39.0, move: "none"}
-  - {at: "Direct connections are a big part", src: "pd/yt_B_JczjihVxs.mp4", from: 84.0, move: "none"}
-  - {at: "Lose them, and the dominoes", src: "pd/yt_B_JczjihVxs.mp4", from: 114.5, move: "none"}
+  - {at: "in direct connections was particularly", src: "pd/yt_1B-kqKslQXY.mp4", crop: [0, 0, 0.88, 0.88], from: 66.8, move: "none"}
+  - {at: "Direct connections are a big part", src: "pd/yt_GFlXs9i2OKo.mp4", from: 79.0, move: "none"}
+  - {at: "Lose them, and the dominoes", src: "pd/yt_B_JczjihVxs.mp4", from: 114.3, move: "none"}
   - {"at": "More cargo arrives via hubs", "src": "pd/pending_244.mp4"}
   - {at: "That can mean more handling", src: "pd/yt_B_JczjihVxs.mp4", from: 77.0, move: "none", quick: true}
   - {at: "more waiting and more complexity", src: "broll/px209900.mp4", from: 3.0, move: "none"}
   - {at: "And over time, that can mean", src: "broll/pe4293548.mp4", from: 4.0, move: "none"}
-  - {at: "and less revenue and investment", src: "pd/yt_B_JczjihVxs.mp4", from: 125.0, move: "none"}
+  - {at: "and less revenue and investment", src: "pd/yt_GFlXs9i2OKo.mp4", from: 103.0, move: "none"}
   - {at: "There may even be a second", src: "broll/pe14566219.mp4", from: 1.0, move: "none"}
   - {"at": "On the freight corridor between", "src": "pd/pending_250.mp4"}
   - at: found that the share of freight
@@ -643,13 +643,14 @@ shots:
   - {at: "nudging some cargo back", src: "broll/pe7183495.mp4", from: 2.0, move: "none"}
   - {at: "though it stops short of calling", src: "broll/pe35044753.mp4", from: 3.0, move: "none"}
   - {at: "But let’s keep this in proportion", src: "broll/pe32386609.mp4", from: 8.0, move: "none"}
-  - {at: "Europe’s ports aren’t emptying", src: "pd/yt_B_JczjihVxs.mp4", from: 100.0, move: "none"}
-  - {at: "Rotterdam’s container throughput", src: "pd/yt_B_JczjihVxs.mp4", from: 106.0, move: "none"}
+  - {at: "Europe’s ports aren’t emptying", src: "pd/yt_B_JczjihVxs.mp4", from: 99.3, move: "none"}
+  - {at: "Rotterdam’s container throughput", src: "pd/yt_B_JczjihVxs.mp4", from: 106.0, move: "none", quick: true}
+  - {at: "grew 3.1% in 2025", src: "pd/yt_B_JczjihVxs.mp4", from: 36.1, move: "none"}
   - {at: "and Hamburg’s grew 7.3", src: "broll/pe32914871.mp4", from: 1.0, move: "none"}
   - {at: "Algeciras still handled the equivalent", page: "photo", src: "archive/algeciras1.jpg", zoom: 0.05}
-  - {"at": "4.74 million twenty-foot containers", "src": "pd/pending_260.mp4"}
+  - {"at": "4.74 million twenty-foot containers", "src": "pd/pending_261.mp4"}
   - {at: "A port can grow and still", src: "broll/pe13372582.mp4", from: 1.0, move: "none"}
-  - {"at": "if its rivals grow faster", "src": "pd/pending_262.mp4"}
+  - {"at": "if its rivals grow faster", "src": "pd/pending_263.mp4"}
   - {at: "Now, you might be wondering", page: "chapter", n: 7, title: "Was it really the carbon rules?"}
   - {at: "caused all this. Not on", src: "broll/pe35976554.mp4", from: 4.0, move: "none"}
   - at: Conflict around the Red Sea
@@ -710,51 +711,51 @@ shots:
       color: orange
     rings:
     - {place: Suez, r: 58, color: red, a: from late 2023}
-  - {"at": "Lloyd’s List credits much", "src": "pd/pending_266.mp4"}
-  - {"at": "to its role as a relay hub", "src": "pd/pending_267.mp4"}
-  - {"at": "The big shipping alliances redrew", "src": "pd/pending_268.mp4"}
-  - {"at": "And North Africa’s ports were", "src": "pd/pending_269.mp4"}
-  - {"at": "long before 2024. In", "src": "pd/pending_270.mp4"}
+  - {"at": "Lloyd’s List credits much", "src": "pd/pending_267.mp4"}
+  - {"at": "to its role as a relay hub", "src": "pd/pending_268.mp4"}
+  - {"at": "The big shipping alliances redrew", "src": "pd/pending_269.mp4"}
+  - {"at": "And North Africa’s ports were", "src": "pd/pending_270.mp4"}
+  - {"at": "long before 2024. In", "src": "pd/pending_271.mp4"}
   - {at: "In March 2025, the European", page: "photo", src: "archive/berl_front.jpg", zoom: 0.05, reuse: "the Commission's own report, the same building closer", crop: [0.2, 0.1, 0.6, 0.6]}
   - {at: "found no significant evidence", src: "broll/pe6700020.mp4", from: 3.0, move: "none"}
-  - {"at": "The Observatory, established by", "src": "pd/pending_273.mp4"}
-  - {"at": "has since raised stronger concerns", "src": "pd/pending_274.mp4"}
-  - {"at": "some of these changes are becoming", "src": "pd/pending_275.mp4"}
-  - {"at": "Europe’s carbon rules didn’t create", "src": "pd/pending_276.mp4"}
+  - {"at": "The Observatory, established by", "src": "pd/pending_274.mp4"}
+  - {"at": "has since raised stronger concerns", "src": "pd/pending_275.mp4"}
+  - {"at": "some of these changes are becoming", "src": "pd/pending_276.mp4"}
+  - {"at": "Europe’s carbon rules didn’t create", "src": "pd/pending_277.mp4"}
   - {at: "But for some shipping arrangements", src: "broll/pe29903737.mp4", from: 2.0, move: "none"}
   - {at: "the carbon costs associated with", src: "broll/pe7710745.mp4", from: 8.0, move: "none", reuse: "the bill again"}
-  - {"at": "instead of European ports. And", "src": "pd/pending_279.mp4"}
+  - {"at": "instead of European ports. And", "src": "pd/pending_280.mp4"}
   - {at: "And the timing matters", src: "broll/pe15665134.mp4", from: 5.0, move: "none"}
-  - {"at": "Shipping lines were redesigning", "src": "pd/pending_281.mp4"}
+  - {"at": "Shipping lines were redesigning", "src": "pd/pending_282.mp4"}
   - {at: "just as a new financial", src: "broll/pe34263260.mp4", from: 1.0, move: "none"}
-  - {"at": "to operate outside Europe was", "src": "pd/pending_283.mp4"}
+  - {"at": "to operate outside Europe was", "src": "pd/pending_284.mp4"}
   - {at: "The European Commission has already", page: "chapter", n: 8, title: "Europe responds"}
   - {at: "On December 10, 2026", src: "broll/pe34900372.mp4", from: 2.0, move: "none"}
-  - {"at": "Damietta and Abu Qir, joined", "src": "pd/pending_286.mp4"}
+  - {"at": "Damietta and Abu Qir, joined", "src": "pd/pending_287.mp4"}
   - {at: "the EU’s list of neighbouring", page: "photo", src: "archive/berl_curve.jpg", zoom: 0.05, reuse: "the Commission's list", crop: [0.05, 0.2, 0.62, 0.62]}
-  - {"at": "neighbouring transshipment ports subject", "src": "pd/pending_288.mp4"}
+  - {"at": "neighbouring transshipment ports subject", "src": "pd/pending_289.mp4"}
   - {at: "The Commission has also proposed", src: "broll/pe6952133.mp4", from: 3.0, move: "none"}
   - {at: "though that isn’t law yet", src: "broll/pe19858837.mp4", from: 1.0, move: "none"}
-  - {"at": "Its proposals include lowering", "src": "pd/pending_291.mp4"}
-  - {"at": "transshipment threshold from 65", "src": "pd/pending_292.mp4"}
-  - {"at": "introducing additional criteria based", "src": "pd/pending_293.mp4"}
-  - {"at": "and temporarily reducing carbon", "src": "pd/pending_294.mp4"}
-  - {"at": "for certain large container ships", "src": "pd/pending_295.mp4"}
+  - {"at": "Its proposals include lowering", "src": "pd/pending_292.mp4"}
+  - {"at": "transshipment threshold from 65", "src": "pd/pending_293.mp4"}
+  - {"at": "introducing additional criteria based", "src": "pd/pending_294.mp4"}
+  - {"at": "and temporarily reducing carbon", "src": "pd/pending_295.mp4"}
+  - {"at": "for certain large container ships", "src": "pd/pending_296.mp4"}
   - {at: "But these proposals come with", page: "photo", src: "archive/hemi_flags.jpg", zoom: 0.05}
-  - {"at": "The World Shipping Council, which", "src": "pd/pending_297.mp4"}
-  - {"at": "argues that listing ports based", "src": "pd/pending_298.mp4"}
+  - {"at": "The World Shipping Council, which", "src": "pd/pending_298.mp4"}
+  - {"at": "argues that listing ports based", "src": "pd/pending_299.mp4"}
   - {at: "risks penalising neighbouring countries", src: "broll/pe34615768.mp4", from: 0.3, move: "none"}
-  - {"at": "simply for developing competitive", "src": "pd/pending_300.mp4"}
+  - {"at": "simply for developing competitive", "src": "pd/pending_301.mp4"}
   - {at: "A European Parliament committee", page: "photo", src: "archive/hemi_side.jpg", zoom: 0.05, reuse: "the Parliament again, a tighter crop", crop: [0.1, 0.1, 0.6, 0.6]}
   - {at: "reduction in allowance obligations. The", src: "broll/pe18937210.mp4", from: 4.0, move: "none"}
   - {at: "The environmental campaign group", src: "broll/pe13040829.mp4", from: 4.0, move: "none"}
-  - {"at": "and estimates it could leave", "src": "pd/pending_304.mp4"}
-  - {"at": "12% of the shipping emissions", "src": "pd/pending_305.mp4"}
+  - {"at": "and estimates it could leave", "src": "pd/pending_305.mp4"}
+  - {"at": "12% of the shipping emissions", "src": "pd/pending_306.mp4"}
   - {at: "without a corresponding allowance", src: "broll/px34128.mp4", from: 3.0, move: "none"}
   - {at: "At an assumed carbon price", src: "broll/pe38597877.mp4", from: 1.0, move: "none"}
   - {at: "around €920 million a year", src: "broll/pe6963487.mp4", from: 6.0, move: "none", reuse: "the shipping bill again, a later moment"}
   - {at: "in foregone carbon revenue", src: "broll/pe855388.mp4", from: 5.5, move: "none", reuse: "the allowance revenue again, a later moment"}
-  - {at: "The difficult part is protecting", src: "pd/yt_B_JczjihVxs.mp4", from: 92.0, move: "none"}
+  - {at: "The difficult part is protecting", src: "pd/yt_GFlXs9i2OKo.mp4", from: 96.0, move: "none"}
   - {at: "without weakening the financial", src: "broll/px159022.mp4", from: 6.0, move: "none"}
   - {at: "And the organisations debating", src: "broll/pe8716442.mp4", from: 3.0, move: "none"}
   - {at: "disagree on how to do", page: "photo", src: "archive/hemi_flags.jpg", zoom: 0.05, reuse: "the lawmakers, closer", crop: [0.2, 0.2, 0.62, 0.62]}
@@ -775,26 +776,26 @@ shots:
     - {f: where, to: bill, a: and which parts of, color: blue}
     notes:
     - {t: ≠, x: 920, y: 790, a: the same thing. One, color: red, size: 130}
-  - {"at": "When those two drift apart", "src": "pd/pending_317.mp4"}
+  - {"at": "When those two drift apart", "src": "pd/pending_318.mp4"}
   - {at: "shipping lines get one more", src: "broll/pe5302853.mp4", from: 6.0, move: "none"}
-  - {"at": "And Morocco and Egypt spent", "src": "pd/pending_319.mp4"}
-  - {"at": "building ports that can compete", "src": "pd/pending_320.mp4"}
-  - {"at": "for the world’s biggest ships", "src": "pd/pending_321.mp4"}
+  - {"at": "And Morocco and Egypt spent", "src": "pd/pending_320.mp4"}
+  - {"at": "building ports that can compete", "src": "pd/pending_321.mp4"}
+  - {"at": "for the world’s biggest ships", "src": "pd/pending_322.mp4"}
   - {at: "The central design problem is", page: "photo", src: "archive/berl_wide.jpg", zoom: 0.05, reuse: "the Commission, wider", crop: [0.0, 0.0, 0.75, 0.75]}
   - {at: "Europe wants shipping companies", src: "broll/pe34900371.mp4", from: 6.0, move: "none"}
   - {at: "But its carbon rules can also", src: "broll/px3816.mp4", from: 30.0, move: "none", reuse: "euro notes again, a later moment"}
-  - {"at": "for companies that reorganise", "src": "pd/pending_325.mp4"}
-  - {"at": "Those are two very different", "src": "pd/pending_326.mp4"}
-  - {"at": "On some of the routes that moved", "src": "pd/pending_327.mp4"}
+  - {"at": "for companies that reorganise", "src": "pd/pending_326.mp4"}
+  - {"at": "Those are two very different", "src": "pd/pending_327.mp4"}
+  - {"at": "On some of the routes that moved", "src": "pd/pending_328.mp4"}
   - {at: "the European carbon bill disappeared", src: "broll/pe19807067.mp4", from: 4.0, move: "none"}
-  - {"at": "Whether the ships actually became", "src": "pd/pending_329.mp4"}
-  - {"at": "Because moving emissions somewhere", "src": "pd/pending_330.mp4"}
-  - {"at": "isn’t the same achievement", "src": "pd/pending_331.mp4"}
+  - {"at": "Whether the ships actually became", "src": "pd/pending_330.mp4"}
+  - {"at": "Because moving emissions somewhere", "src": "pd/pending_331.mp4"}
+  - {"at": "isn’t the same achievement", "src": "pd/pending_332.mp4"}
   - {at: "So, if you were designing", page: "photo", src: "archive/hemi_wide.jpg", zoom: 0.05, reuse: "the question is for the lawmakers", crop: [0.15, 0.15, 0.7, 0.7]}
-  - {"at": "for an industry that sails", "src": "pd/pending_333.mp4"}
-  - {"at": "how would you stop companies", "src": "pd/pending_334.mp4"}
-  - {"at": "moving their operations", "src": "pd/pending_335.mp4"}
-  - {"at": "I’d be interested to hear how", "src": "pd/pending_336.mp4"}
+  - {"at": "for an industry that sails", "src": "pd/pending_334.mp4"}
+  - {"at": "how would you stop companies", "src": "pd/pending_335.mp4"}
+  - {"at": "moving their operations", "src": "pd/pending_336.mp4"}
+  - {"at": "I’d be interested to hear how", "src": "pd/pending_337.mp4"}
   - {at: "Thanks for watching", src: "broll/pe37287417.mp4", from: 20.0, move: "none", quick: true}
 
 text:

@@ -37,7 +37,7 @@ one:
   seed: 1303
   title: "Option one: sail straight to an EU port"
   rows:
-    - {t: "one trip:", r: "10,000 tonnes of CO₂", a: 1.0, ra: "10,000 tonnes of carbon"}
+    - {t: "one trip:", r: "10,000 tonnes of CO₂", a: 0.5, ra: "10,000 tonnes of carbon"}
     - {t: "half is charged:", r: "5,000 tonnes", a: "Half of it is", ra: "5,000 tonnes", rcolor: orange}
     - {t: "5,000 × €80 =", r: "€400,000", a: "At an assumed carbon price", ra: "roughly €400,000", rcolor: red}
   box: [{row: 2, a: "€400,000. Option two"}]
@@ -80,12 +80,12 @@ relay:
     u1: {t: United States, x: 1640, y: 330, w: 420, h: 140, size: 58, color: graphite, a: "has another European stop"}
     c2: {t: China, x: 260, y: 760, w: 300, h: 140, size: 62, color: graphite, a: "If the swap happens at"}
     tm: {t: Tanger Med, sub: "outside it", x: 960, y: 760, w: 440, h: 170, size: 64, color: orange, a: "at Tanger Med"}
-    u2: {t: United States, x: 1640, y: 760, w: 420, h: 140, size: 58, color: graphite, a: "remain entirely outside"}
+    u2: {t: United States, x: 1640, y: 760, w: 420, h: 140, size: 58, color: graphite, a: "outside the European system, the"}
   edges:
     - {f: c1, to: al, a: "and neither ship", color: red, t: "50%", ta: "long voyages are charged", size: 76, dx: -70, dy: -34}
     - {f: al, to: u1, a: "on its relevant voyage", color: red, t: "50%", ta: "at half. If the", size: 76, dx: -70, dy: -34}
-    - {f: c2, to: tm, a: "Med, and those", color: green, t: "0%", ta: "European carbon bill is zero", size: 76, dx: -50, dy: -34}
-    - {f: tm, to: u2, a: "European system, the", color: green, t: "0%", ta: "is zero", size: 76, dx: -50, dy: -34}
+    - {f: c2, to: tm, a: "those voyages remain", color: green, t: "0%", ta: "European carbon bill is zero", size: 76, dx: -50, dy: -34}
+    - {f: tm, to: u2, a: "system, the European", color: green, t: "0%", ta: "is zero", size: 76, dx: -50, dy: -34}
 halved:
   at: "has roughly halved at the EU’s"
   to: "European port operators had warned"
@@ -128,7 +128,7 @@ mecl:
     - {name: India, ll: [72.8, 18.9], label: India, color: orange, a: "it links India", size: 62, anchor: end, dx: -10, dy: 100}
     - {name: Gulf, ll: [55.05, 25.0], label: Middle East, color: orange, a: "the Middle East with", size: 56, anchor: start, dx: -40, dy: -40}
     - {name: NY, ll: [-74.0, 40.5], label: US East Coast, color: blue, a: "US East Coast", size: 62, dx: 10, dy: -52}
-    - {name: Algeciras, ll: [-5.43, 36.13], label: Algeciras, color: red, a: "call at Algeciras", size: 62, anchor: end, dx: -48, dy: 72}
+    - {name: Algeciras, ll: [-5.43, 36.13], label: Algeciras, color: red, a: "Algeciras, using Spain", size: 62, anchor: end, dx: -48, dy: 72}
   routes:
     - {legs: [India, [60, 17], [52, 14.6], [44.6, 12.1], [42.6, 13.6], [38, 21.5], [34.4, 27.6], [32.5, 30.5], [32, 32], [22, 34.6], [11.3, 37.6], [2, 37.2], Algeciras, [-12, 36.6], [-40, 41], [-66, 41], NY], a: "It used to call at", dur: 1.5, w: 7, color: blue}
   rings:
