@@ -17,7 +17,7 @@ shots:
   - {at: "and used Tanger Med instead", src: "pd/yt_JU3jKsjVSms.mp4", from: 95.6, move: "none", quick: true}
   - {at: "across the Strait of Gibraltar in", src: "broll/pe28309097.mp4", from: 3.0, move: "none"}
   - {at: "Spain’s state ports body", src: "pd/yt_b0Hxwmrbpgg.mp4", from: 37.95, move: "none", quick: true, real: true}
-  - {"at": "estimates the old route", "src": "pd/pending_11.mp4"}
+  - {at: "estimates the old route", src: "pd/yt_b0Hxwmrbpgg.mp4", from: 42.05, move: "none", quick: true, real: true}
   - {"at": "represented about €33 million", "src": "pd/pending_12.mp4"}
   - {at: "in European carbon allowance revenue", src: "broll/pe855388.mp4", from: 2.0, move: "none"}
   - {"at": "After the change, it says", "src": "pd/pending_14.mp4"}
@@ -54,7 +54,7 @@ shots:
     - {label: '2024', value: 40, text: 40%, color: blue, a: 40% of their covered}
     - {label: '2025', value: 70, text: 70%, color: orange, a: 70% in 2025}
     - {label: '2026', value: 100, text: 100%, color: red, a: and from 2026}
-  - {"at": "In 2026, the system also started", "src": "pd/pending_39.mp4"}
+  - {at: "In 2026, the system also started", src: "broll/pe26893765.mp4", from: 4.6, move: "none"}
   - {at: "counting methane and nitrous oxide", src: "broll/pe26736801.mp4", from: 4.0, move: "none"}
   - {at: "two other greenhouse gases that", src: "broll/px262186.mp4", from: 4.0, move: "none"}
   - {at: "Carriers passed it on", src: "pd/yt_FoVeseAxEQI.mp4", crop: [0.07, 0, 0.86, 0.86], from: 60.5, move: "none", quick: true}
@@ -220,8 +220,8 @@ shots:
   - {at: "The option with the lower carbon", src: "broll/pe37098574.mp4", from: 1.0, move: "none"}
   - {at: "That’s the heart of this story", src: "broll/pe39925713.mp4", from: 1.0, move: "none"}
   - {at: "A carbon bill and a carbon", src: "broll/pe40155725.mp4", from: 4.0, move: "none"}
-  - {"at": "Your footprint depends on the greenhouse", "src": "pd/pending_77.mp4"}
-  - {"at": "Your bill also depends on where", "src": "pd/pending_78.mp4"}
+  - {at: "Your footprint depends on the greenhouse", src: "broll/pe37967231.mp4", from: 0.3, move: "none", crop: [0.08, 0.3, 0.62, 0.62]}
+  - {at: "Your bill also depends on where", src: "broll/pe10455400.mp4", from: 13.6, move: "none"}
   - {at: "Now, that’s only the carbon bill", src: "broll/pe16000995.mp4", from: 2.0, move: "none"}
   - {at: "The switch itself isn’t free", src: "broll/pe33637804.mp4", from: 1.0, move: "none"}
   - {at: "Moving boxes between ships means", src: "pd/yt_l_E1WqOpUPo.mp4", crop: [0.156, 0, 0.688, 0.86], from: 603.0, move: "none", real: true}
@@ -461,7 +461,7 @@ shots:
   - {at: "It’s also where the giants go", src: "pd/yt_sepaWPEe_CY.mp4", box: true, from: 2.2, move: "none"}
   - {"at": "In 2025, Tanger Med welcomed", "src": "pd/pending_167.mp4"}
   - {at: "1,319 mega-ships longer than", src: "pd/yt_B6edmI3r-Yo.mp4", crop: [0.1, 0.1, 0.9, 0.9], from: 0.1, move: "none"}
-  - {"at": "longer than 290 metres, about", "src": "pd/pending_169.mp4"}
+  - {at: "longer than 290 metres, about", src: "pd/yt_TIaJ4BM5ZXs.mp4", from: 28.6, move: "none", real: true}
   - {"at": "up from 1,217 the year before", "src": "pd/pending_170.mp4"}
   - {at: "In July 2026, one of the largest", src: "pd/yt_sepaWPEe_CY.mp4", box: true, from: 10.12, move: "none", real: true}
   - {at: "container ships in the world called", src: "pd/yt_sepaWPEe_CY.mp4", box: true, from: 13.45, move: "none"}
@@ -579,8 +579,8 @@ shots:
   - {at: "in late 2025 Then", src: "pd/yt_OaX3fZ6mnw0.mp4", box: true, from: 34.0, move: "none"}
   - {"at": "Then, in February 2026", "src": "pd/pending_220.mp4"}
   - {at: "a brand-new terminal opened", src: "pd/yt_sOhnO_BDPFY.mp4", crop: [0, 0, 0.83, 0.83], from: 133.0, move: "none"}
-  - {"at": "The first ship to call was", "src": "pd/pending_222.mp4"}
-  - {"at": "with capacity equivalent to 13,117", "src": "pd/pending_223.mp4"}
+  - {at: "The first ship to call was", src: "broll/pe39631757.mp4", from: 0.3, move: "none", crop: [0, 0.26, 0.7, 0.7]}
+  - {at: "with capacity equivalent to 13,117", src: "broll/pe36839329.mp4", from: 24.0, move: "none", quick: true, reuse: "another stretch of the take, her name filling the frame"}
   - {at: "13,117 twenty-foot containers", src: "pd/yt_FoVeseAxEQI.mp4", crop: [0.07, 0, 0.86, 0.86], from: 48.1, move: "none"}
   - {at: "When fully developed, the terminal", src: "pd/yt_sOhnO_BDPFY.mp4", crop: [0, 0, 0.83, 0.83], from: 94.0, move: "none"}
   - {at: "an annual handling capacity", src: "pd/yt_sOhnO_BDPFY.mp4", crop: [0, 0, 0.83, 0.83], from: 113.5, move: "none"}
@@ -763,7 +763,7 @@ shots:
   - {at: "A European Parliament committee", page: "photo", src: "archive/hemi_side.jpg", zoom: 0.05, reuse: "the Parliament again, a tighter crop", crop: [0.1, 0.1, 0.6, 0.6]}
   - {at: "reduction in allowance obligations. The", src: "broll/pe18937210.mp4", from: 4.0, move: "none"}
   - {at: "The environmental campaign group", src: "broll/pe13040829.mp4", from: 4.0, move: "none"}
-  - {at: "and estimates it could leave", src: "broll/pe6190780.mp4", from: 2.0, move: "none"}
+  - {at: "and estimates it could leave", src: "broll/pe37231586.mp4", from: 16.0, move: "none"}
   - {at: "12% of the shipping emissions", src: "broll/pe40145888.mp4", from: 4.5, move: "none"}
   - {at: "without a corresponding allowance", src: "broll/px34128.mp4", from: 3.0, move: "none"}
   - {at: "At an assumed carbon price", src: "broll/pe38597877.mp4", from: 1.0, move: "none"}
@@ -794,17 +794,17 @@ shots:
   - {at: "shipping lines get one more", src: "broll/pe5302853.mp4", from: 6.0, move: "none"}
   - {"at": "And Morocco and Egypt spent", "src": "pd/pending_334.mp4"}
   - {at: "building ports that can compete", src: "pd/yt_l_E1WqOpUPo.mp4", crop: [0.156, 0, 0.688, 0.86], from: 493.1, move: "none", quick: true}
-  - {"at": "for the world’s biggest ships", "src": "pd/pending_336.mp4"}
+  - {at: "for the world’s biggest ships", src: "broll/pe26893760.mp4", from: 27.5, move: "none"}
   - {at: "The central design problem is", page: "photo", src: "archive/berl_wide.jpg", zoom: 0.05, reuse: "the Commission, wider", crop: [0.0, 0.0, 0.75, 0.75]}
   - {at: "Europe wants shipping companies", src: "broll/pe34900371.mp4", from: 6.0, move: "none"}
   - {at: "But its carbon rules can also", src: "broll/px3816.mp4", from: 30.0, move: "none", reuse: "euro notes again, a later moment"}
   - {at: "for companies that reorganise", src: "broll/pe35888032.mp4", from: 15.0, move: "none"}
-  - {"at": "Those are two very different", "src": "pd/pending_341.mp4"}
+  - {at: "Those are two very different", src: "broll/pe39364482.mp4", from: 10.0, move: "none"}
   - {at: "On some of the routes that moved", src: "pd/yt_FoVeseAxEQI.mp4", crop: [0.07, 0, 0.86, 0.86], from: 36.7, move: "none"}
   - {at: "the European carbon bill disappeared", src: "broll/pe19807067.mp4", from: 4.0, move: "none"}
-  - {"at": "Whether the ships actually became", "src": "pd/pending_344.mp4"}
+  - {at: "Whether the ships actually became", src: "broll/pe35888034.mp4", from: 2.0, move: "none"}
   - {at: "Because moving emissions somewhere", src: "pd/yt_B6edmI3r-Yo.mp4", crop: [0.1, 0.1, 0.9, 0.9], from: 42.6, move: "none", reuse: "ship leaving, a later moment of the same take"}
-  - {"at": "isn’t the same achievement", "src": "pd/pending_346.mp4"}
+  - {at: "isn’t the same achievement", src: "broll/pe40145888.mp4", from: 10.4, move: "none", reuse: "only the wake is left"}
   - {at: "So, if you were designing", page: "photo", src: "archive/hemi_wide.jpg", zoom: 0.05, reuse: "the question is for the lawmakers", crop: [0.15, 0.15, 0.7, 0.7]}
   - {at: "for an industry that sails", src: "broll/pe37339158.mp4", from: 11.0, move: "none"}
   - {at: "how would you stop companies", src: "broll/pe40401453.mp4", from: 4.6, move: "none", reuse: "the strait returns for the closing thought"}

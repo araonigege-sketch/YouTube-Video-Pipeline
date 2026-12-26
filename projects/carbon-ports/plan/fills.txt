@@ -68,6 +68,7 @@ building ports that can compete | SCT@493.1
 On some of the routes that moved | CEO@36.7
 how would you stop companies | pe40401453@4.6 | reuse=the strait returns for the closing thought
 Spain’s state ports body | PDE@37.95 | real=true
+estimates the old route | PDE@42.05 | real=true
 Most of those boxes are bound | VAL@78.8
 Option one: sail straight | VAL@155.0 | real=true
 straight to an EU port | VAL@7.2 | real=true
@@ -106,7 +107,17 @@ the movements of some of the biggest | NDS@50.4 | real=true
 The big shipping alliances redrew | pe26893755@1
 for certain large container ships | SUE@26.2 | reuse=the same pass, further down the ship
 The World Shipping Council, which | pe6595363@8
-and estimates it could leave | pe6190780@2
+and estimates it could leave | pe37231586@16
 12% of the shipping emissions | pe40145888@4.5
 for companies that reorganise | pe35888032@15
 for an industry that sails | pe37339158@11
+In 2026, the system also started | pe26893765@4.6
+Your footprint depends on the greenhouse | pe37967231@0.3 | crop=[0.08,0.3,0.62,0.62]
+Your bill also depends on where | pe10455400@13.6
+longer than 290 metres, about | NDS@28.6 | real=true
+The first ship to call was | pe39631757@0.3 | crop=[0,0.26,0.7,0.7]
+with capacity equivalent to 13,117 | pe36839329@24 | reuse=another stretch of the take, her name filling the frame
+Those are two very different | pe39364482@10
+isn’t the same achievement | pe40145888@10.4 | reuse=only the wake is left
+for the world’s biggest ships | pe26893760@27.5
+Whether the ships actually became | pe35888034@2

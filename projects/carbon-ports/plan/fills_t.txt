@@ -68,7 +68,7 @@
 1099.8 | CEO@36.7
 1120.3 | pe40401453@4.6 | reuse=the strait returns for the closing thought
 25.4 | PDE@37.95 | real=true
-26.6 | PDE@42.05 | real=true
+27.0 | PDE@42.05 | real=true
 171.3 | VAL@78.8
 174.4 | VAL@155.0 | real=true
 175.8 | VAL@7.2 | real=true
@@ -107,7 +107,17 @@
 905.9 | pe26893755@1
 989.3 | SUE@26.2 | reuse=the same pass, further down the ship
 996.7 | pe6595363@8
-1018.3 | pe6190780@2
+1018.3 | pe37231586@16
 1020.0 | pe40145888@4.5
 1093.5 | pe35888032@15
 1116.9 | pe37339158@11
+109.1 | pe26893765@4.6
+248.3 | pe37967231@0.3 | crop=[0.08,0.3,0.62,0.62]
+252.2 | pe10455400@13.6
+552.0 | NDS@28.6 | real=true
+712.4 | pe39631757@0.3 | crop=[0,0.26,0.7,0.7]
+715.7 | pe36839329@24 | reuse=another stretch of the take, her name filling the frame
+1096.4 | pe39364482@10
+1111.2 | pe40145888@10.4 | reuse=only the wake is left
+1081.4 | pe26893760@27.5
+1104.6 | pe35888034@2
