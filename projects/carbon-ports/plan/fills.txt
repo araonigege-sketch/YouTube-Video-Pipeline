@@ -1,5 +1,5 @@
 # made by fills.py from fills_t.txt
-0 | HLC@1.7 | real=true
+0 | HLC@2.4 | real=true | move=push
 and used Tanger Med instead | MED@95.6
 Did Europe’s carbon rules push | SUE@10
 at a hub outside the EU | MED@91.5
@@ -10,11 +10,11 @@ twenty-foot containers, up 8.4 | MED@30.9 | real=true
 the CMA CGM Notre-Dame, with | NDS@5.9
 equivalent to about 24,000 | NDS@40.8
 It’s the biggest ship under | NDS@16.0
-ships of this size shows just | NDS@36.5
+ships of this size shows just | NDS@36.62
 Egypt controls the Suez Canal | PAN@32.9
 one of the most important shipping | SUE@20
 between Asia and Europe. Piraeus | SUE@38
-if its rivals grow faster | MED@5.2
+if its rivals grow faster | MED@43.15 | real=true
 to its role as a relay hub | pd/yt_Y7-d30filLE.mp4@23.5
 When those two drift apart | PAN@47.9
 Because moving emissions somewhere | SUE@42.6 | reuse=ship leaving, a later moment of the same take
@@ -48,7 +48,7 @@ about 345 miles | CEO@66.0
 If the containers move to a different | MED@25.0 | real=true
 the risk of ships avoiding European | pe28309097@10 | reuse=the strait again, later in the same pass
 That’s not necessarily a story | SCT@313.7
-that the decision was driven | CEO@7.0
+that the decision was driven | CEO@7.2 | real=true
 And when Maersk and Hapag-Lloyd | CEO@24.5
 their joint network around a handful | CEO@45.6 | real=true
 hubs in 2025 | CEO@94.85 | real=true
@@ -56,11 +56,11 @@ At the other end, Egypt | SCT@507.6
 In the financial year ending | SCT@611.7
 East Port Said handled the equivalent | SCT@595.65 | real=true
 More than 93% of that was transshipment | SCT@298.4
-in a single year. Its main | SCT@686.5
+in a single year. Its main | SCT@686.65
 13,117 twenty-foot containers | CEO@48.1
 And this investment was announced | CEO@55.5
 Hapag-Lloyd called it its dedicated | HLC@5.35 | real=true
-dedicated strategic transshipment hub | CEO@69.05 | real=true
+dedicated strategic transshipment hub | TAH@103
 long before 2024. In | SCT@539.65
 neighbouring transshipment ports subject | SCT@574.6
 Its proposals include lowering | TAH@121

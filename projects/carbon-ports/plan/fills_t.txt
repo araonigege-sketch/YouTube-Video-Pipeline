@@ -1,5 +1,5 @@
 # time | clip@second | options   (→ fills.txt with plan/fills.py)
-0.0 | HLC@1.7 | real=true
+0.0 | HLC@2.4 | real=true | move=push
 21.0 | MED@95.6
 48.7 | SUE@10
 193.0 | MED@91.5
@@ -10,11 +10,11 @@
 564.8 | NDS@5.9
 568.1 | NDS@40.8
 571.8 | NDS@16.0
-580.4 | NDS@36.5
+580.4 | NDS@36.62
 618.2 | PAN@32.9
 620.5 | SUE@20
 622.8 | SUE@38
-882.5 | MED@5.2
+882.5 | MED@43.15 | real=true
 902.8 | pd/yt_Y7-d30filLE.mp4@23.5
 1072.4 | PAN@47.9
 1109.0 | SUE@42.6 | reuse=ship leaving, a later moment of the same take
@@ -48,7 +48,7 @@
 401.3 | MED@25.0 | real=true
 425.5 | pe28309097@10 | reuse=the strait again, later in the same pass
 429.8 | SCT@313.7
-493.7 | CEO@7.0
+493.7 | CEO@7.2 | real=true
 586.7 | CEO@24.5
 589.1 | CEO@45.6 | real=true
 591.0 | CEO@94.85 | real=true
@@ -56,11 +56,11 @@
 682.5 | SCT@611.7
 685.6 | SCT@595.65 | real=true
 691.1 | SCT@298.4
-697.4 | SCT@686.5
+697.4 | SCT@686.65
 717.2 | CEO@48.1
 754.4 | CEO@55.5
 761.0 | HLC@5.35 | real=true
-762.6 | CEO@69.05 | real=true
+762.6 | TAH@103
 912.0 | SCT@539.65
 965.6 | SCT@574.6
 974.7 | TAH@121

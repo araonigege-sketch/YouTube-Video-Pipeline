@@ -9,12 +9,12 @@ one of Europe’s great gateways | PCTB@17
 As we saw in our China episode | PCTA@1
 COSCO turned it into one | PCTA@91.8
 - | P:detour
-Across the region, the shift | PIR@290
+Across the region, the shift | PIR@27.2
 By the Observatory’s measure of | Y:Puertos del Estado, papers
 long-haul gateway traffic | Y:Puertos del Estado, listening
 Piraeus’s share of the eastern | PIR@69
 from about a third in 2022 | PIR@211
-to just 13% in the period | PIR@239
+to just 13% in the period | PIR@46
 in the period studied in 2026 | PCTA@109
 Port Said moved into first | Y:East Port Said, ship and cranes
 And in March 2025, hubs | Y:news, Port Said giant ship
@@ -41,7 +41,7 @@ And here’s the detail I find | Y:Damietta aerial, sea side
 - | P:owners
 So some of the companies best | A:hapaghaus2
 to compete with Europe’s hubs | pe36593165@2
-are European companies. And | HAM@60
+are European companies. And | CEO@87.6
 And this investment was announced | Y:Hapag-Lloyd office or bridge
 before shipping entered Europe’s | pe17116833@2
 Hapag-Lloyd called it its dedicated | Y:Hapag-Lloyd ship
@@ -51,7 +51,7 @@ The competition was already | Y:Damietta ship arriving
 Europe’s carbon rules simply | pe17116628@1
 the financial environment it would | pe38597882@1
 Which is why the stakes | C:6 What Europe stands to lose
-What Europe stands to lose | RWG@182
+What Europe stands to lose | RWG@182.8 | real=true
 It’s connectivity. The | RWG@80
 The Observatory found the share | Y:Puertos del Estado, reading
 the share of long-haul imports | Y:Valencia from above
@@ -60,8 +60,8 @@ delivered directly to EU ports | PCTA@13
 So while western European hubs | pe6190779@1
 some of their relay business | Y:Algeciras stacks and ship
 in direct connections was particularly | PCTB@66.8
-Direct connections are a big part | HAM@79
-Lose them, and the dominoes | RWG@114.5
+Direct connections are a big part | HAM@27
+Lose them, and the dominoes | RWG@83.2
 More cargo arrives via hubs | Y:Port Said or Tanger Med ship at quay
 That can mean more handling | RWG@77
 more waiting and more complexity | px209900@3
@@ -76,8 +76,8 @@ nudging some cargo back | pe7183495@2
 though it stops short of calling | pe35044753@3
 But let’s keep this in proportion | pe32386609@8
 Europe’s ports aren’t emptying | RWG@100
-Rotterdam’s container throughput | RWG@106
-grew 3.1% in 2025 | RWG@36.1
+Rotterdam’s container throughput | RWG@135.35
+grew 3.1% in 2025 | RWG@36.85
 and Hamburg’s grew 7.3 | pe32914871@1
 Algeciras still handled the equivalent | A:algeciras1
 4.74 million twenty-foot containers | Y:Algeciras MSC ship
@@ -132,7 +132,7 @@ without a corresponding allowance | px34128@3
 At an assumed carbon price | pe38597877@1
 around €920 million a year | pe6963487@6 | reuse=the shipping bill again, a later moment
 in foregone carbon revenue | pe855388@5.5 | reuse=the allowance revenue again, a later moment
-The difficult part is protecting | HAM@96
+The difficult part is protecting | HAM@44.2 | real=true
 without weakening the financial | px159022@6
 And the organisations debating | pe8716442@3
 disagree on how to do | A:hemi_flags | reuse=the lawmakers, closer | crop=[0.2,0.2,0.62,0.62]
