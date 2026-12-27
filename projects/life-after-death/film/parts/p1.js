@@ -2,7 +2,7 @@
 import{common,PC,BC,GC,RC,SC_}from'./common.js';
 export default k=>{const{S,w,we,art,clip,relic,land,scene,line,rule,glow,grade,hook,model,five,K}=k,{X,W,H,E,pr,mix,ease,cl,rnd}=K,C=common(k),{A,CL_,RL,T,name,word,num,note,quote,doc}=C;const{ix,iz,PIT,IND}=hook,SX=ix(.284),SZ=iz(.78);
 S(null,()=>hook({cam:[[0,-.55,1.05,2.05,.55,.10,-.05],[3.1,1.6,1.25,2.5,2.9,.12,-.1]],amb:.5}));
-S('an Egyptian royal scribe',()=>hook({cam:[[2.6,ix(.09),2.3,1.7,ix(.085),0,.15],[6.3,ix(.09),1.5,1.75,ix(.075),0,.42]],txt:[name('named Hunefer','had a scroll','Hunefer',['royal scribe, about 1275 BC'],{x:95,y:430,px:92,t1:w('for one purpose',.4)})]}));
+S('an Egyptian royal scribe',()=>hook({cam:[[2.6,ix(.09),2.3,1.7,ix(.085),0,.15],[6.3,ix(.09),1.5,1.75,ix(.075),0,.42]],txt:[name('named Hunefer','had a scroll','Hunefer',['royal scribe','about 1275 BC'],{x:95,y:430,px:92,t1:w('for one purpose',.4)})]}));
 S('for one purpose',()=>hook({cam:[[6.0,5.4,.75,2.7,6.6,.15,-.2],[10.9,6.6,1.15,2.9,6.9,.10,-.2]],amb:.5}));
 S('On one of its',()=>hook({cam:[[10.7,1.1,2.6,3.3,.95,.2,.3],[14.2,.55,1.35,3.4,.95,.75,.2]]}));
 S('leads him into',()=>hook({cam:[[13.6,-.25,1.0,2.5,.85,.85,.2],[17.0,.35,1.2,3.6,1.45,.95,.2]]}));
