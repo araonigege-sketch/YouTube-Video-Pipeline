@@ -8,7 +8,7 @@ R=Path(__file__).resolve().parents[1];O=R/'film/img';sys.argv,K=[sys.argv[0],'-n
 sys.path.insert(0,str(R/'tools'))
 try: import land
 except KeyError: land=sys.modules['land']
-B=dict(hook=(22,3,94,43,6,6),eur=(18,22,62,60,6,6),jud=(30.5,27.5,41.5,35.5,8,8),brit=(-12,48.5,6,60,7,7))
+B=dict(hook=(22,3,94,43,6,6),eur=(18,22,62,60,6,6),jud=(30.5,27.5,41.5,35.5,8,8),brit=(-12,48.5,6,60,7,7),usa=(-126,23,-66,51,5,5))
 b=B[K][:4];dz,iz=B[K][4:];m=lambda la:math.asinh(math.tan(math.radians(la)))
 dem=np.asarray(land.mosaic('https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png',dz,b),np.float32);h=dem[...,0]*256+dem[...,1]+dem[...,2]/256-32768
 W=4200;H=round(W*(m(b[3])-m(b[1]))/math.radians(b[2]-b[0]));h=np.asarray(Image.fromarray(h).resize((W,H),Image.BICUBIC))

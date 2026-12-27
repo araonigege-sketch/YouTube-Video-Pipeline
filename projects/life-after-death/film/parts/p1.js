@@ -1,6 +1,6 @@
 // Part 1: the opening scroll, then today's belief, and the five explanations.
 import{common,PC,BC,GC,RC,SC_}from'./common.js';
-export default k=>{const{S,w,we,art,clip,relic,land,scene,line,rule,glow,grade,hook,K}=k,{X,W,H,E,pr,mix,ease,cl,rnd}=K,C=common(k),{T,name,word,num,note,quote,doc}=C;const{ix,iz,PIT,IND}=hook,SX=ix(.284),SZ=iz(.78);
+export default k=>{const{S,w,we,art,clip,relic,land,scene,line,rule,glow,grade,hook,model,five,K}=k,{X,W,H,E,pr,mix,ease,cl,rnd}=K,C=common(k),{A,CL_,RL,T,name,word,num,note,quote,doc}=C;const{ix,iz,PIT,IND}=hook,SX=ix(.284),SZ=iz(.78);
 S(null,()=>hook({cam:[[0,-.55,1.05,2.05,.55,.10,-.05],[3.1,1.6,1.25,2.5,2.9,.12,-.1]],amb:.5}));
 S('an Egyptian royal scribe',()=>hook({cam:[[2.6,ix(.09),2.3,1.7,ix(.085),0,.15],[6.3,ix(.09),1.5,1.75,ix(.075),0,.42]],txt:[name('named Hunefer','had a scroll','Hunefer',['royal scribe, about 1275 BC'],{x:95,y:430,px:92,t1:w('for one purpose',.4)})]}));
 S('for one purpose',()=>hook({cam:[[6.0,5.4,.75,2.7,6.6,.15,-.2],[10.9,6.6,1.15,2.9,6.9,.10,-.2]],amb:.5}));
@@ -16,5 +16,28 @@ S('And further east',()=>hook({cam:[[36.0,9.3,2.2,2.2,9.7,0,-.3],[40.9,11.0,2.3,
 S('That death might',()=>hook({cam:[[40.9,IND[0]-1.3,1.7,3.0,IND[0],.25,IND[1]],[45.0,IND[0]-.5,.95,2.6,IND[0],.50,IND[1]]]}));
 S('You could come back',()=>hook({cam:[[44.6,IND[0]-1.15,.42,1.75,IND[0]-.35,.62,IND[1]],[49.0,IND[0]+.35,.62,2.1,IND[0]+.05,.62,IND[1]]]}));
 S('And for some',()=>hook({cam:[[48.7,IND[0]+.3,.75,3.0,IND[0],.72,IND[1]],[53.8,IND[0]+.5,.55,3.6,IND[0]+.15,1.75,IND[1]]]}));
-S('A trial',()=>hook({cam:[[53.5,13.7,1.75,3.5,7.7,.62,-.1],[57.6,13.9,1.95,3.7,7.7,.60,-.1],[63.8,13.6,3.3,5.2,7.4,.35,-.1]],three:[w('A trial',-.05),w('A dungeon',-.05),w('A revolving',-.05)],amb:.34,fov:34}));
+S('A trial',()=>hook({cam:[[53.5,13.7,1.75,3.5,7.7,.62,-.1],[57.6,13.9,1.95,3.7,7.7,.60,-.1],[63.8,13.6,3.3,5.2,7.4,.35,-.1]],three:[w('A trial',-.05),w('A dungeon',-.05),w('A revolving',-.05)],amb:1.05,fov:32}));
+
+S('That idea is still',()=>CL_('can1'));
+S('In a major Pew',()=>doc('pewA',[[750,470,1.02],[700,560,1.22]],{gx:.5}));
+S('roughly half or more',()=>CL_('indo',{c:[.45,.6,.55,.5],z:[1.1,1.2]}));
+S('nearly every one',()=>CL_('ny'));
+const LP=(n0,n1,t0,cam,txt)=>model('lamps',{n:t=>mix(n0,n1,ease(pr(t,t0,t0+.9))),cam,txt});
+S('said there definitely',()=>model('lamps',{n:t=>100*pr(t,w('said there',-.1),w('Eighty-five',-.7)),cam:[[0,-3.4,1.1,4.4,-.6,.1,.4],[1,-1.0,2.2,5.6,0,0,-.2]]}));
+const pct=(p,q,b,c)=>num(p,q,b,[c],{px:210,x:110,y:300,sa:.6});
+S('Eighty-five per cent',()=>LP(100,85,w('Eighty-five',-.1),[[0,.6,4.0,6.6,-.6,0,-.4],[1,.2,3.7,6.2,-.6,0,-.4]],[pct('Eighty-five','Seventy','85%','Indonesia')]));
+S('Seventy per cent',()=>LP(85,70,w('Seventy',-.1),[[0,3.4,2.6,5.4,-.4,0,-.2],[1,3.0,2.5,5.0,-.4,0,-.2]],[pct('Seventy','Thirty-eight','70%','United States')]));
+S('Thirty-eight per cent',()=>LP(70,38,w('Thirty-eight',-.1),[[0,-.4,5.4,5.4,-.8,0,-.3],[1,-.2,5.0,5.0,-.8,0,-.3]],[pct('Thirty-eight','one of the less','38%','Sweden')]));
+S('one of the less',()=>CL_('swed'));
+S('And in a separate',()=>doc('pewB',[[750,430,1.0],[720,520,1.18]],{}));
+S('at least around a fifth',()=>doc('pewnone',[[k.L?620:620,520,1.0],[620,700,1.18]],{}));
+S("That group isn't",()=>CL_('nyb'));
+S('But it’s a clue'.replace('’',"'"),()=>CL_('chq',{z:[1.02,1.16],c:[.5,.55,.5,.6]}));
+S('So why does this',()=>five({on:[w('So why',.2),w('So why',.6),w('does this',.4),w('coming back',-.2),w('coming back',.1)]}));
+S('Fear of dying',()=>A('vanit','.5,.72,1.5 .5,.70,1.75'));
+S('Minds that struggle',()=>A('melen','.72,.42,1.7 .66,.40,2.0'));
+S('A hunger for',()=>CL_('gave2',{z:[1.1,1.25],c:[.6,.45,.66,.42]}));
+S("Love that won't",()=>CL_('wid1'));
+S('Or, as many',()=>CL_('monk2'));
+S('Each of those',()=>model('lamps',{total:5,cols:5,n:t=>5*pr(t,w('Each of',-.2),w('closer look',.1)),pl:3,cam:[[0,-.9,.75,2.6,0,.12,0],[1,.5,.62,2.0,.1,.12,0]]}));
 };

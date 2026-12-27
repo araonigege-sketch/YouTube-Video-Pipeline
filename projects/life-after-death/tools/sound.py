@@ -35,12 +35,25 @@ def stream(d): return fade(nm(bp(W(d),450,3800)*(.55+.45*slow(d,.05,5))+.5*bp(W(
 def wind(d): return fade(nm(bp(W(d),130,620)*(.25+.75*slow(d,1.1,int(d*77)))),.8,.8)
 def grit(d): x=np.zeros(int(SR*d)); [x.__setitem__(slice(i,i+300),x[i:i+300]+bp(rng.standard_normal(300),800,5000)*rng.random()**2) for i in rng.integers(0,len(x)-300,int(d*60))]; return fade(nm(x+.12*bp(W(d),200,1200)),.2,.4)
 SH=json.load(open(R/'build/shots.json')); cnt={}
-SEA=('sea2','sea3','seasun','dhow1','dhow2','dhow3','sunboat','zanz','indob','bangb','harba','harbb','harbc'); STR=('sumr','bridge','bangr'); FIRE=('fire','fire2','camp','embers','ring','ringa','ringb','ringc','ringd','gatea','gateb','cluba','clubb'); WIND=('sand','dunes3','cam1','cam2','cam3','cam4','cam5','camt','camw','steppe','steppe2','steppe3','hsteppe','hsnow','rider','rum','rum2','jord','mystras','mudtown')
+SEA=('beach','seasky','vez1','vez2','vez3'); STR=('reedD','oliv'); FIRE=('bur','burb','kin','heart','enk','leave','diya1','diya2','diyas','candl','can1','can2','m_pass','m_lamps5','m_lamps100','m_lamps567'); WIND=('snow1','snow2','snow3','reedA','reedC','fogc','stars','gst','threshold','m_bridge','tall','indo','seek','seekb')
+def pen(d):
+    x=bp(W(d),1800,7500); g=np.interp(T(d),np.arange(int(d/.09)+3)*.09,rng.random(int(d/.09)+3)**1.6); return fade(nm(x*g),.05,.15)
+def clink(): t=T(.5); f=rng.uniform(.96,1.05); return nm(sum(np.sin(2*np.pi*b*f*t)*np.exp(-t*k) for b,k in((3150,18),(4720,24),(6900,34),(8300,45))))
 prev=None
 for x in SH:
     t,d,k=x['a'],x['b']-x['a'],x['kind']; u=[re.sub('[°@+].*$','',str(q)) for q in ([x['use']] if isinstance(x['use'],str) else x['use'])]; c=cnt[k]=cnt.get(k,-1)+1; pan=float(rng.uniform(-.3,.3)); has=lambda S:any(q in S or False for q in u)
     bed='fire' if has(FIRE) else 'sea' if has(SEA) else 'str' if has(STR) else 'wind' if has(WIND) or k=='pillars' else None
-    if bed: put(t-.15,{'fire':crackle,'sea':sea,'str':stream,'wind':wind}[bed](d+.45),{'fire':-23,'sea':-25,'str':-30,'wind':-32}[bed],pan*.6,.1)
+    if bed: put(t-.15,{'fire':crackle,'sea':sea,'str':stream,'wind':wind}[bed](d+.45),{'fire':-27,'sea':-25,'str':-30,'wind':-32}[bed],pan*.6,.1)
+    q0=u[0] if u else ''
+    if q0.startswith('pen_'): put(t+.35,pen(max(.9,min(d-.9,1.7))),-30,pan*.3,.05)
+    elif q0=='m_ledger': put(t+.3,pen(min(d-.5,2.4)),-32,.05,.05)
+    elif q0=='m_coins': [put(t+.25+i*.17,clink(),-33+rng.uniform(-2,1),pan*.4,.15) for i in range(int(min(d-.4,2.6)/.17))]
+    elif q0=='m_pup' and prev!='m_pup': put(t+.1,whoosh(1.6,250,2400),-29,0,.2)
+    elif q0.startswith(('cite_','pew','tyl','rees')): put(t-.08,paper(.5,.9),-30,pan,.15)
+    elif q0.startswith('rul_'): put(t-.15,whoosh(min(2.2,d)),-30,pan,.3); put(t+min(.8,d*.4),tick(),-28,0,.3)
+    elif q0 in('five','fiveb'): put(t+.1,shim(2.4,1050),-33,0,.7)
+    elif q0.startswith('m_ward') and prev!=q0: put(t+.1,thump(60,.6),-31,0,.4)
+    prev=q0
     if k=='strata': put(t,grit(d),-31,pan,.2); put(t+.05,thump(),-25,0,.4)
     elif k=='land': put(t-.2,whoosh(min(2.6,d)),-28,pan,.35)
     elif k=='clay':
@@ -56,8 +69,9 @@ def at(p,phr,end=0):
     for i in range(len(L)):
         if L[i:i+len(q)]==q: w=TL['parts'][p-1]; return w[i+len(q)-1][2] if end else w[i][1]
     print('sound: not found',p,phr)
-for p,ph,dt,f,g,s in [(1,'Now jump forward',-1.2,lambda:whoosh(1.7,90,900),-23,.5),(1,"But they hadn't.",.0,boom,-26,.8),(1,'The empire had raced',-.1,boom,-28,.7),(1,'The spread of Muslim power',-.1,boom,-28,.7),(14,"But the main reason",-.1,boom,-28,.7),(14,'how did Islam spread',-.1,boom,-27,.8),(14,'Because think back',-1.0,lambda:whoosh(2.4,110,1500),-24,.5),(14,'how Islam became a',-.1,lambda:shim(2.4,1200),-30,.7),
-  (14,'please like',.30,tick,-20,.2),(14,'please like',.32,lambda:shim(1.6,1700),-29,.6),(14,'share and',.05,tick,-20,.2),(14,'share and',.07,lambda:shim(1.6,1900),-29,.6),(14,'subscribe',.10,tick,-19,.2),(14,'subscribe',.13,lambda:shim(2.4,2093),-26,.7)]:
+HK=[(.05,lambda:paper(3.0,.8),-27),(3.3,lambda:paper(4.2,.7),-29),(11.6,lambda:thump(70,.6),-26),(16.6,lambda:shim(2.0,1250),-30),(17.5,lambda:thump(92,.4),-26),(20.0,lambda:shim(1.8,1900),-32),(22.5,lambda:thump(48,.9),-25),(24.7,lambda:paper(4.2,.75),-28),(29.9,boom,-24),(30.1,lambda:grit(2.6),-29),(35.7,lambda:paper(4.0,.75),-28),(41.0,lambda:whoosh(3.0,120,700),-29),(49.0,lambda:shim(3.0,1400),-30)]
+for t,f,g in HK: put(t,f(),g,0,.45)
+for p,ph,dt,f,g,s in [(3,'could devour',-.05,boom,-28,.6),(5,'And many who sleep',-.1,boom,-30,.7),(12,'The researchers studied',-.2,lambda:whoosh(1.8,120,900),-29,.5),(14,'please like',.30,tick,-20,.2),(14,'please like',.32,lambda:shim(1.6,1700),-29,.6),(14,'and subscribe',.15,tick,-19,.2),(14,'and subscribe',.18,lambda:shim(2.4,2093),-28,.7)]:
     t=at(p,ph)
     if t is not None: put(t+dt,f(),g,0,s)
 L=SR*3; ir=np.stack([lp(rng.standard_normal(L)*np.exp(-np.arange(L)/SR*2.1),4000) for _ in 'LR'],1); ir/=np.sqrt((ir**2).sum(0))
