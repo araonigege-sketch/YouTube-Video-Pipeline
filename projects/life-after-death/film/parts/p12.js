@@ -28,7 +28,7 @@ S("And there's an important",()=>RL('lamp4',1.6,'night',{ry:[-.2,.3]}));
 S('Everyone who was able',()=>CL_('dan3'));
 S("Surviving cardiac",()=>model('bridge',{w:()=>1,fig:[t=>({x:1.6-(t-1458)*.55,flip:1})],cam:[[0,-3.6,1.7,5.6,-.6,.6,0],[1,-4.2,1.6,5.0,-1.2,.6,0]]}));
 S('returning from irreversible',()=>CL_('bones'));
-S('These experiences can',()=>CL_('viewer'));
+S('These experiences can',()=>CL_('viewer',{from:85}));
 S('for the people who',()=>A('dvirg','.5,.35,1.15 .5,.55,1.35'));
 S('But neither their',()=>bodymind({id:'h',body:[0,1],mind:t=>.55+.35*Math.sin(t*2.2),cam:[[.5,.5,1.0],[.5,.36,1.6]]}));
 S('establishes that consciousness',()=>RL('lamp3',1.1,'indigo',{ry:[-.5,-.1]}));
