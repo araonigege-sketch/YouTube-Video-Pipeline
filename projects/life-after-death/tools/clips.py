@@ -3,6 +3,9 @@ import json,sys,subprocess,time
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 R=Path(__file__).resolve().parents[1]; V={str(v['id']):v for v in json.load(open(R/'media/cand/v.json'))}; V.update({'p'+i:v for i,v in json.load(open(R/'media/cand/px.json')).items()}); M=R/'media/clip'; M.mkdir(exist_ok=True); F=R/'film/clip'; F.mkdir(exist_ok=True); C={}
+def conf(f): # footage shot at 24 or 25 frames a second: show every real frame once at 30 (a touch slower) instead of repeating every sixth, which stutters
+    r=subprocess.run(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=avg_frame_rate','-of','csv=p=0',str(f)],capture_output=True,text=True).stdout.strip().strip(',').split('/'); r=int(r[0])/int(r[1])
+    return 'setpts=N/30/TB,fps=30,' if r<29 else 'fps=30,'
 def one(l):
     k,i,s,d=l.split()[:4]; v=V[i]; f=M/f'{i}.mp4'; C[k]=[i,v['user'],v['page']]
     
@@ -12,7 +15,7 @@ def one(l):
         if r==0: Path(str(f)+'.p').rename(f)
         else: time.sleep(12)
     o=F/k
-    if not o.exists(): o.mkdir(); subprocess.run(['ffmpeg','-v','error','-ss',s,'-t',d,'-i',str(f),'-vf','fps=30,scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080','-q:v','4','-start_number','0',str(o/'%03d.jpg')])
+    if not o.exists(): o.mkdir(); subprocess.run(['ffmpeg','-v','error','-ss',s,'-t',d,'-i',str(f),'-vf',conf(f)+'scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080','-q:v','4','-start_number','0',str(o/'%03d.jpg')])
     return k,len(list(o.glob('*.jpg')))
 L=[l for l in (R/'tools/clips.tsv').read_text().splitlines() if l.strip()]
 with ThreadPoolExecutor(3) as e:

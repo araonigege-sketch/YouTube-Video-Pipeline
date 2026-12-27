@@ -17,7 +17,7 @@ S('They accept the',()=>model('lamps',{total:5,cols:5,n:t=>t<w('permanently stop
 S('while still finding',()=>CL_('supper'));
 S('their work and',()=>CL_('plane'));
 S('Belief in an afterlife',()=>RL('philb',2.4,'ochre'));
-S('Nor has it been',()=>CL_('lag4',{sp:.55}));
+S('Nor has it been',()=>CL_('lag4'));
 S('Which leaves another',()=>five({on:[0,0,0,0,w('one that religious',-.2)]}));
 S('Perhaps belief in',()=>CL_('seasky'));
 S('because something really',()=>threshold());
@@ -35,5 +35,5 @@ S('Historians can',()=>A('buir','.6,.5,1.4 .4,.4,1.7'));
 S('how they were',()=>CL_('oldbk',{from:100}));
 S('Scientists can',()=>CL_('micro'));
 S("But those investigations",()=>five({id:'b',on:[0,0,0,0,0],tie:w("don't automatically",0)}));
-S('of what if anything',()=>CL_('stars'));
+S('of what if anything',()=>CL_('stars',{from:24}));
 };

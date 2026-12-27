@@ -27,5 +27,5 @@ S('So understanding that',()=>CL_('mon1'));
 S('and believing the person',()=>CL_('wid3'));
 S("But we don't have",()=>CL_('port1'));
 S('Culture teaching',()=>CL_('gen1'));
-S('and the way we understand',()=>CL_('ct',{sp:.45}));
+S('and the way we understand',()=>CL_('ct',{sp:.66}));
 };
