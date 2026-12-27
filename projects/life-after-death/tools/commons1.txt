@@ -1,0 +1,36 @@
+hun2	Papyrus of Hunefer judgement
+ammit2	Ammit weighing heart papyrus Ani
+sung2	Sungir burial children
+sung3	Sunghir beads mammoth ivory
+qafz2	Qafzeh
+tinsh2	Tinshemet
+gilg2	Epic of Gilgamesh tablet
+enk2	Gilgamesh Enkidu relief seal
+lam2	Lamashtu amulet underworld
+nergal	Nergal ereshkigal relief
+bhav2	Bhavacakra wheel of life
+milin	Milinda Panha manuscript
+ghatw	Dashashwamedh ghat
+egun2	Egungun masquerade
+egun3	Egungun festival
+ibad	Ibadan market
+vez2	Vezo pirogue
+vez3	Vezo Madagascar village
+aloalo	Madagascar tomb aloalo
+qing2	Tomb sweeping Qingming cemetery
+joss2	joss paper burning
+llan2	Llanidloes
+chinv	Chinvat bridge
+atash	Zoroastrian fire temple fire
+yazd2	Dakhma Yazd
+p462	Papyrus 46 1 Corinthians
+dan2	Daniel Dead Sea Scrolls 4QDan
+epic2	Epicurus bust
+anal2	Analects manuscript
+beck2	Ernest Becker
+tyl2	Edward Burnett Tylor portrait
+odys	Odysseus underworld Tiresias vase
+achi2	Achilles Hades Odysseus shade
+resus	resuscitation hospital
+tibwh	Tibetan wheel of life mural
+danteh	Last Judgment painting

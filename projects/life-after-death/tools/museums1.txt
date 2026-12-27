@@ -1,0 +1,47 @@
+egfun	funerary papyrus book of the dead
+egheart	heart amulet egypt
+egfeather	feather maat amulet
+egshabti	shabti
+egsenn	tomb painting fields egypt
+mesoseal	cylinder seal akkadian contest
+mesocup	mesopotamian libation cup
+mesofig	sumerian worshiper statue
+achvase	achilles vase
+hades	underworld vase greek
+funlek	white-ground lekythos grave
+samwheel	wheel of life thangka
+buddh	buddha gandhara
+jina	jina seated tirthankara
+gita	krishna arjuna chariot
+ganga	ganges varanasi
+lamp	oil lamp terracotta
+zorv	persian fire
+daniel	book of daniel
+tissot	resurrection of the dead
+paul	saint paul writing
+resur	resurrection of christ
+quran	qur'an folio kufic
+yoruba	yoruba egungun
+yorub2	yoruba twins ere ibeji cloth
+anceschina	chinese ancestor portrait
+qing	qingming handscroll
+vanitas	vanitas skull still life
+mourning	mourning jewelry
+widow	widow
+dream	dream sleeping
+deathbed	deathbed
+confu	confucius
+epicu	greek philosopher bust
+judge	judge court
+ledger	account book money lender
+rich	rich man counting money
+poor	helping poor charity
+angels	ascension souls heaven
+puppet	puppet theater
+mouse	mouse
+croc	crocodile
+candle	candle flame painting
+hourg	hourglass
+grave	mourners at grave
+family	family portrait photograph
+paleo	ivory bead

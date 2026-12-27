@@ -1,0 +1,62 @@
+hun	Hunefer
+bod	Book of the Dead
+ammit	Ammit
+maat	Maat
+thoth	Thoth
+aaru	Aaru
+ani	Papyrus of Ani
+senn	Sennedjem
+sung	Sungir
+qafz	Qafzeh cave
+skhul	Es-Skhul Cave
+tinsh	Tinshemet Cave
+gilg	Gilgamesh
+epic	Epic of Gilgamesh
+enk	Enkidu
+under	Ancient Mesopotamian underworld
+urroy	Royal Cemetery at Ur
+sheol	Sheol
+psal	Psalms
+achil	Achilles
+nek	Nekyia
+ody	Odyssey
+epi	Epicurus
+sams	Saṃsāra
+bhava	Bhavacakra
+gita	Bhagavad Gita
+moks	Moksha
+nirv	Nirvana (Buddhism)
+mil	Milinda Panha
+menan	Menander I
+jain	Jainism
+siddh	Siddhashila
+tirth	Tirthankara
+chin	Chinvat Bridge
+zoro	Zoroastrianism
+ava	Avesta
+tows	Tower of Silence
+macc	Maccabean Revolt
+ant4	Antiochus IV Epiphanes
+dss	Dead Sea Scrolls
+phar	Pharisees
+sadd	Sadducees
+p46	Papyrus 46
+resj	Resurrection of Jesus
+akh	Akhirah
+qurm	Quran
+egun	Egungun
+yor	Yoruba people
+qing	Qingming Festival
+qmsc	Along the River During the Qingming Festival
+ances	Ancestor veneration in China
+joss	Joss paper
+tylor	Edward Burnett Tylor
+beck	Ernest Becker
+vezo	Vezo people
+mada	Madagascar
+nde	Near-death experience
+conf	Confucius
+anal	Analects
+eccl	Ecclesiastes
+vani	Vanitas
+llan	Llanidloes
