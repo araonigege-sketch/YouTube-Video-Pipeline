@@ -44,7 +44,7 @@ Go back further still, and in caves in what’s now Israel, people were carefull
 
 At one, called Qafzeh, a child of about twelve or thirteen was laid in a grave with deer antlers placed across the upper part of the body.
 
-A 2025 study of another cave nearby, Tinshemet, revealed further evidence of deliberate burial and complex mortuary practices from around the same period.
+A 2025 study of another cave in the same region, Tinshemet, revealed further evidence of deliberate burial and complex mortuary practices from around the same period.
 
 So were these people already imagining a life after death?
 
@@ -68,7 +68,7 @@ Whether that involved belief in an afterlife, and what such a belief might have 
 
 To hear people explain their own ideas about death, we need writing.
 
-And when the writing arrives, one of the first things it reveals is surprising.
+And surviving ancient texts reveal something surprising about how differently people imagined death.
 
 Back to Hunefer.
 
@@ -108,7 +108,7 @@ Some passages in the Hebrew Bible describe a similarly shadowy realm of the dead
 
 One psalm says:
 
-“For the dead do not remember you. Who can praise you from the grave?”
+“For there is no mention of You in death; who can praise You from Sheol?”
 
 And in Homer’s Odyssey, the great warrior Achilles, now a ghost, says he’d rather be a hired labourer for a poor farmer, alive, than king of all the dead.
 
@@ -198,7 +198,7 @@ The moral disorder of the world will not last forever.
 
 In the Hebrew Bible, something different from many of its earlier descriptions of death appears in one of its latest books, Daniel:
 
-“Many of those whose bodies lie dead and buried will rise up, some to everlasting life and some to shame and everlasting disgrace.”
+“And many who sleep in the dust of the earth will awake, some to everlasting life, but others to shame and everlasting contempt.”
 
 Many scholars date that passage to the 160s BC, a time when Jews were being persecuted, and some killed, for keeping God’s law.
 
@@ -222,7 +222,7 @@ When people picture Christian hope, they often imagine souls floating up to heav
 
 In First Corinthians he writes:
 
-“And if Christ has not been raised, then all our preaching is useless, and your faith is useless.”
+“And if Christ has not been raised, our preaching is worthless, and so is your faith.”
 
 For Paul, the Christian hope wasn’t simply that something invisible escapes when the body dies. It was that death itself could ultimately be overcome.
 
@@ -518,7 +518,7 @@ Perhaps belief in life after death is widespread because something really does a
 
 Ecclesiastes puts it like this:
 
-“He has planted eternity in the human heart.”
+“He has also set eternity in the hearts of men.”
 
 For some believers, the human longing for continued existence points towards a spiritual reality.
 
