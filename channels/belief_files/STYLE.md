@@ -138,4 +138,8 @@ Keep what episode 2 did (real artefacts, documents and footage that match the st
 6. **Dates go on the ruler, always** (owner approved the new ruler 2026-12-27: "this new ruler is what you use for all the moments"), never on a thin line over black. Ivory and brass ruler lying on a clean raised map
    of the story's own region, daylight sky. Kit: `looks/ruler/ruler.js` (`makeRuler(K,kit)`), map builder `looks/ruler/iraq.py`, cut-outs `looks/ruler/cut.py`, worked example `looks/ruler/p8_example.patch` (episode 4, 15:20).
    Real places or objects from each date stand on the map as paper cut-outs, brass pins mark the exact years, an enamel strip measures the span, a "century" date is shaded as a whole century. New cut-outs for every ruler moment.
-7. **Text:** proposed finish, awaiting the owner's yes: same lettering, engraved gold, larger second line, ivory museum card with a brass edge for definitions and context notes (`looks/text.html`).
+7. **Text:** new finish approved on trial for episode 5 (owner, 2026-12-27: "if it looks great, then we keep it"): same lettering, engraved gold for names, dates and big words, larger second line,
+   ivory museum card with a brass edge for definitions and context notes only (`looks/text.html`). Ask after episode 5 whether it stays.
+8. **No clutter: the owner's most important condition.** One text at a time: either gold words or a card, never both. A card holds a title and at most two short lines. No text when the picture or the
+   narration already says it. Text never covers a face, a key object or the caption zone. On the ruler, cards come up one by one; in the closing wide view keep only what the line needs
+   (the episode 4 example, with three cards and two monuments, is the upper limit: drop the notes already read). Look at every text frame at phone size before the full render.
