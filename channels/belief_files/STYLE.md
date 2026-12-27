@@ -125,3 +125,16 @@ No burned-in subtitles; supply an .srt for YouTube captions instead. Never repea
 - **One-frame faults:** after rendering, run `tools/flash.py` on every segment and look at each frame it names (a title that blinks, a map triangle drawn wrongly for 1/30 s). `tools/mend.sh <frame>` re-renders only the key-frame group around it.
 - **Script questions come first:** check every fact, quotation and count in the script against its source before recording, and send the owner all doubts in one message then, never after the render.
 - **Delivery:** the owner cannot reliably download large files from the chat. Always put the under-400 MB film in the owner's vidIQ library (`vidiq_video_upload`, free) and give that link, tested by downloading it back.
+
+## Owner's notes after episode 4 (2026-12-27) — apply from episode 5
+Keep what episode 2 did (real artefacts, documents and footage that match the story; that is what earns scholars' respect) AND bring back what episode 1 had:
+1. **The hook is hand-made.** The first 30–60 s stay with one object or scene and move through it without a break, as the Calendar of 354 did in episode 1. No run of similar maps or stock clips there.
+2. **Maps move and carry things.** Low flights over raised land (`fly`/`drawMap` in `projects/christmas-date/film`), routes that draw themselves, and cards or cut-outs standing on the actual place.
+   The rule about both ends of a journey still holds: fly, then settle.
+3. **Bespoke animations at the key ideas:** the calendar dial with its sweeping hand ("or did they work it out?", 1:06), the scales, the chariot race (8:22). Invent the equivalent for each story.
+   **Never repeat a prop as a habit:** each new episode gets new props that come from its own subject.
+4. **The pen** writes ancient words, names and key phrases (`pen`, `write` in the episode 1 kit).
+5. **Pace:** average shot about 3.5 s (episode 4 drifted to 4.4 s).
+6. **Dates go on the ruler,** not on a thin line over black. Proposed new look, awaiting the owner's yes: clean map (no contour lines), raised coasts, daylight, ivory ruler with brass edges
+   (`looks/ruler_*.patch`, `looks/clean_relief.patch`, all against episode 1). The ground under the ruler is flattened so hills never cut through it.
+7. **Text:** proposed finish, awaiting the owner's yes: same lettering, engraved gold, larger second line, ivory museum card with a brass edge for definitions and context notes (`looks/text.html`).

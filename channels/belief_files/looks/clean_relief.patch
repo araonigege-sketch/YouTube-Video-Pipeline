@@ -1,0 +1,25 @@
+--- projects/christmas-date/tools/relief.py	2026-12-23 16:12:47.092698954 +0000
++++ mock/rel/tools/relief.py	2026-12-27 06:36:22.281888397 +0000
+@@ -15,17 +15,17 @@
+ sea=np.isin(lab,keep)|ds   # dry basins below sea level are land; the Dead Sea is water
+ def shade(z,k,az,al):
+     gy,gx=np.gradient(z*k); s=np.arctan(np.hypot(gx,gy)); a=np.arctan2(gy,-gx); return np.clip(math.sin(al)*np.cos(s)+math.cos(al)*np.sin(s)*np.cos(az-a),0,1)
+-z=nd.gaussian_filter(np.maximum(h,0),1.0*q**.5); sh=shade(z,.0052*q**.8,math.radians(150),math.radians(28)); sh=.35+1.15*sh
++z=nd.gaussian_filter(np.maximum(h,0),1.9*q**.5); sh=shade(z,.0052*q**.8,math.radians(150),math.radians(28)); sh=.35+1.15*sh
+ lum=nd.gaussian_filter(sat.mean(2),2*q); t=np.clip(h/2600,0,1)[...,None]
+-land=np.array([196,164,112.])*(1-t)+np.array([226,205,166.])*t; land=land*(.72+.75*lum[...,None]); green=np.clip((sat[...,1]-sat[...,0])*6,0,1)[...,None]; land=land*(1-green*.35)+np.array([112,116,70.])*green*.35
++land=np.array([206,180,136.])*(1-t)+np.array([226,205,166.])*t; land=land*(.72+.75*lum[...,None]); green=np.clip((sat[...,1]-sat[...,0])*6,0,1)[...,None]; land=land*(1-green*.35)+np.array([112,116,70.])*green*.35
+ land=land*sh[...,None]
+ dist=nd.distance_transform_edt(sea)/q; dep=np.clip(-h/3500,0,1)[...,None]
+-s=np.array([34,74,92.])*(1-dep)+np.array([10,24,46.])*dep; bs=shade(nd.gaussian_filter(np.minimum(h,0),2*q),.003*q,math.radians(150),math.radians(45)); s=s*(.7+.45*bs[...,None])
++s=np.array([30,92,116.])*(1-dep)+np.array([9,40,72.])*dep; bs=shade(nd.gaussian_filter(np.minimum(h,0),2*q),.003*q,math.radians(150),math.radians(45)); s=s*(.7+.45*bs[...,None])
+ wl=np.zeros((H,W))
+ for i,r in enumerate((5,11,19,29,41)): wl=np.maximum(wl,np.clip(1.25-np.abs(dist-r),0,1)*(.62-.11*i))
+-s=s*(1-wl[...,None])+np.array([222,190,120.])*wl[...,None]
++
+ c=np.where(sea[...,None],s,land); co=nd.binary_dilation(sea,iterations=max(1,round(q*.6)))&~sea; c[co]=np.array([58,36,22.])
+-rng=np.random.default_rng(1); c=c*(1+rng.normal(0,.03,(H,W,1)))
++rng=np.random.default_rng(1); pass
+ Image.fromarray(np.clip(c,0,255).astype('uint8')).save(O/f'relief{NAME}.jpg',quality=93)
+ z8=np.clip(np.sqrt(np.maximum(nd.gaussian_filter(np.maximum(h,0),1.6*q),0)/4300),0,1); Image.fromarray((z8*255).astype('uint8')).save(O/f'height{NAME}.png')
+ m=lambda la:math.asinh(math.tan(math.radians(la)))
