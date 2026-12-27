@@ -33,4 +33,5 @@ def one(k):
     c=c*(1-m)+s*m; Image.fromarray((np.clip(c,0,1)*255).astype('uint8')).save(O/f'land_{k}.jpg',quality=92)
     w=1152 if k in('aus','lvw','emp','wld','ara','ioc','wafr','ben') else 768; hs=np.asarray(Image.fromarray(nd.gaussian_filter(hh,max(1,W/w/2)).astype('f4')).resize((w,round(w*H/W)),Image.BILINEAR)); v=np.clip(hs+11000,0,65535).astype('u2'); Image.fromarray(np.dstack([v>>8,v&255,v*0]).astype('uint8')).save(O/f'land_{k}_h.png')
     mm=lambda la:math.asinh(math.tan(math.radians(la))); json.dump(dict(W=b[0],S=b[1],E=b[2],N=b[3]),open(O/f'land_{k}.json','w')); print(k,W,H,flush=True)
-for k in sys.argv[1:] or B: one(k)
+if sys.argv[1:]!=["-none-"]:
+    for k in sys.argv[1:] or B: one(k)

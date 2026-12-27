@@ -7,7 +7,7 @@ from scipy import ndimage as nd
 R=Path(__file__).resolve().parents[1]; S=R/'media/art2'; A=R/'film/art'; C=R/'film/cut'; A.mkdir(exist_ok=True); C.mkdir(exist_ok=True); M=R/'build/models'
 CROP=dict(l.split(' ',1) for l in (R/'tools/crops.txt').read_text().splitlines() if l.strip())
 keys=[l.split()[0] for n in('art.tsv','wart.tsv','extra.tsv') if (R/'tools'/n).exists() for l in (R/'tools'/n).read_text().splitlines() if l.strip() and (S/f'{l.split()[0]}.jpg').exists()]
-CUT='dinA dinS dinU arsas arbyz herc bcoin1 bcoin3 bsil1 crossA crossB david sas1 sas3 sas4 sasK helm1 helm2 sword1 sword2 astro astro2 lampA lampB bal1 bal2 bwt camel2 camel3 sheepY palmY mali1 mali2 hausa ban kashk din2 mecca1 bowl fals perfr pap2 birm qa8 minb dala rug1 ship1 shipm catZ iznik stcross'.split(); COIN=[]; HOLES='bal1 bal2 crossB mali1 camel2 camel3 sas4 kashk astro bsil1'.split()
+CUT='hglass hlap hred hscar ibisf maatl maatb maatg thoth shab1 shab2 wors1 wors2 wors3 mcup lek1 lek2 lek3 krat hydr amph cista hourgl budd1 bodhi vajra budd2 jina1 jina2 helmy eg187 eg188 lamp1 lamp2 lamp3 lamp4 resen pasplate mbro mhair mcape meye philb crocA crocS grvm frame1 frame2 frame3 coinc budlife seal1 egunb gilT lama epi gilH menc jars ossu'.split(); COIN=[]; HOLES='krat hydr amph hourgl thoth lamp3 frame1 mcape coinc'.split()
 import os; o=ort.SessionOptions(); o.enable_cpu_mem_arena=False; o.enable_mem_pattern=False; o.intra_op_num_threads=int(os.environ.get('TH','1'))
 def ses(n): return ort.InferenceSession(str(M/n),o,providers=['CPUExecutionProvider'])
 def crop(k):
@@ -23,7 +23,7 @@ def art(k,s):
     q=max(1,min(w,h)/1500); im=im.resize((round(w/q),round(h/q)),Image.LANCZOS) if q>1 else im
     if min(im.size)<1000: f=1000/min(im.size); im=im.resize((round(im.width*f),round(im.height*f)),Image.LANCZOS).filter(ImageFilter.UnsharpMask(2,60,2))
     a=np.asarray(im,'f4'); small=np.asarray(im.resize((200,200)),'f4'); ab=small-small.mean(2,keepdims=True); sat=np.abs(ab-ab.mean((0,1))).mean()
-    if sat<4.2 and k not in ('ishl','ishs','jnik','gaz','gazf','perfr','perfv','catZ',*'sword1 sword2 helm1 helm2 bal2 sasK arsas bsil1 crossA'.split()): # single-ink print or drawing: warm paper near, cool air far, brown ink
+    if sat<4.2 and k not in ('ccoup','cwom','foogr','ghatA','ghatB','stele','wors3','mcup','seal1','seal2','seal3','widow','mcape'): # single-ink print or drawing: warm paper near, cool air far, brown ink
         g=np.asarray(ImageOps.autocontrast(im.convert('L'),cutoff=(1,2)),'f4')/255; dd=np.asarray(D.resize(im.size,Image.BICUBIC),'f4')/255; dd=nd.gaussian_filter(dd,12)[...,None]
         near,mid,far=np.array([252,224,170.]),np.array([240,214,178.]),np.array([176,202,206.]); pap=np.where(dd>.45,mid+(near-mid)*np.clip((dd-.45)/.55,0,1),far+(mid-far)*np.clip(dd/.45,0,1)); ink=np.array([40,22,14.]); a=ink+(pap-ink)*(g[...,None]**.92)
     Image.fromarray(np.clip(a,0,255).astype('uint8')).save(A/f'{k}.jpg',quality=90); print(k,im.size,round(float(sat),1),flush=True)

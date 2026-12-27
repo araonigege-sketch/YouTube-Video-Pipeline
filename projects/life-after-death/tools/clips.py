@@ -17,4 +17,4 @@ def one(l):
 L=[l for l in (R/'tools/clips.tsv').read_text().splitlines() if l.strip()]
 with ThreadPoolExecutor(3) as e:
     for r in e.map(one,L): print(*r,end=' · ',flush=True)
-json.dump(C,open(M/'credits.json','w'),indent=0); print('END')
+json.dump(C,open(M/'credits.json','w'),indent=0); json.dump({p.name:len(list(p.glob('*.jpg'))) for p in F.iterdir() if p.is_dir()},open(R/'film/clips.json','w'));print('END')

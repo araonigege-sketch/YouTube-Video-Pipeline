@@ -1,0 +1,20 @@
+// Part 1: the opening scroll, then today's belief, and the five explanations.
+import{common,PC,BC,GC,RC,SC_}from'./common.js';
+export default k=>{const{S,w,we,art,clip,relic,land,scene,line,rule,glow,grade,hook,K}=k,{X,W,H,E,pr,mix,ease,cl,rnd}=K,C=common(k),{T,name,word,num,note,quote,doc}=C;const{ix,iz,PIT,IND}=hook,SX=ix(.284),SZ=iz(.78);
+S(null,()=>hook({cam:[[0,-.55,1.05,2.05,.55,.10,-.05],[3.1,1.6,1.25,2.5,2.9,.12,-.1]],amb:.5}));
+S('an Egyptian royal scribe',()=>hook({cam:[[2.6,ix(.09),2.3,1.7,ix(.085),0,.15],[6.3,ix(.09),1.5,1.75,ix(.075),0,.42]],txt:[name('named Hunefer','had a scroll','Hunefer',['royal scribe, about 1275 BC'],{x:95,y:430,px:92,t1:w('for one purpose',.4)})]}));
+S('for one purpose',()=>hook({cam:[[6.0,5.4,.75,2.7,6.6,.15,-.2],[10.9,6.6,1.15,2.9,6.9,.10,-.2]],amb:.5}));
+S('On one of its',()=>hook({cam:[[10.7,1.1,2.6,3.3,.95,.2,.3],[14.2,.55,1.35,3.4,.95,.75,.2]]}));
+S('leads him into',()=>hook({cam:[[13.6,-.25,1.0,2.5,.85,.85,.2],[17.0,.35,1.2,3.6,1.45,.95,.2]]}));
+S('His heart is placed',()=>hook({cam:[[16.7,SX-.9,1.25,5.6,SX-.15,1.10,SZ],[19.5,SX-.7,1.55,4.5,SX-.35,1.15,SZ]]}));
+S('On the other side',()=>hook({cam:[[19.3,SX+2.1,2.3,3.9,SX+.75,1.6,SZ],[22.2,SX+.5,1.5,5.4,SX+.1,1.15,SZ]]}));
+S('Beneath the scales',()=>hook({cam:[[22.0,SX+.4,1.7,4.6,SX+.25,.95,SZ],[25.6,SX+1.35,.46,3.5,SX+.50,.62,1.2]],lit:[-2.6,3.0,1.5],key:3.0,amb:.34,am:.62}));
+S('Further east',()=>hook({cam:[[25.4,4.6,2.3,3.9,6.0,0,-.1],[29.9,8.75,2.45,2.5,9.05,0,-.35]]}));
+S('A house of darkness',()=>hook({cam:[[29.8,PIT[0]-.4,2.5,PIT[1]+2.2,PIT[0],0,PIT[1]],[33.2,PIT[0]+.05,1.0,PIT[1]+.62,PIT[0],-1.2,PIT[1]-.25]],amb:.5}));
+S('where the dead',()=>hook({cam:[[32.4,PIT[0]+.35,-1.45,PIT[1]+1.25,PIT[0]-.1,-1.62,PIT[1]-.4],[36.3,PIT[0]-.35,-1.52,PIT[1]+1.05,PIT[0]+.05,-1.66,PIT[1]-.5]],pit:2.6,fov:44}));
+S('And further east',()=>hook({cam:[[36.0,9.3,2.2,2.2,9.7,0,-.3],[40.9,11.0,2.3,2.5,11.5,0,-.15]]}));
+S('That death might',()=>hook({cam:[[40.9,IND[0]-1.3,1.7,3.0,IND[0],.25,IND[1]],[45.0,IND[0]-.5,.95,2.6,IND[0],.50,IND[1]]]}));
+S('You could come back',()=>hook({cam:[[44.6,IND[0]-1.15,.42,1.75,IND[0]-.35,.62,IND[1]],[49.0,IND[0]+.35,.62,2.1,IND[0]+.05,.62,IND[1]]]}));
+S('And for some',()=>hook({cam:[[48.7,IND[0]+.3,.75,3.0,IND[0],.72,IND[1]],[53.8,IND[0]+.5,.55,3.6,IND[0]+.15,1.75,IND[1]]]}));
+S('A trial',()=>hook({cam:[[53.5,13.7,1.75,3.5,7.7,.62,-.1],[57.6,13.9,1.95,3.7,7.7,.60,-.1],[63.8,13.6,3.3,5.2,7.4,.35,-.1]],three:[w('A trial',-.05),w('A dungeon',-.05),w('A revolving',-.05)],amb:.34,fov:34}));
+};
