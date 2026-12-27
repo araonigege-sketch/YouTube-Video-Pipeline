@@ -23,3 +23,11 @@ The scroll keeps unrolling and becomes the map: east to Mesopotamia, where the g
 4. The Spanish puppet theatre: mouse and alligator as hand-cut puppets. 5. The world as a marketplace, then the road home (Yorùbá).
 Pen: Ma'at, samsāra, moksha, anattā, ọ̀run, Babátúndé, Yétúndé. Ruler: 100,000 / 34,000 years ago to the first writing; Daniel in the 160s BC; 1871 to 2023 for the studies.
 New text style on trial; no-clutter rules in STYLE.md point 8.
+
+## Bible text (2026-12-27)
+Tyndale's page, pasted by the owner: online recordings quoting the NLT "cannot be commercial or monetized" without the Permissions Questionnaire; the fee clause covers content
+"substantially or exclusively NLT". Proposed instead: Berean Standard Bible (public domain since 30 April 2023, credit not required). Waiting for the owner.
+- Psalm 6:5 "For there is no mention of You in death; who can praise You from Sheol?"
+- Daniel 12:2 "And many who sleep in the dust of the earth will awake, some to everlasting life, but others to shame and everlasting contempt."
+- 1 Corinthians 15:14 "And if Christ has not been raised, our preaching is worthless, and so is your faith."
+- Ecclesiastes 3:11 "He has also set eternity in the hearts of men" (check the exact wording on a BSB page before recording)
