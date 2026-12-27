@@ -6,7 +6,7 @@ Pew May 2025 (Indonesia 85, US 70, Sweden 38; "nearly every country, half or mor
 Hunefer BM EA 9901 frame 3; Sunghir (10 and 12, head to head, 10,000+ beads, ~300 fox teeth, 16 spears for the pair); Qafzeh 11 (12–13, antlers on upper chest);
 Tinshemet (Nature Human Behaviour, March 2025); Bering, Hernández Blasi, Bjorklund 2005; Barrett et al. 2021 (Cognitive Science 45, e12992); Astuti & Harris 2008;
 Rosenblatt et al. 1989 (22 municipal judges); Many Labs 4 (Collabra 2022); Jong et al. (100 studies); Rees 1971 (227 widows + 66 widowers);
-Parnia 2023 (567 / 53 / 28 / 11 / 6; no image, 1 of 28 the sound). Bible quotations are NLT: exact wording, credit line in the description.
+Parnia 2023 (567 / 53 / 28 / 11 / 6; no image, 1 of 28 the sound). Bible quotations are from the BSB (public domain), credited in the description.
 
 ## Two lines raised with the owner
 1. "And when the writing arrives, one of the first things it reveals is surprising. Back to Hunefer." Writing is ~3200 BC and the Pyramid Texts (Unas) ~2350 BC;
@@ -26,7 +26,7 @@ New text style on trial; no-clutter rules in STYLE.md point 8.
 
 ## Bible text (2026-12-27)
 Tyndale's page, pasted by the owner: online recordings quoting the NLT "cannot be commercial or monetized" without the Permissions Questionnaire; the fee clause covers content
-"substantially or exclusively NLT". Proposed instead: Berean Standard Bible (public domain since 30 April 2023, credit not required). Waiting for the owner.
+"substantially or exclusively NLT". Replaced by the Berean Standard Bible (public domain since 30 April 2023); the owner approved this.
 - Psalm 6:5 "For there is no mention of You in death; who can praise You from Sheol?"
 - Daniel 12:2 "And many who sleep in the dust of the earth will awake, some to everlasting life, but others to shame and everlasting contempt."
 - 1 Corinthians 15:14 "And if Christ has not been raised, our preaching is worthless, and so is your faith."
