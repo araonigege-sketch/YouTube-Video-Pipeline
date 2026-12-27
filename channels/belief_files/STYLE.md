@@ -135,6 +135,7 @@ Keep what episode 2 did (real artefacts, documents and footage that match the st
    **Never repeat a prop as a habit:** each new episode gets new props that come from its own subject.
 4. **The pen** writes ancient words, names and key phrases (`pen`, `write` in the episode 1 kit).
 5. **Pace:** average shot about 3.5 s (episode 4 drifted to 4.4 s).
-6. **Dates go on the ruler,** not on a thin line over black. Proposed new look, awaiting the owner's yes: clean map (no contour lines), raised coasts, daylight, ivory ruler with brass edges
-   (`looks/ruler_*.patch`, `looks/clean_relief.patch`, all against episode 1). The ground under the ruler is flattened so hills never cut through it.
+6. **Dates go on the ruler, always** (owner approved the new ruler 2026-12-27: "this new ruler is what you use for all the moments"), never on a thin line over black. Ivory and brass ruler lying on a clean raised map
+   of the story's own region, daylight sky. Kit: `looks/ruler/ruler.js` (`makeRuler(K,kit)`), map builder `looks/ruler/iraq.py`, cut-outs `looks/ruler/cut.py`, worked example `looks/ruler/p8_example.patch` (episode 4, 15:20).
+   Real places or objects from each date stand on the map as paper cut-outs, brass pins mark the exact years, an enamel strip measures the span, a "century" date is shaded as a whole century. New cut-outs for every ruler moment.
 7. **Text:** proposed finish, awaiting the owner's yes: same lettering, engraved gold, larger second line, ivory museum card with a brass edge for definitions and context notes (`looks/text.html`).
