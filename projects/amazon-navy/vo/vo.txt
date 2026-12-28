@@ -1,0 +1,157 @@
+In October 2021, an unusual ship called the Star Lygra arrived at the Port of Houston.
+
+It wasn’t a conventional container ship. Its operator, G2 Ocean, specialises in cargo like timber and steel. But among the cargo being unloaded were hundreds of containers carrying an unexpected logo. Not Maersk. Not MSC. Amazon.
+
+By early 2026, according to data from Import Genius, Amazon became the largest provider of ocean freight on the China-to-US trade among companies that don’t operate ships. And it got there without building a conventional fleet of its own.
+
+Call it a shadow navy. Not a secret fleet, but a network of registrations, contracts and hired shipping capacity.
+
+So what did Amazon register to become? Why doesn’t it need a fleet of its own? And how is it turning all of this into a business? Here’s the story.
+
+Start with something you’ve probably done this week. You order something online, and it turns up a day or two later.
+
+That feels like a delivery story. But you only see the last few miles of a much longer journey. Before you ever clicked, that product was made in a factory, often in Asia, packed into a container, carried across an ocean, cleared through customs, and moved into a warehouse near you.
+
+Fast delivery only works if the inventory arrives before the order does.
+
+And that journey is expensive. In 2019, Amazon reported $37.9 billion in shipping costs. By 2025, that figure had reached $102.7 billion. And that isn’t even a complete picture of what Amazon spends bringing goods in from its suppliers. But it gives you some idea of how important transportation has become to the business.
+
+So it makes sense that Amazon wanted more control over one of the longest stages of that journey. The ocean.
+
+The way it did that started with a piece of paperwork.
+
+Back in 2004, Amazon bought a Chinese online retailer called Joyo.com, for about $75 million. It became Amazon China. And one of its subsidiaries was called Beijing Century Joyo Courier Service.
+
+In November 2015, that subsidiary registered with America’s Federal Maritime Commission as something with a long official name: a non-vessel-operating common carrier. In the industry, it’s often called an NVO.
+
+An NVO doesn’t operate ships. It buys space on them from the shipping lines that do. Then it sells that space to businesses that need to move goods, issues its own shipping documents, and takes on legal responsibility as a carrier to its customers.
+
+Think of a tour company that books a big block of airline seats and sells them as part of its own holiday packages. It doesn’t fly the plane. But to its customers, it’s the one in charge of the trip. The comparison isn’t perfect, because an NVO takes on more legal responsibility than a travel agent. But it captures the idea.
+
+Amazon didn’t invent this. Many freight forwarders also register as NVOs, though legally the two roles aren’t quite the same. What made Amazon different was what sat behind the registration.
+
+Nobody at Amazon announced it. A rival spotted it. In January 2016, Ryan Petersen, the boss of the freight forwarder Flexport, found the listing and wrote about it. His explanation for why the registration sat in China is the key to this story. Amazon’s ocean service, he argued, would be far more attractive to Chinese sellers than to American buyers. Chinese factories and merchants wanted a direct path into Amazon’s American warehouses.
+
+And within months, it was happening. By January 2017, shipping records showed Amazon had arranged about 150 containers from China since the previous October. By the start of 2018, the reported count was over 5,300.
+
+So Amazon had the paperwork. But how does a company without its own fleet actually get cargo across an ocean?
+
+There are three main ways.
+
+The first is to buy space on someone else’s ship, a container slot here, a few dozen there. The shipping line runs the ship and the schedule.
+
+The second is to buy in bulk. Combine enough cargo, and you can negotiate contracts for regular volumes at agreed prices. Scale gives you bargaining power, though it doesn’t guarantee space when everyone wants it at once.
+
+The third is to charter a ship. You hire it for a single voyage, or for a set period. You don’t own it, but depending on the type of charter, you can have much more say over where it goes and what it carries.
+
+Now, the obvious question is: why not just buy ships?
+
+Let’s use round figures, just for illustration. Imagine buying six container ships at $100 million each, to run a weekly service across the Pacific. Assuming each ship takes six weeks to complete a round trip, you’d need all six to maintain that weekly schedule.
+
+You’ve just committed $600 million to ships, before paying for a single crew or a tonne of fuel.
+
+Say each ship has capacity equivalent to 8,000 twenty-foot containers. That gives you more than 400,000 twenty-foot container equivalents of capacity a year in each direction.
+
+Now you have to find the right cargo, at the right ports, every single week. And you have to make the journey back to Asia pay too.
+
+Amazon can avoid much of that problem by buying space across shipping networks that already exist.
+
+And shipping is brutally cyclical. In January 2016, Flexport said its customers were paying under $1,300 to move a 40-foot container from Shenzhen to Los Angeles. Five years later, during the shipping crisis, CNBC reported container prices of around $20,000.
+
+Buying a ship is a commitment to owning capacity for years, through good markets and bad. Hiring capacity is a commitment you can limit to when you actually need it. For a retailer whose demand swings through the year, that flexibility is worth a lot.
+
+And in 2021, that flexibility was tested.
+
+Demand for goods surged. Factories were disrupted. Containers were in the wrong places. And America’s biggest port complex, Los Angeles and Long Beach, was jammed. One ocean freight analyst counted 79 vessels waiting off Los Angeles, some for up to 45 days.
+
+For retailers, the problem wasn’t just higher prices. It was goods arriving too late for the holidays.
+
+So Amazon went around the jam.
+
+It chartered general cargo ships, like the one that reached Houston, and sent them to less crowded ports. Another Amazon shipment went to Everett, in Washington State, a port better known for cement and lumber, before being trucked south. According to the same analyst, one Amazon-chartered ship waited just two days outside the harbour, while others waited for weeks.
+
+It also tackled another shortage: the boxes themselves. According to reporting during the pandemic, Amazon had started making its own 53-foot containers in China around 2018. Most international containers are 20 or 40 feet long. A 53-foot box is a standard size for domestic freight on trucks and trains in America.
+
+So when one of those containers arrives in America, it can potentially move straight into Amazon’s domestic road and rail network. And instead of immediately sending an empty box back to Asia, Amazon can put it to work somewhere else.
+
+Owning boxes brings its own headaches, like storage, maintenance and moving empties around. But in a year when containers were scarce, having your own removed one big uncertainty.
+
+To be clear, Amazon wasn’t alone. Walmart, Costco, Home Depot, IKEA and Target chartered ships too. And that Houston ship wasn’t proof that Amazon had become a conventional shipping line. It was proof that a big enough customer can find capacity when everyone else is stuck.
+
+But those charters were expensive. The smaller vessels Amazon chartered carried a fraction of the cargo a giant container ship could carry. So why pay more?
+
+Here’s where the maths gets interesting. Let’s put you in charge. Round numbers, just for illustration.
+
+You need to move 100,000 products in ten containers before the holiday rush. From every sale, you have $4 left after the other variable costs, before freight. Assume any sale you miss is gone for good, and everything else stays the same.
+
+Option one: standard freight, at $4,000 a container. That’s $40,000. But it arrives late, and you miss 10,000 sales. At $4 each, that’s another $40,000 gone. Total economic cost: $80,000.
+
+Option two: a more reliable service, at $6,500 a container. That’s $65,000. But it arrives on time, and you miss nothing. Total economic cost: $65,000.
+
+So the expensive option leaves you $15,000 better off.
+
+The break-even point is 6,250 lost sales. If the cheaper option costs you fewer sales than that, it wins. Above that, the expensive one wins.
+
+That’s the key difference between a shipping line and Amazon. A shipping line needs its shipping network to make money. A retailer needs the whole journey to make money, including everything that happens after the ship docks.
+
+And for Amazon, there’s more to protect than its own sales. There are fees from sellers, warehouse business and customers who expect things in stock. Some of those benefits go to Amazon. Some go to the sellers whose goods are on board. But all of them depend on the cargo turning up on time.
+
+Which brings us to the real secret of this shadow navy. It isn’t made of ships. It’s made of customers.
+
+A shipping line has to go out and find customers with cargo. Amazon already has a marketplace full of them. Amazon imports for its own retail business. But according to Amazon, independent sellers now account for more than 60% of sales in its store. Not all of them use Amazon’s freight service. But that gives Amazon an enormous pool of potential freight customers.
+
+So picture a small electronics brand. It buys from a factory in Shenzhen and sells to American customers. Normally, it might need one company for ocean freight, another for customs, another for trucking, another for storage, and another to pack orders.
+
+Amazon offers the whole chain. Its ocean service, Amazon Global Logistics, can arrange to collect the goods in China, ship them, handle customs clearance, and deliver them into Amazon’s network. From there, they can be stored in bulk and sent on to fulfilment centres, ready to be packed and delivered. That service now runs from China to the US, the UK, the EU and Japan, and from Vietnam to the US.
+
+That’s the trick. Much of that cargo was already heading to Amazon’s warehouses. Amazon simply offered to carry it there.
+
+And in theory, it can feed itself. More sellers can mean more cargo. More cargo can mean more bargaining power with the shipping lines. And if that brings better rates and service, it can attract more sellers. None of that is guaranteed. But it’s a cycle a normal freight company would struggle to copy.
+
+So Amazon’s biggest maritime advantage may not be its ability to find ships. It’s its ability to bring together demand for them.
+
+You can see it in the numbers. In 2021, according to Ocean Audit, Amazon was moving about 1,100 forty-foot containers a week across the Pacific, enough to rank among the top 10 ship-less carriers on the route. In the first five months of 2024, the Journal of Commerce ranked it seventh among non-vessel-operating carriers on the eastbound trans-Pacific trade, with volumes up 75%.
+
+In the 12 months to March 2026, the trade data firm Panjiva says Amazon handled the equivalent of more than 194,000 twenty-foot containers. And in the first quarter of 2026, according to bill-of-lading data from Import Genius, it took first place among ship-less carriers from China to the United States.
+
+That top spot needs context. It came while US imports from China were falling sharply under tariffs, and Amazon won by the equivalent of only about 20 twenty-foot containers. These figures also come from different sources, measured in different ways. But the direction of travel is clear.
+
+Most of us know Amazon as the company that delivers our parcels. But behind that convenience is an extraordinary network of ships, ports and logistics operations that most of us never see. And if you enjoy discovering how these hidden systems move the world, subscribe to By Design With Joe.
+
+Until recently, much of Amazon’s logistics network was built around its own marketplace. Then it decided to open that network up to everyone else.
+
+In September 2023, it launched Supply Chain by Amazon, bundling ocean freight, bulk storage and fulfilment for sellers. Then, in May 2026, it went further. It launched Amazon Supply Chain Services, opening its freight, warehousing and delivery network to businesses beyond its own marketplace.
+
+The early customers are using different parts of it. Procter & Gamble uses Amazon’s freight services to move raw materials and finished goods. 3M uses them to move products from its factories to distribution centres. Lands’ End keeps its inventory in Amazon’s network, and American Eagle uses Amazon’s parcel delivery.
+
+Amazon says the freight side includes more than 80,000 trailers, 24,000 intermodal containers and more than 100 aircraft. Not all of that is ocean shipping, of course. But it shows the scale of what’s being offered.
+
+Amazon’s chief executive, Andy Jassy, compared it to Amazon Web Services, when Amazon started selling access to computing infrastructure it had developed for itself.
+
+The comparison isn’t exact. Ocean shipping has very different economics, risks and capacity limits from cloud computing. But the idea is the same. Something that started as a cost is being turned into a product.
+
+So does that mean Amazon is about to replace Maersk or MSC? Not necessarily.
+
+Amazon’s ocean freight still depends on vessels operated by established shipping companies. They decide how capacity is deployed, run the scheduled services, and have the relationships with ports and terminals. When space gets tight, those shipping lines still have considerable influence over who gets capacity and at what price.
+
+And Maersk itself has been pushing deeper into warehousing and inland logistics, competing for the same end-to-end business.
+
+The companies more directly in Amazon’s path are the freight forwarders and logistics firms that sell the journey, not the ship. Even there, analysts point out that competing head-on across the entire global logistics market would take far more infrastructure than Amazon has today.
+
+And for sellers, there’s a trade-off. Handing the whole chain to Amazon is simpler. But it means depending even more on one company. Back in 2016, Ryan Petersen warned that sellers might not want to share supplier and pricing details with the same company that runs the marketplace they compete on. That tension hasn’t gone away.
+
+What makes Amazon’s approach so clever is that it can secure much of the shipping capacity it needs without committing billions to a conventional fleet. Ships can be hired. Space can be bought. But a network of customers, cargo and warehouses that keeps generating demand for that space is much harder to copy.
+
+Think back to that ship in Houston. The remarkable thing wasn’t that Amazon had found a new way to move containers across an ocean. Shipping companies have been doing that for generations.
+
+It was that Amazon had made the voyage part of something much bigger.
+
+A shipping line sells space on a ship. Amazon sells the journey from a factory floor to a customer’s front door.
+
+It doesn’t need the ocean’s biggest fleet. It just needs enough say over what gets loaded onto it.
+
+Now, if you ran one of the world’s biggest shipping lines, would you see Amazon’s expansion as an opportunity, a threat, or a bit of both?
+
+Let me know in the comments.
+
+Thanks for watching.

@@ -1,0 +1,7 @@
+title: "How Amazon Built a Shadow Navy Without Buying Ships"
+hashtags: ["#amazon", "#shipping", "#supplychain"]
+channel: by_design_with_joe
+script_doc: https://docs.google.com/document/d/1Yr7LTv1t1PySNVOM_4EkvI7ZTGEwr6B6sxziJKS_LeM
+tts: {voice: XA3P1cj7XJexe6Zq0ATX, voice_name: "Dan - Friendly, Relaxed & Real", model: eleven_v4}
+voice:
+  - {file: vo/vo.wav, text: vo/vo.txt}
