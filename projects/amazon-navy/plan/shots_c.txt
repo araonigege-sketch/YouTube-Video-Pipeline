@@ -10,15 +10,17 @@ It’s made of customers | X:crowd of shoppers in a city street
 A shipping line has to go | MSK@62
 Amazon already has a marketplace | X:online shop browsing on a laptop, close
 Amazon imports for its own | FCT@100
-But according to Amazon, independent | ATE@90
-now account for more than 60% | YOU@7
+But according to Amazon, independent | ATE@88.03 | real=true
+now account for more than 60% | YOU@6.42 | real=true | quick=true
+60% of sales | YOU@8.15 | real=true
+its store | YOU@24.15 | real=true | quick=true
 Not all of them use Amazon’s | X:small seller packing boxes in a home workshop
 But that gives Amazon an enormous | FCT@547
 So picture a small electronics brand | X:small electronics workshop, circuit board or headphones design
 It buys from a factory in Shenzhen | X:Shenzhen electronics assembly, circuit boards
 and sells to American customers | X:American suburb homes, aerial
 P:chain | P:chain
-Amazon offers the whole chain | ATE@116
+Amazon offers the whole chain | ATE@117.6
 Its ocean service, Amazon Global | AGL@15
 can arrange to collect the goods | X:truck loading at a Chinese factory
 ship them, handle customs | GSM@43.95 | real=true
@@ -26,7 +28,7 @@ and deliver them into Amazon’s | AGL@40
 From there, they can be stored | SCA@22
 and sent on to fulfilment centres | ASC@30
 ready to be packed | FCT@467
-That service now runs from | YAN@49
+That service now runs from | YAN@27.45 | real=true
 to the US, the UK | X:Port of Felixstowe or UK container port
 the EU and Japan | X:Hamburg or Rotterdam container port aerial
 and Japan, and from | X:Japan port, Tokyo or Yokohama containers | quick=true
@@ -43,27 +45,29 @@ its ability to find ships | GSM@28.95 | real=true
 It’s its ability to bring together | HER@118
 You can see it in the numbers | LBA@35.2 | real=true
 In 2021, according to Ocean | X:container port timelapse, day to night
-about 1,100 forty-foot containers | LAF@75
+about 1,100 forty-foot containers | LAF@102.5 | real=true
 across the Pacific, enough | X:ship wake on blue Pacific
 to rank among the top | X:bow of container ship cutting water, close
-In the first five months of 2024 | LAF@27
+In the first five months of 2024 | LAF@30.0
 ranked it seventh among | LBA@45.4
 on the eastbound trans-Pacific | X:ship on open ocean, sunrise
 with volumes up 75% | X:cranes unloading fast at a terminal
-In the 12 months to March | LAF@85
+In the 12 months to March | LAF@112.5 | real=true
 says Amazon handled the equivalent | USC@99.4
 194,000 twenty-foot containers | X:thousands of containers, straight down aerial
-And in the first quarter of | YAN@62
+And in the first quarter of | LAF@79
 bill-of-lading data from | X:data on a computer screen, shipping
-it took first place among | LAF@117
+it took first place among | LAF@118.0 | real=true
 from China to the United States | LBA@83.2
 That top spot needs context | X:empty dock or thin container yard
 It came while US imports | X:US customs, American flag at port
 and Amazon won by the equivalent | USC@118.0
 only about 20 twenty-foot | VIE@57
 These figures also come from | X:analyst comparing charts on screens
-But the direction of travel | G2O@73
-Most of us know Amazon | YOU@19
+But the direction of travel | G2O@72.1
+Most of us know Amazon | YOU@19.42 | real=true
+the company that delivers our | YOU@18.12 | real=true | quick=true
+delivers our parcels | YOU@14.15 | real=true
 But behind that convenience is | X:huge ship passing, aerial at golden hour
 network of ships, ports | LBA@90
 that most of us never see | LBA@100.68 | real=true
@@ -77,11 +81,11 @@ In September 2023, it launched | SCA@8.4
 bundling ocean freight, bulk storage | SCA@11
 Then, in May 2026, it went | ASC@83
 It launched Amazon Supply | ASC@10
-opening its freight, warehousing | IMD@11.32 | real=true,quick=true
+opening its freight, warehousing | IMD@11.32 | real=true | quick=true
 warehousing and delivery | CTS@38.05 | real=true
 to businesses beyond its own | ASC@54
 The early customers are using | IMD@33.62 | real=true
-different parts of it | ATE@94
+different parts of it | ATE@91.9
 Gamble uses Amazon’s freight | PNG@336
 to move raw materials and finished | PNG@351
 3M uses them | A:m3
@@ -90,11 +94,14 @@ Lands’ End keeps its inventory | pe7669195@1
 and American Eagle uses | AEO@55
 Amazon says the freight side | LBA@62.15 | real=true
 more than 80,000 trailers | CTS@46.62 | real=true
-24,000 intermodal containers and | IMD@10.0 | real=true,quick=true
+24,000 intermodal containers and | IMD@10.0 | real=true | quick=true
 intermodal containers and | IMD@4.15 | real=true
-more than 100 aircraft | AIR@18
-Not all of that is ocean | AIR@12
-But it shows the scale of what’s | ATE@62
+more than 100 aircraft | AIR@13.02 | real=true
+aircraft. Not all | AIR@28.65 | real=true
+that is ocean | AIR@0.05 | real=true
+
+But it shows the scale of what’s | LAF@46.5 | real=true | quick=true
+what’s being offered | ATE@141.85 | real=true
 Amazon’s chief executive, Andy Jassy | JAS@25
 compared it to Amazon Web Services | X:data centre server racks
 selling access to computing infrastructure | X:data centre aisle, technician
@@ -123,15 +130,15 @@ Even there, analysts point out | X:world map or global trade screen in an office
 across the entire global | X:ports or ships from above, busy lanes
 would take far more infrastructure | X:vast logistics park from above
 And for sellers, there’s a | GSM@83.05 | real=true
-Handing the whole chain to | ATE@75
+Handing the whole chain to | ATE@74.1
 But it means depending even | GSM@24.1 | real=true
-on one company | GSM@70.75 | real=true,quick=true
+on one company | GSM@70.75 | real=true | quick=true
 Back in 2016, Ryan Petersen | PET@345.5 | real=true | crop=[0.07,0.085,0.84,0.84] | reuse=callback to Petersen
 might not want to share | X:invoices or supplier papers, close
 with the same company that runs | A:amazon_hq | crop=[0,0.03,1,0.843]
 That tension hasn’t gone away | GSM@68.1 | real=true
 What makes Amazon’s approach so | X:container ship at sea, dramatic light
-much of the shipping capacity | LAF@131
+much of the shipping capacity | LAF@123.7 | real=true
 without committing billions to a | X:shipyard gantry, new ship hull
 Ships can be hired. | GRL@51
 Space can be bought. | VIE@49
@@ -142,11 +149,12 @@ Think back to that ship | CNB@319.0 | reuse=the same ship, back from the opening
 The remarkable thing wasn’t | HOU@36
 had found a new way to move | X:old container ship photo or cargo ship, general
 Shipping companies have been doing | A:sealand
-for generations. It was | P11@46
+for generations. It was | GRL@239
 the voyage part of something much | USC@111 | reuse=another moment of a long take
 A shipping line sells space on | X:containers from above on a sailing ship
 Amazon sells the journey from | X:factory floor, worker finishing a product
-to a customer’s front door | SHP@15
+to a customer’s front door | SHP@17.55 | real=true | quick=true
+front door | ATE@12.83 | real=true | quick=true
 It doesn’t need the ocean’s biggest | X:largest container ship, aerial
 It just needs enough say | X:crane lowering container, silhouettes at sunset
 Now, if you ran one of | VIE@126

@@ -8,7 +8,7 @@ rows=[]; prev=0.0; err=0
 LOW=[0.06,0,0.88,0.88]                              # burnt-in subtitle or caption line at the bottom
 CLIPS={'CNB':('HxXJ8Q2GCs4',None),'GRL':('6OpBfZ7CHm4',None),'CTS':('4gQxinr8Tak',None),'IMD':('sBrowiLrW_o',None),'HOU':('-2rYxRW0ORE',None),'USC':('3shYZbTJqyc',None),
        'LBA':('u9ZOKAWjEvE',None),'JAS':('trHT6thsoZ0',None),'PET':('HPdFA8tqMxY',None),'GSM':('yB2C4mKHqIg',None),'AGL':('AOLWTiXrqO4',None),'AIR':('mCTb7fcPhqU',None),
-       'LAF':('Q3_UER0Aw0s',None),'YAN':('ZpryKDA8mQg',LOW),'EVT':('iWhaVrIs6PQ',LOW),'P11':('ugQF5fxZrgw',None),'G2O':('4eFvM727mns',None),'ATE':('wmLYazDP0Lg',None),
+       'LAF':('Q3_UER0Aw0s',None),'YAN':('ZpryKDA8mQg',[0.12,0.175,0.825,0.825]),'EVT':('iWhaVrIs6PQ',LOW),'P11':('ugQF5fxZrgw',None),'G2O':('4eFvM727mns',None),'ATE':('wmLYazDP0Lg',None),
        'SHP':('hGbdNVcdj4s',LOW),'YOU':('PTXvuzFLYxE',LOW),'FCT':('8nKPC-WmLjU',LOW),'HER':('ngakEsAJTgk',None),'VIE':('SCIYhRzWOu0',None),'ASC':('QYDFnmZa_9Q',LOW),
        'SCA':('texPQH7eLws',LOW),'MSK':('JtOzySF3Yvk',None),'PNG':('9D6Gft-OWLQ',LOW),'AEO':('Rn2hHLj6FX0',None),'HTT':('1r_wC3vrnME',LOW)}
 BOX={'CNB'}                                           # news: shown in a window

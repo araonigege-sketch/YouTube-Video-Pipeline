@@ -1,11 +1,11 @@
 So Amazon had the paperwork | C:3 Three ways to cross an ocean
 But how does a company without | X:container ship leaving port, aerial
 get cargo across an ocean | X:open ocean, ship small on the horizon
-There are three main ways | G2O@80
+There are three main ways | G2O@80.8
 The first is to buy space | LBA@68.9
 on someone else’s ship | LBA@37.6
-a container slot here, a few | LAF@99
-The shipping line runs the ship | G2O@17
+a container slot here, a few | LAF@84.5
+The shipping line runs the ship | G2O@15.3
 The second is to buy in bulk | X:warehouse full of pallets, wide
 and you can negotiate contracts | X:business negotiation at a table
 Scale gives you bargaining power | HOU@100
@@ -17,11 +17,11 @@ you can have much more say | X:nautical chart or navigator plotting a course
 Now, the obvious question is | X:container ship under construction, shipyard
 Let’s use round figures, just | X:shipyard with ships being built, aerial
 P:fleet | P:fleet
-before paying for a single | G2O@25
-or a tonne of fuel | P11@49
+before paying for a single | G2O@24.4
+or a tonne of fuel | P11@49.75
 Say each ship has capacity | X:containers on a ship deck from above
-8,000 twenty-foot containers | LAF@104
-That gives you more than 400,000 | LAF@49
+8,000 twenty-foot containers | LAF@99.7 | real=true
+That gives you more than 400,000 | LAF@57.8
 of capacity a year in each | X:two container ships passing
 Now you have to find the right | VIE@84
 at the right ports, every single | VIE@53
@@ -31,7 +31,7 @@ by buying space across shipping | X:busy container port aerial with several ship
 And shipping is brutally cyclical | X:rough sea, ship in heavy waves
 In January 2016, Flexport said | X:idle container ships at anchor
 were paying under $1,300 | X:port crane with few containers, grey
-to move a 40-foot container from | YAN@79
+to move a 40-foot container from | YAN@37.8 | real=true
 Shenzhen to Los Angeles | LBA@15.1
 Five years later, during | USC@53.0
 reported container prices of | HTT@325
@@ -54,11 +54,11 @@ It was goods arriving too late | X:Christmas shopping, decorated store or street
 So Amazon went around the jam | CNB@322.3
 chartered general cargo ships, like | GRL@244.2
 and sent them to less crowded | HOU@10
-Another Amazon shipment went to Everett | EVT@126
+Another Amazon shipment went to Everett | EVT@128.5 | real=true
 a port better known for cement | CNB@486.5
 before being trucked south | X:truck on a highway, Pacific Northwest, evergreen trees
 According to the same analyst | CNB@467.5
-waited just two days | EVT@98
+waited just two days | EVT@110.5 | real=true
 while others waited for weeks | USC@91.0
 It also tackled another shortage | HOU@116
 the boxes themselves | LBA@50.9
@@ -70,14 +70,15 @@ A 53-foot box is a standard | IMD@71.18 | real=true
 a standard size | CTS@20.4 | real=true
 trains in America | CTS@35.75 | real=true
 So when one of those containers | USC@70.0
-it can potentially move straight | ATE@8
+it can potentially move straight | IMD@2.72 | real=true | quick=true
+move straight into | ATE@7.25 | real=true
 road and rail | IMD@51.22
 And instead of immediately sending | VIE@65
 Amazon can put it to work | CTS@41.35 | real=true
 work somewhere else | IMD@55.55 | real=true
 Owning boxes brings its own | X:container storage depot, stacks from above
 and moving empties around | X:reach stacker moving a container
-But in a year when containers | YAN@38
+But in a year when containers | YAN@99.4 | real=true
 removed one big uncertainty | HOU@18.8
 To be clear, Amazon wasn’t alone | HOU@88
 alone. Walmart, Costco | A:walmart | quick=true
@@ -87,12 +88,13 @@ IKEA and Target | A:ikea | quick=true
 Target chartered ships too | A:target
 And that Houston ship wasn’t | HOU@45.5
 a conventional shipping line | GRL@160.5 | reuse=another moment of a long take
-It was proof that a big enough | P11@156
+It was proof that a big enough | P11@136.8 | real=true
+customer can find | P11@157.7 | real=true
 when everyone else is stuck | USC@78.0
 But those charters were expensive | GRL@175
 carried a fraction of the cargo | GRL@81
 a giant container ship could | X:giant container ship alongside, tall stacks
-So why pay more | G2O@55
+So why pay more | G2O@67.2
 Here’s where the maths | C:5 The price of being late
 Let’s put you in charge | X:person at a desk planning, over the shoulder
 You need to move 100,000 products | X:cartons on a warehouse conveyor
