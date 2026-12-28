@@ -35,7 +35,7 @@ Before you ever clicked | X:electronics factory line, Asia
 often in Asia, packed | X:boxes loaded into a container
 carried across an ocean | X:container ship from above, blue sea
 cleared through customs | X:customs or port inspection of containers
-into a warehouse near | FCT@80
+into a warehouse near | ASC@26.5
 Fast delivery only works | HER@44.3
 before the order does | HER@119.95 | real=true
 And that journey is expensive | LAF@70.3 | real=true
@@ -76,7 +76,7 @@ But it captures the idea | X:aircraft landing or taking off
 Amazon didn’t invent this | LAF@127.2
 Many freight forwarders also register | X:freight forwarder office, logistics staff with containers
 though legally the two | X:two people comparing contracts at a table
-What made Amazon different | FCT@26
+What made Amazon different | FCT@29.35 | real=true
 what sat behind the registration | HOU@129
 Nobody at Amazon announced it | pe32971132@12
 A rival spotted it | X:man searching on a laptop at night
@@ -89,7 +89,7 @@ Amazon’s ocean service, he argued | GSM@1.9
 would be far more attractive | GSM@77.35
 to Chinese sellers than to | X:Chinese small business worker packing orders
 Chinese factories and merchants | X:Chinese factory workers, modern
-into Amazon’s American warehouses | ASC@27
+into Amazon’s American warehouses | FCT@107 | real=true
 And within months, it was | YAN@103.6 | real=true
 By January 2017, shipping records | X:containers stacked at a port, close
 about 150 containers from China | VIE@45
