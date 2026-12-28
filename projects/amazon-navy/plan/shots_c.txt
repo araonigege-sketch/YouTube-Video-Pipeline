@@ -116,7 +116,7 @@ compared it to Amazon Web Services | X:data centre server racks
 selling access to computing infrastructure | X:data centre aisle, technician
 The comparison isn’t exact | JAS@120
 Ocean shipping has very different | X:container ship in heavy swell
-capacity limits from cloud computing | X:network cables or server lights, close
+capacity limits from cloud computing | pe5028622@23 | reuse=a later pan over other racks; the unused server clips were near black or already in episode 11
 But the idea is the same | IMD@24.25 | real=true
 Something that started as | IMD@35.56 | real=true
 is being turned into a product | GSM@94.6 | real=true
@@ -148,7 +148,7 @@ But it means depending even | GSM@24.1 | real=true
 on one company | GSM@70.75 | real=true | quick=true
 Back in 2016, Ryan Petersen | PET@345.5 | real=true | crop=[0.07,0.085,0.84,0.84] | reuse=callback to Petersen
 might not want to share | X:invoices or supplier papers, close
-with the same company that runs | A:amazon_hq | crop=[0,0.03,1,0.843]
+with the same company that runs | A:amazon_hq | origin=50% 0%
 That tension hasn’t gone away | GSM@68.1 | real=true
 What makes Amazon’s approach so | X:container ship at sea, dramatic light
 much of the shipping capacity | LAF@123.7 | real=true

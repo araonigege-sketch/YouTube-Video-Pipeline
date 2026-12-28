@@ -68,13 +68,14 @@ def deliver(P: Path, mb: float = 210, log=print, ahead: bool = False) -> Path | 
             over = sum(sizes) - budget
             if over <= 0.03 * budget:
                 break
+            before = list(q)
             for i in sorted(range(len(shots)), key=lambda i: -sizes[i] / shots[i]["n"]):
                 if over <= 0:
                     break
                 if q[i] < crf + 4:
                     q[i] += 1
                     over -= sizes[i] * 0.11
-            else:
+            if q == before:                          # every shot has given up all it may (one pass is not always enough: ep13)
                 raise PipelineError(f"{sum(sizes) / 1e6:.0f} MB of picture does not fit {mb:.0f} MB: send it in two parts or a bigger file")
             log(f"{sum(sizes) / 1e6:.0f} MB of picture, budget {budget / 1e6:.0f}: easing {sum(x > crf for x in q)} heavy shot(s)")
     log(f"quality {crf} ({sum(x > crf for x in q)} heavy shot(s) eased), {sum(sizes) / 1e6:.0f} MB of picture")

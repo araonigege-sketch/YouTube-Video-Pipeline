@@ -504,7 +504,8 @@ class Joe(Composition):
         self.add(gid, t0, t1, inner, z=10, cls="page")
         s0 = float(s.get("scale", 1.0))           # >1 opens already cropped toward `origin` (e.g. one person in a two-shot)
         self.tw(f'tl.fromTo("#{gid} {target}",{{scale:{s0}}},{{scale:{s0 + z},duration:{t1 - t0:.3f},ease:"none"}},{t0:.3f});')
-        self.tw(f'tl.fromTo("#{gid} {target}",{{opacity:0}},{{opacity:1,duration:0.35}},{t0:.3f});')
+        if not s.get("after_photo"):               # a run of photos cuts straight: a fade on each blinks black (ep13, five stores in 5 s)
+            self.tw(f'tl.fromTo("#{gid} {target}",{{opacity:0}},{{opacity:1,duration:0.35}},{t0:.3f});')
         if cap:
             self.rise(f"#{gid} .ph-cap", t0, 0.5, 12, 0.3)
 
@@ -645,6 +646,7 @@ def build_overlay(P, edit, ch, words, shots, log=print) -> tuple[Path, list[floa
                 raise PipelineError(f"unknown page {s['page']}")
             # start on the base cut's own frame (1 ms early): rounding the page time apart from the cut showed the bare
             # dark stage for one frame before the pencil pages (ep10)
+            s["after_photo"] = s["page"] == "photo" and any(q.get("page") == "photo" and q["f1"] == s["f0"] for q in shots)
             getattr(c, s["page"])(s, max(0.0, s["f0"] / ch["fps"] - 0.001), s["f1"] / ch["fps"] - 0.001)
     for g in edit.get("text", []):
         if g["kind"] not in TEXT_KINDS:

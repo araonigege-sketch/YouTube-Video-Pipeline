@@ -414,7 +414,7 @@ shots:
   - {at: "selling access to computing infrastructure", src: "broll/pe7140937.mp4", from: 2.0, move: "none", hold: "one full clause"}
   - {at: "The comparison isn’t exact", src: "pd/yt_trHT6thsoZ0.mp4", from: 120.0, move: "none"}
   - {at: "Ocean shipping has very different", src: "broll/pe19779956.mp4", from: 4.0, move: "none"}
-  - {at: "capacity limits from cloud computing", src: "broll/pe13550579.mp4", from: 2.0, move: "none"}
+  - {at: "capacity limits from cloud computing", src: "broll/pe5028622.mp4", from: 23.0, move: "none", reuse: "a later pan over other racks; the unused server clips were near black or already in episode 11"}
   - {at: "But the idea is the same", src: "pd/yt_sBrowiLrW_o.mp4", from: 24.25, move: "none", real: true}
   - {at: "Something that started as", src: "pd/yt_sBrowiLrW_o.mp4", from: 35.56, move: "none", quick: true, real: true}
   - {at: "is being turned into a product", src: "pd/yt_yB2C4mKHqIg.mp4", from: 94.6, move: "none", real: true}
@@ -446,7 +446,7 @@ shots:
   - {at: "on one company", src: "pd/yt_yB2C4mKHqIg.mp4", from: 70.75, move: "none", quick: true, real: true}
   - {at: "Back in 2016, Ryan Petersen", src: "pd/yt_HPdFA8tqMxY.mp4", from: 345.5, move: "none", real: true, crop: [0.07, 0.085, 0.84, 0.84], reuse: "callback to Petersen"}
   - {at: "might not want to share", src: "broll/pe7710453.mp4", from: 4.0, move: "none"}
-  - {at: "with the same company that runs", page: "photo", src: "archive/amazon_hq.jpg", zoom: 0.05, crop: [0, 0.03, 1, 0.843]}
+  - {at: "with the same company that runs", page: "photo", src: "archive/amazon_hq.jpg", zoom: 0.05, origin: "50% 0%"}
   - {at: "That tension hasn’t gone away", src: "pd/yt_yB2C4mKHqIg.mp4", from: 68.1, move: "none", real: true}
   - {at: "What makes Amazon’s approach so", src: "broll/pe4593637.mp4", from: 60.0, move: "none", reuse: "ship at dusk, ep4 clip at another moment"}
   - {at: "much of the shipping capacity", src: "pd/yt_Q3_UER0Aw0s.mp4", from: 123.7, move: "none", real: true}
