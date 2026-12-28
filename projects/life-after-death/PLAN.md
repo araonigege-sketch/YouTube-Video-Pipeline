@@ -1,5 +1,5 @@
 # Episode 5 — Why Do So Many Religions Believe in Life After Death?
-Script: `script.md` (4,496 words, about 29 min at Olumide's pace). Status: waiting for the owner on two lines, nothing recorded yet.
+Script: `script.md` (4,496 words, about 29 min at Olumide's pace). Status: finished and delivered 28 Dec 2026 (29:05). Text style on trial, waiting for the owner's verdict.
 
 ## Fact check (2026-12-27): sources agree with the script
 Pew May 2025 (Indonesia 85, US 70, Sweden 38; "nearly every country, half or more"); Pew Sept 2025 (22 countries, 19% Hungary to 65% Peru);
