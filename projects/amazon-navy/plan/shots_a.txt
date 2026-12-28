@@ -42,7 +42,7 @@ And that journey is expensive | LAF@70.3 | real=true
 P:costs | P:costs
 And that isn’t even a complete | X:accountant or finance report on a desk
 spends bringing goods in from | X:goods or pallets in a Chinese factory warehouse
-But it gives you some idea | IMD@39.55
+But it gives you some idea | IMD@4.17 | real=true
 important transportation has | IMD@19.45 | real=true
 to the business | CTS@34.12 | real=true
 

@@ -57,7 +57,7 @@ shots:
     - {label: '2025', value: 102.7, text: $102.7 billion, color: red, a: that figure had reached, dur: 1.2}
   - {at: "And that isn’t even a complete", src: "broll/pe6780084.mp4", from: 1.0, move: "none"}
   - {at: "spends bringing goods in from", src: "broll/pe4477603.mp4", from: 1.0, move: "none"}
-  - {at: "But it gives you some idea", src: "pd/yt_sBrowiLrW_o.mp4", from: 39.55, move: "none"}
+  - {at: "But it gives you some idea", src: "pd/yt_sBrowiLrW_o.mp4", from: 4.17, move: "none", real: true}
   - {at: "important transportation has", src: "pd/yt_sBrowiLrW_o.mp4", from: 19.45, move: "none", real: true}
   - {at: "to the business", src: "pd/yt_4gQxinr8Tak.mp4", from: 34.12, move: "none", quick: true, real: true}
   - {at: "So it makes sense that Amazon", src: "pd/yt_wmLYazDP0Lg.mp4", from: 135.75, move: "none", quick: true, real: true}
@@ -402,8 +402,7 @@ shots:
   - {at: "and American Eagle uses", src: "pd/yt_Rn2hHLj6FX0.mp4", from: 41.2, move: "none", real: true}
   - {at: "Amazon says the freight side", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 62.15, move: "none", real: true}
   - {at: "more than 80,000 trailers", src: "pd/yt_4gQxinr8Tak.mp4", from: 46.62, move: "none", real: true}
-  - {at: "24,000 intermodal containers and", src: "pd/yt_sBrowiLrW_o.mp4", from: 10.02, move: "none", real: true, quick: true}
-  - {at: "containers and more than 100", src: "pd/yt_sBrowiLrW_o.mp4", from: 4.17, move: "none", quick: true, real: true}
+  - {at: "24,000 intermodal containers and", src: "pd/yt_sBrowiLrW_o.mp4", from: 39.49, move: "none", real: true}
   - {at: "more than 100 aircraft", src: "pd/yt_mCTb7fcPhqU.mp4", from: 13.02, move: "none", quick: true, real: true}
   - {at: "aircraft. Not all", src: "pd/yt_mCTb7fcPhqU.mp4", from: 28.65, move: "none", quick: true, real: true}
   - {at: "that is ocean", src: "pd/yt_mCTb7fcPhqU.mp4", from: 0.05, move: "none", real: true}
