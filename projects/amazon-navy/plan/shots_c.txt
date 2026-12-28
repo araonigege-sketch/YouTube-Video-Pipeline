@@ -1,7 +1,8 @@
-And for Amazon, there’s more | HER@14
+And for Amazon, there’s more | HER@8.75 | real=true
+protect than its | HER@117.05 | real=true
 There are fees from sellers | GSM@58.75
 and customers who expect things | X:happy person opening a parcel at home
-Some of those benefits go to | HER@10
+Some of those benefits go to | HER@127.45 | real=true
 Some go to the sellers whose | GSM@13.55
 But all of them depend on | LBA@28.5 | real=true
 Which brings us to the real secret | C:6 A navy made of customers
@@ -42,7 +43,8 @@ None of that is guaranteed | X:stormy sea from ship deck
 But it’s a cycle a normal | X:freight trucks on a highway at dusk
 So Amazon’s biggest maritime | X:container ship from a drone, circling
 its ability to find ships | GSM@28.95 | real=true
-It’s its ability to bring together | HER@118
+It’s its ability to bring together | HER@49.7 | real=true
+demand for them | HER@125.55 | real=true | quick=true
 You can see it in the numbers | LBA@35.2 | real=true
 In 2021, according to Ocean | X:container port timelapse, day to night
 about 1,100 forty-foot containers | LAF@102.5 | real=true
@@ -143,7 +145,8 @@ without committing billions to a | X:shipyard gantry, new ship hull
 Ships can be hired. | GRL@51
 Space can be bought. | VIE@49
 But a network of customers, cargo | FCT@606
-that keeps generating demand for | HER@126
+that keeps generating demand for | HER@69.55 | real=true | quick=true
+demand for that | HER@130.02 | real=true | quick=true
 is much harder to copy | X:warehouse robots or huge fulfilment hall
 Think back to that ship | CNB@319.0 | reuse=the same ship, back from the opening
 The remarkable thing wasn’t | HOU@36

@@ -27,15 +27,17 @@ Start with something you’ve | C:1 The journey behind the click
 You order something online | X:person shopping online on a phone or laptop at home
 turns up a day | SHP@14.75 | real=true | quick=true
 or two later | SHP@13.15 | real=true | quick=true
-That feels like a delivery | HER@30
-But you only see the last | HER@20
+That feels like a delivery | HER@27.65 | real=true | quick=true
+a delivery story | HER@60.62 | real=true
+But you only see the last | HER@19.55 | real=true
+miles of a much longer | HER@57.95 | real=true
 Before you ever clicked | X:electronics factory line, Asia
 often in Asia, packed | X:boxes loaded into a container
 carried across an ocean | X:container ship from above, blue sea
 cleared through customs | X:customs or port inspection of containers
 into a warehouse near | FCT@80
-Fast delivery only works | HER@50
-before the order does | HER@123
+Fast delivery only works | HER@44.3
+before the order does | HER@119.95 | real=true
 And that journey is expensive | LAF@70.3 | real=true
 P:costs | P:costs
 And that isn’t even a complete | X:accountant or finance report on a desk
