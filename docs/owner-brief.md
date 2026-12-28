@@ -185,3 +185,9 @@ Update this file whenever the owner gives new standing instructions.
   Aziz Yıldırım and Faruk Koca are shown by name only (no usable photo reached; `media/wiki/yildirim.jpg` / `koca.jpg` are picked up if added).
   **Delivered 2026-12-26** (17:12, sound 37.9 dB, frame QA 0 flags, no empty stretches), awaiting the owner's view. Lesson: the first render had ten shots
   that opened on an empty page for 1–2 s. Put the first item on the page within ~0.1 s of the shot's start, whatever word it illustrates.
+- **Ep. 9, the Premier League’s business model (`projects/premier-league-model`, "The Premier League’s Business Model Is So Good It Feels Like Cheating",
+  started 2026-12-26).** 254 shots, 30 pencil writings, 81 printed texts, 14 maps, frame QA 0 flags. "Premier League Plus" and "Ligue Un Plus" as said.
+  Real photos: Elliot Anderson, Morgan Rogers, Leicester’s 2016 trophy lift. Richard Masters and Kieran Maguire are shown by name only (no usable photo
+  reached; `media/wiki/masters.jpg` / `maguire.jpg` are picked up if added); IMG, NBC, TNT Sports and StarHub are plain text signs
+  (`img.svg`, `nbc.svg`, `starhub.svg` likewise). Lesson: a row of club badges must match the season being talked about (the November 2024 vote first showed
+  the 2025–26 clubs). Where a badge is missing, use the plain coloured shields.

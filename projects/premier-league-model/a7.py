@@ -129,9 +129,9 @@ def voted(c, sh, t0, t1):
     bg(sh)
     tu = W(c, "voted", t0)
     printed(c, sh, t0 + .02, "NOVEMBER 2024", 960, 140, 48, "pill")
-    for k, n in enumerate(PL20):
+    for k in range(20):                          # not the 2025/26 badges: three of those clubs were not in the league in 2024
         x, y = 195 + (k % 10) * 170, 420 + (k // 10) * 300
-        c.item(sh, disc(n, 96), x, y, 1, None)
+        c.item(sh, gshield(GCOLS[k % 8], 110), x, y, 1, None)
         c.item(sh, p.tick(60), x, y + 118, 1, tu - .1 + k * .05, "pop", d=.25)
 
 

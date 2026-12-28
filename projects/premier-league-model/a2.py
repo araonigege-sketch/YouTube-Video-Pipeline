@@ -191,7 +191,7 @@ def same_vote(c, sh, t0, t1):
     second = t0 > tm - .5
     xs = (330, 750, 1170, 1590)
     c.item(sh, shield("#5C9A57", 170) + up(WHITE, .8), xs[0], 310, 1, None)
-    c.item(sh, vote(1.7), xs[0], 680, 1, W(c, "same vote", t0) - .1 if not second else None, "pop")
+    c.item(sh, vote(1.7), xs[0], 680, 1, t0 + .45 if not second else None, "pop")
     printed(c, sh, W(c, "promoted", t0) - .1 if not second else t0, "PROMOTED CLUB", xs[0], 940, 40, "tag")
     if second:
         for k, (n, w) in enumerate((("manutd", "Manchester"), ("liverpool", "Liverpool"), ("arsenal", "Arsenal"))):

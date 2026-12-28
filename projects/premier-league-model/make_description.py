@@ -1,6 +1,6 @@
 """Write out/description.md: chapters (from the shot list), music and photo credits (from the records), logo note.
 
-  python projects/turkish-football/make_description.py
+  python projects/premier-league-model/make_description.py
 """
 import json
 import re
@@ -12,18 +12,18 @@ sys.path.insert(0, str(HERE.parent.parent))
 from channels.paper_explainer.compose import Plan  # noqa: E402
 
 CHAPTERS = [  # (first shot of the chapter, title)
-    ("to_napoli", "The €75m striker and the ₺108bn bill"),
-    ("currency", "Paid in lira, spending in euros"),
-    ("made_of", "What the big four really owe"),
-    ("spend_less", "Why presidents can’t stop spending"),
-    ("locked_money", "The banks, and the land that paid them off"),
-    ("gs_signings", "Salah, Sané, Leão and the tax small print"),
-    ("rational", "The case for spending big"),
-    ("weight", "When nobody trusts the referee"),
-    ("discovery", "The betting investigations"),
-    ("empty_chair", "An Englishman takes charge"),
-    ("nervous", "The $342m-a-season TV deal"),
-    ("verdict", "So, is it out of control?"),
+    ("season", "£117 million for finishing last"),
+    ("muddy", "1992: the breakaway"),
+    ("unusual", "Why your rivals are part of your product"),
+    ("why_accept", "Why the giants agree to share"),
+    ("home_deal", "£6.7bn at home, even more overseas"),
+    ("twice_revenue", "Almost twice its nearest rivals’ revenue"),
+    ("one_leg", "At home, the TV money has stalled"),
+    ("step_further", "Premier League+ and the Singapore experiment"),
+    ("strangest", "So why are the clubs still losing money?"),
+    ("drop_sport", "The most expensive drop in sport"),
+    ("pays581", "Who pays for the rest of the game?"),
+    ("copy_it", "Why nobody can copy it"),
 ]
 
 
