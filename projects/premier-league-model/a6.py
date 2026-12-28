@@ -155,8 +155,8 @@ def _deal(c, sh, t0, frm, to, a, b, photo, name, fee, t_ph, t_go, t_fee, dx):
 # "Two of the biggest deals were Manchester City paying a reported £116 million"
 def anderson1(c, sh, t0, t1):
     bg(sh, "cork")
-    tm, tf = W(c, "Manchester", t0), W(c, "£116", t0)
-    c.item(sh, crest("mancity", 330, True), 560, 520, 1, tm - .7, "pop")
+    tf = W(c, "£116", t0)
+    c.item(sh, crest("mancity", 330, True), 560, 520, 1, t0 + .02, "pop")
     sh.add("")
     c.item(sh, rect(-330, -130, 660, 260, WHITE, 6, 10) + T("£116 MILLION", 0, 28, 78), 1320, 520, 1, tf - .15, "pop", rot=2)
 

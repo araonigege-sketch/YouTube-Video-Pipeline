@@ -187,7 +187,10 @@ Update this file whenever the owner gives new standing instructions.
   that opened on an empty page for 1–2 s. Put the first item on the page within ~0.1 s of the shot's start, whatever word it illustrates.
 - **Ep. 9, the Premier League’s business model (`projects/premier-league-model`, "The Premier League’s Business Model Is So Good It Feels Like Cheating",
   started 2026-12-26).** 254 shots, 30 pencil writings, 81 printed texts, 14 maps, frame QA 0 flags. "Premier League Plus" and "Ligue Un Plus" as said.
-  Real photos: Elliot Anderson, Morgan Rogers, Leicester’s 2016 trophy lift. Richard Masters and Kieran Maguire are shown by name only (no usable photo
-  reached; `media/wiki/masters.jpg` / `maguire.jpg` are picked up if added); IMG, NBC, TNT Sports and StarHub are plain text signs
-  (`img.svg`, `nbc.svg`, `starhub.svg` likewise). Lesson: a row of club badges must match the season being talked about (the November 2024 vote first showed
+  Real photos: Elliot Anderson, Morgan Rogers, Richard Masters (premierleague.com appointment news page), Kieran Maguire (University of Liverpool
+  staff page), Leicester’s 2016 trophy lift. Logos of IMG, NBC and
+  StarHub come from the companies’ own pages (inline SVGs in the page source, often easier than an image host); TNT Sports refuses automated visits, so it is a text sign.
+  Lesson: a row of club badges must match the season being talked about (the November 2024 vote first showed
   the 2025–26 clubs). Where a badge is missing, use the plain coloured shields.
+  **Delivered 2026-12-28** (16:22, sound 38.4 dB, no empty stretches), awaiting the owner's view. Before a render: at least 9 GB free disk (three parallel
+  parts need about 2 GB each); clear `work/mix` and old build copies first.

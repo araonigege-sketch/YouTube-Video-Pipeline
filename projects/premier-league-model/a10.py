@@ -192,7 +192,8 @@ def maguire(c, sh, t0, t1):
     bg(sh, "desk")
     tm = W(c, "Kieran", t0)
     if PH("maguire"):
-        pic(c, sh, tm - .2, "maguire", "Kieran Maguire", 960, 520, 560, 600, -2)
+        pic(c, sh, t0 + .02, "maguire", "Kieran Maguire", 620, 520, 560, 600, -2)
+        printed(c, sh, W(c, "football finance", t0) - .1, "FOOTBALL FINANCE EXPERT", 1400, 520, 44, "card")
         return
     calc = rect(-150, -220, 300, 440, INK2, 6, 22) + rect(-118, -186, 236, 90, "#DCE8D4", 5, 8) + T("£", 86, -122, 64) + "".join(rect(-112 + (k % 4) * 60, -66 + (k // 4) * 66, 46, 50, CREAM if k % 4 < 3 else MUSTARD, 4, 8) for k in range(16))
     c.item(sh, calc, 420, 540, 1.15, None, rot=-6)

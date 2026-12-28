@@ -443,6 +443,19 @@ def parachute(s=1.0, cols=(RED, WHITE), load=""):
     return f'<g transform="scale({s})">{ropes}{dome}{load}</g>'
 
 
+def flag_gb(w=180, h=120):
+    """The Union Jack on a 60 x 30 grid, drawn as plain shapes (offset red diagonals)."""
+    q = lambda pts, col: f'<polygon points="{pts}" fill="{col}"/>'
+    R_ = "#C8102E"
+    return (f'<g transform="translate({-w / 2} {-h / 2}) scale({w / 60} {h / 30})">' + q("0,0 60,0 60,30 0,30", "#1F3A7A")
+            + q("0,0 6.7,0 60,26.65 60,30 53.3,30 0,3.35", "#fff") + q("60,0 53.3,0 0,26.65 0,30 6.7,30 60,3.35", "#fff")
+            + q("30,15 60,30 60,27.76 34.47,15", R_) + q("30,15 0,0 0,2.24 25.53,15", R_)
+            + q("30,15 0,30 4.47,30 30,17.24", R_) + q("30,15 60,0 55.53,0 30,12.76", R_)
+            + q("25,0 35,0 35,10 60,10 60,20 35,20 35,30 25,30 25,20 0,20 0,10 25,10", "#fff")
+            + q("27,0 33,0 33,12 60,12 60,18 33,18 33,30 27,30 27,18 0,18 0,12 27,12", R_)
+            + f'</g><path d="M{-w / 2} {-h / 2} h{w} v{h} h{-w} Z" fill="none" {p.S} stroke-width="5"/>')
+
+
 def flag_sg(w=180, h=120):
     st = "".join(f'<circle cx="{-w * .22 + h * .13 * math.cos(a):.1f}" cy="{-h * .24 + h * .13 * math.sin(a):.1f}" r="{h * .035:.1f}" fill="{WHITE}"/>' for a in [math.radians(-90 + 72 * k) for k in range(5)])
     return rect(-w / 2, -h / 2, w, h, WHITE, 0) + rect(-w / 2, -h / 2, w, h / 2, "#D8232F", 0) + f'<circle cx="{-w * .33:.0f}" cy="{-h * .24:.0f}" r="{h * .19:.0f}" fill="{WHITE}"/><circle cx="{-w * .29:.0f}" cy="{-h * .24:.0f}" r="{h * .19:.0f}" fill="#D8232F"/>{st}' + rect(-w / 2, -h / 2, w, h, "none", 4)

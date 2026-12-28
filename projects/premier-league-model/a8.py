@@ -47,7 +47,7 @@ def launch(c, sh, t0, t1):
     printed(c, sh, W(c, "Plus,", t0) - .2, "PREMIER LEAGUE+", 1300, 370, 72, "card")
     printed(c, sh, W(c, "streaming", t0) - .1, "ITS OWN STREAMING SERVICE", 1300, 520, 44, "plain")
     if L("starhub"):
-        c.item(sh, badge("starhub", 110), 1300, 740, 1, ts - .3, "pop")
+        c.item(sh, rect(-250, -84, 500, 168, WHITE, 5, 16) + X.logo(L("starhub"), -170, 0, 130) + T("STARHUB", 60, 23, 64), 1300, 740, 1, ts - .3, "pop")
     else:
         c.item(sh, rect(-230, -66, 460, 132, "#3A8F55", 6, 16) + T("STARHUB", 0, 24, 66, WHITE), 1300, 740, 1, ts - .3, "pop")
 
@@ -213,9 +213,9 @@ def timeline(c, sh, t0, t1):
     sh.add(rect(560, 860, 1000, 10, INK, 0, 5) + "".join(rect(v - 4, 844, 8, 42, INK, 0, 3) + T(str(y), v, 940, 46) for y, v in x.items()))
     for y, n, end, t, col, tt in ((360, "NBC", 1180, t0 + .02, "#8FB0D0", t8), (620, "SKY", 1460, tb, EURO, t9)):
         if n == "NBC":
-            c.item(sh, (rect(-140, -70, 280, 140, WHITE, 5, 14) + (logo("nbc", 0, 0, 100, 240) if L("nbc") else T("NBC", 0, 26, 72))), 380, y, 1, None if y == 360 else t, "pop")
+            c.item(sh, (rect(-140, -70, 280, 140, WHITE, 5, 14) + (logo("nbc", 0, -22, 70, 200) + T("NBC", 0, 52, 40) if L("nbc") else T("NBC", 0, 26, 72))), 380, y, 1, None if y == 360 else t, "pop")
         else:
-            c.item(sh, rect(-140, -70, 280, 140, WHITE, 5, 14) + Y.flag_en(150, 96), 380, y, 1, t, "pop")
+            c.item(sh, rect(-140, -70, 280, 140, WHITE, 5, 14) + flag_gb(160, 88), 380, y, 1, t, "pop")
         k = c.uid("tl")
         w = end - 580
         dot = lambda: c.item(sh, f'<circle r="20" fill="{RED}" {p.S} stroke-width="5"/>', end, y, 1, tt - .1, "pop")
