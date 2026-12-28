@@ -1,0 +1,17 @@
+[
+    ("copy_it", "So, why can’t", [], "whoosh"),
+    ("already_have", "In many ways,", [], None),
+    ("checklist", "They sell their rights", ["Some have built"], None),
+    ("cant_copy", "What they can’t simply", [], None),
+    ("decades", "Three decades of", [], None),
+    ("audiences", "Better football attracting", [], None),
+    ("more_money", "Bigger audiences generating", [], None),
+    ("talent", "And talent that keeps", [], None),
+    ("still_leaks", "The Premier League hasn’t figured", [], None),
+    ("bad_decisions", "It hasn’t even figured", [], None),
+    ("collective_ring", "What it has built", [], None),
+    ("dream", "their competitors elsewhere", [], None),
+    ("last117", "And that is why finishing", ["can still be worth"], None),
+    ("beat_each", "Because while the clubs", [], None),
+    ("other_game", "the Premier League is playing", [], None),
+]

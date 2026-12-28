@@ -51,7 +51,7 @@ def grows(c, sh, t0, t1):
     for k, n in enumerate(("arsenal", "wolves", "chelsea", "brentford", "newcastle", "everton")):
         c.item(sh, disc(n, 100), 1240 + (k % 2) * 330, 270 + (k // 2) * 250, 1, ts - .1 + k * .28, "pop")
         if k % 2 == 0:
-            sh.add(T("v", 1405, 270 + (k // 2) * 250 + 16, 56, INK2))
+            c.item(sh, T("v", 0, 16, 56, INK2), 1405, 270 + (k // 2) * 250, 1, ts - .1 + k * .28, "pop")
     printed(c, sh, W(c, "£2.6", t0) - .05, "£2.6 BILLION MARKET", 700, 935, 50, "tag")
 
 
@@ -71,7 +71,7 @@ def sum182(c, sh, t0, t1):
     i = c.item(sh, wedge(R1, .07, MUSTARD, 20), 700, 510, 1, None)
     slide(c, i, t0 + .05, .6, 0, 0, 150, 98)
     printed(c, sh, t0 - 1, "£2.6 BILLION MARKET", 700, 935, 50, "tag")
-    pen(c, sh, W(c, "£182", t0) - .15, "£182 million", 1410, 740, 150, INK, sfx="scribble")
+    pen(c, sh, W(c, "£182", t0) - .15, "£182 million", 1505, 560, 120, INK, sfx="scribble")
 
 
 # "A smaller slice of a much bigger pie."
@@ -79,8 +79,8 @@ def bigger_pie(c, sh, t0, t1):
     bg(sh, "desk")
     tb = W(c, "much", t0)
     plate = lambda r: f'<circle r="{r}" fill="{WHITE}" {p.S} stroke-width="7"/><circle r="{r * .86:.0f}" fill="none" stroke="{INK2}" stroke-width="3" opacity=".4"/>'
-    c.item(sh, plate(260) + food_pie(200), 480, 560, 1, None)
-    c.item(sh, plate(440) + food_pie(370), 1300, 540, 1, tb - .3, "right")
+    c.item(sh, plate(260) + food_pie(200) + wedge(200, .08, BRICK, -30), 480, 560, 1, None)
+    c.item(sh, plate(440) + food_pie(370) + wedge(370, .07, BRICK, -30), 1300, 540, 1, tb - .3, "right")
 
 
 # "That’s only an illustration. But it captures the logic."
@@ -89,7 +89,7 @@ def illustration(c, sh, t0, t1):
     tb = W(c, "captures", t0)
     c.item(sh, rect(-560, -330, 1120, 660, WHITE, 6, 8) + f'<g transform="translate(-270 -20)">{_money_pie(150)}{wedge(150, .08, MUSTARD, 20)}</g><g transform="translate(230 -20)">{_money_pie(215)}{wedge(215, .07, MUSTARD, 20)}</g>', 960, 560, 1, None, rot=-1)
     printed(c, sh, W(c, "illustration.", t0) - .3, "AN ILLUSTRATION", 960, 130, 52, "pill")
-    c.item(sh, Y.p.bulb() if False else p.bulb(), 1650, 300, 1.5, tb - .1, "pop")
+    c.item(sh, p.bulb(), 1705, 290, 1.0, tb - .1, "pop")
 
 
 # "And we should be clear about two things."
@@ -98,7 +98,7 @@ def two_things(c, sh, t0, t1):
     h = char(c, sh, 560, 1000, 1.5, HOST, 1, "rest", "smile", t0, t1, 9)
     h.pose(t0 + .3, "present")
     for k in range(2):
-        c.item(sh, f'<circle r="120" fill="{INK2}" {p.S}/>' + T(str(k + 1), 0, 46, 130, WHITE), 1130 + k * 340, 480, 1, W(c, "two", t0) - .1 + k * .3, "pop")
+        c.item(sh, f'<circle r="120" fill="{INK2}" {p.S}/>' + T(str(k + 1), 0, 46, 130, WHITE), 1130 + k * 340, 480, 1, t0 + .45 + k * .4, "pop")
 
 
 # "The Premier League didn’t invent collective selling." / "Other leagues do it too."
@@ -115,13 +115,20 @@ def others_too(c, sh, t0, t1):
 
 # "And the biggest English clubs still have huge advantages of their own, from stadiums to sponsorship to the Champions League."
 def advantages(c, sh, t0, t1):
+    bg(sh, "sky")
+    c.item(sh, stad(1000), 960, 900, 1, None)
+    for k, n in enumerate(("liverpool", "manutd", "arsenal")):
+        c.item(sh, crest(n, 150, True), 600 + k * 360, 180, 1, t0 + .02 + k * .5, "pop")
+    for k in range(9):
+        c.item(sh, bundle(2, 90), 560 + k * 100, 1010, 1, t0 + 1.7 + k * .09, "up")
+
+
+# "from stadiums to sponsorship to the Champions League."
+def advantages2(c, sh, t0, t1):
     bg(sh)
-    c.item(sh, crest("manutd", 210), 960, 210, 1, None)
-    c.item(sh, crest("liverpool", 200), 640, 210, 1, t0 + .4, "pop")
-    c.item(sh, crest("arsenal", 200), 1280, 210, 1, t0 + .7, "pop")
-    c.item(sh, stad(500), 400, 860, 1, W(c, "stadiums", t0) - .15, "up")
-    c.item(sh, shirt(RED, rect(-40, -30, 80, 44, WHITE, 4, 5) + T("£", 0, 6, 38), 1.75), 960, 700, 1, W(c, "sponsorship", t0) - .15, "up")
-    c.item(sh, badge("ucl", 250), 1510, 720, 1, W(c, "Champions", t0) - .15, "up")
+    c.item(sh, stad(500), 400, 760, 1, None)
+    c.item(sh, shirt(RED, rect(-40, -30, 80, 44, WHITE, 4, 5) + T("£", 0, 6, 38), 1.9), 960, 560, 1, W(c, "sponsorship", t0) - .15, "up")
+    c.item(sh, badge("ucl", 260), 1510, 560, 1, W(c, "Champions", t0) - .15, "up")
 
 
 HS = (560, 430, 330, 300, 280)
@@ -147,7 +154,7 @@ def floor(c, sh, t0, t1):
 
 # "And that floor becomes much more powerful when you start selling English football" / "to the rest of the world."
 def to_world(c, sh, t0, t1):
-    dst = ("new_york", "sao", "lagos", "cape", "dubai", "mumbai", "singapore", "tokyo")
+    dst = ("new_york", "sao", "lagos", "cape", "mumbai", "singapore", "tokyo")
     g = world_map(c, sh, None, [("london", d) for d in dst], ((-125, 60), (165, -40)))
     ts = W(c, "start", t0)
     x, y = g["points"]["london"]

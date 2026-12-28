@@ -9,6 +9,7 @@ shots:
   - {at: "Wolverhampton Wanderers finished", scene: wolves_last, cam: none}
   - {at: "Their reward was", scene: reward117, cam: pull}
   - {at: "No trophy.", scene: none_of_it, cam: none}
+  - {at: "Not even another", scene: none_of_it, cam: push}
   - {at: "Meanwhile, Arsenal won", scene: champions, cam: push, sfx: whoosh}
   - {at: "In other words,", scene: sixty, cam: none}
   - {at: "received nearly 60%", scene: sixty, cam: push}
@@ -16,9 +17,11 @@ shots:
   - {at: "Why would you agree", scene: why_agree, cam: none}
   - {at: "to spend on footballers", scene: beat_you, cam: push}
   - {at: "Well, buried inside", scene: buried, cam: none, sfx: whoosh}
+  - {at: "is one of the", scene: buried, cam: push}
   - {at: "The Premier League has built", scene: richer, cam: none}
   - {at: "can actually make you", scene: richer, cam: push}
   - {at: "And in August 2026,", scene: august, cam: none}
+  - {at: "towards making that", scene: august, cam: push}
   - {at: "To understand how,", scene: nineties, cam: push}
   - {at: "English football then", scene: muddy, cam: none, sfx: whoosh}
   - {at: "Many grounds were", scene: old_ground, cam: pull}
@@ -58,6 +61,7 @@ shots:
   - {at: "but the gap between", scene: capped2, cam: none}
   - {at: "And central commercial", scene: commercial, cam: push}
   - {at: "In the twenty twenty-five to twenty-six season, the league distributed", scene: three14, cam: none}
+  - {at: "the league distributed", scene: three14, cam: push}
   - {at: "Every club received", scene: equal996, cam: pull}
   - {at: "The gap between the highest", scene: gap169, cam: none}
   - {at: "For comparison, in", scene: to_spain, cam: push}
@@ -75,51 +79,183 @@ shots:
   - {at: "And we should be clear", scene: two_things, cam: none}
   - {at: "The Premier League didn’t", scene: others_too, cam: push}
   - {at: "And the biggest English", scene: advantages, cam: none}
-  - {at: "from stadiums to", scene: advantages, cam: push}
-  - {at: "The Premier League hasn’t created", scene: no_equality, cam: pull}
-  - {at: "What it has created", scene: floor, cam: none}
-  - {at: "And that floor becomes", scene: to_world, cam: push}
-  - {at: "At home, the current", scene: home_deal, cam: none, sfx: whoosh}
-  - {at: "is worth £6.7", scene: deal67, cam: pull}
-  - {at: "That’s about £1.7", scene: yearly17, cam: none}
-  - {at: "The reason broadcasters", scene: reason, cam: push}
-  - {at: "A film or a series", scene: weekend, cam: none}
-  - {at: "Football creates appointments,", scene: nine_months, cam: pull}
-  - {at: "A supporter has a", scene: keeps_paying, cam: none}
-  - {at: "For a broadcaster, few", scene: customers, cam: push}
-  - {at: "But the real transformation", scene: overseas, cam: none, sfx: whoosh}
+  - {at: "from stadiums to", scene: advantages2, cam: pull}
+  - {at: "The Premier League hasn’t created", scene: no_equality, cam: none}
+  - {at: "What it has created", scene: floor, cam: push}
+  - {at: "And that floor becomes", scene: to_world, cam: none}
+  - {at: "when you start selling", scene: to_world, cam: push}
+  - {at: "At home, the current", scene: home_deal, cam: pull, sfx: whoosh}
+  - {at: "is worth £6.7", scene: deal67, cam: none}
+  - {at: "That’s about £1.7", scene: yearly17, cam: push}
+  - {at: "The reason broadcasters", scene: reason, cam: none}
+  - {at: "A film or a series", scene: weekend, cam: pull}
+  - {at: "Football creates appointments,", scene: nine_months, cam: none}
+  - {at: "A supporter has a", scene: keeps_paying, cam: push}
+  - {at: "For a broadcaster, few", scene: customers, cam: none}
+  - {at: "But the real transformation", scene: overseas, cam: pull, sfx: whoosh}
   - {at: "The Premier League’s international", scene: intl_more, cam: none}
   - {at: "estimated at more", scene: intl_more, cam: push}
-  - {at: "There are several reasons", scene: travels, cam: none}
-  - {at: "English is one of", scene: language, cam: push}
-  - {at: "Its clubs built", scene: fan_bases, cam: none}
-  - {at: "Its kick-off times", scene: kick_off, cam: pull}
-  - {at: "Its players come from", scene: players_world, cam: none}
-  - {at: "And the league has spent", scene: produced, cam: push}
-  - {at: "None of those reasons", scene: reinforce, cam: none}
+  - {at: "There are several reasons", scene: travels, cam: push}
+  - {at: "English is one of", scene: language, cam: none}
+  - {at: "Its clubs built", scene: fan_bases, cam: pull}
+  - {at: "Its kick-off times", scene: kick_off, cam: none}
+  - {at: "Its players come from", scene: players_world, cam: push}
+  - {at: "And the league has spent", scene: produced, cam: none}
+  - {at: "None of those reasons", scene: reinforce, cam: pull}
   - {at: "By the twenty twenty-four", scene: twice_revenue, cam: none, sfx: whoosh}
   - {at: "almost twice as much revenue", scene: twice_revenue, cam: push}
-  - {at: "But you can see", scene: look_clubs, cam: none}
-  - {at: "In Deloitte’s 2026", scene: top_four, cam: push}
+  - {at: "But you can see", scene: look_clubs, cam: push}
+  - {at: "In Deloitte’s 2026", scene: top_four, cam: none}
+  - {at: "not a single English", scene: top_four, cam: push}
   - {at: "Real Madrid, Barcelona, Bayern", scene: the_four, cam: none}
-  - {at: "Yet nine of the", scene: nine_of20, cam: pull}
-  - {at: "Expand that list", scene: half_of30, cam: none}
-  - {at: "That tells you", scene: important, cam: push}
-  - {at: "The Premier League’s greatest", scene: giants, cam: none}
-  - {at: "It’s the financial strength", scene: beneath, cam: pull}
-  - {at: "And that depth", scene: shop_window, cam: none}
+  - {at: "all finished ahead", scene: the_four, cam: push}
+  - {at: "Yet nine of the", scene: nine_of20, cam: none}
+  - {at: "Expand that list", scene: half_of30, cam: push}
+  - {at: "That tells you", scene: important, cam: none}
+  - {at: "The Premier League’s greatest", scene: giants, cam: pull}
+  - {at: "It’s the financial strength", scene: beneath, cam: none}
+  - {at: "And that depth", scene: shop_window, cam: push}
   - {at: "In the summer of 2026, Premier", scene: summer346, cam: none}
   - {at: "billion on transfer", scene: summer346, cam: push}
-  - {at: "Two of the biggest", scene: anderson1, cam: none}
-  - {at: "for Elliot Anderson", scene: anderson2, cam: pull}
-  - {at: "and Chelsea paying", scene: rogers1, cam: none}
-  - {at: "for Morgan Rogers", scene: rogers2, cam: push}
-  - {at: "Notice who received", scene: who_received, cam: none}
+  - {at: "Two of the biggest", scene: anderson1, cam: pull}
+  - {at: "for Elliot Anderson", scene: anderson2, cam: none}
+  - {at: "and Chelsea paying", scene: rogers1, cam: push}
+  - {at: "for Morgan Rogers", scene: rogers2, cam: none}
+  - {at: "Notice who received", scene: who_received, cam: pull}
   - {at: "In the summer of 2026, more", scene: third, cam: none}
   - {at: "took place between English", scene: third, cam: push}
-  - {at: "Money that one club", scene: passes_on, cam: none}
+  - {at: "Money that one club", scene: passes_on, cam: push}
   - {at: "That creates a cycle.", scene: cycle, cam: none}
   - {at: "Better players make", scene: cycle, cam: push}
   - {at: "A more appealing league", scene: cycle, cam: pull}
-  - {at: "Other leagues aren’t", scene: against_money, cam: none}
-  - {at: "They’re competing against", scene: against_team, cam: pull}
+  - {at: "Other leagues aren’t", scene: against_money, cam: pull}
+  - {at: "They’re competing against", scene: against_team, cam: none}
+  - {at: "But there’s one problem", scene: one_leg, cam: push, sfx: whoosh}
+  - {at: "Much of your income", scene: needs_buyer, cam: none}
+  - {at: "And look closely", scene: look_deal, cam: pull}
+  - {at: "From 2025, the number", scene: matches270, cam: none}
+  - {at: "increased from around", scene: matches270, cam: push}
+  - {at: "Yet the annual value", scene: barely, cam: none}
+  - {at: "rising from roughly", scene: barely, cam: push}
+  - {at: "to £1.67", scene: barely, cam: pull}
+  - {at: "In fact, the live", scene: deal2015, cam: none}
+  - {at: "was already worth", scene: already17, cam: pull}
+  - {at: "A decade later,", scene: more_for_same, cam: none}
+  - {at: "without generating much", scene: more_for_same, cam: push}
+  - {at: "So it has started", scene: building, cam: push}
+  - {at: "For around 20 years,", scene: img20, cam: none}
+  - {at: "in partnership with", scene: img20, cam: push}
+  - {at: "In November 2024,", scene: voted, cam: pull}
+  - {at: "to bring international", scene: in_house, cam: none}
+  - {at: "The result is Premier", scene: studios, cam: push}
+  - {at: "The league already owned", scene: owned, cam: none}
+  - {at: "Now it has greater", scene: control, cam: pull}
+  - {at: "And on 12 August 2026,", scene: step_further, cam: none, sfx: whoosh}
+  - {at: "In Singapore,", scene: singapore, cam: push}
+  - {at: "its own streaming service,", scene: launch, cam: none}
+  - {at: "built with its local", scene: launch, cam: push}
+  - {at: "Fans can watch all", scene: all380, cam: none}
+  - {at: "with replays, documentaries", scene: all380, cam: push}
+  - {at: "They can pay for", scene: passes, cam: none}
+  - {at: "For the first time,", scene: direct, cam: none}
+  - {at: "is operating its own", scene: direct, cam: push}
+  - {at: "That matters because,", scene: middleman, cam: none}
+  - {at: "managed the commercial", scene: middleman, cam: push}
+  - {at: "They know who subscribes,", scene: they_know, cam: pull}
+  - {at: "Running its own service", scene: learns, cam: none}
+  - {at: "The chief executive,", scene: masters, cam: push}
+  - {at: "the league is looking", scene: replicated, cam: none}
+  - {at: "There’s a revealing", scene: comparison, cam: pull}
+  - {at: "France launched its", scene: france, cam: none}
+  - {at: "but only after", scene: collapsed, cam: push}
+  - {at: "It was a rescue.", scene: rescue, cam: none}
+  - {at: "The Premier League is experimenting", scene: experiment, cam: pull}
+  - {at: "And timing matters.", scene: timing, cam: none}
+  - {at: "The NBC deal", scene: timeline, cam: none}
+  - {at: "The British deal", scene: timeline, cam: push}
+  - {at: "The clever part is", scene: no_replace, cam: none}
+  - {at: "for this experiment to", scene: no_replace, cam: push}
+  - {at: "It just needs to", scene: alternative, cam: pull}
+  - {at: "Of course, there are", scene: risks, cam: none}
+  - {at: "A streaming business brings", scene: three_costs, cam: none}
+  - {at: "and the expense of", scene: three_costs, cam: push}
+  - {at: "A conventional broadcast", scene: guaranteed, cam: none}
+  - {at: "There’s no evidence yet", scene: no_evidence, cam: none}
+  - {at: "than the deals it", scene: no_evidence, cam: push}
+  - {at: "By the way, if", scene: cta, cam: none}
+  - {at: "consider subscribing to", scene: cta, cam: push}
+  - {at: "Most of football’s", scene: before_kickoff, cam: push}
+  - {at: "And perhaps the strangest", scene: strangest, cam: none, sfx: whoosh}
+  - {at: "is that, despite", scene: strangest, cam: push}
+  - {at: "many of the clubs inside", scene: losing, cam: pull}
+  - {at: "In the twenty twenty-four to twenty-five season, Premier League clubs earned", scene: earned68, cam: none}
+  - {at: "earned a record", scene: earned68, cam: push}
+  - {at: "They spent £4.4", scene: wages44, cam: push}
+  - {at: "Together, they lost", scene: lost948, cam: none}
+  - {at: "And their combined", scene: debt36, cam: pull}
+  - {at: "The Premier League can be", scene: leaky, cam: none}
+  - {at: "without making those", scene: leaky, cam: push}
+  - {at: "Part of the reason", scene: bidders, cam: push}
+  - {at: "When clubs receive", scene: pressure, cam: none}
+  - {at: "But there are only", scene: only_so_many, cam: pull}
+  - {at: "So the price of", scene: price_up, cam: none}
+  - {at: "A lot of the money", scene: ends_up, cam: none}
+  - {at: "ends up with players,", scene: ends_up, cam: push}
+  - {at: "From the twenty twenty-six", scene: framework, cam: none}
+  - {at: "with an 85%", scene: squad85, cam: none}
+  - {at: "linked to football", scene: squad85, cam: push}
+  - {at: "Clubs competing in Europe", scene: uefa70, cam: none}
+  - {at: "And the same system", scene: drop_sport, cam: push, sfx: whoosh}
+  - {at: "In the twenty twenty-four to twenty-five season, the 24", scene: champ24, cam: none}
+  - {at: "earned £942", scene: champ24, cam: push}
+  - {at: "That’s an average", scene: avg39, cam: pull}
+  - {at: "Wolves’ central payment", scene: three_times, cam: none}
+  - {at: "Championship wages", scene: swallowed96, cam: push}
+  - {at: "Only three clubs", scene: only3, cam: none}
+  - {at: "To soften the fall,", scene: chutes, cam: pull}
+  - {at: "But those payments", scene: gap_inside, cam: none}
+  - {at: "A ten-year study", scene: study, cam: push}
+  - {at: "that Championship clubs", scene: rev28, cam: none}
+  - {at: "2.8 times as", scene: rev28, cam: push}
+  - {at: "and were more than four", scene: promo4, cam: pull}
+  - {at: "Now look at Leicester", scene: look_leicester, cam: none}
+  - {at: "In 2016, Leicester", scene: won2016, cam: push}
+  - {at: "Ten years later,", scene: two_falls, cam: none}
+  - {at: "Yet they were still", scene: still35, cam: none}
+  - {at: "in Premier League parachute", scene: still35, cam: push}
+  - {at: "The extraordinary thing?", scene: extraordinary, cam: none}
+  - {at: "According to football finance", scene: maguire, cam: push}
+  - {at: "Leicester had already", scene: borrowed, cam: none}
+  - {at: "He estimated that", scene: fresh2, cam: none}
+  - {at: "in fresh broadcasting", scene: fresh2, cam: push}
+  - {at: "The financial cushion", scene: cushion, cam: none}
+  - {at: "had effectively been", scene: cushion_gone, cam: push}
+  - {at: "The Premier League does", scene: pays581, cam: none, sfx: whoosh}
+  - {at: "It says it distributed", scene: pays581b, cam: none}
+  - {at: "and to community", scene: pays581b, cam: push}
+  - {at: "But a new long-term", scene: no_deal, cam: none}
+  - {at: "The Premier League’s ten-year", scene: offer, cam: none}
+  - {at: "was considered inadequate", scene: offer, cam: push}
+  - {at: "And England’s new", scene: regulator, cam: none}
+  - {at: "under certain conditions", scene: regulator, cam: push}
+  - {at: "Inside the Premier League,", scene: inside, cam: pull}
+  - {at: "Outside the Premier League,", scene: outside, cam: none}
+  - {at: "can create enormous", scene: outside, cam: push}
+  - {at: "The system designed", scene: distort, cam: push}
+  - {at: "So, why can’t", scene: copy_it, cam: none, sfx: whoosh}
+  - {at: "In many ways,", scene: already_have, cam: pull}
+  - {at: "They sell their rights", scene: checklist, cam: none}
+  - {at: "Some have built", scene: checklist, cam: push}
+  - {at: "What they can’t simply", scene: cant_copy, cam: push}
+  - {at: "Three decades of", scene: decades, cam: none}
+  - {at: "Better football attracting", scene: audiences, cam: pull}
+  - {at: "Bigger audiences generating", scene: more_money, cam: none}
+  - {at: "And talent that keeps", scene: talent, cam: push}
+  - {at: "The Premier League hasn’t figured", scene: still_leaks, cam: none}
+  - {at: "It hasn’t even figured", scene: bad_decisions, cam: pull}
+  - {at: "What it has built", scene: collective_ring, cam: none}
+  - {at: "their competitors elsewhere", scene: dream, cam: push}
+  - {at: "And that is why finishing", scene: last117, cam: none}
+  - {at: "can still be worth", scene: last117, cam: push}
+  - {at: "Because while the clubs", scene: beat_each, cam: pull}
+  - {at: "the Premier League is playing", scene: other_game, cam: none}

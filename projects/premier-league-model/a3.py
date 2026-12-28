@@ -182,7 +182,7 @@ def equal996(c, sh, t0, t1):
     for k, n in enumerate(PL20):
         x, y = 240 + (k % 10) * 160, 330 + (k // 10) * 420
         c.item(sh, disc(n, 96), x, y, 1, None)
-        c.item(sh, bundle(3, 116), x, y + 178, 1, t0 + .3 + k * .05, "up")
+        c.item(sh, bundle(3, 116), x, y + 178, 1, t0 + .3 + k * .15, "up")
     printed(c, sh, W(c, "£99.6", t0) - .05, "£99.6 MILLION EACH", 960, 150, 60, "card")
 
 

@@ -83,6 +83,7 @@ def customers(c, sh, t0, t1):
         left = k < 2
         ch = char(c, sh, (-160 - k * 170) if left else (2080 + (k - 2) * 170), 1000, 1.25, lk, 1 if left else -1, "rest", "smile", t0, t1, 4 + k)
         ch.walk(t0 + .15 + k * .1, tw + .5 + k * .1, (470, 230, 1450, 1690)[k])
+        c.item(sh, coin(38), (470, 230, 1450, 1690)[k], 330, 1, W(c, "keeping", t0) - .1 + k * .14, "drop")
 
 
 # "But the real transformation has happened overseas."
@@ -101,10 +102,10 @@ def intl_more(c, sh, t0, t1):
     tm, te = W(c, "more than its", t0), W(c, "£2", t0)
     sh.add(rect(330, 880, 1260, 14, INK, 0, 7))
     c.item(sh, bundle(14, 280), 640, 880, 1, None)
-    printed(c, sh, t0 + .1, "AT HOME", 640, 955, 46, "tag")
+    printed(c, sh, W(c, "domestic", t0) - .1, "AT HOME", 640, 955, 46, "tag")
     c.item(sh, bundle(17, 280), 1280, 880, 1, W(c, "international", t0) - .1, "up")
     printed(c, sh, W(c, "international", t0) + .2, "OVERSEAS", 1280, 955, 46, "tag")
-    pen(c, sh, te - .15, "over £2 billion", 1280, 350, 140, INK, sfx="scribble")
+    pen(c, sh, te - .15, "over £2 billion", 1190, 340, 140, INK, sfx="scribble")
 
 
 # "There are several reasons English football travels so well."
@@ -125,7 +126,7 @@ def language(c, sh, t0, t1):
         x = 330 + k * 420
         ch = char(c, sh, x, 1010, 1.25, lk, 0, "rest", "smile", t0, t1, k)
         ch.mouth(t0 + .15 + k * .5, "open")
-        c.item(sh, bub, x + 60, 330, 1, t0 + .02 + k * .5, "pop")
+        c.item(sh, bub, x + 60, 290, 1, t0 + .02 + k * .5, "pop")
 
 
 # "Its clubs built international fan bases decades ago."

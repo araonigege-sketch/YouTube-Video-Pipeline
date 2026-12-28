@@ -14,7 +14,7 @@
     ("capped", "Since 2019, part", [], None),
     ("capped2", "but the gap between", [], None),
     ("commercial", "And central commercial", [], None),
-    ("three14", "In the twenty twenty-five to twenty-six season, the league distributed", [], None),
+    ("three14", "In the twenty twenty-five to twenty-six season, the league distributed", ["the league distributed"], None),
     ("equal996", "Every club received", [], None),
     ("gap169", "The gap between the highest", [], None),
     ("to_spain", "For comparison, in", [], None),

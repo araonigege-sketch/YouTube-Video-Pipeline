@@ -1,0 +1,10 @@
+[
+    ("pays581", "The Premier League does", [], "whoosh"),
+    ("pays581b", "It says it distributed", ["and to community"], None),
+    ("no_deal", "But a new long-term", [], None),
+    ("offer", "The Premier League’s ten-year", ["was considered inadequate"], None),
+    ("regulator", "And England’s new", ["under certain conditions"], None),
+    ("inside", "Inside the Premier League,", [], None),
+    ("outside", "Outside the Premier League,", ["can create enormous"], None),
+    ("distort", "The system designed", [], None),
+]

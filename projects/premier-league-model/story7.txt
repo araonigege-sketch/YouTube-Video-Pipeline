@@ -1,0 +1,17 @@
+[
+    ("one_leg", "But there’s one problem", [], "whoosh"),
+    ("needs_buyer", "Much of your income", [], None),
+    ("look_deal", "And look closely", [], None),
+    ("matches270", "From 2025, the number", ["increased from around"], None),
+    ("barely", "Yet the annual value", ["rising from roughly", "to £1.67"], None),
+    ("deal2015", "In fact, the live", [], None),
+    ("already17", "was already worth", [], None),
+    ("more_for_same", "A decade later,", ["without generating much"], None),
+    ("building", "So it has started", [], None),
+    ("img20", "For around 20 years,", ["in partnership with"], None),
+    ("voted", "In November 2024,", [], None),
+    ("in_house", "to bring international", [], None),
+    ("studios", "The result is Premier", [], None),
+    ("owned", "The league already owned", [], None),
+    ("control", "Now it has greater", [], None),
+]

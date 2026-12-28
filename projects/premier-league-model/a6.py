@@ -39,7 +39,7 @@ def top_four(c, sh, t0, t1):
     bg(sh, "desk")
     tn = W(c, "not a single", t0)
     c.item(sh, _league_sheet(), 960, 540, 1, None)
-    printed(c, sh, W(c, "Money", t0) - .1, "MONEY LEAGUE 2026", 300, 160, 44, "card")
+    printed(c, sh, W(c, "Money", t0) - .1, "MONEY LEAGUE 2026", 960, 953, 40, "tag")
     c.item(sh, Y.flag_en(230, 146), 1680, 540, 1, tn - .1, "right", rot=3)
     for k in range(4):
         c.item(sh, cross(52), 960 + 60, 330 + k * 165, 1, W(c, "top four.", t0) - .6 + k * .14, "pop")
@@ -49,38 +49,42 @@ def top_four(c, sh, t0, t1):
 def the_four(c, sh, t0, t1):
     bg(sh, "desk")
     c.item(sh, _league_sheet(), 960, 540, 1, None)
+    printed(c, sh, t0 - 1, "MONEY LEAGUE 2026", 960, 953, 40, "tag")
     for k, (n, w, nm) in enumerate((("realmadrid", "Real", "REAL MADRID"), ("barcelona", "Barcelona,", "BARCELONA"), ("bayern", "Bayern", "BAYERN MUNICH"), ("psg", "Paris", "PARIS SAINT-GERMAIN"))):
         c.item(sh, crest(n, 104) .replace("<g", "<g", 1), 760, 330 + k * 165, 1, None if k == 0 else W(c, w, t0) - .15, "pop")
         c.item(sh, T(nm, 0, 15, 42, INK, anchor="start"), 850, 330 + k * 165, 1, None if k == 0 else W(c, w, t0) - .1, "fade")
 
 
-def _slots(c, sh, n, lit, cols, x0, y0, d, r, t, t_from=0, gap=.09):
-    for k in range(n):
-        x, y = x0 + (k % cols) * d, y0 + (k // cols) * d
-        if k >= t_from:
-            c.item(sh, f'<circle r="{r}" fill="#D8CDB2" {p.S} stroke-width="4"/>', x, y, 1, t[0] if t_from else None, "pop")
-        else:
-            sh.add(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#D8CDB2" {p.S} stroke-width="4"/>')
+def _flag_disc(c, sh, r):
     ck = c.uid("ck")
     sh.add(f'<clipPath id="{ck}"><circle r="{r}"/></clipPath>')
-    for q, k in enumerate(lit):
-        x, y = x0 + (k % cols) * d, y0 + (k // cols) * d
-        c.item(sh, f'<g clip-path="url(#{ck})">{Y.flag_en(r * 3.1, r * 2.1)}</g><circle r="{r}" fill="none" {p.S} stroke-width="5"/>', x, y, 1, None if q < t[2] else t[1] + (q - t[2]) * gap, "pop")
+    return f'<g clip-path="url(#{ck})">{Y.flag_en(r * 3.1, r * 2.1)}</g><circle r="{r}" fill="none" {p.S} stroke-width="5"/>'
 
 
-# "Yet nine of the top 20 clubs were English."
+GREYD = lambda r: f'<circle r="{r}" fill="#D8CDB2" {p.S} stroke-width="4"/>'
+
+
+# "Yet nine of the top 20 clubs were English."   (two groups, not a ranking)
 def nine_of20(c, sh, t0, t1):
     bg(sh)
-    _slots(c, sh, 20, range(9), 5, 300, 270, 180, 72, (None, W(c, "nine", t0) - .2, 0))
-    pen(c, sh, W(c, "top 20", t0) - .15, "9 of 20", 1480, 580, 170, INK, sfx="scribble")
+    f = _flag_disc(c, sh, 62)
+    tn = W(c, "nine", t0)
+    for k in range(11):
+        c.item(sh, GREYD(62), 720 + (k % 4) * 145, 395 + (k // 4) * 145, 1, None)
+    for k in range(9):
+        c.item(sh, f, 200 + (k % 3) * 145, 395 + (k // 3) * 145, 1, None if k == 0 else tn - .2 + k * .07, "pop")
+    pen(c, sh, W(c, "top 20", t0) - .15, "9 of 20", 1545, 575, 160, INK, sfx="scribble")
 
 
 # "Expand that list to 30, and the Premier League accounted for half of them."
 def half_of30(c, sh, t0, t1):
     bg(sh)
-    te = W(c, "30,", t0)
-    _slots(c, sh, 30, range(15), 10, 195, 330, 170, 68, (te - .3, W(c, "accounted", t0) - .3, 9), 20)
-    printed(c, sh, W(c, "half", t0) - .05, "HALF OF THE TOP 30", 960, 905, 58, "tag")
+    f = _flag_disc(c, sh, 62)
+    te, th = W(c, "30,", t0), W(c, "accounted", t0)
+    for k in range(15):
+        c.item(sh, GREYD(62), 1070 + (k % 5) * 150, 340 + (k // 5) * 150, 1, None if k < 11 else te - .3 + (k - 11) * .1, "pop")
+        c.item(sh, f, 250 + (k % 5) * 150, 340 + (k // 5) * 150, 1, None if k < 9 else th - .3 + (k - 9) * .1, "pop")
+    printed(c, sh, W(c, "half", t0) - .05, "HALF OF THE TOP 30", 960, 860, 58, "tag")
 
 
 # "That tells you something important."
@@ -96,9 +100,9 @@ BENEATH = ("brighton", "bournemouth", "brentford", "palace", "fulham")
 # "The Premier League’s greatest advantage isn’t necessarily the size of its giants."
 def giants(c, sh, t0, t1):
     bg(sh, "sky")
-    c.item(sh, stad(980), 960, 890, 1, None)
+    c.item(sh, stad(900), 960, 900, 1, None)
     for k, n in enumerate(("manutd", "liverpool", "arsenal")):
-        c.item(sh, crest(n, 200, True), 560 + k * 400, 250, 1, W(c, "giants.", t0) - 1.2 + k * .2, "drop")
+        c.item(sh, crest(n, 150, True), 600 + k * 360, 180, 1, W(c, "giants.", t0) - 1.2 + k * .2, "drop")
 
 
 # "It’s the financial strength of the clubs beneath them."
@@ -119,9 +123,9 @@ def shop_window(c, sh, t0, t1):
     a = char(c, sh, 250, 1010, 1.2, SMALL, 1, "rest", "smile", t0, t1, 1)
     b = char(c, sh, 1670, 1010, 1.2, SMALL2, -1, "rest", "smile", t0, t1, 2)
     a.pose(t0 + .5, "point")
-    b.pose(t0 + .9, "point")
+    b.pose(t0 + .9, "pointL")
     for k in range(4):
-        c.item(sh, f'<g transform="scale(.8)">{Y.price_tag("£")}</g>', 625 + k * 230, 660, 1, W(c, "transfer", t0) - .4 + k * .15, "pop")
+        c.item(sh, f'<g transform="scale(.8)">{Y.price_tag("£")}</g>', 625 + k * 230, 690, 1, W(c, "transfer", t0) - .4 + k * .15, "pop")
 
 
 # "In the summer of 2026, Premier League clubs spent around £3.46 billion on transfer fees," / "another record."

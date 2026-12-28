@@ -1,8 +1,8 @@
 [
     ("twice_revenue", "By the twenty twenty-four", ["almost twice as much revenue"], "whoosh"),
     ("look_clubs", "But you can see", [], None),
-    ("top_four", "In Deloitte’s 2026", [], None),
-    ("the_four", "Real Madrid, Barcelona, Bayern", [], None),
+    ("top_four", "In Deloitte’s 2026", ["not a single English"], None),
+    ("the_four", "Real Madrid, Barcelona, Bayern", ["all finished ahead"], None),
     ("nine_of20", "Yet nine of the", [], None),
     ("half_of30", "Expand that list", [], None),
     ("important", "That tells you", [], None),

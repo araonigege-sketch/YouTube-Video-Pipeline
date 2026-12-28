@@ -7,7 +7,7 @@ import places as PL
 def season(c, sh, t0, t1):
     bg(sh)
     c.item(sh, pl_badge(190, False), 960, 190, 1, None)
-    grid(c, sh, PL20, 195, 520, 10, 170, 230, t0 + .02, .04, lambda n: disc(n, 100))
+    grid(c, sh, PL20, 195, 520, 10, 170, 230, t0 + .02, .11, lambda n: disc(n, 100))
     printed(c, sh, t0 + .3, "2025–26", 1560, 190, 52, "pill")
 
 
@@ -19,8 +19,11 @@ def wolves_last(c, sh, t0, t1):
     s_ = rect(-450, -470, 900, 940, WHITE, 6, 6) + f'<g transform="translate(0 -380)">{pl_badge(120, False)}</g>'
     for k, n in enumerate((16, 17, 18, 19, 20)):
         y = -240 + k * 140
-        s_ += T(str(n), -365, y + 22, 58, INK2) + (rect(-270, y - 13, 470 - k * 22, 26, INK2, 0, 13, .28) if n != 20 else "")
+        s_ += T(str(n), -365, y + 22, 58, INK2)
     c.item(sh, s_, 960, 540, 1, None)
+    for k in range(4):
+        w_ = 470 - k * 22
+        c.item(sh, rect(-w_ / 2, -13, w_, 26, INK2, 0, 13, .28), 960 - 270 + w_ / 2, 540 - 240 + k * 140, 1, t0 + .15 + k * .5, "left")
     i = c.item(sh, rect(-420, -60, 840, 120, GOLD, 5, 12) + T("20", -335, 22, 62) + f'<g transform="translate(-190 0)">{mini("wolves", 96)}</g>' + T("WOLVES", 90, 19, 54), 960, 860, 1, None)
     slide(c, i, t0 + .35, tl - t0 - .2, 0, -560, 0, 0, ease="power1.inOut")
 
@@ -29,7 +32,7 @@ def wolves_last(c, sh, t0, t1):
 def reward117(c, sh, t0, t1):
     bg(sh, "desk")
     cheque(c, sh, t0, "WOLVES", "£117 m", 960, 500, 1.4, "", "PREMIER LEAGUE", None, "up")
-    pen(c, sh, W(c, "£117", t0) - .1, "£117 million", 960, 930, 150, CREAM, sfx="scribble")
+    pen(c, sh, W(c, "£117", t0) - .1, "£117 million", 960, 958, 150, CREAM, sfx="scribble")
 
 
 # "No trophy. No European qualification. Not even another season in the competition."
@@ -59,6 +62,8 @@ def sixty(c, sh, t0, t1):
     sh.add(rect(330, 900, 1260, 14, INK, 0, 7))
     solid(c, sh, 640, 900, 320, 325, GOLD, None, inner=f'<g transform="translate(0 -160)">{mini("wolves", 130)}</g>')
     solid(c, sh, 1280, 900, 320, 550, RED, W(c, "competition", t0) + .1 if t0 < tr else None, inner=f'<g transform="translate(0 -270)">{disc("arsenal", 150)}</g>')
+    printed(c, sh, t0 + .3, "£117 MILLION", 640, 970, 46, "tag")
+    printed(c, sh, W(c, "champions.", t0) - .1, "£198 MILLION", 1280, 970, 46, "tag")
     pen(c, sh, W(c, "nearly", t0), "nearly 60%", 640, 470, 120, INK, sfx="scribble")
 
 
@@ -106,6 +111,7 @@ def buried(c, sh, t0, t1):
     s_, ys = big_sheet(760, 900, 11)
     c.item(sh, s_, 960, 540, 1, None)
     c.item(sh, rect(-320, -26, 640, 52, MUSTARD, 0, 10, .8) + rect(-304, -8, 608, 16, INK, 0, 8, .6), 960, 540 + ys[6], 1, tc - .1, "fade")
+    c.item(sh, f'<circle r="58" fill="{PURPLE}" {p.S}/><circle r="42" fill="none" stroke="{WHITE}" stroke-width="4"/>', 1230, 905, 1, tc + 1.7, "stamp")
     m = c.item(sh, p.magnifier(130), 1130, 540 + ys[6] - 10, 1, None)
     slide(c, m, t0 + .1, tc - t0, 560, -330, 0, 0)
 
