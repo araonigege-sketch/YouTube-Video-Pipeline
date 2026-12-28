@@ -34,8 +34,8 @@ shots:
   - {at: "You order something online", src: "broll/pe6667073.mp4", from: 2.0, move: "none"}
   - {at: "turns up a day", src: "pd/yt_hGbdNVcdj4s.mp4", crop: [0.06, 0, 0.88, 0.88], from: 14.75, move: "none", quick: true, real: true}
   - {at: "or two later", src: "pd/yt_hGbdNVcdj4s.mp4", crop: [0.06, 0, 0.88, 0.88], from: 13.15, move: "none", quick: true, real: true}
-  - {at: "That feels like a delivery", src: "pd/yt_ngakEsAJTgk.mp4", from: 27.65, move: "none", quick: true, real: true}
-  - {at: "a delivery story", src: "pd/yt_ngakEsAJTgk.mp4", from: 60.62, move: "none", quick: true, real: true}
+  - {at: "That feels like a delivery", src: "pd/yt_ngakEsAJTgk.mp4", from: 60.6, move: "none", quick: true, real: true}
+  - {at: "delivery story. But", src: "pd/yt_ngakEsAJTgk.mp4", from: 27.66, move: "none", quick: true, real: true}
   - {at: "But you only see the last", src: "pd/yt_ngakEsAJTgk.mp4", from: 19.55, move: "none", quick: true, real: true}
   - {at: "miles of a much longer", src: "pd/yt_ngakEsAJTgk.mp4", from: 57.7, move: "none", real: true}
   - {at: "Before you ever clicked", src: "broll/pe32243782.mp4", from: 1.0, move: "none"}
@@ -59,7 +59,7 @@ shots:
   - {at: "spends bringing goods in from", src: "broll/pe4477603.mp4", from: 1.0, move: "none"}
   - {at: "But it gives you some idea", src: "pd/yt_sBrowiLrW_o.mp4", from: 39.55, move: "none"}
   - {at: "important transportation has", src: "pd/yt_sBrowiLrW_o.mp4", from: 19.45, move: "none", real: true}
-  - {at: "to the business", src: "pd/yt_4gQxinr8Tak.mp4", from: 34.15, move: "none", quick: true, real: true}
+  - {at: "to the business", src: "pd/yt_4gQxinr8Tak.mp4", from: 34.12, move: "none", quick: true, real: true}
   - {at: "So it makes sense that Amazon", src: "pd/yt_wmLYazDP0Lg.mp4", from: 135.75, move: "none", quick: true, real: true}
   - {at: "sense that Amazon", src: "pd/yt_yB2C4mKHqIg.mp4", from: 81.73, move: "none", quick: true, real: true}
   - {at: "wanted more control", src: "pd/yt_wmLYazDP0Lg.mp4", from: 137.15, move: "none", quick: true, real: true}
@@ -122,7 +122,7 @@ shots:
   - {at: "about 150 containers from China", src: "pd/yt_SCIYhRzWOu0.mp4", from: 52.3, move: "none"}
   - {at: "since the previous October", src: "broll/pe40304907.mp4", from: 0.1, move: "none"}
   - {at: "By the start of 2018", src: "pd/yt_-2rYxRW0ORE.mp4", from: 123.0, move: "none", quick: true, reuse: "another moment of a long take"}
-  - {"at": "the reported count was over", "src": "pd/pending_95.mp4"}
+  - {at: "the reported count was over", src: "pd/yt_1r_wC3vrnME.mp4", crop: [0.09, 0, 0.82, 0.82], from: 33.15, move: "none"}
   - {at: "So Amazon had the paperwork", page: "chapter", n: 3, title: "Three ways to cross an ocean"}
   - {at: "But how does a company without", src: "broll/pe35861101.mp4", from: 4.0, move: "none"}
   - {at: "get cargo across an ocean", src: "broll/pe11395711.mp4", from: 2.0, move: "none"}
@@ -134,7 +134,7 @@ shots:
   - {at: "The second is to buy in bulk", src: "broll/pe5738746.mp4", from: 3.0, move: "none"}
   - {at: "and you can negotiate contracts", src: "broll/pe7668952.mp4", from: 3.0, move: "none"}
   - {at: "Scale gives you bargaining power", src: "pd/yt_-2rYxRW0ORE.mp4", from: 100.0, move: "none"}
-  - {"at": "though it doesn’t guarantee space", "src": "pd/pending_107.mp4"}
+  - {at: "though it doesn’t guarantee space", src: "pd/yt_1r_wC3vrnME.mp4", crop: [0.09, 0, 0.82, 0.82], from: 319.5, move: "none"}
   - {at: "The third is to charter a ship", src: "pd/yt_6OpBfZ7CHm4.mp4", from: 138.0, move: "none"}
   - {at: "You hire it for a single voyage", src: "broll/pe13898678.mp4", from: 8.0, move: "none", reuse: "geared bulker, ep3 clip at another moment"}
   - {at: "You don’t own it, but depending", src: "pd/yt_4eFvM727mns.mp4", from: 44.0, move: "none"}
@@ -168,7 +168,8 @@ shots:
   - {at: "to move a 40-foot container from", src: "pd/yt_ZpryKDA8mQg.mp4", crop: [0.12, 0.175, 0.825, 0.825], from: 37.8, move: "none", real: true}
   - {at: "Shenzhen to Los Angeles", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 15.1, move: "none"}
   - {at: "Five years later, during", src: "pd/yt_3shYZbTJqyc.mp4", from: 53.0, move: "none"}
-  - {"at": "reported container prices of", "src": "pd/pending_132.mp4"}
+  - {at: "reported container prices of", src: "pd/yt_1r_wC3vrnME.mp4", crop: [0.09, 0, 0.82, 0.82], from: 39.4, move: "none", quick: true, real: true}
+  - {at: "of around $20,000", src: "pd/yt_1r_wC3vrnME.mp4", crop: [0.09, 0, 0.82, 0.82], from: 28.7, move: "none", real: true}
   - {at: "Buying a ship is a commitment", src: "pd/yt_6OpBfZ7CHm4.mp4", from: 255.45, move: "none", real: true}
   - {at: "through good markets and bad", src: "broll/pe12267321.mp4", from: 4.0, move: "none"}
   - {at: "Hiring capacity is a commitment", src: "broll/pe3840442.mp4", from: 10.0, move: "none", reuse: "tugs and container ship, ep2 clip at another moment"}
@@ -311,10 +312,10 @@ shots:
     - {t: Storage, a: another for storage}
     - {t: Packing, a: and another to pack}
   - {at: "Amazon offers the whole chain", src: "pd/yt_wmLYazDP0Lg.mp4", from: 117.6, move: "none"}
-  - {"at": "Its ocean service, Amazon Global", "src": "pd/pending_238.mp4"}
+  - {"at": "Its ocean service, Amazon Global", "src": "pd/pending_239.mp4"}
   - {at: "can arrange to collect the goods", src: "broll/pe39966869.mp4", from: 8.0, move: "none"}
   - {at: "ship them, handle customs", src: "pd/yt_yB2C4mKHqIg.mp4", from: 43.95, move: "none", real: true}
-  - {"at": "and deliver them into Amazon’s", "src": "pd/pending_241.mp4"}
+  - {"at": "and deliver them into Amazon’s", "src": "pd/pending_242.mp4"}
   - {at: "From there, they can be stored", src: "pd/yt_texPQH7eLws.mp4", crop: [0.09, 0, 0.82, 0.82], from: 13.35, move: "none", real: true}
   - {at: "and sent on to fulfilment centres", src: "pd/yt_QYDFnmZa_9Q.mp4", crop: [0.09, 0, 0.82, 0.82], from: 33.2, move: "none"}
   - {at: "ready to be packed", src: "pd/yt_8nKPC-WmLjU.mp4", crop: [0.06, 0, 0.88, 0.88], from: 464.55, move: "none", real: true}
@@ -392,8 +393,8 @@ shots:
   - {at: "its own marketplace. The", src: "pd/yt_QYDFnmZa_9Q.mp4", crop: [0.09, 0, 0.82, 0.82], from: 58.7, move: "none"}
   - {at: "The early customers are using", src: "pd/yt_sBrowiLrW_o.mp4", from: 33.62, move: "none", real: true}
   - {at: "different parts of it", src: "pd/yt_wmLYazDP0Lg.mp4", from: 91.9, move: "none", quick: true}
-  - {at: "Gamble uses Amazon’s freight", src: "pd/yt_9D6Gft-OWLQ.mp4", crop: [0.09, 0, 0.82, 0.82], from: 351.25, move: "none", quick: true, real: true}
-  - {at: "freight services to move raw", src: "pd/yt_9D6Gft-OWLQ.mp4", crop: [0.09, 0, 0.82, 0.82], from: 352.95, move: "none", quick: true, real: true}
+  - {at: "Gamble uses Amazon’s freight", src: "pd/yt_9D6Gft-OWLQ.mp4", crop: [0.09, 0, 0.82, 0.82], from: 352.86, move: "none", quick: true, real: true}
+  - {at: "freight services to move raw", src: "pd/yt_9D6Gft-OWLQ.mp4", crop: [0.09, 0, 0.82, 0.82], from: 351.3, move: "none", quick: true, real: true}
   - {at: "to move raw materials and finished", src: "pd/yt_9D6Gft-OWLQ.mp4", crop: [0.09, 0, 0.82, 0.82], from: 342.1, move: "none", real: true}
   - {at: "3M uses them", page: "photo", src: "archive/m3.jpg", zoom: 0.05}
   - {at: "from its factories to distribution", src: "broll/pe36525715.mp4", from: 2.0, move: "none"}
@@ -401,8 +402,8 @@ shots:
   - {at: "and American Eagle uses", src: "pd/yt_Rn2hHLj6FX0.mp4", from: 41.2, move: "none", real: true}
   - {at: "Amazon says the freight side", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 62.15, move: "none", real: true}
   - {at: "more than 80,000 trailers", src: "pd/yt_4gQxinr8Tak.mp4", from: 46.62, move: "none", real: true}
-  - {at: "24,000 intermodal containers and", src: "pd/yt_sBrowiLrW_o.mp4", from: 10.0, move: "none", quick: true, real: true}
-  - {at: "intermodal containers and", src: "pd/yt_sBrowiLrW_o.mp4", from: 4.15, move: "none", real: true}
+  - {at: "24,000 intermodal containers and", src: "pd/yt_sBrowiLrW_o.mp4", from: 10.02, move: "none", real: true, quick: true}
+  - {at: "containers and more than 100", src: "pd/yt_sBrowiLrW_o.mp4", from: 4.17, move: "none", quick: true, real: true}
   - {at: "more than 100 aircraft", src: "pd/yt_mCTb7fcPhqU.mp4", from: 13.02, move: "none", quick: true, real: true}
   - {at: "aircraft. Not all", src: "pd/yt_mCTb7fcPhqU.mp4", from: 28.65, move: "none", quick: true, real: true}
   - {at: "that is ocean", src: "pd/yt_mCTb7fcPhqU.mp4", from: 0.05, move: "none", real: true}

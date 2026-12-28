@@ -9,7 +9,7 @@ The shipping line runs the ship | G2O@15.3
 The second is to buy in bulk | X:warehouse full of pallets, wide
 and you can negotiate contracts | X:business negotiation at a table
 Scale gives you bargaining power | HOU@100
-though it doesn’t guarantee space | HTT@293
+though it doesn’t guarantee space | HTT@319.5
 The third is to charter a ship | GRL@138
 You hire it for a single voyage | X:bulk carrier or geared ship under way
 You don’t own it, but depending | G2O@44
@@ -34,7 +34,8 @@ were paying under $1,300 | X:port crane with few containers, grey
 to move a 40-foot container from | YAN@37.8 | real=true
 Shenzhen to Los Angeles | LBA@15.1
 Five years later, during | USC@53.0
-reported container prices of | HTT@325
+reported container prices of | HTT@39.4 | real=true | quick=true
+of around $20,000 | HTT@28.7 | real=true
 Buying a ship is a commitment | GRL@255.45 | real=true
 through good markets and bad | X:laid up ship or grey harbour
 Hiring capacity is a commitment | X:container ship arriving with tugs
