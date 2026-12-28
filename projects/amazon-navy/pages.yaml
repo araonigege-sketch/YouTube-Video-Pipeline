@@ -1,0 +1,94 @@
+# Pencil pages: one cue per mark, at least 0.6 s apart. `at` = first words, `to` = words where the next shot starts.
+costs:
+  at: "In 2019, Amazon reported"
+  to: "And that isn’t even a complete"
+  name: p_bars
+  seed: 1401
+  title: "Amazon's shipping costs"
+  max: 122
+  items:
+    - {label: "2019", value: 37.9, text: "$37.9 billion", color: blue, a: "$37.9 billion"}
+    - {label: "2025", value: 102.7, text: "$102.7 billion", color: red, a: "that figure had reached", dur: 1.2}
+nvo:
+  at: "An NVO doesn’t operate ships"
+  to: "and takes on legal responsibility"
+  name: p_tree
+  seed: 1402
+  nodes:
+    nvo: {t: NVO, sub: "no ships", suba: "operate ships. It buys", x: 960, y: 560, w: 380, h: 190, size: 92, color: orange, a: 0.3}
+    line: {t: Shipping line, sub: "runs the ships", suba: "that do. Then", x: 340, y: 560, w: 460, h: 190, size: 62, color: blue, a: "from the shipping lines"}
+    biz: {t: Businesses, sub: "goods to move", suba: "that need to move goods", x: 1590, y: 560, w: 460, h: 190, size: 62, color: green, a: "to businesses that need"}
+  edges:
+    - {f: line, to: nvo, a: "do. Then it sells", color: blue, bend: -0.12}
+    - {f: nvo, to: biz, a: "move goods, issues", color: orange, bend: -0.12}
+  notes:
+    - {t: "buys space", x: 640, y: 360, a: "Then it sells that", color: blue, size: 60}
+    - {t: "sells space", x: 1280, y: 360, a: "issues its own shipping", color: orange, size: 60}
+fleet:
+  at: "Imagine buying six container ships"
+  to: "before paying for a single"
+  name: p_sum
+  seed: 1403
+  title: "A weekly service across the Pacific"
+  rows:
+    - {t: "one ship:", r: "$100 million", a: "at $100 million each", ra: "to run a weekly"}
+    - {t: "round trip:", r: "6 weeks", a: "Assuming each ship takes", ra: "six weeks to complete", rcolor: orange}
+    - {t: "one sailing a week:", r: "6 ships", a: "you’d need all six", ra: "to maintain that weekly", rcolor: orange}
+    - {t: "6 × $100 million =", r: "$600 million", a: "You’ve just committed", ra: "$600 million to ships", rcolor: red}
+late:
+  at: "Option one: standard freight"
+  to: "Option two: a more reliable"
+  name: p_sum
+  seed: 1404
+  title: "Option one: standard freight"
+  rows:
+    - {t: "10 containers × $4,000 =", r: "$40,000", a: "at $4,000 a container", ra: "That’s $40,000"}
+    - {t: "10,000 lost sales × $4 =", r: "$40,000", a: "and you miss 10,000", ra: "that’s another $40,000", rcolor: orange}
+    - {t: "total cost =", r: "$80,000", a: "Total economic cost: $80,000", ra: "$80,000. Option", rcolor: red}
+ontime:
+  at: "a container. That’s $65,000"
+  to: "So the expensive option leaves"
+  name: p_sum
+  seed: 1405
+  title: "Option two: arrives on time"
+  rows:
+    - {t: "10 containers × $6,500 =", r: "$65,000", a: 0.4, ra: "$65,000. But it arrives"}
+    - {t: "lost sales =", r: "$0", a: "But it arrives on time", ra: "and you miss nothing", rcolor: green}
+    - {t: "total cost =", r: "$65,000", a: "Total economic cost: $65,000", ra: "$65,000. So the", rcolor: green}
+even:
+  at: "The break-even point is"
+  to: "That’s the key difference between"
+  name: p_sum
+  seed: 1406
+  title: "Where the two options meet"
+  rows:
+    - {t: "extra freight:", r: "$25,000", a: 0.2, ra: 1.0}
+    - {t: "$25,000 ÷ $4 =", r: "6,250 lost sales", a: 1.9, ra: 3.2, rcolor: red}
+    - {t: "fewer than that:", r: "the cheap option wins", a: "If the cheaper option", ra: "it wins. Above", rcolor: blue}
+    - {t: "more than that:", r: "the expensive one wins", a: "Above that, the", ra: "the expensive one wins", rcolor: green}
+chain:
+  at: "Normally, it might need one"
+  to: "Amazon offers the whole chain"
+  name: p_chain
+  seed: 1407
+  title: "One small brand, five companies"
+  bw: 280
+  size: 52
+  steps:
+    - {t: Ocean freight, a: "company for ocean freight"}
+    - {t: Customs, a: "another for customs"}
+    - {t: Trucking, a: "another for trucking"}
+    - {t: Storage, a: "another for storage"}
+    - {t: Packing, a: "and another to pack"}
+flywheel:
+  at: "And in theory, it can feed itself"
+  to: "None of that is guaranteed"
+  name: p_cycle
+  seed: 1408
+  title: "The loop that feeds itself"
+  items:
+    - {t: more sellers, color: blue, a: "More sellers can mean"}
+    - {t: more cargo, color: orange, a: "mean more cargo. More"}
+    - {t: bargaining power, color: violet, a: "mean more bargaining power"}
+    - {t: better rates, color: green, a: "better rates and service"}
+  a_loop: "it can attract more"

@@ -1,0 +1,154 @@
+0.0 | pe34043279@4
+20.9 | pe36375968@6 | reuse=Maersk boxes, other part of an ep5 clip
+21.9 | pe35800928@4
+36.6 | G2O@66
+40.7 | pe37541848@2
+42.6 | pe8814709@1
+49.2 | pe8061565@3
+62.3 | pe6667073@2
+73.2 | pe32243782@1
+76.7 | pe10472376@0.4
+79.3 | pe32042525@3
+80.9 | pe8344324@20
+104.3 | pe6780084@1
+107.0 | pe4477603@1
+118.8 | px120346@3
+120.6 | pe6815625@5
+126.8 | pe20728141@2
+132.4 | pe33009895@3
+134.9 | pe41134241@4
+136.9 | pe5903898@2
+138.8 | pe10472349@1
+148.2 | pe8061661@2
+150.3 | VIE@31
+153.2 | pe5725951@2
+168.3 | pe8170593@1
+171.0 | pe36024106@2
+174.0 | pe3740039@2
+177.2 | pe18056926@4
+179.6 | pe38132855@6
+181.2 | pe39528010@0.4
+184.6 | pe6637312@3
+187.3 | pe8731388@1.5
+190.7 | pe855130@1.5
+195.1 | pe4292582@3
+198.4 | pe8863754@4
+208.2 | A:flexport747
+215.5 | pe39707238@2
+217.6 | pe32578522@0.1
+226.7 | pe9057561@0.0
+229.7 | pe31359195@4
+238.4 | pe8783357@2
+242.5 | VIE@45
+245.4 | pe40304907@0.1
+255.7 | pe35861101@4
+258.8 | pe11395711@2
+261.4 | G2O@80
+270.0 | G2O@17
+273.4 | pe5738746@3
+277.1 | pe7668952@3
+290.1 | pe13898678@8 | reuse=geared bulker, ep3 clip at another moment
+296.7 | pe36546282@1
+301.2 | pe37075268@8 | reuse=shipyard, ep3 clip at another moment
+305.4 | pe37075268@28 | reuse=second moment of the shipyard
+326.4 | G2O@25
+328.1 | P11@49
+330.0 | pe32747087@6
+339.0 | pe35562080@4 | reuse=two giant ships side by side, ep2 clip at another moment
+342.6 | VIE@84
+344.8 | VIE@53
+347.6 | pe34043280@8 | reuse=second moment of the ship from above
+353.6 | pe35908010@10
+358.3 | pe10779129@4
+360.8 | pe31605940@4 | reuse=idle ships, ep3 clip at another moment
+364.1 | pe37914269@2
+368.8 | LBA@13
+378.2 | GRL@254
+382.2 | pe12267321@4
+384.5 | pe3840442@10 | reuse=tugs and container ship, ep2 clip at another moment
+389.0 | pe4750042@2
+399.2 | pe6994416@2
+401.4 | pe31373748@12
+403.5 | pe29903943@4
+418.5 | pe3929080@2
+422.1 | pe6093878@5
+440.6 | pe18749847@40 | reuse=truck south through Oregon, ep5 clip at another moment
+455.8 | pe10641848@4
+461.3 | VIE@73
+463.7 | pe10472326@2.5
+481.5 | VIE@65
+488.1 | pe30524228@6
+492.3 | pe10472326@9.5 | reuse=second moment of the reach stacker
+525.1 | pe39631738@2
+531.9 | pe3246669@2
+536.4 | pe5903898@12 | reuse=second moment of the parcel belt
+539.1 | pe18372583@0.1
+542.1 | pe5103997@2
+544.6 | pe6780089@2
+547.6 | pe29846459@0.4
+550.8 | pe9057678@1
+570.5 | pe38288270@1 | reuse=container ship at sea, ep6 clip at another moment
+585.0 | pe7579954@4 | hold=one full clause
+601.2 | pe10391548@8
+605.0 | LBA@102
+611.8 | LBA@62.5
+621.8 | pe6994902@3
+636.9 | px129034@12
+638.6 | pe27375219@4
+645.1 | pe7191384@2
+658.0 | pe7287761@3
+665.5 | pe4709393@5
+668.4 | pe6754820@2
+670.5 | pe17478101@4
+687.4 | pe39966869@8
+702.2 | pe32967068@1
+704.0 | pe36026703@10
+704.9 | pe33720876@3
+729.4 | pe4916486@1
+731.1 | pe28865259@4
+735.3 | pe35860981@8 | reuse=container ship from a drone, ep2 clip at another moment
+745.7 | pe28100375@60 | reuse=Long Beach port, ep2 clip at another moment
+752.9 | pe31873435@2
+754.4 | pe13372285@14 | reuse=container ship close, ep4 clip at another moment
+764.7 | pe11395713@4 | reuse=ship on open sea, ep3 clip at another moment
+767.0 | pe30899355@6
+777.0 | pe30261704@8 | reuse=thousands of containers, ep2 clip at another moment
+783.5 | pe8348730@2
+790.9 | pe6190778@4
+793.2 | pe28865257@2 | hold=one full clause
+799.8 | VIE@57
+802.5 | pe7579941@3
+813.8 | pe16922514@8 | reuse=loaded container ship, ep4 clip at another moment
+821.6 | pe35907888@10 | reuse=port at night, ep6 clip at another moment
+825.8 | LBA@4
+869.9 | pe36525715@2
+897.6 | pe5028622@4
+901.0 | pe7140937@2 | hold=one full clause
+908.0 | pe19779956@4
+911.6 | pe13550579@2
+924.7 | pe15833309@4 | reuse=Hapag-Lloyd ship, ep2 clip at another moment
+926.5 | pe36286000@14 | reuse=MSC ship, ep4 clip at another moment
+930.2 | VIE@16
+932.2 | VIE@90
+936.2 | VIE@102
+943.4 | VIE@118
+955.1 | pe7989474@1
+957.9 | pe4292300@2
+960.2 | pe38774214@3
+963.0 | pe29838682@1
+965.9 | pe35907889@10
+968.5 | pe12719037@3
+984.9 | pe7710453@4
+993.8 | pe4593637@60 | reuse=ship at dusk, ep4 clip at another moment
+999.7 | pe38415765@2 | reuse=shipyard welder, ep4 clip at another moment
+1004.4 | VIE@49
+1011.7 | pe6079421@6
+1018.5 | pe29903802@10
+1030.1 | pe34043280@30 | reuse=containers from straight above, ep4 clip at another moment
+1033.0 | pe7423954@3
+1038.4 | pe32746857@6
+1041.1 | pe13378528@10
+1045.1 | VIE@126
+1048.6 | pe5553005@3
+1051.7 | pe35699216@10 | reuse=container ship close, ep4 clip at another moment
+1054.3 | pe40302723@5 | reuse=container ship crossing open water at sunset, ep3 clip at another moment

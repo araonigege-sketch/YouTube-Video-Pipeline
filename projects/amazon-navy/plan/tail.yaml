@@ -1,0 +1,50 @@
+text:
+  - {at: "an unusual ship", dur: 2.6, kind: label, text: "*Star* Lygra", sub: "General cargo ship, October 2021"}
+  - {at: "the largest provider of ocean freight", dur: 2.2, kind: big, text: "NO. 1", sub: "CHINA TO US, AMONG COMPANIES WITHOUT SHIPS"}
+  - {at: "for about $75 million", dur: 2.3, kind: big, text: "$75 MILLION", sub: "AMAZON BUYS JOYO.COM, 2004"}
+  - {at: "with America’s Federal Maritime", dur: 2.6, kind: label, text: "Federal *Maritime* Commission", sub: "The US regulator for ocean shipping"}
+  - {at: "a non-vessel-operating common", dur: 2.8, kind: big, text: "NVO", sub: "NON-VESSEL-OPERATING COMMON CARRIER"}
+  - {at: "In January 2016, Ryan Petersen", dur: 2.9, kind: label, text: "Ryan *Petersen*", sub: "Founder of Flexport"}
+  - {at: "about 150 containers from China", dur: 2.6, kind: big, text: "150", sub: "CONTAINERS, OCTOBER 2016 TO JANUARY 2017"}
+  - {at: "the reported count was over", dur: 3.4, kind: big, text: "5,300+", sub: "CONTAINERS BY THE START OF 2018"}
+  - {at: "That gives you more than 400,000", dur: 3.4, kind: big, text: "400,000+", sub: "TWENTY-FOOT CONTAINERS A YEAR, EACH WAY"}
+  - {at: "were paying under $1,300", dur: 2.6, kind: big, text: "UNDER $1,300", sub: "SHENZHEN TO LOS ANGELES, JANUARY 2016"}
+  - {at: "reported container prices of", dur: 3.2, kind: big, text: "$20,000", sub: "A CONTAINER, DURING THE SHIPPING CRISIS"}
+  - {at: "counted 79 vessels waiting", dur: 2.8, kind: big, text: "79 SHIPS", sub: "WAITING OFF LOS ANGELES"}
+  - {at: "some for up to 45 days", dur: 2.6, kind: big, text: "45 DAYS", sub: "THE LONGEST WAITS"}
+  - {at: "Another Amazon shipment went to Everett", dur: 2.8, kind: label, text: "Port of *Everett*", sub: "Washington State"}
+  - {at: "waited just two days", dur: 2.4, kind: big, text: "2 DAYS", sub: "ONE AMAZON-CHARTERED SHIP’S WAIT"}
+  - {at: "making its own 53-foot containers", dur: 2.4, kind: big, text: "53 FEET", sub: "AMAZON’S OWN CONTAINERS"}
+  - {at: "now account for more than 60%", dur: 3.2, kind: big, text: "60%+", sub: "OF SALES IN AMAZON’S STORE COME FROM INDEPENDENT SELLERS"}
+  - {at: "Its ocean service, Amazon Global", dur: 2.8, kind: label, text: "Amazon Global *Logistics*", sub: "The company’s ocean freight service"}
+  - {at: "about 1,100 forty-foot containers", dur: 3.2, kind: big, text: "1,100 A WEEK", sub: "FORTY-FOOT CONTAINERS, 2021"}
+  - {at: "ranked it seventh among", dur: 2.8, kind: big, text: "NO. 7", sub: "JOURNAL OF COMMERCE, JANUARY TO MAY 2024"}
+  - {at: "with volumes up 75%", dur: 2.6, kind: big, text: "+75%", sub: "ACROSS THE PACIFIC, EASTBOUND"}
+  - {at: "194,000 twenty-foot containers", dur: 3.2, kind: big, text: "194,000+", sub: "TWENTY-FOOT CONTAINERS IN 12 MONTHS"}
+  - {at: "it took first place among", dur: 2.3, kind: big, text: "NO. 1", sub: "CHINA TO THE US, FIRST QUARTER OF 2026"}
+  - {at: "only about 20 twenty-foot", dur: 2.5, kind: big, text: "BY JUST 20", sub: "TWENTY-FOOT CONTAINERS"}
+  - {at: "In September 2023, it launched", dur: 3.4, kind: label, text: "Supply *Chain* by Amazon", sub: "Launched September 2023"}
+  - {at: "It launched Amazon Supply", dur: 2.8, kind: label, text: "Amazon Supply *Chain* Services", sub: "Open to any business, May 2026"}
+  - {at: "Gamble uses Amazon’s freight", dur: 2.5, kind: label, text: "Procter & *Gamble*", sub: "Raw materials and finished goods"}
+  - {at: "Lands’ End keeps its inventory", dur: 3.0, kind: label, text: "Lands’ *End*", sub: "Inventory in Amazon’s network"}
+  - {at: "and American Eagle uses", dur: 2.6, kind: label, text: "American *Eagle*", sub: "Parcel delivery"}
+  - {at: "80,000 trailers", dur: 2.0, kind: big, text: "80,000+", sub: "TRAILERS"}
+  - {at: "24,000 intermodal containers and", dur: 2.2, kind: big, text: "24,000", sub: "INTERMODAL CONTAINERS"}
+  - {at: "more than 100 aircraft", dur: 2.2, kind: big, text: "100+", sub: "AIRCRAFT"}
+  - {at: "Amazon’s chief executive, Andy Jassy", dur: 2.4, kind: label, text: "Andy *Jassy*", sub: "Chief executive, Amazon"}
+
+credits_extra:
+  - ""
+  - "PRESS AND GOVERNMENT FOOTAGE, COURTESY OF"
+  - "Port Houston, Port of Long Beach, Port of Los Angeles, Port of Everett, Hutchison Ports Yantian, Gemalink (Gemadept), Grieg Maritime Group, G2 Ocean, Maersk, Flexport, Procter & Gamble, VARGO Solutions, Maritime Reporter TV; Amazon (Amazon News, Inside Amazon, Amazon Freight, Amazon Shipping, Amazon Global Logistics, Sell on Amazon, AWS)"
+  - ""
+  - "NEWS EXCERPTS"
+  - "CNBC"
+  - ""
+  - "PHOTOS (Flickr, CC BY / CC BY-SA 2.0, edited)"
+  - "Collision Conf, Mike Mozart, JJBers, Ben Gibbs, Tony Webster, Dave Sizer, Bob Adams; Tim (CC0)"
+  - ""
+  - "SOURCES"
+  - "Amazon annual reports; Amazon Supply Chain Services announcement, May 2026"
+  - "Import Genius, Panjiva, Ocean Audit; Journal of Commerce; Flexport blog, January 2016"
+  - "CNBC, Bloomberg, gCaptain, Marine Log, World Cargo News, The Loadstar, Hellenic Shipping News"

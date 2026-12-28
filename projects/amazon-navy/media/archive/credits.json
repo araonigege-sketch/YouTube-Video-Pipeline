@@ -1,0 +1,80 @@
+{
+ "petersen": {
+  "credit": "Collision Conf",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/collisionconf/52168319011/",
+  "title": "PO1_7909"
+ },
+ "petersen2": {
+  "credit": "Collision Conf",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/collisionconf/52168327883/",
+  "title": "PO1_7914"
+ },
+ "walmart": {
+  "credit": "Mike Mozart",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/jeepersmedia/14873863157/",
+  "title": "Walmart Store"
+ },
+ "costco": {
+  "credit": "JJBers",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/jjbers/51199901545/",
+  "title": "Costco (East Lyme, Connecticut)"
+ },
+ "homedepot": {
+  "credit": "Mike Mozart",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/jeepersmedia/14373120820/",
+  "title": "Home Depot,"
+ },
+ "ikea": {
+  "credit": "Ben Gibbs",
+  "license": "CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/mediaguru/1116782635/",
+  "title": "IKEA PDX"
+ },
+ "target": {
+  "credit": "Mike Mozart",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/jeepersmedia/14186600806/",
+  "title": "Target Store"
+ },
+ "m3": {
+  "credit": "Tony Webster",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/diversey/48614471286/",
+  "title": "3M Corporate Headquarters - Minnesota"
+ },
+ "amazon_hq": {
+  "credit": "Dave Sizer",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/aphid00/29879910687/",
+  "title": "Amazon Spheres"
+ },
+ "capitol": {
+  "credit": "Ted Eytan",
+  "license": "CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/taedc/38655320582/",
+  "title": "2017.11.27 Old Post Office Tower, Washington, DC USA 1008"
+ },
+ "federal": {
+  "credit": "Eli Duke",
+  "license": "CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/elisfanclub/6880126259/",
+  "title": "Washington DC: The view from the Old Post Office"
+ },
+ "sealand": {
+  "credit": "Bob Adams",
+  "license": "CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/satransport/8154605134/",
+  "title": "Container - Sealand Mariner IMO 7820980"
+ },
+ "flexport747": {
+  "credit": "Tim",
+  "license": "CC0",
+  "page": "https://www.flickr.com/photos/bosshep/54720852910/",
+  "title": "flexport 747-400 departing LAX"
+ }
+}
