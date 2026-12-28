@@ -33,9 +33,9 @@ shots:
   - {at: "Start with something you’ve", page: "chapter", n: 1, title: "The journey behind the click"}
   - {at: "You order something online", src: "broll/pe6667073.mp4", from: 2.0, move: "none"}
   - {at: "turns up a day", src: "pd/yt_hGbdNVcdj4s.mp4", crop: [0.06, 0, 0.88, 0.88], from: 14.75, move: "none", quick: true, real: true}
-  - {at: "or two later", src: "pd/yt_hGbdNVcdj4s.mp4", crop: [0.06, 0, 0.88, 0.88], from: 13.15, move: "none", quick: true, real: true}
+  - {at: "or two later", src: "pd/yt_hGbdNVcdj4s.mp4", crop: [0.06, 0, 0.88, 0.88], from: 13.24, move: "none", quick: true, real: true}
   - {at: "That feels like a delivery", src: "pd/yt_ngakEsAJTgk.mp4", from: 60.6, move: "none", quick: true, real: true}
-  - {at: "delivery story. But", src: "pd/yt_ngakEsAJTgk.mp4", from: 27.66, move: "none", quick: true, real: true}
+  - {at: "delivery story. But", src: "pd/yt_ngakEsAJTgk.mp4", from: 27.65, move: "none", quick: true, real: true}
   - {at: "But you only see the last", src: "pd/yt_ngakEsAJTgk.mp4", from: 19.55, move: "none", quick: true, real: true}
   - {at: "miles of a much longer", src: "pd/yt_ngakEsAJTgk.mp4", from: 57.7, move: "none", real: true}
   - {at: "Before you ever clicked", src: "broll/pe32243782.mp4", from: 1.0, move: "none"}
