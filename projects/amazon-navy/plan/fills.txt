@@ -2,7 +2,6 @@
 0 | pe34043279@4
 Not Maersk | pe36375968@6 | reuse=Maersk boxes, other part of an ep5 clip
 Not MSC | pe35800928@4
-And it got there without | G2O@66
 Call it a shadow navy | pe37541848@2
 Not a secret fleet | pe8814709@1
 So what did Amazon register | pe8061565@3
@@ -21,7 +20,6 @@ It became Amazon China | pe41134241@4
 And one of its subsidiaries | pe5903898@2
 Beijing Century Joyo Courier | pe10472349@1
 something with a long official | pe8061661@2
-a non-vessel-operating common | VIE@31
 In the industry, it’s often | pe5725951@2
 and takes on legal responsibility | pe8170593@1
 to its customers. Think | pe36024106@2
@@ -40,31 +38,22 @@ His explanation for why | pe32578522@0.1
 to Chinese sellers than to | pe9057561@0.0
 Chinese factories and merchants | pe31359195@4
 By January 2017, shipping records | pe8783357@2
-about 150 containers from China | VIE@45
 since the previous October | pe40304907@0.1
 But how does a company without | pe35861101@4
 get cargo across an ocean | pe11395711@2
-There are three main ways | G2O@80
-The shipping line runs the ship | G2O@17
 The second is to buy in bulk | pe5738746@3
 and you can negotiate contracts | pe7668952@3
 You hire it for a single voyage | pe13898678@8 | reuse=geared bulker, ep3 clip at another moment
 you can have much more say | pe36546282@1
 Now, the obvious question is | pe37075268@8 | reuse=shipyard, ep3 clip at another moment
 Let’s use round figures, just | pe37075268@28 | reuse=second moment of the shipyard
-before paying for a single | G2O@25
-or a tonne of fuel | P11@49
 Say each ship has capacity | pe32747087@6
 of capacity a year in each | pe35562080@4 | reuse=two giant ships side by side, ep2 clip at another moment
-Now you have to find the right | VIE@84
-at the right ports, every single | VIE@53
 And you have to make the journey | pe34043280@8 | reuse=second moment of the ship from above
 by buying space across shipping | pe35908010@10
 And shipping is brutally cyclical | pe10779129@4
 In January 2016, Flexport said | pe31605940@4 | reuse=idle ships, ep3 clip at another moment
 were paying under $1,300 | pe37914269@2
-Shenzhen to Los Angeles | LBA@13
-Buying a ship is a commitment | GRL@254
 through good markets and bad | pe12267321@4
 Hiring capacity is a commitment | pe3840442@10 | reuse=tugs and container ship, ep2 clip at another moment
 For a retailer whose demand | pe4750042@2
@@ -75,9 +64,7 @@ For retailers, the problem wasn’t | pe3929080@2
 It was goods arriving too late | pe6093878@5
 before being trucked south | pe18749847@40 | reuse=truck south through Oregon, ep5 clip at another moment
 According to reporting during | pe10641848@4
-in China around 2018 | VIE@73
 Most international containers are | pe10472326@2.5
-And instead of immediately sending | VIE@65
 Owning boxes brings its own | pe30524228@6
 and moving empties around | pe10472326@9.5 | reuse=second moment of the reach stacker
 a giant container ship could | pe39631738@2
@@ -91,8 +78,6 @@ and everything else stays | pe9057678@1
 Option two: a more reliable | pe38288270@1 | reuse=container ship at sea, ep6 clip at another moment
 So the expensive option leaves | pe7579954@4 | hold=one full clause
 That’s the key difference between | pe10391548@8
-A shipping line needs its | LBA@102
-including everything that happens | LBA@62.5
 and customers who expect things | pe6994902@3
 It isn’t made of ships | px129034@12
 It’s made of customers | pe27375219@4
@@ -117,11 +102,9 @@ with volumes up 75% | pe30899355@6
 bill-of-lading data from | pe8348730@2
 That top spot needs context | pe6190778@4
 It came while US imports | pe28865257@2 | hold=one full clause
-only about 20 twenty-foot | VIE@57
 These figures also come from | pe7579941@3
 But behind that convenience is | pe16922514@8 | reuse=loaded container ship, ep4 clip at another moment
 And if you enjoy discovering | pe35907888@10 | reuse=port at night, ep6 clip at another moment
-subscribe to By Design | LBA@4
 from its factories to distribution | pe36525715@2
 compared it to Amazon Web Services | pe5028622@4
 selling access to computing infrastructure | pe7140937@2 | hold=one full clause
@@ -129,10 +112,6 @@ Ocean shipping has very different | pe19779956@4
 capacity limits from cloud computing | pe13550579@2
 Not necessarily. Amazon’s | pe15833309@4 | reuse=Hapag-Lloyd ship, ep2 clip at another moment
 Amazon’s ocean freight still depends | pe36286000@14 | reuse=MSC ship, ep4 clip at another moment
-established shipping companies | VIE@16
-They decide how capacity is | VIE@90
-and have the relationships with ports | VIE@102
-over who gets capacity and | VIE@118
 The companies more directly | pe7989474@1
 the freight forwarders and | pe4292300@2
 that sell the journey, not | pe38774214@3
@@ -142,14 +121,12 @@ would take far more infrastructure | pe12719037@3
 might not want to share | pe7710453@4
 What makes Amazon’s approach so | pe4593637@60 | reuse=ship at dusk, ep4 clip at another moment
 without committing billions to a | pe38415765@2 | reuse=shipyard welder, ep4 clip at another moment
-Space can be bought. | VIE@49
 is much harder to copy | pe6079421@6
 had found a new way to move | pe29903802@10
 A shipping line sells space on | pe34043280@30 | reuse=containers from straight above, ep4 clip at another moment
 Amazon sells the journey from | pe7423954@3
 It doesn’t need the ocean’s biggest | pe32746857@6
 It just needs enough say | pe13378528@10
-Now, if you ran one of | VIE@126
 would you see Amazon’s expansion | pe5553005@3
 a threat, or a bit | pe35699216@10 | reuse=container ship close, ep4 clip at another moment
 Let me know in the comments | pe40302723@5 | reuse=container ship crossing open water at sunset, ep3 clip at another moment

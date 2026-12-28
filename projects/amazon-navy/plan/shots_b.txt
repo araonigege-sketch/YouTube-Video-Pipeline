@@ -1,10 +1,11 @@
 So Amazon had the paperwork | C:3 Three ways to cross an ocean
 But how does a company without | X:container ship leaving port, aerial
 get cargo across an ocean | X:open ocean, ship small on the horizon
-There are three main ways | X:three ships or busy strait from above
-The first is to buy space | LBA@43
+There are three main ways | G2O@80
+The first is to buy space | LBA@68.9
+on someone else’s ship | LBA@37.6
 a container slot here, a few | LAF@99
-The shipping line runs the ship | X:ship bridge, officer at the controls
+The shipping line runs the ship | G2O@17
 The second is to buy in bulk | X:warehouse full of pallets, wide
 and you can negotiate contracts | X:business negotiation at a table
 Scale gives you bargaining power | HOU@100
@@ -16,14 +17,14 @@ you can have much more say | X:nautical chart or navigator plotting a course
 Now, the obvious question is | X:container ship under construction, shipyard
 Let’s use round figures, just | X:shipyard with ships being built, aerial
 P:fleet | P:fleet
-before paying for a single | X:ship crew on deck or in engine room
-or a tonne of fuel | X:ship funnel or refuelling at sea
+before paying for a single | G2O@25
+or a tonne of fuel | P11@49
 Say each ship has capacity | X:containers on a ship deck from above
 8,000 twenty-foot containers | LAF@104
 That gives you more than 400,000 | LAF@49
 of capacity a year in each | X:two container ships passing
-Now you have to find the right | X:container yard at dawn, cranes moving
-at the right ports, every single | X:port crane loading ship, close
+Now you have to find the right | VIE@84
+at the right ports, every single | VIE@53
 And you have to make the journey | X:empty container stack or ship leaving light
 Amazon can avoid much of that | LBA@5
 by buying space across shipping | X:busy container port aerial with several ships
@@ -31,19 +32,19 @@ And shipping is brutally cyclical | X:rough sea, ship in heavy waves
 In January 2016, Flexport said | X:idle container ships at anchor
 were paying under $1,300 | X:port crane with few containers, grey
 to move a 40-foot container from | YAN@79
-Shenzhen to Los Angeles | X:Los Angeles skyline or San Pedro bay
+Shenzhen to Los Angeles | LBA@15.1
 Five years later, during | USC@53.0
 reported container prices of | HTT@325
-Buying a ship is a commitment | X:ship in dry dock
+Buying a ship is a commitment | GRL@255.45 | real=true
 through good markets and bad | X:laid up ship or grey harbour
 Hiring capacity is a commitment | X:container ship arriving with tugs
 For a retailer whose demand | X:shoppers in a busy store, sale season
-that flexibility is worth a lot | CTS@42
+that flexibility is worth a lot | HOU@83.3
 And in 2021, that flexibility | C:4 Around the jam
 Demand for goods surged | X:home deliveries, parcels piling up at a door
 Factories were disrupted | X:quiet factory or masked workers in a factory
 Containers were in the wrong | X:containers stacked high, drone
-And America’s biggest port complex | LBA@80
+And America’s biggest port complex | LBA@79.4
 Los Angeles and Long Beach, was | USC@62
 One ocean freight analyst counted | USC@0.5 | quick=true
 counted 79 vessels waiting | USC@5.4
@@ -51,7 +52,7 @@ some for up to 45 days | USC@17.3
 For retailers, the problem wasn’t | X:empty shelves in a shop
 It was goods arriving too late | X:Christmas shopping, decorated store or street
 So Amazon went around the jam | CNB@322.3
-chartered general cargo ships, like | GRL@94
+chartered general cargo ships, like | GRL@244.2
 and sent them to less crowded | HOU@10
 Another Amazon shipment went to Everett | EVT@126
 a port better known for cement | CNB@486.5
@@ -59,24 +60,25 @@ before being trucked south | X:truck on a highway, Pacific Northwest, evergreen 
 According to the same analyst | CNB@467.5
 waited just two days | EVT@98
 while others waited for weeks | USC@91.0
-It also tackled another shortage | CTS@17
+It also tackled another shortage | HOU@116
+the boxes themselves | LBA@50.9
 According to reporting during | X:container factory welding, Chinese workers
 making its own 53-foot containers | IMD@0.1 | real=true
-in China around 2018 | X:Chinese container factory yard, rows of new containers
+in China around 2018 | VIE@73
 Most international containers are | X:row of 20 and 40 ft containers, close
-A 53-foot box is a standard | IMD@71.25 | real=true
-standard size for domestic | CTS@20.45 | real=true
-trains in America | CTS@35.72
+A 53-foot box is a standard | IMD@71.18 | real=true
+a standard size | CTS@20.4 | real=true
+trains in America | CTS@35.75 | real=true
 So when one of those containers | USC@70.0
 it can potentially move straight | ATE@8
 road and rail | IMD@51.22
-And instead of immediately sending | X:empty containers stacked, wide
+And instead of immediately sending | VIE@65
 Amazon can put it to work | CTS@41.35 | real=true
-work somewhere else | IMD@69.7 | real=true
+work somewhere else | IMD@55.55 | real=true
 Owning boxes brings its own | X:container storage depot, stacks from above
 and moving empties around | X:reach stacker moving a container
 But in a year when containers | YAN@38
-removed one big uncertainty | IMD@52
+removed one big uncertainty | HOU@18.8
 To be clear, Amazon wasn’t alone | HOU@88
 alone. Walmart, Costco | A:walmart | quick=true
 Costco, Home Depot | A:costco | quick=true
@@ -84,11 +86,11 @@ Home Depot, IKEA | A:homedepot | quick=true
 IKEA and Target | A:ikea | quick=true
 Target chartered ships too | A:target
 And that Houston ship wasn’t | HOU@45.5
-a conventional shipping line | GRL@162
+a conventional shipping line | GRL@160.5 | reuse=another moment of a long take
 It was proof that a big enough | P11@156
 when everyone else is stuck | USC@78.0
-But those charters were expensive | GRL@146
-carried a fraction of the cargo | GRL@86
+But those charters were expensive | GRL@175
+carried a fraction of the cargo | GRL@81
 a giant container ship could | X:giant container ship alongside, tall stacks
 So why pay more | G2O@55
 Here’s where the maths | C:5 The price of being late
@@ -105,6 +107,6 @@ P:ontime | P:ontime
 So the expensive option leaves | X:cash counted or profit chart, businessperson pleased
 P:even | P:even
 That’s the key difference between | X:shipping line container ship under way, side
-A shipping line needs its | X:container ship and terminal at night
+A shipping line needs its | LBA@103 | real=true
 A retailer needs the whole journey | FCT@590
-including everything that happens | X:trucks leaving a container terminal
+including everything that happens | LBA@54

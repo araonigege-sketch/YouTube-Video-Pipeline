@@ -7,41 +7,42 @@ beat_snap: 0.18
 
 shots:
   - {at: 0, src: "broll/pe34043279.mp4", from: 4.0, move: "none"}
-  - {"at": "an unusual ship", "src": "pd/pending_1.mp4"}
-  - {"at": "arrived at the Port of Houston", "src": "pd/pending_2.mp4"}
-  - {"at": "It wasn’t a conventional", "src": "pd/pending_3.mp4"}
+  - {at: "an unusual ship", src: "pd/yt_6OpBfZ7CHm4.mp4", from: 153.0, move: "none"}
+  - {at: "arrived at the Port of Houston", src: "pd/yt_HxXJ8Q2GCs4.mp4", box: true, from: 319.0, move: "none"}
+  - {at: "It wasn’t a conventional", src: "pd/yt_6OpBfZ7CHm4.mp4", from: 142.95, move: "none"}
   - {"at": "Its operator, G2 Ocean", "src": "pd/pending_4.mp4"}
-  - {"at": "specialises in cargo like timber", "src": "pd/pending_5.mp4"}
+  - {at: "specialises in cargo like timber", src: "pd/yt_6OpBfZ7CHm4.mp4", from: 164.2, move: "none"}
   - {"at": "But among the cargo being", "src": "pd/pending_6.mp4"}
-  - {"at": "hundreds of containers carrying", "src": "pd/pending_7.mp4"}
+  - {at: "hundreds of containers carrying", src: "pd/yt_HxXJ8Q2GCs4.mp4", box: true, from: 327.0, move: "none"}
   - {at: "Not Maersk", src: "broll/pe36375968.mp4", from: 6.0, move: "none", quick: true, reuse: "Maersk boxes, other part of an ep5 clip"}
   - {at: "Not MSC", src: "broll/pe35800928.mp4", from: 4.0, move: "none", quick: true}
-  - {"at": "Amazon. By early", "src": "pd/pending_10.mp4"}
+  - {at: "Amazon. By early", src: "pd/yt_HxXJ8Q2GCs4.mp4", box: true, from: 310.8, move: "none", real: true}
   - {"at": "according to data from Import", "src": "pd/pending_11.mp4"}
-  - {"at": "the largest provider of ocean freight", "src": "pd/pending_12.mp4"}
+  - {at: "the largest provider of ocean freight", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 20.8, move: "none"}
   - {"at": "on the China-to-US trade", "src": "pd/pending_13.mp4"}
-  - {"at": "that don’t operate ships", "src": "pd/pending_14.mp4"}
+  - {at: "that don’t operate ships", src: "pd/yt_sBrowiLrW_o.mp4", from: 37.45, move: "none", real: true}
   - {"at": "And it got there without", "src": "pd/pending_15.mp4"}
   - {at: "Call it a shadow navy", src: "broll/pe37541848.mp4", from: 2.0, move: "none"}
   - {at: "Not a secret fleet", src: "broll/pe8814709.mp4", from: 1.0, move: "none"}
   - {"at": "contracts and hired shipping", "src": "pd/pending_18.mp4"}
   - {at: "So what did Amazon register", src: "broll/pe8061565.mp4", from: 3.0, move: "none"}
-  - {"at": "Why doesn’t it need", "src": "pd/pending_20.mp4"}
-  - {"at": "And how is it turning", "src": "pd/pending_21.mp4"}
-  - {"at": "into a business? Here’s", "src": "pd/pending_22.mp4"}
+  - {at: "Why doesn’t it need", src: "pd/yt_3shYZbTJqyc.mp4", from: 125.2, move: "none"}
+  - {at: "And how is it turning", src: "pd/yt_sBrowiLrW_o.mp4", from: 22.05, move: "none", real: true}
+  - {at: "into a business? Here’s", src: "pd/yt_4gQxinr8Tak.mp4", from: 13.15, move: "none", quick: true, real: true}
+  - {at: "Here’s the story", src: "pd/yt_6OpBfZ7CHm4.mp4", from: 262.6, move: "none", quick: true}
   - {at: "Start with something you’ve", page: "chapter", n: 1, title: "The journey behind the click"}
   - {at: "You order something online", src: "broll/pe6667073.mp4", from: 2.0, move: "none"}
-  - {"at": "turns up a day", "src": "pd/pending_25.mp4"}
-  - {"at": "That feels like a delivery", "src": "pd/pending_26.mp4"}
-  - {"at": "But you only see the last", "src": "pd/pending_27.mp4"}
+  - {"at": "turns up a day", "src": "pd/pending_26.mp4"}
+  - {"at": "That feels like a delivery", "src": "pd/pending_27.mp4"}
+  - {"at": "But you only see the last", "src": "pd/pending_28.mp4"}
   - {at: "Before you ever clicked", src: "broll/pe32243782.mp4", from: 1.0, move: "none"}
   - {at: "often in Asia, packed", src: "broll/pe10472376.mp4", from: 0.4, move: "none"}
   - {at: "carried across an ocean", src: "broll/pe32042525.mp4", from: 3.0, move: "none", quick: true}
   - {at: "cleared through customs", src: "broll/pe8344324.mp4", from: 20.0, move: "none"}
-  - {"at": "into a warehouse near", "src": "pd/pending_32.mp4"}
-  - {"at": "Fast delivery only works", "src": "pd/pending_33.mp4"}
-  - {"at": "before the order does", "src": "pd/pending_34.mp4"}
-  - {"at": "And that journey is expensive", "src": "pd/pending_35.mp4"}
+  - {"at": "into a warehouse near", "src": "pd/pending_33.mp4"}
+  - {"at": "Fast delivery only works", "src": "pd/pending_34.mp4"}
+  - {"at": "before the order does", "src": "pd/pending_35.mp4"}
+  - {"at": "And that journey is expensive", "src": "pd/pending_36.mp4"}
   - at: In 2019, Amazon reported
     page: illus
     name: p_bars
@@ -53,14 +54,15 @@ shots:
     - {label: '2025', value: 102.7, text: $102.7 billion, color: red, a: that figure had reached, dur: 1.2}
   - {at: "And that isn’t even a complete", src: "broll/pe6780084.mp4", from: 1.0, move: "none"}
   - {at: "spends bringing goods in from", src: "broll/pe4477603.mp4", from: 1.0, move: "none"}
-  - {"at": "But it gives you some idea", "src": "pd/pending_39.mp4"}
-  - {"at": "transportation has become to the", "src": "pd/pending_40.mp4"}
-  - {"at": "So it makes sense that Amazon", "src": "pd/pending_41.mp4"}
+  - {at: "But it gives you some idea", src: "pd/yt_sBrowiLrW_o.mp4", from: 39.55, move: "none"}
+  - {at: "important transportation has", src: "pd/yt_sBrowiLrW_o.mp4", from: 19.45, move: "none", real: true}
+  - {at: "to the business", src: "pd/yt_4gQxinr8Tak.mp4", from: 34.15, move: "none", quick: true, real: true}
+  - {"at": "So it makes sense that Amazon", "src": "pd/pending_43.mp4"}
   - {at: "one of the longest stages", src: "broll/px120346.mp4", from: 3.0, move: "none"}
   - {at: "journey. The ocean. The", src: "broll/pe6815625.mp4", from: 5.0, move: "none"}
   - {at: "The way it did that started", page: "chapter", n: 2, title: "A piece of paperwork"}
   - {at: "Back in 2004, Amazon bought", src: "broll/pe20728141.mp4", from: 2.0, move: "none"}
-  - {"at": "a Chinese online retailer called", "src": "pd/pending_46.mp4"}
+  - {at: "online retailer called", src: "pd/yt_HxXJ8Q2GCs4.mp4", box: true, from: 439.55, move: "none", real: true}
   - {at: "for about $75 million", src: "broll/pe33009895.mp4", from: 3.0, move: "none"}
   - {at: "It became Amazon China", src: "broll/pe41134241.mp4", from: 4.0, move: "none"}
   - {at: "And one of its subsidiaries", src: "broll/pe5903898.mp4", from: 2.0, move: "none"}
@@ -68,7 +70,7 @@ shots:
   - {at: "In November 2015, that subsidiary", src: "broll/pe8060739.mp4", from: 1.0, move: "none"}
   - {at: "with America’s Federal Maritime", src: "broll/pe6133588.mp4", from: 6.0, move: "none"}
   - {at: "something with a long official", src: "broll/pe8061661.mp4", from: 2.0, move: "none"}
-  - {"at": "a non-vessel-operating common", "src": "pd/pending_54.mp4"}
+  - {"at": "a non-vessel-operating common", "src": "pd/pending_56.mp4"}
   - {at: "In the industry, it’s often", src: "broll/pe5725951.mp4", from: 2.0, move: "none"}
   - at: An NVO doesn’t operate ships
     page: illus
@@ -82,8 +84,8 @@ shots:
     - {f: line, to: nvo, a: do. Then it sells, color: blue, bend: -0.12}
     - {f: nvo, to: biz, a: 'move goods, issues', color: orange, bend: -0.12}
     notes:
-    - {t: buys space, x: 640, y: 360, a: Then it sells that, color: blue, size: 60}
-    - {t: sells space, x: 1280, y: 360, a: issues its own shipping, color: orange, size: 60}
+    - {t: buys space, x: 640, y: 420, a: Then it sells that, color: blue, size: 60}
+    - {t: sells space, x: 1280, y: 420, a: issues its own shipping, color: orange, size: 60}
   - {at: "and takes on legal responsibility", src: "broll/pe8170593.mp4", from: 1.0, move: "none"}
   - {at: "to its customers. Think", src: "broll/pe36024106.mp4", from: 2.0, move: "none"}
   - {at: "that books a big block", src: "broll/pe3740039.mp4", from: 2.0, move: "none"}
@@ -93,42 +95,44 @@ shots:
   - {at: "The comparison isn’t perfect", src: "broll/pe6637312.mp4", from: 3.0, move: "none"}
   - {at: "takes on more legal", src: "broll/pe8731388.mp4", from: 1.5, move: "none"}
   - {at: "But it captures the idea", src: "broll/pe855130.mp4", from: 1.5, move: "none"}
-  - {"at": "Amazon didn’t invent this", "src": "pd/pending_66.mp4"}
+  - {"at": "Amazon didn’t invent this", "src": "pd/pending_68.mp4"}
   - {at: "Many freight forwarders also register", src: "broll/pe4292582.mp4", from: 3.0, move: "none"}
   - {at: "though legally the two", src: "broll/pe8863754.mp4", from: 4.0, move: "none"}
-  - {"at": "What made Amazon different", "src": "pd/pending_69.mp4"}
-  - {"at": "what sat behind the registration", "src": "pd/pending_70.mp4"}
+  - {"at": "What made Amazon different", "src": "pd/pending_71.mp4"}
+  - {at: "what sat behind the registration", src: "pd/yt_-2rYxRW0ORE.mp4", from: 129.0, move: "none"}
   - {at: "Nobody at Amazon announced it", src: "broll/pe32971132.mp4", from: 12.0, move: "none"}
   - {at: "A rival spotted it", page: "photo", src: "archive/flexport747.jpg", zoom: 0.05}
   - {at: "In January 2016, Ryan Petersen", page: "photo", src: "archive/petersen.jpg", zoom: 0.05}
-  - {"at": "the boss of the freight forwarder", "src": "pd/pending_74.mp4"}
+  - {at: "the boss of the freight forwarder", src: "pd/yt_HPdFA8tqMxY.mp4", from: 201.5, move: "none", real: true, crop: [0.07, 0.085, 0.84, 0.84]}
   - {at: "found the listing and wrote", src: "broll/pe39707238.mp4", from: 2.0, move: "none"}
   - {at: "His explanation for why", src: "broll/pe32578522.mp4", from: 0.1, move: "none"}
-  - {"at": "is the key to this", "src": "pd/pending_77.mp4"}
-  - {"at": "Amazon’s ocean service, he argued", "src": "pd/pending_78.mp4"}
+  - {"at": "is the key to this", "src": "pd/pending_79.mp4"}
+  - {at: "Amazon’s ocean service, he argued", src: "pd/yt_yB2C4mKHqIg.mp4", from: 1.9, move: "none"}
+  - {at: "would be far more attractive", src: "pd/yt_yB2C4mKHqIg.mp4", from: 77.35, move: "none", quick: true}
   - {at: "to Chinese sellers than to", src: "broll/pe9057561.mp4", from: 0.0, move: "none"}
   - {at: "Chinese factories and merchants", src: "broll/pe31359195.mp4", from: 4.0, move: "none"}
-  - {"at": "into Amazon’s American warehouses", "src": "pd/pending_81.mp4"}
-  - {"at": "And within months, it was", "src": "pd/pending_82.mp4"}
+  - {"at": "into Amazon’s American warehouses", "src": "pd/pending_84.mp4"}
+  - {"at": "And within months, it was", "src": "pd/pending_85.mp4"}
   - {at: "By January 2017, shipping records", src: "broll/pe8783357.mp4", from: 2.0, move: "none"}
-  - {"at": "about 150 containers from China", "src": "pd/pending_84.mp4"}
+  - {"at": "about 150 containers from China", "src": "pd/pending_87.mp4"}
   - {at: "since the previous October", src: "broll/pe40304907.mp4", from: 0.1, move: "none"}
-  - {"at": "By the start of 2018", "src": "pd/pending_86.mp4"}
-  - {"at": "the reported count was over", "src": "pd/pending_87.mp4"}
+  - {at: "By the start of 2018", src: "pd/yt_-2rYxRW0ORE.mp4", from: 123.0, move: "none", quick: true, reuse: "another moment of a long take"}
+  - {"at": "the reported count was over", "src": "pd/pending_90.mp4"}
   - {at: "So Amazon had the paperwork", page: "chapter", n: 3, title: "Three ways to cross an ocean"}
   - {at: "But how does a company without", src: "broll/pe35861101.mp4", from: 4.0, move: "none"}
   - {at: "get cargo across an ocean", src: "broll/pe11395711.mp4", from: 2.0, move: "none"}
-  - {"at": "There are three main ways", "src": "pd/pending_91.mp4"}
-  - {"at": "The first is to buy space", "src": "pd/pending_92.mp4"}
-  - {"at": "a container slot here, a few", "src": "pd/pending_93.mp4"}
-  - {"at": "The shipping line runs the ship", "src": "pd/pending_94.mp4"}
+  - {"at": "There are three main ways", "src": "pd/pending_94.mp4"}
+  - {at: "The first is to buy space", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 68.9, move: "none"}
+  - {at: "on someone else’s ship", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 37.6, move: "none", quick: true}
+  - {"at": "a container slot here, a few", "src": "pd/pending_97.mp4"}
+  - {"at": "The shipping line runs the ship", "src": "pd/pending_98.mp4"}
   - {at: "The second is to buy in bulk", src: "broll/pe5738746.mp4", from: 3.0, move: "none"}
   - {at: "and you can negotiate contracts", src: "broll/pe7668952.mp4", from: 3.0, move: "none"}
-  - {"at": "Scale gives you bargaining power", "src": "pd/pending_97.mp4"}
-  - {"at": "though it doesn’t guarantee space", "src": "pd/pending_98.mp4"}
-  - {"at": "The third is to charter a ship", "src": "pd/pending_99.mp4"}
+  - {at: "Scale gives you bargaining power", src: "pd/yt_-2rYxRW0ORE.mp4", from: 100.0, move: "none"}
+  - {"at": "though it doesn’t guarantee space", "src": "pd/pending_102.mp4"}
+  - {at: "The third is to charter a ship", src: "pd/yt_6OpBfZ7CHm4.mp4", from: 138.0, move: "none"}
   - {at: "You hire it for a single voyage", src: "broll/pe13898678.mp4", from: 8.0, move: "none", reuse: "geared bulker, ep3 clip at another moment"}
-  - {"at": "You don’t own it, but depending", "src": "pd/pending_101.mp4"}
+  - {"at": "You don’t own it, but depending", "src": "pd/pending_105.mp4"}
   - {at: "you can have much more say", src: "broll/pe36546282.mp4", from: 1.0, move: "none"}
   - {at: "Now, the obvious question is", src: "broll/pe37075268.mp4", from: 8.0, move: "none", reuse: "shipyard, ep3 clip at another moment"}
   - {at: "Let’s use round figures, just", src: "broll/pe37075268.mp4", from: 28.0, move: "none", reuse: "second moment of the shipyard"}
@@ -136,85 +140,88 @@ shots:
     page: illus
     name: p_sum
     seed: 1403
-    title: A weekly service across the Pacific
+    title: A weekly service
     rows:
-    - {t: 'one ship:', r: $100 million, a: at $100 million each, ra: to run a weekly}
+    - {t: 'one ship:', r: $100 million, a: 'million each, to', ra: a weekly service}
     - {t: 'round trip:', r: 6 weeks, a: Assuming each ship takes, ra: six weeks to complete, rcolor: orange}
     - {t: 'one sailing a week:', r: 6 ships, a: you’d need all six, ra: to maintain that weekly, rcolor: orange}
     - {t: 6 × $100 million =, r: $600 million, a: You’ve just committed, ra: $600 million to ships, rcolor: red}
-  - {"at": "before paying for a single", "src": "pd/pending_106.mp4"}
-  - {"at": "or a tonne of fuel", "src": "pd/pending_107.mp4"}
+  - {"at": "before paying for a single", "src": "pd/pending_110.mp4"}
+  - {"at": "or a tonne of fuel", "src": "pd/pending_111.mp4"}
   - {at: "Say each ship has capacity", src: "broll/pe32747087.mp4", from: 6.0, move: "none"}
-  - {"at": "8,000 twenty-foot containers", "src": "pd/pending_109.mp4"}
-  - {"at": "That gives you more than 400,000", "src": "pd/pending_110.mp4"}
+  - {"at": "8,000 twenty-foot containers", "src": "pd/pending_113.mp4"}
+  - {"at": "That gives you more than 400,000", "src": "pd/pending_114.mp4"}
   - {at: "of capacity a year in each", src: "broll/pe35562080.mp4", from: 4.0, move: "none", reuse: "two giant ships side by side, ep2 clip at another moment"}
-  - {"at": "Now you have to find the right", "src": "pd/pending_112.mp4"}
-  - {"at": "at the right ports, every single", "src": "pd/pending_113.mp4"}
+  - {"at": "Now you have to find the right", "src": "pd/pending_116.mp4"}
+  - {"at": "at the right ports, every single", "src": "pd/pending_117.mp4"}
   - {at: "And you have to make the journey", src: "broll/pe34043280.mp4", from: 8.0, move: "none", reuse: "second moment of the ship from above"}
-  - {"at": "Amazon can avoid much of that", "src": "pd/pending_115.mp4"}
+  - {at: "Amazon can avoid much of that", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 5.0, move: "none"}
   - {at: "by buying space across shipping", src: "broll/pe35908010.mp4", from: 10.0, move: "none"}
   - {at: "And shipping is brutally cyclical", src: "broll/pe10779129.mp4", from: 4.0, move: "none"}
   - {at: "In January 2016, Flexport said", src: "broll/pe31605940.mp4", from: 4.0, move: "none", reuse: "idle ships, ep3 clip at another moment"}
   - {at: "were paying under $1,300", src: "broll/pe37914269.mp4", from: 2.0, move: "none", quick: true}
-  - {"at": "to move a 40-foot container from", "src": "pd/pending_120.mp4"}
-  - {"at": "Shenzhen to Los Angeles", "src": "pd/pending_121.mp4"}
-  - {"at": "Five years later, during", "src": "pd/pending_122.mp4"}
-  - {"at": "reported container prices of", "src": "pd/pending_123.mp4"}
-  - {"at": "Buying a ship is a commitment", "src": "pd/pending_124.mp4"}
+  - {"at": "to move a 40-foot container from", "src": "pd/pending_124.mp4"}
+  - {at: "Shenzhen to Los Angeles", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 15.1, move: "none"}
+  - {at: "Five years later, during", src: "pd/yt_3shYZbTJqyc.mp4", from: 53.0, move: "none"}
+  - {"at": "reported container prices of", "src": "pd/pending_127.mp4"}
+  - {at: "Buying a ship is a commitment", src: "pd/yt_6OpBfZ7CHm4.mp4", from: 255.45, move: "none", real: true}
   - {at: "through good markets and bad", src: "broll/pe12267321.mp4", from: 4.0, move: "none"}
   - {at: "Hiring capacity is a commitment", src: "broll/pe3840442.mp4", from: 10.0, move: "none", reuse: "tugs and container ship, ep2 clip at another moment"}
   - {at: "For a retailer whose demand", src: "broll/pe4750042.mp4", from: 2.0, move: "none"}
-  - {"at": "that flexibility is worth a lot", "src": "pd/pending_128.mp4"}
+  - {at: "that flexibility is worth a lot", src: "pd/yt_-2rYxRW0ORE.mp4", from: 83.3, move: "none"}
   - {at: "And in 2021, that flexibility", page: "chapter", n: 4, title: "Around the jam"}
   - {at: "Demand for goods surged", src: "broll/pe6994416.mp4", from: 2.0, move: "none"}
   - {at: "Factories were disrupted", src: "broll/pe31373748.mp4", from: 12.0, move: "none"}
   - {at: "Containers were in the wrong", src: "broll/pe29903943.mp4", from: 4.0, move: "none"}
-  - {"at": "And America’s biggest port complex", "src": "pd/pending_133.mp4"}
-  - {"at": "Los Angeles and Long Beach, was", "src": "pd/pending_134.mp4"}
-  - {"at": "One ocean freight analyst counted", "src": "pd/pending_135.mp4"}
-  - {"at": "counted 79 vessels waiting", "src": "pd/pending_136.mp4"}
-  - {"at": "some for up to 45 days", "src": "pd/pending_137.mp4"}
+  - {at: "And America’s biggest port complex", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 79.4, move: "none"}
+  - {at: "Los Angeles and Long Beach, was", src: "pd/yt_3shYZbTJqyc.mp4", from: 62.0, move: "none"}
+  - {at: "One ocean freight analyst counted", src: "pd/yt_3shYZbTJqyc.mp4", from: 0.5, move: "none", quick: true}
+  - {at: "counted 79 vessels waiting", src: "pd/yt_3shYZbTJqyc.mp4", from: 5.4, move: "none"}
+  - {at: "some for up to 45 days", src: "pd/yt_3shYZbTJqyc.mp4", from: 17.3, move: "none"}
   - {at: "For retailers, the problem wasn’t", src: "broll/pe3929080.mp4", from: 2.0, move: "none"}
   - {at: "It was goods arriving too late", src: "broll/pe6093878.mp4", from: 5.0, move: "none"}
-  - {"at": "So Amazon went around the jam", "src": "pd/pending_140.mp4"}
-  - {"at": "chartered general cargo ships, like", "src": "pd/pending_141.mp4"}
-  - {"at": "and sent them to less crowded", "src": "pd/pending_142.mp4"}
-  - {"at": "Another Amazon shipment went to Everett", "src": "pd/pending_143.mp4"}
-  - {"at": "a port better known for cement", "src": "pd/pending_144.mp4"}
+  - {at: "So Amazon went around the jam", src: "pd/yt_HxXJ8Q2GCs4.mp4", box: true, from: 322.3, move: "none"}
+  - {at: "chartered general cargo ships, like", src: "pd/yt_6OpBfZ7CHm4.mp4", from: 244.2, move: "none"}
+  - {at: "and sent them to less crowded", src: "pd/yt_-2rYxRW0ORE.mp4", from: 10.0, move: "none"}
+  - {"at": "Another Amazon shipment went to Everett", "src": "pd/pending_147.mp4"}
+  - {at: "a port better known for cement", src: "pd/yt_HxXJ8Q2GCs4.mp4", box: true, from: 486.5, move: "none"}
   - {at: "before being trucked south", src: "broll/pe18749847.mp4", from: 40.0, move: "none", reuse: "truck south through Oregon, ep5 clip at another moment"}
-  - {"at": "According to the same analyst", "src": "pd/pending_146.mp4"}
-  - {"at": "waited just two days", "src": "pd/pending_147.mp4"}
-  - {"at": "while others waited for weeks", "src": "pd/pending_148.mp4"}
-  - {"at": "It also tackled another shortage", "src": "pd/pending_149.mp4"}
+  - {at: "According to the same analyst", src: "pd/yt_HxXJ8Q2GCs4.mp4", box: true, from: 467.5, move: "none"}
+  - {"at": "waited just two days", "src": "pd/pending_151.mp4"}
+  - {at: "while others waited for weeks", src: "pd/yt_3shYZbTJqyc.mp4", from: 91.0, move: "none"}
+  - {at: "It also tackled another shortage", src: "pd/yt_-2rYxRW0ORE.mp4", from: 116.0, move: "none"}
+  - {at: "the boxes themselves", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 50.9, move: "none"}
   - {at: "According to reporting during", src: "broll/pe10641848.mp4", from: 4.0, move: "none"}
-  - {"at": "making its own 53-foot containers", "src": "pd/pending_151.mp4"}
-  - {"at": "in China around 2018", "src": "pd/pending_152.mp4"}
+  - {at: "making its own 53-foot containers", src: "pd/yt_sBrowiLrW_o.mp4", from: 0.1, move: "none", real: true}
+  - {"at": "in China around 2018", "src": "pd/pending_157.mp4"}
   - {at: "Most international containers are", src: "broll/pe10472326.mp4", from: 2.5, move: "none"}
-  - {"at": "A 53-foot box is a standard", "src": "pd/pending_154.mp4"}
-  - {"at": "on trucks and trains in America", "src": "pd/pending_155.mp4"}
-  - {"at": "So when one of those containers", "src": "pd/pending_156.mp4"}
-  - {"at": "it can potentially move straight", "src": "pd/pending_157.mp4"}
-  - {"at": "domestic road and rail", "src": "pd/pending_158.mp4"}
-  - {"at": "And instead of immediately sending", "src": "pd/pending_159.mp4"}
-  - {"at": "Amazon can put it to work", "src": "pd/pending_160.mp4"}
+  - {at: "A 53-foot box is a standard", src: "pd/yt_sBrowiLrW_o.mp4", from: 71.18, move: "none", quick: true, real: true}
+  - {at: "a standard size", src: "pd/yt_4gQxinr8Tak.mp4", from: 20.4, move: "none", real: true}
+  - {at: "trains in America", src: "pd/yt_4gQxinr8Tak.mp4", from: 35.75, move: "none", real: true}
+  - {at: "So when one of those containers", src: "pd/yt_3shYZbTJqyc.mp4", from: 70.0, move: "none"}
+  - {"at": "it can potentially move straight", "src": "pd/pending_163.mp4"}
+  - {at: "road and rail", src: "pd/yt_sBrowiLrW_o.mp4", from: 51.22, move: "none", quick: true}
+  - {"at": "And instead of immediately sending", "src": "pd/pending_165.mp4"}
+  - {at: "Amazon can put it to work", src: "pd/yt_4gQxinr8Tak.mp4", from: 41.35, move: "none", quick: true, real: true}
+  - {at: "work somewhere else", src: "pd/yt_sBrowiLrW_o.mp4", from: 55.55, move: "none", real: true}
   - {at: "Owning boxes brings its own", src: "broll/pe30524228.mp4", from: 6.0, move: "none"}
   - {at: "and moving empties around", src: "broll/pe10472326.mp4", from: 9.5, move: "none", reuse: "second moment of the reach stacker"}
-  - {"at": "But in a year when containers", "src": "pd/pending_163.mp4"}
-  - {"at": "removed one big uncertainty", "src": "pd/pending_164.mp4"}
-  - {"at": "To be clear, Amazon wasn’t alone", "src": "pd/pending_165.mp4"}
+  - {"at": "But in a year when containers", "src": "pd/pending_170.mp4"}
+  - {at: "removed one big uncertainty", src: "pd/yt_-2rYxRW0ORE.mp4", from: 18.8, move: "none"}
+  - {at: "To be clear, Amazon wasn’t alone", src: "pd/yt_-2rYxRW0ORE.mp4", from: 89.6, move: "none"}
   - {at: "alone. Walmart, Costco", page: "photo", src: "archive/walmart.jpg", zoom: 0.05, quick: true}
   - {at: "Costco, Home Depot", page: "photo", src: "archive/costco.jpg", zoom: 0.05, quick: true}
   - {at: "Home Depot, IKEA", page: "photo", src: "archive/homedepot.jpg", zoom: 0.05, quick: true}
   - {at: "IKEA and Target", page: "photo", src: "archive/ikea.jpg", zoom: 0.05, quick: true}
   - {at: "Target chartered ships too", page: "photo", src: "archive/target.jpg", zoom: 0.05}
-  - {"at": "And that Houston ship wasn’t", "src": "pd/pending_171.mp4"}
-  - {"at": "a conventional shipping line", "src": "pd/pending_172.mp4"}
-  - {"at": "It was proof that a big enough", "src": "pd/pending_173.mp4"}
-  - {"at": "when everyone else is stuck", "src": "pd/pending_174.mp4"}
-  - {"at": "But those charters were expensive", "src": "pd/pending_175.mp4"}
-  - {"at": "carried a fraction of the cargo", "src": "pd/pending_176.mp4"}
+  - {at: "And that Houston ship wasn’t", src: "pd/yt_-2rYxRW0ORE.mp4", from: 45.5, move: "none"}
+  - {at: "a conventional shipping line", src: "pd/yt_6OpBfZ7CHm4.mp4", from: 160.5, move: "none", reuse: "another moment of a long take"}
+  - {"at": "It was proof that a big enough", "src": "pd/pending_180.mp4"}
+  - {at: "when everyone else is stuck", src: "pd/yt_3shYZbTJqyc.mp4", from: 78.0, move: "none"}
+  - {at: "But those charters were expensive", src: "pd/yt_6OpBfZ7CHm4.mp4", from: 175.0, move: "none"}
+  - {at: "carried a fraction of the cargo", src: "pd/yt_6OpBfZ7CHm4.mp4", from: 81.0, move: "none"}
   - {at: "a giant container ship could", src: "broll/pe39631738.mp4", from: 2.0, move: "none"}
-  - {"at": "So why pay more", "src": "pd/pending_178.mp4"}
+  - {"at": "So why pay more", "src": "pd/pending_185.mp4"}
   - {at: "Here’s where the maths", page: "chapter", n: 5, title: "The price of being late"}
   - {at: "Let’s put you in charge", src: "broll/pe3246669.mp4", from: 2.0, move: "none"}
   - {at: "You need to move 100,000 products", src: "broll/pe5903898.mp4", from: 12.0, move: "none", reuse: "second moment of the parcel belt"}
@@ -227,7 +234,7 @@ shots:
     page: illus
     name: p_sum
     seed: 1404
-    title: 'Option one: standard freight'
+    title: Option one
     rows:
     - {t: '10 containers × $4,000 =', r: '$40,000', a: 'at $4,000 a container', ra: 'That’s $40,000'}
     - {t: '10,000 lost sales × $4 =', r: '$40,000', a: 'and you miss 10,000', ra: 'that’s another $40,000', rcolor: orange}
@@ -237,9 +244,9 @@ shots:
     page: illus
     name: p_sum
     seed: 1405
-    title: 'Option two: arrives on time'
+    title: Option two
     rows:
-    - {t: '10 containers × $6,500 =', r: '$65,000', a: 0.4, ra: '$65,000. But it arrives'}
+    - {t: '10 containers × $6,500 =', r: '$65,000', a: 1.2, ra: 2.4}
     - {t: lost sales =, r: $0, a: But it arrives on time, ra: and you miss nothing, rcolor: green}
     - {t: total cost =, r: '$65,000', a: 'Total economic cost: $65,000', ra: '$65,000. So the', rcolor: green}
   - {at: "So the expensive option leaves", src: "broll/pe7579954.mp4", from: 4.0, move: "none", hold: "one full clause"}
@@ -247,32 +254,32 @@ shots:
     page: illus
     name: p_sum
     seed: 1406
-    title: Where the two options meet
+    title: Break-even
     rows:
-    - {t: 'extra freight:', r: '$25,000', a: 0.2, ra: 1.0}
-    - {t: '$25,000 ÷ $4 =', r: '6,250 lost sales', a: 1.9, ra: 3.2, rcolor: red}
-    - {t: 'fewer than that:', r: the cheap option wins, a: If the cheaper option, ra: it wins. Above, rcolor: blue}
+    - {t: 'extra freight:', r: '$25,000', a: 1.6, ra: 2.4}
+    - {t: '$25,000 ÷ $4 =', r: '6,250 lost sales', a: 3.2, ra: 4.0, rcolor: red}
+    - {t: 'fewer than that:', r: the cheap option wins, a: 5.2, ra: it wins. Above, rcolor: blue}
     - {t: 'more than that:', r: the expensive one wins, a: 'Above that, the', ra: the expensive one wins, rcolor: green}
   - {at: "That’s the key difference between", src: "broll/pe10391548.mp4", from: 8.0, move: "none"}
-  - {"at": "A shipping line needs its", "src": "pd/pending_193.mp4"}
-  - {"at": "A retailer needs the whole journey", "src": "pd/pending_194.mp4"}
-  - {"at": "including everything that happens", "src": "pd/pending_195.mp4"}
-  - {"at": "And for Amazon, there’s more", "src": "pd/pending_196.mp4"}
-  - {"at": "There are fees from sellers", "src": "pd/pending_197.mp4"}
+  - {at: "A shipping line needs its", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 103.0, move: "none", real: true}
+  - {"at": "A retailer needs the whole journey", "src": "pd/pending_201.mp4"}
+  - {at: "including everything that happens", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 54.0, move: "none"}
+  - {"at": "And for Amazon, there’s more", "src": "pd/pending_203.mp4"}
+  - {at: "There are fees from sellers", src: "pd/yt_yB2C4mKHqIg.mp4", from: 58.75, move: "none"}
   - {at: "and customers who expect things", src: "broll/pe6994902.mp4", from: 3.0, move: "none"}
-  - {"at": "Some of those benefits go to", "src": "pd/pending_199.mp4"}
-  - {"at": "Some go to the sellers whose", "src": "pd/pending_200.mp4"}
-  - {"at": "But all of them depend on", "src": "pd/pending_201.mp4"}
+  - {"at": "Some of those benefits go to", "src": "pd/pending_206.mp4"}
+  - {at: "Some go to the sellers whose", src: "pd/yt_yB2C4mKHqIg.mp4", from: 13.55, move: "none"}
+  - {at: "But all of them depend on", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 28.5, move: "none", real: true}
   - {at: "Which brings us to the real secret", page: "chapter", n: 6, title: "A navy made of customers"}
   - {at: "It isn’t made of ships", src: "broll/px129034.mp4", from: 12.0, move: "none", quick: true}
   - {at: "It’s made of customers", src: "broll/pe27375219.mp4", from: 4.0, move: "none"}
-  - {"at": "A shipping line has to go", "src": "pd/pending_205.mp4"}
+  - {"at": "A shipping line has to go", "src": "pd/pending_212.mp4"}
   - {at: "Amazon already has a marketplace", src: "broll/pe7191384.mp4", from: 2.0, move: "none"}
-  - {"at": "Amazon imports for its own", "src": "pd/pending_207.mp4"}
-  - {"at": "But according to Amazon, independent", "src": "pd/pending_208.mp4"}
-  - {"at": "now account for more than 60%", "src": "pd/pending_209.mp4"}
+  - {"at": "Amazon imports for its own", "src": "pd/pending_214.mp4"}
+  - {"at": "But according to Amazon, independent", "src": "pd/pending_215.mp4"}
+  - {"at": "now account for more than 60%", "src": "pd/pending_216.mp4"}
   - {at: "Not all of them use Amazon’s", src: "broll/pe7287761.mp4", from: 3.0, move: "none"}
-  - {"at": "But that gives Amazon an enormous", "src": "pd/pending_211.mp4"}
+  - {"at": "But that gives Amazon an enormous", "src": "pd/pending_218.mp4"}
   - {at: "So picture a small electronics brand", src: "broll/pe4709393.mp4", from: 5.0, move: "none"}
   - {at: "It buys from a factory in Shenzhen", src: "broll/pe6754820.mp4", from: 2.0, move: "none"}
   - {at: "and sells to American customers", src: "broll/pe17478101.mp4", from: 4.0, move: "none"}
@@ -280,7 +287,7 @@ shots:
     page: illus
     name: p_chain
     seed: 1407
-    title: One small brand, five companies
+    title: Five companies
     bw: 280
     size: 52
     steps:
@@ -289,22 +296,23 @@ shots:
     - {t: Trucking, a: another for trucking}
     - {t: Storage, a: another for storage}
     - {t: Packing, a: and another to pack}
-  - {"at": "Amazon offers the whole chain", "src": "pd/pending_216.mp4"}
-  - {"at": "Its ocean service, Amazon Global", "src": "pd/pending_217.mp4"}
+  - {"at": "Amazon offers the whole chain", "src": "pd/pending_223.mp4"}
+  - {"at": "Its ocean service, Amazon Global", "src": "pd/pending_224.mp4"}
   - {at: "can arrange to collect the goods", src: "broll/pe39966869.mp4", from: 8.0, move: "none"}
-  - {"at": "ship them, handle customs", "src": "pd/pending_219.mp4"}
-  - {"at": "and deliver them into Amazon’s", "src": "pd/pending_220.mp4"}
-  - {"at": "From there, they can be stored", "src": "pd/pending_221.mp4"}
-  - {"at": "and sent on to fulfilment centres", "src": "pd/pending_222.mp4"}
-  - {"at": "ready to be packed", "src": "pd/pending_223.mp4"}
-  - {"at": "That service now runs from", "src": "pd/pending_224.mp4"}
+  - {at: "ship them, handle customs", src: "pd/yt_yB2C4mKHqIg.mp4", from: 43.95, move: "none", real: true}
+  - {"at": "and deliver them into Amazon’s", "src": "pd/pending_227.mp4"}
+  - {"at": "From there, they can be stored", "src": "pd/pending_228.mp4"}
+  - {"at": "and sent on to fulfilment centres", "src": "pd/pending_229.mp4"}
+  - {"at": "ready to be packed", "src": "pd/pending_230.mp4"}
+  - {"at": "That service now runs from", "src": "pd/pending_231.mp4"}
   - {at: "to the US, the UK", src: "broll/pe32967068.mp4", from: 1.0, move: "none"}
   - {at: "the EU and Japan", src: "broll/pe36026703.mp4", from: 10.0, move: "none", quick: true}
   - {at: "and Japan, and from", src: "broll/pe33720876.mp4", from: 3.0, move: "none", quick: true}
-  - {"at": "and from Vietnam to the", "src": "pd/pending_228.mp4"}
-  - {"at": "That’s the trick", "src": "pd/pending_229.mp4"}
-  - {"at": "cargo was already heading", "src": "pd/pending_230.mp4"}
-  - {"at": "Amazon simply offered to carry", "src": "pd/pending_231.mp4"}
+  - {"at": "and from Vietnam to the", "src": "pd/pending_235.mp4"}
+  - {at: "That’s the trick", src: "pd/yt_sBrowiLrW_o.mp4", from: 64.52, move: "none", real: true}
+  - {"at": "cargo was already heading", "src": "pd/pending_237.mp4"}
+  - {at: "Amazon simply offered to carry", src: "pd/yt_sBrowiLrW_o.mp4", from: 77.0, move: "none", quick: true, real: true}
+  - {at: "to carry it there", src: "pd/yt_4gQxinr8Tak.mp4", from: 44.85, move: "none", quick: true, real: true}
   - at: And in theory, it can feed itself
     page: illus
     name: p_cycle
@@ -319,110 +327,117 @@ shots:
   - {at: "None of that is guaranteed", src: "broll/pe4916486.mp4", from: 1.0, move: "none"}
   - {at: "But it’s a cycle a normal", src: "broll/pe28865259.mp4", from: 4.0, move: "none"}
   - {at: "So Amazon’s biggest maritime", src: "broll/pe35860981.mp4", from: 8.0, move: "none", reuse: "container ship from a drone, ep2 clip at another moment"}
-  - {"at": "its ability to find ships", "src": "pd/pending_236.mp4"}
-  - {"at": "It’s its ability to bring together", "src": "pd/pending_237.mp4"}
-  - {"at": "You can see it in the numbers", "src": "pd/pending_238.mp4"}
+  - {at: "its ability to find ships", src: "pd/yt_yB2C4mKHqIg.mp4", from: 28.95, move: "none", real: true}
+  - {"at": "It’s its ability to bring together", "src": "pd/pending_245.mp4"}
+  - {at: "You can see it in the numbers", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 35.2, move: "none", real: true}
   - {at: "In 2021, according to Ocean", src: "broll/pe28100375.mp4", from: 60.0, move: "none", reuse: "Long Beach port, ep2 clip at another moment"}
-  - {"at": "about 1,100 forty-foot containers", "src": "pd/pending_240.mp4"}
+  - {"at": "about 1,100 forty-foot containers", "src": "pd/pending_248.mp4"}
   - {at: "across the Pacific, enough", src: "broll/pe31873435.mp4", from: 2.0, move: "none", quick: true}
   - {at: "to rank among the top", src: "broll/pe13372285.mp4", from: 14.0, move: "none", reuse: "container ship close, ep4 clip at another moment"}
-  - {"at": "In the first five months of 2024", "src": "pd/pending_243.mp4"}
-  - {"at": "ranked it seventh among", "src": "pd/pending_244.mp4"}
+  - {"at": "In the first five months of 2024", "src": "pd/pending_251.mp4"}
+  - {at: "ranked it seventh among", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 45.4, move: "none"}
   - {at: "on the eastbound trans-Pacific", src: "broll/pe11395713.mp4", from: 4.0, move: "none", reuse: "ship on open sea, ep3 clip at another moment"}
   - {at: "with volumes up 75%", src: "broll/pe30899355.mp4", from: 6.0, move: "none"}
-  - {"at": "In the 12 months to March", "src": "pd/pending_247.mp4"}
-  - {"at": "says Amazon handled the equivalent", "src": "pd/pending_248.mp4"}
+  - {"at": "In the 12 months to March", "src": "pd/pending_255.mp4"}
+  - {at: "says Amazon handled the equivalent", src: "pd/yt_3shYZbTJqyc.mp4", from: 99.4, move: "none"}
   - {at: "194,000 twenty-foot containers", src: "broll/pe30261704.mp4", from: 8.0, move: "none", reuse: "thousands of containers, ep2 clip at another moment"}
-  - {"at": "And in the first quarter of", "src": "pd/pending_250.mp4"}
+  - {"at": "And in the first quarter of", "src": "pd/pending_258.mp4"}
   - {at: "bill-of-lading data from", src: "broll/pe8348730.mp4", from: 2.0, move: "none"}
-  - {"at": "it took first place among", "src": "pd/pending_252.mp4"}
-  - {"at": "from China to the United States", "src": "pd/pending_253.mp4"}
+  - {"at": "it took first place among", "src": "pd/pending_260.mp4"}
+  - {at: "from China to the United States", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 83.2, move: "none"}
   - {at: "That top spot needs context", src: "broll/pe6190778.mp4", from: 4.0, move: "none"}
   - {at: "It came while US imports", src: "broll/pe28865257.mp4", from: 2.0, move: "none", hold: "one full clause"}
-  - {"at": "and Amazon won by the equivalent", "src": "pd/pending_256.mp4"}
-  - {"at": "only about 20 twenty-foot", "src": "pd/pending_257.mp4"}
+  - {at: "and Amazon won by the equivalent", src: "pd/yt_3shYZbTJqyc.mp4", from: 118.0, move: "none"}
+  - {"at": "only about 20 twenty-foot", "src": "pd/pending_265.mp4"}
   - {at: "These figures also come from", src: "broll/pe7579941.mp4", from: 3.0, move: "none"}
-  - {"at": "But the direction of travel", "src": "pd/pending_259.mp4"}
-  - {"at": "Most of us know Amazon", "src": "pd/pending_260.mp4"}
+  - {"at": "But the direction of travel", "src": "pd/pending_267.mp4"}
+  - {"at": "Most of us know Amazon", "src": "pd/pending_268.mp4"}
   - {at: "But behind that convenience is", src: "broll/pe16922514.mp4", from: 8.0, move: "none", reuse: "loaded container ship, ep4 clip at another moment"}
-  - {"at": "network of ships, ports", "src": "pd/pending_262.mp4"}
-  - {"at": "that most of us never see", "src": "pd/pending_263.mp4"}
+  - {at: "network of ships, ports", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 90.0, move: "none"}
+  - {at: "that most of us never see", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 100.68, move: "none", real: true}
   - {at: "And if you enjoy discovering", src: "broll/pe35907888.mp4", from: 10.0, move: "none", reuse: "port at night, ep6 clip at another moment"}
-  - {"at": "subscribe to By Design", "src": "pd/pending_265.mp4"}
+  - {at: "subscribe to By Design", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 8.3, move: "none", real: true, reuse: "another moment of a long take"}
   - {at: "Until recently, much of", page: "chapter", n: 7, title: "Open to everyone"}
-  - {"at": "was built around its own", "src": "pd/pending_267.mp4"}
-  - {"at": "Then it decided to open that", "src": "pd/pending_268.mp4"}
-  - {"at": "In September 2023, it launched", "src": "pd/pending_269.mp4"}
-  - {"at": "bundling ocean freight, bulk storage", "src": "pd/pending_270.mp4"}
-  - {"at": "Then, in May 2026, it went", "src": "pd/pending_271.mp4"}
-  - {"at": "It launched Amazon Supply", "src": "pd/pending_272.mp4"}
-  - {"at": "opening its freight, warehousing", "src": "pd/pending_273.mp4"}
-  - {"at": "to businesses beyond its own", "src": "pd/pending_274.mp4"}
-  - {"at": "The early customers are using", "src": "pd/pending_275.mp4"}
-  - {"at": "different parts of it", "src": "pd/pending_276.mp4"}
-  - {"at": "Gamble uses Amazon’s freight", "src": "pd/pending_277.mp4"}
-  - {"at": "to move raw materials and finished", "src": "pd/pending_278.mp4"}
+  - {"at": "was built around its own", "src": "pd/pending_275.mp4"}
+  - {at: "Then it decided to open that", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 32.9, move: "none"}
+  - {at: "up to everyone else", src: "pd/yt_sBrowiLrW_o.mp4", from: 53.45, move: "none", real: true}
+  - {"at": "In September 2023, it launched", "src": "pd/pending_278.mp4"}
+  - {"at": "bundling ocean freight, bulk storage", "src": "pd/pending_279.mp4"}
+  - {"at": "Then, in May 2026, it went", "src": "pd/pending_280.mp4"}
+  - {"at": "It launched Amazon Supply", "src": "pd/pending_281.mp4"}
+  - {at: "opening its freight, warehousing", src: "pd/yt_sBrowiLrW_o.mp4", from: 11.32, move: "none", quick: true, real: "true,quick=true"}
+  - {at: "warehousing and delivery", src: "pd/yt_4gQxinr8Tak.mp4", from: 38.05, move: "none", real: true}
+  - {"at": "to businesses beyond its own", "src": "pd/pending_284.mp4"}
+  - {at: "The early customers are using", src: "pd/yt_sBrowiLrW_o.mp4", from: 33.62, move: "none", real: true}
+  - {"at": "different parts of it", "src": "pd/pending_286.mp4"}
+  - {"at": "Gamble uses Amazon’s freight", "src": "pd/pending_287.mp4"}
+  - {"at": "to move raw materials and finished", "src": "pd/pending_288.mp4"}
   - {at: "3M uses them", page: "photo", src: "archive/m3.jpg", zoom: 0.05}
   - {at: "from its factories to distribution", src: "broll/pe36525715.mp4", from: 2.0, move: "none"}
   - {at: "Lands’ End keeps its inventory", src: "broll/pe7669195.mp4", from: 1.0, move: "none"}
-  - {"at": "and American Eagle uses", "src": "pd/pending_282.mp4"}
-  - {"at": "Amazon says the freight side", "src": "pd/pending_283.mp4"}
-  - {"at": "24,000 intermodal containers and", "src": "pd/pending_284.mp4"}
-  - {"at": "more than 100 aircraft", "src": "pd/pending_285.mp4"}
-  - {"at": "Not all of that is ocean", "src": "pd/pending_286.mp4"}
-  - {"at": "But it shows the scale of what’s", "src": "pd/pending_287.mp4"}
-  - {"at": "Amazon’s chief executive, Andy Jassy", "src": "pd/pending_288.mp4"}
+  - {"at": "and American Eagle uses", "src": "pd/pending_292.mp4"}
+  - {at: "Amazon says the freight side", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 62.15, move: "none", real: true}
+  - {at: "more than 80,000 trailers", src: "pd/yt_4gQxinr8Tak.mp4", from: 46.62, move: "none", real: true}
+  - {at: "24,000 intermodal containers and", src: "pd/yt_sBrowiLrW_o.mp4", from: 10.0, move: "none", quick: true, real: "true,quick=true"}
+  - {at: "intermodal containers and", src: "pd/yt_sBrowiLrW_o.mp4", from: 4.15, move: "none", real: true}
+  - {"at": "more than 100 aircraft", "src": "pd/pending_297.mp4"}
+  - {"at": "Not all of that is ocean", "src": "pd/pending_298.mp4"}
+  - {"at": "But it shows the scale of what’s", "src": "pd/pending_299.mp4"}
+  - {at: "Amazon’s chief executive, Andy Jassy", src: "pd/yt_trHT6thsoZ0.mp4", from: 25.0, move: "none"}
   - {at: "compared it to Amazon Web Services", src: "broll/pe5028622.mp4", from: 4.0, move: "none"}
   - {at: "selling access to computing infrastructure", src: "broll/pe7140937.mp4", from: 2.0, move: "none", hold: "one full clause"}
-  - {"at": "The comparison isn’t exact", "src": "pd/pending_291.mp4"}
+  - {at: "The comparison isn’t exact", src: "pd/yt_trHT6thsoZ0.mp4", from: 120.0, move: "none"}
   - {at: "Ocean shipping has very different", src: "broll/pe19779956.mp4", from: 4.0, move: "none"}
   - {at: "capacity limits from cloud computing", src: "broll/pe13550579.mp4", from: 2.0, move: "none"}
-  - {"at": "But the idea is the same", "src": "pd/pending_294.mp4"}
-  - {"at": "is being turned into a product", "src": "pd/pending_295.mp4"}
+  - {at: "But the idea is the same", src: "pd/yt_sBrowiLrW_o.mp4", from: 24.25, move: "none", real: true}
+  - {at: "Something that started as", src: "pd/yt_sBrowiLrW_o.mp4", from: 35.56, move: "none", quick: true, real: true}
+  - {at: "is being turned into a product", src: "pd/yt_yB2C4mKHqIg.mp4", from: 94.6, move: "none", real: true}
   - {at: "So does that mean Amazon", page: "chapter", n: 8, title: "Will it replace Maersk?"}
   - {at: "Not necessarily. Amazon’s", src: "broll/pe15833309.mp4", from: 4.0, move: "none", reuse: "Hapag-Lloyd ship, ep2 clip at another moment"}
   - {at: "Amazon’s ocean freight still depends", src: "broll/pe36286000.mp4", from: 14.0, move: "none", reuse: "MSC ship, ep4 clip at another moment"}
-  - {"at": "established shipping companies", "src": "pd/pending_299.mp4"}
-  - {"at": "They decide how capacity is", "src": "pd/pending_300.mp4"}
-  - {"at": "and have the relationships with ports", "src": "pd/pending_301.mp4"}
-  - {"at": "When space gets tight", "src": "pd/pending_302.mp4"}
-  - {"at": "over who gets capacity and", "src": "pd/pending_303.mp4"}
-  - {"at": "And Maersk itself has been", "src": "pd/pending_304.mp4"}
-  - {"at": "into warehousing and inland logistics", "src": "pd/pending_305.mp4"}
-  - {"at": "competing for the same end-to-end", "src": "pd/pending_306.mp4"}
+  - {"at": "established shipping companies", "src": "pd/pending_312.mp4"}
+  - {"at": "They decide how capacity is", "src": "pd/pending_313.mp4"}
+  - {"at": "and have the relationships with ports", "src": "pd/pending_314.mp4"}
+  - {at: "When space gets tight", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 39.6, move: "none", quick: true, reuse: "another moment of a long take"}
+  - {at: "those shipping lines still", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 24.2, move: "none"}
+  - {"at": "over who gets capacity and", "src": "pd/pending_317.mp4"}
+  - {"at": "And Maersk itself has been", "src": "pd/pending_318.mp4"}
+  - {"at": "into warehousing and inland logistics", "src": "pd/pending_319.mp4"}
+  - {"at": "competing for the same end-to-end", "src": "pd/pending_320.mp4"}
   - {at: "The companies more directly", src: "broll/pe7989474.mp4", from: 1.0, move: "none"}
   - {at: "the freight forwarders and", src: "broll/pe4292300.mp4", from: 2.0, move: "none"}
   - {at: "that sell the journey, not", src: "broll/pe38774214.mp4", from: 3.0, move: "none"}
   - {at: "Even there, analysts point out", src: "broll/pe29838682.mp4", from: 1.0, move: "none"}
   - {at: "across the entire global", src: "broll/pe35907889.mp4", from: 10.0, move: "none"}
   - {at: "would take far more infrastructure", src: "broll/pe12719037.mp4", from: 3.0, move: "none"}
-  - {"at": "And for sellers, there’s a", "src": "pd/pending_313.mp4"}
-  - {"at": "Handing the whole chain to", "src": "pd/pending_314.mp4"}
-  - {"at": "But it means depending even", "src": "pd/pending_315.mp4"}
-  - {"at": "Back in 2016, Ryan Petersen", "src": "pd/pending_316.mp4"}
+  - {at: "And for sellers, there’s a", src: "pd/yt_yB2C4mKHqIg.mp4", from: 83.05, move: "none", real: true}
+  - {"at": "Handing the whole chain to", "src": "pd/pending_328.mp4"}
+  - {at: "But it means depending even", src: "pd/yt_yB2C4mKHqIg.mp4", from: 24.1, move: "none", real: true}
+  - {at: "on one company", src: "pd/yt_yB2C4mKHqIg.mp4", from: 70.75, move: "none", quick: true, real: "true,quick=true"}
+  - {at: "Back in 2016, Ryan Petersen", src: "pd/yt_HPdFA8tqMxY.mp4", from: 345.5, move: "none", real: true, crop: [0.07, 0.085, 0.84, 0.84], reuse: "callback to Petersen"}
   - {at: "might not want to share", src: "broll/pe7710453.mp4", from: 4.0, move: "none"}
-  - {at: "with the same company that runs", page: "photo", src: "archive/amazon_hq.jpg", zoom: 0.05}
-  - {"at": "That tension hasn’t gone away", "src": "pd/pending_319.mp4"}
+  - {at: "with the same company that runs", page: "photo", src: "archive/amazon_hq.jpg", zoom: 0.05, crop: [0, 0.03, 1, 0.843]}
+  - {at: "That tension hasn’t gone away", src: "pd/yt_yB2C4mKHqIg.mp4", from: 68.1, move: "none", real: true}
   - {at: "What makes Amazon’s approach so", src: "broll/pe4593637.mp4", from: 60.0, move: "none", reuse: "ship at dusk, ep4 clip at another moment"}
-  - {"at": "much of the shipping capacity", "src": "pd/pending_321.mp4"}
+  - {"at": "much of the shipping capacity", "src": "pd/pending_336.mp4"}
   - {at: "without committing billions to a", src: "broll/pe38415765.mp4", from: 2.0, move: "none", reuse: "shipyard welder, ep4 clip at another moment"}
-  - {"at": "Ships can be hired.", "src": "pd/pending_323.mp4"}
-  - {"at": "Space can be bought.", "src": "pd/pending_324.mp4"}
-  - {"at": "But a network of customers, cargo", "src": "pd/pending_325.mp4"}
-  - {"at": "that keeps generating demand for", "src": "pd/pending_326.mp4"}
+  - {at: "Ships can be hired.", src: "pd/yt_6OpBfZ7CHm4.mp4", from: 51.0, move: "none", quick: true}
+  - {"at": "Space can be bought.", "src": "pd/pending_339.mp4"}
+  - {"at": "But a network of customers, cargo", "src": "pd/pending_340.mp4"}
+  - {"at": "that keeps generating demand for", "src": "pd/pending_341.mp4"}
   - {at: "is much harder to copy", src: "broll/pe6079421.mp4", from: 6.0, move: "none"}
-  - {"at": "Think back to that ship", "src": "pd/pending_328.mp4"}
-  - {"at": "The remarkable thing wasn’t", "src": "pd/pending_329.mp4"}
+  - {at: "Think back to that ship", src: "pd/yt_HxXJ8Q2GCs4.mp4", box: true, from: 319.0, move: "none", reuse: "the same ship, back from the opening"}
+  - {at: "The remarkable thing wasn’t", src: "pd/yt_-2rYxRW0ORE.mp4", from: 36.0, move: "none"}
   - {at: "had found a new way to move", src: "broll/pe29903802.mp4", from: 10.0, move: "none"}
   - {at: "Shipping companies have been doing", page: "photo", src: "archive/sealand.jpg", zoom: 0.05}
-  - {"at": "for generations. It was", "src": "pd/pending_332.mp4"}
-  - {"at": "the voyage part of something much", "src": "pd/pending_333.mp4"}
+  - {"at": "for generations. It was", "src": "pd/pending_347.mp4"}
+  - {at: "the voyage part of something much", src: "pd/yt_3shYZbTJqyc.mp4", from: 111.0, move: "none", reuse: "another moment of a long take"}
   - {at: "A shipping line sells space on", src: "broll/pe34043280.mp4", from: 30.0, move: "none", reuse: "containers from straight above, ep4 clip at another moment"}
   - {at: "Amazon sells the journey from", src: "broll/pe7423954.mp4", from: 3.0, move: "none"}
-  - {"at": "to a customer’s front door", "src": "pd/pending_336.mp4"}
+  - {"at": "to a customer’s front door", "src": "pd/pending_351.mp4"}
   - {at: "It doesn’t need the ocean’s biggest", src: "broll/pe32746857.mp4", from: 6.0, move: "none"}
   - {at: "It just needs enough say", src: "broll/pe13378528.mp4", from: 10.0, move: "none"}
-  - {"at": "Now, if you ran one of", "src": "pd/pending_339.mp4"}
+  - {"at": "Now, if you ran one of", "src": "pd/pending_354.mp4"}
   - {at: "would you see Amazon’s expansion", src: "broll/pe5553005.mp4", from: 3.0, move: "none"}
   - {at: "a threat, or a bit", src: "broll/pe35699216.mp4", from: 10.0, move: "none", reuse: "container ship close, ep4 clip at another moment"}
   - {at: "Let me know in the comments", src: "broll/pe40302723.mp4", from: 5.0, move: "none", reuse: "container ship crossing open water at sunset, ep3 clip at another moment"}

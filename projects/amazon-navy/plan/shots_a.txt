@@ -2,26 +2,27 @@
 0 | X:hero, giant container ship at open sea from the air
 an unusual ship | GRL@153
 arrived at the Port of Houston | CNB@319.0
-It wasn’t a conventional | GRL@120
+It wasn’t a conventional | GRL@142.95
 Its operator, G2 Ocean | G2O@31
-specialises in cargo like timber | GRL@172
+specialises in cargo like timber | GRL@164.2
 But among the cargo being | P11@1
 hundreds of containers carrying | CNB@327.0
 Not Maersk | X:Maersk containers or ship | quick=true
 Not MSC | X:MSC ship or containers | quick=true
 Amazon. By early | CNB@311.0 | real=true
 according to data from Import | LAF@43
-the largest provider of ocean freight | LBA@23
+the largest provider of ocean freight | LBA@20.8
 on the China-to-US trade | YAN@70
 that don’t operate ships | IMD@37.45 | real=true
-And it got there without | X:container ship at sea, bow or side, cinematic
+And it got there without | G2O@66
 Call it a shadow navy | X:ship at sea in dusk or fog, moody
 Not a secret fleet | X:signing a contract, close up
 contracts and hired shipping | LAF@57
 So what did Amazon register | X:lawyer reading documents at a desk
 Why doesn’t it need | USC@125.2
-And how is it turning | IMD@22.05
-into a business? Here’s | IMD@21
+And how is it turning | IMD@22.05 | real=true
+into a business? Here’s | CTS@13.15 | real=true
+Here’s the story | GRL@262.6
 Start with something you’ve | C:1 The journey behind the click
 You order something online | X:person shopping online on a phone or laptop at home
 turns up a day | SHP@14
@@ -39,7 +40,7 @@ P:costs | P:costs
 And that isn’t even a complete | X:accountant or finance report on a desk
 spends bringing goods in from | X:goods or pallets in a Chinese factory warehouse
 But it gives you some idea | IMD@39.55
-important transportation has | IMD@19.45
+important transportation has | IMD@19.45 | real=true
 to the business | CTS@34.15 | real=true
 
 So it makes sense that Amazon | ATE@135
@@ -47,7 +48,7 @@ one of the longest stages | X:ship crossing the ocean, long wake, aerial
 journey. The ocean. The | X:open ocean surface, waves
 The way it did that started | C:2 A piece of paperwork
 Back in 2004, Amazon bought | X:Beijing skyline, modern business district
-a Chinese online retailer called | CNB@439.7
+online retailer called | CNB@439.55 | real=true
 for about $75 million | X:Beijing at night or yuan and dollars
 It became Amazon China | X:Beijing office towers street
 And one of its subsidiaries | X:courier scooter or parcels in a Chinese city
@@ -55,7 +56,7 @@ Beijing Century Joyo Courier | X:parcels sorted in a Chinese depot
 In November 2015, that subsidiary | pe8060739@1
 with America’s Federal Maritime | pe6133588@6
 something with a long official | X:official document, stamp
-a non-vessel-operating common | X:ship documents or bill of lading, close
+a non-vessel-operating common | VIE@31
 In the industry, it’s often | X:shipping office, people at screens
 P:nvo | P:nvo
 and takes on legal responsibility | X:handshake in an office, logistics
@@ -71,21 +72,22 @@ Amazon didn’t invent this | LAF@81
 Many freight forwarders also register | X:freight forwarder office, logistics staff with containers
 though legally the two | X:two people comparing contracts at a table
 What made Amazon different | FCT@26
-what sat behind the registration | IMD@66
+what sat behind the registration | HOU@129
 Nobody at Amazon announced it | pe32971132@12
 A rival spotted it | X:man searching on a laptop at night
 In January 2016, Ryan Petersen | A:petersen
-the boss of the freight forwarder | PET@205
+the boss of the freight forwarder | PET@201.5 | real=true | crop=[0.07,0.085,0.84,0.84]
 found the listing and wrote | X:typing on a laptop, close
 His explanation for why | X:Shenzhen skyline
 is the key to this | YAN@52
-Amazon’s ocean service, he argued | GSM@45
+Amazon’s ocean service, he argued | GSM@1.9
+would be far more attractive | GSM@77.35
 to Chinese sellers than to | X:Chinese small business worker packing orders
 Chinese factories and merchants | X:Chinese factory workers, modern
 into Amazon’s American warehouses | ASC@27
 And within months, it was | YAN@27
 By January 2017, shipping records | X:containers stacked at a port, close
-about 150 containers from China | X:container lifted by a crane, one box
+about 150 containers from China | VIE@45
 since the previous October | X:truck with one container leaving port
-By the start of 2018 | HOU@123
+By the start of 2018 | HOU@123 | reuse=another moment of a long take
 the reported count was over | HTT@31
