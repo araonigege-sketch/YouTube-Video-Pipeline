@@ -24,7 +24,7 @@ S('None of this means',()=>CL_('amb1',{}));
 S('What these religious',()=>A('lastj','.5,.40,1.3 .5,.41,1.6'));
 S('the belief that the moral',()=>CL_('oliv2'));
 S('and that ultimate',()=>hook({cam:[[761.2,hook.ix(.284)-1.4,.9,3.6,hook.ix(.284),1.05,hook.iz(.78)],[765,hook.ix(.284)+.8,1.3,3.9,hook.ix(.284),1.15,hook.iz(.78)]],amb:.55}));
-S('But justice still',()=>A('justb','.5,.30,1.0 .5,.24,1.18',{dir:1}));
+S('But justice still',()=>A('justb','.5,.30,1.0 .5,.24,1.18',{dir:1,sk:1}));
 S('Because in many',()=>A('ancgr','.5,.35,1.1 .5,.6,1.35'));
 S("They're still part",()=>CL_('gfam'));
 };

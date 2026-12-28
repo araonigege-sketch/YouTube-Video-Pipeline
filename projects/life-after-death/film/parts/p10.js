@@ -15,7 +15,7 @@ S("Religion isn't the only",()=>CL_('gen2'));
 S('Others through art',()=>CL_('sculp'));
 S('discoveries institutions',()=>CL_('manlib'));
 S('In one famous early',()=>cite('Journal of Personality and Social Psychology','1989',['Evidence for Terror Management','Theory: I. The Effects of','Mortality Salience…'],'Rosenblatt, Greenberg, Solomon and colleagues',{px:70,c0:'#4a2626',c1:'#140808'}));
-S('judges who were first',()=>A('pimac','.5,.50,1.0 .47,.40,1.25'));
+S('judges who were first',()=>A('pimac','.5,.50,1.0 .47,.40,1.25',{sk:1}));
 S('subsequently set higher',()=>model('coins',{a:t=>4*pr(t,w('subsequently',-.3),w('subsequently',.5)),b:t=>34*pr(t,w('set higher',-.1),w('hypothetical defendant',.8)),cam:[[0,.2,1.6,5.6,0,.75,0],[1,1.0,1.4,4.7,.2,.9,0]],txt:[num('set higher bail','The researchers interpreted','$50 → $455',['average bail, 1989 study'],{px:128,x:110,y:200,sa:.6})]}));
 S('The researchers interpreted',()=>CL_('fogcem'));
 S("strengthen people's",()=>A('judg','.62,.45,1.4 .45,.5,1.15'));

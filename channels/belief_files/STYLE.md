@@ -155,4 +155,6 @@ Keep what episode 2 did (real artefacts, documents and footage that match the st
    Never let a card touch a face at any moment of a moving clip.
 4. **Banned: stock actors playing judges, gavels and any staged footage** that looks "like something from a school play". Use the real place (the Tucson courthouse for the Tucson judges' study), a real document, or period art.
    Read each clip's four frames asking "would anyone believe this is real?"
-5. Footage filmed at 24 or 25 fps is conformed to one real frame per film frame by `tools/clips.py`, so it never stutters.
+5. **No stutter in footage.** Clips filmed at 24 or 25 fps are conformed to one real frame per film frame by `tools/clips.py` (`settb=1/30,setpts=N,fps=30`; without `settb` the old beat comes back). Prove it: `tools/repeats.py` must print
+   0 clips (a clip with repeats baked into its file goes in `BAKED`). Never trust the command alone, measure the frames.
+6. **After any partial redraw run `tools/splices.py`:** it compares both edges of every redrawn stretch. Replacing one clip or relic with a picture shifts the alternating zoom of everything after it: pass `{sk:1}` to the new `A(...)`.
