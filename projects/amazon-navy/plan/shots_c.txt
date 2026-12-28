@@ -31,9 +31,10 @@ to the US, the UK | X:Port of Felixstowe or UK container port
 the EU and Japan | X:Hamburg or Rotterdam container port aerial
 and Japan, and from | X:Japan port, Tokyo or Yokohama containers | quick=true
 and from Vietnam to the | VIE@10
-That’s the trick | CTS@44
+That’s the trick | IMD@64.52 | real=true
 cargo was already heading | FCT@83
-Amazon simply offered to carry | IMD@76
+Amazon simply offered to carry | IMD@77.0 | real=true
+to carry it there | CTS@44.85 | real=true
 P:flywheel | P:flywheel
 None of that is guaranteed | X:stormy sea from ship deck
 But it’s a cycle a normal | X:freight trucks on a highway at dusk
@@ -50,7 +51,7 @@ ranked it seventh among | LBA@70
 on the eastbound trans-Pacific | X:ship on open ocean, sunrise
 with volumes up 75% | X:cranes unloading fast at a terminal
 In the 12 months to March | LAF@85
-says Amazon handled the equivalent | CTS@18
+says Amazon handled the equivalent | USC@99.4
 194,000 twenty-foot containers | X:thousands of containers, straight down aerial
 And in the first quarter of | YAN@62
 bill-of-lading data from | X:data on a computer screen, shipping
@@ -58,7 +59,7 @@ it took first place among | LAF@117
 from China to the United States | LBA@47
 That top spot needs context | X:empty dock or thin container yard
 It came while US imports | X:US customs, American flag at port
-and Amazon won by the equivalent | CTS@28.6
+and Amazon won by the equivalent | USC@118.0
 only about 20 twenty-foot | X:twenty containers on a small ship or truck line
 These figures also come from | X:analyst comparing charts on screens
 But the direction of travel | G2O@73
@@ -70,14 +71,15 @@ And if you enjoy discovering | X:Joe style: port at night glowing, wide
 subscribe to By Design | X:container ship sailing toward horizon, wide
 Until recently, much of | C:7 Open to everyone
 was built around its own | FCT@30
-Then it decided to open that | CTS@45
+Then it decided to open that | CTS@42.95 | real=true
+up to everyone else | IMD@53.45 | real=true
 In September 2023, it launched | SCA@8.4
 bundling ocean freight, bulk storage | SCA@11
 Then, in May 2026, it went | ASC@83
 It launched Amazon Supply | IMD@86
 opening its freight, warehousing | IMD@6
 to businesses beyond its own | ASC@54
-The early customers are using | IMD@26
+The early customers are using | IMD@33.62 | real=true
 different parts of it | ATE@94
 Gamble uses Amazon’s freight | PNG@336
 to move raw materials and finished | PNG@351
@@ -85,7 +87,8 @@ to move raw materials and finished | PNG@351
 from its factories to distribution | X:factory production line, tape or adhesive or general, US
 Lands’ End keeps its inventory | pe7669195@1
 and American Eagle uses | AEO@55
-Amazon says the freight side | IMD@67
+Amazon says the freight side | LBA@2
+more than 80,000 trailers | CTS@46.62 | real=true
 24,000 intermodal containers and | IMD@33
 more than 100 aircraft | AIR@18
 Not all of that is ocean | AIR@12
@@ -96,7 +99,8 @@ selling access to computing infrastructure | X:data centre aisle, technician
 The comparison isn’t exact | JAS@120
 Ocean shipping has very different | X:container ship in heavy swell
 capacity limits from cloud computing | X:network cables or server lights, close
-But the idea is the same | IMD@36
+But the idea is the same | IMD@24.25 | real=true
+Something that started as | IMD@35.52 | real=true
 is being turned into a product | GSM@30
 So does that mean Amazon | C:8 Will it replace Maersk?
 Not necessarily. Amazon’s | X:Maersk ship at sea, aerial
@@ -130,8 +134,8 @@ Space can be bought. | X:container lowered into a slot on deck
 But a network of customers, cargo | FCT@606
 that keeps generating demand for | HER@126
 is much harder to copy | X:warehouse robots or huge fulfilment hall
-Think back to that ship | CNB@325
-The remarkable thing wasn’t | HOU@28
+Think back to that ship | CNB@319.0 | reuse=the same ship, back from the opening
+The remarkable thing wasn’t | HOU@36
 had found a new way to move | X:old container ship photo or cargo ship, general
 Shipping companies have been doing | A:sealand
 for generations. It was | P11@46

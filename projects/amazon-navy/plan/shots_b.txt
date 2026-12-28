@@ -7,7 +7,7 @@ a container slot here, a few | LAF@99
 The shipping line runs the ship | X:ship bridge, officer at the controls
 The second is to buy in bulk | X:warehouse full of pallets, wide
 and you can negotiate contracts | X:business negotiation at a table
-Scale gives you bargaining power | HOU@84
+Scale gives you bargaining power | HOU@100
 though it doesn’t guarantee space | HTT@293
 The third is to charter a ship | GRL@138
 You hire it for a single voyage | X:bulk carrier or geared ship under way
@@ -32,7 +32,7 @@ In January 2016, Flexport said | X:idle container ships at anchor
 were paying under $1,300 | X:port crane with few containers, grey
 to move a 40-foot container from | YAN@79
 Shenzhen to Los Angeles | X:Los Angeles skyline or San Pedro bay
-Five years later, during | USC@50
+Five years later, during | USC@53.0
 reported container prices of | HTT@325
 Buying a ship is a commitment | X:ship in dry dock
 through good markets and bad | X:laid up ship or grey harbour
@@ -45,46 +45,48 @@ Factories were disrupted | X:quiet factory or masked workers in a factory
 Containers were in the wrong | X:containers stacked high, drone
 And America’s biggest port complex | LBA@80
 Los Angeles and Long Beach, was | USC@62
-One ocean freight analyst counted | USC@2
-counted 79 vessels waiting | USC@84
-some for up to 45 days | USC@18
+One ocean freight analyst counted | USC@0.5 | quick=true
+counted 79 vessels waiting | USC@5.4
+some for up to 45 days | USC@17.3
 For retailers, the problem wasn’t | X:empty shelves in a shop
 It was goods arriving too late | X:Christmas shopping, decorated store or street
-So Amazon went around the jam | CNB@317
+So Amazon went around the jam | CNB@322.3
 chartered general cargo ships, like | GRL@94
 and sent them to less crowded | HOU@10
 Another Amazon shipment went to Everett | EVT@126
-a port better known for cement | CNB@481
+a port better known for cement | CNB@486.5
 before being trucked south | X:truck on a highway, Pacific Northwest, evergreen trees
-According to the same analyst | CNB@471
+According to the same analyst | CNB@467.5
 waited just two days | EVT@98
-while others waited for weeks | USC@34
+while others waited for weeks | USC@91.0
 It also tackled another shortage | CTS@17
 According to reporting during | X:container factory welding, Chinese workers
-making its own 53-foot containers | IMD@70
+making its own 53-foot containers | IMD@0.1 | real=true
 in China around 2018 | X:Chinese container factory yard, rows of new containers
 Most international containers are | X:row of 20 and 40 ft containers, close
-A 53-foot box is a standard | CTS@39
-on trucks and trains in America | IMD@12
-So when one of those containers | IMD@0.5
+A 53-foot box is a standard | IMD@71.25 | real=true
+standard size for domestic | CTS@20.45 | real=true
+trains in America | CTS@35.72
+So when one of those containers | USC@70.0
 it can potentially move straight | ATE@8
-domestic road and rail | CTS@34
+road and rail | IMD@51.22
 And instead of immediately sending | X:empty containers stacked, wide
-Amazon can put it to work | CTS@36
+Amazon can put it to work | CTS@41.35 | real=true
+work somewhere else | IMD@69.7 | real=true
 Owning boxes brings its own | X:container storage depot, stacks from above
 and moving empties around | X:reach stacker moving a container
 But in a year when containers | YAN@38
 removed one big uncertainty | IMD@52
-To be clear, Amazon wasn’t alone | HOU@97
+To be clear, Amazon wasn’t alone | HOU@88
 alone. Walmart, Costco | A:walmart | quick=true
 Costco, Home Depot | A:costco | quick=true
 Home Depot, IKEA | A:homedepot | quick=true
 IKEA and Target | A:ikea | quick=true
 Target chartered ships too | A:target
-And that Houston ship wasn’t | CNB@886
+And that Houston ship wasn’t | HOU@45.5
 a conventional shipping line | GRL@162
 It was proof that a big enough | P11@156
-when everyone else is stuck | USC@79
+when everyone else is stuck | USC@78.0
 But those charters were expensive | GRL@146
 carried a fraction of the cargo | GRL@86
 a giant container ship could | X:giant container ship alongside, tall stacks

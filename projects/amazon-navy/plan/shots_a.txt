@@ -1,26 +1,26 @@
 # phrase | source[@from] | options     (ALIAS@sec = owner clip; X: = stock slot; A: = photo; P: = pencil page; C: = chapter)
 0 | X:hero, giant container ship at open sea from the air
 an unusual ship | GRL@153
-arrived at the Port of Houston | CNB@313
+arrived at the Port of Houston | CNB@319.0
 It wasn’t a conventional | GRL@120
 Its operator, G2 Ocean | G2O@31
 specialises in cargo like timber | GRL@172
 But among the cargo being | P11@1
-hundreds of containers carrying | CNB@322
+hundreds of containers carrying | CNB@327.0
 Not Maersk | X:Maersk containers or ship | quick=true
 Not MSC | X:MSC ship or containers | quick=true
-Amazon. By early | CTS@16
+Amazon. By early | CNB@311.0 | real=true
 according to data from Import | LAF@43
 the largest provider of ocean freight | LBA@23
 on the China-to-US trade | YAN@70
-that don’t operate ships | CTS@21
+that don’t operate ships | IMD@37.45 | real=true
 And it got there without | X:container ship at sea, bow or side, cinematic
 Call it a shadow navy | X:ship at sea in dusk or fog, moody
 Not a secret fleet | X:signing a contract, close up
 contracts and hired shipping | LAF@57
 So what did Amazon register | X:lawyer reading documents at a desk
-Why doesn’t it need | USC@124
-And how is it turning | CTS@46
+Why doesn’t it need | USC@125.2
+And how is it turning | IMD@22.05
 into a business? Here’s | IMD@21
 Start with something you’ve | C:1 The journey behind the click
 You order something online | X:person shopping online on a phone or laptop at home
@@ -38,14 +38,16 @@ And that journey is expensive | LAF@72
 P:costs | P:costs
 And that isn’t even a complete | X:accountant or finance report on a desk
 spends bringing goods in from | X:goods or pallets in a Chinese factory warehouse
-But it gives you some idea | IMD@40
-transportation has become to the | CTS@31
+But it gives you some idea | IMD@39.55
+important transportation has | IMD@19.45
+to the business | CTS@34.15 | real=true
+
 So it makes sense that Amazon | ATE@135
 one of the longest stages | X:ship crossing the ocean, long wake, aerial
 journey. The ocean. The | X:open ocean surface, waves
 The way it did that started | C:2 A piece of paperwork
 Back in 2004, Amazon bought | X:Beijing skyline, modern business district
-a Chinese online retailer called | CNB@431
+a Chinese online retailer called | CNB@439.7
 for about $75 million | X:Beijing at night or yuan and dollars
 It became Amazon China | X:Beijing office towers street
 And one of its subsidiaries | X:courier scooter or parcels in a Chinese city
@@ -85,5 +87,5 @@ And within months, it was | YAN@27
 By January 2017, shipping records | X:containers stacked at a port, close
 about 150 containers from China | X:container lifted by a crane, one box
 since the previous October | X:truck with one container leaving port
-By the start of 2018 | HOU@120
+By the start of 2018 | HOU@123
 the reported count was over | HTT@31
