@@ -27,14 +27,14 @@ Its ocean service, Amazon Global | AGL@15
 can arrange to collect the goods | X:truck loading at a Chinese factory
 ship them, handle customs | GSM@43.95 | real=true
 and deliver them into Amazon’s | AGL@40
-From there, they can be stored | SCA@22
+From there, they can be stored | SCA@13.35 | real=true
 and sent on to fulfilment centres | ASC@33.2
 ready to be packed | FCT@464.55 | real=true
 That service now runs from | YAN@27.45 | real=true
 to the US, the UK | X:Port of Felixstowe or UK container port
 the EU and Japan | X:Hamburg or Rotterdam container port aerial
 and Japan, and from | X:Japan port, Tokyo or Yokohama containers | quick=true
-and from Vietnam to the | VIE@10
+and from Vietnam to the | VIE@10.0
 That’s the trick | IMD@64.52 | real=true
 cargo was already heading | FCT@18.85
 Amazon simply offered to carry | IMD@77.0 | real=true
@@ -65,7 +65,7 @@ from China to the United States | LBA@83.2
 That top spot needs context | X:empty dock or thin container yard
 It came while US imports | X:US customs, American flag at port
 and Amazon won by the equivalent | USC@118.0
-only about 20 twenty-foot | VIE@57
+only about 20 twenty-foot | VIE@24.1 | real=true
 These figures also come from | X:analyst comparing charts on screens
 But the direction of travel | G2O@72.1
 Most of us know Amazon | YOU@19.42 | real=true
@@ -80,8 +80,11 @@ Until recently, much of | C:7 Open to everyone
 was built around its own | FCT@545.2
 Then it decided to open that | LBA@32.9
 up to everyone else | IMD@53.45 | real=true
-In September 2023, it launched | SCA@8.4
-bundling ocean freight, bulk storage | SCA@11
+In September 2023, it launched | SCA@4.5 | real=true
+Supply Chain by Amazon, bundling | SCA@0.05 | real=true | quick=true | crop=[0,0,1,1]
+bundling ocean freight, bulk storage | SCA@2.68 | real=true | quick=true
+bulk storage and | SCA@15.7 | real=true | quick=true | reuse=the same warehouse film, a later moment
+fulfilment for sellers | SCA@18.25 | real=true
 Then, in May 2026, it went | ASC@53.4
 It launched Amazon Supply | ASC@36.1 | quick=true
 Supply Chain Services, opening | ASC@83.7
@@ -119,12 +122,14 @@ is being turned into a product | GSM@94.6 | real=true
 So does that mean Amazon | C:8 Will it replace Maersk?
 Not necessarily. Amazon’s | X:Maersk ship at sea, aerial
 Amazon’s ocean freight still depends | X:MSC or CMA CGM ship under way
-established shipping companies | VIE@16
-They decide how capacity is | VIE@90
-and have the relationships with ports | VIE@102
+established shipping companies | VIE@16.22
+They decide how capacity is | VIE@123.3 | real=true
+run the scheduled | VIE@110.65 | real=true | quick=true
+and have the relationships with ports | VIE@97.75
 When space gets tight | LBA@39.6 | reuse=another moment of a long take
 those shipping lines still | LBA@24.2
-over who gets capacity and | VIE@118
+over who gets capacity and | VIE@116.45 | real=true | quick=true
+capacity and at | VIE@119.85 | real=true
 And Maersk itself has been | MSK@0.5
 into warehousing and inland logistics | MSK@31
 competing for the same end-to-end | MSK@42
@@ -146,7 +151,7 @@ What makes Amazon’s approach so | X:container ship at sea, dramatic light
 much of the shipping capacity | LAF@123.7 | real=true
 without committing billions to a | X:shipyard gantry, new ship hull
 Ships can be hired. | GRL@51
-Space can be bought. | VIE@49
+Space can be bought. | VIE@46.6
 But a network of customers, cargo | FCT@102.35 | real=true
 that keeps generating demand for | HER@69.55 | real=true | quick=true
 demand for that | HER@130.02 | real=true | quick=true
@@ -163,7 +168,8 @@ to a customer’s front door | SHP@17.55 | real=true | quick=true
 front door | ATE@12.83 | real=true | quick=true
 It doesn’t need the ocean’s biggest | X:largest container ship, aerial
 It just needs enough say | X:crane lowering container, silhouettes at sunset
-Now, if you ran one of | VIE@126
+Now, if you ran one of | VIE@127.75 | real=true | quick=true
+the world’s biggest shipping lines | VIE@13.6 | real=true
 would you see Amazon’s expansion | X:container ship leaving port at dawn
 a threat, or a bit | X:two big ships at a terminal, aerial
 Let me know in the comments | X:final hero: ship crossing open water, wide

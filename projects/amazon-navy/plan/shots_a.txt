@@ -61,7 +61,7 @@ Beijing Century Joyo Courier | X:parcels sorted in a Chinese depot
 In November 2015, that subsidiary | pe8060739@1
 with America’s Federal Maritime | pe6133588@6
 something with a long official | X:official document, stamp
-a non-vessel-operating common | VIE@31
+a non-vessel-operating common | VIE@29.75
 In the industry, it’s often | X:shipping office, people at screens
 P:nvo | P:nvo
 and takes on legal responsibility | X:handshake in an office, logistics
@@ -92,7 +92,7 @@ Chinese factories and merchants | X:Chinese factory workers, modern
 into Amazon’s American warehouses | FCT@107 | real=true
 And within months, it was | YAN@103.6 | real=true
 By January 2017, shipping records | X:containers stacked at a port, close
-about 150 containers from China | VIE@45
+about 150 containers from China | VIE@52.3
 since the previous October | X:truck with one container leaving port
 By the start of 2018 | HOU@123 | reuse=another moment of a long take
 the reported count was over | HTT@31

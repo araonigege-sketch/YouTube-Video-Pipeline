@@ -10,7 +10,7 @@ CLIPS={'CNB':('HxXJ8Q2GCs4',None),'GRL':('6OpBfZ7CHm4',None),'CTS':('4gQxinr8Tak
        'LBA':('u9ZOKAWjEvE',None),'JAS':('trHT6thsoZ0',None),'PET':('HPdFA8tqMxY',None),'GSM':('yB2C4mKHqIg',None),'AGL':('AOLWTiXrqO4',None),'AIR':('mCTb7fcPhqU',None),
        'LAF':('Q3_UER0Aw0s',None),'YAN':('ZpryKDA8mQg',[0.12,0.175,0.825,0.825]),'EVT':('iWhaVrIs6PQ',LOW),'P11':('ugQF5fxZrgw',None),'G2O':('4eFvM727mns',None),'ATE':('wmLYazDP0Lg',None),
        'SHP':('hGbdNVcdj4s',LOW),'YOU':('PTXvuzFLYxE',LOW),'FCT':('8nKPC-WmLjU',LOW),'HER':('ngakEsAJTgk',None),'VIE':('SCIYhRzWOu0',None),'ASC':('QYDFnmZa_9Q',[0.09,0,0.82,0.82]),
-       'SCA':('texPQH7eLws',LOW),'MSK':('JtOzySF3Yvk',None),'PNG':('9D6Gft-OWLQ',LOW),'AEO':('Rn2hHLj6FX0',None),'HTT':('1r_wC3vrnME',LOW)}
+       'SCA':('texPQH7eLws',[0.09,0,0.82,0.82]),'MSK':('JtOzySF3Yvk',None),'PNG':('9D6Gft-OWLQ',LOW),'AEO':('Rn2hHLj6FX0',None),'HTT':('1r_wC3vrnME',LOW)}
 BOX={'CNB'}                                           # news: shown in a window
 def clip_file(a,t):
     """(file, in-point inside it): the owner's PC sends ranges as yt_<id>_<start>.mp4 or whole videos as yt_<id>.mp4"""

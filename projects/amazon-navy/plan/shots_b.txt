@@ -23,8 +23,8 @@ Say each ship has capacity | X:containers on a ship deck from above
 8,000 twenty-foot containers | LAF@99.7 | real=true
 That gives you more than 400,000 | LAF@57.8
 of capacity a year in each | X:two container ships passing
-Now you have to find the right | VIE@84
-at the right ports, every single | VIE@53
+Now you have to find the right | VIE@34.5
+at the right ports, every single | VIE@6.6 | real=true
 And you have to make the journey | X:empty container stack or ship leaving light
 Amazon can avoid much of that | LBA@5
 by buying space across shipping | X:busy container port aerial with several ships
@@ -64,7 +64,8 @@ It also tackled another shortage | HOU@116
 the boxes themselves | LBA@50.9
 According to reporting during | X:container factory welding, Chinese workers
 making its own 53-foot containers | IMD@0.1 | real=true
-in China around 2018 | VIE@73
+in China around 2018 | YAN@42.8 | real=true | quick=true
+2018. Most international | YAN@49.0 | real=true | quick=true
 Most international containers are | X:row of 20 and 40 ft containers, close
 A 53-foot box is a standard | IMD@71.18 | real=true
 a standard size | CTS@20.4 | real=true
@@ -73,7 +74,7 @@ So when one of those containers | USC@70.0
 it can potentially move straight | IMD@2.72 | real=true | quick=true
 move straight into | ATE@7.25 | real=true
 road and rail | IMD@51.22
-And instead of immediately sending | VIE@65
+And instead of immediately sending | VIE@65.8
 Amazon can put it to work | CTS@41.35 | real=true
 work somewhere else | IMD@55.55 | real=true
 Owning boxes brings its own | X:container storage depot, stacks from above
