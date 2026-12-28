@@ -2,9 +2,9 @@
 import{common}from'./common.js';
 export default k=>{const{S,w,we,art,clip,relic,land,scene,line,glow,grade,person,pose,hook,model,ruler,powder,risers,K}=k,{X,W,H,E,pr,mix,ease,cl,rnd}=K,C=common(k),{A,CL_,RL,T,name,word,num,note,quote,doc}=C;const{ix,iz}=hook,SX=ix(.284),SZ=iz(.78);
 S('another reason why',()=>hook({cam:[[552.8,SX+1.0,1.2,3.1,SX+.55,.95,SZ],[557.4,SX-.5,1.35,3.6,SX+.1,1.05,SZ]],amb:.55}));
-const LG={head:['The first','The second'],rows:[[0,'cheated','',0,w('One spends',.3)],[0,'exploited','',1,w('exploiting',-.1)],[0,'died rich','',2,w('dies old',.1)],[1,'helped','',0,w('The other spends',.5)],[1,'kept nothing','',1,w('almost nothing',-.2)],[1,'died poor','',2,w('dies poor',-.1)]]};
+const LG={head:['The first','The second'],rows:[[0,'cheated','',0,w('One spends',.3)],[0,'exploited','',1,w('exploiting',-.75)],[0,'died rich','',2,w('dies old',.1)],[1,'helped','',0,w('The other spends',.5)],[1,'kept nothing','',1,w('almost nothing',-.2)],[1,'died poor','',2,w('dies poor',-.1)]]};
 S('Picture two people',()=>model('ledger',{...LG,cam:[[0,-1.7,2.6,3.8,-.5,0,.1],[1,-1.1,3.0,2.9,-.75,0,.05]]}));
-S('and dies old',()=>model('coins',{a:t=>34*pr(t,w('and dies old',-.4),w('The other spends',-.6)),b:()=>0,cam:[[0,-1.5,1.4,4.0,-.7,.6,0],[1,-.9,1.7,4.6,-.4,.8,0]]}));
+S('and dies old',()=>model('coins',{a:t=>34*pr(t,w('and dies old',-.4),w('The other spends',-.6)),b:()=>0,cam:[[0,-1.5,1.4,4.0,-.7,.6,0],[1,-.9,1.7,4.6,-.4,.8,0]]}),.02);
 S('The other spends',()=>CL_('care'));
 S('receives almost nothing',()=>model('coins',{a:()=>34,b:t=>t>w('almost nothing',0)?1:0,cam:[[0,1.9,1.1,3.6,.7,.4,0],[1,.5,1.5,5.0,.1,.8,0]]}));
 S('If death is the end',()=>CL_('gvis'));
@@ -25,8 +25,8 @@ S('The moral disorder',()=>model('lamps',{total:567,n:t=>567*ease(pr(t,w('The mo
 S('In the Hebrew Bible',()=>CL_('tor2'));
 S('appears in one of its',()=>A('danlf','.5,.30,1.25 .5,.40,1.7'));
 S('And many who sleep',()=>risers({t0:w('will awake',-.6),txt:[quote('And many who sleep',w('Many scholars date',.0),['“And many who sleep','in the dust of the earth','will awake…”'],'Daniel 12:2 · BSB',{px:80,x:110,y:250})]}));
-S('Many scholars date',a=>ruler({map:'jud',ll:[30.5,27.5,41.5,35.5],at:[36.2,31.8],y0:-165,u:.022,from:-420,to:60,step:10,maj:100,fmt:y=>y<0?-y+' BC':y==0?'':'AD '+y,cam:[[a-.1,-2.6,2.3,6.0,-1.3,.6,0],[a+3.0,.55,1.55,3.9,.45,.75,0],[a+9,.65,1.45,3.6,.5,.75,0,'lin']],cards:[{big:'160s BC',px:170,lines:['Daniel 12, for','many scholars'],w:1.75,x:1.02,z:-.42,t:w('to the 160s',-.1),ry:-.08}],pins:[{y:-165,t:w('to the 160s',-.4)}]}));
-S('a time when Jews',()=>A('elea','.5,.30,1.05 .5,.22,1.35'));
+S('Many scholars date',a=>ruler({map:'jud',ll:[30.5,27.5,41.5,35.5],at:[36.2,31.8],y0:-165,u:.022,from:-420,to:60,step:10,maj:100,fmt:y=>y<0?-y+' BC':y==0?'':'AD '+y,cam:[[a-.1,-2.6,2.3,6.0,-1.3,.6,0],[a+1.5,.55,1.55,3.9,.45,.75,0],[a+9,.65,1.45,3.6,.5,.75,0,'lin']],cards:[{big:'160s BC',px:170,lines:['Daniel 12, for','many scholars'],w:1.75,x:1.02,z:-.42,t:w('to the 160s',-.7),ry:-.08}],pins:[{y:-165,t:w('to the 160s',-1.0)}]}));
+S('a time when Jews',()=>A('elea','.5,.30,1.05 .5,.22,1.35'),-.15);
 S('and some killed',()=>A('psq','.70,.5,1.2 .55,.5,1.4'));
 S('You can see why',()=>CL_('tall'));
 S('If the faithful die',()=>A('danpr','.74,.30,1.7 .78,.27,2.0'));

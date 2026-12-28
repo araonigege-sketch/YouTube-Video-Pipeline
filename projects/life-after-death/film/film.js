@@ -23,8 +23,10 @@ async function loadParts(){const D=await(await fetch('words.json')).json();DUR=D
   const S=(p,mk,lead=.12)=>{let a;if(p==null)a=T0;else if(typeof p=='number')a=p;else{const c=find(p,cur);cur=c;a=Wd[toks[c][1]][1]-lead}list.push({a,mk,at:p??'(start)'})};
   mod.default({S,w,we,...kit,K});cur=0;
   list.forEach((s,i)=>{const a=s.a,b=(i+1<list.length?list[i+1].a+XF:T1+(n<14?XF:.05));if(b<=a+XF+.5)console.error(`part ${n}: “${s.at}” too short ${(b-a).toFixed(2)}`);
-   cur=typeof s.at=='string'&&s.at[0]!='('?find(s.at,cur):cur;const cc=cur,o=s.mk(a,b);if(!o||!o.f){console.error(`part ${n}: “${s.at}” gives no shot`);return}ALL.push({a,b,f:t=>{cur=cc;o.f(t,a,b)},need:t=>[...(o.need||[]),...(o.dyn?o.dyn(t,a,b):[])],use:o.use?[].concat(o.use):[],free:o.free,text:o.text,tx:o.tx,kind:o.kind||'x',part:n,at:s.at})})}
+   cur=typeof s.at=='string'&&s.at[0]!='('?find(s.at,cur):cur;const cc=cur,o=s.mk(a,b);if(!o||!o.f){console.error(`part ${n}: “${s.at}” gives no shot`);return}ALL.push({a,b,f:t=>{cur=cc;o.f(t,a,b)},need:t=>[...(o.need||[]),...(o.dyn?o.dyn(t,a,b):[])],done:o.done?.(a,b),use:o.use?[].concat(o.use):[],free:o.free,text:o.text,tx:o.tx,kind:o.kind||'x',part:n,at:s.at})})}
  ALL.sort((p,q)=>p.a-q.a);
+ // rule: a word written with the pen or a date on the ruler must be complete, then stay whole for at least a second before the next picture starts to come in
+ ALL.forEach((s,i)=>{for(const[n,d]of s.done||[]){const h=(ALL[i+1]?.a??DUR)-d;s.hold=Math.min(s.hold??9,h);if(h<1)console.error(`“${n}” (${s.at}) is complete for only ${h.toFixed(2)} s before the cut at ${s.b.toFixed(2)}`)}});
  // a card that would leave before it can be read (or is marked hold) stays up over the next cut, until the next card needs the space
  const NO=/^$/,txt=c=>[].concat(c.big||'',c.small||'').join(' ').trim(),NEED=c=>Math.max(1.9,1.0+txt(c).split(/\s+/).length*.21)+.35;
  for(const s of ALL)for(const c of s.tx||[])if(c.kind!='quote'&&c.t0>s.a){const e=Math.min(c.t1??s.b,s.b),d=NEED(c)-(e-c.t0);if(d>0)c.t0=Math.max(c.t0-d,s.a+.12,...s.tx.filter(q=>q!=c&&q.t1<=c.t0+.3).map(q=>q.t1))}
@@ -42,4 +44,5 @@ window.READY=(async()=>{await Promise.all([...['Cz','CzL','Fell','FellSC','Gar',
  const c=cv(out.width,out.height);keep={c,g:c.getContext('2d')};K.CL=await(await fetch('clips.json')).json();kit=makeKit(K);Object.assign(kit,makeWorlds(K,kit));kit.ruler=makeRuler(K,kit);kit.hook=makeHook(K,kit);Object.assign(kit,makeStage(K,kit));Object.assign(kit,makeSpecials(K,kit));await kit.init();await loadParts();const gl=R.getContext(),e=gl.getExtension('WEBGL_debug_renderer_info');return{frames:Math.round(DUR*FPS),fps:FPS,width:out.width,height:out.height,shots:ALL.length,renderer:e?gl.getParameter(e.UNMASKED_RENDERER_WEBGL):'?'}})();
 // frames where the software GL draws a map triangle wrongly at exactly that camera position; a millisecond later it is right
 const NUDGE=new Set([37019]);window.captureFrame=async i=>{const t=i/FPS+(NUDGE.has(i)?.001:0);frame(t,await prep(t));return out.toDataURL('image/jpeg',.95)};window.at=async t=>{frame(t,await prep(t));return out.toDataURL('image/jpeg',.9)};
-window.shots=()=>ALL.map(s=>({a:s.a,b:s.b,part:s.part,at:s.at,use:s.use,kind:s.kind,text:s.text||0,tx:s.tx}));
+window.cardSizes=()=>ALL.flatMap(s=>(s.tx||[]).map(c=>{const q=kit.bake(c);return{t:c.t0,t1:c.t1,big:[].concat(c.big||'').join(' '),small:[].concat(c.small||[]).join(' / '),kind:c.kind,px:c.px,ivory:q.ivory||0,w:Math.round(q.w),h:Math.round(q.h)}}));
+window.shots=()=>ALL.map(s=>({a:s.a,b:s.b,part:s.part,at:s.at,use:s.use,kind:s.kind,text:s.text||0,tx:s.tx,hold:s.hold,done:s.done}));

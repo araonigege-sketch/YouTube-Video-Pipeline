@@ -5,7 +5,7 @@ S(123.2,()=>CL_('snow1'));
 // the ruler: years ago, a hundred thousand of them. x = -(years ago)/1000 * u
 const RU=(cam,cards,o={})=>ruler({map:'eur',ll:[18,22,62,60],at:[41,53],y0:-50000,u:.00020,from:-110000,to:0,step:1000,maj:10000,fmt:y=>y?(-y/1000)+',000':'today',cam,cards,...o}),rx=y=>(y+50000)*.0002;
 const X34=rx(-34000),X100=rx(-100000),X5=rx(-5000);
-S('About thirty-four',a=>RU([[a-.1,X34-1.2,2.1,5.8,X34+.35,.62,0],[a+3.2,X34+.2,1.5,3.9,X34+.62,.72,0]],[{big:'34,000',px:200,lines:['years ago'],w:1.75,x:X34+1.08,z:-.42,t:w('thirty-four',-.1),ry:-.08}],{pins:[{y:-34000,t:w('thirty-four',-.3)}]}));
+S('About thirty-four',a=>RU([[a-.1,X34-1.2,2.1,5.8,X34+.35,.62,0],[a+1.0,X34+.2,1.5,3.9,X34+.62,.72,0],[a+5,X34+.3,1.45,3.75,X34+.64,.72,0,'lin']],[{big:'34,000',px:200,lines:['years ago'],w:1.75,x:X34+1.08,z:-.42,t:w('thirty-four',-.1),ry:-.08}],{pins:[{y:-34000,t:w('thirty-four',-.3)}]}));
 S("on the plains east",()=>land('sun',[[0,38.6,54.6,5.0,-14,46],[1,39.6,55.8,2.6,8,52]],{ex:14,fog:[.13,.16,.21],dim:1.25,labs:[['Moscow',37.62,55.75,w('on the plains',-.1),54,'l'],['Sunghir',40.5,56.17,w('Moscow',.1),62]]}));
 S('laid two young',()=>sunghir({cam:[[.5,.5,1.7],[.5,.5,1.15]],fig:w('laid two',-.3),b:0}));
 S('in a grave at',()=>CL_('snow2'));
@@ -13,7 +13,7 @@ S('They were buried',()=>sunghir({id:'b',cam:[[.36,.5,2.3],[.42,.5,1.7]],b:[w('T
 S('mammoth ivory',()=>sunghir({id:'c',cam:[[.55,.5,1.25],[.5,.5,1.08]],b:[0,1],s:w('along with ivory',-.2)}));
 S('armbands and hundreds',()=>sunghir({id:'d',cam:[[.70,.5,2.0],[.66,.5,1.6]],b:[0,1],s:1,f:w('hundreds of',-.3)}));
 S('The amount of work',()=>sunghir({id:'e',cam:[[.44,.5,1.35],[.5,.5,.96]],b:[0,1],s:1,f:1}));
-S('Go back further',a=>RU([[a-.1,X34+.2,1.6,4.2,X34+.4,.72,0],[a+.5,X34+.2,1.6,4.2,X34+.4,.72,0],[a+3.0,X100+1.0,1.5,4.1,X100+.75,.74,0],[a+5,X100+.95,1.45,3.9,X100+.75,.74,0,'lin']],[{big:'34,000',px:200,lines:['years ago'],w:1.75,x:X34+1.08,z:-.42,t:0,ry:-.08},{big:'100,000',px:190,lines:['years ago'],w:1.75,x:X100+1.10,z:-.42,t:a+2.2,ry:.08}],{pins:[{y:-34000,t:0},{y:-100000,t:a+2.0}],strip:{a:-34000,b:-100000,t0:a+.4,t1:a+2.6}}));
+S('Go back further',a=>RU([[a-.1,X34+.2,1.6,4.2,X34+.4,.72,0],[a+.25,X34+.2,1.6,4.2,X34+.4,.72,0],[a+1.8,X100+1.0,1.5,4.1,X100+.75,.74,0],[a+5,X100+.95,1.45,3.9,X100+.75,.74,0,'lin']],[{big:'34,000',px:200,lines:['years ago'],w:1.75,x:X34+1.08,z:-.42,t:0,ry:-.08},{big:'100,000',px:190,lines:['years ago'],w:1.75,x:X100+1.10,z:-.42,t:a+1.2,ry:.08}],{pins:[{y:-34000,t:0},{y:-100000,t:a+1.05}],strip:{a:-34000,b:-100000,t0:a+.25,t1:a+1.6}}));
 S('people were carefully',()=>A('qafS','.5,.5,1.05 .52,.46,1.22',{L:[-.5,.4,1.2,.75,.3,.3]}));
 S('At one, called',()=>land('lev',[[0,35.2,32.4,2.8,-10,46],[1,35.28,32.66,1.7,6,52]],{ex:2.6,fog:[.10,.12,.17],tint:[.95,.93,.88],dim:.95,labs:[['Qafzeh',35.30,32.68,w('Qafzeh',-.2),62]]}));
 S('a child of about',()=>A('qafC','.5,.62,1.0 .52,.66,1.35'));
@@ -38,7 +38,7 @@ S('What these graves',()=>bur([[0,.62,.52,1.7],[1,.58,.5,1.35]],{id:'b',fire:[.3
 S('some humans were',()=>CL_('gball'));
 S('Whether that involved',()=>CL_('fogc',{z:[1.02,1.14]}));
 S("we can't say",()=>CL_('autc'));
-S('To hear people',a=>RU([[a-.1,X34+1.0,2.3,7.2,X34+2.2,.5,0],[a+2.6,X5-1.0,1.6,4.7,X5-.55,.78,0],[a+5,X5-.95,1.55,4.5,X5-.55,.78,0,'lin']],[{big:'5,000',px:210,lines:['years ago:','the first writing'],w:1.7,x:X5-1.35,z:-.42,t:w('we need writing',-.5),ry:.10}],{pins:[{y:-5000,t:w('we need writing',-.8)}]}));
+S('To hear people',a=>RU([[a-.1,X34+1.0,2.3,7.2,X34+2.2,.5,0],[a+1.9,X5-1.0,1.6,4.7,X5-.55,.78,0],[a+5,X5-.95,1.55,4.5,X5-.55,.78,0,'lin']],[{big:'5,000',px:210,lines:['years ago:','the first writing'],w:1.7,x:X5-1.35,z:-.42,t:w('we need writing',-1.15),ry:.10}],{pins:[{y:-5000,t:w('we need writing',-1.4)}]}));
 S('And surviving ancient',()=>A('buir','.35,.3,1.5 .62,.42,1.7'));
 S('differently people imagined',()=>A('gilV','.45,.45,1.1 .5,.5,1.45'));
 };

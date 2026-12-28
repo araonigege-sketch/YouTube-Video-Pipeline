@@ -41,6 +41,7 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | jina1 | Jina (Tirthankara) | 900s–1000s | Cleveland Museum of Art 2001.88 | CC0 |
 | jina2 | Jain Svetambara Tirthankara in Meditation | first half of the 11th century | The Met 1992.131 | CC0 |
 | judg | Pierrot in Criminal Court | c. 1864–70 | Cleveland Museum of Art 1980.250 | CC0 |
+| justb | The Seven Virtues: Justice (Hans Burgkmair) | 1510 | Cleveland Museum of Art 1923.408 | CC0 |
 | kbal | Krishna and Balarama depart Vrindavan | dated equivalent to 1856 | The Met 2021.325.3 | CC0 |
 | knight | Knight, Death, and the Devil | 1513 | Cleveland Museum of Art 1965.231 | CC0 |
 | krisf | "Krishna and Balarma Fighting the Enemy", Folio from a Harivamsa (The Legend of Hari (Krishna)) | ca. 1590–95 | The Met 28.63.3 | CC0 |
@@ -71,6 +72,7 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | paulw | Saint Paul | 1591–1666 | The Met 80.3.286 | CC0 |
 | phhour | Philosopher with an Hourglass | 1620–74 | The Met 18.90.4 | CC0 |
 | philb | A Philosopher | 1662 | Cleveland Museum of Art 1969.121 | CC0 |
+| pimac | The domed Pima County Courthouse in Tucson, Arizona (Carol M. Highsmith) | 2008 | Library of Congress, Prints and Photographs Division, 2018703592 | no known restrictions on publication |
 | qgold | Folio from a Qur'an; right side of bifolio | 800s | Cleveland Museum of Art 1993.39.1 | CC0 |
 | qill | Folio from a Qur'an Manuscript | dated 531 AH/1137 CE | The Met 1996.238.1 | CC0 |
 | qkuf | Qur'an Manuscript Folio | 1200s–1300s | Cleveland Museum of Art 1933.440 | CC0 |
@@ -79,6 +81,7 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | reader | The Reader |  | The Met 32.100.9 | CC0 |
 | resem | The Resurrection, from an Altar Frontal | 1375–1400 | Cleveland Museum of Art 1929.904 | CC0 |
 | resen | The Resurrection | 1520–30 | The Met 2015.388.4 | CC0 |
+| rouen | Rouen: Entrée de la Salle des Pas Perdus, Palais de Justice (Richard Parkes Bonington) | 1824 | Cleveland Museum of Art 1962.89 | CC0 |
 | seal3 | Cylinder seal with mythological contest scene | late 9th–8th century BCE | The Met 41.160.318 | CC0 |
 | senn | Sennedjem and Iineferti in the Fields of Iaru | 1922; original ca. 1300–1224 BCE | The Met 30.4.2 | CC0 |
 | shab1 | Shabti | 664–343 B.C | The Met 30.8.193 | CC0 |
@@ -178,8 +181,7 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | doc1 | Tima Miroshnichenko | https://www.pexels.com/video/a-doctor-writing-on-a-medical-chart-beside-a-cancer-patient-6011420/ |
 | drum | Askar Abayev | https://www.pexels.com/video/video-of-person-playing-drums-6201022/ |
 | fogc | Matthias Groeneveld | https://www.pexels.com/video/foggy-day-at-the-cemetery-7029579/ |
-| gave2 | Sora Shimazaki | https://www.pexels.com/video/balance-scales-and-gavel-placed-on-a-wooden-desk-5636977/ |
-| gavel | pickarick | https://www.pexels.com/video/judge-using-a-gavel-6699964/ |
+| fogcem | Matthias Groeneveld | https://www.pexels.com/video/a-foggy-cemetery-7029594/ |
 | gball | RDNE Stock project | https://www.pexels.com/video/man-placing-ball-of-baseball-over-a-grave-6840432/ |
 | gdad | Tima Miroshnichenko | https://www.pexels.com/video/grandfather-reading-a-book-to-his-granddaughter-5590989/ |
 | gen1 | Mikhail Nilov | https://www.pexels.com/video/an-elderly-couple-talking-to-their-granddaughter-while-looking-at-the-photos-8308575/ |
@@ -201,8 +203,6 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | intv | SHVETS production | https://www.pexels.com/video/nervous-hand-gestures-while-a-person-is-taking-notes-7200765/ |
 | intv2 | RDNE Stock project | https://www.pexels.com/video/a-person-taking-notes-7467583/ |
 | jing | LayG Traveller | https://www.pexels.com/video/vibrant-day-at-jing-an-temple-shanghai-39484170/ |
-| judge | KATRIN  BOLOVTSOVA | https://www.pexels.com/video/judge-hammering-a-gavel-6101367/ |
-| judge2 | KATRIN  BOLOVTSOVA | https://www.pexels.com/video/female-judge-hitting-the-auction-hammer-6101343/ |
 | karn | BOB DK | https://www.pexels.com/video/majestic-columns-of-karnak-temple-luxor-egypt-38144362/ |
 | lag1 | Shedrack Salami | https://www.pexels.com/video/lagos-market-women-trading-27165007/ |
 | lag2 | Shedrack Salami | https://www.pexels.com/video/a-woman-is-selling-food-at-an-outdoor-market-27165158/ |

@@ -138,8 +138,21 @@ Keep what episode 2 did (real artefacts, documents and footage that match the st
 6. **Dates go on the ruler, always** (owner approved the new ruler 2026-12-27: "this new ruler is what you use for all the moments"), never on a thin line over black. Ivory and brass ruler lying on a clean raised map
    of the story's own region, daylight sky. Kit: `looks/ruler/ruler.js` (`makeRuler(K,kit)`), map builder `looks/ruler/iraq.py`, cut-outs `looks/ruler/cut.py`, worked example `looks/ruler/p8_example.patch` (episode 4, 15:20).
    Real places or objects from each date stand on the map as paper cut-outs, brass pins mark the exact years, an enamel strip measures the span, a "century" date is shaded as a whole century. New cut-outs for every ruler moment.
-7. **Text:** new finish approved on trial for episode 5 (owner, 2026-12-27: "if it looks great, then we keep it"): same lettering, engraved gold for names, dates and big words, larger second line,
-   ivory museum card with a brass edge for definitions and context notes only (`looks/text.html`). Ask after episode 5 whether it stays.
+7. **Text:** finish approved ("The on-screen texts are nice", 2026-12-28), keep it: same lettering, engraved gold for names, dates and big words, larger second line,
+   ivory museum card with a brass edge for definitions and context notes only (`looks/text.html`).
 8. **No clutter: the owner's most important condition.** One text at a time: either gold words or a card, never both. A card holds a title and at most two short lines. No text when the picture or the
    narration already says it. Text never covers a face, a key object or the caption zone. On the ruler, cards come up one by one; in the closing wide view keep only what the line needs
    (the episode 4 example, with three cards and two monuments, is the upper limit: drop the notes already read). Look at every text frame at phone size before the full render.
+
+## Owner's notes after episode 5 (2026-12-28) — standing rules
+1. **Finish the writing before the picture changes.** A word written with the pen, a date or card on the ruler, a line in a book, a highlight in a document: each must be complete, wholly in frame, and then
+   stay for at least 1 second (longer for longer text) before the next picture starts to come in. "The essence is to write them completely before moving the screen, else the whole purpose is defeated."
+   Start writing a little before the word is spoken and move the next cut later if needed. Every shot type that writes something returns `done(a,b)` = `[[name, time it is complete], ...]`; `film.js` measures the hold and
+   `node tools/shots.mjs` prints `!!` and fails for anything under 1 s. It must be clean before any render. New shot types that write must return `done` too.
+   Then look at a still of the last frame before the cut of every such shot (`tools/stills.mjs`, next shot's start minus 0.03 s), never only the middle of the shot.
+2. **Check the last frames of drawn objects** (books, ledgers, pages): in episode 5 a text-alignment setting left over from the totals pushed the earlier lines off the page. Set every canvas setting at the start of a draw.
+3. **Ivory title cards: at most about 40% of the screen wide.** `node tools/cardsizes.mjs` lists them, largest first. Break a long title over two lines and lower `px`. Screenshots of studies and papers are not cards: they stay large.
+   Never let a card touch a face at any moment of a moving clip.
+4. **Banned: stock actors playing judges, gavels and any staged footage** that looks "like something from a school play". Use the real place (the Tucson courthouse for the Tucson judges' study), a real document, or period art.
+   Read each clip's four frames asking "would anyone believe this is real?"
+5. Footage filmed at 24 or 25 fps is conformed to one real frame per film frame by `tools/clips.py`, so it never stutters.

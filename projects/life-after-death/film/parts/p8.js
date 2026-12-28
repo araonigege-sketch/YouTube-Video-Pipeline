@@ -31,7 +31,7 @@ S('Children attending Catholic',()=>RL('pasplate',2.3,'brick'));
 S('to attribute continuing',()=>bodymind({id:'d',c0:'#6a4a2c',c1:'#180e08',body:[0,1],mind:()=>1,figs:[[.24,0],[.40,1],[.56,2],[.72,3]],s:190,mind:(t,i)=>i<3?1:.12,cam:[[.5,.55,1.0],[.5,.5,1.12]]}));
 S('One interpretation of',()=>A('arist','.5,.42,1.1 .5,.38,1.4'));
 S('a natural tendency',()=>A('contem','.6,.5,1.1 .45,.5,1.4'));
-S('Some researchers called',()=>RL('philb',2.4,'indigo',{p:[1.0,0,0],txt:[word('intuitive dualism','In ordinary','Intuitive dualism',['mind and body feel','like two things'],{px:92,x:110,y:300})]}));
+S('Some researchers called',()=>RL('philb',2.4,'indigo',{p:[1.0,0,0],txt:[word('intuitive dualism','In ordinary','Intuitive dualism',['mind and body feel','like two things'],{px:62,x:110,y:320})]}));
 S('we can easily understand',()=>bodymind({id:'e',body:[w('that stops working',-.5),w('that stops working',.8)],cam:[[.5,.52,1.12],[.5,.48,1.25]]}));
 S('while finding it',()=>CL_('memo'));
 S('thoughts desires and',()=>CL_('dan1'));

@@ -5,8 +5,8 @@ S('Among the Yoruba',()=>land('wafr',[[0,4.4,7.6,6.4,-12,44],[1,4.2,7.6,4.0,6,50
 S('the world is a',()=>model('market',{go:()=>0,abs:1,cam:[[776.8,-1.2,2.2,6.4,0,.7,-1.6],[781.6,.2,2.0,5.4,0,.75,-1.8]]}));
 S('We come here',()=>CL_('lag1'));
 S('and then we go home',()=>model('market',{go:t=>pr(t,w('and then we go',-.5),w('and then we go',3.0)),cam:[[0,0,3.0,6.4,0,.7,-3],[1,0,2.6,5.4,.2,.7,-4]]}));
-S('is known as orun',()=>penword('ọ̀run',{t0:w('orun',-.4),t1:w('orun',.8),p:'indigo',px:330}));
-S("But death doesn't",()=>bond({far:()=>0,fade:t=>E(t,w("doesn't necessarily",.2),w('the relationship',.4))}));
+S('is known as orun',()=>penword('ọ̀run',{t0:w('orun',-1.2),p:'indigo',px:330}),.5);
+S("But death doesn't",()=>bond({far:()=>0,fade:t=>E(t,w("doesn't necessarily",.2),w('the relationship',.4))}),-.25);
 S('and the community',()=>CL_('lag2'));
 S('Ancestors remain',()=>A('ydoor','.4,.5,1.2 .62,.5,1.5'));
 S("They're honoured",()=>RL('helmy',2.4,'soil'));
@@ -14,10 +14,10 @@ S('and in Egungun',()=>A('egun1','.5,.45,1.0 .5,.38,1.3',{txt:[word('Egungun','c
 S('masquerades can represent',()=>RL('eg188',2.45,'indigo'));
 S('presence of ancestors',()=>RL('eg187',2.45,'brick'));
 S('You can even hear',()=>CL_('drum'));
-S('Babatunde means',()=>penword('Babátúndé',{t0:w('Babatunde',-.35),t1:w('father has',.1),p:'indigo',px:250}));
-S('father has returned',()=>CL_('papa'));
-S('Yetunde means',()=>penword('Yétúndé',{t0:w('Yetunde',-.35),t1:w('mother has',.1),p:'indigo',px:270}));
-S('mother has returned',()=>CL_('mama'));
+S('Babatunde means',()=>penword('Babátúndé',{t0:w('Babatunde',-.65),p:'indigo',px:250}),.8);
+S('father has returned',()=>CL_('papa'),-.14);
+S('Yetunde means',()=>penword('Yétúndé',{t0:w('Yetunde',-.38),p:'indigo',px:270}),.5);
+S('mother has returned',()=>CL_('mama'),-.54);
 S('In some traditional understandings',()=>model('pass',{t:w('can return',-.1),cam:[[0,-1.1,.9,3.4,.1,.22,0],[1,.5,.7,2.8,0,.28,0]]}));
 S('while the ancestor also',()=>A('ydoor','.75,.45,2.1 .66,.5,1.7'));
 S("That's not quite",()=>A('ghatA','.5,.45,1.2 .42,.45,1.5'));

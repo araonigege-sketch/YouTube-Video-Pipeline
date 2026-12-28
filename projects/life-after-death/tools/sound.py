@@ -45,12 +45,12 @@ for x in SH:
     bed='fire' if has(FIRE) else 'sea' if has(SEA) else 'str' if has(STR) else 'wind' if has(WIND) or k=='pillars' else None
     if bed: put(t-.15,{'fire':crackle,'sea':sea,'str':stream,'wind':wind}[bed](d+.45),{'fire':-27,'sea':-25,'str':-30,'wind':-32}[bed],pan*.6,.1)
     q0=u[0] if u else ''
-    if q0.startswith('pen_'): put(t+.35,pen(max(.9,min(d-.9,1.7))),-30,pan*.3,.05)
-    elif q0=='m_ledger': put(t+.3,pen(min(d-.5,2.4)),-32,.05,.05)
+    if q0.startswith('pen_'): e=x['done'][0][1]; n=min(1.3,.75+.07*len(q0[4:])); put(e-n,pen(n),-30,pan*.3,.05) # exactly while the nib is writing
+    elif q0=='m_ledger': [put(e-(.6 if nm_=='totals' else .7),pen(.65),-32,.05,.05) for nm_,e in x.get('done') or []]
     elif q0=='m_coins': [put(t+.25+i*.17,clink(),-33+rng.uniform(-2,1),pan*.4,.15) for i in range(int(min(d-.4,2.6)/.17))]
     elif q0=='m_pup' and prev!='m_pup': put(t+.1,whoosh(1.6,250,2400),-29,0,.2)
     elif q0.startswith(('cite_','pew','tyl','rees')): put(t-.08,paper(.5,.9),-30,pan,.15)
-    elif q0.startswith('rul_'): put(t-.15,whoosh(min(2.2,d)),-30,pan,.3); put(t+min(.8,d*.4),tick(),-28,0,.3)
+    elif q0.startswith('rul_'): put(t-.15,whoosh(min(2.2,d)),-30,pan,.3); [put(e-.4,tick(),-28,0,.3) for nm_,e in x.get('done') or [] if ' pin ' in nm_]
     elif q0 in('five','fiveb'): put(t+.1,shim(2.4,1050),-33,0,.7)
     elif q0.startswith('m_ward') and prev!=q0: put(t+.1,thump(60,.6),-31,0,.4)
     prev=q0

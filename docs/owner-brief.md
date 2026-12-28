@@ -55,3 +55,8 @@ Update this file whenever the owner gives new standing instructions.
   `video_watch` to analyse a YouTube sample when the file can't be downloaded.
 - Credits: vidIQ voice 14/1000 chars, music 25/track, b-roll 1/search, video_watch 25; OpenArt Seedream 4.5
   image2image 15, Kling 3 Omni image 10, PixVerse V6 image2video 70. Mention costs before big spends.
+
+## Added 2026-12-28 (owner's review of Belief Files episode 5; applies to every channel)
+- **Anything written or revealed on screen is finished, readable and held for at least a second before the picture changes** (handwriting, dates, cards, highlights, totals). Check it automatically and look at the last frame before each cut.
+- **No stock-actor judges, gavels or other staged footage** that looks like a school play. The owner has banned it with other editors too.
+- Title cards stay modest (about 40% of the screen wide at most). Screenshots of studies and papers may stay large.

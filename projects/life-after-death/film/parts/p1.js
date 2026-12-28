@@ -36,7 +36,7 @@ S('But it’s a clue'.replace('’',"'"),()=>CL_('chq',{z:[1.02,1.16],c:[.5,.55,
 S('So why does this',()=>five({on:[w('So why',.2),w('So why',.6),w('does this',.4),w('coming back',-.2),w('coming back',.1)]}));
 S('Fear of dying',()=>A('vanit','.5,.72,1.5 .5,.70,1.75'));
 S('Minds that struggle',()=>A('melen','.72,.42,1.7 .66,.40,2.0'));
-S('A hunger for',()=>CL_('gave2',{z:[1.1,1.25],c:[.6,.45,.66,.42]}));
+S('A hunger for',()=>A('rouen','.52,.55,1.0 .42,.62,1.25',{dir:1}));
 S("Love that won't",()=>CL_('wid1'));
 S('Or, as many',()=>CL_('monk2'));
 S('Each of those',()=>model('lamps',{total:5,cols:5,n:t=>5*pr(t,w('Each of',-.2),w('closer look',.1)),pl:3,cam:[[0,-.9,.75,2.6,0,.12,0],[1,.5,.62,2.0,.1,.12,0]]}));
