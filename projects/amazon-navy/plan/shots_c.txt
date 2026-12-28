@@ -12,7 +12,7 @@ A shipping line has to go | MSK@60.6 | real=true
 customers with cargo | ASC@13.4 | real=true
 Amazon already has a marketplace | X:online shop browsing on a laptop, close
 Amazon imports for its own | FCT@80.25 | real=true
-But according to Amazon, independent | ATE@88.03 | real=true
+But according to Amazon, independent | ASC@64.05 | real=true
 now account for more than 60% | YOU@6.42 | real=true | quick=true
 60% of sales | YOU@8.15 | real=true
 its store | YOU@24.15 | real=true | quick=true

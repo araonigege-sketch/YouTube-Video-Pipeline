@@ -32,10 +32,10 @@ shots:
   - {at: "Here’s the story", src: "pd/yt_6OpBfZ7CHm4.mp4", from: 262.6, move: "none", quick: true}
   - {at: "Start with something you’ve", page: "chapter", n: 1, title: "The journey behind the click"}
   - {at: "You order something online", src: "broll/pe6667073.mp4", from: 2.0, move: "none"}
-  - {at: "turns up a day", src: "pd/yt_hGbdNVcdj4s.mp4", crop: [0.06, 0, 0.88, 0.88], from: 14.75, move: "none", quick: true, real: true}
-  - {at: "or two later", src: "pd/yt_hGbdNVcdj4s.mp4", crop: [0.06, 0, 0.88, 0.88], from: 13.24, move: "none", quick: true, real: true}
+  - {at: "turns up a day", src: "pd/yt_hGbdNVcdj4s.mp4", crop: [0.06, 0, 0.88, 0.88], from: 14.69, move: "none", quick: true, real: true}
+  - {at: "two later", src: "pd/yt_hGbdNVcdj4s.mp4", crop: [0.06, 0, 0.88, 0.88], from: 16.29, move: "none", quick: true, real: true}
   - {at: "That feels like a delivery", src: "pd/yt_ngakEsAJTgk.mp4", from: 60.6, move: "none", quick: true, real: true}
-  - {at: "delivery story. But", src: "pd/yt_ngakEsAJTgk.mp4", from: 27.65, move: "none", quick: true, real: true}
+  - {at: "delivery story. But", src: "pd/yt_8nKPC-WmLjU.mp4", crop: [0.06, 0, 0.88, 0.88], from: 603.4, move: "none", quick: true, real: true}
   - {at: "But you only see the last", src: "pd/yt_ngakEsAJTgk.mp4", from: 19.55, move: "none", quick: true, real: true}
   - {at: "miles of a much longer", src: "pd/yt_ngakEsAJTgk.mp4", from: 57.7, move: "none", real: true}
   - {at: "Before you ever clicked", src: "broll/pe32243782.mp4", from: 1.0, move: "none"}
@@ -68,7 +68,7 @@ shots:
   - {at: "The way it did that started", page: "chapter", n: 2, title: "A piece of paperwork"}
   - {at: "Back in 2004, Amazon bought", src: "broll/pe20728141.mp4", from: 2.0, move: "none"}
   - {at: "online retailer called", src: "pd/yt_HxXJ8Q2GCs4.mp4", box: true, from: 439.55, move: "none", real: true}
-  - {at: "for about $75 million", src: "broll/pe33009895.mp4", from: 3.0, move: "none"}
+  - {at: "for about $75 million", src: "broll/pe33009895.mp4", from: 3.0, move: "none", crop: [0, 0, 0.68, 0.68]}
   - {at: "It became Amazon China", src: "broll/pe41134241.mp4", from: 4.0, move: "none"}
   - {at: "And one of its subsidiaries", src: "broll/pe5903898.mp4", from: 2.0, move: "none"}
   - {at: "Beijing Century Joyo Courier", src: "broll/pe10472349.mp4", from: 1.0, move: "none"}
@@ -103,14 +103,14 @@ shots:
   - {at: "Amazon didn’t invent this", src: "pd/yt_Q3_UER0Aw0s.mp4", from: 127.2, move: "none"}
   - {at: "Many freight forwarders also register", src: "broll/pe4292582.mp4", from: 3.0, move: "none"}
   - {at: "though legally the two", src: "broll/pe8863754.mp4", from: 4.0, move: "none"}
-  - {at: "What made Amazon different", src: "pd/yt_8nKPC-WmLjU.mp4", crop: [0.06, 0, 0.88, 0.88], from: 29.35, move: "none", quick: true, real: true}
+  - {at: "What made Amazon different", src: "pd/yt_8nKPC-WmLjU.mp4", crop: [0.06, 0, 0.88, 0.88], from: 29.56, move: "none", quick: true, real: true}
   - {at: "what sat behind the registration", src: "pd/yt_-2rYxRW0ORE.mp4", from: 129.0, move: "none"}
   - {at: "Nobody at Amazon announced it", src: "broll/pe32971132.mp4", from: 12.0, move: "none"}
   - {at: "A rival spotted it", page: "photo", src: "archive/flexport747.jpg", zoom: 0.05}
   - {at: "In January 2016, Ryan Petersen", page: "photo", src: "archive/petersen.jpg", zoom: 0.05}
   - {at: "the boss of the freight forwarder", src: "pd/yt_HPdFA8tqMxY.mp4", from: 201.5, move: "none", real: true, crop: [0.07, 0.085, 0.84, 0.84]}
   - {at: "found the listing and wrote", src: "broll/pe39707238.mp4", from: 2.0, move: "none"}
-  - {at: "His explanation for why", src: "broll/pe32578522.mp4", from: 0.1, move: "none"}
+  - {at: "His explanation for why", src: "broll/pe35987664.mp4", from: 2.0, move: "none"}
   - {at: "is the key to this", src: "pd/yt_ZpryKDA8mQg.mp4", crop: [0.12, 0.175, 0.825, 0.825], from: 45.6, move: "none", real: true}
   - {at: "Amazon’s ocean service, he argued", src: "pd/yt_yB2C4mKHqIg.mp4", from: 1.9, move: "none"}
   - {at: "would be far more attractive", src: "pd/yt_yB2C4mKHqIg.mp4", from: 77.35, move: "none", quick: true}
@@ -189,18 +189,19 @@ shots:
   - {at: "So Amazon went around the jam", src: "pd/yt_HxXJ8Q2GCs4.mp4", box: true, from: 322.3, move: "none"}
   - {at: "chartered general cargo ships, like", src: "pd/yt_6OpBfZ7CHm4.mp4", from: 244.2, move: "none"}
   - {at: "and sent them to less crowded", src: "pd/yt_-2rYxRW0ORE.mp4", from: 10.0, move: "none"}
-  - {at: "Another Amazon shipment went to Everett", src: "pd/yt_iWhaVrIs6PQ.mp4", crop: [0.06, 0, 0.88, 0.88], from: 128.5, move: "none", real: true}
+  - {at: "Another Amazon shipment went to Everett", src: "pd/yt_iWhaVrIs6PQ.mp4", crop: [0.06, 0, 0.88, 0.88], from: 127.65, move: "none", real: true}
   - {at: "a port better known for cement", src: "pd/yt_HxXJ8Q2GCs4.mp4", box: true, from: 486.5, move: "none"}
   - {at: "before being trucked south", src: "broll/pe18749847.mp4", from: 40.0, move: "none", reuse: "truck south through Oregon, ep5 clip at another moment"}
   - {at: "According to the same analyst", src: "pd/yt_HxXJ8Q2GCs4.mp4", box: true, from: 467.5, move: "none"}
-  - {at: "waited just two days", src: "pd/yt_iWhaVrIs6PQ.mp4", crop: [0.06, 0, 0.88, 0.88], from: 110.5, move: "none", real: true}
+  - {at: "waited just two days", src: "pd/yt_iWhaVrIs6PQ.mp4", crop: [0.06, 0, 0.88, 0.88], from: 110.42, move: "none", quick: true, real: true}
+  - {at: "outside the harbour", src: "pd/yt_iWhaVrIs6PQ.mp4", crop: [0.06, 0, 0.88, 0.88], from: 132.1, move: "none", quick: true, real: true}
   - {at: "while others waited for weeks", src: "pd/yt_3shYZbTJqyc.mp4", from: 91.0, move: "none"}
   - {at: "It also tackled another shortage", src: "pd/yt_-2rYxRW0ORE.mp4", from: 116.0, move: "none"}
   - {at: "the boxes themselves", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 50.9, move: "none"}
   - {at: "According to reporting during", src: "broll/pe10641848.mp4", from: 4.0, move: "none"}
   - {at: "making its own 53-foot containers", src: "pd/yt_sBrowiLrW_o.mp4", from: 0.1, move: "none", real: true}
   - {at: "in China around 2018", src: "pd/yt_ZpryKDA8mQg.mp4", crop: [0.12, 0.175, 0.825, 0.825], from: 42.8, move: "none", quick: true, real: true}
-  - {at: "2018. Most international", src: "pd/yt_ZpryKDA8mQg.mp4", crop: [0.12, 0.175, 0.825, 0.825], from: 49.0, move: "none", quick: true, real: true}
+  - {at: "2018. Most international", src: "pd/yt_ZpryKDA8mQg.mp4", crop: [0.2, 0.13, 0.64, 0.64], from: 48.95, move: "none", quick: true, real: true}
   - {at: "Most international containers are", src: "broll/pe10472326.mp4", from: 2.5, move: "none"}
   - {at: "A 53-foot box is a standard", src: "pd/yt_sBrowiLrW_o.mp4", from: 71.18, move: "none", quick: true, real: true}
   - {at: "a standard size", src: "pd/yt_4gQxinr8Tak.mp4", from: 20.4, move: "none", real: true}
@@ -288,7 +289,7 @@ shots:
   - {at: "customers with cargo", src: "pd/yt_QYDFnmZa_9Q.mp4", crop: [0.09, 0, 0.82, 0.82], from: 13.4, move: "none", quick: true, real: true}
   - {at: "Amazon already has a marketplace", src: "broll/pe7191384.mp4", from: 2.0, move: "none"}
   - {at: "Amazon imports for its own", src: "pd/yt_8nKPC-WmLjU.mp4", crop: [0.06, 0, 0.88, 0.88], from: 80.25, move: "none", real: true}
-  - {at: "But according to Amazon, independent", src: "pd/yt_wmLYazDP0Lg.mp4", from: 88.03, move: "none", real: true}
+  - {at: "But according to Amazon, independent", src: "pd/yt_QYDFnmZa_9Q.mp4", crop: [0.09, 0, 0.82, 0.82], from: 64.05, move: "none", real: true}
   - {at: "now account for more than 60%", src: "pd/yt_PTXvuzFLYxE.mp4", crop: [0.06, 0, 0.88, 0.88], from: 6.42, move: "none", quick: true, real: true}
   - {at: "60% of sales", src: "pd/yt_PTXvuzFLYxE.mp4", crop: [0.06, 0, 0.88, 0.88], from: 8.15, move: "none", quick: true, real: true}
   - {at: "its store", src: "pd/yt_PTXvuzFLYxE.mp4", crop: [0.06, 0, 0.88, 0.88], from: 24.15, move: "none", quick: true, real: true}

@@ -55,18 +55,19 @@ It was goods arriving too late | X:Christmas shopping, decorated store or street
 So Amazon went around the jam | CNB@322.3
 chartered general cargo ships, like | GRL@244.2
 and sent them to less crowded | HOU@10
-Another Amazon shipment went to Everett | EVT@128.5 | real=true
+Another Amazon shipment went to Everett | EVT@127.65 | real=true
 a port better known for cement | CNB@486.5
 before being trucked south | X:truck on a highway, Pacific Northwest, evergreen trees
 According to the same analyst | CNB@467.5
-waited just two days | EVT@110.5 | real=true
+waited just two days | EVT@110.42 | real=true | quick=true
+outside the harbour | EVT@132.1 | real=true | quick=true
 while others waited for weeks | USC@91.0
 It also tackled another shortage | HOU@116
 the boxes themselves | LBA@50.9
 According to reporting during | X:container factory welding, Chinese workers
 making its own 53-foot containers | IMD@0.1 | real=true
 in China around 2018 | YAN@42.8 | real=true | quick=true
-2018. Most international | YAN@49.0 | real=true | quick=true
+2018. Most international | YAN@48.95 | real=true | quick=true | crop=[0.2,0.13,0.64,0.64]
 Most international containers are | X:row of 20 and 40 ft containers, close
 A 53-foot box is a standard | IMD@71.18 | real=true
 a standard size | CTS@20.4 | real=true
