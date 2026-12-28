@@ -312,10 +312,10 @@ shots:
     - {t: Storage, a: another for storage}
     - {t: Packing, a: and another to pack}
   - {at: "Amazon offers the whole chain", src: "pd/yt_wmLYazDP0Lg.mp4", from: 117.6, move: "none"}
-  - {"at": "Its ocean service, Amazon Global", "src": "pd/pending_239.mp4"}
+  - {at: "Its ocean service, Amazon Global", src: "pd/yt_wmLYazDP0Lg.mp4", from: 31.15, move: "none", real: true}
   - {at: "can arrange to collect the goods", src: "broll/pe39966869.mp4", from: 8.0, move: "none"}
   - {at: "ship them, handle customs", src: "pd/yt_yB2C4mKHqIg.mp4", from: 43.95, move: "none", real: true}
-  - {"at": "and deliver them into Amazon’s", "src": "pd/pending_242.mp4"}
+  - {at: "and deliver them into Amazon’s", src: "pd/yt_wmLYazDP0Lg.mp4", from: 60.8, move: "none", real: true}
   - {at: "From there, they can be stored", src: "pd/yt_texPQH7eLws.mp4", crop: [0.09, 0, 0.82, 0.82], from: 13.35, move: "none", real: true}
   - {at: "and sent on to fulfilment centres", src: "pd/yt_QYDFnmZa_9Q.mp4", crop: [0.09, 0, 0.82, 0.82], from: 33.2, move: "none"}
   - {at: "ready to be packed", src: "pd/yt_8nKPC-WmLjU.mp4", crop: [0.06, 0, 0.88, 0.88], from: 464.55, move: "none", real: true}

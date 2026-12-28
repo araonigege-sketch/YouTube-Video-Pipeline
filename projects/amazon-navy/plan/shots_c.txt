@@ -24,10 +24,10 @@ It buys from a factory in Shenzhen | X:Shenzhen electronics assembly, circuit bo
 and sells to American customers | X:American suburb homes, aerial
 P:chain | P:chain
 Amazon offers the whole chain | ATE@117.6
-Its ocean service, Amazon Global | AGL@15
+Its ocean service, Amazon Global | ATE@31.15 | real=true
 can arrange to collect the goods | X:truck loading at a Chinese factory
 ship them, handle customs | GSM@43.95 | real=true
-and deliver them into Amazon’s | AGL@40
+and deliver them into Amazon’s | ATE@60.8 | real=true
 From there, they can be stored | SCA@13.35 | real=true
 and sent on to fulfilment centres | ASC@33.2
 ready to be packed | FCT@464.55 | real=true
