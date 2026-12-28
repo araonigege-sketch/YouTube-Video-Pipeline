@@ -215,6 +215,11 @@ The owner's ElevenLabs voice "Joe", exactly as in the Italian, German and French
 15. **Pencil writing stays in its place.** Text written inside a card, cheque field, note or board must stay
     inside it: pass `box=(x0, y0, x1, y1)` to `c.handwrite` and it shrinks/moves the text to fit. Everything is
     clamped to the frame (50 px margin) automatically, and so are `text()` labels.
+    **Cheques (owner, 2026-12-28, standing rule for continuity):** whenever an amount of money goes on the channel's cheque, the CineCode
+    **pencil writes it (Caveat handwriting), in the box at the upper right**, as the narrator says it. Never printed or stamped lettering, never on
+    the AMOUNT line instead of the box, never a cheque with an empty box and the sum written elsewhere on the page. Use the `cheque(...)` helper with a
+    `write_t`; the box already prints the currency sign, so write "117 million". It counts as one of the film's pencil writings; if the figure was
+    already pencilled earlier, the cheque is the exception and is still filled in by pencil.
 16. **Nothing half off-screen.** Characters and props must be whole in frame (feet included for full figures),
     unless the cut-off is deliberate: a waist-up close-up, a crane/hook/sign coming in from the edge — mark those
     with `item(..., bleed=True)` so QA knows.

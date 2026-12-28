@@ -194,3 +194,6 @@ Update this file whenever the owner gives new standing instructions.
   the 2025–26 clubs). Where a badge is missing, use the plain coloured shields.
   **Delivered 2026-12-28** (16:22, sound 38.4 dB, no empty stretches), awaiting the owner's view. Before a render: at least 9 GB free disk (three parallel
   parts need about 2 GB each); clear `work/mix` and old build copies first.
+  **Owner's note (2026-12-28): nothing to change in this film**, but remember for continuity: an amount on the channel's cheque is always written by the
+  CineCode pencil, in the upper box. Ep. 9 broke this twice (the opening cheque: empty box, sum pencilled below it; the last scene, 16:04: £117 MILLION
+  printed on the AMOUNT line, box empty). Rule: item 15 of `channels/paper_explainer/STYLE.md`.
