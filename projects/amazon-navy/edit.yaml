@@ -283,7 +283,8 @@ shots:
   - {at: "Which brings us to the real secret", page: "chapter", n: 6, title: "A navy made of customers"}
   - {at: "It isn’t made of ships", src: "broll/px129034.mp4", from: 12.0, move: "none", quick: true}
   - {at: "It’s made of customers", src: "broll/pe27375219.mp4", from: 4.0, move: "none"}
-  - {"at": "A shipping line has to go", "src": "pd/pending_222.mp4"}
+  - {at: "A shipping line has to go", src: "pd/yt_JtOzySF3Yvk.mp4", crop: [0.06, 0.12, 0.88, 0.88], from: 60.6, move: "none", real: true}
+  - {at: "customers with cargo", src: "pd/yt_QYDFnmZa_9Q.mp4", crop: [0.09, 0, 0.82, 0.82], from: 13.4, move: "none", quick: true, real: true}
   - {at: "Amazon already has a marketplace", src: "broll/pe7191384.mp4", from: 2.0, move: "none"}
   - {at: "Amazon imports for its own", src: "pd/yt_8nKPC-WmLjU.mp4", crop: [0.06, 0, 0.88, 0.88], from: 80.25, move: "none", real: true}
   - {at: "But according to Amazon, independent", src: "pd/yt_wmLYazDP0Lg.mp4", from: 88.03, move: "none", real: true}
@@ -310,10 +311,10 @@ shots:
     - {t: Storage, a: another for storage}
     - {t: Packing, a: and another to pack}
   - {at: "Amazon offers the whole chain", src: "pd/yt_wmLYazDP0Lg.mp4", from: 117.6, move: "none"}
-  - {"at": "Its ocean service, Amazon Global", "src": "pd/pending_237.mp4"}
+  - {"at": "Its ocean service, Amazon Global", "src": "pd/pending_238.mp4"}
   - {at: "can arrange to collect the goods", src: "broll/pe39966869.mp4", from: 8.0, move: "none"}
   - {at: "ship them, handle customs", src: "pd/yt_yB2C4mKHqIg.mp4", from: 43.95, move: "none", real: true}
-  - {"at": "and deliver them into Amazon’s", "src": "pd/pending_240.mp4"}
+  - {"at": "and deliver them into Amazon’s", "src": "pd/pending_241.mp4"}
   - {at: "From there, they can be stored", src: "pd/yt_texPQH7eLws.mp4", crop: [0.09, 0, 0.82, 0.82], from: 13.35, move: "none", real: true}
   - {at: "and sent on to fulfilment centres", src: "pd/yt_QYDFnmZa_9Q.mp4", crop: [0.09, 0, 0.82, 0.82], from: 33.2, move: "none"}
   - {at: "ready to be packed", src: "pd/yt_8nKPC-WmLjU.mp4", crop: [0.06, 0, 0.88, 0.88], from: 464.55, move: "none", real: true}
@@ -391,12 +392,12 @@ shots:
   - {at: "its own marketplace. The", src: "pd/yt_QYDFnmZa_9Q.mp4", crop: [0.09, 0, 0.82, 0.82], from: 58.7, move: "none"}
   - {at: "The early customers are using", src: "pd/yt_sBrowiLrW_o.mp4", from: 33.62, move: "none", real: true}
   - {at: "different parts of it", src: "pd/yt_wmLYazDP0Lg.mp4", from: 91.9, move: "none", quick: true}
-  - {"at": "Gamble uses Amazon’s freight", "src": "pd/pending_308.mp4"}
-  - {"at": "to move raw materials and finished", "src": "pd/pending_309.mp4"}
+  - {"at": "Gamble uses Amazon’s freight", "src": "pd/pending_309.mp4"}
+  - {"at": "to move raw materials and finished", "src": "pd/pending_310.mp4"}
   - {at: "3M uses them", page: "photo", src: "archive/m3.jpg", zoom: 0.05}
   - {at: "from its factories to distribution", src: "broll/pe36525715.mp4", from: 2.0, move: "none"}
   - {at: "Lands’ End keeps its inventory", src: "broll/pe7669195.mp4", from: 1.0, move: "none"}
-  - {"at": "and American Eagle uses", "src": "pd/pending_313.mp4"}
+  - {"at": "and American Eagle uses", "src": "pd/pending_314.mp4"}
   - {at: "Amazon says the freight side", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 62.15, move: "none", real: true}
   - {at: "more than 80,000 trailers", src: "pd/yt_4gQxinr8Tak.mp4", from: 46.62, move: "none", real: true}
   - {at: "24,000 intermodal containers and", src: "pd/yt_sBrowiLrW_o.mp4", from: 10.0, move: "none", quick: true, real: true}
@@ -426,9 +427,11 @@ shots:
   - {at: "those shipping lines still", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 24.2, move: "none"}
   - {at: "over who gets capacity and", src: "pd/yt_SCIYhRzWOu0.mp4", from: 116.45, move: "none", quick: true, real: true}
   - {at: "capacity and at", src: "pd/yt_SCIYhRzWOu0.mp4", from: 119.85, move: "none", real: true}
-  - {"at": "And Maersk itself has been", "src": "pd/pending_343.mp4"}
-  - {"at": "into warehousing and inland logistics", "src": "pd/pending_344.mp4"}
-  - {"at": "competing for the same end-to-end", "src": "pd/pending_345.mp4"}
+  - {at: "And Maersk itself has been", src: "pd/yt_JtOzySF3Yvk.mp4", crop: [0.06, 0.12, 0.88, 0.88], from: 0.1, move: "none", quick: true, real: true}
+  - {at: "has been pushing deeper", src: "pd/yt_JtOzySF3Yvk.mp4", crop: [0.06, 0.12, 0.88, 0.88], from: 2.1, move: "none", quick: true, real: true}
+  - {at: "into warehousing and inland logistics", src: "pd/yt_JtOzySF3Yvk.mp4", crop: [0.06, 0.12, 0.88, 0.88], from: 4.0, move: "none", quick: true, real: true}
+  - {at: "inland logistics, competing", src: "pd/yt_JtOzySF3Yvk.mp4", crop: [0.06, 0.12, 0.88, 0.88], from: 63.4, move: "none", quick: true, real: true}
+  - {at: "competing for the same end-to-end", src: "pd/yt_JtOzySF3Yvk.mp4", crop: [0.06, 0.12, 0.88, 0.88], from: 40.5, move: "none", real: true}
   - {at: "The companies more directly", src: "broll/pe7989474.mp4", from: 1.0, move: "none"}
   - {at: "the freight forwarders and", src: "broll/pe4292300.mp4", from: 2.0, move: "none"}
   - {at: "that sell the journey, not", src: "broll/pe38774214.mp4", from: 3.0, move: "none"}
