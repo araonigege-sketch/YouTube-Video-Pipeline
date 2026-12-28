@@ -79,3 +79,4 @@ Added for Football Telly ep. 3 (Bundesliga), 2026-12-17:
 | spl.svg | https://www.spl.com.sa/en/assets/spl-logo.svg (official site; needs a dark card) |
 | bein.svg | https://www.beinsports.com (official site) |
 | deloitte.svg / fifa.svg / ligue1.svg | same files as in the Serie A and Ligue 1 episodes |
+| wolves, mancity, astonvilla, forest, leicester, spurs, newcastle, bournemouth, brentford, brighton, burnley, palace, everton, fulham, sunderland, westham .png | https://resources.premierleague.com/premierleague25/badges/ (official Premier League site) |

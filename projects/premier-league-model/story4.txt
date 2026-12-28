@@ -1,0 +1,16 @@
+[
+    ("why_accept", "So why would the biggest", [], "whoosh"),
+    ("eight", "Imagine a club that", [], None),
+    ("sum160", "That’s £160", [], None),
+    ("grows", "Now imagine that by", ["that the market grows"], None),
+    ("seven", "The club’s share drops", [], None),
+    ("sum182", "But it now receives", [], None),
+    ("bigger_pie", "A smaller slice", [], None),
+    ("illustration", "That’s only an", [], None),
+    ("two_things", "And we should be clear", [], None),
+    ("others_too", "The Premier League didn’t", [], None),
+    ("advantages", "And the biggest English", ["from stadiums to"], None),
+    ("no_equality", "The Premier League hasn’t created", [], None),
+    ("floor", "What it has created", [], None),
+    ("to_world", "And that floor becomes", [], None),
+]

@@ -1,0 +1,15 @@
+[
+    ("season", 0, [], None),
+    ("wolves_last", "Wolverhampton Wanderers finished", [], None),
+    ("reward117", "Their reward was", [], None),
+    ("none_of_it", "No trophy.", [], None),
+    ("champions", "Meanwhile, Arsenal won", [], "whoosh"),
+    ("sixty", "In other words,", ["received nearly 60%"], None),
+    ("imagine", "Now, imagine you’re", [], None),
+    ("why_agree", "Why would you agree", [], None),
+    ("beat_you", "to spend on footballers", [], None),
+    ("buried", "Well, buried inside", [], "whoosh"),
+    ("richer", "The Premier League has built", ["can actually make you"], None),
+    ("august", "And in August 2026,", [], None),
+    ("nineties", "To understand how,", [], None),
+]
