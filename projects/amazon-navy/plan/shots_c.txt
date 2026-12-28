@@ -95,12 +95,13 @@ to businesses beyond its own | ASC@69 | quick=true
 its own marketplace. The | ASC@58.7
 The early customers are using | IMD@33.62 | real=true
 different parts of it | ATE@91.9
-Gamble uses Amazon’s freight | PNG@336
-to move raw materials and finished | PNG@351
+Gamble uses Amazon’s freight | PNG@351.25 | real=true | quick=true
+freight services to move raw | PNG@352.95 | real=true | quick=true
+to move raw materials and finished | PNG@342.1 | real=true
 3M uses them | A:m3
 from its factories to distribution | X:factory production line, tape or adhesive or general, US
 Lands’ End keeps its inventory | pe7669195@1
-and American Eagle uses | AEO@55
+and American Eagle uses | AEO@41.2 | real=true
 Amazon says the freight side | LBA@62.15 | real=true
 more than 80,000 trailers | CTS@46.62 | real=true
 24,000 intermodal containers and | IMD@10.0 | real=true | quick=true

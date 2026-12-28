@@ -392,12 +392,13 @@ shots:
   - {at: "its own marketplace. The", src: "pd/yt_QYDFnmZa_9Q.mp4", crop: [0.09, 0, 0.82, 0.82], from: 58.7, move: "none"}
   - {at: "The early customers are using", src: "pd/yt_sBrowiLrW_o.mp4", from: 33.62, move: "none", real: true}
   - {at: "different parts of it", src: "pd/yt_wmLYazDP0Lg.mp4", from: 91.9, move: "none", quick: true}
-  - {"at": "Gamble uses Amazon’s freight", "src": "pd/pending_309.mp4"}
-  - {"at": "to move raw materials and finished", "src": "pd/pending_310.mp4"}
+  - {at: "Gamble uses Amazon’s freight", src: "pd/yt_9D6Gft-OWLQ.mp4", crop: [0.09, 0, 0.82, 0.82], from: 351.25, move: "none", quick: true, real: true}
+  - {at: "freight services to move raw", src: "pd/yt_9D6Gft-OWLQ.mp4", crop: [0.09, 0, 0.82, 0.82], from: 352.95, move: "none", quick: true, real: true}
+  - {at: "to move raw materials and finished", src: "pd/yt_9D6Gft-OWLQ.mp4", crop: [0.09, 0, 0.82, 0.82], from: 342.1, move: "none", real: true}
   - {at: "3M uses them", page: "photo", src: "archive/m3.jpg", zoom: 0.05}
   - {at: "from its factories to distribution", src: "broll/pe36525715.mp4", from: 2.0, move: "none"}
   - {at: "Lands’ End keeps its inventory", src: "broll/pe7669195.mp4", from: 1.0, move: "none"}
-  - {"at": "and American Eagle uses", "src": "pd/pending_314.mp4"}
+  - {at: "and American Eagle uses", src: "pd/yt_Rn2hHLj6FX0.mp4", from: 41.2, move: "none", real: true}
   - {at: "Amazon says the freight side", src: "pd/yt_u9ZOKAWjEvE.mp4", from: 62.15, move: "none", real: true}
   - {at: "more than 80,000 trailers", src: "pd/yt_4gQxinr8Tak.mp4", from: 46.62, move: "none", real: true}
   - {at: "24,000 intermodal containers and", src: "pd/yt_sBrowiLrW_o.mp4", from: 10.0, move: "none", quick: true, real: true}
