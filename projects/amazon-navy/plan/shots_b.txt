@@ -107,6 +107,6 @@ P:ontime | P:ontime
 So the expensive option leaves | X:cash counted or profit chart, businessperson pleased
 P:even | P:even
 That’s the key difference between | X:shipping line container ship under way, side
-A shipping line needs its | LBA@103 | real=true
+A shipping line needs its | LBA@102.92 | real=true
 A retailer needs the whole journey | FCT@590
 including everything that happens | LBA@54
