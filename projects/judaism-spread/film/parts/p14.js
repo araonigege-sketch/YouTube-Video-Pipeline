@@ -1,0 +1,34 @@
+// Part 14: the floor again.
+import{common,GC,BC}from'./common.js';
+export default k=>{const{S,w,we,land,scene,line,rule,glow,grade,hook,model,K}=k,{X,W,H,E,pr,mix,ease,cl,rnd}=K,C=common(k),{A,CL_,RL,T,name,word,num,note,quote,doc,two}=C;
+S(null,()=>CL_('cloud'));
+S('But they developed',()=>RL('esthr',1.7,'lapis'));
+S('what belonging',()=>A('bukhp','.35,.5,1.5 .65,.45,1.8',{sk:1}),.1);
+S('Judaism generally',()=>A('cordp'));
+S('It could welcome',()=>A('ruthb','.5,.5,1.05 .5,.45,1.35'));
+S('while recognising',()=>CL_('hands'),.1);
+S('Christianity and Islam',()=>two(['gospb',.5,.45,1.0,GC],['tile3',.5,.5,1.0,GC]));
+S('Their followers carried',()=>CL_('dhow2'));
+S('and at various points',()=>A('consl','.5,.5,1.05 .5,.45,1.4'),.1);
+S('Jewish communities often',()=>A('tib93','.4,.5,1.4 .6,.5,1.7',{sk:1}));
+S('They had to maintain',()=>A('schec'));
+S('who could restrict',()=>A('cth3','.5,.5,1.6 .5,.45,2.0'),.1);
+S('or drive them',()=>A('expuj','.35,.5,1.5 .65,.45,1.8',{sk:1}),.1);
+S('And then came centuries',()=>A('shtin','.5,.5,1.3 .5,.45,1.5'));
+S('including the devastating',()=>A('stolp','.4,.5,1.3 .6,.5,1.45'),.1);
+S('Over time these',()=>model('count',{cam:[[0,.6,1.9,6.2,0,1.4,0],[1,-.3,1.7,5.2,0,1.42,0]],v:t=>[1331,1331000]}));
+S('produced the enormous',()=>hook({cam:[[1660,-3.0,3.4,17.0,-2.6,0,13.3],[1666.6,4.2,1.9,15.6,4.4,0,13.2]],gold:0,green:0,blue:0,count:1,clean:1}),.1);
+S("But those numbers can't",()=>CL_('lapt'));
+S("And they can't tell",()=>CL_('bird'));
+S("Now I'd really",()=>CL_('res3'));
+S('Is keeping a faith',()=>CL_('men4'));
+S('Let me know what',()=>scene((t,e,a,b)=>{const A0=a+.1;line('Is keeping a faith alive',W*.5,H*.40,84,E(t,A0,A0+.4),{al:'center',font:'Cz',col:GC});line('a different kind of mission?',W*.5,H*.52,84,E(t,A0+.2,A0+.6),{al:'center',font:'Cz',col:GC})},{clip:'chcan',use:'ask',text:1,motes:16}));
+S('For thousands of years',()=>A('ostim','.5,.5,1.05 .5,.45,1.35'));
+S('learned new languages',()=>A('geniz','.5,.45,1.05 .5,.45,1.4'),.1);
+S('and rebuilt what',()=>A('benez','.5,.5,1.05 .5,.45,1.35'),.1);
+const T0=w('So maybe',-.12),Z=w('after everything',-.2),END=K.DUR||1707.58;
+// sand blows over the lamp on the floor, and the brush finds it again
+const FL=(o={})=>hook({men:1,bury:t=>E(t,T0+.6,Z-.3),strokes:[[Z+.0,Z+1.5,.95,hook.zig(0,3.60,1.15,.75,4)],[Z+1.5,Z+3.4,1.0,hook.zig(0,4.05,1.35,1.75,6)]],cam:[[T0,0,3.0,6.4,0,0,4.0],[Z,.1,2.3,5.9,0,0,3.85],[Z+3.6,0,3.1,6.2,0,0,4.0],[END,-.2,4.4,7.6,0,0,4.05]],...o});
+S('So maybe the remarkable',()=>FL());
+S('and would like to',()=>FL(),.1);
+};

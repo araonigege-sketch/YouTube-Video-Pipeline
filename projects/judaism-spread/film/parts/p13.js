@@ -1,0 +1,24 @@
+// Part 13: Judaism today, and the question turned round.
+import{common,GC,BC}from'./common.js';
+export default k=>{const{S,w,we,land,scene,line,glow,grade,hook,model,K}=k,{X,W,H,E,pr,mix,ease,cl,rnd}=K,C=common(k),{A,CL_,RL,T,name,word,num,note,quote,doc,two}=C;
+S(null,()=>CL_('jer2'));
+S('accept converts though',()=>A('mikv','.4,.5,1.4 .6,.5,1.7',{sk:1}),.3);
+S('Traditional Jewish law',()=>A('ketu','.5,.45,1.05 .5,.45,1.4',{txt:[note('Traditional Jewish','or someone who',['A ketubah: a Jewish','marriage contract'],{y:200})]}));
+S('or someone who undergoes',()=>CL_('mez'),.1);
+S('Some Reform communities',()=>CL_('brook',{txt:[word('Some Reform','also recognise',['Reform Judaism'],['a modern, liberal','movement'],{px:62,x:90,y:170})]}));
+S('also recognise a child',()=>CL_('baby3'),.1);
+S('under certain conditions',()=>CL_('chal2'),.1);
+S('Family community',()=>RL('hlam2',2.0,'ember'));
+S('continue to play',()=>A('bukhf','.45,.45,1.4 .55,.4,1.7',{sk:1}),.1);
+S('Now let me flip',()=>model('homes',{cam:[[0,0,2.0,8.2,0,1.4,0],[1,0,1.7,6.8,0,1.4,0]],a:t=>1,b:t=>1,path:[1500,1501]}));
+S('Scholars sometimes distinguish',()=>A('hirsz','.4,.45,1.5 .6,.45,1.7',{sk:1}));
+S('associated with particular',()=>A('durat','.5,.5,1.05 .5,.45,1.35'),.1);
+S('and religions that actively',()=>CL_('spet4'),.1);
+S("It's an imperfect",()=>CL_('olivb'));
+S('Many religions contain',()=>A('alt2','.5,.5,1.05 .5,.45,1.4'));
+S('But when we look',()=>A('rome'));
+S('the idea that everyone',()=>land('wld',[[0,30,30,6.4,-6,56],[1,50,26,8.2,4,60]],{ex:8,fog:[.06,.08,.12]}),.1);
+S('was far from the',()=>RL('hatr1',2.4,'soil'),.1);
+S('So maybe the strange',()=>A('wood1','.4,.5,1.3 .6,.5,1.5',{sk:1}));
+S('Maybe the strange thing is that',()=>hook({cam:[[1599,1.4,2.2,17.4,.6,0,13.2],[1605,.2,7.6,19.6,-.4,0,13.3]],gold:0,green:0,blue:0,count:1,clean:1}));
+};

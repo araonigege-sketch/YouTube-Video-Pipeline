@@ -1,0 +1,35 @@
+// Part 12: a little painless maths.
+import{common,GC,BC}from'./common.js';
+export default k=>{const{S,w,we,scene,line,glow,grade,hook,model,K}=k,{X,W,H,E,pr,mix,ease,cl,rnd}=K,C=common(k),{A,CL_,RL,T,name,word,num,note,quote,doc,two,cite}=C;
+const st=(t,q)=>{let v=q[0][1];for(const[t0,x,d]of q.slice(1)){const o=v;v=mix(o,x,ease(pr(t,t0,t0+(d||1.2))))}return v},T1=w('gained a hundred people',-.4),T3=w('After three',.4);
+const G=()=>[[0,1000],[T1,1100,1.0],[T3,1210,.9],[T3+1.0,1331,1.0]],B=()=>[[0,1e6],[T1,1.1e6,1.0],[T3,1.21e6,.9],[T3+1.0,1.331e6,1.0]];
+const V=t=>[st(t,G()),st(t,B())],CT=(cam,o={})=>model('count',{cam,v:V,...o});
+S(null,()=>CL_('bookp'));
+S("And it's the bit",()=>CT([[0,-1.4,1.2,4.0,-.6,1.2,0],[1,-.2,1.6,5.6,0,1.4,0]]));
+S('Take two religious',()=>CT([[0,.5,2.4,7.0,0,1.4,0],[1,0,1.9,6.0,0,1.42,0]]));
+S('One has a thousand',()=>CT([[0,-.7,1.1,4.0,0,.85,0],[1,.1,1.1,3.3,0,.80,0]]));
+S('The other has a',()=>CT([[0,.7,2.1,4.6,0,1.85,0],[1,-.1,2.0,3.9,0,1.90,0]]));
+S('Neither wins a',()=>A('hman','.4,.45,1.4 .6,.42,1.7',{sk:1}));
+S('Each experiences net',()=>CL_('baby1'));
+S('through births exceeding',()=>CL_('fam2'),.1);
+S('After one generation',()=>CT([[0,-.5,1.1,3.8,0,.82,0],[1,.1,1.1,3.3,0,.80,0]]));
+S('The big one has gained',()=>CT([[0,.5,2.1,4.6,0,1.88,0],[1,0,2.0,4.0,0,1.90,0]]));
+S('After three generations',()=>CT([[0,-.4,1.8,5.8,0,1.40,0],[1,.2,1.4,4.4,0,1.10,0]]));
+S('The big one has one',()=>CT([[0,.4,1.9,4.6,0,1.80,0],[1,0,2.0,4.1,0,1.90,0]]));
+S('Same growth',()=>CT([[0,0,1.7,5.4,0,1.42,0],[1,0,1.75,6.0,0,1.42,0]]));
+S("The bigger community hasn't",()=>CL_('seed'),.1);
+S("It's still a",()=>CL_('seed2'));
+// the gap: two columns of light on one floor
+S('But the numerical gap',()=>scene((t,e,a,b)=>{grade('#0a0604',.55,'source-over');const p=ease(pr(t,w('from about',-.2),w('three million',.1))),y0=H*.74,hh=v=>v/1.331e6*H*.50,bar=(x,v,c0,c1,w_)=>{const h=Math.max(4,hh(v)),g=X.createLinearGradient(0,y0-h,0,y0);g.addColorStop(0,c0);g.addColorStop(1,c1);X.save();X.shadowColor=c1;X.shadowBlur=44;X.fillStyle=g;X.beginPath();X.roundRect(x-w_/2,y0-h,w_,h,6);X.fill();X.restore();return y0-h};const v=mix(1e6,1.331e6,p),s=mix(1000,1331,p),yb=bar(W*.66,v,'#ffe6a4','#a9762c',190);bar(W*.34,s,'#bfe0ff','#3a74b0',190);X.fillStyle='rgba(230,200,140,.7)';X.fillRect(W*.2,y0,W*.6,3);line(Math.round(s).toLocaleString('en-US'),W*.34,y0+58,60,1,{al:'center',font:'Cz',col:'#cfe6fb'});line((Math.round(v/1000)*1000).toLocaleString('en-US'),W*.66,y0+58,60,1,{al:'center',font:'Cz',col:'#ffe2a0'});const q=E(t,a+.5,a+1.0);X.save();X.globalAlpha=q;X.strokeStyle='#fff0cc';X.lineWidth=4;X.setLineDash([14,12]);X.beginPath();X.moveTo(W*.34+110,yb+2);X.lineTo(W*.66-110,yb+2);X.moveTo(W*.34,yb+2);X.lineTo(W*.34,y0-24);X.stroke();X.restore();line('the gap: '+(Math.round((v-s)/1000)*1000).toLocaleString('en-US'),W*.34-20,yb-46,56,q,{al:'center'})},{bg:'#24170d',use:'gap',motes:14,text:1,z:[1,1.04]}));
+S("That's how a population",()=>CL_('souk'));
+S('can keep shaping',()=>CL_('crow1'),.1);
+S("And that's not just",()=>doc('pw1',[[960,1500,1.0],[960,1200,.86]],{id:'b',y:.5}));
+S('the number of Muslims',()=>doc('pw10',[[800,540,1.45],[760,570,1.62]],{hi:[[531,551,587,595]],h0:w('hundred and forty',.0),h1:w('seven million',.2)}),.2);
+S('That growth came',()=>CL_('ind4'));
+S('with Muslim populations',()=>A('abus','.5,.5,1.05 .5,.45,1.35'),.1);
+S('Christianity grew by',()=>doc('pw9',[[800,900,1.3],[760,940,1.5]],{hi:'122',h0:w('hundred and twenty',.0),h1:w('two million',.2)}));
+S('even though worldwide',()=>CL_('glas1'),.1);
+S('So in that decade',()=>CL_('xwal'));
+S('And a large population',()=>CL_('crow2'));
+S('the transmission of',()=>A('barmi','.5,.45,1.05 .5,.42,1.35'),.1);
+};

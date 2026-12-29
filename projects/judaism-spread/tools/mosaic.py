@@ -138,7 +138,38 @@ def P_field():
                 for a in range(4): u,v=np.cos(a*np.pi/2)*T*3.3,np.sin(a*np.pi/2)*T*3.3; d.ellipse((x+u-q,y+v-q,x+u+q,y+v+q),fill=((150,52,38),(74,100,112))[int(o*2)],outline=DARK,width=3)
                 d.ellipse((x-T*1.3,y-T*1.3,x+T*1.3,y+T*1.3),fill=GLD)
     src=np.asarray(im)/255.; return src,edges(src,mn=30),T
-PAN.update(map=P_map,law=P_law,field=P_field,paul=lambda:portrait('mpaul','PAUL',(.50,.04,.93,.98),.94,None,(150,168,166),oval=[(.45,.42,.27,.36),(.50,.92,.50,.25)],gain=1.45,con=1.15,cols=(RED,BLU,WHT))[:2]+(15,))
+def P_men():
+    """the seven-branched lamp between two palms, as on the floors of late Roman synagogues"""
+    T=15; W,H=124*T,156*T; b=11*T; im=border(W,H,b,OCH,BLU,WHT,T=T); d=ImageDraw.Draw(im); d.rectangle((b,b,W-b,H-b),fill=(232,216,178)); cx=W/2; y0=H*.335; r0=T*4.3
+    def arcs(w,c):
+        for i in(3,2,1):
+            r=i*T*12.2*.98; d.arc((cx-r-w/2,y0-r-w/2,cx+r+w/2,y0+r+w/2),0,180,fill=c,width=int(w))
+        d.rectangle((cx-w/2,y0-T,cx+w/2,H*.735),fill=c)
+    arcs(T*5.4,DARK); arcs(T*3.4,(214,150,52)); arcs(T*1.1,(246,206,116))
+    for y in(y0+T*12.2,y0+T*24.4,y0+T*36.6): d.ellipse((cx-T*3.6,y-T*2.4,cx+T*3.6,y+T*2.4),fill=(214,150,52),outline=DARK,width=T)
+    for i in range(-3,4):
+        x=cx+i*T*11.95; d.rounded_rectangle((x-T*4.4,y0-T*3.4,x+T*4.4,y0+T*.6),radius=T,fill=(214,150,52),outline=DARK,width=T); y=y0-T*4
+        d.polygon([(x-T*2.7,y),(x-T*3.0,y-T*4.2),(x,y-T*11.5),(x+T*3.0,y-T*4.2),(x+T*2.7,y)],fill=(176,48,32),outline=DARK); d.polygon([(x-T*1.4,y),(x-T*1.5,y-T*3),(x,y-T*7.6),(x+T*1.5,y-T*3),(x+T*1.4,y)],fill=(250,206,96))
+    y=H*.735
+    for u in(-1,0,1): d.line((cx,y,cx+u*T*16,y+T*13),fill=DARK,width=int(T*5)); 
+    for u in(-1,0,1): d.line((cx,y,cx+u*T*16,y+T*13),fill=(214,150,52),width=int(T*3)); d.ellipse((cx+u*T*16-T*3,y+T*12,cx+u*T*16+T*3,y+T*16),fill=(214,150,52),outline=DARK,width=T)
+    for s_ in(-1,1):
+        x=cx+s_*W*.285; yb=H*.85; yt=H*.69; d.line((x,yb,x,yt),fill=DARK,width=int(T*3.4)); d.line((x,yb,x,yt),fill=(150,98,52),width=int(T*2.0))
+        for a in np.radians([205,180,155,125,90,55,25,0,-25]):
+            L=T*(11.5 if abs(np.cos(a))>.5 else 9.5); q=[(x+np.cos(a)*L*t,yt-np.sin(a)*L*t+T*3.4*t*t*abs(np.cos(a))) for t in np.linspace(0,1,12)]; d.line(q,fill=(52,84,50),width=int(T*2.5),joint='curve'); d.line(q[:9],fill=(110,142,76),width=int(T*1.0),joint='curve')
+        for u in(-1,1): d.ellipse((x+u*T*2.8-T*1.9,yt+T*1.6,x+u*T*2.8+T*1.9,yt+T*5.4),fill=(176,84,40),outline=DARK,width=4)
+    src=np.asarray(im)/255.; e=edges(src); return src,e,T
+def P_paul():
+    """Paul as the mosaicists of Ravenna saw him (San Vitale, sixth century), relaid in our own stones; the last letters of his name beside the halo are painted out"""
+    import cv2; T=15; W,H=124*T,156*T; b=11*T; im=border(W,H,b,RED,BLU,WHT,T=T); iw,ih,hb=W-2*b,H-2*b,17*T; p=np.asarray(Image.open(S/'paulr.jpg').convert('RGB')); h,w=p.shape[:2]
+    m=np.zeros((h,w),'u1'); m[int(.40*h):int(.52*h),int(.692*w):int(.865*w)]=1; q=p.astype('f4'); l=(q.min(2)>120)&(m>0); l=nd.binary_dilation(l,iterations=5)&(m>0); p=cv2.inpaint(p,l.astype('u1')*255,9,cv2.INPAINT_TELEA)
+    x0,x1=.17*w,.80*w; y0=.105*h; p=Image.fromarray(p).crop((int(x0),int(y0),int(x1),int(y0+(x1-x0)*(ih-hb)/iw))).resize((iw,ih-hb),Image.LANCZOS)
+    a=np.asarray(p)/255.; l=a.mean(2,keepdims=True); a=np.clip((a-l)*.92+l*1.02,0,1); inn=Image.new('RGB',(iw,ih),tuple((CREAM*255).astype(int))); inn.paste(Image.fromarray((a*255).astype('u1')),(0,0)); d=ImageDraw.Draw(inn); d.rectangle((0,ih-hb-T//2,iw,ih-hb+T//2),fill=DARK); text(d,(iw/2,ih-hb/2+T*.4),'PAUL',int(hb*.66),DARK)
+    im.paste(inn,(b,b)); src=np.asarray(im)/255.; e=edges(src); 
+    for y in(b,H-b,H-b-hb): e[y-1:y+1,b:W-b]=1
+    for x in(b,W-b): e[b:H-b,x-1:x+1]=1
+    return src,e,T
+PAN.update(men=P_men,map=P_map,law=P_law,field=P_field,paul=P_paul)
 if __name__=='__main__':
     for k in sys.argv[2:] if sys.argv[1]=='matte' else []: PAN[k]() if k!='king' else P_king()
     for k in sys.argv[1:] if sys.argv[1]!='matte' else []: bake(k)

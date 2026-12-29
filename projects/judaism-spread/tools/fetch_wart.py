@@ -4,7 +4,7 @@ from pathlib import Path
 from PIL import Image
 Image.MAX_IMAGE_PIXELS=None
 R=Path(__file__).resolve().parents[1]; O=R/'media/art2'; W=json.load(open(R/'media/cand/w.json')); P=O/'wcredits.json'; C=json.loads(P.read_text()) if P.exists() else {}
-gap=4.0
+gap=11.0
 todo=[l.split('\t') for l in (R/'tools/wart.tsv').read_text().splitlines() if l.strip()]
 for rnd in range(8):
     left=[]
