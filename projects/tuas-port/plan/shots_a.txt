@@ -18,7 +18,7 @@ one of the world’s most | Y:BTD Tuas aerial two
 Why doesn’t buying faster | Y:GIA yard crane moving
 automatically make a port | Y:PPA rows of yard cranes
 And what happens to all this | pe35061519@1
-when global shipping schedules | pe7046537@2
+when global shipping schedules | PPA@140.0
 Let’s take it apart | Y:GIA AGV under a crane
 Start with the job | C:1 The airport for containers
 Singapore is a city-state | pe33702863@2
@@ -52,7 +52,7 @@ Because almost every design | Y:LAY plans on a table
 we’re about to see comes | Y:BTD port aerial, moving
 giving containers fewer reasons | Y:STC AGV with a box, moving
 Which brings us to the trucks | C:2 One port instead of several
-For decades, Singapore’s container | pe32001837@2
+For decades, Singapore’s container | PPA@116.0
 P:terminals | P:terminals
 Each one was added | Y:PPA Pasir Panjang aerial
 That worked. But | Y:PPA berth with ships

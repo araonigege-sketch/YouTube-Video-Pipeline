@@ -76,7 +76,7 @@ shots:
   - {at: "Why doesn’t buying faster", src: "pd/yt_IgHHio8yG74.mp4", crop: [0.06, 0, 0.88, 0.88], from: 36.5, move: "none", real: true}
   - {at: "automatically make a port", src: "pd/yt_XDZqgx1rEEA.mp4", from: 62.0, move: "none"}
   - {at: "And what happens to all this", src: "broll/pe35061519.mp4", from: 1.0, move: "none"}
-  - {at: "when global shipping schedules", src: "broll/pe7046537.mp4", from: 2.0, move: "none"}
+  - {at: "when global shipping schedules", src: "pd/yt_XDZqgx1rEEA.mp4", from: 140.0, move: "none"}
   - {at: "Let’s take it apart", src: "pd/yt_IgHHio8yG74.mp4", crop: [0.06, 0, 0.88, 0.88], from: 71.7, move: "none", quick: true, real: true}
   - {at: "Start with the job", page: "chapter", n: 1, title: "The airport for containers"}
   - {at: "Singapore is a city-state", src: "broll/pe33702863.mp4", from: 2.0, move: "none", quick: true}
@@ -110,7 +110,7 @@ shots:
   - {at: "we’re about to see comes", src: "pd/yt_XDZqgx1rEEA.mp4", from: 32.0, move: "none"}
   - {at: "giving containers fewer reasons", src: "pd/yt_5Np3tLNlxxk.mp4", crop: [0.0, 0.14, 0.86, 0.86], from: 1.5, move: "none", real: true}
   - {at: "Which brings us to the trucks", page: "chapter", n: 2, title: "One port instead of several"}
-  - {at: "For decades, Singapore’s container", src: "broll/pe32001837.mp4", from: 2.0, move: "none"}
+  - {at: "For decades, Singapore’s container", src: "pd/yt_XDZqgx1rEEA.mp4", from: 116.0, move: "none"}
   - at: It was several terminals spread along
     page: illus
     name: p_map
@@ -157,7 +157,7 @@ shots:
       dx: 0
       dy: 120
   - {at: "Each one was added", src: "pd/yt_XDZqgx1rEEA.mp4", from: 6.0, move: "none"}
-  - {at: "That worked. But", src: "pd/yt_XDZqgx1rEEA.mp4", from: 112.0, move: "none", quick: true}
+  - {at: "That worked. But", src: "pd/yt_XDZqgx1rEEA.mp4", from: 57.0, move: "none", quick: true}
   - {at: "it created a problem", src: "pd/yt_KOFe4GvjZ90.mp4", from: 15.4, move: "none"}
   - {at: "Imagine a container arrives", src: "pd/yt_pErwJmXDUsE.mp4", from: 55.0, move: "none", crop: [0.24, 0, 0.76, 0.76]}
   - {at: "on a ship from China", src: "pd/yt_pErwJmXDUsE.mp4", from: 16.8, move: "none", quick: true, crop: [0.12, 0, 0.77, 0.77]}
@@ -223,7 +223,7 @@ shots:
   - {at: "and sunk onto a prepared", src: "pd/yt_JPxF82MuSqI.mp4", from: 108.1, move: "none", crop: [0.38, 0, 0.62, 0.62], real: true}
   - {at: "Lined up side by side", src: "pd/yt_JPxF82MuSqI.mp4", from: 138.2, move: "none", crop: [0.08, 0.33, 0.66, 0.66], real: true}
   - {at: "and form the wharf that", src: "pd/yt_XY1PJIjMp9c.mp4", crop: [0.06, 0, 0.88, 0.88], from: 58.51, move: "none", real: true, speed: 0.947}
-  - {at: "Now, here’s a detail I love", src: "pd/yt_f4qaBs_MCds.mp4", from: 102.2, move: "none", crop: [0.1, 0, 0.82, 0.82]}
+  - {at: "Now, here’s a detail I love", src: "pd/yt_f4qaBs_MCds.mp4", from: 102.2, move: "none", crop: [0.13, 0, 0.74, 0.74]}
   - {at: "Reclaiming land normally takes", src: "broll/pe35650010.mp4", from: 2.0, move: "none"}
   - {at: "So Singapore filled much", src: "pd/yt_f4qaBs_MCds.mp4", from: 64.0, move: "none", real: true}
   - {at: "with its own leftovers", src: "pd/yt_f4qaBs_MCds.mp4", from: 116.16, move: "none", real: true, speed: 0.798}
@@ -358,7 +358,7 @@ shots:
   - {at: "Singapore’s prime minister at the time", src: "pd/yt_U1W85UQojH8_490.mp4", crop: [0.14, 0.03, 0.8, 0.8], from: 18.0, move: "none"}
   - {at: "said a yard crane specialist", src: "pd/yt_U1W85UQojH8_490.mp4", crop: [0.0, 0.0, 0.96, 0.96], from: 41.0, move: "none"}
   - {at: "twice as many automated", src: "pd/yt_IgHHio8yG74.mp4", crop: [0.06, 0, 0.88, 0.88], from: 51.2, move: "none", reuse: "same cranes, next moment", real: true}
-  - {at: "as at the older", src: "pd/yt_XDZqgx1rEEA.mp4", from: 52.0, move: "none"}
+  - {at: "as at the older", src: "pd/yt_XDZqgx1rEEA.mp4", from: 50.8, move: "none"}
   - {at: "Which brings us to the part", page: "chapter", n: 7, title: "The invisible port"}
   - {at: "Before a ship can berth", src: "broll/pe35061520.mp4", from: 2.0, move: "none"}
   - {at: "from several agencies.", src: "broll/pe7822026.mp4", from: 1.0, move: "none"}
@@ -368,7 +368,7 @@ shots:
   - {at: "On top of that sits", src: "pd/yt_I_tZdml7hgM.mp4", from: 80.2, move: "none", crop: [0.02, 0.12, 0.86, 0.774], reuse: "heatmap, later", real: true}
   - {at: "It shares arrival information", src: "pd/yt_1rbu6PWARtw.mp4", from: 102.4, move: "none", quick: true}
   - {at: "between ships, terminals", src: "pd/yt_I_tZdml7hgM.mp4", from: 33.2, move: "none", crop: [0.0, 0.1, 0.82, 0.738], real: true}
-  - {at: "The idea is simple", src: "broll/pe7046546.mp4", from: 2.0, move: "none", quick: true}
+  - {at: "The idea is simple", src: "pd/yt_IgHHio8yG74.mp4", crop: [0.06, 0, 0.88, 0.88], from: 134.71, move: "none", quick: true}
   - {at: Instead of racing to Singapore, page: illus, name: p_jit, seed: 1512, a_race: 0.4, a_wait: waiting at anchor, a_time: a ship can time, a_berth: its berth is ready, a_fuel: burn less fuel getting}
   - {at: "And while a ship is", src: "pd/yt_8K7ifGU0PDE.mp4", from: 48.62, move: "none", real: true}
   - {at: "tries to do several jobs", src: "pd/yt_8K7ifGU0PDE.mp4", from: 4.86, move: "none", crop: [0.03, 0, 0.95, 0.95], real: true}
@@ -376,7 +376,7 @@ shots:
   - {at: "the port authority said most", src: "pd/yt_S7OpAMjxb1w.mp4", from: 5.0, move: "none", quick: true, crop: [0.14, 0, 0.8, 0.8]}
   - {at: "most container ships completed", src: "pd/yt_8K7ifGU0PDE.mp4", from: 10.5, move: "none", real: true}
   - {at: "cargo handling and refuelling", src: "pd/yt_8K7ifGU0PDE.mp4", from: 16.2, move: "none", real: true}
-  - {at: "within a day of arrival", src: "pd/yt_XDZqgx1rEEA.mp4", from: 134.6, move: "none"}
+  - {at: "within a day of arrival", src: "pd/yt_XDZqgx1rEEA.mp4", from: 134.5, move: "none"}
   - {at: "So a well-designed port", src: "pd/yt_iaP-yn0bYnc.mp4", from: 36.7, move: "none", quick: true}
   - {at: "isn’t just concrete", src: "pd/yt_iaP-yn0bYnc.mp4", from: 33.0, move: "none"}
   - {at: "It’s also a scheduling", src: "pd/yt_I_tZdml7hgM.mp4", from: 50.0, move: "none", crop: [0.3, 0.1, 0.6, 0.54], reuse: "map side of the same screen", real: true}
@@ -460,8 +460,8 @@ shots:
   - {at: "It added manpower", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 69.01, move: "none", quick: true, real: true}
   - {at: "It worked with shipping", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 142.7, move: "none"}
   - {at: "on their schedules", src: "pd/yt_S7OpAMjxb1w.mp4", from: 44.25, move: "none", quick: true, crop: [0.1, 0, 0.8, 0.8], real: true}
-  - {at: "And it reactivated berths", src: "broll/pe31992964.mp4", from: 2.0, move: "none"}
-  - {at: "yard space at Keppel", src: "broll/pe31992941.mp4", from: 2.0, move: "none"}
+  - {at: "And it reactivated berths", src: "pd/yt_S7OpAMjxb1w.mp4", from: 12.75, move: "none", crop: [0.2, 0.08, 0.72, 0.72], reuse: "the city terminals, closer on the quay", real: true}
+  - {at: "yard space at Keppel", src: "pd/yt_XY1PJIjMp9c.mp4", crop: [0.02, 0, 0.86, 0.86], from: 87.6, move: "none"}
   - {at: "By July, the port authority said", src: "pd/yt_S7OpAMjxb1w.mp4", from: 80.1, move: "none", crop: [0.1, 0, 0.8, 0.8], real: true}
   - {at: "the average wait for a", src: "pd/yt_XDZqgx1rEEA.mp4", from: 177.6, move: "none"}
   - {at: "had fallen below a day", src: "pd/yt_pErwJmXDUsE.mp4", from: 68.5, move: "none", crop: [0.1, 0, 0.76, 0.76], reuse: "same berthing, at the quay"}
@@ -521,7 +521,7 @@ shots:
   - {at: "What makes the approach", src: "pd/yt_JPxF82MuSqI.mp4", from: 53.5, move: "none", crop: [0.37, 0.1, 0.63, 0.63]}
   - {at: "with room to adjust", src: "pd/yt_y5BnCIaR3H0.mp4", from: 79.0, move: "none", crop: [0.1, 0.17, 0.83, 0.83]}
   - {at: "And there’s another payoff", src: "broll/pe32001837.mp4", from: 12.0, move: "none", reuse: "southern waterfront, later moment"}
-  - {at: "Moving the terminals to", src: "pd/yt_XDZqgx1rEEA.mp4", from: 122.0, move: "none"}
+  - {at: "Moving the terminals to", src: "pd/yt_XDZqgx1rEEA.mp4", from: 122.0, move: "none", reuse: "later moment of the long flight"}
   - {at: "1,000 hectares of waterfront", src: "broll/pe32020970.mp4", from: 2.0, move: "none"}
   - {at: "along Singapore’s southern coast", src: "broll/pe37231578.mp4", from: 2.0, move: "none"}
   - {at: "about 2,500 acres.", src: "broll/pe35218336.mp4", from: 2.0, move: "none"}
@@ -574,7 +574,6 @@ text:
   - {at: "100,000 hours of work", dur: 2.3, kind: big, text: "UP TO 100,000 HOURS", sub: "OF WORK SAVED A YEAR, ESTIMATED"}
   - {at: "Singapore’s transport minister said around", dur: 2.8, kind: big, text: "ABOUT 90%", sub: "ARRIVING OFF SCHEDULE, 2024"}
   - {at: "the average wait was", dur: 2.6, kind: big, text: "2 TO 3 DAYS", sub: "AVERAGE WAIT, MAY 2024"}
-  - {at: "And it reactivated berths", dur: 2.6, kind: label, text: "Keppel *Terminal*", sub: "Brought back into use, 2024"}
   - {at: "had fallen below a day", dur: 2.0, kind: big, text: "UNDER A DAY", sub: "BY JULY 2024"}
   - {at: "In its 2025 edition", dur: 2.8, kind: big, text: "21ST", sub: "CONTAINER PORT PERFORMANCE INDEX 2025"}
   - {at: "It officially opened in September", dur: 2.4, kind: label, text: "Tuas *Port*", sub: "Officially opened September 2022"}

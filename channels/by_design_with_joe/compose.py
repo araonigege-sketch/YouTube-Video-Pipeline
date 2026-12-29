@@ -353,7 +353,8 @@ class Joe(Composition):
         col = g.get("color", self.p["accent"])
         sub = f'<div class="big-sub">{_mark(g["sub"], self.p["accent"])}</div>' if g.get("sub") else ""
         pre = f'<div class="big-pre">{_mark(g["pre"], self.p["accent"])}</div>' if g.get("pre") else ""
-        inner = (f'<div class="scrim"></div><div class="big-wrap">{pre}<div class="big" style="color:{col}">'
+        size = ";font-size:192px" if len(g["text"]) >= 14 else ""      # at full size a long line touches the frame edges
+        inner = (f'<div class="scrim"></div><div class="big-wrap">{pre}<div class="big" style="color:{col}{size}">'
                  f'{esc(g["text"])}</div>{sub}</div>')
         self.add(gid, t0, t1, inner)
         self.tw(f'tl.fromTo("#{gid} .scrim",{{opacity:0}},{{opacity:1,duration:0.5}},{t0:.3f});')

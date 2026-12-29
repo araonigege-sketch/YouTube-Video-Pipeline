@@ -51,7 +51,7 @@ The port authority estimates it | Y:POC officers at screens
 On top of that sits | Y:TWN digital twin
 It shares arrival information | Y:POC control room
 between ships, terminals | Y:POC ship on screen
-The idea is simple | pe7046546@2
+The idea is simple | GIA@134.9
 P:jit | P:jit
 And while a ship is | Y:BUN bunkering and cargo
 tries to do several jobs | Y:BUN hose or bunker ship
@@ -88,8 +88,8 @@ It opened new berths at Tuas | Y:BTD new berths
 It added manpower | Y:TWT staff in vests
 It worked with shipping | Y:POC phone or meeting
 on their schedules | Y:XXX x
-And it reactivated berths | pe31992964@2
-yard space at Keppel | pe31992941@2
+And it reactivated berths | POC@12.75 | crop=[0.2,0.08,0.72,0.72] | reuse=the city terminals, closer on the quay
+yard space at Keppel | BTD@87.6 | crop=[0.02,0,0.86,0.86]
 By July, the port authority said | Y:POC port tower or officers
 the average wait for a | Y:XXX x
 had fallen below a day | Y:ONE ship berthing done

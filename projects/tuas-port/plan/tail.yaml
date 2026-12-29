@@ -19,7 +19,6 @@ text:
   - {at: "100,000 hours of work", dur: 2.3, kind: big, text: "UP TO 100,000 HOURS", sub: "OF WORK SAVED A YEAR, ESTIMATED"}
   - {at: "Singapore’s transport minister said around", dur: 2.8, kind: big, text: "ABOUT 90%", sub: "ARRIVING OFF SCHEDULE, 2024"}
   - {at: "the average wait was", dur: 2.6, kind: big, text: "2 TO 3 DAYS", sub: "AVERAGE WAIT, MAY 2024"}
-  - {at: "And it reactivated berths", dur: 2.6, kind: label, text: "Keppel *Terminal*", sub: "Brought back into use, 2024"}
   - {at: "had fallen below a day", dur: 2.0, kind: big, text: "UNDER A DAY", sub: "BY JULY 2024"}
   - {at: "In its 2025 edition", dur: 2.8, kind: big, text: "21ST", sub: "CONTAINER PORT PERFORMANCE INDEX 2025"}
   - {at: "It officially opened in September", dur: 2.4, kind: label, text: "Tuas *Port*", sub: "Officially opened September 2022"}

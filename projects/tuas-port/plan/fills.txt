@@ -105,7 +105,7 @@ So here’s the strange part | PPA@40.0
 automatically make a port | PPA@62.0
 around 90% of its container | PPA@95.0
 Each one was added | PPA@6.0
-That worked. But | PPA@112.0
+That worked. But | PPA@57.0
 Let’s put some round | PPA@184.0
 another chance for a box | pe32834587@3 | reuse=another part of the yard
 Let’s run a simple | pe13378859@3
@@ -113,7 +113,7 @@ as at the older | PPA@52.0
 reshuffle boxes on board | pe36375963@3 | reuse=another moment
 Ships stayed longer at berth | pe10435202@10 | reuse=ship at the berth, later moment
 That’s a genuinely useful | PPA@25.0
-Moving the terminals to | PPA@122.0
+Moving the terminals to | PPA@122.0 | reuse=later moment of the long flight
 the sheer volume it’s designed | PPA@70.5
 those extra hours are | pe10435202@2
 Until something unexpected happens | PPA@170.6
@@ -144,7 +144,7 @@ it’s planned to have 66 | LAS@142.45 | crop=[0,0.32,0.68,0.68]
 of deep-water wharf | LAS@74.75 | crop=[0.37,0.1,0.63,0.63]
 It’s designed to handle | TWT@52.6
 up to 65 million | PPA@146.8
-Now, here’s a detail I love | NXT@102.2 | crop=[0.1,0,0.82,0.82]
+Now, here’s a detail I love | NXT@102.2 | crop=[0.13,0,0.74,0.74]
 across the first two phases | NCH@55.9 | crop=[0.12,0,0.76,0.76]
 designed for water depths of | LAS@87.7 | crop=[0.37,0.1,0.63,0.63]
 than the ones sailing today | POC@9.6 | crop=[0.12,0,0.78,0.78]

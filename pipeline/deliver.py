@@ -58,7 +58,8 @@ def deliver(P: Path, mb: float = 210, log=print, ahead: bool = False) -> Path | 
         parts = list(ex.map(lambda s: _encode(s["files"], crf, work), sorted(ready, key=lambda s: -s["n"])))   # longest first
         if ahead:
             log(f"encoded ahead: {len(ready)} of {len(shots)} shots at quality {crf}, {time.time() - t0:.0f}s")
-            return None
+            if len(ready) < len(shots):
+                return None                          # with every shot in, also fit the size budget now (ep14: that pass cost 12 min at the end)
         if len(ready) < len(shots):
             raise PipelineError(f"{len(shots) - len(ready)} shot(s) have no picture yet")
         q = [crf] * len(shots)
@@ -80,6 +81,8 @@ def deliver(P: Path, mb: float = 210, log=print, ahead: bool = False) -> Path | 
                 raise PipelineError(f"{sum(sizes) / 1e6:.0f} MB of picture does not fit {mb:.0f} MB: send it in two parts or a bigger file")
             log(f"{sum(sizes) / 1e6:.0f} MB of picture, budget {budget / 1e6:.0f}: easing {sum(x > crf for x in q)} heavy shot(s)")
     log(f"quality {crf} ({sum(x > crf for x in q)} heavy shot(s) eased), {sum(sizes) / 1e6:.0f} MB of picture")
+    if ahead:
+        return None
     lst = work / "list.txt"
     lst.write_text("".join(f"file '{f}'\n" for f in parts))
     out = P / "out" / f"{P.name}_share.mp4"
