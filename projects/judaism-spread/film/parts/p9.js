@@ -2,7 +2,7 @@
 import{common,GC,BC,PC}from'./common.js';
 export default k=>{const{S,w,we,land,scene,line,glow,grade,model,penword,K}=k,{X,W,H,E,pr,mix,ease,cl,rnd}=K,C=common(k),{A,CL_,RL,T,name,word,num,note,quote,doc,two,geo,road}=C;
 S(null,()=>CL_('spet1'));
-S('A religion can spread',()=>A('pea1','.35,.5,1.5 .6,.45,1.8',{sk:1}));
+S('A religion can spread',()=>A('pea1','.24,.57,1.6 .30,.55,1.8',{sk:1}));
 S('clergy scriptures',()=>A('bish','.5,.36,1.05 .5,.28,1.35'));
 S('schools buildings',()=>CL_('spet3'),.05);
 S('All of that costs',()=>RL('consm',1.9,'ember'));

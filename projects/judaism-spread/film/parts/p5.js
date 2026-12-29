@@ -39,7 +39,7 @@ S('But in 1994',()=>cite('Oxford University Press','1994',['Mission and','Conver
 S('and came to a',()=>CL_('book2'));
 S('Yes converts',()=>RL('romb2',2.3,'brick'));
 S('But he found little',()=>CL_('ruin3'));
-S("In Goodman's view",()=>A('pea1','.5,.5,1.05 .5,.45,1.35'));
+S("In Goodman's view",()=>A('pea1','.45,.53,1.18 .56,.225,1.28'));
 S('His argument',()=>CL_('quil1'));
 S('But historians still',()=>A('schl1','.5,.5,1.05 .5,.45,1.35'));
 const ST=(cam,o={})=>model('street',{cam,...o});

@@ -11,7 +11,6 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | abus | "The Great Abu Sa'ud Teaching Law", Folio from a Divan of Mahmud `Abd-al Baqi | mid-16th century | The Met 25.83.9 | CC0 |
 | alt1 | Marble funerary altar | 1st half of 1st century CE | The Met 2018.838 | CC0 |
 | alt2 | Fragmentary marble votive altar | late 3rd–early 4th century CE | The Met 31.133 | CC0 |
-| ambr | Saint Ambrose repelling Emperor Theodosius | 1652–1711 | The Met 53.600.2544 | CC0 |
 | bish | Bishop Chess Piece | 1150–1200 | The Met 17.190.229 | CC0 |
 | capt | Relief: procession of captives | ca. 704–681 BCE | The Met 32.143.17 | CC0 |
 | chal | The Antioch "Chalice" | 500–550 | The Met 50.4 | CC0 |
@@ -55,6 +54,7 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | pea2 | Saint Paul preaching in Athens, after Raphael | ca. 1517–20 | The Met 17.50.94 | CC0 |
 | pep3 | Sts. Peter and Paul Seated in a Landscape | 1527 | The Met 48.46.1 | CC0 |
 | petpl | Plaque with Saints Peter and Paul | late 14th–15th century | The Met 2021.37.17 | CC0 |
+| phar | Jesus with the Pharisees, from The New Testament (Jacques Callot) | 1635 | Art Institute of Chicago 1921.186 | CC0 |
 | purim | The Festival of Purim (La fête de Purim); Interior of the Portuguese Synagogue in Amsterdam | 1737 | The Met 2020.272 | CC0 |
 | qur1 | Folio from a Qur'an | 1100s | Cleveland Museum of Art 1933.488 | CC0 |
 | romb1 | Portrait Bust of an Aristocratic Man | 280–90 CE | Cleveland Museum of Art 1965.242 | CC0 |
@@ -84,31 +84,87 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | Id | File | Author | Licence | Page |
 |---|---|---|---|---|
 | abram | Abram with book in hand, reading | American Colony (Jerusalem). Photo Department | Public domain (Library of Congress) | https://www.loc.gov/pictures/item/2019710065/ |
+| acehm | Der Morentempel binnen de stadt Iapare | Rijksmuseum | Public domain | https://id.rijksmuseum.nl/200182838 |
+| ahrid | Ahrida Synagogue.jpg | Sadrettin | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ahrida_Synagogue.jpg |
+| aksst | Stelae Field in Axum, Ethiopia (2830293765).jpg | A. Davey from Where I Live Now: Pacific Northwest | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Stelae_Field_in_Axum,_Ethiopia_(2830293765).jpg |
+| almaq | Panel Almaqah Louvre DAO18.jpg | Unknown artistUnknown artist | Public domain | https://commons.wikimedia.org/wiki/File:Panel_Almaqah_Louvre_DAO18.jpg |
+| altd | iudaica ratispona synagoga iusto dei iudico fundits est eversa | Rijksmuseum | Public domain | https://id.rijksmuseum.nl/200119913 |
+| ambt | Heilige Ambrosius verbiedt keizer Theodosius toegang tot de kerk | Rijksmuseum | Public domain | https://id.rijksmuseum.nl/200225039 |
+| ambu | H. Ambrosius weigert Theodosius I de toegang tot de kerk | Rijksmuseum | Public domain | https://id.rijksmuseum.nl/200371079 |
 | aytab | Al-Yahudu Tablets3 (cropped).jpg | עמית אבידן | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Al-Yahudu_Tablets3_(cropped).jpg |
 | bagda | Picturesque homes of wealthy Jews, along the Tigris in north Bagdad | Underwood & Underwood | Public domain (Library of Congress) | https://www.loc.gov/pictures/item/95517847/ |
 | baghs | Children in an Iraqi Jewish school in Baghdad 1959.jpg | Maurice shohet | Public domain | https://commons.wikimedia.org/wiki/File:Children_in_an_Iraqi_Jewish_school_in_Baghdad_1959.jpg |
+| baran | Baran Temple.jpg | Marib Governorate | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Baran_Temple.jpg |
+| barco | Monnaie - Zuz, argent, Hérodion, Judée, Simon Bar Kokhba - btv1b8498700f (1 of 2).jpg | Bar Kochba (....-0135). Autorité émettrice de monnaie Hérodion§cJudée (atelier monétaire). Atelier monétaire | Public domain | https://commons.wikimedia.org/wiki/File:Monnaie_-_Zuz,_argent,_H%C3%A9rodion,_Jud%C3%A9e,_Simon_Bar_Kokhba_-_btv1b8498700f_(1_of_2).jpg |
 | barmi | Jewish boy reads Bar Mitzvah.JPG | Peter van der Sluijs | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Jewish_boy_reads_Bar_Mitzvah.JPG |
+| beitz | Beit alfa panorama2.jpg | Talmoryair | Public domain | https://commons.wikimedia.org/wiki/File:Beit_alfa_panorama2.jpg |
+| benez | Ben Ezra Synagogue Interior.jpg | Schlanger | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ben_Ezra_Synagogue_Interior.jpg |
 | beni | Bene Israels (9727799854).jpg | SMU Central University Libraries | No restrictions | https://commons.wikimedia.org/wiki/File:Bene_Israels_(9727799854).jpg |
+| berlm | Denkmal für die ermordeten Juden Europas .jpg | Metoc | CC BY-SA 2.5 | https://commons.wikimedia.org/wiki/File:Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas_.jpg |
+| bombe | Bomberg Talmud.JPG | Warburg | Public domain | https://commons.wikimedia.org/wiki/File:Bomberg_Talmud.JPG |
+| brkf | Gaziantep Achaeological Museum Women at breakfast mosaic in 2005 4061b.jpg | Dosseman | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Gaziantep_Achaeological_Museum_Women_at_breakfast_mosaic_in_2005_4061b.jpg |
 | bsuk | Various types, etc. Bokhara [i.e., Bukharan] Jews on Feast of Tabernacles [Sukkot] | American Colony (Jerusalem). Photo Department | Public domain (Library of Congress) | https://www.loc.gov/pictures/item/2019695567/ |
 | bukhf | Bukharian Jewish family in Jerusalem.jpg | Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Bukharian_Jewish_family_in_Jerusalem.jpg |
 | bukhp | Bukharian Jews celebrating Passover.jpg | HumansandFish | CC0 | https://commons.wikimedia.org/wiki/File:Bukharian_Jews_celebrating_Passover.jpg |
 | canop | Canopic Street Alexandria 1784 by LF Cassa.png | L F Cassas (1784) | Public domain | https://commons.wikimedia.org/wiki/File:Canopic_Street_Alexandria_1784_by_LF_Cassa.png |
 | capl | Jerusalem to Galilee via Samaria. Capernaum. Ruins of the synagogue. (Tel Hum) | see file page | Public domain (Library of Congress) | https://www.loc.gov/pictures/item/2019697180/ |
+| catho | La Virgen de los Reyes Católicos.jpg | anonymous | Public domain | https://commons.wikimedia.org/wiki/File:La_Virgen_de_los_Reyes_Cat%C3%B3licos.jpg |
 | coch | Cochin Jews.jpg | Jewish Encyclopedia | Public domain | https://commons.wikimedia.org/wiki/File:Cochin_Jews.jpg |
 | code1 | Paris, BnF Ms Latin 9643 fol 62v-63r Excerpt (7.10-7.11) from the Codex Theodosianus.jpg | Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Paris,_BnF_Ms_Latin_9643_fol_62v-63r_Excerpt_(7.10-7.11)_from_the_Codex_Theodosianus.jpg |
+| code2 | St. Gallen, Ms Cod. Sang. 731 fol 1r Title page for Codex Theodosianus in the Breviary of Alaric.jpg | Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:St._Gallen,_Ms_Cod._Sang._731_fol_1r_Title_page_for_Codex_Theodosianus_in_the_Breviary_of_Alaric.jpg |
+| comms | Apparet Christvs in Monte Thabor | Rijksmuseum | Public domain | https://id.rijksmuseum.nl/200392484 |
+| consl | Solidus of Roman emperor Constantine I the Great.jpg | Apaleutos25 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Solidus_of_Roman_emperor_Constantine_I_the_Great.jpg |
+| cordp | Patio of the Synagogue of Córdoba.JPG | Américo Toledano | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Patio_of_the_Synagogue_of_C%C3%B3rdoba.JPG |
+| cranm | Martelaarschap van twaalf apostelen, 5 (12) | Rijksmuseum | Public domain | https://id.rijksmuseum.nl/200120998 |
+| cst2 | Colossal Portrait or Constantius II or Constans.jpg | Jamie Heath | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Colossal_Portrait_or_Constantius_II_or_Constans.jpg |
 | delos | Synagogue of Delos, 224595.jpg | Zde | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Synagogue_of_Delos,_224595.jpg |
+| demak | Masjid Agung Demak.jpg | Hastosuprayogo | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Masjid_Agung_Demak.jpg |
+| dohan | Dohany Street Synagogue Interior Nave.jpg | Jgrec4 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Dohany_Street_Synagogue_Interior_Nave.jpg |
+| durab | Baptistery wall painting Procession of women.jpg | Yale University Art Gallery | Public domain | https://commons.wikimedia.org/wiki/File:Baptistery_wall_painting_Procession_of_women.jpg |
 | durad | Dura Synagogue WC3 David anointed by Samuel.jpg | reworked by Marsyas | Public domain | https://commons.wikimedia.org/wiki/File:Dura_Synagogue_WC3_David_anointed_by_Samuel.jpg |
+| durae | Mordecai and Esther.jpg | [1] | Public domain | https://commons.wikimedia.org/wiki/File:Mordecai_and_Esther.jpg |
+| durah | Christ Healing the Paralytic - Dura-Europos circa 232.jpg | Yale University Art Gallery | Public domain | https://commons.wikimedia.org/wiki/File:Christ_Healing_the_Paralytic_-_Dura-Europos_circa_232.jpg |
+| durat | Dura Europos Mural Solomonic Temple.jpg | Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Dura_Europos_Mural_Solomonic_Temple.jpg |
+| durch | DuraEuropos-Church.jpg | Heretiq | CC BY-SA 2.5 | https://commons.wikimedia.org/wiki/File:DuraEuropos-Church.jpg |
+| dybbu | 1926 - Pièce de théâtre - Le Dybuk - poster.jpg | Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:1926_-_Pi%C3%A8ce_de_th%C3%A9%C3%A2tre_-_Le_Dybuk_-_poster.jpg |
+| esn2 | Amsterdam-3442-Portugiesische Synagoge-innen-2008-gje.jpg | Gerd Eichmann | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Amsterdam-3442-Portugiesische_Synagoge-innen-2008-gje.jpg |
 | esnw | Interior of the Portuguese Synagogue in Amsterdam | Rijksmuseum | Public domain | https://id.rijksmuseum.nl/200108406 |
+| expuj | Expulsión de los judíos.jpg | Emilio Sala | Public domain | https://commons.wikimedia.org/wiki/File:Expulsi%C3%B3n_de_los_jud%C3%ADos.jpg |
+| ezst1 | The Ezana Stone - Detail (2839378041).jpg | A. Davey from Where I Live Now: Pacific Northwest | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:The_Ezana_Stone_-_Detail_(2839378041).jpg |
+| galer | Bust of Galerius, Canellopoulos Museum.jpg | Canellopoulos Museum | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Bust_of_Galerius,_Canellopoulos_Museum.jpg |
+| geniz | Book of Esther a part of Cairo Geniza.jpg | Unknown author | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Book_of_Esther_a_part_of_Cairo_Geniza.jpg |
+| hadri | Buste van keizer Hadrianus | Rijksmuseum | Public domain | https://id.rijksmuseum.nl/200620724 |
+| halln | Hall of Names.jpg | Jotpe | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hall_of_Names.jpg |
+| hamaw | Hamat Tiberias mosaic writing.jpg | Itai | Public domain | https://commons.wikimedia.org/wiki/File:Hamat_Tiberias_mosaic_writing.jpg |
+| hatr1 | Statue of Sanatruq I, king of Hatra, 2nd century CE, Iraq Museum.jpg | Osama Shukir Muhammed Amin FRCP(Glasg) | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Statue_of_Sanatruq_I,_king_of_Hatra,_2nd_century_CE,_Iraq_Museum.jpg |
 | heroc | Herod coin.jpg | Ingsoc | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Herod_coin.jpg |
 | heron | Herodium from above 2.jpg | Asaf T | Public domain | https://commons.wikimedia.org/wiki/File:Herodium_from_above_2.jpg |
+| hicks | Edward Hicks, American - Noah's Ark - Google Art Project.jpg | Edward Hicks, American, 1780 - 1849 (1780 - 1849) – Artist/Maker (American) Born in Langhorne, Pennsylvania, United States. Died in Newtown | Public domain | https://commons.wikimedia.org/wiki/File:Edward_Hicks,_American_-_Noah%27s_Ark_-_Google_Art_Project.jpg |
+| hirsz | Samuel Hirszenberg 'Szkoła talmudystów'.jpg | Samuel Hirszenberg | Public domain | https://commons.wikimedia.org/wiki/File:Samuel_Hirszenberg_%27Szko%C5%82a_talmudyst%C3%B3w%27.jpg |
+| ibnda | Ibn Danan Synagogue DSCF5081.jpg | R Prazeres | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ibn_Danan_Synagogue_DSCF5081.jpg |
+| isasg | Great Isaiah Scroll.jpg | Photographs by Ardon Bar Hama, author of original document is unknown | Public domain | https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg |
 | jmod | Jerusalem Modell BW 2.JPG | Berthold Werner | Public domain | https://commons.wikimedia.org/wiki/File:Jerusalem_Modell_BW_2.JPG |
+| kench | Kenchreai.jpg | Heinz Schmitz | CC BY-SA 2.5 | https://commons.wikimedia.org/wiki/File:Kenchreai.jpg |
+| lalib | Bete Giyorgis 01.jpg | Bernard Gagnon | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Bete_Giyorgis_01.jpg |
+| later | 01 Lateran Basilica Nave.jpg | NateBergin | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:01_Lateran_Basilica_Nave.jpg |
+| lawj | Rechtspraak aangaande Joden en ongelovigen | Rijksmuseum | Public domain | https://id.rijksmuseum.nl/200138066 |
+| licin | Bust of Licinius, Kunsthistorisches Museum.jpg | unknown, found in Ephesos | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Bust_of_Licinius,_Kunsthistorisches_Museum.jpg |
+| livoh | Solomon Alexander Hart - The Feast of the Rejoicing of the Law at the Synagogue in Leghorn, Italy - Google Art Project.jpg | Solomon Hart | Public domain | https://commons.wikimedia.org/wiki/File:Solomon_Alexander_Hart_-_The_Feast_of_the_Rejoicing_of_the_Law_at_the_Synagogue_in_Leghorn,_Italy_-_Google_Art_Project.jpg |
 | lwall | Wailing place of the Jews, Soloman's Wall, Jerusalem | Bonfils, Félix, 1831-1885 | Public domain (Library of Congress) | https://www.loc.gov/pictures/item/2005694944/ |
+| maimc | Commentary on the Mishnah Torah (52050395658).jpg | Herman Pijpers | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Commentary_on_the_Mishnah_Torah_(52050395658).jpg |
+| maimm | Manuscript page by Maimonides Arabic in Hebrew letters.jpg | Cambridge University Library | Public domain | https://commons.wikimedia.org/wiki/File:Manuscript_page_by_Maimonides_Arabic_in_Hebrew_letters.jpg |
+| maims | Ben Maimónides. Córdoba, España-eue.jpg | Lmbuga (Luis Miguel Bugallo Sánchez) | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ben_Maim%C3%B3nides._C%C3%B3rdoba,_Espa%C3%B1a-eue.jpg |
 | mare2 | Olive press at Maresha.jpg | Davidbena | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Olive_press_at_Maresha.jpg |
 | mares | Columbarium (dovecote) in Maresha.jpg | Davidbena | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Columbarium_(dovecote)_in_Maresha.jpg |
-| marib | New-Marib-Dam-inscription.jpg | C. Robin | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:New-Marib-Dam-inscription.jpg |
+| masac | Catalan Atlas BNF Sheet 6 Mansa Musa (cropped).jpg | attributed to Abraham Cresques | Public domain | https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_(cropped).jpg |
 | meash | Jewish market in Mea Shearim. Bokhara Quarter, Bokharian [i.e., Bukharan] type selling vegetables | American Colony (Jerusalem). Photo Department | Public domain (Library of Congress) | https://www.loc.gov/pictures/item/2019709809/ |
 | mikv | Judenbad Speyer 6 View from the first room down.jpg | see file page | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Judenbad_Speyer_6_View_from_the_first_room_down.jpg |
 | moga | A Jewish house in Mogador by Darondeau 1807 1841.jpg | Stanislas Henry-Benoit Darondeau (1807-1841) | Public domain | https://commons.wikimedia.org/wiki/File:A_Jewish_house_in_Mogador_by_Darondeau_1807_1841.jpg |
+| nale1 | Ulica Nalewki od strony placu Muranowskiego.jpg | nieznany/unknown | Public domain | https://commons.wikimedia.org/wiki/File:Ulica_Nalewki_od_strony_placu_Muranowskiego.jpg |
+| nale2 | Ulica Nalewki róg Gęsiej w Warszawie w okresie międzywojennym.jpg | nieznany/unknown | Public domain | https://commons.wikimedia.org/wiki/File:Ulica_Nalewki_r%C3%B3g_G%C4%99siej_w_Warszawie_w_okresie_mi%C4%99dzywojennym.jpg |
+| nale3 | Ulica Nalewki 7 w Warszawie przed 1939.jpg | nieznane/unknown | Public domain | https://commons.wikimedia.org/wiki/File:Ulica_Nalewki_7_w_Warszawie_przed_1939.jpg |
+| nale4 | Zaplecze kamienic ul. Nalewki przed 1939.jpg | nieznane/unknown | Public domain | https://commons.wikimedia.org/wiki/File:Zaplecze_kamienic_ul._Nalewki_przed_1939.jpg |
+| nale5 | Ulica Nalewki w Warszawie pocztówka po 1906.jpg | Nieznany/unknown | Public domain | https://commons.wikimedia.org/wiki/File:Ulica_Nalewki_w_Warszawie_poczt%C3%B3wka_po_1906.jpg |
 | naro1 | Mosaïque de la sainte synagogue de Naro de la synagogue d'Hammam Lif - BardoNationalMuseum 36.jpg | Ovva olfa | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Mosa%C3%AFque_de_la_sainte_synagogue_de_Naro_de_la_synagogue_d%27Hammam_Lif_-_BardoNationalMuseum_36.jpg |
 | naro2 | Hammam Lif.jpg | Ernest Renan | Public domain | https://commons.wikimedia.org/wiki/File:Hammam_Lif.jpg |
 | naro3 | Mosaïque d'Asterius de la synagogue d'Hammam Lif - Bardo National Museum 0101 03.jpg | Ovva olfa | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Mosa%C3%AFque_d%27Asterius_de_la_synagogue_d%27Hammam_Lif_-_Bardo_National_Museum_0101_03.jpg |
@@ -116,20 +172,49 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | npalm | Date Palm Tree, Hammam Lif, Tunisia, 6th century AD, mosaic of stone, mortar - Brooklyn Museum - Brooklyn, NY - DSC08250.JPG | Daderot | CC0 | https://commons.wikimedia.org/wiki/File:Date_Palm_Tree,_Hammam_Lif,_Tunisia,_6th_century_AD,_mosaic_of_stone,_mortar_-_Brooklyn_Museum_-_Brooklyn,_NY_-_DSC08250.JPG |
 | ostim | Ostia Antica Synagogue menora column 175.jpg | Setreset | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Ostia_Antica_Synagogue_menora_column_175.jpg |
 | ostis | Ostia Synagogue Interior.jpg | Makaristos | CC0 | https://commons.wikimedia.org/wiki/File:Ostia_Synagogue_Interior.jpg |
+| p46g | Ann Arbor, University of Michigan P.Mich.inv. 6238 (Papyrus 46) fol. 158r Eph 6, 20–Gal 1, 8.jpg | Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Ann_Arbor,_University_of_Michigan_P.Mich.inv._6238_(Papyrus_46)_fol._158r_Eph_6,_20%E2%80%93Gal_1,_8.jpg |
 | paulr | Paul the Apostle. Detail of the mosaic in the Basilica of San Vitale. Ravena, Italy.jpg | Luca Sartoni from Vienna, Austria | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Paul_the_Apostle._Detail_of_the_mosaic_in_the_Basilica_of_San_Vitale._Ravena,_Italy.jpg |
+| petpa | Monuments of the early church (1901) (14596847398).jpg | Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Monuments_of_the_early_church_(1901)_(14596847398).jpg |
+| popej | De Jooden bieden den Paus, de Rolle der Wet aan | Rijksmuseum | Public domain | https://id.rijksmuseum.nl/200161351 |
+| rempa | Saint Paul, Rembrandt van Rijn (and Workshop?), c. 1657.jpg | Rembrandt | Public domain | https://commons.wikimedia.org/wiki/File:Saint_Paul,_Rembrandt_van_Rijn_(and_Workshop%3F),_c._1657.jpg |
+| remsy | Jews in the synagogue | Rijksmuseum | Public domain | https://id.rijksmuseum.nl/200125181 |
 | rober | David Roberts - The Siege and Destruction of Jerusalem by the Romans Under the Command of Titus, A.D. 70.jpg | David Roberts | Public domain | https://commons.wikimedia.org/wiki/File:David_Roberts_-_The_Siege_and_Destruction_of_Jerusalem_by_the_Romans_Under_the_Command_of_Titus,_A.D._70.jpg |
 | ruthk | 1795-William-Blake-Naomi-entreating-Ruth-Orpah.jpg | William Blake | Public domain | https://commons.wikimedia.org/wiki/File:1795-William-Blake-Naomi-entreating-Ruth-Orpah.jpg |
 | ruthr | RembrandtBoasRuth.jpg | The original uploader was Paenultima at German Wikipedia | Public domain | https://commons.wikimedia.org/wiki/File:RembrandtBoasRuth.jpg |
 | ruths | Julius Schnorr von Carolsfeld- Ruth im Feld des Boaz.jpg | Julius Schnorr von Carolsfeld | Public domain | https://commons.wikimedia.org/wiki/File:Julius_Schnorr_von_Carolsfeld-_Ruth_im_Feld_des_Boaz.jpg |
+| sacma | Bas relief from Arch of Marcus Aurelius showing sacrifice.jpg | User:MatthiasKabel | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Bas_relief_from_Arch_of_Marcus_Aurelius_showing_sacrifice.jpg |
+| salov | Israelitas espagnoles vendedores de naranjas y semillas en Salonica.jpg | Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Israelitas_espagnoles_vendedores_de_naranjas_y_semillas_en_Salonica.jpg |
+| salth | Salt and Havell (1809) The Obelisk at Axum.png | Daniel Havell / After Henry Salt | Public domain | https://commons.wikimedia.org/wiki/File:Salt_and_Havell_(1809)_The_Obelisk_at_Axum.png |
 | samar | Gruppa evreĭskikh malʹchikov s uchitelem. Samarkand | Prokudin-Gorskiĭ, Sergeĭ Mikhaĭlovich, 1863-1944 | Public domain (Library of Congress) | https://www.loc.gov/pictures/item/2018680204/ |
+| sarah | Sarajevo Haggadah 1.jpg | Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Sarajevo_Haggadah_1.jpg |
 | sardi | Sardis Synagogue, late 3rd century AD, Sardis, Lydia, Turkey (19331773400).jpg | Carole Raddato from FRANKFURT, Germany | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Sardis_Synagogue,_late_3rd_century_AD,_Sardis,_Lydia,_Turkey_(19331773400).jpg |
+| schl1 | Carl Schleicher Eine Streitfrage aus dem Talmud.jpg | Carl Schleicher | Public domain | https://commons.wikimedia.org/wiki/File:Carl_Schleicher_Eine_Streitfrage_aus_dem_Talmud.jpg |
+| scho1 | Group portrait of the first-grade class of the Bundist school in Kalisz - 1930-1934.jpg | Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Group_portrait_of_the_first-grade_class_of_the_Bundist_school_in_Kalisz_-_1930-1934.jpg |
+| scho2 | First grade pupils in Class No. 1 in the Berek Joselewicz Jewish day school in Katowice, with their teacher. Photographed during the 1930s..jpg | Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:First_grade_pupils_in_Class_No._1_in_the_Berek_Joselewicz_Jewish_day_school_in_Katowice,_with_their_teacher._Photographed_during_the_1930s..jpg |
+| scho3 | Second grade pupils in Class No. 2 in the Berek Joselewicz Jewish day school in Katowice. Photographed during the 1930s..jpg | unknown | Public domain | https://commons.wikimedia.org/wiki/File:Second_grade_pupils_in_Class_No._2_in_the_Berek_Joselewicz_Jewish_day_school_in_Katowice._Photographed_during_the_1930s..jpg |
 | scrib | Orthodox Jewish scribe [Shlomo Washadi] writing the Torah on parchment | American Colony (Jerusalem). Photo Department | Public domain (Library of Congress) | https://www.loc.gov/pictures/item/2019704656/ |
+| senh | Duble herma of Socrates and Seneca Antikensammlung Berlin 03 .jpg | Calidius | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Duble_herma_of_Socrates_and_Seneca_Antikensammlung_Berlin_03_.jpg |
 | shcan | Shabbat Candles.jpg | Olaf.herfurth | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Shabbat_Candles.jpg |
+| shtin | Interior of a wooden dwelling in a traditional Lithuanian shtetl, reconstructed in the South African Jewish Museum, Cape Town.jpg | Morné van Rooyen | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Interior_of_a_wooden_dwelling_in_a_traditional_Lithuanian_shtetl,_reconstructed_in_the_South_African_Jewish_Museum,_Cape_Town.jpg |
 | sigd | The Ethiopian community celebrating their traditional Sigd holiday. President of Israel, Yitzhak Navon, and Chief Rabbi Shlomo Goren participating (FL63067643).jpg | IPPA photographer | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:The_Ethiopian_community_celebrating_their_traditional_Sigd_holiday._President_of_Israel,_Yitzhak_Navon,_and_Chief_Rabbi_Shlomo_Goren_participating_(FL63067643).jpg |
+| smbar | Santa María la Blanca - Arcos.jpg | Fernando | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_la_Blanca_-_Arcos.jpg |
+| smmin | Interior of Santa Maria Maggiore (Rome).jpg | Livioandronico2013 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Interior_of_Santa_Maria_Maggiore_(Rome).jpg |
+| stolp | Stolpersteine for the Pollack family, Amsterdam October 3, 2018.jpg | Photojack50 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Stolpersteine_for_the_Pollack_family,_Amsterdam_October_3,_2018.jpg |
+| stpin | Antakya Church of St. Peter interior general ın 2004 01.jpg | Dosseman | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Antakya_Church_of_St._Peter_interior_general_%C4%B1n_2004_01.jpg |
 | talse | Talmud set.JPG | Reuvenk | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Talmud_set.JPG |
+| tib93 | Jewish House In Tiberias, 1893.jpg | Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Jewish_House_In_Tiberias,_1893.jpg |
+| timb2 | Djingareiber cour.jpg | KaTeznik | CC BY-SA 2.0 fr | https://commons.wikimedia.org/wiki/File:Djingareiber_cour.jpg |
 | tissf | Tissot The Flight of the Prisoners.jpg | James Tissot | Public domain | https://commons.wikimedia.org/wiki/File:Tissot_The_Flight_of_the_Prisoners.jpg |
+| titme | Arch of Titus Menorah.png | derivative work: Steerpike Arc_de_Triumph_copy.jpg: user: בית השלום | Public domain | https://commons.wikimedia.org/wiki/File:Arch_of_Titus_Menorah.png |
 | torki | Keneseth Eliyahoo Synagogue, Interior, Tora Cases.jpg | Rangan Datta Wiki | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Keneseth_Eliyahoo_Synagogue,_Interior,_Tora_Cases.jpg |
 | torsp | Torah Reading Sephardic custom.jpg | Sagie Maoz from Ashdod, Israel | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Torah_Reading_Sephardic_custom.jpg |
+| trans | Sinagoga del Tránsito - Sala Oración.jpg | Fernando | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Sinagoga_del_Tr%C3%A1nsito_-_Sala_Oraci%C3%B3n.jpg |
+| vdyck | Anthonis van Dyck 005.jpg | Anthony van Dyck | Public domain | https://commons.wikimedia.org/wiki/File:Anthonis_van_Dyck_005.jpg |
+| vilsy | Great synagogue of vilna.jpg | Sodabottle | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Great_synagogue_of_vilna.jpg |
+| warsj | Twee jongemannen in de Joodse wijk van Warschau, Bestanddeelnr 190-0052.jpg | Willem van de Poll | CC0 | https://commons.wikimedia.org/wiki/File:Twee_jongemannen_in_de_Joodse_wijk_van_Warschau,_Bestanddeelnr_190-0052.jpg |
+| wood1 | Zabłudaŭskaja synagoga. Заблудаўская сынагога (1936).jpg | Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Zab%C5%82uda%C5%ADskaja_synagoga._%D0%97%D0%B0%D0%B1%D0%BB%D1%83%D0%B4%D0%B0%D1%9E%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D1%8B%D0%BD%D0%B0%D0%B3%D0%BE%D0%B3%D0%B0_(1936).jpg |
+| wood2 | Voŭpaŭskaja synagoga. Воўпаўская сынагога (1910-13).jpg | Alois Breyer | Public domain | https://commons.wikimedia.org/wiki/File:Vo%C5%ADpa%C5%ADskaja_synagoga._%D0%92%D0%BE%D1%9E%D0%BF%D0%B0%D1%9E%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D1%8B%D0%BD%D0%B0%D0%B3%D0%BE%D0%B3%D0%B0_(1910-13).jpg |
+| wtlom | Wielka Synagoga na Tłomackiem pomiędzy 1915 a 1918.jpg | nieznany/unknown | Public domain | https://commons.wikimedia.org/wiki/File:Wielka_Synagoga_na_T%C5%82omackiem_pomi%C4%99dzy_1915_a_1918.jpg |
 | yjew | Costumes and characters, etc. Group of Yemenite Jews | American Colony (Jerusalem). Photo Department | Public domain (Library of Congress) | https://www.loc.gov/pictures/item/2019698175/ |
 | zafar | Inscription of Himyarite king Dhu Nuwas at Hima Cultural Area, near Najran, Saudi Arabia, earl;y 6th century (3).jpg | Richard Mortel | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Inscription_of_Himyarite_king_Dhu_Nuwas_at_Hima_Cultural_Area,_near_Najran,_Saudi_Arabia,_earl;y_6th_century_(3).jpg |
 
