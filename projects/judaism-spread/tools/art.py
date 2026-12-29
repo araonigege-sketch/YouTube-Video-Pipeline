@@ -7,7 +7,7 @@ from scipy import ndimage as nd
 R=Path(__file__).resolve().parents[1]; S=R/'media/art2'; A=R/'film/art'; C=R/'film/cut'; A.mkdir(exist_ok=True); C.mkdir(exist_ok=True); M=R/'build/models'
 CROP=dict(l.split(' ',1) for l in (R/'tools/crops.txt').read_text().splitlines() if l.strip())
 keys=[l.split()[0] for n in('art.tsv','wart.tsv','extra.tsv') if (R/'tools'/n).exists() for l in (R/'tools'/n).read_text().splitlines() if l.strip() and (S/f'{l.split()[0]}.jpg').exists()]
-CUT='galer heroc hatr1 barco mglass esthr hlamp hlam2 jring jjar jlamp slamp pal1 pal2 pal3 ptol capt cyli tabl tinia alt1 alt2 cons consm theo chal lect gospb bish ethx petpl romb1 romb2 romb3 dipl pyxi yem1 yem2 yem3 sedr sarc wedj moss hbib'.split(); COIN=[]; HOLES='krat hydr amph hourgl thoth lamp3 frame1 mcape coinc'.split()
+CUT='cst2 galer heroc hatr1 barco mglass esthr hlamp hlam2 jring jjar jlamp slamp pal1 pal2 pal3 ptol capt cyli tabl tinia alt1 alt2 cons consm theo chal lect gospb bish ethx petpl romb1 romb2 romb3 dipl pyxi yem1 yem2 yem3 sedr sarc wedj moss hbib'.split(); COIN=[]; HOLES='krat hydr amph hourgl thoth lamp3 frame1 mcape coinc'.split()
 import os; o=ort.SessionOptions(); o.enable_cpu_mem_arena=False; o.enable_mem_pattern=False; o.intra_op_num_threads=int(os.environ.get('TH','1'))
 def ses(n): return ort.InferenceSession(str(M/n),o,providers=['CPUExecutionProvider'])
 def crop(k):
