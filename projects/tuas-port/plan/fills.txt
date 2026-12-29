@@ -64,21 +64,21 @@ the diesel trucks, known as | PMV@25.9
 which journeys could be deleted | PMV@60.4 | reuse=same drive, another moment
 Not at 90 an hour | GIA@50.0
 economic value of removing | GIA@75.2 | reuse=lanes
-Day and night, all year | CAI@185.9 | crop=[0,0.15,0.85,0.85]
-Tuas is being built in | CAI@21.0 | crop=[0,0,0.74,0.74]
-To construct much of its | CAI@66.0 | crop=[0.2,0,0.78,0.78]
-the engineers used caissons | CAI@90.0 | crop=[0.1,0.14,0.86,0.86]
-giant hollow concrete boxes | CAI@158.6 | crop=[0.12,0,0.82,0.82]
+Day and night, all year | CAI@185.9 | crop=[0,0.21,0.79,0.79]
+Tuas is being built in | CAI@21.75 | crop=[0,0,0.71,0.71]
+To construct much of its | CAI@66.0 | crop=[0.32,0,0.66,0.66]
+the engineers used caissons | CAI@90.0 | crop=[0.1,0.17,0.83,0.83]
+giant hollow concrete boxes | CAI@158.6 | crop=[0.28,0,0.71,0.71]
 Each one in the first | CAI@137.0 | crop=[0.1,0,0.8,0.8]
 ten-storey building and | CAI@148.0 | crop=[0.1,0,0.8,0.8]
 weighed around 15,000 tonnes | CAI@142.8 | crop=[0.1,0,0.8,0.8]
-They were cast nearby | CAI@107.0 | crop=[0.07,0,0.86,0.86]
+They were cast nearby | CAI@107.0 | crop=[0.09,0,0.82,0.82]
 and form the wharf that | BTD@58.3
 Then there’s the shape | CAI@5.3
-Operations are due to start | CAI@153.0 | crop=[0.14,0,0.8,0.8]
+Operations are due to start | CAI@153.0 | crop=[0.2,0,0.71,0.71]
 Designing for the 2040s | CAI@96.0 | crop=[0.1,0,0.82,0.82]
-with room to adjust | CAI@79.0 | crop=[0.1,0.14,0.86,0.86]
-it was in the middle | CAI@84.0 | crop=[0.1,0.14,0.86,0.86]
+with room to adjust | CAI@79.0 | crop=[0.1,0.17,0.83,0.83]
+it was in the middle | CAI@84.0 | crop=[0.1,0.17,0.83,0.83]
 the part that runs along | MQC@54.2
 carrying the box | MQC@56.8 | reuse=same cabin view, next moment
 It lifts a container off | pe6618019@3
@@ -123,7 +123,7 @@ wait in the yard | ARM@6.5
 are steel boxes. | pe32834587@22 | reuse=another part of the yard
 That box can’t just | ARM@17.0 | reuse=the box after it lands, later moment
 and a crane spending time | ARM@39.1 | reuse=second half of the lift
-hiding behind the ordinary | ARM@44.1 | reuse=the truck pulls away, later moment
+hiding behind the ordinary | ARM@43.7 | reuse=the truck pulls away, later moment
 Much of the yard crane | pe30261521@38
 people working from screens | ARM@30.0 | reuse=same operator, another moment
 Singapore is moving its | PPA@14.0
@@ -176,7 +176,7 @@ In May, the port authority | POC@93.0 | crop=[0.1,0,0.8,0.8]
 It added manpower | TWT@69.2
 By July, the port authority said | POC@80.1 | crop=[0.1,0,0.8,0.8]
 Then spare capacity can be | GIA@17.7
-That’s another 21 mega berths | CAI@24.0 | crop=[0,0,0.74,0.74] | reuse=same flight, further along
+That’s another 21 mega berths | CAI@24.0 | crop=[0,0,0.71,0.71] | reuse=same flight, further along
 with all 21 berths expected | CAI@99.7 | crop=[0.2,0,0.8,0.8]
 But for now, that’s a plan | LAS@78.6 | crop=[0.37,0.1,0.63,0.63]
 And the plan carries real | TWT@110.15
@@ -194,7 +194,7 @@ along 8.6 kilometres of | LAS@117.12 | crop=[0.36,0.1,0.64,0.64]
 about 5.3 miles | CAI@183.0 | crop=[0,0.2,0.8,0.8]
 According to PSA, Singapore’s main | BAC@40.1
 a fleet management system | BAC@58.0
-capable of running them | BAC@98.2
+capable of running them | BAC@98.35
 including connectivity, sustainability | BAC@76.75
 sustainability and economic impact | BAC@49.1
 A port this automated | BAC@74.1
@@ -205,7 +205,7 @@ the resilience of that one | BAC@67.2
 even more important | BAC@95.0
 estimates they cut carbon | BAC@45.1
 That’s the principle Tuas is | BAC@124.1
-looks incredibly efficient | BAC@29.9
+looks incredibly efficient | BAC@29.9 | reuse=the yard crane, box going up
 It worked with shipping | TWT@142.7
 on their schedules | POC@44.25 | crop=[0.1,0,0.8,0.8]
 And Singapore’s Agency for Science | GIA@100.85
@@ -228,7 +228,7 @@ It opened new berths at Tuas | GIA@59.1 | reuse=new cranes at the new berths
 So how did Singapore respond | POC@15.75 | crop=[0.1,0,0.8,0.8]
 Reporting on its 2024 | POC@12.72 | crop=[0.1,0,0.8,0.8]
 Shipping lines also used | BUN@60.6 | crop=[0,0.42,0.58,0.58]
-the port authority said most | POC@59.25 | crop=[0.1,0,0.8,0.8]
+the port authority said most | POC@5.0 | crop=[0.14,0,0.8,0.8]
 15 operational berths | BTD@91.5 | reuse=the finished berths
 Singapore to unload cargo | pe32747073@8
 the average wait for a | PPA@177.6

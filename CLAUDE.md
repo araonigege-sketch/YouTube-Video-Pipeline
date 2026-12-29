@@ -112,8 +112,12 @@ projects/<slug>/
   `tools/edge_flash.py <project>` catches stray first/last frames. Watch for burnt-in captions: shift past them.
   Before the full render also run `tools/baked_dissolves.py <project>` and look at each suspect: ep10 had 13 shots with a dissolve
   or a neighbouring scene's frame baked in after the other two checks passed. After changing a crop, look at the clip's LAST frame too.
+  `tools/trim_dissolves.py <project> <ids>` right after the scene scan and `tools/first_last.py <project> <folder>` once shots are placed (first/middle/last
+  frame of each, no render needed) find most half-faded or cut-into shots before any clip is built (ep14: about 30).
   Then `compose --no-render` and `tools/shot_edges.py <project> <folder>`: look at every sheet BEFORE the full render (ep10's scans missed a burnt-in
   subtitle, a name bar and half-faded dissolves). A late fix re-renders only its own shots (see the render flow above).
+- 25 → 30 fps footage goes through `pipeline/retime.py` (`real: true`): motion-compensated, several times faster than ffmpeg's minterpolate, same colours.
+  `speed:` 0.73–0.99 eases a shot that is a little longer than its scene (plan/fit.py sets it).
 
 ## Layout
 - `pipeline/`: core: words.py (phrase→time), hf.py (HyperFrames builder + render), align/, mix.py,
