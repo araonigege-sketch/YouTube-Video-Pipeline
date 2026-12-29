@@ -11,6 +11,6 @@ for a in sys.argv[1:]:
         try:
             im=Image.open(f); sz=im.size; im=im.convert('I') if im.mode.startswith('I') else im
             if im.mode=='I': im=im.point(lambda v:v/256)
-            im=ImageOps.autocontrast(im.convert('L'),cutoff=(1,1)).convert('RGB') if im.mode in('I','L') else im.convert('RGB'); im.thumbnail((3000,3000),Image.LANCZOS); im.save(O/f'{k}.jpg',quality=93); C[k]=[d['t'],d.get('by') or '','Public domain (Library of Congress)',d['page']]; P.write_text(json.dumps(C,ensure_ascii=False,indent=0)); print(k,sz,im.size,flush=True); break
+            im=ImageOps.autocontrast(im.convert('L'),cutoff=(1,1)).convert('RGB') if im.mode in('I','L') else im.convert('RGB'); im.thumbnail((int(__import__('os').environ.get('MAX',3000)),)*2,Image.LANCZOS); im.save(O/f'{k}.jpg',quality=93); C[k]=[d['t'],d.get('by') or '','Public domain (Library of Congress)',d['page']]; P.write_text(json.dumps(C,ensure_ascii=False,indent=0)); print(k,sz,im.size,flush=True); break
         except Exception as e: print(k,r,str(e)[:80],flush=True)
     f.unlink(missing_ok=True); time.sleep(1)

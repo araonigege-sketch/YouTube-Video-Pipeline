@@ -23,7 +23,7 @@ def art(k,s):
     q=max(1,min(w,h)/1500); im=im.resize((round(w/q),round(h/q)),Image.LANCZOS) if q>1 else im
     if min(im.size)<1000: f=1000/min(im.size); im=im.resize((round(im.width*f),round(im.height*f)),Image.LANCZOS).filter(ImageFilter.UnsharpMask(2,60,2))
     a=np.asarray(im,'f4'); small=np.asarray(im.resize((200,200)),'f4'); ab=small-small.mean(2,keepdims=True); sat=np.abs(ab-ab.mean((0,1))).mean()
-    PH='yjew abram scrib shof lwall bsuk meash capl baghs coch cochb bukhf yemf beni nale1 nale2 nale3 nale4 nale5 nale6 scho1 scho2 scho3 wtlom vilsy wood1 wood2 warsj tib93 salov schec duraw bagda petpa'.split()
+    PH='yjew abram scrib shof lwall bsuk meash capl baghs coch cochb bukhf yemf beni nale1 nale2 nale3 nale4 nale5 nale6 scho1 scho2 scho3 wtlom vilsy wood1 wood2 warsj tib93 salov schec bagda petpa sigd dybbu stolp hirsz kochn'.split()
     if k in PH and sat<9: # real photographs keep their own look: black and white, very slightly warm
         g=np.asarray(ImageOps.autocontrast(im.convert('L'),cutoff=(.5,.5)),'f4')/255; a=np.array([16,13,10.])+(np.array([250,242,228.])-np.array([16,13,10.]))*g[...,None]
     elif sat<4.2 and k not in ('ccoup','cwom','foogr','ghatA','ghatB','stele','wors3','mcup','seal1','seal2','seal3','widow','mcape'): # single-ink print or drawing: warm paper near, cool air far, brown ink

@@ -25,7 +25,6 @@ S('Then came the',()=>A('nale1','.5,.5,1.02 .5,.5,1.12'));
 S('In 1933',()=>A('nale2','.5,.5,1.02 .5,.5,1.12',{txt:[fig('fifteen point three','About nine',['15.3 million'],['Jews worldwide, 1933','US Holocaust Memorial Museum'],{px:104})]}));
 S('About nine and a',()=>A('nale5','.5,.5,1.02 .5,.5,1.12'));
 S('They were schoolteachers',()=>A('scho1','.5,.5,1.02 .5,.48,1.12'));
-S('and tailors',()=>A('nale6','.5,.45,1.02 .5,.42,1.12'),.05);
 S('rabbis and shopkeepers',()=>A('nale3','.5,.5,1.02 .5,.5,1.12'),.05);
 S('children grandparents',()=>A('scho2','.5,.5,1.02 .5,.48,1.12'),.05);
 S('whole neighbourhoods',()=>A('nale4','.5,.5,1.02 .5,.5,1.12'),.05);

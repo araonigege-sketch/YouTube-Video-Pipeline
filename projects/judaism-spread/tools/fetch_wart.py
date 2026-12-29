@@ -1,4 +1,4 @@
-"""Wikimedia originals listed in wart.tsv (key<TAB>title start) -> media/art2/<key>.jpg + media/art2/wcredits.json. One request at a time, backs off on refusal."""
+"""Wikimedia originals listed in wart.tsv (key<TAB>title start) -> media/art2/<key>.jpg + media/art2/wcredits.json. Standard-size thumbnails (w.wiki/GHai), as Wikimedia asks of automated clients. One request at a time, backs off on refusal."""
 import re,json,subprocess,io,time,sys
 from pathlib import Path
 from PIL import Image
@@ -14,7 +14,9 @@ for rnd in range(8):
         if k in C and (O/f'{k}.jpg').exists(): continue
         m=[v for n,v in W.items() if v and n.startswith(t)]
         if not m: print('NOMATCH',k,t,flush=True); continue
-        v=m[0]; url=v['u'] if v['w']<=7000 or not re.search(r'/\d+px-',v.get('th') or '') else re.sub(r'/\d+px-','/1920px-',v['th']); r=subprocess.run(['curl','-sSL','-m','90','-A','youtube-video-pipeline/1.0 (documentary stills; one request at a time)','-D','-','-o',str(O/f'.{k}.tmp'),url],capture_output=True,text=True).stdout
+        v=m[0]; z=max([x for x in (960,1280,1920) if x<v['w']],default=0); url=re.sub(r'/\d+px-',f'/{z}px-',v['th']) if z and re.search(r'/\d+px-',v.get('th') or '') else v['u']; 
+        if not z: print('SMALL',k,v['w'],flush=True); continue # only the original is big enough, and Wikimedia refuses originals to automated clients: use another picture
+        r=subprocess.run(['curl','-sSL','-m','90','-A','youtube-video-pipeline/1.0 (documentary stills; one request at a time)','-D','-','-o',str(O/f'.{k}.tmp'),url],capture_output=True,text=True).stdout
         try: im=Image.open(O/f'.{k}.tmp').convert('RGB'); im.thumbnail((3000,3000),Image.LANCZOS); im.save(O/f'{k}.jpg',quality=93); C[k]=[v['t'],v['by'],v['lic'],v['page']]; P.write_text(json.dumps(C,ensure_ascii=False,indent=0)); print(k,end=' ',flush=True); time.sleep(gap)
         except Exception as e:
             f=O/f'.{k}.tmp'; f.exists() and f.stat().st_size<20000 and (R/'build/refused.txt').write_bytes(f.read_bytes()); left.append((k,t)); w=[x.split(':')[1].strip() for x in r.splitlines() if x.lower().startswith('retry-after')]; s=max(gap,int(w[-1])) if w and w[-1].isdigit() else gap; print(f'[{k} {(re.findall(r"HTTP/\S+ (\d+)",r) or ["?"])[-1]} {s}s]',end=' ',flush=True); time.sleep(s)
