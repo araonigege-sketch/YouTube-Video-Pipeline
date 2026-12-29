@@ -60,3 +60,6 @@ Update this file whenever the owner gives new standing instructions.
 - **Anything written or revealed on screen is finished, readable and held for at least a second before the picture changes** (handwriting, dates, cards, highlights, totals). Check it automatically and look at the last frame before each cut.
 - **No stock-actor judges, gavels or other staged footage** that looks like a school play. The owner has banned it with other editors too.
 - Title cards stay modest (about 40% of the screen wide at most). Screenshots of studies and papers may stay large.
+
+## Belief Files, episode 6 (delivered 2026-12-29)
+"Why Didn't Judaism Spread Like Christianity and Islam?", 28:27, `projects/judaism-spread`. Built from episode 5's project; start episode 7 from this one. Lessons are in `channels/belief_files/STYLE.md`.
