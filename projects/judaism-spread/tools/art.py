@@ -7,7 +7,7 @@ from scipy import ndimage as nd
 R=Path(__file__).resolve().parents[1]; S=R/'media/art2'; A=R/'film/art'; C=R/'film/cut'; A.mkdir(exist_ok=True); C.mkdir(exist_ok=True); M=R/'build/models'
 CROP=dict(l.split(' ',1) for l in (R/'tools/crops.txt').read_text().splitlines() if l.strip())
 keys=[l.split()[0] for n in('art.tsv','wart.tsv','extra.tsv') if (R/'tools'/n).exists() for l in (R/'tools'/n).read_text().splitlines() if l.strip() and (S/f'{l.split()[0]}.jpg').exists()]
-CUT='hglass hlap hred hscar ibisf maatl maatb maatg thoth shab1 shab2 wors1 wors2 wors3 mcup lek1 lek2 lek3 krat hydr amph cista hourgl budd1 bodhi vajra budd2 jina1 jina2 helmy eg187 eg188 lamp1 lamp2 lamp3 lamp4 resen pasplate mbro mhair mcape meye philb crocA crocS grvm frame1 frame2 frame3 coinc budlife seal1 egunb gilT lama epi gilH menc jars ossu'.split(); COIN=[]; HOLES='krat hydr amph hourgl thoth lamp3 frame1 mcape coinc'.split()
+CUT='mglass esthr hlamp hlam2 jring jjar jlamp slamp pal1 pal2 pal3 ptol capt cyli tabl tinia alt1 alt2 cons consm theo chal lect gospb bish ethx petpl romb1 romb2 romb3 dipl pyxi yem1 yem2 yem3 sedr sarc wedj moss hbib'.split(); COIN=[]; HOLES='krat hydr amph hourgl thoth lamp3 frame1 mcape coinc'.split()
 import os; o=ort.SessionOptions(); o.enable_cpu_mem_arena=False; o.enable_mem_pattern=False; o.intra_op_num_threads=int(os.environ.get('TH','1'))
 def ses(n): return ort.InferenceSession(str(M/n),o,providers=['CPUExecutionProvider'])
 def crop(k):

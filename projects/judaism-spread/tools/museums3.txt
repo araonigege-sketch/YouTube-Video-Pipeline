@@ -1,0 +1,4 @@
+fay1	mummy portrait young man wreath
+fay2	mummy portrait woman
+fay3	fayum portrait bearded man
+fay4	roman egypt portrait encaustic

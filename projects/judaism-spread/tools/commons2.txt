@@ -1,0 +1,38 @@
+hl1	Hammam Lif mosaic
+hl2	Hammam-Lif synagogue
+hl3	Naro synagogue
+hl4	Brooklyn Museum mosaic synagogue
+hl5	Hamman Lif Brooklyn Museum
+hl6	Sancta sinagoga Naron
+pw1	Nalewki Warsaw
+pw2	Kazimierz Jews Kraków
+pw3	Jewish shop Poland 1930
+pw4	cheder Poland photograph
+pw5	Jewish family Poland 1920
+pw6	Vilna Jewish street 1916
+pw7	Jews Lublin 1916
+pw8	Haynt newspaper
+pw9	Yiddish theatre poster
+pw10	Jewish tailor photograph
+pw11	Jewish market Poland photograph
+pw12	Jewish wedding 1920
+pw13	Jewish school class 1930
+pw14	Jews Thessaloniki 1917
+pw15	Jews Amsterdam 1930
+iz2	Hatra king statue
+iz3	Edessa mosaic family
+mad	Madaba map Jerusalem
+petr	Peter and Paul catacomb
+yev	Talmud page Vilna
+cth	Codex Theodosianus
+himin	Himyarite inscription
+beta	Beta Israel photograph
+cochj	Cochin Jews
+bagj	Baghdad Jews
+fezj	mellah Fez
+istj	synagogue Istanbul
+livj	Livorno synagogue
+amsj	Portuguese synagogue Amsterdam
+exp92	Expulsion Jews Spain
+aks	Ezana stone
+demk	Demak mosque

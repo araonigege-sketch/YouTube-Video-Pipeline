@@ -6,7 +6,7 @@ from concurrent.futures import ThreadPoolExecutor
 R=Path(__file__).resolve().parents[1];P=R/'media/cand/px.json';D=json.loads(P.read_text()) if P.exists() else {}
 t=open(sys.argv[1],encoding='utf8').read()
 for u,s,w,h,page,mp,pv in re.findall(r'\d\. ([^\\\n]{1,60}?) \((\d+)s, (\d+)×(\d+)\) — \[Pexels source\]\((https://www\.pexels\.com/video/[^)]+)\) · \[MP4\]\((https://videos\.pexels\.com[^)]+)\) · \[Preview\]\((https://images\.pexels\.com[^)]+)\)',t):
-    i=re.search(r'-(\d+)/$',page).group(1)
+    i=re.search(r'(\d+)/?$',page).group(1)
     if i not in D:D[i]=dict(user=u,dur=int(s),page=page,u=mp,th=pv.replace('h=630&w=1200','h=180&w=320'),n=len(D))
 P.write_text(json.dumps(D,indent=0,ensure_ascii=False));T=R/'media/th/px';T.mkdir(parents=True,exist_ok=True)
 def g(i):

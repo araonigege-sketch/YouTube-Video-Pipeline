@@ -1,0 +1,23 @@
+// Part 1: the mosaic floor under the sand, King Izates, and the question.
+import{common,PC,BC,GC,RC,SC_}from'./common.js';
+export default k=>{const{S,w,we,art,clip,relic,land,scene,line,rule,glow,grade,hook,model,K}=k,{X,W,H,E,pr,mix,ease,cl,rnd}=K,C=common(k),{A,CL_,RL,T,name,word,num,note,quote,doc}=C;
+S(null,()=>hook({}));
+S('He wanted to become',()=>hook({}));
+S('ruled a small kingdom',()=>hook({}));
+S('He’d been learning'.replace('’',"'"),()=>hook({}));
+S('His mother',()=>hook({}));
+S('But there was a',()=>hook({}));
+S('And Helena',()=>hook({}));
+S('If his subjects',()=>hook({}));
+S('So Izates asked',()=>hook({}));
+S('The merchant',()=>hook({}));
+S('Then another',()=>hook({}));
+S('found the king',()=>hook({}));
+S('Izates went through',()=>hook({}));
+S('around the same',()=>hook({}));
+S('And he was making',()=>hook({}));
+S('Neither of them',()=>hook({}));
+S('there were about two',()=>hook({}));
+S('And Jews',()=>hook({}));
+S('So what happened',()=>hook({}));
+};

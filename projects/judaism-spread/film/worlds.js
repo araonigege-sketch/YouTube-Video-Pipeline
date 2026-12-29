@@ -1,7 +1,7 @@
 // Built worlds: rock wall with shadows, dig section, clay writing, pillars, the one-day sky, shadow people, doors, powder marks.
 export function makeWorlds(K,kit){
 const{THREE,X,R,W,H,cl,mix,ease,soft,pr,E,outc,back,win,rnd,nz,keys,cv,tex,cover}=K,{L,STAY,fsq,V2,V3,V4,frn,lay,line,rule,cards,motes,candle,side,grade,glow,GF}=kit;
-let SG;async function init(){SG=await(await fetch('signs.json')).json();for(const ch in SG){const q=SG[ch],im=await new Promise((r,j)=>{const i=new Image;i.onload=()=>r(i);i.onerror=j;i.src='signs/'+ch.codePointAt(0).toString(16)+'.png'}),w=im.width,h=im.height,c=cv(w,h,g=>g.drawImage(im,0,0)),D=c.getContext('2d').getImageData(0,0,w,h).data;q.w=[];for(let n=1;n<=q.n;n++)q.w.push(cv(w,h,g=>{const o=g.createImageData(w,h);for(let i=0;i<D.length;i+=4)if(D[i]==n){o.data[i]=255;o.data[i+3]=D[i+1]}g.putImageData(o,0,0)}))}}
+let SG;async function init(){SG={};for(const ch in SG){const q=SG[ch],im=await new Promise((r,j)=>{const i=new Image;i.onload=()=>r(i);i.onerror=j;i.src='signs/'+ch.codePointAt(0).toString(16)+'.png'}),w=im.width,h=im.height,c=cv(w,h,g=>g.drawImage(im,0,0)),D=c.getContext('2d').getImageData(0,0,w,h).data;q.w=[];for(let n=1;n<=q.n;n++)q.w.push(cv(w,h,g=>{const o=g.createImageData(w,h);for(let i=0;i<D.length;i+=4)if(D[i]==n){o.data[i]=255;o.data[i+3]=D[i+1]}g.putImageData(o,0,0)}))}}
 // ================= people: jointed silhouettes, unit = torso length, y up, facing right =================
 const PO={
  kneel:{ak:[-.95,.08],kn:[.05,.10],hp:[-.45,.62],ch:[-.24,1.38],nk:[-.16,1.70],hd:[.02,2.0],el:[.26,1.00],hn:[.72,.84],eb:[.10,.93],hb:[.52,.64]},
