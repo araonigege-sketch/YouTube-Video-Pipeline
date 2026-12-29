@@ -69,8 +69,8 @@ P:redsea | P:redsea
 Singapore’s transport minister said around | Y:JAM CNA May 2024
 were arriving off schedule | Y:JAM CNA, second shot
 up from 77% the | pe11830410@2
-Ships that should have arrived | pe20748612@2
-turned up together | pe41329486@2
+Ships that should have arrived | pe37231586@2
+turned up together | pe4438522@6
 Shipping lines also used | Y:MQC boxes unloaded
 Singapore to unload cargo | Y:XXX x
 reshuffle boxes on board | Y:PPA boxes on a ship
@@ -93,7 +93,7 @@ yard space at Keppel | pe31992941@2
 By July, the port authority said | Y:POC port tower or officers
 the average wait for a | Y:XXX x
 had fallen below a day | Y:ONE ship berthing done
-Notice that last move | pe17114554@2
+Notice that last move | pe17114554@3.15 | real=true
 part of an old terminal | pe17152686@2
 it was in the middle | Y:CAI construction of phase two
 That’s a genuinely useful | Y:PPA yard at dusk

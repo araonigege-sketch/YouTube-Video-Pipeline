@@ -227,7 +227,7 @@ shots:
   - {at: "Reclaiming land normally takes", src: "broll/pe35650010.mp4", from: 2.0, move: "none"}
   - {at: "So Singapore filled much", src: "pd/yt_f4qaBs_MCds.mp4", from: 64.0, move: "none", real: true}
   - {at: "with its own leftovers", src: "pd/yt_f4qaBs_MCds.mp4", from: 67.04, move: "none"}
-  - {at: "Mud dredged from the seabed", src: "pd/yt_f4qaBs_MCds.mp4", from: 53.21, move: "none", crop: [0.06, 0, 0.85, 0.85], real: true}
+  - {at: "Mud dredged from the seabed", src: "pd/yt_f4qaBs_MCds.mp4", from: 49.89, move: "none", real: true, speed: 0.824}
   - {at: "Earth dug out of construction", src: "broll/pe31752063.mp4", from: 2.0, move: "none", quick: true}
   - {at: "construction projects on land", src: "broll/pe30992042.mp4", from: 2.0, move: "none"}
   - {at: "According to the Maritime", src: "pd/yt_f4qaBs_MCds.mp4", from: 127.1, move: "none", real: true}
@@ -262,15 +262,15 @@ shots:
   - {at: "they have a lifting height", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 76.81, move: "none", quick: true, real: true}
   - {at: "55 metres, about 180", src: "pd/yt_5Np3tLNlxxk.mp4", crop: [0.0, 0.14, 0.86, 0.86], from: 41.0, move: "none", reuse: "same crane, trolley further out"}
   - {at: "and reach 73 metres", src: "pd/yt_IgHHio8yG74.mp4", crop: [0.06, 0, 0.88, 0.88], from: 109.8, move: "none", real: true}
-  - {at: "out over the water", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 72.4, move: "none", real: true}
+  - {at: "out over the water", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 72.41, move: "none", real: true, speed: 0.813}
   - {at: Here’s the trick. The main, page: illus, name: p_trolley, seed: 1505, a_main: The main trolley only, a_plat: a platform built into, a_second: A second trolley takes, a_veh: to the vehicle waiting, a_two: becomes two. The ship-side}
   - {at: "It isn’t magic", src: "pd/yt_IgHHio8yG74.mp4", crop: [0.06, 0, 0.88, 0.88], from: 130.91, move: "none", real: true, speed: 0.755}
   - {at: "within a time window.", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 10.21, move: "none", quick: true, real: true, speed: 0.797}
   - {at: "Too early and they queue", src: "pd/yt_IgHHio8yG74.mp4", crop: [0.06, 0, 0.88, 0.88], from: 93.55, move: "none", reuse: "the parked fleet, first seen here", real: true}
   - {at: "the platform fills up", src: "pd/yt_IgHHio8yG74.mp4", crop: [0.06, 0, 0.88, 0.88], from: 141.72, move: "none", real: true}
   - {at: "But that small buffer gives", src: "pd/yt_IgHHio8yG74.mp4", crop: [0.06, 0, 0.88, 0.88], from: 118.9, move: "none", real: true}
-  - {at: "That’s the clever bit", src: "pd/yt_5Np3tLNlxxk.mp4", crop: [0.0, 0.14, 0.86, 0.86], from: 44.8, move: "none", reuse: "same crane, later moment", real: true}
-  - {at: "Stopping one job from", src: "pd/yt_5Np3tLNlxxk.mp4", crop: [0.0, 0.14, 0.86, 0.86], from: 19.6, move: "none", reuse: "same take, the box on its way down"}
+  - {at: "That’s the clever bit", src: "pd/yt_8IP3OocZxog.mp4", crop: [0.06, 0, 0.88, 0.88], from: 29.96, move: "none", reuse: "the yard crane lifting", real: true, speed: 0.728}
+  - {at: "Stopping one job from", src: "broll/pe30522941.mp4", from: 14.0, move: "none", reuse: "cranes working side by side on one ship"}
   - {at: "And there are still people", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 134.0, move: "none"}
   - {at: "Syed Mohamed Ali joined", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 92.3, move: "none", real: true}
   - {at: "in 1994 as a manual", src: "pd/yt_4nmz3VuQzjM.mp4", from: 44.0, move: "none"}
@@ -279,7 +279,7 @@ shots:
   - {at: "before taking a lift", src: "pd/yt_4nmz3VuQzjM.mp4", from: 21.2, move: "none"}
   - {at: "In 2021, he became the first", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 138.6, move: "none", real: true}
   - {at: "double-trolley quay crane operator", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 82.81, move: "none", real: true, speed: 0.885}
-  - {at: "He went on to oversee", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 96.06, move: "none"}
+  - {at: "He went on to oversee", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 95.8, move: "none", real: true}
   - {at: "next generation of crane", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 101.31, move: "none", real: true, speed: 0.851}
   - {at: "working from an air-conditioned", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 43.4, move: "none", real: true}
   - {at: "Now, here’s the idea that", page: "chapter", n: 5, title: "The fourth crane problem"}
@@ -309,14 +309,14 @@ shots:
   - {at: "before a single box is", src: "pd/yt_Apy0mMI4gVY.mp4", crop: [0.06, 0, 0.88, 0.88], from: 112.3, move: "none", real: true}
   - {at: "PSA works with key customers", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 55.66, move: "none", real: true, speed: 0.805}
   - {at: "how containers are stowed", src: "broll/pe10391544.mp4", from: 2.0, move: "none"}
-  - {at: "so the work can be", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 46.7, move: "none", reuse: "control room, next moment", real: true}
+  - {at: "so the work can be", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 44.3, move: "none", reuse: "control room, next moment", real: true}
   - {at: "Quick aside. There’s", src: "broll/pe36061048.mp4", from: 2.0, move: "none"}
   - {at: "hiding behind the ordinary", src: "pd/yt_uIIcQLWoPRc.mp4", from: 44.1, move: "none", reuse: "the truck pulls away, later moment", real: true}
   - {at: "If you enjoy discovering", src: "broll/pe35888033.mp4", from: 2.0, move: "none", hold: "one ship crossing"}
   - {at: "you’ll find plenty more", src: "broll/pe11984114.mp4", from: 2.0, move: "none"}
   - {at: "Subscribe if you’d like", src: "pd/yt_pErwJmXDUsE.mp4", from: 34.0, move: "none", crop: [0.12, 0, 0.76, 0.76]}
   - {at: "Now, we’ve seen how the crane", page: "chapter", n: 6, title: "Ground built for robots"}
-  - {at: "But what happens when that", src: "pd/yt_5Np3tLNlxxk.mp4", crop: [0.0, 0.14, 0.86, 0.86], from: 24.2, move: "none", reuse: "same take, the box nearing the vehicle", real: true}
+  - {at: "But what happens when that", src: "pd/yt_5Np3tLNlxxk.mp4", crop: [0.0, 0.14, 0.86, 0.86], from: 24.2, move: "none", reuse: "same take, the box nearing the vehicle"}
   - {at: "At Tuas, it rides on", src: "pd/yt_5Np3tLNlxxk.mp4", crop: [0.0, 0.14, 0.86, 0.86], from: 31.4, move: "none", reuse: "the box is down, the crane lifts away", real: true}
   - {at: "a driverless electric carrier", src: "pd/yt_IgHHio8yG74.mp4", crop: [0.06, 0, 0.88, 0.88], from: 79.91, move: "none", reuse: "the vehicles this chapter is about", real: true, speed: 0.889}
   - {at: "These vehicles follow fixed routes", src: "pd/yt_IgHHio8yG74.mp4", crop: [0.06, 0, 0.88, 0.88], from: 75.25, move: "none", reuse: "their fixed lanes from above", real: true}
@@ -342,9 +342,9 @@ shots:
   - {at: "They need constant instructions", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 117.81, move: "none", real: true, speed: 0.868}
   - {at: "Which box goes first", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 18.05, move: "none", quick: true, real: true}
   - {at: "Which route avoids a", src: "pd/yt_IgHHio8yG74.mp4", crop: [0.06, 0, 0.88, 0.88], from: 71.66, move: "none", reuse: "vehicle on its route", real: true, speed: 0.95}
-  - {at: "That’s why PSA teamed up", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 129.01, move: "none", real: true, speed: 0.753}
+  - {at: "That’s why PSA teamed up", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 151.6, move: "none"}
   - {at: "a fleet management system", src: "pd/yt_8IP3OocZxog.mp4", crop: [0.06, 0, 0.88, 0.88], from: 58.21, move: "none", quick: true}
-  - {at: "capable of running them", src: "pd/yt_8IP3OocZxog.mp4", crop: [0.06, 0, 0.88, 0.88], from: 97.86, move: "none"}
+  - {at: "capable of running them", src: "pd/yt_8IP3OocZxog.mp4", crop: [0.06, 0, 0.88, 0.88], from: 98.2, move: "none", real: true}
   - {at: "Then there’s the yard", src: "pd/yt_XDZqgx1rEEA.mp4", from: 103.0, move: "none"}
   - {at: Picture a stack of three, page: illus, name: p_restack, seed: 1510, a_stack: 0.4, a_need: you need next is, a_one: it has to move two, a_two: others out of the way, a_end: extra time and energy}
   - {at: "and a crane spending time", src: "pd/yt_uIIcQLWoPRc.mp4", from: 39.1, move: "none", quick: true, reuse: "second half of the lift", real: true}
@@ -352,11 +352,11 @@ shots:
   - {at: "Good planning tries to", src: "broll/pe8344448.mp4", from: 2.0, move: "none", reuse: "another moment"}
   - {at: "But that only works if", src: "pd/yt_I_tZdml7hgM.mp4", from: 57.5, move: "none", crop: [0.0, 0.1, 0.8, 0.72], reuse: "a different part of the screen", real: true}
   - {at: "when the next ship", src: "pd/yt_pErwJmXDUsE.mp4", from: 29.0, move: "none", crop: [0.2, 0, 0.76, 0.76]}
-  - {at: "Much of the yard crane", src: "pd/yt_uIIcQLWoPRc.mp4", from: 24.3, move: "none", reuse: "remote operator at the screens", real: true}
+  - {at: "Much of the yard crane", src: "broll/pe30261521.mp4", from: 38.0, move: "none"}
   - {at: "people working from screens", src: "pd/yt_uIIcQLWoPRc.mp4", from: 30.0, move: "none", reuse: "same operator, another moment", real: true}
-  - {at: "At the port’s official opening", src: "pd/yt_U1W85UQojH8_490.mp4", crop: [0.0, 0.0, 0.82, 0.82], from: 6.0, move: "none"}
-  - {at: "Singapore’s prime minister at the time", src: "pd/yt_U1W85UQojH8_490.mp4", crop: [0.17, 0.0, 0.6, 0.6], from: 18.0, move: "none"}
-  - {at: "said a yard crane specialist", src: "pd/yt_U1W85UQojH8_490.mp4", crop: [0.0, 0.0, 0.82, 0.82], from: 41.0, move: "none"}
+  - {at: "At the port’s official opening", src: "pd/yt_U1W85UQojH8_490.mp4", crop: [0.05, 0.04, 0.9, 0.9], from: 6.0, move: "none"}
+  - {at: "Singapore’s prime minister at the time", src: "pd/yt_U1W85UQojH8_490.mp4", crop: [0.14, 0.03, 0.8, 0.8], from: 18.0, move: "none"}
+  - {at: "said a yard crane specialist", src: "pd/yt_U1W85UQojH8_490.mp4", crop: [0.0, 0.0, 0.96, 0.96], from: 41.0, move: "none"}
   - {at: "twice as many automated", src: "pd/yt_IgHHio8yG74.mp4", crop: [0.06, 0, 0.88, 0.88], from: 51.2, move: "none", reuse: "same cranes, next moment", real: true}
   - {at: "as at the older", src: "pd/yt_XDZqgx1rEEA.mp4", from: 52.0, move: "none"}
   - {at: "Which brings us to the part", page: "chapter", n: 7, title: "The invisible port"}
@@ -438,11 +438,11 @@ shots:
       dur: 1.3
       w: 8
       color: orange
-  - {"at": "Singapore’s transport minister said around", "src": "pd/pending_271.mp4"}
-  - {"at": "were arriving off schedule", "src": "pd/pending_272.mp4"}
+  - {at: "Singapore’s transport minister said around", src: "pd/yt_Lxqlsdb9xfQ.mp4", box: true, from: 157.0, move: "none"}
+  - {at: "were arriving off schedule", src: "pd/yt_Lxqlsdb9xfQ.mp4", box: true, from: 170.3, move: "none"}
   - {at: "up from 77% the", src: "broll/pe11830410.mp4", from: 2.0, move: "none"}
-  - {at: "Ships that should have arrived", src: "broll/pe20748612.mp4", from: 2.0, move: "none"}
-  - {at: "turned up together", src: "broll/pe41329486.mp4", from: 2.0, move: "none", quick: true}
+  - {at: "Ships that should have arrived", src: "broll/pe37231586.mp4", from: 2.0, move: "none"}
+  - {at: "turned up together", src: "broll/pe4438522.mp4", from: 6.0, move: "none", quick: true}
   - {at: "Shipping lines also used", src: "pd/yt_8K7ifGU0PDE.mp4", from: 60.6, move: "none", quick: true, crop: [0, 0.42, 0.58, 0.58], real: true}
   - {at: "Singapore to unload cargo", src: "broll/pe32747073.mp4", from: 8.0, move: "none"}
   - {at: "reshuffle boxes on board", src: "broll/pe36375963.mp4", from: 3.0, move: "none", quick: true, reuse: "another moment"}
@@ -450,11 +450,11 @@ shots:
   - {at: "Ships stayed longer at berth", src: "broll/pe10435202.mp4", from: 10.0, move: "none", reuse: "ship at the berth, later moment"}
   - {at: "Yards filled up. Queues", src: "broll/pe13606926.mp4", from: 2.0, move: "none", quick: true}
   - {at: "Queues formed.", src: "pd/yt_xof9jRAdHUg.mp4", crop: [0.06, 0, 0.88, 0.88], from: 54.05, move: "none", quick: true, real: true}
-  - {at: "In May, the port authority", src: "pd/yt_S7OpAMjxb1w.mp4", from: 61.91, move: "none", crop: [0.1, 0, 0.8, 0.8], real: true, speed: 0.874}
-  - {at: "were still berthing on", src: "pd/yt_pErwJmXDUsE.mp4", from: 61.5, move: "none", crop: [0.24, 0, 0.76, 0.76], reuse: "same berthing, later moment"}
+  - {at: "In May, the port authority", src: "pd/yt_S7OpAMjxb1w.mp4", from: 93.0, move: "none", crop: [0.1, 0, 0.8, 0.8]}
+  - {at: "were still berthing on", src: "broll/pe30522941.mp4", from: 2.0, move: "none", reuse: "ship at the berth, earlier moment"}
   - {at: "But for those whose schedules", src: "broll/pe36061048.mp4", from: 9.0, move: "none", reuse: "ship waiting"}
   - {at: "the average wait was", src: "broll/pe14372139.mp4", from: 2.0, move: "none"}
-  - {"at": "Some analysts tracked", "src": "pd/pending_287.mp4"}
+  - {at: "Some analysts tracked", src: "pd/yt_Lxqlsdb9xfQ.mp4", box: true, from: 82.3, move: "none"}
   - {at: "So how did Singapore respond", src: "pd/yt_S7OpAMjxb1w.mp4", from: 15.75, move: "none", crop: [0.1, 0, 0.8, 0.8]}
   - {at: "It opened new berths at Tuas", src: "pd/yt_IgHHio8yG74.mp4", crop: [0.06, 0, 0.88, 0.88], from: 59.1, move: "none", reuse: "new cranes at the new berths", real: true}
   - {at: "It added manpower", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 69.2, move: "none", quick: true}
@@ -465,12 +465,12 @@ shots:
   - {at: "By July, the port authority said", src: "pd/yt_S7OpAMjxb1w.mp4", from: 80.1, move: "none", crop: [0.1, 0, 0.8, 0.8]}
   - {at: "the average wait for a", src: "pd/yt_XDZqgx1rEEA.mp4", from: 177.6, move: "none"}
   - {at: "had fallen below a day", src: "pd/yt_pErwJmXDUsE.mp4", from: 68.5, move: "none", crop: [0.1, 0, 0.76, 0.76], reuse: "same berthing, at the quay"}
-  - {at: "Notice that last move", src: "broll/pe17114554.mp4", from: 2.0, move: "none"}
+  - {at: "Notice that last move", src: "broll/pe17114554.mp4", from: 3.15, move: "none", real: true}
   - {at: "part of an old terminal", src: "broll/pe17152686.mp4", from: 2.0, move: "none", quick: true}
   - {at: "it was in the middle", src: "pd/yt_y5BnCIaR3H0.mp4", from: 84.0, move: "none", crop: [0.1, 0.14, 0.86, 0.86]}
   - {at: "That’s a genuinely useful", src: "pd/yt_XDZqgx1rEEA.mp4", from: 25.0, move: "none"}
   - {at: "A system running at full", src: "broll/pe30262145.mp4", from: 2.0, move: "none"}
-  - {at: "looks incredibly efficient", src: "pd/yt_8IP3OocZxog.mp4", crop: [0.06, 0, 0.88, 0.88], from: 29.96, move: "none", real: true}
+  - {at: "looks incredibly efficient", src: "pd/yt_8IP3OocZxog.mp4", crop: [0.06, 0, 0.88, 0.88], from: 29.9, move: "none", real: true}
   - {at: "Until something unexpected happens", src: "pd/yt_XDZqgx1rEEA.mp4", from: 170.6, move: "none"}
   - {at: "Then spare capacity can be", src: "pd/yt_IgHHio8yG74.mp4", crop: [0.06, 0, 0.88, 0.88], from: 18.06, move: "none", real: true, speed: 0.91}
   - {at: "a bad month and a", src: "broll/pe10651892.mp4", from: 2.0, move: "none"}
@@ -486,7 +486,7 @@ shots:
   - {at: "The two rankings are simply", src: "broll/pe32416477.mp4", from: 2.0, move: "none", quick: true}
   - {at: "asking different questions", src: "broll/pe39680963.mp4", from: 2.0, move: "none"}
   - {at: "So where is Tuas", page: "chapter", n: 9, title: "What happens next"}
-  - {at: "It officially opened in September", src: "pd/yt_U1W85UQojH8_490.mp4", crop: [0.1, 0.0, 0.7, 0.7], from: 61.0, move: "none"}
+  - {at: "It officially opened in September", src: "pd/yt_U1W85UQojH8_490.mp4", crop: [0.1, 0.04, 0.84, 0.84], from: 61.0, move: "none"}
   - {at: "By August 2026, it had", src: "pd/yt_IgHHio8yG74.mp4", crop: [0.06, 0, 0.88, 0.88], from: 113.9, move: "none", reuse: "double-trolley crane at work", real: true}
   - {at: "25 million twenty-foot containers", src: "broll/pe30262145.mp4", from: 17.0, move: "none", reuse: "another part of the yard"}
   - {at: "And by November, it had", src: "pd/yt_XY1PJIjMp9c.mp4", crop: [0.06, 0, 0.88, 0.88], from: 58.51, move: "none", quick: true, reuse: "the berths", real: true}
@@ -498,8 +498,8 @@ shots:
   - {at: "about 5.3 miles", src: "pd/yt_y5BnCIaR3H0.mp4", from: 183.24, move: "none", crop: [0, 0.2, 0.8, 0.8], real: true, speed: 0.854}
   - {at: "Operations are due to start", src: "pd/yt_y5BnCIaR3H0.mp4", from: 153.0, move: "none", crop: [0.14, 0, 0.8, 0.8], real: true}
   - {at: "with all 21 berths expected", src: "pd/yt_y5BnCIaR3H0.mp4", from: 99.59, move: "none", crop: [0.2, 0, 0.8, 0.8], real: true, speed: 0.988}
-  - {at: "PSA says close to 1,000", src: "pd/yt_WpVg106drxM.mp4", box: true, from: 11.1, move: "none", crop: [0.0, 0.1, 0.66, 0.66]}
-  - {at: "intelligent guided vehicles", src: "pd/yt_WpVg106drxM.mp4", box: true, from: 16.0, move: "none", crop: [0.1, 0.1, 0.66, 0.66]}
+  - {at: "PSA says close to 1,000", src: "pd/yt_WpVg106drxM.mp4", box: true, from: 11.1, move: "none", crop: [0.0, 0.04, 0.66, 0.66]}
+  - {at: "intelligent guided vehicles", src: "pd/yt_WpVg106drxM.mp4", box: true, from: 16.0, move: "none", crop: [0.1, 0.04, 0.66, 0.66]}
   - {at: "move containers across the new", src: "pd/yt_4fMCtePBqkQ.mp4", box: true, from: 22.0, move: "none"}
   - {at: "Unlike today’s vehicles on", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 124.3, move: "none", real: true}
   - {at: "they’re designed to navigate", src: "pd/yt_4fMCtePBqkQ.mp4", box: true, from: 28.2, move: "none"}
@@ -511,9 +511,9 @@ shots:
   - {at: "A port this automated", src: "pd/yt_8IP3OocZxog.mp4", crop: [0.06, 0, 0.88, 0.88], from: 74.46, move: "none", quick: true, real: true, speed: 0.944}
   - {at: "depends heavily on reliable", src: "pd/yt_Apy0mMI4gVY.mp4", crop: [0.06, 0, 0.88, 0.88], from: 117.34, move: "none"}
   - {at: "power and communications", src: "pd/yt_8IP3OocZxog.mp4", crop: [0.06, 0, 0.88, 0.88], from: 83.3, move: "none"}
-  - {at: "Putting everything in one", src: "pd/yt_Apy0mMI4gVY.mp4", crop: [0.06, 0, 0.88, 0.88], from: 0.02, move: "none", quick: true}
+  - {at: "Putting everything in one", src: "pd/yt_Apy0mMI4gVY.mp4", crop: [0.06, 0, 0.88, 0.88], from: 140.1, move: "none", quick: true}
   - {at: "removes those inter-terminal journeys", src: "pd/yt_KOFe4GvjZ90.mp4", from: 67.5, move: "none"}
-  - {at: "the resilience of that one", src: "pd/yt_8IP3OocZxog.mp4", crop: [0.06, 0, 0.88, 0.88], from: 67.01, move: "none"}
+  - {at: "the resilience of that one", src: "pd/yt_8IP3OocZxog.mp4", crop: [0.06, 0, 0.88, 0.88], from: 67.2, move: "none"}
   - {at: "even more important", src: "pd/yt_8IP3OocZxog.mp4", crop: [0.06, 0, 0.88, 0.88], from: 95.31, move: "none", real: true, speed: 0.785}
   - {at: "And rivals aren’t standing", src: "pd/yt_HZkjHj0R2Zg.mp4", from: 124.0, move: "none"}
   - {at: "Malaysia’s Port of Tanjung Pelepas", src: "pd/yt_HZkjHj0R2Zg.mp4", from: 5.72, move: "none", real: true}
@@ -533,7 +533,7 @@ shots:
   - {at: "The giant cranes, the", src: "pd/yt_IgHHio8yG74.mp4", crop: [0.06, 0, 0.88, 0.88], from: 65.55, move: "none", quick: true}
   - {at: "the driverless vehicles, the", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 29.26, move: "none", quick: true, reuse: "closing summary", real: true}
   - {at: "the sheer volume it’s designed", src: "pd/yt_XDZqgx1rEEA.mp4", from: 70.5, move: "none"}
-  - {at: "But the most impressive", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 147.4, move: "none"}
+  - {at: "But the most impressive", src: "pd/yt_wznbE9TCaM0.mp4", crop: [0.065, 0, 0.87, 0.87], from: 147.01, move: "none", real: true, speed: 0.841}
   - {at: "Singapore looked at an enormously", src: "pd/yt_S7OpAMjxb1w.mp4", from: 41.5, move: "none", crop: [0.1, 0, 0.8, 0.8]}
   - {at: "complicated operation and asked", src: "pd/yt_S7OpAMjxb1w.mp4", from: 71.1, move: "none", crop: [0.1, 0, 0.8, 0.8], real: true}
   - {at: "which journeys could be deleted", src: "pd/yt_KOFe4GvjZ90.mp4", from: 60.4, move: "none", reuse: "same drive, another moment", real: true}
@@ -545,7 +545,7 @@ shots:
   - {at: "But that’s what", src: "pd/yt_XY1PJIjMp9c.mp4", crop: [0.06, 0, 0.88, 0.88], from: 47.75, move: "none", reuse: "closing callback", real: true}
   - {at: "Not the fastest machines", src: "pd/yt_IgHHio8yG74.mp4", crop: [0.06, 0, 0.88, 0.88], from: 126.71, move: "none", reuse: "closing summary, the trolley", real: true}
   - {at: "Machines, land and schedules", src: "pd/yt_f4qaBs_MCds.mp4", from: 63.93, move: "none", reuse: "closing summary, the land", real: true, speed: 0.974}
-  - {at: "work as one system", src: "pd/yt_5Np3tLNlxxk.mp4", crop: [0.0, 0.14, 0.86, 0.86], from: 28.0, move: "none", reuse: "crane, box and vehicle together"}
+  - {at: "work as one system", src: "pd/yt_XDZqgx1rEEA.mp4", from: 192.0, move: "none"}
   - {at: "So, if you were designing", src: "broll/pe8344322.mp4", from: 2.0, move: "none"}
   - {at: "how much spare capacity would", src: "broll/pe32746866.mp4", from: 2.0, move: "none"}
   - {at: "Let me know in the comments", src: "broll/pe26608387.mp4", from: 2.0, move: "none", quick: true}

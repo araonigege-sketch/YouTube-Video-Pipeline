@@ -19,7 +19,7 @@
 268.7 | NXT@43.0 | crop=[0.3,0.1,0.7,0.7]
 273.8 | NXT@39.4
 309.7 | NXT@64.0
-313.6 | NXT@52.9 | crop=[0.06,0,0.85,0.85]
+313.6 | NXT@50.0
 319.1 | NXT@127.1
 322.4 | NXT@113.2 | crop=[0.06,0,0.86,0.86]
 333.9 | NXT@130.7
@@ -96,7 +96,7 @@
 368.0 | ONE@20.0 | crop=[0.12,0,0.76,0.76]
 625.0 | ONE@34.0 | crop=[0.12,0,0.76,0.76]
 725.9 | ONE@29.0 | crop=[0.2,0,0.76,0.76]
-857.0 | ONE@61.5 | crop=[0.24,0,0.76,0.76] | reuse=same berthing, later moment
+857.0 | pe30522941@2 | reuse=ship at the berth, earlier moment
 886.2 | ONE@68.5 | crop=[0.1,0,0.76,0.76] | reuse=same berthing, at the quay
 922.4 | ONE@47.9 | crop=[0.12,0,0.76,0.76]
 1085.9 | ONE@25.0 | crop=[0.2,0,0.76,0.76]
@@ -123,7 +123,7 @@
 163.9 | ARM@17.0 | reuse=the box after it lands, later moment
 714.9 | ARM@39.1 | reuse=second half of the lift
 614.2 | ARM@44.1 | reuse=the truck pulls away, later moment
-728.7 | ARM@24.3 | reuse=remote operator at the screens
+728.7 | pe30261521@38
 731.7 | ARM@30.0 | reuse=same operator, another moment
 18.5 | PPA@14.0
 42.0 | PPA@79.5
@@ -152,8 +152,8 @@
 396.8 | pe10458402@24 | reuse=the same crane, box coming ashore
 400.4 | ARM@33.05 | reuse=same operator, waiting
 416.5 | TWT@76.7
-461.0 | STC@44.8 | reuse=same crane, later moment
-464.5 | STC@19.6 | reuse=same take, the box on its way down
+461.0 | BAC@29.95 | reuse=the yard crane lifting
+464.5 | pe30522941@14 | reuse=cranes working side by side on one ship
 510.4 | TWT@20.4
 590.8 | BUN@43.0 | crop=[0,0.36,0.64,0.64]
 643.2 | STC@9.9 | reuse=the wheels as it turns
@@ -162,7 +162,7 @@
 671.4 | NXT@121.7
 688.1 | TWT@117.9
 690.6 | TWT@18.05
-694.2 | TWT@129.0
+694.2 | TWT@151.6
 702.4 | PPA@103.0
 716.3 | GIA@38.2 | reuse=same yard crane, next moment
 742.8 | GIA@51.2 | reuse=same cranes, next moment
@@ -193,14 +193,14 @@
 974.0 | CAI@183.0 | crop=[0,0.2,0.8,0.8]
 412.5 | BAC@40.1
 698.1 | BAC@58.0
-699.6 | BAC@97.8
+699.6 | BAC@98.2
 935.8 | BAC@76.75
 937.2 | BAC@49.1
 1010.5 | BAC@74.1
 1012.2 | BAC@107.85
 1014.5 | BAC@83.3
 1018.4 | PMV@67.5
-1021.2 | BAC@66.9
+1021.2 | BAC@67.2
 1023.3 | BAC@95.0
 657.4 | BAC@45.1
 587.0 | BAC@124.1
@@ -221,8 +221,8 @@
 1094.3 | BTD@47.4 | reuse=closing summary
 1098.2 | GIA@126.5 | reuse=closing summary, the trolley
 1100.5 | NXT@63.95 | reuse=closing summary, the land
-1103.0 | STC@28.0 | reuse=crane, box and vehicle together
-606.5 | TWT@47.0 | reuse=control room, next moment
+1103.0 | PPA@192.0
+606.5 | TWT@44.9 | reuse=control room, next moment
 870.9 | GIA@59.1 | reuse=new cranes at the new berths
 868.4 | POC@15.75 | crop=[0.1,0,0.8,0.8]
 795.9 | POC@12.72 | crop=[0.1,0,0.8,0.8]
@@ -231,14 +231,14 @@
 958.9 | BTD@91.5 | reuse=the finished berths
 841.6 | pe32747073@8
 884.2 | PPA@177.6
-734.9 | PMO@496.0 | crop=[0.0,0.0,0.82,0.82]
-737.8 | PMO@508.0 | crop=[0.17,0.0,0.6,0.6]
-739.7 | PMO@531.0 | crop=[0.0,0.0,0.82,0.82]
-947.2 | PMO@551.0 | crop=[0.1,0.0,0.7,0.7]
+734.9 | PMO@496.0 | crop=[0.05,0.04,0.9,0.9]
+737.8 | PMO@508.0 | crop=[0.14,0.03,0.8,0.8]
+739.7 | PMO@531.0 | crop=[0.0,0.0,0.96,0.96]
+947.2 | PMO@551.0 | crop=[0.1,0.04,0.84,0.84]
 961.5 | CNA@79.5
 964.5 | CNA@84.1
-983.8 | STR@11.1 | crop=[0.0,0.1,0.66,0.66]
-987.3 | STR@16.0 | crop=[0.1,0.1,0.66,0.66]
+983.8 | STR@11.1 | crop=[0.0,0.04,0.66,0.66]
+987.3 | STR@16.0 | crop=[0.1,0.04,0.66,0.66]
 990.0 | CNA@22.0
 994.9 | CNA@28.2
 596.7 | TWN@81.0 | crop=[0.1,0.12,0.8,0.72]
@@ -266,7 +266,7 @@
 919.4 | pe32747073@28 | reuse=ship at the berth
 953.9 | pe30262145@17 | reuse=another part of the yard
 992.6 | TWT@124.3
-1016.7 | LAY@0.02
+1016.7 | LAY@140.1
 1029.7 | WES@16.7 | crop=[0.06,0,0.88,0.88]
 1072.4 | TWT@147.4
 1076.2 | POC@41.6 | crop=[0.1,0,0.8,0.8]
@@ -276,7 +276,10 @@
 447.2 | GIA@130.9
 450.3 | TWT@10.2
 665.3 | GIA@166.2
-853.9 | POC@61.95 | crop=[0.1,0,0.8,0.8]
+853.9 | POC@93.0 | crop=[0.1,0,0.8,0.8]
 1012.0 | LAY@117.4
 420.8 | GIA@109.8
 422.6 | TWT@72.4
+826.7 | JAM@157.0
+830.9 | JAM@170.3
+864.7 | JAM@82.3
