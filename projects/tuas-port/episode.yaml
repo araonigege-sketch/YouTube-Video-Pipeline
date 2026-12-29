@@ -1,0 +1,7 @@
+title: "Why Singapore’s New Port Is Insanely Well Designed"
+hashtags: ["#singapore", "#shipping", "#engineering"]
+channel: by_design_with_joe
+script_doc: https://docs.google.com/document/d/1K3DBQQ6E4WxDdzAV5rG94cADw_C_QvFuDaFPsQ4P-kM
+tts: {voice: XA3P1cj7XJexe6Zq0ATX, voice_name: "Dan - Friendly, Relaxed & Real", model: eleven_v4}
+voice:
+  - {file: vo/vo.wav, text: vo/vo.txt}

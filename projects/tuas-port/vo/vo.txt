@@ -1,0 +1,167 @@
+In 2025, the Port of Singapore handled the equivalent of about 85 twenty-foot containers every minute. Day and night, all year. A global study by DNV and Menon Economics even named Singapore the world’s leading container port.
+
+So here’s the strange part. Singapore is moving its container port.
+
+Over the next two decades, almost all of its container terminal operations are shifting to a brand-new megaport at Tuas, on the far western edge of the island. A port built on land that was open sea not long ago. And one of the reasons is surprisingly ordinary. Trucks.
+
+So why would anyone rebuild one of the world’s most successful ports? Why doesn’t buying faster machines automatically make a port faster? And what happens to all this clever design when global shipping schedules fall apart? Let’s take it apart.
+
+Start with the job Singapore’s port actually does.
+
+Singapore is a city-state of around six million people. In 2024, according to the Maritime and Port Authority, around 90% of its container throughput was transshipment. Boxes arrive on one ship, wait in the yard, and leave on another, heading somewhere else entirely.
+
+One quick note on how ports count. Throughput measures handling, not unique boxes. A container switching ships is usually counted once coming off, and again going back on.
+
+So Singapore isn’t primarily a destination for these containers. It’s more like an airport hub, except the passengers are steel boxes. And like any hub, it lives or dies on connections. Every box has to be in the right place when its next ship is ready.
+
+A publication from Singapore’s own Civil Service College describes the pitch to shipping lines in an interesting way. It calls Singapore a “catch-up port.” A ship running late from earlier stops can make up lost time here, because the port turns it around quickly.
+
+Hold on to that idea. Because almost every design decision we’re about to see comes back to one goal: giving containers fewer reasons to stop moving.
+
+Which brings us to the trucks.
+
+For decades, Singapore’s container port wasn’t one port. It was several terminals spread along the southern coast: Tanjong Pagar, Keppel, Brani and Pasir Panjang. Each one was added as the port grew.
+
+That worked. But it created a problem.
+
+Imagine a container arrives at Pasir Panjang on a ship from China. Its connecting ship, heading to Indonesia, is berthed at Brani, a few miles along the coast. That box can’t just be lifted across. It has to be loaded onto a truck, or sometimes a barge, and moved to the other terminal.
+
+Back in 2012, Singapore’s transport minister spelled out the cost. Moving containers between terminals by truck added time, added business costs and added congestion on the roads.
+
+Let’s put some round numbers on it, just for illustration.
+
+Say a big ship drops off 2,000 transshipment boxes. And say just one in ten needs to connect to a ship at a different terminal. That’s 200 additional container transfers from a single ship visit. Multiply that by thousands of ship calls a year, and every transfer means extra handling, a trip by road or water, and another chance for a box to miss its connection.
+
+So Singapore made a decision that sounds almost reckless. Instead of patching the old system, it would build a new port big enough to hold everything in one place.
+
+When Tuas is finished in the 2040s, it’s planned to have 66 berths along 26 kilometres of deep-water wharf, about 16 miles. It’s designed to handle the equivalent of up to 65 million twenty-foot containers a year, making it the world’s largest container terminal in a single location if those plans are realised.
+
+And with those terminals consolidated, the need for those external transfers disappears. Boxes will still move around inside the port, of course. But the trips between terminals miles apart no longer need to happen.
+
+Sometimes the smartest way to speed up a journey isn’t a faster vehicle. It’s deleting the journey.
+
+But to build that single location, Singapore first had to create the land.
+
+Tuas is being built in four phases, mostly on reclaimed land. To construct much of its new waterfront, the engineers used caissons: giant hollow concrete boxes. Each one in the first phase was about the height of a ten-storey building and weighed around 15,000 tonnes. They were cast nearby, floated out to sea, and sunk onto a prepared foundation. Lined up side by side, they hold the new land in place and form the wharf that ships tie up against.
+
+Now, here’s a detail I love.
+
+Reclaiming land normally takes enormous amounts of sand. So Singapore filled much of Tuas with its own leftovers. Mud dredged from the seabed. Earth dug out of construction projects on land. According to the Maritime and Port Authority, recycled materials made up more than half the reclamation fill across the first two phases, saving more than 2 billion Singapore dollars in material costs.
+
+Material that would normally be a disposal problem became the ground under the new port.
+
+Then there’s the shape. From above, Tuas isn’t one long straight coastline. It’s a series of long fingers jutting into the sea, lined with berths. The Civil Service College says the finger piers were chosen to maximise usable berth length. It’s the logic of a comb. The teeth give you far more edge than a flat ruler of the same width.
+
+And the water alongside is deep. The mega berths are designed for water depths of 23 metres, about 75 feet. The whole facility is being built to accommodate even larger container ships than the ones sailing today.
+
+But the land is only the stage. The real cleverness is in how things move across it.
+
+Let’s zoom in on one machine. Not because it’s the biggest, but because of one very specific trick.
+
+A conventional ship-to-shore crane has one trolley, the part that runs along the crane’s arm carrying the box. It lifts a container off the ship, carries it back over the quay, and lowers it onto a vehicle. If that vehicle isn’t there yet, the crane may have to wait, with a container hanging in the air.
+
+Tuas uses double-trolley quay cranes. The first batch arrived in October 2020. According to PSA, Singapore’s main container terminal operator, they have a lifting height of 55 metres, about 180 feet, and reach 73 metres out over the water, about 240 feet.
+
+Here’s the trick. The main trolley only shuttles between the ship and a platform built into the crane. A second trolley takes the box from that platform down to the vehicle waiting on the ground.
+
+So one job becomes two. The ship-side trolley doesn’t need to wait for a vehicle to arrive, as long as there’s space available on the platform.
+
+It isn’t magic. The vehicles still need to arrive within a time window. Too early and they queue. Too late and the platform fills up, forcing the crane to stop. But that small buffer gives the system breathing room.
+
+That’s the clever bit. Not lifting more weight. Stopping one job from waiting on another.
+
+And there are still people at the heart of it. Syed Mohamed Ali joined PSA in 1994 as a manual crane operator. For years, he’d climb partway up a 38-metre crane, about 125 feet, before taking a lift to his cab. In 2021, he became the first double-trolley quay crane operator at Tuas. He went on to oversee the training of the next generation of crane specialists, working from an air-conditioned control centre.
+
+Now, here’s the idea that changed how I look at ports.
+
+Let’s run a simple model. These aren’t Singapore’s real figures. We’ll assume steady, continuous work, no breakdowns and no big temporary buffers.
+
+You’re running a terminal. A big ship needs 2,400 container moves. You have three cranes, each averaging 30 moves an hour. That’s 90 moves an hour at the quay.
+
+But the vehicles and yard behind those cranes can only handle 72 moves an hour.
+
+So how fast does the ship get done? Not at 90 an hour. At 72. That’s about 33 hours and 20 minutes.
+
+Now your boss says, let’s buy a fourth crane. Quay capacity jumps to 120 moves an hour. And the ship takes… still 33 hours and 20 minutes. The yard was the limit all along. The new crane adds capacity exactly where you don’t need it.
+
+Now try something else. Keep the three cranes, and upgrade the yard so it can keep up with 90 moves an hour. The ship is done in about 26 hours and 40 minutes. Six hours and 40 minutes faster, without a single new crane.
+
+And if that ship’s time is worth, say, 60,000 dollars a day, those extra hours are potentially worth around 16,700 dollars on one port call. That’s not a guaranteed cash saving, but it gives you an idea of the economic value of removing a bottleneck.
+
+That’s the principle Tuas is built around. A port isn’t as fast as its fastest machine. It’s only as fast as the part that can’t keep up.
+
+Singapore applies that thinking before a single box is lifted, too. PSA works with key customers on protocols for how containers are stowed on their ships, so the work can be planned before the vessel even arrives.
+
+Quick aside. There’s a surprising amount of clever engineering hiding behind the ordinary shipping container. If you enjoy discovering how ships, ports and supply chains actually work, you’ll find plenty more of that here on By Design With Joe. Subscribe if you’d like to explore it with me.
+
+Now, we’ve seen how the crane gets a container off the ship. But what happens when that container reaches the ground?
+
+At Tuas, it rides on an automated guided vehicle, a driverless electric carrier. These vehicles follow fixed routes, guided by radio tags embedded in the ground. By early 2025, PSA had more than 300 of them at Tuas, reported to be the largest fleet of its kind in the world. And Singapore’s Agency for Science, Technology and Research estimates they cut carbon emissions by about 50% compared with the diesel trucks, known as prime movers, that they replace.
+
+Here’s a detail most people miss. Those vehicles are only as good as the ground beneath them. So the clay in the reclaimed land was specially treated to keep it stable enough for them. The land was engineered for the robots before the robots arrived.
+
+Getting the vehicles to move is one challenge. Getting hundreds of them to work together is another.
+
+They need constant instructions. Which box goes first? Which route avoids a traffic jam? That’s why PSA teamed up with that same research agency to build a fleet management system capable of running them at scale.
+
+Then there’s the yard. Picture a stack of three containers. The one you need next is at the bottom. Before a crane can reach it, it has to move two others out of the way. That’s extra time and energy, and a crane spending time moving containers that aren’t ready to leave. Good planning tries to stack boxes in the order they’ll be needed. But that only works if you have a reasonably good idea of when the next ship will actually turn up.
+
+Much of the yard crane operation is now overseen by people working from screens rather than cabs. At the port’s official opening in 2022, Singapore’s prime minister at the time said a yard crane specialist at Tuas could oversee twice as many automated cranes at once as at the older Pasir Panjang terminal.
+
+Which brings us to the part of the port you can’t see at all.
+
+Before a ship can berth, it needs clearances from several agencies. Singapore merged 16 separate forms into one application, through a system called Digital Port at SG. The port authority estimates it could save the industry up to 100,000 hours of work a year.
+
+On top of that sits a just-in-time planning platform. It shares arrival information between ships, terminals and service providers. The idea is simple. Instead of racing to Singapore and then waiting at anchor, a ship can time its arrival closer to when its berth is ready, and potentially burn less fuel getting there.
+
+And while a ship is alongside, Singapore tries to do several jobs at once. Reporting on its 2024 performance, the port authority said most container ships completed simultaneous cargo handling and refuelling within a day of arrival.
+
+So a well-designed port isn’t just concrete and cranes. It’s also a scheduling system.
+
+And a scheduling system has one obvious weakness. It needs a schedule.
+
+In 2024, attacks on ships in the Red Sea sent many vessels travelling between Asia and Europe the long way around Africa. Singapore’s transport minister said around 90% of container ships were arriving off schedule, up from 77% the year before.
+
+Ships that should have arrived days apart turned up together. Shipping lines also used Singapore to unload cargo early and reshuffle boxes on board, so they could turn ships back towards Europe faster. Ships stayed longer at berth. Yards filled up. Queues formed.
+
+In May, the port authority said most container ships were still berthing on arrival. But for those whose schedules couldn’t be adjusted, the average wait was about two to three days. Some analysts tracked delays of up to a week.
+
+So how did Singapore respond? It opened new berths at Tuas. It added manpower. It worked with shipping and feeder lines on their schedules. And it reactivated berths and yard space at Keppel Terminal. By July, the port authority said the average wait for a container berth had fallen below a day.
+
+Notice that last move. To get through the crisis, Singapore brought back part of an old terminal it was in the middle of replacing.
+
+That’s a genuinely useful lesson. A system running at full stretch every day looks incredibly efficient. Until something unexpected happens. Then spare capacity can be the difference between a bad month and a meltdown.
+
+There’s an independent scorecard worth checking here, too. The World Bank and S&P Global’s Container Port Performance Index measures how long container ships spend in port. In its 2025 edition, Singapore ranked 21st. That’s a long way from first.
+
+Meanwhile, the study that named Singapore the world’s leading container port looked at a much broader set of factors, including connectivity, sustainability and economic impact.
+
+The two rankings are simply asking different questions.
+
+So where is Tuas now?
+
+It officially opened in September 2022. By August 2026, it had handled the equivalent of 25 million twenty-foot containers since opening. And by November, it had 15 operational berths.
+
+Then, on November 20, 2026, PSA broke ground on Phase Two. That’s another 21 mega berths in 23 metres of water, along 8.6 kilometres of wharf, about 5.3 miles. Operations are due to start progressively from 2028, with all 21 berths expected by the mid-2030s.
+
+PSA says close to 1,000 AI-enabled “intelligent guided vehicles” will eventually move containers across the new phase. Unlike today’s vehicles on fixed routes, they’re designed to navigate autonomously. But for now, that’s a plan, not a reality.
+
+And the plan carries real risks. Designing for the 2040s means making assumptions about future ship sizes, trade routes and technologies. A port this automated depends heavily on reliable software, power and communications. Putting everything in one place removes those inter-terminal journeys, but it makes the resilience of that one place even more important.
+
+And rivals aren’t standing still. Malaysia’s Port of Tanjung Pelepas and Port Klang are close neighbours.
+
+What makes the approach sensible is that it’s being built in stages, with room to adjust as the world changes.
+
+And there’s another payoff. Moving the terminals to Tuas will free up around 1,000 hectares of waterfront land along Singapore’s southern coast, about 2,500 acres. Land that can eventually hold homes, workplaces and parks. On an island where land is exceptionally valuable, the benefits of redesigning the port reach far beyond shipping.
+
+The easy thing to notice about Tuas is its size. The giant cranes, the driverless vehicles, the sheer volume it’s designed to handle.
+
+But the most impressive part is much less visible.
+
+Singapore looked at an enormously complicated operation and asked which journeys could be deleted, which machines were waiting on each other, and which decisions could be made before a ship even arrived. It hasn’t made every problem disappear. No port can. The 2024 jam proved that.
+
+But that’s what “insanely well designed” really means here. Not the fastest machines. Machines, land and schedules designed to work as one system.
+
+So, if you were designing a major container port from scratch, how much spare capacity would you build in to cope with the unexpected? Let me know in the comments. And if you’re new here, subscribe for more stories from the fascinating world of shipping and logistics.
+
+Thanks for watching.
