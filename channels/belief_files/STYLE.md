@@ -158,3 +158,12 @@ Keep what episode 2 did (real artefacts, documents and footage that match the st
 5. **No stutter in footage.** Clips filmed at 24 or 25 fps are conformed to one real frame per film frame by `tools/clips.py` (`settb=1/30,setpts=N,fps=30`; without `settb` the old beat comes back). Prove it: `tools/repeats.py` must print
    0 clips (a clip with repeats baked into its file goes in `BAKED`). Never trust the command alone, measure the frames.
 6. **After any partial redraw run `tools/splices.py`:** it compares both edges of every redrawn stretch. Replacing one clip or relic with a picture shifts the alternating zoom of everything after it: pass `{sk:1}` to the new `A(...)`.
+
+## Working notes from episode 6 (2026-12-29)
+1. **Pictures, fastest first:** Rijksmuseum (`tools/rijks.py`, search in Dutch), Library of Congress (`tools/locsearch.py`, `tools/fetch_loc.py`), Met, AIC and Cleveland (`tools/fetch_art.py`), then Wikimedia (`tools/fetch_wart.py`).
+   Wikimedia refuses original files to programs: ask only for its standard thumbnail widths (960, 1280, 1920), one at a time, 20 s apart, and let refused ones come round again. Start those downloads first, on day one.
+2. **Look at both ends of every picture move** (`tools/shotstills.py`): a title can be right and the picture wrong (a museum plaque, a floor plan, a bare infant at the top edge of a royal portrait).
+   Tall engravings lose heads: start on the listeners and rise to the speaker's face.
+3. **Moving props never jump.** A prop that goes from one job to the next needs a lifted glide of about half a second. `tools/motion.py` finds the jumps; its "jump" lines are worth opening every time.
+4. **Numbers on one screen must agree with each other:** if two are exact, the third is exact too.
+5. **Render from a queue** (`tools/queue.sh 3`): sections start as soon as their pictures are in, so the render runs while the last pictures are still arriving.
