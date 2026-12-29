@@ -27,7 +27,7 @@ S('Now meet two',()=>N([[0,-.4,1.8,4.4,0,.6,-.4],[1,.3,1.6,3.8,0,.6,-.6]],()=>0)
 S('The first meets',()=>N([[0,1.4,1.4,3.4,0,.5,-.4],[1,.5,1.5,3.0,0,.55,-.6]],()=>0,{txt:[note('The first meets','Being a Christian',['A house church,','early 300s'],{y:200})]}));
 S('Being a Christian',()=>RL('dipl',1.6,'brick'));
 S('During the Great',()=>RL('galer',2.4,'ember',{txt:[name('Great Persecution','churches are',['The Great','Persecution'],['Rome’s harshest attack','on Christians'],{px:84,x:90,y:220,hold:1})]}));
-S('believers executed',()=>A('marty','.5,.5,1.0 .5,.45,1.12'),.25);
+S('believers executed',()=>A('cranm','.5,.36,1.02 .47,.36,1.1'),.25);
 S('The second meets',()=>N([[0,0,1.8,4.0,0,.8,-1],[1,0,2.6,8.0,0,2.4,-3]],t=>pr(t,w('The second',-.1),w('Now the emperor',.4))));
 S('Now the emperor is',()=>A('smmin','.5,.5,1.05 .5,.45,1.3'));
 S('Bishops are powerful',()=>A('vdyck','.5,.42,1.0 .55,.36,1.3'));
@@ -39,7 +39,7 @@ S('The quick version',()=>RU(313,'313',['Christians are','tolerated'],w('The qui
 S('and Licinius agreed',()=>two(['consl',.5,.5,1.0,GC],['licin',.5,.40,1.05,GC],{lab:['Constantine','Licinius'],px:62}),.05);
 S('Constantine then poured',()=>A('later','.5,.5,1.05 .5,.45,1.3'));
 S('And in 380',()=>RU(380,'380',['the standard faith','of the empire'],w('And in',.1)));
-S('declared Nicene',()=>A('disct','.5,.45,1.05 .5,.40,1.5',{txt:[name('declared Nicene','So a common',['Theodosius I'],['emperor of Rome'],{px:76,x:90,y:220})]}),.1);
+S('declared Nicene',()=>A('ambt','.5,.52,1.0 .44,.55,1.5',{txt:[name('declared Nicene','So a common',['Theodosius I'],['emperor of Rome'],{px:76,x:90,y:220})]}),.1);
 S('So a common',()=>RL('cons',2.3,'lapis'));
 S('That development',()=>RL('theo',1.8,'ember'));
 };
