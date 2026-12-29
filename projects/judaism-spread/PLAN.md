@@ -1,5 +1,5 @@
 # Episode 6 — Why Didn't Judaism Spread Like Christianity and Islam?
-Script: `script.md` (owner's Google Doc, word for word). Status: script checked 29 Dec 2026, one phrase changed with the owner's approval. Start the build from `projects/life-after-death`.
+Script: `script.md` (owner's Google Doc, word for word). Status: finished 29 Dec 2026 (28:27, `renders/judaism-spread.mp4`); one script phrase changed with the owner's approval. Built from `projects/life-after-death`.
 
 ## Fact check (2026-12-29)
 - Pew, 9 June 2025 (the report itself, PDF read): 2.3 bn Christians, 2.0 bn Muslims, 14.8 m Jews in 2020; US 5.7 m by religion against 7.5 m on the broader definition, both 2020; Muslims +347 m, Christians +122 m; Indonesia largest (239 m).

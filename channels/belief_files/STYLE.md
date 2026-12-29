@@ -167,3 +167,5 @@ Keep what episode 2 did (real artefacts, documents and footage that match the st
 3. **Moving props never jump.** A prop that goes from one job to the next needs a lifted glide of about half a second. `tools/motion.py` finds the jumps; its "jump" lines are worth opening every time.
 4. **Numbers on one screen must agree with each other:** if two are exact, the third is exact too.
 5. **Render from a queue** (`tools/queue.sh 3`): sections start as soon as their pictures are in, so the render runs while the last pictures are still arriving.
+6. **Flicker in stock footage counts as stutter.** Time-lapses and auto-exposure clips pulse every few frames; `tools/motion.py` shows it as a run of small jumps in one shot. Replace the clip, and look at a sheet of the whole clip before using it (someone may walk past the lens).
+7. **A name belongs to one picture.** If its fade runs past the cut it lands on the next picture's faces: check the frame just after the cut.

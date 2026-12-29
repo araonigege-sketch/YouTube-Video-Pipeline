@@ -226,6 +226,7 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | arch2 | Rose TheGuide | https://www.pexels.com/video/ancient-roman-arches-of-hierapolis-turkey-29153312/ |
 | arch3 | Samir Smier | https://www.pexels.com/video/aerial-view-of-ancient-archaeological-site-30595187/ |
 | arch4 | Mahmut Yılmaz | https://www.pexels.com/video/ancient-ruins-in-hierapolis-at-dusk-35256077/ |
+| archc | Kelly | https://www.pexels.com/video/the-roman-forum-rome-italy-20606539/ |
 | arena | AttilaPergel | https://pixabay.com/videos/id-143178/ |
 | baby | zaid  mohammed | https://www.pexels.com/video/an-aerial-footage-of-ancient-ruins-of-babylon-15148179/ |
 | baby1 | Kampus Production | https://www.pexels.com/video/close-up-video-of-a-newborn-baby-holding-a-finger-7918430/ |
@@ -253,7 +254,6 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | coas1 | Luca Musella | https://www.pexels.com/video/stunning-aerial-view-of-coastal-waves-28652279/ |
 | coas2 | Barış  Karagöz | https://www.pexels.com/video/aerial-view-of-stunning-coastal-cliffs-and-ocean-31100007/ |
 | coas3 | Itai Perelman Nasich | https://www.pexels.com/video/sea-and-beach-on-coast-11085035/ |
-| colm | HTJ Media Advertising | https://www.pexels.com/video/the-front-of-a-large-building-with-columns-28122932/ |
 | cong | Pavel Danilyuk | https://www.pexels.com/video/video-of-a-people-praying-together-8775561/ |
 | cord | Natures_Embrace | https://pixabay.com/videos/id-137535/ |
 | crow1 | Marc Espejo | https://www.pexels.com/video/aerial-view-of-crowd-at-outdoor-event-41274289/ |
@@ -272,6 +272,7 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | fam1 | jellymarketing | https://pixabay.com/videos/id-363821/ |
 | fam2 | Randimaz | https://pixabay.com/videos/id-115458/ |
 | fez1 | Abdelmoughit  LAHBABI | https://www.pexels.com/video/charming-moroccan-market-street-scene-32719990/ |
+| forum7 | Stefano Barbieri | https://www.pexels.com/video/aerial-footage-of-a-historical-site-5912469/ |
 | gal1 | Rafael  Castro | https://www.pexels.com/video/a-boat-with-tourists-getting-ready-to-dock-4091645/ |
 | gal2 | Rafael  Castro | https://www.pexels.com/video/a-view-of-a-moving-boat-in-the-ocean-4091650/ |
 | gboa2 | Rafael  Castro | https://www.pexels.com/video/an-island-beach-resort-near-mountains-4091655/ |
@@ -340,7 +341,6 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | ruin2 | Engin_Akyurt | https://pixabay.com/videos/id-172471/ |
 | ruin3 | Engin_Akyurt | https://pixabay.com/videos/id-172455/ |
 | ruin4 | caelan | https://pixabay.com/videos/id-33241/ |
-| ruin6 | The_Double_A | https://pixabay.com/videos/id-7733/ |
 | sand1 | x_OI | https://pixabay.com/videos/id-54708/ |
 | sand2 | InspiredImages | https://pixabay.com/videos/id-4703/ |
 | scho | Mikhail Nilov | https://www.pexels.com/video/teacher-and-children-working-on-whiteboard-8926828/ |

@@ -3,7 +3,7 @@ import{common,GC,PC,BC}from'./common.js';
 export default k=>{const{S,w,we,land,ruler,scene,line,glow,grade,K}=k,{X,W,H,E,pr,mix,ease,cl,rnd}=K,C=common(k),{A,CL_,RL,T,name,word,num,note,quote,doc,two}=C;
 S(null,()=>CL_('tol1'));
 S('In 1492',()=>{const p=w('In 1492',.0);return ruler({map:'iber',ll:[-14,28,12,48],at:[-3.6,37.2],y0:1492,u:.026,from:1300,to:1640,step:10,maj:50,fmt:q=>''+q,cam:[[p-.1,-2.6,2.3,6.0,-1.3,.6,0],[p+1.3,.55,1.55,3.9,.45,.75,0],[p+9,.65,1.45,3.6,.5,.75,0,'lin']],cards:[{big:'1492',px:170,lines:['Jews are ordered','out of Spain'],w:1.75,x:1.02,z:-.42,t:p+.35,ry:-.08}],pins:[{y:1492,t:p+.2}]})});
-S('ordered practising',()=>A('catho','.5,.60,1.15 .5,.595,1.24',{txt:[name('ordered practising','to leave their',['Isabella','& Ferdinand'],[],{px:80,x:650,y:150,sd:0})]}),.1);
+S('and Aragon ordered',()=>A('catho','.5,.60,1.15 .5,.595,1.24',{txt:[name('Aragon ordered','practising Jews to',['Isabella','& Ferdinand'],[],{px:80,x:650,y:150,sd:0,t1:w('to leave their',-.45)})]}),.1);
 S('to leave their kingdoms',()=>A('expuj','.5,.5,1.05 .5,.45,1.35'),.1);
 S('unless they converted',()=>CL_('tol2'),.1);
 S("Families who'd lived",()=>A('smbar','.5,.5,1.05 .5,.45,1.35'));
