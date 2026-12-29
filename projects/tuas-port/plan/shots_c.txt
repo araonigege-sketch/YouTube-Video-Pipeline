@@ -11,10 +11,12 @@ And Singapore’s Agency for Science | Y:TWT engineer with an AGV
 estimates they cut carbon | Y:GIA AGV charging or driving
 about 50% compared with | Y:BAC solar panels
 the diesel trucks, known as | Y:PMV prime mover close
+prime movers, that they | PMV@8.2
 Here’s a detail most people | Y:GIA AGV passing close
 as good as the ground | Y:STC AGV tyres
 So the clay in the | Y:LAY ground work
 reclaimed land was specially | Y:NCH engineers and soil
+stable enough for them | NXT@125.3
 The land was engineered | Y:LAY workers on new ground
 before the robots arrived | Y:TWT AGV row
 Getting the vehicles to move | Y:STC AGV junction
@@ -30,7 +32,7 @@ That’s extra time and energy | Y:ARM crane moving boxes
 moving containers that aren’t | Y:PPA yard crane moving
 Good planning tries to | Y:ARM boxes in order
 But that only works if | Y:DIG screens
-when the next ship | pe37231578@2
+when the next ship | Y:ONE ship approaching
 Much of the yard crane | Y:BTD control room operators
 people working from screens | Y:TWT hands on a console
 At the port’s official opening | Y:PMO PM Lee speaking
@@ -50,9 +52,10 @@ between ships, terminals | Y:POC ship on screen
 The idea is simple | pe7046546@2
 P:jit | P:jit
 And while a ship is | Y:BUN bunkering and cargo
-several jobs at once | Y:BUN hose or bunker ship
+tries to do several jobs | Y:BUN hose or bunker ship
 Reporting on its 2024 | Y:BUN bunker ship alongside
 most container ships completed | Y:BUN cranes over the ship
+cargo handling and refuelling | Y:BUN refuelling hose
 within a day of arrival | Y:BUN aerial of both ships
 So a well-designed port | Y:JTC concrete works
 It’s also a scheduling | Y:TWN port map with ships
@@ -79,9 +82,9 @@ So how did Singapore respond | Y:PMO or BTD Tuas at work
 It opened new berths at Tuas | Y:BTD new berths
 It added manpower | Y:TWT staff in vests
 It worked with shipping | Y:POC phone or meeting
-And it reactivated berths | pe32001837@8
-yard space at Keppel | pe31992964@2
-By July, the port authority said | pe31992941@2
+And it reactivated berths | pe31992964@2
+yard space at Keppel | pe31992941@2
+By July, the port authority said | Y:POC port tower or officers
 had fallen below a day | Y:ONE ship berthing done
 Notice that last move | pe17114554@2
 part of an old terminal | pe17152686@2
@@ -111,6 +114,7 @@ Then, on November 20, 2026 | Y:CNA phase two ground-breaking
 PSA broke ground on Phase | Y:CNA second shot
 That’s another 21 mega berths | Y:CAI phase two long aerial
 along 8.6 kilometres of | Y:CAI phase two wall
+about 5.3 miles | Y:CAI dock at dusk
 Operations are due to start | Y:JTC phase two caissons
 with all 21 berths expected | Y:CAI loading a caisson
 PSA says close to 1,000 | Y:STR IGV
@@ -132,15 +136,15 @@ Malaysia’s Port of Tanjung Pelepas | Y:PTP cranes
 and Port Klang are | Y:WES Westports
 What makes the approach | Y:NXT phase by phase land
 with room to adjust | Y:CAI unfinished edge
-And there’s another payoff | pe31992964@9
-Moving the terminals to | pe32001837@14
+And there’s another payoff | pe32001837@12 | reuse=southern waterfront, later moment
+Moving the terminals to | Y:PPA city terminal from above
 1,000 hectares of waterfront | pe32020970@2
 along Singapore’s southern coast | pe37231578@2
 about 2,500 acres. | pe35218336@2
 Land that can eventually hold | pe14371866@2
 workplaces and parks | pe35061521@8
 On an island where land | pe32702141@2
-the benefits of redesigning | pe33049294@8
+the benefits of redesigning | pe33049294@8 | reuse=city waterfront, later moment
 The easy thing to notice | C:10 The port you can’t see
 The giant cranes, the | Y:STC giant cranes
 the driverless vehicles, the | Y:TWT AGV
@@ -151,8 +155,8 @@ which journeys could be deleted | Y:PMV truck far
 which machines were waiting | Y:STC AGV and crane
 which decisions could be made | Y:TWN digital plan
 before a ship even arrived | Y:ONE ship on approach
-It hasn’t made every problem | pe35061519@8
-The 2024 jam proved | pe35061520@9
+It hasn’t made every problem | pe35061519@8 | reuse=ships off the gardens, later moment
+The 2024 jam proved | pe35061520@9 | reuse=ships at anchor, later moment
 But that’s what | Y:GIA crane and AGV together
 Not the fastest machines | Y:MQC trolley fast
 Machines, land and schedules | Y:BTD finger pier aerial

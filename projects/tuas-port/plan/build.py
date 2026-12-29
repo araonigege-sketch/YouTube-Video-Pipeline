@@ -6,8 +6,8 @@ w=Words.load(P/'words.json'); pg=yaml.safe_load((P/'pages.yaml').read_text())
 rows=[]; prev=0.0; err=0
 # owner clips: alias -> (file, crop that removes a burned-in signature, logo or subtitle)
 LOW=[0.06,0,0.88,0.88]                              # burnt-in subtitle or caption line at the bottom
-CLIPS={'TWT':('wznbE9TCaM0',LOW),'GIA':('IgHHio8yG74',LOW),'STC':('5Np3tLNlxxk',[0.0,0.14,0.86,0.86]),'BTD':('XY1PJIjMp9c',LOW),'NXT':('f4qaBs_MCds',None),'LAS':('JPxF82MuSqI',None),
-       'CAI':('y5BnCIaR3H0',None),'PMV':('KOFe4GvjZ90',LOW),'PPA':('XDZqgx1rEEA',None),'MQC':('4nmz3VuQzjM',None),'ARM':('uIIcQLWoPRc',None),'ONE':('pErwJmXDUsE',None),
+CLIPS={'TWT':('wznbE9TCaM0',[0.065,0,0.87,0.87]),'GIA':('IgHHio8yG74',LOW),'STC':('5Np3tLNlxxk',[0.0,0.14,0.86,0.86]),'BTD':('XY1PJIjMp9c',LOW),'NXT':('f4qaBs_MCds',None),'LAS':('JPxF82MuSqI',None),
+       'CAI':('y5BnCIaR3H0',None),'PMV':('KOFe4GvjZ90',None),'PPA':('XDZqgx1rEEA',None),'MQC':('4nmz3VuQzjM',None),'ARM':('uIIcQLWoPRc',None),'ONE':('pErwJmXDUsE',None),
        'NCH':('1rbu6PWARtw',None),'PMO':('U1W85UQojH8',[0.0,0.14,0.86,0.86]),'POC':('S7OpAMjxb1w',None),'BUN':('8K7ifGU0PDE',None),'BAC':('8IP3OocZxog',LOW),'LAY':('Apy0mMI4gVY',LOW),
        'CNA':('4fMCtePBqkQ',None),'STR':('WpVg106drxM',None),'PTP':('HZkjHj0R2Zg',None),'JTC':('iaP-yn0bYnc',None),'JAM':('Lxqlsdb9xfQ',None),'DIG':('xof9jRAdHUg',LOW),
        'TWN':('I_tZdml7hgM',None),'WES':('-i5hrpyhEbQ',None)}
@@ -34,6 +34,7 @@ for part in "abc":
         try: t=0.0 if ph=='0' else w.T(ph,after=max(0,prev-1))
         except Exception as e: print('NOT FOUND',ph); err+=1; continue
         if t<prev or t-prev>25: print('ORDER?',ph,round(prev,1),'->',round(t,1)); err+=1
+        if src.split('@')[0] in CLIPS: o.setdefault('real','true')   # 25 fps clips at their own speed
         prev=t; rows.append((t,ph,src,o))
 for ph in set(fills)-used: print('UNUSED FILL',ph); err+=1
 if (S/'fits.json').exists():                          # in-points shifted by plan/fit.py so the shot stays inside its scene

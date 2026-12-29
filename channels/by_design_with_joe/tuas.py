@@ -64,6 +64,7 @@ def p_trolley(c, s, t0, t1):
     sh = Sheet(c, t0, t1, seed=s.get("seed", 1512))
     tm, tp, t2, tv, tj = _cue(c, s, t0, a_main=1.6, a_plat=3.4, a_second=5.6, a_veh=8, a_two=11)
     Q = 900                                              # quay level
+    PX, PY = 610, 560                                    # platform
     sh.line([(80, Q), (1180, Q), (1180, 1040)], "graphite", t0 + 0.1, 0.35, w=6)
     sh.line(_wave(1190, 1850, Q + 34), "blue", t0 + 0.1, 0.3, w=4.4, pen=False)
     # crane: legs and boom (drawn fast, it is the stage)
@@ -76,24 +77,28 @@ def p_trolley(c, s, t0, t1):
     for k, col in enumerate(("ochre", "green", "violet")):
         sh.hatch([(1330 + 135 * k, 738), (1330 + 135 * k, 676), (1455 + 135 * k, 676), (1455 + 135 * k, 738)], col, t0 + 1.1 + .06 * k, 0.15,
                  "right", op=0.7, solid=0.4, spacing=7, pen=False)
-    PX, PY = 610, 560                                    # platform
     # main trolley with a box: out over the ship, then back to the platform
     g1 = f"{sh.gid}main"
     sh.raw(f'<g id="{g1}">')
     sh.rect(1455, 256, 130, 34, "red", tm, 0.3, w=6)
-    sh.lines([[(1485, 292), (1485, 612)], [(1555, 292), (1555, 612)]], "red", tm + 0.32, 0.25, w=3.2, amp=0.5)
-    _box(sh, 1445, 612, 150, 62, "orange", tm + 0.6, 0.45, ribs=False)
+    sh.lines([[(1485, 292), (1485, PY - 66)], [(1555, 292), (1555, PY - 66)]], "red", tm + 0.32, 0.25, w=3.2, amp=0.5)
+    _box(sh, 1445, PY - 66, 150, 62, "orange", tm + 0.6, 0.45, ribs=False)
     sh.raw("</g>")
-    sh.text("main trolley", 1300, 205, "red", tm + 0.25, size=54, weight=700, pen=False)
+    sh.text("main trolley", 1625, 345, "red", tm + 0.25, size=54, weight=700, pen=False)
     # platform inside the crane
     sh.line([(PX - 50, PY), (1090, PY)], "graphite", tp, 0.5, w=9)
     sh.text("platform", 1115, PY + 14, "graphite", tp + 0.5, size=54, weight=700)
     _move(sh, [g1], -(1520 - 940), 0, tp + 0.2, 1.1)
     # its box is put down on the platform (rope part stays short: lower by the difference)
-    g2 = f"{sh.gid}second"
+    g2, g3 = f"{sh.gid}second", f"{sh.gid}load"
+    down = Q - 62 - PY + 4
+    # the trolley rolls out along the beam, then only the load goes down: the ropes grow with it
+    sh.lines([[(388, PY - 70), (388, PY - 66 + down)], [(442, PY - 70), (442, PY - 66 + down)]], "violet", tv + 1.05, 0.7, w=3.2, amp=0.5, pen=False)
     sh.raw(f'<g id="{g2}">')
     sh.rect(640, 256, 110, 34, "violet", t2, 0.3, w=6)
     sh.lines([[(668, 292), (668, PY - 66)], [(722, 292), (722, PY - 66)]], "violet", t2 + 0.32, 0.25, w=3.2, amp=0.5)
+    sh.raw("</g>")
+    sh.raw(f'<g id="{g3}">')
     _box(sh, 620, PY - 66, 150, 62, "ochre", t2 + 0.6, 0.45, ribs=False)
     sh.raw("</g>")
     sh.text("second trolley", 160, 205, "violet", t2 + 1.05, size=54, weight=700)
@@ -103,7 +108,8 @@ def p_trolley(c, s, t0, t1):
     for k in range(3):
         sh.ring(vx + 25 + 60 * k, Q - 14, 13, 13, "green", tv + 0.36 + 0.12 * k, 0.11, w=5)
     sh.text("vehicle", 100, Q - 40, "green", tv + 0.72, size=54, weight=700)
-    _move(sh, [g2], -(695 - 415), Q - 62 - PY + 4, tv + 0.4, 1.0)
+    _move(sh, [g2, g3], -(695 - 415), 0, tv + 0.35, 0.7)
+    _move(sh, [g3], -(695 - 415), down, tv + 1.1, 0.8)
     sh.text("one job becomes two", 700, 1010, "red", tj, size=78, weight=700, anchor="middle")
     sh.finish()
 

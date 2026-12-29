@@ -12,7 +12,7 @@ move:
     - {name: SG, ll: [103.80, 1.36], label: Singapore, color: graphite, a: 1.0, size: 84, dot: false, anchor: middle, dx: 0, dy: 0}
     - {name: City, ll: [103.842, 1.262], label: "today's terminals", color: blue, a: "its container terminal operations", size: 60, dx: 20, dy: 78}
     - {name: PP, ll: [103.775, 1.272], color: blue, a: "terminal operations are"}
-    - {name: Tuas, ll: [103.628, 1.245], label: Tuas, color: red, a: "Tuas, on the far", size: 84, anchor: start, dx: -40, dy: 100}
+    - {name: Tuas, ll: [103.628, 1.245], label: Tuas, color: red, a: "Tuas, on the far", size: 84, anchor: end, dx: -26, dy: 26}
   routes:
     - {legs: [[103.835, 1.245], [103.79, 1.205], [103.70, 1.19], [103.645, 1.225]], a: "shifting to a brand-new", dur: 1.1, w: 8, color: red}
 terminals:
@@ -141,7 +141,8 @@ redsea:
   name: p_map
   seed: 1513
   topo: world-atlas/land-50m.json
-  fit: [[-22, -42], [124, 56]]
+  rotate: [0, 0]        # fitted by its corner points: a box this wide closes the wrong way round
+  fit: [[-32, -40], [140, 58]]
   step: 10
   wipe: 0.5
   places:

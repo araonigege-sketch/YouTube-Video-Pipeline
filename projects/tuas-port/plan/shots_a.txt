@@ -28,6 +28,7 @@ around 90% of its container | Y:PPA yard with ship behind
 Boxes arrive on one ship | Y:MQC box coming off a ship
 wait in the yard | Y:ARM box set down in the yard
 and leave on another | Y:BUN ship seen from above
+heading somewhere else entirely | Y:PPA open sea
 One quick note on | Y:TWT screens, box count
 Throughput measures handling | Y:MQC spreader locking onto a box
 A container switching ships | Y:STC crane lowering a box
@@ -39,7 +40,7 @@ except the passengers | pe3747855@1
 are steel boxes. | Y:ARM boxes stacked
 And like any hub, it lives | pe38287355@1
 Every box has to be in | Y:GIA yard stack, crane over it
-when its next ship | pe37231590@20 | reuse=container ship off Singapore, ep3/ep5 clip at another moment
+when its next ship | pe37231590@16 | reuse=container ship off Singapore, earlier-episode clip at another moment
 A publication from Singapore’s own | pe14372132@2
 the pitch to shipping lines | pe32046511@2
 It calls Singapore a | Y:BTD aerial with ship at berth

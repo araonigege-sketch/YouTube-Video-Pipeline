@@ -16,6 +16,7 @@ and form the wharf that | Y:CAI finished wall
 Now, here’s a detail I love | Y:NCH engineers on the site
 Reclaiming land normally takes | pe35650010@2
 So Singapore filled much | Y:NXT reclamation fill
+with its own leftovers | NXT@67.9
 Mud dredged from the seabed | Y:NXT dredger grab
 Earth dug out of construction | pe31752063@2
 construction projects on land | pe30992042@2
@@ -49,6 +50,7 @@ Tuas uses double-trolley quay | Y:STC double-trolley crane from below
 The first batch arrived in | Y:GIA cranes against the sky
 According to PSA, Singapore’s main | Y:BAC gate aerial
 they have a lifting height | Y:TWT crane from the ground
+55 metres, about 180 | STC@41.0 | reuse=same crane, trolley further out
 and reach 73 metres | Y:BTD boom over a ship
 about 240 feet. Here’s | Y:STC boom from the side
 P:trolley | P:trolley
@@ -60,8 +62,8 @@ But that small buffer gives | Y:GIA AGV leaves with a box
 That’s the clever bit | Y:STC crane working, wide
 Stopping one job from | Y:TWT AGVs crossing
 And there are still people | Y:TWT staff walking in the port
-Syed Mohamed Ali joined | Y:TWT Syed Mohamed Ali
-as a manual crane operator | Y:MQC operator in the cabin
+Syed Mohamed Ali joined | TWT@92.3
+in 1994 as a manual | Y:MQC operator in the cabin
 For years, he’d climb partway | Y:MQC ladder or crane leg
 38-metre crane, about 125 | Y:MQC up at the crane
 before taking a lift | Y:MQC cab from outside
