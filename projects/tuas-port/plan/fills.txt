@@ -17,13 +17,13 @@ And with those terminals consolidated | TWN@106.6 | crop=[0.05,0.05,0.9,0.81]
 Boxes will still move | TWT@29.3
 inside the port, of | TWT@26.1
 It’s deleting the journey | NXT@74.2
-first had to create the land | NXT@43.0 | crop=[0.3,0.1,0.7,0.7]
-mostly on reclaimed land | NXT@39.4
+first had to create the land | NXT@47.6
+mostly on reclaimed land | NXT@39.25
 So Singapore filled much | NXT@64.0
 Mud dredged from the seabed | NXT@50.0
-According to the Maritime | NXT@127.1
-made up more than half | NXT@113.2 | crop=[0.06,0,0.86,0.86]
-became the ground under | NXT@130.7
+According to the Maritime | POC@87.0 | crop=[0.06,0,0.84,0.84]
+made up more than half | NXT@113.2 | crop=[0.08,0,0.82,0.82]
+became the ground under | PPA@197.5 | reuse=earlier moment of the long flight
 The real cleverness is in | STC@7.0
 Not because it’s the biggest | STC@36.2
 one very specific trick | GIA@126.5
@@ -47,7 +47,7 @@ At Tuas, it rides on | STC@31.4 | reuse=the box is down, the crane lifts away
 reclaimed land was specially | NXT@118.1
 The land was engineered | NXT@61.3
 A port built on land | LAS@61.5 | crop=[0.34,0,0.66,0.66]
-floated out to sea | LAS@41.8 | crop=[0,0.04,0.68,0.68]
+floated out to sea | LAS@39.2 | crop=[0.08,0.06,0.62,0.62]
 and sunk onto a prepared | LAS@108.1 | crop=[0.38,0,0.62,0.62]
 Lined up side by side | LAS@138.2 | crop=[0.08,0.33,0.66,0.66]
 Trucks. | PMV@19.4
@@ -128,7 +128,7 @@ Much of the yard crane | pe30261521@38
 people working from screens | ARM@30.0 | reuse=same operator, another moment
 Singapore is moving its | PPA@14.0
 one of the world’s most | PPA@79.5
-In 2024, according to the Maritime | POC@74.75 | crop=[0.14,0,0.8,0.8]
+In 2024, according to the Maritime | POC@74.7 | crop=[0.14,0,0.8,0.8]
 Boxes arrive on one ship | BUN@37.6
 Throughput measures handling | pe8344448@11 | reuse=another moment
 and again going back on | BUN@46.32
@@ -144,14 +144,14 @@ it’s planned to have 66 | LAS@142.45 | crop=[0,0.32,0.68,0.68]
 of deep-water wharf | LAS@74.75 | crop=[0.37,0.1,0.63,0.63]
 It’s designed to handle | TWT@52.6
 up to 65 million | PPA@146.8
-Now, here’s a detail I love | NXT@102.2 | crop=[0.1,0,0.84,0.84]
+Now, here’s a detail I love | NXT@102.2 | crop=[0.1,0,0.82,0.82]
 across the first two phases | NCH@55.9 | crop=[0.12,0,0.76,0.76]
 designed for water depths of | LAS@87.7 | crop=[0.37,0.1,0.63,0.63]
 than the ones sailing today | POC@9.6 | crop=[0.12,0,0.78,0.78]
 But the land is only the | LAS@104.4 | crop=[0.37,0.1,0.63,0.63]
 A conventional ship-to-shore crane | pe10458402@4
 carries it back over | pe10458402@24 | reuse=the same crane, box coming ashore
-If that vehicle isn’t there | ARM@33.05 | reuse=same operator, waiting
+If that vehicle isn’t there | ARM@32.5 | crop=[0,0,0.95,0.95] | reuse=same operator, waiting
 they have a lifting height | TWT@76.7
 That’s the clever bit | BAC@29.95 | reuse=the yard crane lifting
 Stopping one job from | pe30522941@14 | reuse=cranes working side by side on one ship
@@ -187,7 +187,7 @@ the driverless vehicles, the | TWT@29.1 | reuse=closing summary
 which decisions could be made | NCH@113.2
 and leave on another | BUN@2.05 | crop=[0.1,0.22,0.78,0.78]
 heading somewhere else entirely | PPA@164.0
-tries to do several jobs | BUN@4.86
+tries to do several jobs | BUN@4.86 | crop=[0.03,0,0.95,0.95]
 most container ships completed | BUN@10.5
 cargo handling and refuelling | BUN@16.2
 along 8.6 kilometres of | LAS@117.12 | crop=[0.36,0.1,0.64,0.64]
@@ -195,7 +195,7 @@ about 5.3 miles | CAI@183.0 | crop=[0,0.2,0.8,0.8]
 According to PSA, Singapore’s main | BAC@40.1
 a fleet management system | BAC@58.0
 capable of running them | BAC@98.35
-including connectivity, sustainability | BAC@76.75
+including connectivity, sustainability | BAC@77.2
 sustainability and economic impact | BAC@49.1
 A port this automated | BAC@74.1
 depends heavily on reliable | LAY@117.4
@@ -227,7 +227,7 @@ so the work can be | TWT@44.9 | reuse=control room, next moment
 It opened new berths at Tuas | GIA@59.1 | reuse=new cranes at the new berths
 So how did Singapore respond | POC@15.75 | crop=[0.1,0,0.8,0.8]
 Reporting on its 2024 | POC@12.72 | crop=[0.1,0,0.8,0.8]
-Shipping lines also used | BUN@60.6 | crop=[0,0.42,0.58,0.58]
+Shipping lines also used | PPA@155.5
 the port authority said most | POC@5.0 | crop=[0.14,0,0.8,0.8]
 15 operational berths | BTD@91.5 | reuse=the finished berths
 Singapore to unload cargo | pe32747073@8
@@ -272,7 +272,7 @@ But the most impressive | TWT@147.4
 Singapore looked at an enormously | POC@41.6 | crop=[0.1,0,0.8,0.8]
 complicated operation and asked | POC@71.1 | crop=[0.1,0,0.8,0.8]
 And if you’re new here | ONE@9.4 | crop=[0.2,0,0.77,0.77] | reuse=a later moment of a long take
-and reach 73 metres | GIA@109.8
+and reach 73 metres | GIA@109.95
 out over the water | TWT@72.4
 Singapore’s transport minister said around | JAM@157.0
 were arriving off schedule | JAM@170.3

@@ -161,7 +161,7 @@ def p_restack(c, s, t0, t1):
     sh = Sheet(c, t0, t1, seed=s.get("seed", 1514))
     ts, tn, t1m, t2m, te = _cue(c, s, t0, a_stack=0.6, a_need=2.6, a_one=5, a_two=6, a_end=8)
     X, G, W, H = 420, 880, 420, 180
-    sh.line([(160, G), (1760, G)], "graphite", t0 + 0.1, 0.5, w=6)
+    sh.line([(160, G), (1850, G)], "graphite", t0 + 0.1, 0.5, w=6)
     _box(sh, X, G - H, W, H, "orange", ts, 0.45)
     g = []
     for k, col in enumerate(("blue", "teal")):

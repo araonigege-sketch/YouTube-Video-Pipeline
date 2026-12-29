@@ -11,7 +11,7 @@ And Singapore’s Agency for Science | Y:TWT engineer with an AGV
 estimates they cut carbon | Y:GIA AGV charging or driving
 about 50% compared with | Y:BAC solar panels
 the diesel trucks, known as | Y:PMV prime mover close
-prime movers, that they | PMV@8.2
+prime movers, that they | PMV@7.65 | reuse=same driver, now climbing in
 Here’s a detail most people | Y:GIA AGV passing close
 as good as the ground | Y:STC AGV tyres
 So the clay in the | Y:LAY ground work

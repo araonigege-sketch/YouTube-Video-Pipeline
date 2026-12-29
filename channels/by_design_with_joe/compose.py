@@ -431,8 +431,13 @@ class Joe(Composition):
         gid = self.nid("ch")
         n = s.get("n")
         num = f'<div class="ch-n">{n:02d}</div>' if n else ""
+        # fixed line breaks: a long title would touch the frame edges, and one left to wrap re-flows while its spacing closes
+        words, title = s["title"].split(), s["title"]
+        if len(title) > 20 and len(words) > 1:
+            cut = min(range(1, len(words)), key=lambda k: abs(len(" ".join(words[:k])) - len(" ".join(words[k:]))))
+            title = " ".join(words[:cut]) + "\n" + " ".join(words[cut:])
         inner = (self.stage() + f'<div class="ch-wrap">{num}<div class="ch-rule"></div>'
-                 f'<div class="ch-title">{esc(s["title"])}</div></div>')
+                 f'<div class="ch-title" style="white-space:pre;line-height:1.2">{esc(title)}</div></div>')
         self.add(gid, t0, t1, inner, z=10, cls="page")
         if n:
             self.rise(f"#{gid} .ch-n", t0, 0.5, 10, 0.1)
