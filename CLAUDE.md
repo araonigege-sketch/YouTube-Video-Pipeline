@@ -18,6 +18,9 @@ instructions, channels and decisions from earlier sessions. The owner's standard
 - **2.5 hours from script to delivery** (owner, 2026-12-23, after ep10 took 8 h 20 min: "not sustainable"; "the render has to be way faster",
   quality unchanged). **Flaws are fixed before the video is sent**, however small. One download list per episode, sent as early as possible. Say up front
   how long the rest will take (leaving out the owner's download time) and tell the owner at once if it slips.
+- **Script check before the voice** (owner, 2026-12-29): fact-check every script as soon as it arrives (names, dates, figures, arithmetic, claims that
+  conflict with a source) and send the owner one list of the issues, with sources and what could not be confirmed, BEFORE recording. Wait for the
+  corrected script; never record first and flag at delivery. Sourcing and the download list can go ahead meanwhile. No issues: say so and record.
 - **By Design With Joe render flow** (`pipeline/fastrender.py`, `pipeline/deliver.py`; the browser draws only the graphics, footage is never re-rendered,
   every shot is cached, so a fix costs only its own shot):
   1. As soon as edit.yaml, the photos and the music exist, even while downloads are missing: `compose <project> --ahead` in the background. Again after
