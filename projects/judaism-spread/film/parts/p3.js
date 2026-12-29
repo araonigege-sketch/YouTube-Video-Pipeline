@@ -14,7 +14,7 @@ S('and carried many',()=>land('ara',[[0,40,33.6,4.2,-12,48],[1,40.4,33.2,3.7,4,5
 S('When they were allowed',()=>RL('cyli',1.5,'ochre'));
 S('plenty stayed',()=>A('aytab','.5,.5,1.05 .5,.5,1.35',{txt:[word('plenty stayed','Babylon became',['Al-Yahudu'],['clay records from a town of','Judean exiles in Babylonia'],{px:62,x:100,y:180,hold:1})]}),.3);
 S('Babylon became one',()=>CL_('baby'));
-S('for more than a',()=>A('bagda','.5,.6,1.05 .55,.5,1.3'));
+S('for more than a',()=>A('bagda','.5,.68,1.05 .55,.5,1.3'));
 S('In Egypt the city',()=>land('med',[[0,30.6,30.6,3.0,-8,48],[1,30.0,31.0,2.0,6,52]],{ex:5,fog:[.08,.10,.14],tint:[1,.92,.82],labs:[['Alexandria',29.92,31.2,w('Alexandria',-.2),70]]}));
 S('had such a large',()=>A('canop','.5,.5,1.1 .55,.5,1.4'));
 S('the Torah was translated',()=>CL_('papy'),.3);
@@ -35,7 +35,7 @@ S('Nigerian culture has',()=>CL_('lag1'));
 S("But that doesn't mean",()=>CL_('lon4'));
 S('Moving a community',()=>land('bg',[[0,5,28,5.0,3,54],[1,4,30,4.7,-3,54]],{ex:7,fog:[.06,.08,.12],routes:[[[[3.38,6.5],[1.5,18],[-1.6,32],[-2.6,43],[-.13,51.5]],BC,{d:.4}]],labs:[['Lagos',3.38,6.5,w('Moving',.0),58],['London',-.13,51.5,w('community somewhere',.0),58]]}));
 S('and persuading the',()=>CL_('lon2'));
-S('Ancient Jewish',()=>A('duraw','.5,.5,1.05 .5,.45,1.35',{txt:[note('Ancient Jewish','of migration',['The painted synagogue at','Dura-Europos, Syria'],{y:200})]}));
+S('Ancient Jewish',()=>A('durae','.4,.5,1.05 .55,.5,1.3',{txt:[note('Ancient Jewish','of migration',['The painted synagogue at','Dura-Europos, Syria'],{y:200})]}));
 S('of migration families',()=>A('pal2','.5,.4,1.1 .5,.35,1.4'));
 S('But establishing Jewish',()=>land('med',[[0,26,36,5.4,6,58],[1,23,37,5.9,-4,60]],{ex:7,fog:[.05,.06,.09],tint:[.66,.64,.66],over:(t,pj,a,b)=>lamps(t,pj,a-3,a-2)}));
 S("wasn't the same thing",()=>A('romf','.5,.5,1.05 .5,.45,1.3'));
