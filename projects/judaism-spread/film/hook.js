@@ -23,9 +23,13 @@ const ST=[[.7,3.3,.46,zig(...face('king'),5)],[3.3,6.6,.78,zig(...pn('king'),6)]
 const lay=A=>{A.forEach(s=>{const c=new THREE.CatmullRomCurve3(s[3].map(p=>new THREE.Vector3(p[0],0,p[1])),false,'catmullrom',.5);c.arcLengthDivisions=600;s.cu=c;s.pt=c.getSpacedPoints(360)});return A};lay(ST);
 const at=(s,t)=>{const u=cl((t-s[0])/(s[1]-s[0]))*360,i=Math.min(359,Math.floor(u));return s.pt[i].clone().lerp(s.pt[i+1],u-i)};
 // the brush: on a stroke, or gliding to the next one with the head lifted
-function brushAt(t,ST){let i=ST.findIndex(s=>t<=s[1]);if(i<0)i=ST.length-1;const s=ST[i];if(t>=s[0]&&t<=s[1])return{p:at(s,t),h:0,on:1,v:at(s,Math.min(s[1],t+.03)).sub(at(s,Math.max(s[0],t-.03)))};
- if(t>s[1])return{p:s.pt[360].clone(),h:5*ease(pr(t,s[1],s[1]+1.4)),on:0};const pv=ST[i-1],a=pv?pv[1]:s[0]-1.2,g=s[0]-a;const A=pv?pv.pt[360]:s.pt[0];if(g<1.5){const e=ease(pr(t,a,s[0]));return{p:A.clone().lerp(s.pt[0],e),h:.55*Math.sin(PI*e),on:0}}
- const up=ease(pr(t,a,a+1.0)),dn=ease(pr(t,s[0]-1.0,s[0]));return t<s[0]-1.0?{p:A.clone(),h:5*up,on:0}:{p:s.pt[0].clone(),h:3*(1-dn),on:0}}
+const vel=(s,t)=>at(s,Math.min(s[1],t+.03)).sub(at(s,Math.max(s[0],t-.03)));
+// strokes that follow each other closely share a lifted glide of half a second, taken from the end of one and the start of the next: the brush never jumps
+function brushAt(t,ST){for(let i=1;i<ST.length;i++){const p=ST[i-1],n=ST[i],gap=n[0]-p[1];if(gap>=.5)continue;const g=(.5-gap)/2,a=p[1]-g,b=n[0]+g;if(t>a&&t<b){const u=(t-a)/(b-a),e=ease(u);return{p:at(p,a).lerp(at(n,b),e),h:.5*Math.sin(PI*u),on:0,v:vel(p,a).multiplyScalar(Math.max(0,1-2.5*u)).add(vel(n,b).multiplyScalar(Math.max(0,2.5*u-1.5)))}}}
+ let i=ST.findIndex(s=>t<=s[1]);if(i<0)i=ST.length-1;const s=ST[i];if(t>=s[0]&&t<=s[1])return{p:at(s,t),h:0,on:1,v:vel(s,t).multiplyScalar(cl((t-s[0])/.15))};
+ const off=q=>vel(q,q[1]).multiplyScalar(1-cl((t-q[1])/.25));
+ if(t>s[1])return{p:s.pt[360].clone(),h:5*ease(pr(t,s[1],s[1]+1.4)),on:0,v:off(s)};const pv=ST[i-1],a=pv?pv[1]:s[0]-1.2,g=s[0]-a;const A=pv?pv.pt[360]:s.pt[0];if(g<1.5){const e=ease(pr(t,a,s[0]));return{p:A.clone().lerp(s.pt[0],e),h:.55*Math.sin(PI*e),on:0,v:pv?off(pv):null}}
+ const up=ease(pr(t,a,a+1.0)),dn=ease(pr(t,s[0]-1.0,s[0]));return t<s[0]-1.0?{p:A.clone(),h:5*up,on:0,v:pv?off(pv):null}:{p:s.pt[0].clone(),h:5*(1-dn),on:0}}
 let S=null;
 const noise=(n,seed)=>cv(n,n,g=>{const d=g.createImageData(n,n),f=(x,y,k)=>{const q=n/k,xi=Math.floor(x/q),yi=Math.floor(y/q),fx=x/q-xi,fy=y/q-yi,u=fx*fx*(3-2*fx),v=fy*fy*(3-2*fy),r=(a,b)=>rnd(((a+k)%k)*7.13+((b+k)%k)*131.7+seed+k);return mix(mix(r(xi,yi),r(xi+1,yi),u),mix(r(xi,yi+1),r(xi+1,yi+1),u),v)};
  for(let y=0;y<n;y++)for(let x=0;x<n;x++){const a=(f(x,y,6)*.5+f(x,y,13)*.27+f(x,y,31)*.15+f(x,y,80)*.08)*255,b=f(x,y,170)*255,c=rnd(x*3.1+y*977.3)*255;d.data.set([a,b,c,255],(y*n+x)*4)}g.putImageData(d,0,0)});
