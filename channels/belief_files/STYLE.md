@@ -183,5 +183,5 @@ Do not reuse the mosaic, sand or brush: repeat the method with a new object from
 2. **Never the upper left.** Names and other gold texts go to the middle left when that side of the picture is empty (`mid:1`), otherwise to the lower third in a larger size.
 3. No text may touch a face, hands or the thing being talked about: check a still of every text at its fullest.
 4. Unchanged: ruler dates, screenshots of papers, big number moments, quotations.
-5. See an older episode in the new style with `LT='name|name' node tools/stills.mjs ...` (the names listed go middle left). Without it, episode 6 draws exactly as delivered. In episode 7 make it the default.
-Status: the direction is the owner's; the exact look was sent as a sample (`renders/text-before-after.png`, `renders/text-sample.mp4`) and awaits approval.
+5. `node tools/texts.mjs` lists every text with its shot, times and place. `LT=1 node tools/stills.mjs ...` shows episode 6 in the new style; without it episode 6 draws as delivered.
+Status: **approved by the owner for episode 7 onwards** (2026-12-29); episode 6 stays as delivered. When copying this project for episode 7, set `LT` to true in `film/kit.js`. Everything else about the videos stays the same.
