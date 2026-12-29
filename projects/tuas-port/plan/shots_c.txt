@@ -4,9 +4,9 @@ At Tuas, it rides on | Y:STC AGV driving with a box
 a driverless electric carrier | Y:TWT AGV 0062
 These vehicles follow fixed routes | Y:TWT AGV route from above
 radio tags embedded in | Y:GIA AGV wheels and ground
-By early 2025, PSA had | Y:STC many AGVs
-300 of them at Tuas | Y:TWT AGVs lined up
-reported to be the largest | Y:BTD AGVs from above
+By early 2025 | Y:STC many AGVs
+more than 300 of them | Y:TWT AGVs lined up
+Tuas, reported to be | Y:BTD AGVs from above
 And Singapore’s Agency for Science | Y:TWT engineer with an AGV
 estimates they cut carbon | Y:GIA AGV charging or driving
 about 50% compared with | Y:BAC solar panels
@@ -20,15 +20,17 @@ stable enough for them | NXT@125.3
 The land was engineered | Y:LAY workers on new ground
 before the robots arrived | Y:TWT AGV row
 Getting the vehicles to move | Y:STC AGV junction
+move is one challenge | Y:XXX x
 hundreds of them to work | Y:STC AGVs crossing
 They need constant instructions | Y:TWT AGV control screens
 Which box goes first | Y:GIA AGV waiting with a box
 Which route avoids a | Y:BTD AGV lanes from above
 That’s why PSA teamed up | Y:TWT Azhar Bin Amid's team
 a fleet management system | Y:BAC servers
+capable of running them | Y:XXX x
 Then there’s the yard | Y:GIA automated yard crane
 P:stack | P:stack
-That’s extra time and energy | Y:ARM crane moving boxes
+and a crane spending time | Y:ARM crane moving boxes
 moving containers that aren’t | Y:PPA yard crane moving
 Good planning tries to | Y:ARM boxes in order
 But that only works if | Y:DIG screens
@@ -54,10 +56,12 @@ P:jit | P:jit
 And while a ship is | Y:BUN bunkering and cargo
 tries to do several jobs | Y:BUN hose or bunker ship
 Reporting on its 2024 | Y:BUN bunker ship alongside
+the port authority said most | Y:XXX x
 most container ships completed | Y:BUN cranes over the ship
 cargo handling and refuelling | Y:BUN refuelling hose
 within a day of arrival | Y:BUN aerial of both ships
 So a well-designed port | Y:JTC concrete works
+isn’t just concrete | Y:XXX x
 It’s also a scheduling | Y:TWN port map with ships
 And a scheduling system has | C:8 The day the schedule broke
 It needs | Y:POC big screen
@@ -68,6 +72,7 @@ up from 77% the | pe11830410@2
 Ships that should have arrived | pe20748612@2
 turned up together | pe41329486@2
 Shipping lines also used | Y:MQC boxes unloaded
+Singapore to unload cargo | Y:XXX x
 reshuffle boxes on board | Y:PPA boxes on a ship
 so they could turn ships back | pe10234812@2
 Ships stayed longer at berth | Y:PPA ships at berth
@@ -82,9 +87,11 @@ So how did Singapore respond | Y:PMO or BTD Tuas at work
 It opened new berths at Tuas | Y:BTD new berths
 It added manpower | Y:TWT staff in vests
 It worked with shipping | Y:POC phone or meeting
+on their schedules | Y:XXX x
 And it reactivated berths | pe31992964@2
 yard space at Keppel | pe31992941@2
 By July, the port authority said | Y:POC port tower or officers
+the average wait for a | Y:XXX x
 had fallen below a day | Y:ONE ship berthing done
 Notice that last move | pe17114554@2
 part of an old terminal | pe17152686@2
@@ -103,6 +110,7 @@ That’s a long way from | pe30282130@2
 Meanwhile, the study that | pe14371851@2
 looked at a much broader | pe19016739@2
 including connectivity, sustainability | Y:BAC solar roof
+sustainability and economic impact | Y:XXX x
 The two rankings are simply | pe32416477@2
 asking different questions | pe39680963@2
 So where is Tuas | C:9 What happens next
@@ -110,6 +118,7 @@ It officially opened in September | Y:PMO opening ceremony
 By August 2026, it had | Y:STC double-trolley cranes and boxes
 25 million twenty-foot containers | Y:TWT AGVs with boxes
 And by November, it had | Y:BTD berths along the quay
+15 operational berths | Y:XXX x
 Then, on November 20, 2026 | Y:CNA phase two ground-breaking
 PSA broke ground on Phase | Y:CNA second shot
 That’s another 21 mega berths | Y:CAI phase two long aerial
@@ -128,9 +137,12 @@ Designing for the 2040s | Y:CAI casting yard, long
 making assumptions about future | pe32834331@2
 trade routes and technologies | Y:PTP ship at sea
 A port this automated | Y:BAC servers two
-reliable software, power and | Y:BAC cable or tower
+depends heavily on reliable | Y:BAC cable or tower
+power and communications | Y:XXX x
 Putting everything in one | Y:BTD Tuas one place
+removes those inter-terminal journeys | Y:XXX x
 the resilience of that one | Y:BAC engineers at panel
+even more important | Y:XXX x
 And rivals aren’t standing | Y:PTP Evergreen ship aerial
 Malaysia’s Port of Tanjung Pelepas | Y:PTP cranes
 and Port Klang are | Y:WES Westports
@@ -151,6 +163,7 @@ the driverless vehicles, the | Y:TWT AGV
 the sheer volume it’s designed | Y:PPA huge yard
 But the most impressive | Y:POC dark control room
 Singapore looked at an enormously | Y:BTD Tuas at night
+complicated operation and asked | Y:XXX x
 which journeys could be deleted | Y:PMV truck far
 which machines were waiting | Y:STC AGV and crane
 which decisions could be made | Y:TWN digital plan

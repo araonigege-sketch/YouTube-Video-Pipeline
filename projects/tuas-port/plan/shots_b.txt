@@ -29,7 +29,7 @@ became the ground under | Y:NCH new ground
 Then there’s the shape | Y:BTD aerial of the finger
 P:comb | P:comb
 And the water alongside is deep | pe13939665@2
-designed for water depths of | Y:LAS sea and quay wall
+designed for water depths of | Y:LAS sea and quay wall | hold=the depth figure
 The whole facility is being | Y:ONE huge ship from above
 even larger container ships | pe19621044@2
 than the ones sailing today | Y:BUN ship beside the quay
@@ -52,7 +52,7 @@ According to PSA, Singapore’s main | Y:BAC gate aerial
 they have a lifting height | Y:TWT crane from the ground
 55 metres, about 180 | STC@41.0 | reuse=same crane, trolley further out
 and reach 73 metres | Y:BTD boom over a ship
-about 240 feet. Here’s | Y:STC boom from the side
+out over the water | Y:STC boom from the side
 P:trolley | P:trolley
 It isn’t magic | Y:STC AGV arriving under the crane
 within a time window. | Y:TWT AGV stopping
@@ -75,7 +75,8 @@ working from an air-conditioned | Y:BTD control room
 Now, here’s the idea that | C:5 The fourth crane problem
 Let’s run a simple | Y:PPA quay cranes in a row
 We’ll assume steady, continuous | Y:MQC steady crane work
-no breakdowns and no | Y:STC crane and AGVs
+work, no breakdowns | Y:STC crane and AGVs
+and no big temporary | Y:XXX x
 You’re running a terminal | Y:BTD Tuas from the sea
 P:neck1 | P:neck1
 So how fast does the | pe30281190@2
@@ -95,11 +96,12 @@ That’s the principle Tuas is | Y:BTD Tuas whole port
 as fast as its fastest | Y:STC crane at full speed
 It’s only as fast as | Y:PMV truck waiting
 Singapore applies that thinking | Y:TWN digital map
+before a single box is | Y:XXX x
 PSA works with key customers | Y:TWT planners at screens
 how containers are stowed | pe10391544@2
 so the work can be | Y:BTD control room two
 Quick aside. There’s | pe36061048@2
 hiding behind the ordinary | Y:ARM box door or corner
-If you enjoy discovering | pe35888033@2
+If you enjoy discovering | pe35888033@2 | hold=one ship crossing
 you’ll find plenty more | pe11984114@2
 Subscribe if you’d like | Y:ONE ship sailing

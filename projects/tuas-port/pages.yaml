@@ -26,8 +26,8 @@ terminals:
   wipe: 0.7
   places:
     - {name: TP, ll: [103.846, 1.268], label: Tanjong Pagar, color: blue, a: "Tanjong Pagar, Keppel", size: 62, dx: 22, dy: -22}
-    - {name: KP, ll: [103.834, 1.267], label: Keppel, color: teal, a: "Keppel, Brani", size: 62, anchor: end, dx: -10, dy: -60}
-    - {name: BR, ll: [103.837, 1.257], label: Brani, color: orange, a: "Brani and Pasir", size: 62, dx: 20, dy: 80}
+    - {name: KP, ll: [103.834, 1.267], label: Keppel, color: teal, a: 4.4, size: 62, anchor: end, dx: -10, dy: -60}
+    - {name: BR, ll: [103.837, 1.257], label: Brani, color: orange, a: 5.1, size: 62, dx: 20, dy: 80}
     - {name: PP, ll: [103.773, 1.270], label: Pasir Panjang, color: red, a: "Pasir Panjang. Each", size: 62, anchor: middle, dx: 0, dy: 120}
 transfers:
   at: "Say a big ship drops"
@@ -108,14 +108,14 @@ neck3:
   a_note: "Six hours and 40 minutes"
 stack:
   at: "Picture a stack of three"
-  to: "That’s extra time and energy"
-  name: p_stack
+  to: "and a crane spending time"
+  name: p_restack
   seed: 1510
   a_stack: 0.4
   a_need: "you need next is"
   a_one: "it has to move two"
   a_two: "others out of the way"
-  a_end: "of the way. That’s"
+  a_end: "extra time and energy"
 forms:
   at: "Singapore merged 16 separate"
   to: "The port authority estimates"
@@ -148,6 +148,6 @@ redsea:
   places:
     - {name: SG, ll: [103.8, 1.25], label: Singapore, color: blue, a: 0.5, size: 56, anchor: middle, dx: 30, dy: 84}
     - {name: RS, ll: [42.0, 14.5], label: Red Sea, color: red, a: "Red Sea sent many", size: 58, dx: 24, dy: -20}
-    - {name: EU, ll: [4.0, 51.9], label: Europe, color: blue, a: "Asia and Europe", size: 56, dx: 40, dy: -20}
+    - {name: EU, ll: [4.0, 51.9], label: Europe, color: blue, a: "travelling between Asia", size: 56, dx: 40, dy: -20}
   routes:
     - {legs: [[103.8, 1.25], [95, 5.5], [80, 0], [55, -20], [32, -33], [18.5, -36], [5, -25], [-12, 2], [-19, 15], [-16, 30], [-11, 41], [-6, 48.5], [1.5, 50.9]], a: "Europe the long way", dur: 1.3, w: 8, color: orange}

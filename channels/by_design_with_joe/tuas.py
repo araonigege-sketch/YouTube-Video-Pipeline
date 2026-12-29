@@ -155,7 +155,7 @@ def p_neck(c, s, t0, t1):
     sh.finish()
 
 
-def p_stack(c, s, t0, t1):
+def p_restack(c, s, t0, t1):
     """Three boxes in a stack, the bottom one is needed; the two above are moved out of the way one by one.
     a_stack, a_need, a_one, a_two, a_end."""
     sh = Sheet(c, t0, t1, seed=s.get("seed", 1514))

@@ -218,15 +218,19 @@ def _footage(P: Path, s: dict, n: int, fps: int, ch, clip: Path, width=1920):
         start = max(0.0, d - need - 0.05)
         if d - 0.05 < need:
             speed, step = max(0.6, (d - 0.1) / secs), 0
+    precrop = ""
     if step:
         pick = f"select='not(mod(n,{step}))'," if step > 1 else ""
         pts = f"fps={rate:.5f},{pick}settb=1/{fps},setpts=N,"     # settb first: in the clip's own 1/25 clock the times round and frames repeat
-    elif s.get("real") and abs(rate - fps) > 0.1 and rate < 49:
-        pts = f"minterpolate=fps={fps}:mi_mode=mci:mc_mode=aobmc:vsbmc=1,"
+    elif s.get("real") and rate < 49 and (abs(rate - fps) > 0.1 or speed != 1):
+        # its own speed at another frame rate: new frames follow the movement (pipeline/retime.py), only the cropped part is worked on
+        from pipeline.retime import retime
+        src = retime(src, start, n, rate * speed, fps, clip.with_name(clip.stem + ".rt.mp4"), s.get("crop"))
+        start, precrop, pts = 0.0, "done", ""
     else:
         pts = f"setpts={1 / speed:.4f}*PTS," if abs(speed - 1) > 0.01 else ""
-    match = "" if s.get("match") is False or s.get("look") or s.get("box") else _match(src, start, need, s.get("crop"))
-    if s.get("crop"):                                # crop: [x, y, w, h] as 0–1 fractions (burned-in labels, window frames)
+    match = "" if s.get("match") is False or s.get("look") or s.get("box") else _match(src, start, need, None if precrop else s.get("crop"))
+    if s.get("crop") and not precrop:                # crop: [x, y, w, h] as 0–1 fractions (burned-in labels, window frames)
         cx, cy, cw, ch_ = s["crop"]
         pts += f"crop=trunc(iw*{cw}/2)*2:trunc(ih*{ch_}/2)*2:iw*{cx}:ih*{cy},"
     if width == 1920:
@@ -298,10 +302,11 @@ def build_base(P: Path, edit, ch, words, log=print, ahead=False) -> tuple[Path, 
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p", tmp])
         else:
             _footage(P, s, n, fps, ch, tmp)
+            tmp.with_name(tmp.stem + ".rt.mp4").unlink(missing_ok=True)
         tmp.rename(keep)
 
     from concurrent.futures import ThreadPoolExecutor
-    with ThreadPoolExecutor(3) as ex:
+    with ThreadPoolExecutor(4) as ex:
         new = len(list(ex.map(make, jobs.items())))
     for clip, keep, kf, key in links:
         clip.hardlink_to(keep)

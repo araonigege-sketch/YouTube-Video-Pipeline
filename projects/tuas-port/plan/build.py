@@ -24,6 +24,8 @@ for ln in (open(S/'fills.txt') if (S/'fills.txt').exists() else []):
     if ln.strip() and not ln.startswith('#'):
         c=[x.strip() for x in ln.strip().split(' | ')]; fills[c[0]]=(c[1],dict(x.split('=',1) for x in c[2:]))
 used=set()
+slow=json.loads((S/'slow.json').read_text()) if (S/'slow.json').exists() else {}     # a short scene eased to 0.8-0.99x (retimed, no judder)
+fast=set(json.loads((S/'fast.json').read_text())) if (S/'fast.json').exists() else set()
 for part in "abc":
     for ln in open(S/f'shots_{part}.txt'):
         ln=ln.rstrip('\n')
@@ -34,7 +36,7 @@ for part in "abc":
         try: t=0.0 if ph=='0' else w.T(ph,after=max(0,prev-1))
         except Exception as e: print('NOT FOUND',ph); err+=1; continue
         if t<prev or t-prev>25: print('ORDER?',ph,round(prev,1),'->',round(t,1)); err+=1
-        if src.split('@')[0] in CLIPS: o.setdefault('real','true')   # 25 fps clips at their own speed
+        if src.split('@')[0] in CLIPS and ph not in fast: o.setdefault('real','true'); o.update({'speed':str(slow[ph])} if ph in slow else {})   # own speed where the scene is too short for 1.2x
         prev=t; rows.append((t,ph,src,o))
 for ph in set(fills)-used: print('UNUSED FILL',ph); err+=1
 if (S/'fits.json').exists():                          # in-points shifted by plan/fit.py so the shot stays inside its scene

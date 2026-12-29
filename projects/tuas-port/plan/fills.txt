@@ -1,19 +1,19 @@
 # made by fills.py from fills_t.txt
 the Port of Singapore handled | BTD@20.9
 open sea not long ago | NXT@135.3
-one of the reasons is | GIA@79.1
+one of the reasons is | GIA@79.9 | reuse=another angle in the opening
 So why would anyone | BTD@91.2
 Why doesn’t buying faster | GIA@36.5
 Let’s take it apart | GIA@71.7
 One quick note on | BTD@44.4
-A container switching ships | STC@13.2
+A container switching ships | pe36375963@22 | reuse=another moment
 once coming off | GIA@41.8
 Every box has to be in | GIA@59.0
 Because almost every design | BTD@63.5
 giving containers fewer reasons | STC@1.5
 When Tuas is finished | BTD@31.1
 making it the world’s largest | BTD@17.4
-And with those terminals consolidated | GIA@89.1
+And with those terminals consolidated | TWN@106.6 | crop=[0.05,0.05,0.9,0.81]
 Boxes will still move | TWT@29.3
 inside the port, of | TWT@26.1
 It’s deleting the journey | NXT@74.2
@@ -29,11 +29,10 @@ Not because it’s the biggest | STC@36.2
 one very specific trick | GIA@126.5
 Tuas uses double-trolley quay | GIA@114.4
 The first batch arrived in | GIA@146.1
-and reach 73 metres | GIA@109.6
-It isn’t magic | GIA@130.6
-within a time window. | TWT@10.05
-Too early and they queue | GIA@94.2
-the platform fills up | GIA@141.8
+It isn’t magic | GIA@130.9
+within a time window. | TWT@10.2
+Too early and they queue | GIA@93.55 | reuse=the parked fleet, first seen here
+the platform fills up | GIA@141.72
 But that small buffer gives | GIA@118.9
 And there are still people | TWT@134.0
 In 2021, he became the first | TWT@138.6
@@ -41,7 +40,7 @@ double-trolley quay crane operator | TWT@82.5
 He went on to oversee | TWT@95.8
 next generation of crane | TWT@100.9
 working from an air-conditioned | TWT@43.4
-The new crane adds capacity | BTD@47.4
+The new crane adds capacity | BTD@47.4 | reuse=callback at the end
 PSA works with key customers | TWT@55.9
 But what happens when that | STC@24.2 | reuse=same take, the box nearing the vehicle
 At Tuas, it rides on | STC@31.4 | reuse=the box is down, the crane lifts away
@@ -55,16 +54,16 @@ Trucks. | PMV@19.4
 it created a problem | PMV@15.4
 It has to be loaded | PMV@30.6
 moved to the other terminal | PMV@46.2 | reuse=same drive, another moment
-Moving containers between terminals | PMV@52.0 | reuse=same drive, another moment
+Moving containers between terminals | pe6585382@3
 added time, added | PMV@3.0
 a trip by road or | PMV@56.6 | reuse=same drive, another moment
 the need for those external | PMV@38.4
 Sometimes the smartest way | PMV@62.6
-It’s only as fast as | PMV@42.2 | reuse=same drive, another moment
+It’s only as fast as | pe6618019@14 | reuse=a box left hanging
 the diesel trucks, known as | PMV@25.9
 which journeys could be deleted | PMV@60.4 | reuse=same drive, another moment
 Not at 90 an hour | GIA@50.0
-economic value of removing | GIA@75.2
+economic value of removing | GIA@75.2 | reuse=lanes
 Day and night, all year | CAI@185.9 | crop=[0,0.15,0.85,0.85]
 Tuas is being built in | CAI@21.0 | crop=[0,0,0.74,0.74]
 To construct much of its | CAI@66.0 | crop=[0.2,0,0.78,0.78]
@@ -82,7 +81,7 @@ with room to adjust | CAI@79.0 | crop=[0.1,0.14,0.86,0.86]
 it was in the middle | CAI@84.0 | crop=[0.1,0.14,0.86,0.86]
 the part that runs along | MQC@54.2
 carrying the box | MQC@56.8 | reuse=same cabin view, next moment
-It lifts a container off | MQC@60.4
+It lifts a container off | pe6618019@3
 onto a vehicle. If | MQC@65.4 | reuse=the same box reaches the truck
 with a container hanging | MQC@62.0 | reuse=the same box, still hanging
 in 1994 as a manual | MQC@44.0
@@ -91,7 +90,7 @@ For years, he’d climb partway | MQC@3.0
 before taking a lift | MQC@21.2
 We’ll assume steady, continuous | MQC@48.4 | reuse=same operator, another moment
 0 | ONE@8.0 | crop=[0.2,0,0.77,0.77]
-world’s leading container port | ONE@71.95 | crop=[0.1,0,0.9,0.9]
+world’s leading container port | PPA@204.5
 So Singapore isn’t primarily | ONE@38.4 | crop=[0.1,0,0.76,0.76]
 Imagine a container arrives | ONE@55.0 | crop=[0.24,0,0.76,0.76]
 on a ship from China | ONE@16.8 | crop=[0.12,0,0.77,0.77]
@@ -108,23 +107,22 @@ around 90% of its container | PPA@95.0
 Each one was added | PPA@6.0
 That worked. But | PPA@112.0
 Let’s put some round | PPA@184.0
-another chance for a box | PPA@102.5
-Let’s run a simple | PPA@154.0
+another chance for a box | pe32834587@3 | reuse=another part of the yard
+Let’s run a simple | pe13378859@3
 as at the older | PPA@52.0
-reshuffle boxes on board | PPA@161.0
-Ships stayed longer at berth | PPA@200.0
+reshuffle boxes on board | pe36375963@3 | reuse=another moment
+Ships stayed longer at berth | pe10435202@10 | reuse=ship at the berth, later moment
 That’s a genuinely useful | PPA@25.0
-Moving the terminals to | PPA@193.0
+Moving the terminals to | PPA@122.0
 the sheer volume it’s designed | PPA@70.5
-Some analysts tracked | PPA@140.0
-those extra hours are | PPA@118.0
-Until something unexpected happens | PPA@171.0
-Good planning tries to | PPA@128.0
+those extra hours are | pe10435202@2
+Until something unexpected happens | PPA@170.6
+Good planning tries to | pe8344448@2 | reuse=another moment
 about 85 twenty-foot containers | ARM@8.5
 wait in the yard | ARM@6.5
-are steel boxes. | ARM@37.0
+are steel boxes. | pe32834587@22 | reuse=another part of the yard
 That box can’t just | ARM@17.0 | reuse=the box after it lands, later moment
-That’s extra time and energy | ARM@39.1 | reuse=second half of the lift
+and a crane spending time | ARM@39.1 | reuse=second half of the lift
 hiding behind the ordinary | ARM@44.1 | reuse=the truck pulls away, later moment
 Much of the yard crane | ARM@24.3 | reuse=remote operator at the screens
 people working from screens | ARM@30.0 | reuse=same operator, another moment
@@ -132,18 +130,18 @@ Singapore is moving its | PPA@14.0
 one of the world’s most | PPA@79.5
 In 2024, according to the Maritime | POC@74.75 | crop=[0.14,0,0.8,0.8]
 Boxes arrive on one ship | BUN@37.6
-Throughput measures handling | ARM@12.6 | reuse=same box, touching down
+Throughput measures handling | pe8344448@11 | reuse=another moment
 and again going back on | BUN@46.32
 It calls Singapore a | PPA@86.0
 make up lost time | BUN@34.7
 turns it around quickly | ONE@45.4 | crop=[0.12,0,0.76,0.76]
-Hold on to that idea | NCH@107.37
+Hold on to that idea | TWT@107.55
 we’re about to see comes | PPA@32.0
 and every transfer means extra | BUN@40.25
 a new port big enough | GIA@12.8
 in one place. | NCH@53.35 | crop=[0.12,0,0.76,0.76]
 it’s planned to have 66 | LAS@142.45 | crop=[0,0.32,0.68,0.68]
-of deep-water wharf | LAS@119.99 | crop=[0.33,0.1,0.65,0.65]
+of deep-water wharf | LAS@74.75 | crop=[0.37,0.1,0.63,0.63]
 It’s designed to handle | TWT@52.6
 up to 65 million | PPA@146.8
 Now, here’s a detail I love | NXT@102.2 | crop=[0.1,0,0.84,0.84]
@@ -151,11 +149,10 @@ across the first two phases | NCH@55.9 | crop=[0.12,0,0.76,0.76]
 designed for water depths of | LAS@87.7 | crop=[0.37,0.1,0.63,0.63]
 than the ones sailing today | POC@9.6 | crop=[0.12,0,0.78,0.78]
 But the land is only the | LAS@104.4 | crop=[0.37,0.1,0.63,0.63]
-A conventional ship-to-shore crane | PPA@157.4
-carries it back over | MQC@51.65 | reuse=same cabin view, earlier moment
+A conventional ship-to-shore crane | pe10458402@4
+carries it back over | pe10458402@24 | reuse=the same crane, box coming ashore
 If that vehicle isn’t there | ARM@33.05 | reuse=same operator, waiting
 they have a lifting height | TWT@76.7
-about 240 feet. Here’s | TWT@72.5
 That’s the clever bit | STC@44.8 | reuse=same crane, later moment
 Stopping one job from | STC@19.6 | reuse=same take, the box on its way down
 You’re running a terminal | TWT@20.4
@@ -164,10 +161,10 @@ radio tags embedded in | STC@9.9 | reuse=the wheels as it turns
 about 50% compared with | PMV@49.4 | reuse=same truck, further along the road
 as good as the ground | STC@3.9 | reuse=same vehicle, further on
 So the clay in the | NXT@121.7
-They need constant instructions | TWT@114.15
+They need constant instructions | TWT@117.9
 Which box goes first | TWT@18.05
-That’s why PSA teamed up | TWT@128.65
-Then there’s the yard | PPA@36.2
+That’s why PSA teamed up | TWT@129.0
+Then there’s the yard | PPA@103.0
 moving containers that aren’t | GIA@38.2 | reuse=same yard crane, next moment
 twice as many automated | GIA@51.2 | reuse=same cranes, next moment
 The port authority estimates it | BTD@39.6
@@ -175,24 +172,105 @@ It shares arrival information | NCH@102.4
 And while a ship is | BUN@48.62
 within a day of arrival | PPA@134.6
 It needs | POC@57.0 | crop=[0.1,0,0.8,0.8]
-In May, the port authority | TWT@123.8
+In May, the port authority | POC@61.95 | crop=[0.1,0,0.8,0.8]
 It added manpower | TWT@69.2
-By July, the port authority said | PPA@177.6
+By July, the port authority said | POC@80.1 | crop=[0.1,0,0.8,0.8]
 Then spare capacity can be | GIA@17.7
-a bad month and a | PPA@89.6
 That’s another 21 mega berths | CAI@24.0 | crop=[0,0,0.74,0.74] | reuse=same flight, further along
 with all 21 berths expected | CAI@99.7 | crop=[0.2,0,0.8,0.8]
-But for now, that’s a plan | LAS@74.75 | crop=[0.37,0.1,0.63,0.63]
+But for now, that’s a plan | LAS@78.6 | crop=[0.37,0.1,0.63,0.63]
 And the plan carries real | TWT@110.15
-trade routes and technologies | PPA@205.5
+trade routes and technologies | ONE@72.0 | crop=[0.1,0,0.9,0.9]
 What makes the approach | LAS@53.5 | crop=[0.37,0.1,0.63,0.63]
 The giant cranes, the | GIA@65.55
-the driverless vehicles, the | TWT@23.65
+the driverless vehicles, the | TWT@29.1 | reuse=closing summary
 which decisions could be made | NCH@113.2
 and leave on another | BUN@2.05 | crop=[0.1,0.22,0.78,0.78]
-heading somewhere else entirely | PPA@167.0
+heading somewhere else entirely | PPA@164.0
 tries to do several jobs | BUN@4.86
 most container ships completed | BUN@10.5
 cargo handling and refuelling | BUN@16.2
 along 8.6 kilometres of | LAS@117.12 | crop=[0.36,0.1,0.64,0.64]
 about 5.3 miles | CAI@183.0 | crop=[0,0.2,0.8,0.8]
+According to PSA, Singapore’s main | BAC@40.1
+a fleet management system | BAC@58.0
+capable of running them | BAC@97.8
+including connectivity, sustainability | BAC@76.75
+sustainability and economic impact | BAC@49.1
+A port this automated | BAC@74.1
+depends heavily on reliable | LAY@117.4
+power and communications | BAC@83.3
+removes those inter-terminal journeys | PMV@67.5
+the resilience of that one | BAC@66.9
+even more important | BAC@95.0
+estimates they cut carbon | BAC@45.1
+That’s the principle Tuas is | BAC@124.1
+looks incredibly efficient | BAC@29.9
+It worked with shipping | TWT@142.7
+on their schedules | POC@44.25 | crop=[0.1,0,0.8,0.8]
+And Singapore’s Agency for Science | GIA@100.85
+a driverless electric carrier | GIA@79.1 | reuse=the vehicles this chapter is about
+These vehicles follow fixed routes | GIA@75.25 | reuse=their fixed lanes from above
+By early 2025 | NCH@153.0
+Getting the vehicles to move | NCH@79.93
+hundreds of them to work | GIA@118.85 | reuse=several vehicles in one lane
+Which route avoids a | GIA@71.6 | reuse=vehicle on its route
+Here’s a detail most people | GIA@166.2
+By August 2026, it had | GIA@113.9 | reuse=double-trolley crane at work
+And by November, it had | BTD@58.25 | reuse=the berths
+which machines were waiting | GIA@141.9 | reuse=crane and vehicle meet
+But that’s what | BTD@47.75 | reuse=closing callback
+Not the fastest machines | GIA@126.5 | reuse=closing summary, the trolley
+Machines, land and schedules | NXT@63.95 | reuse=closing summary, the land
+work as one system | STC@28.0 | reuse=crane, box and vehicle together
+so the work can be | TWT@47.0 | reuse=control room, next moment
+It opened new berths at Tuas | GIA@59.1 | reuse=new cranes at the new berths
+So how did Singapore respond | POC@15.75 | crop=[0.1,0,0.8,0.8]
+Reporting on its 2024 | POC@12.72 | crop=[0.1,0,0.8,0.8]
+Shipping lines also used | BUN@60.6 | crop=[0,0.42,0.58,0.58]
+the port authority said most | POC@59.25 | crop=[0.1,0,0.8,0.8]
+15 operational berths | BTD@91.5 | reuse=the finished berths
+Singapore to unload cargo | pe32747073@8
+the average wait for a | PPA@177.6
+At the port’s official opening | PMO@496.0 | crop=[0.0,0.0,0.82,0.82]
+Singapore’s prime minister at the time | PMO@508.0 | crop=[0.17,0.0,0.6,0.6]
+said a yard crane specialist | PMO@531.0 | crop=[0.0,0.0,0.82,0.82]
+It officially opened in September | PMO@551.0 | crop=[0.1,0.0,0.7,0.7]
+Then, on November 20, 2026 | CNA@79.5
+PSA broke ground on Phase | CNA@84.1
+PSA says close to 1,000 | STR@11.1 | crop=[0.0,0.1,0.66,0.66]
+intelligent guided vehicles | STR@16.0 | crop=[0.1,0.1,0.66,0.66]
+move containers across the new | CNA@22.0
+they’re designed to navigate | CNA@28.2
+Singapore applies that thinking | TWN@81.0 | crop=[0.1,0.12,0.8,0.72]
+before a single box is | LAY@112.3
+before the robots arrived | LAY@106.0
+And rivals aren’t standing | PTP@124.0
+Malaysia’s Port of Tanjung Pelepas | PTP@5.72
+in a single location if | TWN@57.0 | crop=[0.08,0.1,0.72,0.648]
+work, no breakdowns | GIA@85.9
+and no big temporary | ARM@2.85
+more than 300 of them | GIA@94.5 | reuse=the parked fleet again for the count
+Tuas, reported to be | GIA@160.0
+move is one challenge | STC@38.6 | reuse=another moment of a long take
+But that only works if | TWN@57.5 | crop=[0.0,0.1,0.8,0.72] | reuse=a different part of the screen
+100,000 hours of work | TWN@43.5 | crop=[0.0,0.1,0.82,0.738]
+On top of that sits | TWN@80.2 | crop=[0.02,0.12,0.86,0.774] | reuse=heatmap, later
+between ships, terminals | TWN@33.2 | crop=[0.0,0.1,0.82,0.738]
+So a well-designed port | JTC@36.7
+isn’t just concrete | JTC@33.0
+It’s also a scheduling | TWN@50.0 | crop=[0.3,0.1,0.6,0.54] | reuse=map side of the same screen
+Queues formed. | DIG@54.05
+A system running at full | pe30262145@2
+a bad month and a | pe10651892@2
+measures how long container | pe32747073@28 | reuse=ship at the berth
+25 million twenty-foot containers | pe30262145@17 | reuse=another part of the yard
+Unlike today’s vehicles on | TWT@124.3
+Putting everything in one | LAY@0.02
+and Port Klang are | WES@16.7 | crop=[0.06,0,0.88,0.88]
+But the most impressive | TWT@147.4
+Singapore looked at an enormously | POC@41.6 | crop=[0.1,0,0.8,0.8]
+complicated operation and asked | POC@71.1 | crop=[0.1,0,0.8,0.8]
+And if you’re new here | ONE@9.4 | crop=[0.2,0,0.77,0.77] | reuse=a later moment of a long take
+and reach 73 metres | GIA@109.8
+out over the water | TWT@72.4
