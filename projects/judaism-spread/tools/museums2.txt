@@ -1,0 +1,63 @@
+basil	early christian basilica interior rome
+bish	bishop ivory byzantine
+gosp	byzantine gospel book cover
+missal	monk scribe writing manuscript
+ethc	ethiopian processional cross
+ethm	ethiopian illuminated gospel
+aksum	aksumite coin
+miss	missionary ship colonial
+quran1	quran folio kufic
+quran2	quran manuscript folio illuminated
+persm	persian manuscript mosque school
+persp	safavid portrait man
+indon	indonesian textile batik
+java	java shadow puppet
+ottom	ottoman istanbul view
+ottmap	map ottoman empire mediterranean
+romlaw	roman law legal codex
+consul	consular diptych ivory
+romhouse	roman wall painting villa
+romcoin	roman gold solidus hoard
+romkey	roman key bronze
+titus	arch of titus menorah relief
+templ	temple of jerusalem engraving
+jerus	jerusalem view 19th century
+barkc	bar kokhba coin
+legion	roman soldiers relief
+galil	sea of galilee
+bagh	baghdad manuscript
+spainm	hispano moresque plate
+spainj	spanish ivory casket cordoba
+alham	alhambra
+astro	astrolabe hebrew
+doct	physician medieval arabic manuscript dioscorides
+isab	ferdinand isabella coin
+colum	spain 1492 columbus map
+exile	refugees leaving city etching
+ship15	portuguese ship carrack engraving
+moroc	morocco jewish
+morocp	delacroix jewish wedding morocco
+amst	amsterdam synagogue
+amstc	amsterdam canal view 17th century
+romhoog	jews amsterdam etching
+venic	venice ghetto
+expul	expulsion of the jews
+vienn	marc chagall
+schmid	immigrants ellis island
+lowes	lower east side market photograph
+shtet	polish jews market
+tailor	tailor workshop
+teach	school classroom 1910 photograph
+abac	abacus counting
+mathb	arithmetic book medieval
+crowd	crowd people street
+gods	greek gods pantheon relief
+isis	isis statue
+mithr	mithras relief
+egypg	egyptian gods bronze
+romtem	pantheon rome interior
+sabl	sabbath
+seder	passover seder plate
+simch	simchat torah procession
+wedj	jewish wedding
+havd	spice box havdalah

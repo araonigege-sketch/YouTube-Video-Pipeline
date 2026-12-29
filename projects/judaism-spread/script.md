@@ -206,7 +206,7 @@ But a message that’s open to everyone still has to reach everyone.
 
 And that’s where Christianity’s historical circumstances changed dramatically.
 
-Now meet two Christian congregations, about a century apart.
+Now meet two Christian congregations, less than a century apart.
 
 The first meets in the early 300s. Being a Christian can get you arrested. During the Great Persecution, churches are being destroyed and believers executed.
 

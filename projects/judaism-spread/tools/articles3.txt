@@ -1,0 +1,39 @@
+yvv	Vilna Ghetto
+vil	Great Synagogue (Vilna)
+wars	Great Synagogue, Warsaw
+warj	History of the Jews in Poland
+yidt	Yiddish theatre
+forw	The Forward
+bund	General Jewish Labour Bund
+shte	Shtetl
+wood	Wooden synagogue
+stol	Stolperstein
+yadv	Yad Vashem
+shoes	Shoes on the Danube Bank
+berlm	Memorial to the Murdered Jews of Europe
+hoc	The Holocaust
+beta1	Beta Israel
+beni	Bene Israel
+coch	Cochin Jews
+parad	Paradesi Synagogue
+mizr	Mizrahi Jews
+romj	Romaniote Jews
+abuy	Abuyudaya
+tors	Torah scroll
+torar	Torah reading
+kotel	Western Wall
+shab	Shabbat
+conv	Conversion to Judaism
+beitd	Beth din
+mikv	Mikveh
+refj	Reform Judaism
+bnm	Bar and bat mitzvah
+panth	Pantheon, Rome
+isisr	Mysteries of Isis
+mith	Mithraism
+greekr	Ancient Greek religion
+kaifj	Kaifeng Jews
+djer	El Ghriba synagogue
+bukh	Bukharan Jews
+dohany	Dohány Street Synagogue
+hurva	Hurva Synagogue

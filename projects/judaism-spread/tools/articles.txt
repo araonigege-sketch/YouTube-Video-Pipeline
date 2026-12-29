@@ -1,0 +1,60 @@
+iza	Izates II
+hel	Helena of Adiabene
+adi	Adiabene
+tok	Tombs of the Kings (Jerusalem)
+erb	Erbil Citadel
+hatra	Hatra
+palm	Palmyra
+nab	Nebuchadnezzar II
+bab	Babylon
+babcap	Babylonian captivity
+jrt	Jehoiachin's Rations Tablets
+ayt	Al-Yahudu Tablets
+cyr	Cyrus Cylinder
+sept	Septuagint
+alex	Alexandria
+aljew	History of the Jews in Alexandria
+sard	Sardis Synagogue
+ostia	Ostia Synagogue
+delos	Delos Synagogue
+dura	Dura-Europos synagogue
+durac	Dura-Europos church
+hlif	Hammam-Lif Synagogue
+hlif2	Hammam-Lif
+brook	Tree of Paradise
+ruth	Ruth (biblical figure)
+bruth	Book of Ruth
+hyrc	John Hyrcanus
+idum	Edom
+mares	Maresha
+hero	Herod the Great
+herod	Herodium
+masad	Masada
+himy	Himyarite Kingdom
+hjew	Yemenite Jews
+zafar	Zafar, Yemen
+sabei	Ancient South Arabian script
+juven	Juvenal
+sen	Seneca the Younger
+aphr	Aphrodisias
+godf	God-fearer
+seven	Seven Laws of Noah
+noa	Noah's Ark
+noah	Noah
+rainb	Rainbows in mythology
+maim	Maimonides
+mish	Mishneh Torah
+talm	Talmud
+yev	Vilna Edition Shas
+gemara	Daniel Bomberg
+isa	Isaiah
+isas	Isaiah scroll
+paul	Paul the Apostle
+gal	Epistle to the Galatians
+p46	Papyrus 46
+ant	Antioch
+antiin	Incident at Antioch
+stpet	Church of Saint Peter
+cjer	Council of Jerusalem
+zeugm	Zeugma Mosaic Museum
+antak	Hatay Archaeology Museum

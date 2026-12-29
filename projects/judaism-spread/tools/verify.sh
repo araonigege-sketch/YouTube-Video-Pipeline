@@ -1,0 +1,3 @@
+#!/bin/bash
+# tools/verify.sh <segment...> : frame count, black and frozen stretches, and 1 frame every 2.5 s as a sheet -> build/sh/v<seg>.jpg
+cd "$(dirname "$0")/.."; for s in "$@"; do f=renders/seg/$s.mp4; n=$(ffprobe -v error -select_streams v -count_packets -show_entries stream=nb_read_packets -of csv=p=0 $f); echo "$s frames $n $(ffmpeg -hide_banner -i $f -vf 'scale=320:-2,blackdetect=d=0.1:pix_th=0.06:pic_th=0.97,freezedetect=n=0.0008:d=0.8' -an -f null - 2>&1 | grep -oE 'black_start:[0-9.]+ black_end:[0-9.]+|freeze_(start|end): [0-9.]+' | tr '\n' ' ')"; ffmpeg -v error -y -i $f -vf "fps=1/2.5,scale=384:216,tile=6x3" -frames:v 1 -q:v 4 build/sh/v$s.jpg; done

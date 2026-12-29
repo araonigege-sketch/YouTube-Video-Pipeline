@@ -1,0 +1,5 @@
+// node tools/cards.mjs : on-screen cards that are up too briefly to read, plus near-duplicate checks
+import{createRequire}from'node:module';const{chromium}=createRequire('/')('playwright');
+const b=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']}),p=await b.newPage();p.on('console',m=>/part \d+:/.test(m.text())&&console.log(m.text()));await p.goto('http://localhost:8388/index.html?s=.1');await p.evaluate(()=>window.READY);const S=await p.evaluate(()=>window.shots());let n=0;
+for(const s of S)for(const c of s.tx||[]){n++;const a=Math.max(c.t0,s.a),z=c.g?c.t1:Math.min(c.t1??s.b,s.b),x=[].concat(c.big||'',c.small||'').join(' ').trim(),need=Math.max(1.6,.7+x.split(' ').length*.20);if(z-a<need)console.log(s.part,`“${s.at}”`,(z-a).toFixed(1),'needs',need.toFixed(1),'| shot',(s.b-s.a).toFixed(1),'|',x)}
+console.log(n,'cards',S.length,'shots; long:',S.filter(s=>s.b-s.a>8.5).map(s=>s.part+':'+s.at+' '+(s.b-s.a).toFixed(1)).join(' · '),'| short:',S.filter(s=>s.b-s.a<1.5).map(s=>s.part+':'+s.at+' '+(s.b-s.a).toFixed(1)).join(' · '));await b.close();

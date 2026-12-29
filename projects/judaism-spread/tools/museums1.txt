@@ -1,0 +1,66 @@
+palmw	palmyra relief funerary woman
+palmm	palmyra relief funerary man
+parth	parthian relief figure
+parthk	parthian coin king
+parthv	parthian drinking vessel rhyton
+crown	gold wreath diadem hellenistic
+torahs	torah scroll
+torahc	torah crown finials
+torahm	torah mantle
+torahp	torah pointer
+megil	esther scroll megillah
+hanuk	hanukkah lamp
+ketub	ketubah marriage contract
+hebbib	hebrew bible manuscript
+hagg	haggadah
+synag	synagogue
+jewish	jewish ceremony
+sabbath	sabbath lamp
+kiddush	kiddush cup
+menor	menorah
+mosmen	mosaic menorah synagogue
+babt	babylonian cuneiform tablet nebuchadnezzar
+bablion	babylon processional way lion glazed brick
+assyrc	assyrian relief captives deportation
+alexc	ptolemy philadelphus portrait
+papgr	papyrus greek letter
+rommos	roman mosaic floor fish birds north africa
+ruth1	ruth and naomi
+ruth2	ruth boaz gleaning
+david	king david harp
+hasm	hasmonean coin judaea
+herod	herod coin
+judc	judaea capta coin
+yemen	south arabian inscription sabaean
+yemenh	south arabian head alabaster
+yemens	yemen stele incense burner
+rwrit	roman portrait bust man
+seneca	seneca
+matt	evangelist matthew gospel manuscript
+phari	christ pharisees etching
+noah	noah's ark
+noahr	noah sacrifice rainbow
+sinai	moses mount sinai tablets law
+moses	moses receiving tablets
+rabbi	rabbi portrait
+rembj	jews in the synagogue rembrandt
+isaiah	isaiah prophet
+paul1	saint paul writing epistle
+paul2	saint paul preaching
+paul3	peter and paul
+paulp	apostle paul portrait bronze
+antm	antioch mosaic
+antc	antioch chalice
+romdin	roman banquet dining fresco
+romdish	roman silver plate dish
+romcup	roman glass cup beaker
+rombrd	roman bread bakery
+zeus	zeus statuette bronze
+sacr	roman sacrifice altar relief
+diana	roman household god lar bronze
+ccross	early christian sarcophagus
+cata	early christian glass gold saints
+const	constantine portrait head
+constc	constantine coin gold
+theod	theodosius emperor
+persec	christian martyrs diocletian

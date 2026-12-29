@@ -1,0 +1,59 @@
+diop	Diocletianic Persecution
+mil	Edict of Milan
+galer	Galerius
+licin	Licinius
+cons	Constantine the Great
+lat	Archbasilica of Saint John Lateran
+hsep	Church of the Holy Sepulchre
+sabin	Santa Sabina
+smm	Santa Maria Maggiore
+stpaul	Papal Basilica of Saint Paul Outside the Walls
+theo	Theodosius I
+missor	Missorium of Theodosius I
+edth	Edict of Thessalonica
+aks	Kingdom of Aksum
+ezan	Ezana of Axum
+lali	Rock-Hewn Churches, Lalibela
+axo	Obelisk of Axum
+garima	Garima Gospels
+shah	Shahada
+ummah	Ummah
+dema	Great Mosque of Demak
+aceh	Baiturrahman Grand Mosque
+wali	Wali Sanga
+timb	Djinguereber Mosque
+mans	Mansa Musa
+codt	Codex Theodosianus
+const2	Constantius II
+arch	Arch of Titus
+siege	Siege of Jerusalem (70 CE)
+bark	Bar Kokhba revolt
+bkl	Bar Kokhba letters
+barkc	Bar Kokhba revolt coinage
+aelia	Aelia Capitolina
+zipp	Sepphoris
+tiber	Tiberias
+kaper	Capernaum
+beta	Beth Alpha
+hamat	Hamat Tiberias
+gold	Golden age of Jewish culture in Spain
+samn	Samuel ibn Naghrillah
+hasd	Hasdai ibn Shaprut
+geon	Geonim
+genz	Cairo Geniza
+benez	Ben Ezra Synagogue
+crusj	Rhineland massacres
+expe	Edict of Expulsion
+alhd	Alhambra Decree
+smb	Santa María la Blanca
+trans	Synagogue of El Tránsito
+cordsy	Córdoba Synagogue
+ferd	Catholic Monarchs
+seph	Sephardic Jews
+fez	Mellah
+ibn	Ibn Danan Synagogue
+ahr	Ahrida Synagogue of Istanbul
+esnog	Portuguese Synagogue (Amsterdam)
+livor	History of the Jews in Livorno
+salon	History of the Jews in Thessaloniki
+sarah	Sarajevo Haggadah
