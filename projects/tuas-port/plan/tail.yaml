@@ -1,0 +1,45 @@
+text:
+  - {at: "about 85 twenty-foot containers", dur: 3.2, kind: big, text: "85 A MINUTE", sub: "TWENTY-FOOT CONTAINERS, SINGAPORE, 2025"}
+  - {at: "world’s leading container port", dur: 2.2, kind: big, text: "NO. 1", sub: "DNV AND MENON ECONOMICS, 2025"}
+  - {at: "around 90% of its container", dur: 3.0, kind: big, text: "ABOUT 90%", sub: "TRANSSHIPMENT, 2024"}
+  - {at: "it’s planned to have 66", dur: 2.6, kind: big, text: "66 BERTHS", sub: "WHEN TUAS IS FINISHED, 2040s"}
+  - {at: "of deep-water wharf", dur: 2.4, kind: big, text: "26 KM", sub: "ABOUT 16 MILES OF WHARF"}
+  - {at: "up to 65 million", dur: 2.6, kind: big, text: "65 MILLION", sub: "TWENTY-FOOT CONTAINERS A YEAR"}
+  - {at: "weighed around 15,000 tonnes", dur: 2.6, kind: big, text: "15,000 TONNES", sub: "EACH CAISSON, PHASE ONE"}
+  - {at: "made up more than half", dur: 2.6, kind: big, text: "MORE THAN HALF", sub: "OF THE FILL WAS RECYCLED MATERIAL"}
+  - {at: "saving more than 2 billion", dur: 2.8, kind: big, text: "S$2 BILLION+", sub: "SAVED IN MATERIALS"}
+  - {at: "designed for water depths of", dur: 2.8, kind: big, text: "23 METRES", sub: "ABOUT 75 FEET OF WATER"}
+  - {at: "they have a lifting height", dur: 2.8, kind: big, text: "55 METRES", sub: "ABOUT 180 FEET OF LIFT"}
+  - {at: "and reach 73 metres", dur: 2.8, kind: big, text: "73 METRES", sub: "ABOUT 240 FEET OF REACH"}
+  - {at: "That’s about 33 hours", dur: 2.8, kind: big, text: "33 H 20 MIN", sub: "AT 72 MOVES AN HOUR"}
+  - {at: "around 16,700 dollars", dur: 2.6, kind: big, text: "ABOUT $16,700", sub: "ONE PORT CALL, IN THIS EXAMPLE"}
+  - {at: "300 of them at Tuas", dur: 2.4, kind: big, text: "300+", sub: "DRIVERLESS VEHICLES, EARLY 2025"}
+  - {at: "about 50% compared with", dur: 2.2, kind: big, text: "ABOUT 50% LESS", sub: "CARBON, ESTIMATE BY A*STAR"}
+  - {at: "At the port’s official opening", dur: 2.6, kind: label, text: "Lee Hsien *Loong*", sub: "Prime Minister of Singapore, 2022"}
+  - {at: "100,000 hours of work", dur: 2.3, kind: big, text: "UP TO 100,000 HOURS", sub: "OF WORK SAVED A YEAR, ESTIMATED"}
+  - {at: "Singapore’s transport minister said around", dur: 2.8, kind: big, text: "ABOUT 90%", sub: "ARRIVING OFF SCHEDULE, 2024"}
+  - {at: "the average wait was", dur: 2.6, kind: big, text: "2 TO 3 DAYS", sub: "AVERAGE WAIT, MAY 2024"}
+  - {at: "And it reactivated berths", dur: 2.6, kind: label, text: "Keppel *Terminal*", sub: "Brought back into use, 2024"}
+  - {at: "had fallen below a day", dur: 2.0, kind: big, text: "UNDER A DAY", sub: "BY JULY 2024"}
+  - {at: "In its 2025 edition", dur: 2.8, kind: big, text: "21ST", sub: "CONTAINER PORT PERFORMANCE INDEX 2025"}
+  - {at: "It officially opened in September", dur: 2.4, kind: label, text: "Tuas *Port*", sub: "Officially opened September 2022"}
+  - {at: "25 million twenty-foot containers", dur: 2.6, kind: big, text: "25 MILLION", sub: "TWENTY-FOOT CONTAINERS SINCE OPENING"}
+  - {at: "And by November, it had", dur: 2.4, kind: big, text: "15 BERTHS", sub: "OPERATING, NOVEMBER 2026"}
+  - {at: "That’s another 21 mega berths", dur: 2.8, kind: big, text: "21 MORE", sub: "MEGA BERTHS IN PHASE TWO"}
+  - {at: "PSA says close to 1,000", dur: 2.6, kind: big, text: "CLOSE TO 1,000", sub: "INTELLIGENT GUIDED VEHICLES, PLANNED"}
+  - {at: "Malaysia’s Port of Tanjung Pelepas", dur: 2.3, kind: label, text: "Tanjung *Pelepas*", sub: "Johor, Malaysia"}
+  - {at: "and Port Klang are", dur: 2.0, kind: label, text: "Port *Klang*", sub: "Selangor, Malaysia"}
+  - {at: "1,000 hectares of waterfront", dur: 2.8, kind: big, text: "1,000 HECTARES", sub: "ABOUT 2,500 ACRES OF WATERFRONT"}
+
+credits_extra:
+  - ""
+  - "PRESS AND GOVERNMENT FOOTAGE, COURTESY OF"
+  - "PSA Singapore, Maritime and Port Authority of Singapore, Prime Minister’s Office Singapore, JTC Corporation, Port of Tanjung Pelepas, Invest Selangor"
+  - ""
+  - "NEWS EXCERPTS"
+  - "CNA, The Straits Times"
+  - ""
+  - "SOURCES"
+  - "Maritime and Port Authority of Singapore; PSA Singapore; Ministry of Transport, Singapore; Civil Service College, Singapore; A*STAR"
+  - "DNV and Menon Economics, Leading Container Ports of the World; World Bank and S&P Global, Container Port Performance Index 2025"
+  - "Prime Minister’s Office Singapore, speech at the official opening of Tuas Port, September 2022"

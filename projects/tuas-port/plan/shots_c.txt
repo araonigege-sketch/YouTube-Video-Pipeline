@@ -1,0 +1,165 @@
+Now, we’ve seen how the crane | C:6 Ground built for robots
+But what happens when that | Y:STC box coming down to an AGV
+At Tuas, it rides on | Y:STC AGV driving with a box
+a driverless electric carrier | Y:TWT AGV 0062
+These vehicles follow fixed routes | Y:TWT AGV route from above
+radio tags embedded in | Y:GIA AGV wheels and ground
+By early 2025, PSA had | Y:STC many AGVs
+300 of them at Tuas | Y:TWT AGVs lined up
+reported to be the largest | Y:BTD AGVs from above
+And Singapore’s Agency for Science | Y:TWT engineer with an AGV
+estimates they cut carbon | Y:GIA AGV charging or driving
+about 50% compared with | Y:BAC solar panels
+the diesel trucks, known as | Y:PMV prime mover close
+Here’s a detail most people | Y:GIA AGV passing close
+as good as the ground | Y:STC AGV tyres
+So the clay in the | Y:LAY ground work
+reclaimed land was specially | Y:NCH engineers and soil
+The land was engineered | Y:LAY workers on new ground
+before the robots arrived | Y:TWT AGV row
+Getting the vehicles to move | Y:STC AGV junction
+hundreds of them to work | Y:STC AGVs crossing
+They need constant instructions | Y:TWT AGV control screens
+Which box goes first | Y:GIA AGV waiting with a box
+Which route avoids a | Y:BTD AGV lanes from above
+That’s why PSA teamed up | Y:TWT Azhar Bin Amid's team
+a fleet management system | Y:BAC servers
+Then there’s the yard | Y:GIA automated yard crane
+P:stack | P:stack
+That’s extra time and energy | Y:ARM crane moving boxes
+moving containers that aren’t | Y:PPA yard crane moving
+Good planning tries to | Y:ARM boxes in order
+But that only works if | Y:DIG screens
+when the next ship | pe37231578@2
+Much of the yard crane | Y:BTD control room operators
+people working from screens | Y:TWT hands on a console
+At the port’s official opening | Y:PMO PM Lee speaking
+Singapore’s prime minister at the time | Y:PMO PM Lee, wider
+said a yard crane specialist | Y:PMO PM Lee, next moment
+twice as many automated | Y:GIA two yard cranes
+as at the older | Y:PPA Pasir Panjang yard cranes
+Which brings us to the part | C:7 The invisible port
+Before a ship can berth | pe35061520@2
+from several agencies. | pe7822026@1
+P:forms | P:forms
+The port authority estimates it | Y:POC officers at screens
+100,000 hours of work | Y:DIG computer screens
+On top of that sits | Y:TWN digital twin
+It shares arrival information | Y:POC control room
+between ships, terminals | Y:POC ship on screen
+The idea is simple | pe7046546@2
+P:jit | P:jit
+And while a ship is | Y:BUN bunkering and cargo
+several jobs at once | Y:BUN hose or bunker ship
+Reporting on its 2024 | Y:BUN bunker ship alongside
+most container ships completed | Y:BUN cranes over the ship
+within a day of arrival | Y:BUN aerial of both ships
+So a well-designed port | Y:JTC concrete works
+It’s also a scheduling | Y:TWN port map with ships
+And a scheduling system has | C:8 The day the schedule broke
+It needs | Y:POC big screen
+P:redsea | P:redsea
+Singapore’s transport minister said around | Y:JAM CNA May 2024
+were arriving off schedule | Y:JAM CNA, second shot
+up from 77% the | pe11830410@2
+Ships that should have arrived | pe20748612@2
+turned up together | pe41329486@2
+Shipping lines also used | Y:MQC boxes unloaded
+reshuffle boxes on board | Y:PPA boxes on a ship
+so they could turn ships back | pe10234812@2
+Ships stayed longer at berth | Y:PPA ships at berth
+Yards filled up. Queues | pe13606926@2
+Queues formed. | Y:JAM ships at anchor
+In May, the port authority | Y:POC officers
+were still berthing on | Y:ONE tug and ship
+But for those whose schedules | pe36061048@9 | reuse=ship waiting
+the average wait was | pe14372139@2
+Some analysts tracked | Y:JAM anchorage two
+So how did Singapore respond | Y:PMO or BTD Tuas at work
+It opened new berths at Tuas | Y:BTD new berths
+It added manpower | Y:TWT staff in vests
+It worked with shipping | Y:POC phone or meeting
+And it reactivated berths | pe32001837@8
+yard space at Keppel | pe31992964@2
+By July, the port authority said | pe31992941@2
+had fallen below a day | Y:ONE ship berthing done
+Notice that last move | pe17114554@2
+part of an old terminal | pe17152686@2
+it was in the middle | Y:CAI construction of phase two
+That’s a genuinely useful | Y:PPA yard at dusk
+A system running at full | Y:MQC busy quay
+looks incredibly efficient | Y:STC cranes, wide
+Until something unexpected happens | Y:LAS sea and sky
+Then spare capacity can be | Y:NXT empty land by the quay
+a bad month and a | Y:LAS sea and quay
+There’s an independent scorecard | pe33049294@2
+The World Bank and S | pe5513062@1
+measures how long container | Y:BUN ship at berth
+In its 2025 edition | Y:ONE ship and skyline
+That’s a long way from | pe30282130@2
+Meanwhile, the study that | pe14371851@2
+looked at a much broader | pe19016739@2
+including connectivity, sustainability | Y:BAC solar roof
+The two rankings are simply | pe32416477@2
+asking different questions | pe39680963@2
+So where is Tuas | C:9 What happens next
+It officially opened in September | Y:PMO opening ceremony
+By August 2026, it had | Y:STC double-trolley cranes and boxes
+25 million twenty-foot containers | Y:TWT AGVs with boxes
+And by November, it had | Y:BTD berths along the quay
+Then, on November 20, 2026 | Y:CNA phase two ground-breaking
+PSA broke ground on Phase | Y:CNA second shot
+That’s another 21 mega berths | Y:CAI phase two long aerial
+along 8.6 kilometres of | Y:CAI phase two wall
+Operations are due to start | Y:JTC phase two caissons
+with all 21 berths expected | Y:CAI loading a caisson
+PSA says close to 1,000 | Y:STR IGV
+intelligent guided vehicles | Y:STR IGV two
+move containers across the new | Y:CNA phase two plan
+Unlike today’s vehicles on | Y:STC AGV on its lane
+they’re designed to navigate | Y:STR IGV three
+But for now, that’s a plan | Y:NXT bare land
+And the plan carries real | Y:LAY plans meeting
+Designing for the 2040s | Y:CAI casting yard, long
+making assumptions about future | pe32834331@2
+trade routes and technologies | Y:PTP ship at sea
+A port this automated | Y:BAC servers two
+reliable software, power and | Y:BAC cable or tower
+Putting everything in one | Y:BTD Tuas one place
+the resilience of that one | Y:BAC engineers at panel
+And rivals aren’t standing | Y:PTP Evergreen ship aerial
+Malaysia’s Port of Tanjung Pelepas | Y:PTP cranes
+and Port Klang are | Y:WES Westports
+What makes the approach | Y:NXT phase by phase land
+with room to adjust | Y:CAI unfinished edge
+And there’s another payoff | pe31992964@9
+Moving the terminals to | pe32001837@14
+1,000 hectares of waterfront | pe32020970@2
+along Singapore’s southern coast | pe37231578@2
+about 2,500 acres. | pe35218336@2
+Land that can eventually hold | pe14371866@2
+workplaces and parks | pe35061521@8
+On an island where land | pe32702141@2
+the benefits of redesigning | pe33049294@8
+The easy thing to notice | C:10 The port you can’t see
+The giant cranes, the | Y:STC giant cranes
+the driverless vehicles, the | Y:TWT AGV
+the sheer volume it’s designed | Y:PPA huge yard
+But the most impressive | Y:POC dark control room
+Singapore looked at an enormously | Y:BTD Tuas at night
+which journeys could be deleted | Y:PMV truck far
+which machines were waiting | Y:STC AGV and crane
+which decisions could be made | Y:TWN digital plan
+before a ship even arrived | Y:ONE ship on approach
+It hasn’t made every problem | pe35061519@8
+The 2024 jam proved | pe35061520@9
+But that’s what | Y:GIA crane and AGV together
+Not the fastest machines | Y:MQC trolley fast
+Machines, land and schedules | Y:BTD finger pier aerial
+work as one system | Y:STC AGV, crane, box
+So, if you were designing | pe8344322@2
+how much spare capacity would | pe32746866@2
+Let me know in the comments | pe26608387@2
+And if you’re new here | Y:ONE ship leaving
+fascinating world of shipping | pe1244679@2
+Thanks for watching | pe13939665@9 | reuse=closing ship at sea

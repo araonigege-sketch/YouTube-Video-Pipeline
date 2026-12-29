@@ -1,0 +1,96 @@
+# phrase | source[@from] | options     (ALIAS@sec = owner clip; Y: = owner slot; A: = photo; P: = pencil page; C: = chapter)
+0 | Y:ONE giant ship arriving at Singapore, aerial
+the Port of Singapore handled | Y:BTD Tuas aerial with cranes and ships
+about 85 twenty-foot containers | Y:ARM container lifted, close
+Day and night, all year | Y:CAI night timelapse
+A global study by DNV | pe14372137@2
+even named Singapore the | pe33048759@2
+world’s leading container port | Y:ONE ship berthed under cranes
+So here’s the strange part | Y:PPA container yard from above
+Singapore is moving its | Y:MQC quay crane trolley moving
+P:move | P:move
+A port built on land | Y:LAS caisson aerial, open sea
+open sea not long ago | Y:CAI reclamation aerial
+one of the reasons is | Y:TWT AGV on the road
+Trucks. | Y:PMV prime mover truck
+So why would anyone | Y:STC double-trolley cranes
+one of the world’s most | Y:BTD Tuas aerial two
+Why doesn’t buying faster | Y:GIA yard crane moving
+automatically make a port | Y:PPA rows of yard cranes
+And what happens to all this | pe35061519@1
+when global shipping schedules | pe7046537@2
+Let’s take it apart | Y:GIA AGV under a crane
+Start with the job | C:1 The airport for containers
+Singapore is a city-state | pe33702863@2
+of around six million | pe4583055@2
+In 2024, according to the Maritime | Y:POC port control tower
+around 90% of its container | Y:PPA yard with ship behind
+Boxes arrive on one ship | Y:MQC box coming off a ship
+wait in the yard | Y:ARM box set down in the yard
+and leave on another | Y:BUN ship seen from above
+One quick note on | Y:TWT screens, box count
+Throughput measures handling | Y:MQC spreader locking onto a box
+A container switching ships | Y:STC crane lowering a box
+once coming off | Y:STC box in the air
+and again going back on | Y:MQC box loaded onto a ship
+So Singapore isn’t primarily | Y:ONE ship and tugs
+It’s more like an airport | pe20613338@1
+except the passengers | pe3747855@1
+are steel boxes. | Y:ARM boxes stacked
+And like any hub, it lives | pe38287355@1
+Every box has to be in | Y:GIA yard stack, crane over it
+when its next ship | pe37231590@20 | reuse=container ship off Singapore, ep3/ep5 clip at another moment
+A publication from Singapore’s own | pe14372132@2
+the pitch to shipping lines | pe32046511@2
+It calls Singapore a | Y:BTD aerial with ship at berth
+A ship running late from | pe37858033@2
+make up lost time | Y:MQC cranes working on a ship
+turns it around quickly | Y:BUN ship leaving or alongside
+Hold on to that idea | Y:BTD control room | quick=true
+Because almost every design | Y:LAY plans on a table
+we’re about to see comes | Y:BTD port aerial, moving
+giving containers fewer reasons | Y:STC AGV with a box, moving
+Which brings us to the trucks | C:2 One port instead of several
+For decades, Singapore’s container | pe32001837@2
+P:terminals | P:terminals
+Each one was added | Y:PPA Pasir Panjang aerial
+That worked. But | Y:PPA berth with ships
+it created a problem | Y:PMV line of trucks
+Imagine a container arrives | Y:ONE ship berthing at Pasir Panjang
+on a ship from China | Y:ONE ship bow
+Its connecting ship, heading to | pe3864102@2
+is berthed at Brani, a | pe32547343@2
+That box can’t just | Y:ARM box hanging from the crane
+It has to be loaded | Y:PMV box onto truck
+or sometimes a barge | pe32750410@2
+moved to the other terminal | Y:PMV truck driving
+Back in 2012, Singapore’s | pe34862466@2
+spelled out the cost | pe34862470@2
+Moving containers between terminals | Y:PMV truck with container
+added time, added | Y:PMV truck wheel or cabin
+costs and added congestion | pe32834327@2
+Let’s put some round | Y:PPA yard aerial, blocks
+P:transfers | P:transfers
+Multiply that by thousands | pe36061047@2
+and every transfer means extra | Y:MQC spreader and box
+a trip by road or | Y:PMV truck passing
+another chance for a box | Y:PPA stacks from above
+So Singapore made a decision | pe15999788@2
+Instead of patching the | pe8598739@1
+a new port big enough | Y:BTD wide aerial Tuas
+in one place. | Y:NXT reclaimed land aerial
+When Tuas is finished | Y:BTD long quay from the air
+it’s planned to have 66 | Y:CAI long wharf aerial
+of deep-water wharf | Y:LAS quay wall
+It’s designed to handle | Y:STC cranes in a row
+up to 65 million | Y:GIA cranes and yard
+making it the world’s largest | Y:BTD Tuas from high up
+in a single location if | Y:TWN port map
+And with those terminals consolidated | Y:TWT AGVs passing
+the need for those external | Y:PMV truck, last look
+Boxes will still move | Y:STC AGV in the port
+inside the port, of | Y:TWT AGV and crane
+But the trips between | pe32547624@2
+no longer need to happen | pe37231642@2
+Sometimes the smartest way | Y:PMV truck from the side
+It’s deleting the journey | Y:NXT empty reclaimed ground

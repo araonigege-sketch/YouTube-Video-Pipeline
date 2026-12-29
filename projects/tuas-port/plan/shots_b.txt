@@ -1,0 +1,103 @@
+But to build that single | C:3 Making the ground
+first had to create the land | Y:NXT dredging ship
+Tuas is being built in | Y:LAY reclaimed land aerial
+mostly on reclaimed land | Y:NXT dredger pouring
+To construct much of its | Y:LAY piling
+the engineers used caissons | Y:JTC caisson yard
+giant hollow concrete boxes | Y:CAI caisson from above
+Each one in the first | Y:CAI caisson wall with worker
+ten-storey building and | Y:JTC caisson height
+weighed around 15,000 tonnes | Y:CAI casting concrete
+They were cast nearby | Y:CAI casting yard
+floated out to sea | Y:LAS caisson afloat
+and sunk onto a prepared | Y:LAS caisson lowered
+Lined up side by side | Y:LAS row of caissons aerial
+and form the wharf that | Y:CAI finished wall
+Now, here’s a detail I love | Y:NCH engineers on the site
+Reclaiming land normally takes | pe35650010@2
+So Singapore filled much | Y:NXT reclamation fill
+Mud dredged from the seabed | Y:NXT dredger grab
+Earth dug out of construction | pe31752063@2
+construction projects on land | pe30992042@2
+According to the Maritime | Y:NXT dump trucks
+made up more than half | Y:LAY earth works
+across the first two phases | Y:CAI phase two aerial
+saving more than 2 billion | pe34862468@2
+Material that would normally be | pe16227945@2
+became the ground under | Y:NCH new ground
+Then there’s the shape | Y:BTD aerial of the finger
+P:comb | P:comb
+And the water alongside is deep | pe13939665@2
+designed for water depths of | Y:LAS sea and quay wall
+The whole facility is being | Y:ONE huge ship from above
+even larger container ships | pe19621044@2
+than the ones sailing today | Y:BUN ship beside the quay
+But the land is only the | Y:BTD port from the air at dusk
+The real cleverness is in | Y:TWT AGV close
+Let’s zoom in on one machine | C:4 A crane with two trolleys
+Not because it’s the biggest | Y:STC double-trolley crane, wide
+one very specific trick | Y:STC trolley close
+A conventional ship-to-shore crane | Y:MQC conventional quay crane
+the part that runs along | Y:MQC trolley running on the boom
+carrying the box | Y:MQC view down from the cabin
+It lifts a container off | Y:MQC box off the ship
+carries it back over | Y:MQC over the quay
+onto a vehicle. If | Y:PMV box onto a truck chassis
+If that vehicle isn’t there | Y:MQC crane waiting
+with a container hanging | Y:ARM box hanging
+Tuas uses double-trolley quay | Y:STC double-trolley crane from below
+The first batch arrived in | Y:GIA cranes against the sky
+According to PSA, Singapore’s main | Y:BAC gate aerial
+they have a lifting height | Y:TWT crane from the ground
+and reach 73 metres | Y:BTD boom over a ship
+about 240 feet. Here’s | Y:STC boom from the side
+P:trolley | P:trolley
+It isn’t magic | Y:STC AGV arriving under the crane
+within a time window. | Y:TWT AGV stopping
+Too early and they queue | Y:STC AGVs in a line
+the platform fills up | Y:STC box on the platform
+But that small buffer gives | Y:GIA AGV leaves with a box
+That’s the clever bit | Y:STC crane working, wide
+Stopping one job from | Y:TWT AGVs crossing
+And there are still people | Y:TWT staff walking in the port
+Syed Mohamed Ali joined | Y:TWT Syed Mohamed Ali
+as a manual crane operator | Y:MQC operator in the cabin
+For years, he’d climb partway | Y:MQC ladder or crane leg
+38-metre crane, about 125 | Y:MQC up at the crane
+before taking a lift | Y:MQC cab from outside
+In 2021, he became the first | Y:TWT Syed two
+double-trolley quay crane operator | Y:STC operator at a console
+He went on to oversee | Y:TWT Syed three
+next generation of crane | Y:TWT young operators
+working from an air-conditioned | Y:BTD control room
+Now, here’s the idea that | C:5 The fourth crane problem
+Let’s run a simple | Y:PPA quay cranes in a row
+We’ll assume steady, continuous | Y:MQC steady crane work
+no breakdowns and no | Y:STC crane and AGVs
+You’re running a terminal | Y:BTD Tuas from the sea
+P:neck1 | P:neck1
+So how fast does the | pe30281190@2
+Not at 90 an hour | Y:GIA yard crane slow
+That’s about 33 hours | pe1196530@1
+Now your boss says, let’s buy | pe8963677@2
+P:neck2 | P:neck2
+The new crane adds capacity | Y:BTD cranes standing
+Now try something else | pe8963678@2
+P:neck3 | P:neck3
+And if that ship’s time | pe11336426@2
+those extra hours are | Y:ONE ship at berth from above
+around 16,700 dollars | pe26762535@2
+That’s not a guaranteed cash | pe8964793@2
+economic value of removing | Y:GIA AGV and yard
+That’s the principle Tuas is | Y:BTD Tuas whole port
+as fast as its fastest | Y:STC crane at full speed
+It’s only as fast as | Y:PMV truck waiting
+Singapore applies that thinking | Y:TWN digital map
+PSA works with key customers | Y:TWT planners at screens
+how containers are stowed | pe10391544@2
+so the work can be | Y:BTD control room two
+Quick aside. There’s | pe36061048@2
+hiding behind the ordinary | Y:ARM box door or corner
+If you enjoy discovering | pe35888033@2
+you’ll find plenty more | pe11984114@2
+Subscribe if you’d like | Y:ONE ship sailing
