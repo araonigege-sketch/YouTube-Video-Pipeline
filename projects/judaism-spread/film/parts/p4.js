@@ -14,7 +14,7 @@ S('dating from around',()=>ruler({map:'tun',ll:[2,28,18,42],at:[10.33,36.73],y0:
 S('was at first taken',()=>CL_('petra'));
 S('Its floor looked',()=>A('naro2','.5,.5,1.05 .5,.5,1.3'));
 S('But in the middle',()=>A('naro1','.5,.5,1.05 .5,.40,1.6',{id:1}));
-S('It called the building',()=>A('naro1','.42,.36,1.9 .55,.36,2.3',{sk:1,txt:[word('a holy synagogue','And on either',['Sancta sinagoga'],['“holy synagogue”'],{px:72,x:110,y:760,hold:1})]}));
+S('It called the building',()=>A('naro1','.42,.36,1.9 .55,.36,2.3',{sk:1,txt:[word('a holy synagogue','And on either',['Sancta sinagoga'],['“holy synagogue”'],{px:62,x:110,y:760,hold:1})]}));
 S('And on either side',()=>A('nmen1','.5,.5,1.05 .5,.5,1.35',{txt:[word('was a menorah','The inscription even',['Menorah'],['the seven-branched lamp'],{px:72,x:100,y:180,hold:1})]}));
 S('The inscription even',()=>A('naro2','.6,.4,1.5 .45,.45,1.8',{sk:1}));
 S('a local donor',()=>penword('Julia',{t0:w('a local donor',-.15),p:'papyrus'}),.45);
@@ -37,7 +37,7 @@ S("She's joining a family",()=>CL_('barl2'));
 S('And the Bible clearly',()=>A('ruthn','.5,.5,1.05 .5,.45,1.3'));
 S('Ruth becomes the great',()=>A('durad','.5,.5,1.05 .5,.40,1.35',{txt:[name('King David',"That's why",'King David',['anointed as a boy,','Dura-Europos'],{px:100,x:90,y:230,hold:1})]}));
 S("That's why for centuries",()=>CL_('syn4'));
-S('Jewish teachers pointed',()=>A('schl2','.5,.5,1.05 .5,.42,1.35'),.1);
+S('Jewish teachers pointed',()=>A('abram','.5,.5,1.05 .5,.42,1.35'),.1);
 S('even though her story',()=>CL_('barl3'));
 S('than the formal conversion',()=>A('talse','.5,.5,1.05 .5,.5,1.3'),.2);
 };

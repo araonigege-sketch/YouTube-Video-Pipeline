@@ -35,13 +35,15 @@ def stream(d): return fade(nm(bp(W(d),450,3800)*(.55+.45*slow(d,.05,5))+.5*bp(W(
 def wind(d): return fade(nm(bp(W(d),130,620)*(.25+.75*slow(d,1.1,int(d*77)))),.8,.8)
 def grit(d): x=np.zeros(int(SR*d)); [x.__setitem__(slice(i,i+300),x[i:i+300]+bp(rng.standard_normal(300),800,5000)*rng.random()**2) for i in rng.integers(0,len(x)-300,int(d*60))]; return fade(nm(x+.12*bp(W(d),200,1200)),.2,.4)
 SH=json.load(open(R/'build/shots.json')); cnt={}
-SEA=('beach','seasky','vez1','vez2','vez3'); STR=('reedD','oliv'); FIRE=('bur','burb','kin','heart','enk','leave','diya1','diya2','diyas','candl','can1','can2','m_pass','m_lamps5','m_lamps100','m_lamps567'); WIND=('snow1','snow2','snow3','reedA','reedC','fogc','stars','gst','threshold','m_bridge','tall','indo','seek','seekb')
+SEA=('coas1','coas2','coas3','jhil2','jhill','gboa2','gal1','gal2','dhow1','dhow2','ist3','ist4'); STR=('brook','brook2','rain1'); FIRE=('cand1','cand3','men1','men3','men4','chcan'); WIND=('des1','des2','des3','dune1','cam1','cam3','mou1','mou2','mou3','cloud','sand1','sand2','whea','jer1','barl1','barl2','barl3')
+QUIET=(1364,1432) # the years 1933 to today: voice and one piece of music, nothing else
 def pen(d):
     x=bp(W(d),1800,7500); g=np.interp(T(d),np.arange(int(d/.09)+3)*.09,rng.random(int(d/.09)+3)**1.6); return fade(nm(x*g),.05,.15)
 def clink(): t=T(.5); f=rng.uniform(.96,1.05); return nm(sum(np.sin(2*np.pi*b*f*t)*np.exp(-t*k) for b,k in((3150,18),(4720,24),(6900,34),(8300,45))))
 prev=None
 for x in SH:
     t,d,k=x['a'],x['b']-x['a'],x['kind']; u=[re.sub('[°@+].*$','',str(q)) for q in ([x['use']] if isinstance(x['use'],str) else x['use'])]; c=cnt[k]=cnt.get(k,-1)+1; pan=float(rng.uniform(-.3,.3)); has=lambda S:any(q in S or False for q in u)
+    if QUIET[0]<t<QUIET[1]: prev=u[0] if u else ''; continue
     bed='fire' if has(FIRE) else 'sea' if has(SEA) else 'str' if has(STR) else 'wind' if has(WIND) or k=='pillars' else None
     if bed: put(t-.15,{'fire':crackle,'sea':sea,'str':stream,'wind':wind}[bed](d+.45),{'fire':-27,'sea':-25,'str':-30,'wind':-32}[bed],pan*.6,.1)
     q0=u[0] if u else ''
@@ -69,11 +71,25 @@ def at(p,phr,end=0):
     for i in range(len(L)):
         if L[i:i+len(q)]==q: w=TL['parts'][p-1]; return w[i+len(q)-1][2] if end else w[i][1]
     print('sound: not found',p,phr)
-HK=[(.05,lambda:paper(3.0,.8),-27),(3.3,lambda:paper(4.2,.7),-29),(11.6,lambda:thump(70,.6),-26),(16.6,lambda:shim(2.0,1250),-30),(17.5,lambda:thump(92,.4),-26),(20.0,lambda:shim(1.8,1900),-32),(22.5,lambda:thump(48,.9),-25),(24.7,lambda:paper(4.2,.75),-28),(29.9,boom,-24),(30.1,lambda:grit(2.6),-29),(35.7,lambda:paper(4.0,.75),-28),(41.0,lambda:whoosh(3.0,120,700),-29),(49.0,lambda:shim(3.0,1400),-30)]
-for t,f,g in HK: put(t,f(),g,0,.45)
-for p,ph,dt,f,g,s in [(3,'could devour',-.05,boom,-28,.6),(5,'And many who sleep',-.1,boom,-30,.7),(12,'The researchers studied',-.2,lambda:whoosh(1.8,120,900),-29,.5),(14,'please like',.30,tick,-20,.2),(14,'please like',.32,lambda:shim(1.6,1700),-29,.6),(14,'and subscribe',.15,tick,-19,.2),(14,'and subscribe',.18,lambda:shim(2.4,2093),-28,.7)]:
+def bristle(d): # a stiff brush pushed to and fro over sand
+    x=bp(W(d),900,6800); g=.18+.82*np.abs(np.sin(np.pi*T(d)*1.9+.4))**1.5; return fade(nm(x*g*(.6+.4*slow(d,.03,int(d*31)))),.08,.18)
+def stones(n,d,lo=1900,hi=5200): # n small stones landing within d seconds
+    x=np.zeros(int(SR*(d+.3)))
+    for _ in range(n):
+        i=int(rng.beta(2,2)*d*SR); L=int(SR*.045); q=np.arange(L)/SR; p=(np.sin(2*np.pi*rng.uniform(lo,hi)*q)*.6+bp(rng.standard_normal(L+200),1500,8000)[:L]*.4)*np.exp(-q*rng.uniform(90,190))*rng.random()**1.6; x[i:i+L]+=p
+    return nm(x)
+src=(R/'film/hook.js').read_text(); ST=[(float(a),float(b)) for a,b in re.findall(r'\[(\d+\.\d+),(\d+\.\d+),\d*\.\d+,zig',src[src.index('const ST='):src.index('const lay=')])]+[(85.6,91.6)]
+print('brush strokes in the opening',len(ST)); assert len(ST)>=12
+for a,b in ST: put(a,bristle(b-a),-28,0,.08)
+b0=at(4,'They hit')-.1; z0=at(14,'after everything')-.2
+for a,b in((b0+.1,b0+2.2),(b0+2.3,b0+5.4),(z0,z0+1.5),(z0+1.5,z0+3.4)): put(a,bristle(b-a),-28,0,.08)
+for t,f,g in[(36.4,lambda:grit(3.4),-31),(40.6,lambda:stones(170,2.6),-27),(69.6,lambda:stones(120,2.4),-30),(99.2,lambda:stones(420,2.5),-28),(104.6,lambda:stones(380,2.2),-28),(107.6,lambda:stones(15,.6),-28)]: put(t,f(),g,0,.35)
+def roll(d): x=np.zeros(int(SR*d)+4000); [x.__setitem__(slice(i,i+2400),x[i:i+2400]+tick()[:2400]*rng.uniform(.4,1)) for i in range(0,int(d*SR),int(SR*.085))]; return x
+for p,ph,dt,f,g,sn in [(1,'and do a little',.4,lambda:roll(3.2),-31,.15),(6,'A universal',.9,lambda:thump(88,.4),-25,.3),(6,'membership card',1.0,lambda:paper(.6,.9),-29,.15),(5,'The other has staff',.3,lambda:paper(2.4,1.0),-31,.2),(9,'It amplified it',.1,lambda:shim(2.4,700),-29,.7),
+ (10,'your house',.1,lambda:whoosh(1.0,120,900),-28,.2),(10,'your land',.0,lambda:whoosh(1.0,120,900),-28,.2),(10,'your savings',.0,lambda:whoosh(1.0,120,900),-28,.2),(12,'After one generation',.2,lambda:roll(1.2),-31,.15),(12,'The big one has gained',.2,lambda:roll(1.2),-31,.15),(12,'After three generations',.2,lambda:roll(3.0),-31,.15),
+ (14,'subscribe to the channel',-.75,tick,-20,.2),(14,'subscribe to the channel',-.73,lambda:shim(1.6,1700),-29,.6),(14,'subscribe to the channel',.15,tick,-19,.2),(14,'subscribe to the channel',.18,lambda:shim(2.4,2093),-28,.7)]:
     t=at(p,ph)
-    if t is not None: put(t+dt,f(),g,0,s)
+    if t is not None: put(t+dt,f(),g,0,sn)
 L=SR*3; ir=np.stack([lp(rng.standard_normal(L)*np.exp(-np.arange(L)/SR*2.1),4000) for _ in 'LR'],1); ir/=np.sqrt((ir**2).sum(0))
 for c in(0,1): fx[:,c]+=.5*oaconvolve(wet[:,c],ir[:,c].astype('f4'))[:N]
 np.save(A/'fx.npy',fx); print('effects done, peak',float(np.abs(fx).max()))

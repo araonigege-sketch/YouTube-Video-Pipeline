@@ -9,7 +9,7 @@ S('Some Reform communities',()=>CL_('brook',{txt:[word('Some Reform','also recog
 S('also recognise a child',()=>CL_('baby3'),.1);
 S('under certain conditions',()=>CL_('chal2'),.1);
 S('Family community',()=>RL('hlam2',2.0,'ember'));
-S('continue to play',()=>A('bukhf','.45,.45,1.4 .55,.4,1.7',{sk:1}),.1);
+S('continue to play',()=>A('bukhf','.45,.32,1.2 .5,.28,1.45',{sk:1}),.1);
 S('Now let me flip',()=>model('homes',{cam:[[0,0,2.0,8.2,0,1.4,0],[1,0,1.7,6.8,0,1.4,0]],a:t=>1,b:t=>1,path:[1500,1501]}));
 S('Scholars sometimes distinguish',()=>A('hirsz','.4,.45,1.5 .6,.45,1.7',{sk:1}));
 S('associated with particular',()=>A('durat','.5,.5,1.05 .5,.45,1.35'),.1);

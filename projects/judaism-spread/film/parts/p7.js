@@ -3,7 +3,7 @@ import{common,GC,BC}from'./common.js';
 export default k=>{const{S,w,we,land,scene,line,glow,grade,hook,model,K}=k,{X,W,H,E,pr,mix,ease,cl,rnd}=K,C=common(k),{A,CL_,RL,T,name,word,num,note,quote,doc,two,medal}=C;
 const CM=w('some people grew',.0),F=(cam,o={})=>model('feast',{cam,come:CM,go:9e3,paul:9e3,...o});
 S(null,()=>CL_('gal1'));
-S('Christianity grew out',()=>A('caper','.5,.5,1.05 .5,.45,1.3',{txt:[name('Christianity grew','So how did','Christianity',[],{px:104,x:110,y:200,hold:1})]}));
+S('Christianity grew out',()=>A('capl','.5,.5,1.05 .5,.45,1.3',{txt:[name('Christianity grew','So how did','Christianity',[],{px:104,x:110,y:200,hold:1})]}));
 S('So how did it end',()=>CL_('rome2'));
 S('Back to Paul',()=>hook({clean:1,cam:[[779,-3.0,2.2,6.0,-3.42,0,3.95],[783,-3.45,1.4,5.0,-3.42,0,3.78]]}));
 S('Jesus was Jewish',()=>A('durah','.5,.5,1.05 .5,.45,1.4'),.05);
