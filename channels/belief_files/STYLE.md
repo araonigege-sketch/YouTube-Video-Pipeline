@@ -177,3 +177,11 @@ The owner called episode 6's opening "immaculate", the best the channel has had.
 3. **The viewer is made to wait for a reveal** (a face appearing under sand), and nothing is shown before its word.
 4. **It changes with the story** (the king gains his crown, the sand returns) and comes back for the ending.
 Do not reuse the mosaic, sand or brush: repeat the method with a new object from the next script.
+
+## On-screen text from episode 7 (owner's review of episode 6, 2026-12-29; replaces the ivory cards)
+1. **No more ivory cards** for definitions and context. They now sit in the **lower third on the left**: a thin gold line, the term in engraved gold, its meaning in ivory, on a soft dark corner (`kind:'lower'` in `film/kit.js`). Nothing below y 890, so YouTube's captions stay clear.
+2. **Never the upper left.** Names and other gold texts go to the middle left when that side of the picture is empty (`mid:1`), otherwise to the lower third in a larger size.
+3. No text may touch a face, hands or the thing being talked about: check a still of every text at its fullest.
+4. Unchanged: ruler dates, screenshots of papers, big number moments, quotations.
+5. See an older episode in the new style with `LT='name|name' node tools/stills.mjs ...` (the names listed go middle left). Without it, episode 6 draws exactly as delivered. In episode 7 make it the default.
+Status: the direction is the owner's; the exact look was sent as a sample (`renders/text-before-after.png`, `renders/text-sample.mp4`) and awaits approval.

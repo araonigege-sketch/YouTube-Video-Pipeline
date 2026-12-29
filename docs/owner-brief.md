@@ -63,3 +63,4 @@ Update this file whenever the owner gives new standing instructions.
 
 ## Belief Files, episode 6 (delivered 2026-12-29)
 "Why Didn't Judaism Spread Like Christianity and Islam?", 28:27, `projects/judaism-spread`. Built from episode 5's project; start episode 7 from this one. Lessons are in `channels/belief_files/STYLE.md`.
+Owner's verdict on episode 6: "our best yet in terms of editing quality". One change for later episodes: context texts leave the ivory cards for a clean lower third on the left, and nothing sits in the upper left.
