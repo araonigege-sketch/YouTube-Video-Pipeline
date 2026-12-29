@@ -169,3 +169,11 @@ Keep what episode 2 did (real artefacts, documents and footage that match the st
 5. **Render from a queue** (`tools/queue.sh 3`): sections start as soon as their pictures are in, so the render runs while the last pictures are still arriving.
 6. **Flicker in stock footage counts as stutter.** Time-lapses and auto-exposure clips pulse every few frames; `tools/motion.py` shows it as a run of small jumps in one shot. Replace the clip, and look at a sheet of the whole clip before using it (someone may walk past the lens).
 7. **A name belongs to one picture.** If its fade runs past the cut it lands on the next picture's faces: check the frame just after the cut.
+
+## The hook benchmark (owner, 2026-12-29)
+The owner called episode 6's opening "immaculate", the best the channel has had. Measure every new hook against `projects/judaism-spread/film/hook.js`. Why it worked:
+1. **One object tells the whole story.** A buried mosaic floor holds every character; the brush uncovers each one as the voice names them.
+2. **The object comes from the episode's own evidence** (the synagogue mosaic found under a soldier's garden), so the hook pays off later in the film.
+3. **The viewer is made to wait for a reveal** (a face appearing under sand), and nothing is shown before its word.
+4. **It changes with the story** (the king gains his crown, the sand returns) and comes back for the ending.
+Do not reuse the mosaic, sand or brush: repeat the method with a new object from the next script.
