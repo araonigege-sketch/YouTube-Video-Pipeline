@@ -206,3 +206,5 @@ Update this file whenever the owner gives new standing instructions.
   Jeff Bezos, Eduardo Saverin, John Textor, Gianni Infantino, Lassana Diarra, Anfield, Camp Nou; Amit Bhatia is a drawn card (no usable photo reached).
   Lessons: `move()`/`slide()` take OFFSETS from the item's home, never page positions (two items slid off the page); a newspaper's masthead uses `bench.mast()`
   (sized by width); a music track does not loop, so a section must be shorter than its track; review the MIDDLE of every shot as well as its end.
+  **Delivered 2026-12-30** (33:16, sound 38.5 dB, frame QA 0 flags, no empty stretches), awaiting the owner's view. The owner supplied the National League,
+  Kingdom Holding and Gotham FC logos by hand while Wikimedia was throttling: for one or two missing logos, asking the owner is the quickest way.
