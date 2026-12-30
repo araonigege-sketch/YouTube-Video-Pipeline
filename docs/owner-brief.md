@@ -65,6 +65,6 @@ Update this file whenever the owner gives new standing instructions.
 "Why Didn't Judaism Spread Like Christianity and Islam?", 28:27, `projects/judaism-spread`. Built from episode 5's project; start episode 7 from this one. Lessons are in `channels/belief_files/STYLE.md`.
 Owner's verdict on episode 6: "our best yet in terms of editing quality". One change for later episodes: context texts leave the ivory cards for a clean lower third on the left, and nothing sits in the upper left.
 
-## Belief Files, episode 7 (built 2026-12-30)
+## Belief Files, episode 7 (delivered 2026-12-30)
 "How Did Christianity Conquer the Roman Empire?", 33:12, `projects/christianity-rome`. First episode in the lower-third text style. Built from episode 6's project; start episode 8 from this one.
 Lessons are in `channels/belief_files/STYLE.md`.
