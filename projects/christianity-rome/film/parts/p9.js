@@ -3,7 +3,7 @@ import{common}from'./common.js';
 export default k=>{const{S,w,we,land,cert,K}=k,{E}=K,C=common(k),{A,CL_,RL,RU,name,word,note,quote,two}=C;
 S(null,()=>A('pentp','.5,.5,1.05 .5,.45,1.3'));
 S('Paul wrote something',()=>A('pauld','.5,.22,1.05 .5,.18,1.35'));
-S('in a world built',()=>A('nColsar','.5,.5,1.05 .5,.5,1.35'),.1);
+S('in a world built',()=>A('nToga','.5,.45,1.05 .5,.45,1.3'),.1);
 S('There is neither Jew',()=>A('p46b','.5,.45,1.5 .5,.5,1.65',{dim:.32,txt:[quote('There is neither',we('Christ Jesus',.4),['“There is neither Jew nor Greek,','slave nor free, male nor female,','for you are all one in Christ Jesus.”'],'Galatians 3:28',{px:72,x:200,y:350,sd:0})]}));
 S("Let's be careful",()=>RL('inkw1',1.9,'night'));
 S("Christians didn't abolish",()=>A('collr','.5,.66,1.05 .5,.74,1.5',{txt:[note("Christians didn't",'Their own',['A Roman slave collar with its owner’s tag'])]}));

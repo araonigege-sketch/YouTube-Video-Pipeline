@@ -4,7 +4,7 @@ export default k=>{const{S,w,we,land,paths,K}=k,{E}=K,C=common(k),{A,CL_,RL,RU,Q
 S(null,()=>CL_('foro5'));
 S('And one argument shows',()=>A('curia','.5,.5,1.05 .5,.45,1.25',{txt:[note('And one argument','For centuries',['The Senate House, Rome'])]}));
 S('For centuries the Roman',()=>CL_('foro6'));
-S('dedicated to the goddess',()=>A('nNike','.5,.55,1.1 .5,.48,1.5',{txt:[word('dedicated to','originally','Victory',['the goddess the Romans called Victoria'])]}),.1);
+S('dedicated to the goddess',()=>A('nNike','.5,.55,1.1 .5,.48,1.5',{txt:[word('dedicated to','originally','Victory',['the winged goddess'])]}),.1);
 S('originally installed under',()=>A('nCapr','.5,.55,1.05 .5,.5,1.4'),.1);
 S('The altar had already',()=>RL('altar3',2.2,'indigo'));
 S('and restored under Julian',()=>A('nPalA','.5,.45,1.1 .5,.40,1.6'),.1);
