@@ -562,7 +562,7 @@ In the early 390s, new imperial laws imposed extensive restrictions on tradition
 
 Some temples were closed or destroyed, although the changes were neither immediate nor uniform across the empire.
 
-In 391, in Alexandria, the Serapeum, one of the most famous temples in the ancient world, was destroyed amid religious conflict and with the backing of imperial authority.
+Around 391, in Alexandria, the Serapeum, one of the most famous temples in the ancient world, was destroyed amid religious conflict and with the backing of imperial authority.
 
 The tables had turned.
 
@@ -600,7 +600,7 @@ And a Christian emperor had no business supporting the worship of a goddess that
 
 The request was rejected.
 
-The altar stayed out.
+For now, the altar stayed out.
 
 That little argument captures something enormous.
 

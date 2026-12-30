@@ -1,5 +1,5 @@
 # Episode 7 — How Did Christianity Conquer the Roman Empire?
-Script: `script.md` (owner's Google Doc, word for word). Status: checked 30 Dec 2026, two small wording questions sent to the owner. Start the build from `projects/judaism-spread`; set `LT` to true in `film/kit.js` (approved lower-third text).
+Script: `script.md` (owner's Google Doc, word for word). Status: checked 30 Dec 2026, two small wording changes approved by the owner and made. Start the build from `projects/judaism-spread`; set `LT` to true in `film/kit.js` (approved lower-third text).
 
 ## Fact check (2026-12-30)
 - Bible quotations are word for word Berean Standard Bible (checked on biblehub.com/bsb): Romans 16:1 and 16:5, Galatians 3:28, Matthew 25:35. Gamaliel (Acts 5:34-39) is a paraphrase and fair.
@@ -10,7 +10,7 @@ Script: `script.md` (owner's Google Doc, word for word). Status: checked 30 Dec 
 - Celsus: Origen, Against Celsus 3.55. Julian to Arsacius (letter 22): "impious Galileans ... not only their own poor but ours". Hilarion to Alis: P.Oxy. 4 744, 1 BC. Pliny, Letters 10.33-34 and 10.96-97.
 - Ehrman, The Triumph of Christianity (2018): Christianity may well have succeeded without Constantine's conversion.
 
-## Raised with the owner
+## Raised with the owner (both changes approved 2026-12-30: "For now, the altar stayed out", "Around 391")
 1. "The altar stayed out": the usurper Eugenius is said to have put it back for a short time, 392-394 (Paulinus, Life of Ambrose).
 2. "In 391 ... the Serapeum": historians give 391 or 392.
 

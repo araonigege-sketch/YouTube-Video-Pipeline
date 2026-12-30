@@ -1,0 +1,3 @@
+// node tools/over.mjs : times just after each cut that a card is carried over (for a look at clashes with the next shot)
+import{createRequire}from'node:module';const{chromium}=createRequire('/')('playwright');const b=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']}),p=await b.newPage();await p.goto('http://localhost:8388/index.html?s=.1');await p.evaluate(()=>window.READY);const S=await p.evaluate(()=>window.shots());
+const o=[];for(const s of S)for(const c of s.tx||[])if(c.g&&c.t1>s.b+.35)o.push(Math.min(s.b+.45,(s.b+c.t1)/2).toFixed(2));console.log(o.join(' '));await b.close();
