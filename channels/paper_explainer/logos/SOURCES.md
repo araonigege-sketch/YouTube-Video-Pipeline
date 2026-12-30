@@ -80,3 +80,9 @@ Added for Football Telly ep. 3 (Bundesliga), 2026-12-17:
 | bein.svg | https://www.beinsports.com (official site) |
 | deloitte.svg / fifa.svg / ligue1.svg | same files as in the Serie A and Ligue 1 episodes |
 | wolves, mancity, astonvilla, forest, leicester, spurs, newcastle, bournemouth, brentford, brighton, burnley, palace, everton, fulham, sunderland, westham .png | https://resources.premierleague.com/premierleague25/badges/ (official Premier League site) |
+| nationalleague.png / khc.png / gotham.png | supplied by the channel owner, 2026-12-30 (Enterprise National League; Kingdom Holding; Gotham FC) |
+| tnt.svg | https://commons.wikimedia.org/wiki/File:TNT_Sports_(2023).svg |
+| thetimes.svg | https://commons.wikimedia.org/wiki/File:The_Times_masthead.svg |
+| wsj.svg | https://commons.wikimedia.org/wiki/File:WSJ_Logo.svg |
+| alhilal.svg | https://commons.wikimedia.org/wiki/File:Al_Hilal_SFC_Logo.svg |
+| cbf.svg | Wikimedia, File:Brazilian_Football_Confederation_logo.svg |

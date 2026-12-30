@@ -153,8 +153,8 @@ def lost94(c, sh, t0, t1):
 def insolvent(c, sh, t0, t1):
     bg(sh)
     tn = W(c, "two-thirds", t0)
-    c.item(sh, badge("efl", 110), 640, 180, 1, W(c, "EFL", t0) - .15, "pop")
-    c.item(sh, badge("nationalleague", 110), 1280, 180, 1, W(c, "National League", t0) - .1, "pop")
+    c.item(sh, badge("efl", 190), 660, 220, 1, W(c, "EFL", t0) - .15, "pop")
+    c.item(sh, badge("nationalleague", 190), 1240, 220, 1, W(c, "National League", t0) - .1, "pop")
     for k in range(3):
         x = 480 + k * 480
         c.item(sh, gshield("#C9CFC6", 260), x, 620, 1, None)
