@@ -1,7 +1,7 @@
 // Part 13: the edict of Galerius.
 import{common}from'./common.js';
 export default k=>{const{S,w,we,land,K}=k,{E}=K,C=common(k),{A,CL_,RL,RU,QB,name,word,note,quote}=C;
-S(null,()=>CL_('storm3'));
+S(null,()=>CL_('storm5'));
 S('In the year 311',()=>RU('bith',[27.9,43.1],311,w('Galerius was',-.35),'AD 311',['Galerius is dying'],{px:180}));
 S('And he issued an',()=>A('galh','.5,.5,1.05 .5,.45,1.35'));
 S('In it he complains',()=>A('edict','.5,.5,1.05 .5,.45,1.35',{txt:[note('In it',"It hadn't",['How emperors spoke: an edict of Diocletian, cut in stone'])]}));
