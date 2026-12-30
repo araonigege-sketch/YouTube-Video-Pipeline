@@ -208,3 +208,5 @@ Update this file whenever the owner gives new standing instructions.
   (sized by width); a music track does not loop, so a section must be shorter than its track; review the MIDDLE of every shot as well as its end.
   **Delivered 2026-12-30** (33:16, sound 38.5 dB, frame QA 0 flags, no empty stretches), awaiting the owner's view. The owner supplied the National League,
   Kingdom Holding and Gotham FC logos by hand while Wikimedia was throttling: for one or two missing logos, asking the owner is the quickest way.
+  Films over 400 MiB can't be sent in the chat (this one was 439): make the sending copy with x264 `-preset medium -crf 18 -tune animation`, audio copied
+  (354 MiB, picture 99.4–99.8% the same), and check its size before sending.
