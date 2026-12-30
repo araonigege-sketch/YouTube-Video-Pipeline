@@ -245,7 +245,7 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | abac1 | Cyriac von Czapiewski | https://www.pexels.com/video/close-up-view-of-the-flipping-pages-of-an-old-book-13617608/ |
 | abac2 | João  Pavese | https://www.pexels.com/video/a-close-up-shot-of-a-man-s-hand-putting-seeds-in-a-seedling-tray-4059087/ |
 | abbey1 | Andrew  Mulleady | https://www.pexels.com/video/boyle-abbey-old-ruin-10885108/ |
-| arcc1 | Rafael  Castro | https://www.pexels.com/video/the-roman-colosseum-under-blue-sky-4091251/ |
+| arcc2 | Kelly | https://www.pexels.com/video/the-arch-of-the-arc-of-the-covenant-in-rome-20606532/ |
 | arch1 | davide_giordani | https://pixabay.com/videos/id-149700/ |
 | baby1x | Jake Heinemann | https://www.pexels.com/video/close-up-of-baby-s-hand-holding-finger-29853743/ |
 | basil1 | caelan | https://pixabay.com/videos/id-42473/ |
@@ -293,7 +293,6 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | fog1 | SoulrideJourney | https://pixabay.com/videos/id-386675/ |
 | forest1 | Matthias_Groeneveld | https://pixabay.com/videos/id-382582/ |
 | forest2 | Matthias_Groeneveld | https://pixabay.com/videos/id-189813/ |
-| foro1 | The_Double_A | https://pixabay.com/videos/id-7733/ |
 | foro2 | Florian Delée | https://www.pexels.com/video/roman-forum-timeless-ruins-of-ancient-rome-36579379/ |
 | foro3 | Super Lunar | https://www.pexels.com/video/a-time-lapse-of-the-roman-forum-4840514/ |
 | foro4 | Engin_Akyurt | https://pixabay.com/videos/id-172470/ |
@@ -311,7 +310,6 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | lamp1 | Nancy Zjaba | https://www.pexels.com/video/serene-oil-lamp-flame-in-darkness-32540543/ |
 | lamp2 | eagleedgemedia | https://pixabay.com/videos/id-105828/ |
 | lamp3 | Nancy Zjaba | https://www.pexels.com/video/serene-glowing-oil-lamp-on-dark-background-32540553/ |
-| leath1 | Eleonora Vokueva | https://www.pexels.com/video/traditional-shoemaker-crafting-leather-shoes-37655310/ |
 | lib1 | klimkin | https://pixabay.com/videos/id-818/ |
 | lib2 | Joe_hackney | https://pixabay.com/videos/id-106885/ |
 | lib3 | Attila Pergel | https://www.pexels.com/video/close-up-of-a-male-hand-taking-a-book-from-a-shelf-11769112/ |
@@ -325,10 +323,8 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | page1 | Oliver_GR | https://pixabay.com/videos/id-84005/ |
 | page2 | AttilaPergel | https://pixabay.com/videos/id-111281/ |
 | paper1 | Florian Delée | https://www.pexels.com/video/video-of-an-abandoned-house-13736505/ |
-| papy1 | Liudmyla Honcharova | https://www.pexels.com/video/a-woman-looking-at-books-in-a-library-11968080/ |
 | path1 | adege | https://pixabay.com/videos/id-260395/ |
 | path2 | HVRGND | https://pixabay.com/videos/id-141149/ |
-| path3 | Matthias_Groeneveld | https://pixabay.com/videos/id-282995/ |
 | petsq | Brendon Spring | https://www.pexels.com/video/tourists-at-st-peter-s-square-vatican-city-37302035/ |
 | pews1 | caelan | https://pixabay.com/videos/id-42704/ |
 | pray1x | REGIO-RED-DIGITAL | https://pixabay.com/videos/id-134931/ |
@@ -369,8 +365,8 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | stars4 | Roy S. | https://www.pexels.com/video/time-lapse-of-night-sky-with-stars-and-clouds-10719866/ |
 | storm1 | 19168820 | https://pixabay.com/videos/id-230528/ |
 | storm2 | adege | https://pixabay.com/videos/id-186588/ |
-| storm3 | adege | https://pixabay.com/videos/id-283428/ |
 | storm4 | Aram Pano | https://www.pexels.com/video/time-lapse-of-buildings-in-old-town-9829988/ |
+| storm5 | Major &Wang | https://www.pexels.com/video/dramatic-mountainous-night-sky-with-dark-clouds-38415230/ |
 | street1 | OleksandrPidvalnyi | https://pixabay.com/videos/id-173363/ |
 | sunr1 | Hans | https://pixabay.com/videos/id-7127/ |
 | sunr2 | Kanenori | https://pixabay.com/videos/id-289855/ |
@@ -398,7 +394,6 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | write4 | AttilaPergel | https://pixabay.com/videos/id-99964/ |
 | write5 | mootlak | https://pixabay.com/videos/id-107242/ |
 | write6 | MART  PRODUCTION | https://www.pexels.com/video/a-person-using-a-dip-pen-and-ink-7345063/ |
-| write7 | KoolShooters | https://www.pexels.com/video/writing-a-letter-6980530/ |
 | write8 | MART  PRODUCTION | https://www.pexels.com/video/woman-writing-a-letter-using-pen-and-ink-7345196/ |
 
 ## Music (Kevin MacLeod, incompetech.com, CC BY 4.0)
