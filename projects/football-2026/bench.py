@@ -134,6 +134,15 @@ def badge(name, h=110):
     return rect(-w / 2, -h / 2 - 14, w, h + 28, WHITE, 5, 16) + X.logo(f, 0, 0, hh)
 
 
+def mast(name, w=420):
+    """A newspaper's masthead on a white strip, sized by its width (mastheads are far too wide for badge())."""
+    f = L(name)
+    if f is None:
+        return missing(name)
+    h = w / X._aspect(f)
+    return rect(-w / 2 - 30, -max(h, 40) / 2 - 24, w + 60, max(h, 40) + 48, WHITE, 5, 14) + X.logo(f, 0, 0, h)
+
+
 def ticket(top, w=520, h=240, col=MUSTARD, inner=""):
     return (rect(-w / 2 + 10, -h / 2 + 12, w, h, INK, 0, 18, .13) + rect(-w / 2, -h / 2, w, h, col, 6, 18)
             + f'<line x1="{w / 2 - min(110, w * .24):.0f}" y1="{-h / 2}" x2="{w / 2 - min(110, w * .24):.0f}" y2="{h / 2}" stroke="{INK}" stroke-width="5" stroke-dasharray="14 12"/>'
@@ -680,10 +689,10 @@ def mini_bracket(s=1.0):
     return f'<g transform="scale({s})">{o}<circle r="52" fill="{MUSTARD}" {p.S}/>' + p.football(30) + "</g>"
 
 
-def open_hand(col="#22282C"):
+def open_hand(col="#22282C", sleeve=400):
     """A sleeve and an open hand reaching up from below (origin = middle of the palm)."""
     f = "".join(f'<rect x="{x}" y="{y}" width="25" height="{h}" rx="12" fill="#FBF5E6" {p.S} stroke-width="5"/>' for x, y, h in ((-52, -92, 110), (-26, -112, 130), (0, -108, 126), (26, -84, 102)))
-    return (rect(-52, 100, 104, 400, col, 6, 8) + f + f'<path d="M-52 0 H51 Q56 60 38 86 H-38 Q-54 60 -52 0 Z" fill="#FBF5E6" {p.S}/><path d="M-46 62 Q-90 40 -98 -6 Q-92 -26 -76 -14 Q-68 14 -46 22" fill="#FBF5E6" {p.S} stroke-width="5"/>'
+    return (rect(-52, 100, 104, sleeve, col, 6, 8) + f + f'<path d="M-52 0 H51 Q56 60 38 86 H-38 Q-54 60 -52 0 Z" fill="#FBF5E6" {p.S}/><path d="M-46 62 Q-90 40 -98 -6 Q-92 -26 -76 -14 Q-68 14 -46 22" fill="#FBF5E6" {p.S} stroke-width="5"/>'
             + f'<rect x="-50" y="2" width="99" height="20" fill="#FBF5E6"/>' + rect(-60, 80, 120, 42, WHITE, 6, 8))
 
 
@@ -944,7 +953,9 @@ def sapling(s=1.0):
 
 
 def tree(s=1.0):
-    return f'<g transform="scale({s})">' + rect(-26, -190, 52, 190, DARKWOOD, 5) + f'<circle cx="-90" cy="-250" r="105" fill="{MONEY}" {p.S}/><circle cx="90" cy="-250" r="105" fill="{MONEY}" {p.S}/><circle cy="-360" r="130" fill="{MONEY}" {p.S}/>' + rect(-60, -300, 120, 80, MONEY, 0) + "</g>"
+    crown = [(-90, -250, 105), (90, -250, 105), (0, -360, 130)]       # outline first, then the green: one clean silhouette
+    return (f'<g transform="scale({s})">' + rect(-26, -190, 52, 190, DARKWOOD, 5) + "".join(f'<circle cx="{x}" cy="{y}" r="{r + 4}" fill="{INK}"/>' for x, y, r in crown)
+            + "".join(f'<circle cx="{x}" cy="{y}" r="{r - 1}" fill="{MONEY}"/>' for x, y, r in crown) + "</g>")
 
 
 def cloche(s=1.0):

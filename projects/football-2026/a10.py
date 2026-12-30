@@ -75,7 +75,7 @@ def not_a_sign(c, sh, t0, t1):
 # "And according to The Wall Street Journal, it forecast around $6.3 billion in group revenue for 2026,"
 def forecast(c, sh, t0, t1):
     bg(sh)
-    c.item(sh, badge("wsj", 90), 960, 180, 1, None)
+    c.item(sh, mast("wsj", 520), 960, 180, 1, None)
     tn = W(c, "$6.3", t0)
     c.item(sh, bundle(11, 420, "$"), 960, 900, 1, tn - .7, "up")
     pen(c, sh, tn - .15, "$6.3 billion", 960, 440, 180, INK, sfx="scribble")

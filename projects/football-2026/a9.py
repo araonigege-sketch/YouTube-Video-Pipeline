@@ -242,7 +242,7 @@ def every_risk(c, sh, t0, t1):
     c.item(sh, rect(-280, -165, 560, 330, BLACK, 6, 8) + f'<circle r="56" fill="none" stroke="{WHITE}" stroke-width="13" stroke-dasharray="250 110"/>', 1240, 400, 1, tr, "fade")
     for q in range(4):
         i = c.item(sh, person_bg(0, 0, 1.05, GCOLS[q], SKINS[q], ("#22282C", "#5A4632", "#8A6A3A", "#22282C")[q]), 990 + q * 170, 900, 1, None)
-        slide(c, i, tc - 1.2 + q * .25, 1.0, 0, 0, 900, 0)
+        slide(c, i, tc - 1.3 + q * .22, 1.0, 0, 0, 1180, 0)
 
 
 # "Selling to a broadcaster swaps some of that control for something French football badly needed."

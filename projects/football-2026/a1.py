@@ -89,9 +89,9 @@ def commercial(c, sh, t0, t1):
     bg(sh, "sky")
     ti = W(c, "including", t0 - 4)
     c.item(sh, tower_block(logo("fifa", 0, 0, 84)), 620, 890, 1, None)
-    for k, (s_, w) in enumerate(((telly(230, 140), "commercial"), (ticket("", 230, 116), "side"), (shirt(SKY, "", .72), "tournaments,"))):
-        c.item(sh, s_, 1130 + k * 260, 400, 1, W(c, w, t0 - 4) - .1, "pop")
-    c.item(sh, wcup(1.6), 1390, 890, 1, ti + .1, "drop")
+    for k, (s_, w) in enumerate(((telly(230, 140), "commercial"), (ticket("", 220, 112), "side"), (shirt(SKY, "", .72), "tournaments,"))):
+        c.item(sh, s_, 1120 + k * 285, 330, 1, W(c, w, t0 - 4) - .1, "pop")
+    c.item(sh, wcup(1.5), 1405, 890, 1, ti + .1, "drop")
 
 
 # "The proposal didn’t survive the week."
@@ -126,10 +126,10 @@ def bezos(c, sh, t0, t1):
 def two_bn(c, sh, t0, t1):
     bg(sh)
     tm = W(c, "minority", t0)
-    c.item(sh, crest("liverpool", 330), 480, 470, 1, None)
-    a = char(c, sh, 1500, 1000, 1.4, INV, -1, "rest", "smile", t0, t1, 6)
-    pen(c, sh, W(c, "£2", t0) - .1, "£2 billion", 960, 440, 150, INK, sfx="scribble")
-    k = c.item(sh, cert("SHARES", 300, 200), 1330, 740, 1, None)
+    c.item(sh, crest("liverpool", 330), 400, 450, 1, None)
+    a = char(c, sh, 1620, 1000, 1.4, INV, -1, "rest", "smile", t0, t1, 6)
+    pen(c, sh, W(c, "£2", t0) - .1, "£2 billion", 960, 400, 150, INK, sfx="scribble")
+    k = c.item(sh, cert("SHARES", 300, 200), 1450, 740, 1, None)
     slide(c, k, tm - .1, .8, -850, 0, 0, 0)
     a.pose(tm + .5, "hold").feel(tm + .5, "happy")
 
@@ -149,6 +149,7 @@ def botafogo_falls(c, sh, t0, t1):
 # "And in Switzerland, a newly promoted club" / "won the first league title in its 128-year history,"
 def thun_title(c, sh, t0, t1):
     lake(sh)
+    sh.add(f'<path d="M-40 1000 Q300 930 700 940 Q1060 950 1240 1090 H-40 Z" fill="#8FB57F" {p.S} stroke-width="4"/>')
     tw = W(c, "won the first", t0 - 3)
     c.item(sh, crest("thun", 250), 480, 330, 1, None)
     a = player(c, sh, "thn", 760, 1040, 1.3, 0, "rest", "smile", 9, 1, t0, t1, 5)
@@ -163,14 +164,14 @@ def winning_bill(c, sh, t0, t1):
     bg(sh, "wall")
     te = W(c, "expensive", t0)
     c.item(sh, Y.trophy("big"), 960, 640, 1.7, None)
-    c.item(sh, receipt(1.25, 9), 960 + 330, 210, 1, te - .4, "down")
+    c.item(sh, receipt(1.25, 9), 960 + 400, 210, 1, te - .4, "down")
     c.item(sh, crest("thun", 150), 960, 860, 1, None)
 
 
 # "Football was breaking commercial records almost everywhere."
 def records(c, sh, t0, t1):
     g = world_map(c, sh, {"United Kingdom": UK_FILL, "Spain": MUSTARD, "France": "#8FB3D9", "Brazil": "#A9CBA0", "United States of America": "#D9A79C", "Saudi Arabia": "#A9CBA0", "Switzerland": "#D98A7C"})
-    for k, n in enumerate(("new_york", "london", "madrid", "riyadh", "sao", "singapore", "sydney")):
+    for k, n in enumerate(("new_york", "london", "madrid", "riyadh", "sao", "singapore")):
         x, y = g["points"][n]
         c.item(sh, bundle(3, 96), x, y + 12, 1, None if k == 0 else t0 + .15 + k * .36, "pop")
 
@@ -223,7 +224,7 @@ def buying_in(c, sh, t0, t1):
 # "and why selling it on television proved so hard," / "from Paris to Rio."
 def paris_rio(c, sh, t0, t1):
     CITY["rio"] = (-43.2, -22.9)
-    g = world_map(c, sh, {"France": "#8FB3D9", "Brazil": "#A9CBA0"}, [("paris", "rio")], ((-92, 66), (52, -44)))
+    g = world_map(c, sh, {"France": "#8FB3D9", "Brazil": "#A9CBA0"}, [("paris", "rio")], ((-92, 74), (52, -44)))
     tp = W(c, "Paris", t0 - 4)
     x, y = g["points"]["paris"]
     c.item(sh, telly(210, 124), x + 10, y - 110, 1, None)
@@ -231,7 +232,7 @@ def paris_rio(c, sh, t0, t1):
     q = g["points"]["rio"]
     c.item(sh, telly(210, 124), q[0] + 190, q[1] - 40, 1, W(c, "Rio.", t0 - 4) - .1, "pop")
     printed(c, sh, tp - .1, "PARIS", x + 230, y - 20, 44)
-    printed(c, sh, W(c, "Rio.", t0 - 4), "RIO", q[0] + 190, q[1] + 110, 44)
+    printed(c, sh, W(c, "Rio.", t0 - 4), "RIO", q[0] + 190, q[1] + 128, 44)
 
 
 # "We’ll look at the rules racing to keep up,"
@@ -258,10 +259,10 @@ def tagged(c, sh, t0, t1):
     bg(sh)
     te = W(c, "expensive.", t0)
     for k, n in enumerate(("botafogo", "thun")):
-        x = 620 + k * 680
+        x = 540 + k * 740
         c.item(sh, Y.trophy("big"), x, 720, 1.35, None)
         c.item(sh, crest(n, 150), x, 850, 1, None)
-        c.item(sh, receipt(1.0, 11), x + 250, 170, 1, te - .5 + k * .25, "down")
+        c.item(sh, receipt(1.0, 11), x + 320, 170, 1, te - .5 + k * .25, "down")
 
 
 # "And we’ll come back to that abandoned FIFA deal,"

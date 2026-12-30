@@ -127,15 +127,15 @@ def approved37(c, sh, t0, t1):
     t3 = W(c, "$3.7", t0)
     c.item(sh, book("SOLIDARITY PROGRAMME", 540, 700, FIFA_BLUE, f'<g transform="translate(16 -110)">{rect(-150, -70, 300, 140, WHITE, 0, 10)}{logo("fifa", 0, 0, 90)}</g>'), 520, 540, 1, None, rot=-3)
     c.item(sh, stamp("APPROVED", "#7FBF6A", 60), 520, 610, 1, W(c, "approved", t0) - .1, "stamp", rot=-8)
-    pen(c, sh, t3 - .15, "$3.7 billion", 1350, 560, 190, CREAM, sfx="scribble")
+    pen(c, sh, t3 - .15, "$3.7 billion", 1340, 560, 168, CREAM, sfx="scribble")
 
 
 # "paid for out of FIFA’s own surplus."
 def own_surplus(c, sh, t0, t1):
     bg(sh, "wall")
-    c.item(sh, safe_box(1.3), 620, 660, 1, None)
-    c.item(sh, badge("fifa", 100), 620, 130, 1, None)
-    coins_fly(c, sh, t0 + .4, 820, 560, 1330, 700, 9, .16, .7, 30, -160, "$")
+    c.item(sh, safe_box(1.3), 620, 990, 1, None)
+    c.item(sh, badge("fifa", 100), 620, 420, 1, None)
+    coins_fly(c, sh, t0 + .4, 820, 760, 1330, 800, 9, .16, .7, 30, -160, "$")
     c.item(sh, bundle(12, 330, "$"), 1400, 960, 1, W(c, "surplus.", t0) - .5, "up")
 
 
@@ -150,11 +150,11 @@ def ratified(c, sh, t0, t1):
 
 # "Together with its regular development programme, each of FIFA’s 211 member associations" / "can now receive up to $25 million from 2027 to 2030,"
 def each_member(c, sh, t0, t1):
-    g = world_map(c, sh, {"Brazil": "#D9A79C"}, box=((-120, 58), (150, -38)))
+    g = world_map(c, sh, {"Fiji": LAND}, box=((-120, 58), (150, -38)))
     t2 = W(c, "211", t0)
     import random
     r = random.Random(4)
-    pts = [g["points"][n] for n in ("lagos", "sao", "tokyo", "mumbai", "la", "cape", "london", "madrid", "new_york", "dubai", "shanghai", "jakarta", "sydney", "rome", "florida", "lisbon", "copenhagen", "vienna")]
+    pts = [g["points"][n] for n in ("lagos", "sao", "tokyo", "mumbai", "la", "cape", "london", "madrid", "new_york", "dubai", "shanghai", "jakarta", "rome", "florida", "lisbon", "copenhagen", "vienna")]
     for k, (x, y) in enumerate(pts):
         c.item(sh, coin(26, "$"), x, y, 1, None if k == 0 else t0 + .2 + k * .14, "pop", sfx=None)
     printed(c, sh, t2 - .1, "211 MEMBERS", 960, 940, 62, "card")

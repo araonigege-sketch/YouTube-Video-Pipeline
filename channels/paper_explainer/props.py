@@ -64,7 +64,7 @@ def calendar(top="2025", big="", w=260, h=250, tab=BRICK):
             f'<path d="M{-w / 2} {-h / 2 + 22} q0 -22 22 -22 h{w - 44} q22 0 22 22 v52 h{-w} z" fill="{tab}" {S}/>'
             + "".join(f'<rect x="{x - 7}" y="{-h / 2 - 22}" width="14" height="40" rx="7" fill="{INK}"/>' for x in (-w / 4, w / 4))
             + _t(top, 0, -h / 2 + 58, min(44, (w - 36) / (0.72 * max(1, len(top)))), CREAM)      # text fits the card
-            + (_t(big, 0, h / 2 - 50, min(110 if len(big) <= 3 else 84, (w - 36) / (0.66 * max(1, len(big))))) if big else ""))
+            + (_t(big, 0, h / 2 - 50, min(110 if len(big) <= 3 and big.isdigit() else 84, (w - 44) / (0.66 * max(1, len(big)) + .12 * sum(q in "MWR" for q in big)))) if big else ""))
 
 
 def pin(color=BRICK, s=1.0):

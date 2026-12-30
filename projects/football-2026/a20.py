@@ -140,16 +140,16 @@ def more_courts(c, sh, t0, t1):
     bg(sh, "sky")
     tc = W(c, "cranes,", t0)
     c.item(sh, court(1.0), 480, 890, 1, None)
-    c.item(sh, stad(620, RED), 1300, 890, 1, t0 + .7, "up")
-    c.item(sh, PL.crane(1770, 890, 700, -1), 0, 0, 1, tc - .5, "up")
+    c.item(sh, stad(560, RED), 1230, 890, 1, t0 + .7, "up")
+    c.item(sh, PL.crane(1690, 890, 660, -1), 0, 0, 1, tc - .5, "up")
 
 
 def worth20(c, sh, t0, t1):
     bg(sh, "wall")
     a = char(c, sh, 520, 1000, 1.4, INV3, 1, "rest", "flat", t0, t1, 3)
     a.pose(t0 + .6, "think")
-    c.item(sh, gshield(RED, 280), 1260, 430, 1, None)
-    pen(c, sh, W(c, "twenty", t0) - .3, "in 20 years?", 1260, 790, 150, INK, sfx="scribble")
+    c.item(sh, gshield(RED, 260), 1260, 380, 1, None)
+    pen(c, sh, W(c, "twenty", t0) - .3, "in 20 years?", 1260, 730, 150, INK, sfx="scribble")
 
 
 # "But whether it’s 80,000 people watching a World Cup final in New Jersey"
@@ -167,7 +167,7 @@ def swiss_town(c, sh, t0, t1):
     for k, x in enumerate((360, 640, 920)):
         a = thun_player(c, sh, x, 1030, 1.05, "rest", "smile", (9, 10, 4)[k], k, t0, t1, 3 + k)
         a.pose(tc + k * .12, "celebrate").feel(tc + k * .12, "happy")
-    c.item(sh, cup(.7), 500, 1010, 1, tc - .1, "pop")
+    c.item(sh, cup(.48), 500, 1005, 1, tc - .1, "pop")
     c.item(sh, badge("thun", 130), 300, 210, 1, t0 + .2, "pop")
 
 

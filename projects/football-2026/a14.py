@@ -78,7 +78,7 @@ def uefa70(c, sh, t0, t1):
     bg(sh, "wall")
     c.item(sh, gauge(.70), 960, 800, 1, None)
     c.item(sh, badge("uefa", 110), 960, 170, 1, t0 + .05, "pop")
-    pen(c, sh, W(c, "70%,", t0) - .15, "70%", 960, 990, 190, INK, sfx="scribble")
+    pen(c, sh, W(c, "70%,", t0) - .45, "70%", 960, 990, 190, INK, sfx="scribble")
 
 
 def uefa_excluded(c, sh, t0, t1):
@@ -128,7 +128,7 @@ def licences(c, sh, t0, t1):
 def report(c, sh, t0, t1):
     bg(sh, "desk")
     c.item(sh, book("STATE OF THE GAME", 600, 780, "#2F5B4A", f'<g transform="translate(16 -120)">{p.football(110)}</g>'), 960, 540, 1, t0, "up", rot=-2)
-    c.item(sh, stamp("DRAFT", RED, 66), 1190, 250, 1, W(c, "draft", t0) - .05, "stamp", rot=8)
+    c.item(sh, stamp("DRAFT", "#F4C95D", 62), 976, 640, 1, W(c, "draft", t0) - .05, "stamp", rot=8)
 
 
 # "English football generated more than £9 billion in revenue, yet 94% of clubs in those five divisions lost money."

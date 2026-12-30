@@ -123,10 +123,10 @@ def two_blocs(c, sh, t0, t1):
 def who_home(c, sh, t0, t1):
     PL.pitch(sh, False, "", INK2, .8, seed=7)
     th = W(c, "at home.", t0)
-    a = player(c, sh, "plain", 620, 1000, 1.35, 1, "rest", "flat", 10, 1, t0, t1, 1, shirt="#C8202F")
-    b = player(c, sh, "plain", 1300, 1000, 1.35, -1, "rest", "flat", 9, 2, t0, t1, 2, shirt="#1F7A4A")
+    a = player(c, sh, "plain", 620, 1000, 1.35, 1, "rest", "flat", 10, 1, t0, t1, 1, shirt="#C8202F", socks="#C8202F")
+    b = player(c, sh, "plain", 1300, 1000, 1.35, -1, "rest", "flat", 9, 2, t0, t1, 2, shirt="#1F7A4A", socks="#1F7A4A")
     c.item(sh, p.football(44), 960, 960, 1, None)
-    i = c.item(sh, telly(260, 150), 620, 250, 1, t0 + .4, "pop")
+    i = c.item(sh, telly(260, 150), 620, 185, 1, t0 + .4, "pop")
     slide(c, i, th - .6, .7, 0, 0, 680, 0)
 
 

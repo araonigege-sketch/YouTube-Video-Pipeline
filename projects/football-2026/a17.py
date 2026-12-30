@@ -61,7 +61,7 @@ def eur700(c, sh, t0, t1):
 def not_bank(c, sh, t0, t1):
     split_floor(sh)
     c.item(sh, bank_front(.95, "BANK"), 480, 860, 1, None)
-    c.item(sh, cross(120), 700, 330, 1, W(c, "bank,", t0) - .1, "pop")
+    c.item(sh, cross(120), 690, 440, 1, W(c, "bank,", t0) - .1, "pop")
     t2 = W(c, "and it", t0)
     c.item(sh, calendar("", "1 YEAR", 1.7), 1440, 620, 1, t2 - .1, "drop")
     c.item(sh, cross(120), 1690, 360, 1, W(c, "a year.", t0), "pop")

@@ -10,9 +10,9 @@ def owner_paid(c, sh, t0, t1):
     b = char(c, sh, 1500, 1000, 1.4, OWNER, -1, "rest", "smile", t0, t1, 5)
     a.pose(t0 + .1, "present")
     s = c.item(sh, sack("£", 1.0), 700, 1000, 1, None)
-    move(c, s, t0 + .5, .9, 700, 1000, 1240, 1000)
-    k = c.item(sh, cert("SHARES", 320, 220), 1240, 420, 1, None)
-    move(c, k, W(c, "shares", t0) - .4, .8, 1240, 420, 690, 420)
+    move(c, s, t0 + .5, .9, 0, 0, 540, 0)
+    k = c.item(sh, cert("SHARES", 320, 220), 1190, 420, 1, None)
+    move(c, k, W(c, "shares", t0) - .4, .8, 0, 0, -460, 0)
     b.feel(t0 + 1.4, "happy")
 
 
@@ -21,7 +21,7 @@ def five_leagues(c, sh, t0, t1):
     bg(sh, "wall")
     c.item(sh, calendar("SEASON", "2025–26", 1.35), 960, 330, 1, None)
     for k, n in enumerate(("premierleague", "laliga", "bundesliga", "seriea", "ligue1")):
-        c.item(sh, badge(n, 150), 300 + k * 330, 800, 1, t0 + .35 + k * .28, "pop")
+        c.item(sh, badge(n, 150), (330, 720, 1050, 1340, 1610)[k], 800, 1, t0 + .35 + k * .28, "pop")
 
 
 # "Nor is the money only chasing giants."
@@ -31,7 +31,7 @@ def not_giants(c, sh, t0, t1):
     c.item(sh, gshield(GCOLS[0], 420), 640, 640, 1, None)
     c.item(sh, gshield(GCOLS[1], 110), 1340, 830, 1, None)
     m = c.item(sh, magnifier(1.5), 700, 560, 1, None)
-    move(c, m, t0 + 1.0, .9, 700, 560, 1360, 800)
+    move(c, m, t0 + 1.0, .9, 0, 0, 640, 240)
 
 
 # "For the twenty twenty-six to twenty-seven season,"
@@ -44,7 +44,7 @@ def season27(c, sh, t0, t1):
 # "And according to The Wall Street Journal,"
 def wsj_says(c, sh, t0, t1):
     bg(sh, "desk")
-    masthead = f'<g transform="translate(0 -290)">{logo("wsj", 0, 0, 96)}</g>' if L("wsj") else T("THE WALL STREET JOURNAL", 0, -280, 44, INK)
+    masthead = f'<g transform="translate(0 -290)">{logo("wsj", 0, 0, 600 / X._aspect(L("wsj")))}</g>' if L("wsj") else T("THE WALL STREET JOURNAL", 0, -280, 44, INK)
     lines = "".join(rect(-300 + (k % 2) * 310, -20 + k // 2 * 56, 290, 10, "#C9CFC6", 0, 5) for k in range(12))
     c.item(sh, rect(-350, -390, 700, 780, WHITE, 5, 4) + masthead + rect(-300, -215, 600, 8, INK, 0) + rect(-300, -180, 600, 130, "#DDE2DA", 0, 4) + lines, 960, 560, 1, None, rot=-2)
     c.item(sh, badge("mls", 110), 960, 465, 1, t0 + .9, "pop")
@@ -99,7 +99,7 @@ def deal2024(c, sh, t0, t1):
     bg(sh, "desk")
     c.item(sh, big_sheet(560, 740, 7, "CONTRACT"), 640, 550, 1, None, rot=-3)
     c.item(sh, badge("nike", 130), 1330, 360, 1, None)
-    c.item(sh, calendar("", "2024", 1.3), 1330, 720, 1, W(c, "2024", t0) - .3, "drop")
+    c.item(sh, calendar("", "2024", 1.3), 1330, 720, 1, t0 + .3, "pop")
 
 
 # "And FIFA increased its financial distribution"

@@ -82,7 +82,7 @@ def consortium(c, sh, t0, t1):
     for k, (key, nm, t) in enumerate((("bhatia", "Amit Bhatia", t0), ("bezos", "Jeff Bezos", tb - .15), ("saverin", "Eduardo Saverin", ts + .2))):
         if key == "bhatia" and not PH("bhatia"):
             c.item(sh, person_card(INV3), 420, 490, 1, t0, "pop", rot=-3)
-            printed(c, sh, ta, "AMIT BHATIA", 420, 830, 44)
+            printed(c, sh, ta, "AMIT BHATIA", 424, 724, 36, "plain")
         else:
             pic(c, sh, t, key, nm, 420 + k * 540, 490, 440, 560, (-3, 2, -2)[k])
 

@@ -59,7 +59,7 @@ def champions(c, sh, t0, t1):
     c.item(sh, cup(1.6), 960, 960, 1, t0 + .4, "drop")
     a.pose(t0 + .7, "celebrate").feel(t0 + .7, "happy")
     b.pose(t0 + .9, "celebrate").feel(t0 + .9, "happy")
-    pen(c, sh, tf - .15, "first in 128 years", 960, 230, 150, INK, sfx="scribble")
+    pen(c, sh, tf - .15, "first in 128 years", 960, 226, 138, INK, sfx="scribble")
 
 
 # "It was the first time a newly promoted side had won the Swiss title since 1952."
@@ -90,7 +90,7 @@ def grandchildren(c, sh, t0, t1):
 
 
 def framed_cup():
-    return PL.framed(960, 250, 340, 300, f'<g transform="translate(0 100)">{cup(.95)}</g>')
+    return PL.framed(960, 250, 340, 300, f'<g transform="translate(0 92)">{cup(.78)}</g>')
 
 
 # "But the title race had a cost."
@@ -265,6 +265,7 @@ def glory_gone(c, sh, t0, t1):
     split_floor(sh)
     td = W(c, "disappear", t0)
     c.item(sh, badge("botafogo", 150), 480, 210, 1, None)
+    sh.add(f'<g transform="translate(480 860)" opacity=".16">{cup(1.7)}</g>')
     k = c.item(sh, cup(1.7), 480, 860, 1, None)
     c.item(sh, badge("thun", 150), 1440, 210, 1, None)
     c.hide(k, td - .2, .6)
@@ -275,6 +276,7 @@ def glory_gone(c, sh, t0, t1):
 def winning_cost(c, sh, t0, t1):
     split_floor(sh)
     tc = W(c, "cost.", t0)
+    sh.add(f'<g transform="translate(480 860)" opacity=".16">{cup(1.7)}</g>')
     c.item(sh, badge("botafogo", 150), 480, 210, 1, None)
     c.item(sh, badge("thun", 150), 1440, 210, 1, None)
     c.item(sh, cup(1.7), 1440, 860, 1, None)

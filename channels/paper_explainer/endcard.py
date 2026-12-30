@@ -13,7 +13,7 @@ def _thumb():
 
 
 def like_subscribe(c, sh, t0, t1):
-    host = Char(c, 520, 940, 1.25, face=1, hair="quiff", glasses=True, shirt=MUSTARD, collar=INK, pose="rest", mouth="grin")
+    host = Char(c, 520, 940, 1.25, face=1, hair="quiff", glasses=True, shirt=MUSTARD, collar=INK, legwear="trousers", legwear_color="#9C7B57", shoes="shoes", shoe_color="#6B4A2E", pose="rest", mouth="grin")
     sh.add(host.svg())
     host.enter(t0 + 0.05, "left", 0.5)
     host.pose(t0 + 0.45, "wave", 0.3).wave(t0 + 0.75, 3)

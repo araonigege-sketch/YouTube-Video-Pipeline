@@ -115,8 +115,8 @@ def around_rules(c, sh, t0, t1):
     bg(sh)
     ta = W(c, "around", t0)
     c.item(sh, book("THE RULES", 400, 520, "#22385E"), 960, 560, 1, None)
-    k = c.item(sh, gshield(B, 150), 330, 640, 1, None)
     stroke(c, sh, t0 + .3, "M420 640 C480 60 1400 60 1490 640", 1.3, RED, 14, 1900)
+    k = c.item(sh, gshield(B, 150), 330, 640, 1, None)
     c.tween(k, t0 + .5, .6, "translate(0 0)", "translate(630 -435)", "power1.in")
     c.tween(k, t0 + 1.1, .6, "translate(630 -435)", "translate(1240 0)", "power1.out")
 

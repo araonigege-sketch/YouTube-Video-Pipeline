@@ -19,7 +19,7 @@ def apollo(c, sh, t0, t1):
     c.item(sh, badge("atletico", 330), 1240, 470, 1, None)
     printed(c, sh, t0 + .5, "APOLLO SPORTS CAPITAL", 1240, 800, 48)
     a.pose(tm, "present")
-    c.item(sh, calendar("", "MAR", .9), 1680, 200, 1, W(c, "March,", t0) - .1, "drop")
+    c.item(sh, calendar("MARCH", "2026", .95), 1680, 200, 1, W(c, "March,", t0) - .1, "drop")
 
 
 # "shareholders also approved up to €100 million in additional capital" / "for the club’s teams and infrastructure."

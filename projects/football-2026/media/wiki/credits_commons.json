@@ -1,0 +1,56 @@
+{
+ "Ferran Torres, France v Spain, 14 July 2026": {
+  "key": "ferran",
+  "artist": "Bryan Berlin / WikiPortraits",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/Category:Ferran_Torres"
+ },
+ "Eduardo Saverin, 2012 (background extended above the head)": {
+  "key": "saverin",
+  "artist": "Gravesv38",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Eduardo_Saverin_CHINICT.JPG"
+ },
+ "Gianni Infantino at the WTO": {
+  "key": "infantino",
+  "artist": "World Trade Organization",
+  "license": "CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/world_trade_organization/52390072976/"
+ },
+ "Jeff Bezos": {
+  "key": "bezos",
+  "artist": "Steve Jurvetson",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/jurvetson/5129303018/"
+ },
+ "Lassana Diarra": {
+  "key": "diarra",
+  "artist": "Ben Sutherland",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/bensutherland/22492923343/"
+ },
+ "Anfield": {
+  "key": "anfield",
+  "artist": "Ruaraidh Gillies",
+  "license": "CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/ruaraidhg/29676137824/"
+ },
+ "World Cup final, MetLife Stadium, 19 July 2026": {
+  "key": "metlife_final",
+  "artist": "The White House",
+  "license": "US Government work",
+  "page": "https://www.flickr.com/photos/whitehouse/55407397048/"
+ },
+ "World Cup crowd, 2026": {
+  "key": "wcfull",
+  "artist": "The White House",
+  "license": "US Government work",
+  "page": "https://www.flickr.com/photos/whitehouse/55407396708/"
+ },
+ "Spain lift the trophy, 19 July 2026": {
+  "key": "spaintrophy",
+  "artist": "The White House",
+  "license": "US Government work",
+  "page": "https://www.flickr.com/photos/whitehouse/55407670600/"
+ }
+}

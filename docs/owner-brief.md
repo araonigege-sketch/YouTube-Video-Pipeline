@@ -197,3 +197,12 @@ Update this file whenever the owner gives new standing instructions.
   **Owner's note (2026-12-28): nothing to change in this film**, but remember for continuity: an amount on the channel's cheque is always written by the
   CineCode pencil, in the upper box. Ep. 9 broke this twice (the opening cheque: empty box, sum pencilled below it; the last scene, 16:04: £117 MILLION
   printed on the AMOUNT line, box empty). Rule: item 15 of `channels/paper_explainer/STYLE.md`.
+- **Subscribe moments show the channel's name (owner, 2026-12-30):** whenever the narrator says "subscribe to Football Telly", the words FOOTBALL TELLY
+  are on screen together with the SUBSCRIBE button. The shared end card (`endcard.py`) now carries the name too.
+- **The channel's cheque, both places (owner, 2026-12-30):** the pencil writes the figure in the upper box as it is said, then the same amount in words goes on
+  the AMOUNT line. "That's the standard practice." `bench.cheque(..., write_t=…, words="…")` does both.
+- **Ep. 10, "2026 Was a Crazy Year for the Business of Football" (`projects/football-2026`, started 2026-12-30).** Joe stays for now; a new voice comes in the
+  New Year. 478 shots, about 55 pencil writings (one every 36 s), 250 printed texts, 22 maps. Real photos: Ferran Torres, Spain's trophy lift, MetLife Stadium,
+  Jeff Bezos, Eduardo Saverin, John Textor, Gianni Infantino, Lassana Diarra, Anfield, Camp Nou; Amit Bhatia is a drawn card (no usable photo reached).
+  Lessons: `move()`/`slide()` take OFFSETS from the item's home, never page positions (two items slid off the page); a newspaper's masthead uses `bench.mast()`
+  (sized by width); a music track does not loop, so a section must be shorter than its track; review the MIDDLE of every shot as well as its end.

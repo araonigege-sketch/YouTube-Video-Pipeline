@@ -142,7 +142,7 @@ def argues(c, sh, t0, t1):
     printed(c, sh, to, "OWNER", 420, 400, 46)
     c.item(sh, cross(76), 590, 400, 1, to + .3, "pop")
     c.item(sh, gov_building(flag_uae(150, 100)), 1450, 1000, 1, tg - .3, "up")
-    coins_fly(c, sh, tg + .3, 1380, 660, 1070, 380, 7, .16, .6, 26, -60, "£")
+    coins_fly(c, sh, tg + .2, 1380, 660, 1070, 380, 4, .13, .55, 26, -60, "£")
 
 
 # "as part of a strategy to promote tourism and investment, and that this was permitted under the rules."
@@ -165,7 +165,7 @@ def appeal(c, sh, t0, t1):
     bg(sh, "wall")
     ts = (W(c, "1 October,", t0), W(c, "mid-December,", t0))
     sh.add(rect(330, 690, 1260, 14, INK, 0, 7))
-    for k, (top, big, tx) in enumerate((("OCTOBER", "1", "APPEAL"), ("", "DEC", "HEARING"))):
+    for k, (top, big, tx) in enumerate((("OCTOBER", "1", "APPEAL"), ("DECEMBER", "", "HEARING"))):
         x = 600 + k * 720
         c.item(sh, calendar(top, big, 1.2, (RED, RED, "#8E999C")[k]), x, 430, 1, None if k == 0 else ts[k] - .4, "drop")
         c.item(sh, f'<circle r="24" fill="{(RED, RED, CREAM)[k]}" {p.S}/>', x, 697, 1, None if k == 0 else ts[k] - .2, "pop")

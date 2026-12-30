@@ -100,9 +100,9 @@ def cwc25(c, sh, t0, t1):
     g = world_map(c, sh, {"United States of America": "#D9A79C", "Brazil": "#A8CBA0"}, [("rio", "la")], ((-128, 52), (-30, -34)), 30, 75)
     x, y = g["points"]["rio"]
     x1, y1 = g["points"]["la"]
-    c.item(sh, badge("botafogo", 110), x, y, 1, None)
     route(c, sh, g, "rio-la", t0 + .5, 1.5)
-    printed(c, sh, W(c, "Club", t0), "CLUB WORLD CUP 2025", 1330, 150, 52, "card")
+    c.item(sh, badge("botafogo", 110), x, y, 1, None)
+    printed(c, sh, W(c, "Club", t0), "CLUB WORLD CUP 2025", 1450, 150, 52, "card")
 
 
 def beat_psg(c, sh, t0, t1):
@@ -212,8 +212,8 @@ def dispute(c, sh, t0, t1):
     b = char(c, sh, 1400, 1000, 1.4, OWNER, -1, "rest", "frown", t0, t1, 5)
     a.pose(t0 + .4, "point")
     b.pose(t0 + 1.2, "fistup")
-    c.item(sh, badge("botafogo", 150), 520, 290, 1, None)
-    printed(c, sh, te - .1, "EAGLE FOOTBALL", 1400, 300, 54, "card")
+    c.item(sh, badge("botafogo", 150), 520, 200, 1, None)
+    printed(c, sh, te - .1, "EAGLE FOOTBALL", 1400, 250, 54, "card")
 
 
 def same_textor(c, sh, t0, t1):
@@ -273,7 +273,7 @@ def bills12(c, sh, t0, t1):
 
 def serious(c, sh, t0, t1):
     bg(sh, "wall")
-    c.item(sh, gshield("#2F5D9E", 230), 960, 330, 1, None)
+    c.item(sh, gshield("#2F5D9E", 210), 960, 250, 1, None)
     a = char(c, sh, 960, 1130, 1.45, SMALL, 0, "rest", "frown", t0, t1, 3)
     sh.add(desk(960, 860, 1000))
     a.pose(t0 + .3, "facepalm")

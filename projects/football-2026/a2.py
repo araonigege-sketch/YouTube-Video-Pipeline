@@ -145,7 +145,7 @@ def five_bn(c, sh, t0, t1):
     bg(sh)
     t5, ta = W(c, "$5", t0 - 8), W(c, "against", t0 - 8)
     if sh.t0 < t5 - 1:
-        c.item(sh, badge("thetimes", 120), 960, 230, 1, None)
+        c.item(sh, mast("thetimes", 420), 960, 230, 1, None)
         c.item(sh, ticket("", 420, 210, "#8FB3D9", f'<g transform="translate(-60 0)">{p.football(52)}</g>'), 560, 600, 1, W(c, "ticketing", t0) - .1, "pop")
         c.item(sh, rect(-150, 20, 300, 20, DARKWOOD, 5, 8) + f'<path d="M-60 -120 H60 Q56 -30 0 -20 Q-56 -30 -60 -120 Z" fill="{SOFT_BLUE}" {p.S}/><path d="M-54 -92 H54 Q48 -36 0 -28 Q-48 -36 -54 -92 Z" fill="{MUSTARD}"/><line x1="0" y1="-20" x2="0" y2="20" {p.S}/>', 1360, 640, 1.6, W(c, "hospitality", t0) - .1, "pop")
         printed(c, sh, W(c, "ticketing", t0), "TICKETS", 560, 800, 46)

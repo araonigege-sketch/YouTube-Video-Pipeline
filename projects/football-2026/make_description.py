@@ -1,6 +1,6 @@
 """Write out/description.md: chapters (from the shot list), music and photo credits (from the records), logo note.
 
-  python projects/premier-league-model/make_description.py
+  python projects/football-2026/make_description.py
 """
 import json
 import re
@@ -12,18 +12,22 @@ sys.path.insert(0, str(HERE.parent.parent))
 from channels.paper_explainer.compose import Plan  # noqa: E402
 
 CHAPTERS = [  # (first shot of the chapter, title)
-    ("season", "£117 million for finishing last"),
-    ("muddy", "1992: the breakaway"),
-    ("unusual", "Why your rivals are part of your product"),
-    ("why_accept", "Why the giants agree to share"),
-    ("home_deal", "£6.7bn at home, even more overseas"),
-    ("twice_revenue", "Almost twice its nearest rivals’ revenue"),
-    ("one_leg", "At home, the TV money has stalled"),
-    ("step_further", "Premier League+ and the Singapore experiment"),
-    ("strangest", "So why are the clubs still losing money?"),
-    ("drop_sport", "The most expensive drop in sport"),
-    ("pays581", "Who pays for the rest of the game?"),
-    ("copy_it", "Why nobody can copy it"),
+    ("july19", "The week football nearly walked out of FIFA"),
+    ("biggest", "The biggest, and priciest, World Cup ever"),
+    ("followed", "$9.89 billion of transfers, and the agents’ bill"),
+    ("fifa_summer", "FIFA’s plan to sell a slice of its future"),
+    ("sell38", "£2 billion for 38% of Liverpool"),
+    ("saudi", "Saudi Arabia changes its model"),
+    ("start_france", "France’s streaming experiment, and DAZN’s trouble"),
+    ("england", "Singapore, MLS and Brazil: three more ways to sell games"),
+    ("findings", "Manchester City and the independent commission"),
+    ("rules_changed", "New spending rules, and a new regulator"),
+    ("double24", "Botafogo: champions, then relegated"),
+    ("travel", "FC Thun: champions, at a price"),
+    ("selling_time", "Barcelona’s seats, Germany’s shirt"),
+    ("finding", "Women’s football: small, and growing much faster"),
+    ("back_start", "FIFA finds the money after all"),
+    ("more_valuable", "What football can’t sell"),
 ]
 
 

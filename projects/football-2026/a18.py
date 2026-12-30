@@ -180,8 +180,8 @@ def top_four(c, sh, t0, t1):
     c.item(sh, wedge(330, .71, MONEY, -90), 700, 560, 1, None, "pop")
     c.item(sh, wedge(330, .29, "#D9D2C0", -90 + 255.6), 700, 560, 1, None)
     for k in range(4):
-        c.item(sh, gshield(GCOLS[k], 140), 1250 + (k % 2) * 240, 420 + k // 2 * 260, 1, W(c, "top four", t0) - .1 + k * .14, "pop")
-    pen(c, sh, t7 - .15, "71%", 790, 690, 190, CREAM, sfx="scribble")
+        c.item(sh, gshield(GCOLS[k], 140), 1250 + (k % 2) * 240, 500 + k // 2 * 240, 1, W(c, "top four", t0) - .1 + k * .14, "pop")
+    pen(c, sh, t7 - .15, "71%", 1370, 300, 200, INK, sfx="scribble")
 
 
 # "More than a quarter of WSL clubs’ income was group income," / "including contributions from their wider clubs and allocations from shared commercial agreements."
@@ -190,7 +190,7 @@ def group_income(c, sh, t0, t1):
     tq = W(c, "quarter", t0)
     c.item(sh, f'<circle r="330" fill="#D9D2C0" {p.S}/>', 960, 520, 1, None)
     c.item(sh, wedge(330, .27, PURPLE, -90), 960, 520, 1, tq - .3, "pop")
-    printed(c, sh, W(c, "group", t0) - .1, "GROUP INCOME", 1480, 330, 56, "card")
+    printed(c, sh, W(c, "group", t0) - .1, "GROUP INCOME", 1540, 250, 56, "card")
 
 
 def wider_club(c, sh, t0, t1):
