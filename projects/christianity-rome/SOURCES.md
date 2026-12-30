@@ -279,7 +279,6 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | door1 | Monstera Production | https://www.pexels.com/video/close-up-video-of-wooden-doors-7830749/ |
 | door2x | caelan | https://pixabay.com/videos/id-45471/ |
 | door3 | Matthias_Groeneveld | https://pixabay.com/videos/id-20458/ |
-| door4 | Sururi Ballıdağ Director | https://www.pexels.com/video/historic-archway-with-opened-wooden-door-34815638/ |
 | door5 | Engin_Akyurt | https://pixabay.com/videos/id-51346/ |
 | door6 | RuslanSikunov | https://pixabay.com/videos/id-123572/ |
 | door7 | Matthias_Groeneveld | https://pixabay.com/videos/id-20459/ |
