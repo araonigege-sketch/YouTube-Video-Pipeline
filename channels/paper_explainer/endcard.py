@@ -23,8 +23,10 @@ def like_subscribe(c, sh, t0, t1):
             f'<g transform="translate(-118 -4) scale(1.0)">{_thumb()}</g>' + p._t("LIKE", 60, 30, 76))
     sub = (f'<rect x="-280" y="-80" width="560" height="160" rx="80" fill="{BRICK}" {p.S} stroke-width="8"/>'
            + p._t("SUBSCRIBE", 0, 30, 76, CREAM))
-    li = c.item(sh, like, 1260, 360, 1, t0 + 0.35, "pop")
-    si = c.item(sh, sub, 1260, 600, 1, t0 + 0.7, "pop")
+    # owner, 2026-12-30: the channel's name is on screen at every subscribe moment
+    c.item(sh, f'<rect x="-350" y="-58" width="700" height="116" rx="58" fill="{MUSTARD}" {p.S} stroke-width="8"/>' + p._t("FOOTBALL TELLY", 0, 26, 74), 1260, 180, 1, t0 + 0.1, "pop")
+    li = c.item(sh, like, 1260, 390, 1, t0 + 0.35, "pop")
+    si = c.item(sh, sub, 1260, 620, 1, t0 + 0.7, "pop")
     # cursor clicks subscribe → it turns ink ("subscribed")
     cur = c.item(sh, f'<path d="M0 0 L0 70 L18 54 L32 84 L44 78 L30 48 L54 48 Z" fill="{CREAM}" {p.S} stroke-width="6"/>',
                  1720, 900, 1.2, None)
@@ -33,7 +35,7 @@ def like_subscribe(c, sh, t0, t1):
     c.sfx_at(t0 + 1.85, "click")
     sub2 = (f'<rect x="-280" y="-80" width="560" height="160" rx="80" fill="{INK}" {p.S} stroke-width="8"/>'
             + p._t("SUBSCRIBED", 0, 30, 70, CREAM))
-    s2 = c.item(sh, sub2, 1260, 600, 1, None)
+    s2 = c.item(sh, sub2, 1260, 620, 1, None)
     c.show(s2, t0 + 1.9, 0.12)
     c.sfx_at(t0 + 2.0, "sparkle")
     for k, (x, y) in enumerate(((1560, 500), (1590, 690), (960, 520))):

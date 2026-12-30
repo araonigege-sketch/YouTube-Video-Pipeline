@@ -1,0 +1,485 @@
+# 2026 Was a Crazy Year for the Business of Football — Football Telly ep. 10 (Serie A / Bundesliga benchmark). Written by story.py.
+range: [0, end]
+inserts:
+  - {after: "into financial security?", file: intro.mp4}
+end_cta: 3.6
+outro: intro.mp4
+shots:
+  - {at: "On 19 July", scene: july19, cam: push}
+  - {at: "in the World Cup final", scene: new_jersey, cam: none}
+  - {at: "Ferran Torres scored", scene: ferran, cam: pull}
+  - {at: "Eleven days later,", scene: eleven, cam: none}
+  - {at: "European football threatened", scene: pull_out, cam: push}
+  - {at: "The dispute had", scene: not_the_ref, cam: none}
+  - {at: "a red card", scene: not_the_ref, cam: push}
+  - {at: "It was about money.", scene: about_money, cam: pull, sfx: thud}
+  - {at: "FIFA had proposed", scene: cheque42, cam: none}
+  - {at: "by selling investors", scene: new_stake, cam: push}
+  - {at: "that would run the", scene: commercial, cam: none}
+  - {at: "The proposal didn’t", scene: not_survive, cam: pull}
+  - {at: "But it was far", scene: strangest, cam: none}
+  - {at: "In England, a consortium", scene: bezos, cam: push}
+  - {at: "agreed to pay around", scene: two_bn, cam: none}
+  - {at: "In Brazil, a club", scene: botafogo_falls, cam: pull}
+  - {at: "And in Switzerland,", scene: thun_title, cam: none}
+  - {at: "won the first league", scene: thun_title, cam: push}
+  - {at: "only to discover", scene: winning_bill, cam: push}
+  - {at: "Football was breaking", scene: records, cam: none}
+  - {at: "So why were so", scene: leaking, cam: none}
+  - {at: "still struggling to", scene: leaking, cam: push}
+  - {at: "Let’s follow the money", scene: follow, cam: none, sfx: whoosh}
+  - {at: "We’ll see how football", scene: new_ways, cam: push}
+  - {at: "who was buying into", scene: buying_in, cam: none}
+  - {at: "and why selling it", scene: paris_rio, cam: pull}
+  - {at: "We’ll look at the", scene: rules_race, cam: none}
+  - {at: "and meet two champions", scene: two_champions, cam: push}
+  - {at: "who discovered that", scene: tagged, cam: none}
+  - {at: "And we’ll come back", scene: back_to_bin, cam: pull}
+  - {at: "because what happened next", scene: underneath, cam: none}
+  - {at: "Who actually gets the money?", scene: who_gets, cam: push}
+  - {at: "It starts with the biggest", scene: biggest, cam: none, sfx: whoosh}
+  - {at: "The 2026 World Cup was the first", scene: teams48, cam: pull}
+  - {at: "playing 104 matches", scene: matches104, cam: none}
+  - {at: "across the United", scene: hosts, cam: push}
+  - {at: "Media tallies put", scene: attendance, cam: none}
+  - {at: "and FIFA said its stadiums", scene: full, cam: pull}
+  - {at: "More matches meant", scene: more_to_sell, cam: none}
+  - {at: "But the more interesting", scene: same_inventory, cam: push}
+  - {at: "Take its official", scene: marketplace, cam: none}
+  - {at: "List a ticket", scene: resale, cam: none}
+  - {at: "and the buyer pays", scene: resale, cam: push}
+  - {at: "while the seller", scene: resale, cam: pull}
+  - {at: "Same seat.", scene: same_seat, cam: none}
+  - {at: "But FIFA collects", scene: takes300, cam: push}
+  - {at: "And it added up.", scene: added_up, cam: none}
+  - {at: "In October, The Times", scene: five_bn, cam: none}
+  - {at: "$5 billion for", scene: five_bn, cam: push}
+  - {at: "against $929 million", scene: five_bn, cam: pull}
+  - {at: "FIFA hasn’t published", scene: not_audited, cam: none}
+  - {at: "Supporters were furious,", scene: furious, cam: none}
+  - {at: "and fan groups", scene: furious, cam: push}
+  - {at: "FIFA called its", scene: touts, cam: none}
+  - {at: "and introduced a limited", scene: sixty_dollars, cam: pull}
+  - {at: "Then the money followed", scene: followed, cam: none, sfx: whoosh}
+  - {at: "Between June and", scene: summer, cam: push}
+  - {at: "on international transfer fees in men’s football, a record", scene: transfers, cam: none}
+  - {at: "a record for a mid-year", scene: record, cam: pull}
+  - {at: "And 267 players", scene: changed, cam: none}
+  - {at: "in deals worth more", scene: deals33, cam: push}
+  - {at: "But transfer fees largely", scene: around, cam: none}
+  - {at: "rather than new", scene: around, cam: push}
+  - {at: "What one club spends,", scene: spends_earns, cam: pull}
+  - {at: "The World Cup didn’t", scene: not_create, cam: none}
+  - {at: "But it gave the transfer", scene: shop_window, cam: push}
+  - {at: "And the clubs had", scene: another_bill, cam: none}
+  - {at: "Between 1 January", scene: year_pages, cam: pull}
+  - {at: "they paid $1.33", scene: agents_cheque, cam: none}
+  - {at: "on international transfers in men’s football, the", scene: agent_bows, cam: push}
+  - {at: "the second-highest annual", scene: second_highest, cam: none}
+  - {at: "Meanwhile, the rules", scene: rewritten, cam: pull}
+  - {at: "In June, FIFA settled", scene: diarra, cam: none}
+  - {at: "whose case had led", scene: top_court, cam: push}
+  - {at: "the old transfer system", scene: incompatible, cam: none}
+  - {at: "and approved new", scene: new_rules, cam: pull}
+  - {at: "FIFA’s attempt to cap", scene: cap, cam: none}
+  - {at: "In July, Europe’s top", scene: clarified, cam: push}
+  - {at: "but the disputed fee", scene: suspended, cam: none}
+  - {at: "And all of this sat", scene: on_top, cam: pull}
+  - {at: "In July, Deloitte reported", scene: deloitte_book, cam: none}
+  - {at: "that the European football", scene: deloitte40, cam: push}
+  - {at: "reaching €40.2", scene: reaching, cam: none}
+  - {at: "Premier League clubs alone", scene: pl68, cam: pull}
+  - {at: "But revenue isn’t", scene: not_profit, cam: none}
+  - {at: "Those same Premier", scene: lost948, cam: none}
+  - {at: "up from £135", scene: lost948, cam: push}
+  - {at: "Football wasn’t just", scene: bigger, cam: none}
+  - {at: "It was discovering new", scene: loved, cam: pull}
+  - {at: "And when a business", scene: valuable, cam: none}
+  - {at: "something rather predictable", scene: knock, cam: push}
+  - {at: "People start asking", scene: piece_of_it, cam: none}
+  - {at: "Which takes us back", scene: fifa_summer, cam: pull, sfx: whoosh}
+  - {at: "On 28 July,", scene: subsidiary, cam: none}
+  - {at: "to run the commercial", scene: run_side, cam: push}
+  - {at: "FIFA would keep", scene: majority, cam: none}
+  - {at: "while outside investors", scene: majority, cam: push}
+  - {at: "at an initial", scene: valuation, cam: pull}
+  - {at: "Normally, FIFA earns", scene: one_at_a_time, cam: none}
+  - {at: "Selling a slice", scene: forward, cam: push}
+  - {at: "in one cheque.", scene: one_cheque, cam: none}
+  - {at: "FIFA said the money", scene: members211, cam: pull}
+  - {at: "It offered each", scene: forty, cam: none}
+  - {at: "$20 million in development", scene: twice20, cam: none}
+  - {at: "plus a further", scene: twice20, cam: push}
+  - {at: "And $20 million", scene: sum42, cam: none}
+  - {at: "comes to almost", scene: sum42, cam: push}
+  - {at: "UEFA declared that", scene: not_for_sale, cam: pull}
+  - {at: "Its argument was", scene: governance, cam: none}
+  - {at: "UEFA feared that", scene: influence, cam: none}
+  - {at: "could influence decisions", scene: influence, cam: push}
+  - {at: "On 30 July,", scene: all55, cam: none}
+  - {at: "that no European", scene: empty_tunnel, cam: pull}
+  - {at: "in FIFA competitions while", scene: while_alive, cam: none}
+  - {at: "By the end of that", scene: over, cam: push}
+  - {at: "Gianni Infantino withdrew", scene: infantino, cam: none}
+  - {at: "saying it had created", scene: divisions, cam: pull}
+  - {at: "and in August,", scene: assurances, cam: none}
+  - {at: "No stake was", scene: no_stake, cam: push}
+  - {at: "And FIFA was never", scene: never_cup, cam: none}
+  - {at: "only minority stakes", scene: only_minority, cam: pull}
+  - {at: "It wasn’t the only plan", scene: only_plan, cam: none, sfx: whoosh}
+  - {at: "In February, Barcelona", scene: barca_walks, cam: push}
+  - {at: "and days later Real", scene: madrid, cam: none}
+  - {at: "reached an agreement", scene: madrid, cam: push}
+  - {at: "Five years after its", scene: lights_out, cam: pull}
+  - {at: "But both episodes", scene: question, cam: none}
+  - {at: "What exactly are investors", scene: what_buying, cam: push}
+  - {at: "In August, Fenway", scene: sell38, cam: none}
+  - {at: "led by Amit", scene: consortium, cam: pull}
+  - {at: "On 7 December,", scene: approved, cam: none}
+  - {at: "Fenway keeps control", scene: control, cam: none}
+  - {at: "although the consortium", scene: control, cam: push}
+  - {at: "The price was widely", scene: cheque2bn, cam: none}
+  - {at: "Fenway bought the", scene: bought2010, cam: pull}
+  - {at: "If £2 billion", scene: implied, cam: none}
+  - {at: "the whole club is", scene: implied, cam: push}
+  - {at: "That isn’t an official", scene: not_official, cam: none}
+  - {at: "because it ignores", scene: not_official, cam: push}
+  - {at: "But it shows how far", scene: risen, cam: none}
+  - {at: "And notice where", scene: where_went, cam: pull}
+  - {at: "Money paid to an", scene: owner_paid, cam: none}
+  - {at: "doesn’t automatically become", scene: not_transfers, cam: push}
+  - {at: "Buying into a club", scene: two_things, cam: none}
+  - {at: "Compare that with", scene: atleti, cam: pull, sfx: whoosh}
+  - {at: "When Apollo Sports", scene: apollo, cam: none}
+  - {at: "shareholders also approved", scene: capital, cam: none}
+  - {at: "for the club’s teams", scene: capital, cam: push}
+  - {at: "That part is designed", scene: flow_in, cam: none}
+  - {at: "And these weren’t", scene: not_isolated, cam: pull}
+  - {at: "By the start of the", scene: five_leagues, cam: none}
+  - {at: "PitchBook found that", scene: third, cam: push}
+  - {at: "had money from private", scene: kinds, cam: none}
+  - {at: "and nearly half", scene: nearly_half, cam: pull}
+  - {at: "Nor is the money", scene: not_giants, cam: none}
+  - {at: "In January, an American", scene: kelty_map, cam: push}
+  - {at: "a third-tier Scottish", scene: mining_town, cam: none}
+  - {at: "Owning several clubs", scene: complications, cam: pull}
+  - {at: "UEFA restricts common", scene: restricts, cam: none}
+  - {at: "participating in its", scene: participating, cam: push}
+  - {at: "For the twenty twenty-six", scene: season27, cam: none}
+  - {at: "clubs had to satisfy", scene: deadline, cam: pull}
+  - {at: "In 2025, Crystal", scene: palace_down, cam: none}
+  - {at: "because John Textor", scene: textor, cam: push}
+  - {at: "and for 2026, UEFA", scene: strict, cam: none}
+  - {at: "Even Saudi Arabia,", scene: saudi, cam: pull, sfx: whoosh}
+  - {at: "began changing its", scene: new_model, cam: none}
+  - {at: "That year, its Public", scene: pif75, cam: push}
+  - {at: "On 1 September 2026,", scene: sold70, cam: none}
+  - {at: "the listed company", scene: alwaleed, cam: pull}
+  - {at: "for about $224", scene: cheque224, cam: none}
+  - {at: "And the Saudi Pro", scene: threshold, cam: none}
+  - {at: "falling to 70%", scene: threshold, cam: push}
+  - {at: "The spending hasn’t", scene: still_spent, cam: none}
+  - {at: "This doesn’t mean state", scene: not_gone, cam: pull}
+  - {at: "But the direction", scene: direction, cam: none}
+  - {at: "So what are all these", scene: paying_for, cam: push}
+  - {at: "Not this season’s", scene: not_season, cam: none}
+  - {at: "They’re buying future", scene: media_rights, cam: pull}
+  - {at: "commercial partnerships, the", scene: land, cam: none}
+  - {at: "and above all,", scene: pay_more, cam: push}
+  - {at: "One of the strangest things about", scene: strange_one, cam: none}
+  - {at: "even when running", scene: running_one, cam: pull}
+  - {at: "And nowhere was the gap", scene: gap, cam: none}
+  - {at: "than in the business", scene: on_tv, cam: push}
+  - {at: "Start in France.", scene: start_france, cam: none, sfx: whoosh}
+  - {at: "After its deal with", scene: dazn_falls, cam: pull}
+  - {at: "French football ran one", scene: experiment, cam: none}
+  - {at: "its own streaming", scene: own_service, cam: push}
+  - {at: "It attracted around", scene: subs11, cam: none}
+  - {at: "but about half", scene: half22, cam: pull}
+  - {at: "And it was competing", scene: with_free, cam: none}
+  - {at: "A study commissioned", scene: two_million, cam: push}
+  - {at: "compared with around", scene: compared, cam: none}
+  - {at: "Those aren’t directly", scene: several, cam: pull}
+  - {at: "France’s media regulator", scene: media_regulator, cam: none}
+  - {at: "caused around €290", scene: losses290, cam: push}
+  - {at: "and in July 2026,", scene: blocks, cam: none}
+  - {at: "Not every pirate", scene: not_every, cam: pull}
+  - {at: "But when something", scene: for_nothing, cam: none}
+  - {at: "its price is much", scene: price_falls, cam: push}
+  - {at: "On 8 December,", scene: changed_course, cam: none}
+  - {at: "beIN Sports won", scene: bein_wins, cam: pull}
+  - {at: "at an average of", scene: cheque300, cam: none}
+  - {at: "Think of it as", scene: shop_or_rent, cam: push}
+  - {at: "Running its own", scene: control3, cam: none}
+  - {at: "but also every", scene: every_risk, cam: pull}
+  - {at: "Selling to a broadcaster", scene: swaps, cam: none}
+  - {at: "A guaranteed number.", scene: guaranteed, cam: push}
+  - {at: "Even so,", scene: modest, cam: none}
+  - {at: "Sky, TNT Sports", scene: uk_three, cam: pull}
+  - {at: "around £1.675", scene: pl1675, cam: none}
+  - {at: "roughly six times", scene: pl1675, cam: push}
+  - {at: "And the companies writing", scene: own_problems, cam: push, sfx: whoosh}
+  - {at: "DAZN, which once", scene: dazn_once, cam: none}
+  - {at: "revealed in October", scene: grown, cam: pull}
+  - {at: "to $3.8 billion", scene: grown38, cam: none}
+  - {at: "It also lost", scene: lost979, cam: push}
+  - {at: "On 23 December,", scene: options, cam: none}
+  - {at: "exploring options", scene: three_doors, cam: pull}
+  - {at: "DAZN said its review", scene: not_a_sign, cam: none}
+  - {at: "And according to The", scene: wsj_says, cam: push}
+  - {at: "it forecast around", scene: forecast, cam: none}
+  - {at: "and around $300", scene: ebitda, cam: none}
+  - {at: "a measure that leaves", scene: ebitda, cam: push}
+  - {at: "The lesson isn’t", scene: not_doomed, cam: none}
+  - {at: "It’s that the audience", scene: audience, cam: push}
+  - {at: "Making money from it is", scene: hard_part, cam: none}
+  - {at: "England went the", scene: england, cam: pull}
+  - {at: "In August, the Premier", scene: to_singapore, cam: none}
+  - {at: "with its broadcast", scene: starhub, cam: push}
+  - {at: "streaming all 380", scene: all380, cam: none}
+  - {at: "So while France", scene: risk_back, cam: pull}
+  - {at: "England was testing", scene: carry_itself, cam: none}
+  - {at: "The difference isn’t that", scene: clever, cam: push}
+  - {at: "One could afford", scene: afford, cam: none}
+  - {at: "Major League Soccer", scene: mls_else, cam: pull, sfx: whoosh}
+  - {at: "From 2026, its", scene: apple_tv, cam: none}
+  - {at: "instead of a separate", scene: no_pass, cam: push}
+  - {at: "and on 3 December,", scene: unveiled, cam: none}
+  - {at: "for its move to a", scene: euro_calendar, cam: pull}
+  - {at: "Easier to find,", scene: easier, cam: none}
+  - {at: "In Brazil, the", scene: in_brazil, cam: push}
+  - {at: "In April, the Brazilian", scene: cbf_study, cam: none}
+  - {at: "arguing that their league", scene: undervalued, cam: pull}
+  - {at: "Around 140", scene: fans140, cam: none}
+  - {at: "yet the league’s", scene: less_third, cam: push}
+  - {at: "Part of the reason", scene: not_one, cam: none}
+  - {at: "Its clubs are split", scene: two_blocs, cam: pull}
+  - {at: "and which one sells", scene: who_home, cam: none}
+  - {at: "On 29 December,", scene: cade, cam: push}
+  - {at: "that from 2030,", scene: together, cam: none}
+  - {at: "The existing contracts", scene: until2029, cam: pull}
+  - {at: "But it points to", scene: lesson, cam: none}
+  - {at: "A league is usually", scene: sold_as_one, cam: push}
+  - {at: "So in 2026, French", scene: recap_fr, cam: none}
+  - {at: "English football experimented", scene: recap_en, cam: pull}
+  - {at: "Football in America", scene: recap_us, cam: none}
+  - {at: "And Brazil was still", scene: recap_br, cam: push}
+  - {at: "By the way, if", scene: by_the_way, cam: none, sfx: whoosh}
+  - {at: "And if you’re new", scene: mid_cta, cam: pull}
+  - {at: "If 2026 is anything", scene: next_year, cam: none}
+  - {at: "Of course, once", scene: hands_on, cam: push}
+  - {at: "What exactly are they", scene: allowed, cam: none}
+  - {at: "On 29 September,", scene: findings, cam: pull}
+  - {at: "commission that heard", scene: against_city, cam: none}
+  - {at: "It found that the club", scene: breaches, cam: push}
+  - {at: "covering nine", scene: nine_seasons, cam: none}
+  - {at: "It concluded that", scene: inflated, cam: pull}
+  - {at: "by more than £900", scene: over900, cam: none}
+  - {at: "through arrangements", scene: shams, cam: push}
+  - {at: "including sponsorship income", scene: funded_by, cam: none}
+  - {at: "City denies any", scene: denies, cam: pull}
+  - {at: "It argues that", scene: argues, cam: none}
+  - {at: "as part of a strategy", scene: tourism, cam: push}
+  - {at: "and that this was", scene: permitted, cam: none}
+  - {at: "The club appealed", scene: appeal, cam: pull}
+  - {at: "and a decision is", scene: decision27, cam: none}
+  - {at: "Sanctions only come", scene: sanctions, cam: push}
+  - {at: "So why does an accounting", scene: why_matter, cam: none, sfx: whoosh}
+  - {at: "Because of how modern", scene: rules_work, cam: pull}
+  - {at: "Imagine two clubs,", scene: imagine, cam: none}
+  - {at: "and a rule that lets", scene: rule85, cam: push}
+  - {at: "Club A earns", scene: club_a, cam: none}
+  - {at: "Club B earns", scene: club_b, cam: pull}
+  - {at: "That’s £42.5", scene: more42, cam: none}
+  - {at: "Now imagine that Club", scene: extra50, cam: push}
+  - {at: "presented as commercial", scene: presented, cam: none}
+  - {at: "Then that extra", scene: not_reward, cam: pull}
+  - {at: "It’s an advantage", scene: around_rules, cam: none}
+  - {at: "That’s a hypothetical,", scene: hypothetical, cam: push}
+  - {at: "But it shows why the", scene: genuine, cam: none}
+  - {at: "And from the twenty twenty-six", scene: rules_changed, cam: pull}
+  - {at: "The Premier League replaced", scene: replaced, cam: none}
+  - {at: "which measures what", scene: scales, cam: push}
+  - {at: "with a principal", scene: threshold85, cam: none}
+  - {at: "It isn’t an absolute", scene: before_verdict, cam: pull}
+  - {at: "The new system also closed", scene: loophole, cam: none, sfx: whoosh}
+  - {at: "Under the old rules,", scene: assets, cam: push}
+  - {at: "to a company with", scene: same_owner, cam: none}
+  - {at: "Chelsea did both,", scene: chelsea_hotels, cam: pull}
+  - {at: "and its women’s", scene: chelsea_women, cam: none}
+  - {at: "Profits from those", scene: no_longer, cam: push}
+  - {at: "spending allowance under", scene: allowance, cam: none}
+  - {at: "UEFA, whose own", scene: uefa70, cam: pull}
+  - {at: "also excluded those", scene: uefa_excluded, cam: none}
+  - {at: "Alongside the new rules", scene: watchdog, cam: push}
+  - {at: "The Independent Football Regulator, which", scene: regulator, cam: none}
+  - {at: "will license clubs", scene: licences, cam: pull}
+  - {at: "And in October, its", scene: report, cam: none}
+  - {at: "English football generated", scene: nine_bn, cam: push}
+  - {at: "yet 94%", scene: lost94, cam: none}
+  - {at: "Nearly two-thirds", scene: insolvent, cam: pull}
+  - {at: "with liabilities bigger", scene: liabilities, cam: none}
+  - {at: "That doesn’t mean they", scene: cover_gap, cam: push}
+  - {at: "But that is precisely", scene: the_risk, cam: none}
+  - {at: "More than a quarter of clubs", scene: one_month, cam: pull}
+  - {at: "and 17 would", scene: for_free, cam: none}
+  - {at: "And there’s a reason", scene: reason, cam: push}
+  - {at: "The average Premier", scene: eight_times, cam: none}
+  - {at: "When promotion promises", scene: tempting, cam: pull}
+  - {at: "gambling on success becomes", scene: gamble, cam: none}
+  - {at: "Put it all together,", scene: london_riyadh, cam: push, sfx: whoosh}
+  - {at: "sporting ambition,", scene: four_goals, cam: none}
+  - {at: "Those goals don’t", scene: directions, cam: pull}
+  - {at: "And if anyone needed", scene: reminder, cam: none}
+  - {at: "2026 produced two", scene: two_stories, cam: push}
+  - {at: "and both revealed", scene: peculiar, cam: none}
+  - {at: "In 2024, Botafogo", scene: double24, cam: pull}
+  - {at: "South America’s equivalent", scene: equivalent, cam: none}
+  - {at: "In June 2025,", scene: cwc25, cam: push}
+  - {at: "they beat Paris", scene: beat_psg, cam: none}
+  - {at: "On 2 December", scene: lost_santos, cam: pull}
+  - {at: "finished 17th,", scene: down17, cam: none}
+  - {at: "The collapse on the", scene: off_pitch, cam: push}
+  - {at: "In April, an independent", scene: bota_report, cam: none}
+  - {at: "found around 1.6", scene: debts16, cam: pull}
+  - {at: "and a loss of 287", scene: loss287, cam: none}
+  - {at: "That was in a year", scene: record_rev, cam: push}
+  - {at: "boosted by more", scene: player_sales, cam: none}
+  - {at: "Within weeks,", scene: filed, cam: pull}
+  - {at: "Brazil’s version", scene: protection, cam: none}
+  - {at: "amid a bitter", scene: dispute, cam: push}
+  - {at: "the multi-club group", scene: same_textor, cam: none}
+  - {at: "An arbitration ruling", scene: removed, cam: pull}
+  - {at: "This is the difference", scene: liquid, cam: none}
+  - {at: "A club can own", scene: looks_rich, cam: push}
+  - {at: "But if the bills", scene: bills12, cam: none}
+  - {at: "it’s in serious", scene: serious, cam: pull}
+  - {at: "And a club that is forced", scene: forced, cam: none}
+  - {at: "Money alone doesn’t", scene: not_alone, cam: push}
+  - {at: "But it’s very hard to", scene: hard_build, cam: none}
+  - {at: "and your debts", scene: debts_due, cam: pull}
+  - {at: "Now travel to a very", scene: travel, cam: none, sfx: whoosh}
+  - {at: "Thun is a lakeside", scene: lakeside, cam: push}
+  - {at: "In 2025, its club", scene: back_up, cam: none}
+  - {at: "and almost nobody", scene: nobody_expected, cam: pull}
+  - {at: "Thun won ten", scene: ten_row, cam: none}
+  - {at: "and in May,", scene: champions, cam: push}
+  - {at: "It was the first time a newly", scene: since1952, cam: none}
+  - {at: "For a small club in", scene: grandchildren, cam: pull}
+  - {at: "But the title race", scene: had_cost, cam: none}
+  - {at: "In March, with Thun", scene: top_table, cam: push}
+  - {at: "the club needed a", scene: bridging, cam: none}
+  - {at: "In October, the club", scene: loss67, cam: pull}
+  - {at: "extended 18-month", scene: months18, cam: none}
+  - {at: "Its auditor warned", scene: overindebted, cam: push}
+  - {at: "and bankruptcy was", scene: creditors, cam: none}
+  - {at: "effectively agreeing", scene: back_queue, cam: pull}
+  - {at: "President Andres", scene: gerber, cam: none}
+  - {at: "pointing to promotion", scene: bonuses, cam: push}
+  - {at: "and a structural", scene: structural, cam: none}
+  - {at: "Reports estimate the", scene: profits7, cam: pull}
+  - {at: "which isn’t in those", scene: brighter, cam: none}
+  - {at: "Whether he’s right", scene: for2027, cam: push}
+  - {at: "None of this takes", scene: achieved, cam: none}
+  - {at: "But it shows how unexpected", scene: unexpected, cam: pull}
+  - {at: "The extra costs often", scene: costs_first, cam: none}
+  - {at: "In Brazil, one club", scene: glory_gone, cam: push}
+  - {at: "In Switzerland, another", scene: winning_cost, cam: none}
+  - {at: "And perhaps that’s one", scene: strangest_trait, cam: pull}
+  - {at: "In most businesses,", scene: most_business, cam: none}
+  - {at: "In football, success can", scene: new_problems, cam: push}
+  - {at: "Which is why some", scene: smart_ideas, cam: none, sfx: whoosh}
+  - {at: "were about making money", scene: not_depend, cam: pull}
+  - {at: "Barcelona, for instance,", scene: selling_time, cam: none}
+  - {at: "The club launched", scene: seats2000, cam: push}
+  - {at: "lasting either 15", scene: years30, cam: none}
+  - {at: "and projected around", scene: eur700, cam: pull}
+  - {at: "That isn’t €700", scene: not_bank, cam: none}
+  - {at: "What Barcelona is", scene: predictable, cam: push}
+  - {at: "whether the team wins", scene: win_or_not, cam: none}
+  - {at: "Some traditions turned", scene: traditions, cam: pull}
+  - {at: "Germany has played", scene: germany54, cam: none}
+  - {at: "and 2026 was the last", scene: last26, cam: push}
+  - {at: "From 1 January", scene: nike_in, cam: none}
+  - {at: "in a deal agreed", scene: deal2024, cam: pull}
+  - {at: "and reported to be", scene: nike100, cam: none}
+  - {at: "In November, Nike", scene: match_ball, cam: push}
+  - {at: "ending Adidas’s", scene: ucl_run, cam: none}
+  - {at: "Even football’s most", scene: renewal, cam: pull}
+  - {at: "And then there’s the part", scene: finding, cam: none, sfx: whoosh}
+  - {at: "Deloitte reported that", scene: wsl90, cam: push}
+  - {at: "up 39%", scene: up39, cam: none}
+  - {at: "The league also grew", scene: grew14, cam: pull}
+  - {at: "International transfer spending in", scene: doubled, cam: none}
+  - {at: "to a record $28.6", scene: usd286, cam: push}
+  - {at: "And the Women’s Super", scene: cbs, cam: none}
+  - {at: "reportedly quadrupled", scene: quadrupled, cam: pull}
+  - {at: "And in 2026, investors", scene: serious_money, cam: none}
+  - {at: "In November, Gotham", scene: gotham, cam: push}
+  - {at: "raised $100", scene: raised100, cam: none}
+  - {at: "a record for a", scene: gotham_record, cam: pull}
+  - {at: "Just seven months", scene: forbes190, cam: none}
+  - {at: "That was an estimate", scene: estimate, cam: push}
+  - {at: "just how high", scene: hopes_risen, cam: none}
+  - {at: "Small next to", scene: small_faster, cam: pull}
+  - {at: "The money isn’t evenly", scene: not_even, cam: none}
+  - {at: "In England, the top four", scene: top_four, cam: push}
+  - {at: "More than a quarter of WSL", scene: group_income, cam: none}
+  - {at: "including contributions", scene: wider_club, cam: pull}
+  - {at: "At Arsenal, Aston", scene: more_half, cam: none}
+  - {at: "A rising valuation", scene: worth_profit, cam: push}
+  - {at: "While much of football spent", scene: existing, cam: none, sfx: whoosh}
+  - {at: "another part of the", scene: not_reached, cam: pull}
+  - {at: "But whether the money", scene: three_sources, cam: none}
+  - {at: "there’s one question", scene: who_gets_it, cam: push}
+  - {at: "Which brings us back", scene: back_start, cam: none}
+  - {at: "to accelerate football’s", scene: develop, cam: pull}
+  - {at: "So what happened after", scene: after_plan, cam: none}
+  - {at: "The expanded World", scene: not_only, cam: push}
+  - {at: "Cabo Verde,", scene: debutants, cam: none}
+  - {at: "with Curaçao the", scene: smallest, cam: pull}
+  - {at: "And FIFA increased", scene: fifa_up, cam: none}
+  - {at: "to the 48 teams", scene: dist871, cam: push}
+  - {at: "with at least $12.5", scene: min125, cam: none}
+  - {at: "in qualification and preparation", scene: camp, cam: pull}
+  - {at: "Then, in October, under", scene: pressure, cam: none}
+  - {at: "FIFA’s Council approved", scene: approved37, cam: push}
+  - {at: "paid for out", scene: own_surplus, cam: none}
+  - {at: "On 16 December,", scene: ratified, cam: pull}
+  - {at: "Together with its", scene: each_member, cam: none}
+  - {at: "can now receive", scene: up_to25, cam: push}
+  - {at: "against a maximum", scene: from8, cam: none}
+  - {at: "A separate $250", scene: clubs250, cam: pull}
+  - {at: "Now think about what", scene: think_about, cam: none}
+  - {at: "In July, FIFA said it wanted", scene: july42, cam: push}
+  - {at: "By December, it had", scene: december37, cam: none}
+  - {at: "Each association can", scene: like_for_like, cam: pull}
+  - {at: "so it isn’t a like", scene: not_like, cam: none}
+  - {at: "But FIFA didn’t have", scene: sold_nothing, cam: push}
+  - {at: "That doesn’t prove outside", scene: conditional, cam: none}
+  - {at: "not money already", scene: not_handed, cam: pull}
+  - {at: "But it reveals the", scene: real_choice, cam: none}
+  - {at: "The question was never only", scene: how_much, cam: push}
+  - {at: "It was who would", scene: who_owns, cam: none}
+  - {at: "For countries without", scene: no_deals, cam: pull, sfx: whoosh}
+  - {at: "that money pays for", scene: pays_for, cam: none}
+  - {at: "In November, Nigeria", scene: nigeria21, cam: push}
+  - {at: "becoming the first African", scene: first_african, cam: none}
+  - {at: "December’s money", scene: didnt_pay, cam: pull}
+  - {at: "But it’s a glimpse", scene: talent, cam: none}
+  - {at: "Football spent much", scene: more_valuable, cam: push}
+  - {at: "Investors wanted a", scene: wanted_inv, cam: none}
+  - {at: "Broadcasters wanted more", scene: wanted_tv, cam: pull}
+  - {at: "Clubs wanted bigger", scene: wanted_clubs, cam: none}
+  - {at: "And supporters, rather", scene: supporters, cam: push}
+  - {at: "mostly just wanted", scene: just_watch, cam: none}
+  - {at: "2027 should bring", scene: next27, cam: pull}
+  - {at: "and the first year", scene: new_cycle, cam: none}
+  - {at: "There’ll be more", scene: more_courts, cam: push}
+  - {at: "and more investors trying", scene: worth20, cam: none}
+  - {at: "But whether it’s 80,000", scene: final80, cam: pull}
+  - {at: "or a lakeside", scene: swiss_town, cam: none}
+  - {at: "the thing that makes", scene: unchanged, cam: push}
+  - {at: "Football spent 2026 discovering", scene: sell_feeling, cam: none}
+  - {at: "Perhaps its biggest", scene: remember, cam: pull}
+  - {at: "Thanks for spending", scene: new_year, cam: none}

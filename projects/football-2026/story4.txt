@@ -1,0 +1,14 @@
+[
+    ("on_top", "And all of this sat", [], None),
+    ("deloitte_book", "In July, Deloitte reported", [], None),
+    ("deloitte40", "that the European football", [], None),
+    ("reaching", "reaching €40.2", [], None),
+    ("pl68", "Premier League clubs alone", [], None),
+    ("not_profit", "But revenue isn’t", [], None),
+    ("lost948", "Those same Premier", ["up from £135"], None),
+    ("bigger", "Football wasn’t just", [], None),
+    ("loved", "It was discovering new", [], None),
+    ("valuable", "And when a business", [], None),
+    ("knock", "something rather predictable", [], None),
+    ("piece_of_it", "People start asking", [], None),
+]
