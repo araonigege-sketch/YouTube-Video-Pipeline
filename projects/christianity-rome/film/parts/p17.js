@@ -34,7 +34,7 @@ S('In earlier centuries',()=>A('nAmp','.5,.55,1.05 .5,.6,1.4'));
 S('Now defenders of',()=>RL('jupb',2.3,'ember',{ry:[.35,-.3]}));
 S('And even then the',()=>CL_('mist1'));
 S('Traditional religious practices',()=>land('med',[[0,24,36,7.0,-6,56],[1,18,40,8.0,4,57]],{ex:4,fog:[.05,.05,.08],tint:[.55,.53,.58],over:(t,pj,a)=>{[[23.7,38,'a'],[32.9,24.0],[12.5,41.9],[36.2,34.0],[10.3,36.8],[4.8,45.8],[22.4,37.0],[36.9,37.0],[30,31],[9,45],[27.3,37.9],[1.2,41]].forEach((c,i)=>{const v=E(t,a+.2+i*.18,a+.9+i*.18),f=.75+.25*Math.sin(t*(2+i*.3)+i);if(v>0){const[x,y]=pj(c[0],c[1]);k.glow(x,y,80,'255,150,70',.8*v*f);k.glow(x,y,14,'255,240,200',v*f)}})}}));
-S('A law could be',()=>CL_('write7'));
+S('A law could be',()=>A('nDipl','.36,.36,1.3 .38,.5,1.6'));
 S('Changing what people did',()=>A('larav','.5,.5,1.05 .5,.45,1.35'));
 S('what festivals they celebrated',()=>A('nIvy','.5,.5,1.05 .32,.42,1.6'),.1);
 S('and what they believed',()=>CL_('candl4'),.1);
