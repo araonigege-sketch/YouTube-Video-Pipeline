@@ -10,7 +10,8 @@ def rd(F,n=1):
 def fine(x): return float(np.abs(x[1:-1,1:-1]*4-x[:-2,1:-1]-x[2:,1:-1]-x[1:-1,:-2]-x[1:-1,2:]).mean()) # fine grain: a starved frame loses it
 def g(e):
     F=[e-3,e-2,e-1,e,e+1,e+2];X=[]
-    for a in F: X+=rd(a)
+    for a in F:
+        y=rd(a) or rd(a);assert y,f'no frame {a}';X+=y
     v=[fine(x) for x in X];o=np.median([v[0],v[1],v[2],v[4],v[5]]);return e,v[3]/o,min(v[2],v[1])/o,[round(q,2) for q in v]
 with ThreadPoolExecutor(4) as x: R=list(x.map(g,E))
 B=[r for r in R if r[1]<.8]

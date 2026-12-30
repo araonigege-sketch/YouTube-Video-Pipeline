@@ -193,3 +193,9 @@ Status: **approved by the owner for episode 7 onwards** (2026-12-29); episode 6 
 4. **A place name in a label must match the building shown** (today's St Peter's is not Constantine's: say "the later church on the same site").
 5. **Name labels sit on a picture of that person, or on an object that carries the name** (Symmachus: the ivory inscribed SYMMACHORVM, framed on the inscription, not on the priestess).
 6. The hook is a new object again: a root that grows through a carved Roman stone (`film/hook.js`), returning during the later chapters and at the end. Do not reuse the stone, root or ivy.
+7. **Picture drift is counted, so an inserted picture flips the drift of every later one.** `kit.art` alternates direction for each `A()` that moves sideways by .015 or less. Give an added picture a sideways move above .015, or `{sk:1}`, before redoing part of an already rendered section; otherwise the redo jumps. `tools/joints.py` measures the step at every section boundary.
+8. **A crossfade that ends exactly on a frame used to blink the old picture back for one frame** (fixed in `film/film.js`). Always run `tools/flash.py <all sections>` on the finished sections: the small preview stills did not show it.
+9. **Labels never start before their own shot** (fixed in `film/film.js`). A label may carry over to the next shot only while it still names what is shown, and never over a face.
+10. **Glows on a map sit on real places**, never on random points that fall in the sea (see the list `PL` in part 10).
+11. **Look through every archway and window in place footage** for cars, scooters and visitors. When a line is about people, prefer a work of art (Rembrandt's Prodigal Son replaced a gateway with traffic behind it).
+12. **A long label must fit at both ends of the camera move**: check the first, middle and last frame of each animated shot that carries words.
