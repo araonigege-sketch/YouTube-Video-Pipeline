@@ -12,7 +12,7 @@ try:
     U={}; [U.setdefault(u.rstrip('+'),q['a']) for q in json.load(open(R/'build/shots.json')) for u in q['use']]; SRC=''.join(f.read_text() for f in (R/'film').glob('parts/*.js')); [U.setdefault(q[0],-1) for q in todo if f"'{q[0]}'" in SRC or f":{q[0]}'" in SRC]; todo=sorted((q for q in todo if q[0] in U),key=lambda q:U[q[0]]) # only pictures the film uses, in film order
 except OSError: pass
 for rnd in range(R0,8):
-    left=[]
+    left=[]; todo=sorted(todo,key=lambda q:q[0] in('p46b','fulln','codth','symdi','symle','tacit'))
     for k,t in todo:
         if k in C and (O/f'{k}.jpg').exists(): continue
         m=[v for n,v in W.items() if v and n.startswith(t)]

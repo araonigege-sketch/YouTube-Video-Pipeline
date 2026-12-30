@@ -1,0 +1,26 @@
+// Part 13: the edict of Galerius.
+import{common}from'./common.js';
+export default k=>{const{S,w,we,land,K}=k,{E}=K,C=common(k),{A,CL_,RL,RU,QB,name,word,note,quote}=C;
+S(null,()=>CL_('storm3'));
+S('In the year 311',()=>RU('bith',[27.9,43.1],311,w('Galerius was',-.35),'AD 311',['Galerius is dying'],{px:180}));
+S('And he issued an',()=>A('galh','.5,.5,1.05 .5,.45,1.35'));
+S('In it he complains',()=>A('edict','.5,.5,1.05 .5,.45,1.35',{txt:[note('In it',"It hadn't",['How emperors spoke: an edict of Diocletian, cut in stone'])]}));
+S('The government had tried',()=>CL_('chain2'));
+S("It hadn't worked",()=>RL('key2',1.9,'night'));
+S('Many had refused',()=>A('womcat','.5,.26,1.05 .5,.22,1.35'));
+S('they were neither worshipping',()=>CL_('temp4'),.1);
+S('So Galerius announced',()=>A('galar','.42,.42,1.5 .38,.44,1.9',{txt:[note('So Galerius','And then',['The Arch of Galerius, Thessaloniki'])]}));
+S('they could be Christians',()=>CL_('door5'),.1);
+S('And then comes the',()=>CL_('write5'));
+S('In return the edict',()=>QB([quote('In return',we('and themselves',.3),['“…it will be their duty','to pray to their god','for our safety,','for that of the state,','and for their own.”'],'Edict of Galerius, AD 311',{px:70,x:210,y:290,sd:0})],{id:'g'}));
+S('Think about that change',()=>RL('diocc',1.9,'lapis',{it:{ry:[-.3,.3]}}));
+S('the imperial government had',()=>A('nArge','.5,.45,1.05 .55,.42,1.4'),.1);
+S('Now one of the men',()=>A('galrc','.25,.42,2.1 .26,.5,1.8'));
+S('to pray to their',()=>CL_('pray1x'),.1);
+S('And notice the date',()=>RU('bith',[29.5,41.6],311,w('This is 311',.1),'AD 311',['the edict'],{px:150,w:1.05,x:-.80,u:.55,b:0,f:0,cam:[[w('And notice',-.2),-2.1,1.6,4.4,-.9,.6,0],[w('This is 311',.9),-.15,1.5,4.2,-.05,.7,0],[w('A year before',.9),.45,1.5,4.3,.40,.7,0],[w('A year before',9),.55,1.42,4.0,.42,.7,0,'lin']],cards:[{big:'AD 312',px:150,lines:['the battle'],w:1.05,x:1.45,z:-.42,t:w("Constantine's famous",-.1),ry:-.12}],pins:[{y:312,t:w("Constantine's famous",-.3)}],from:300,to:320,step:1,maj:5}));
+S('One of the emperors',()=>A('tetra','.40,.30,1.6 .40,.17,1.6'));
+S('before the most famous',()=>A('conpr','.60,.19,1.8 .55,.26,1.25'),.1);
+S('Galerius died a few',()=>CL_('candl2'));
+S("And it wasn't a",()=>CL_('fire5'));
+S('But the principle had',()=>CL_('key4'));
+};

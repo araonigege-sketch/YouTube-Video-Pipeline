@@ -35,26 +35,39 @@ def stream(d): return fade(nm(bp(W(d),450,3800)*(.55+.45*slow(d,.05,5))+.5*bp(W(
 def wind(d): return fade(nm(bp(W(d),130,620)*(.25+.75*slow(d,1.1,int(d*77)))),.8,.8)
 def grit(d): x=np.zeros(int(SR*d)); [x.__setitem__(slice(i,i+300),x[i:i+300]+bp(rng.standard_normal(300),800,5000)*rng.random()**2) for i in rng.integers(0,len(x)-300,int(d*60))]; return fade(nm(x+.12*bp(W(d),200,1200)),.2,.4)
 SH=json.load(open(R/'build/shots.json')); cnt={}
-SEA=('coas1','coas2','coas3','jhil2','jhill','gboa2','gal1','gal2','dhow1','dhow2','ist3','ist4'); STR=('brook','brook2','rain1'); FIRE=('cand1','cand3','men1','men3','men4','chcan'); WIND=('des1','des2','des3','dune1','cam1','cam3','mou1','mou2','mou3','cloud','sand1','sand2','whea','jer1','barl1','barl2','barl3')
-QUIET=(1364,1432) # the years 1933 to today: voice and one piece of music, nothing else
+SEA=('sea1','sea2','sea3','water1','water3'); STR=('river1',); FIRE=('fire1','fire2','fire3','fire4','fire5','fire6','candl1','candl2','candl3','candl4','candl5','lamp2','spark1'); WIND=('wheat1','cloud1','cloud2','cloud3','fog1','mist1','storm1','storm2','storm3','storm4','sand1','path1','path2','ruin1','ruin2','abbey1','tree1','tree2','vines1','road4','road6')
 def pen(d):
     x=bp(W(d),1800,7500); g=np.interp(T(d),np.arange(int(d/.09)+3)*.09,rng.random(int(d/.09)+3)**1.6); return fade(nm(x*g),.05,.15)
 def clink(): t=T(.5); f=rng.uniform(.96,1.05); return nm(sum(np.sin(2*np.pi*b*f*t)*np.exp(-t*k) for b,k in((3150,18),(4720,24),(6900,34),(8300,45))))
+def creak(d,seed=1): # a root under tension: slow stick-slip pulses through a woody body
+    r=np.random.default_rng(seed); n=int(SR*d); x=np.zeros(n+4000); i=0; v=slow(d,.7,seed+5)
+    while i<n: x[i]+=.4+.6*r.random(); i+=int(SR/(9+46*v[min(i,n-1)]**2)*r.uniform(.8,1.25))
+    x=x[:n]; y=bp(x,240,420)*1.0+bp(x,640,860)*.7+bp(x,1300,1900)*.35; return fade(nm(y*(.25+.75*slow(d,.45,seed+9))),.15,.35)
+def crack(d=.9,seed=1): # stone giving way: a sharp split and a little grit falling
+    r=np.random.default_rng(seed); n=int(SR*d); x=np.zeros(n+2000)
+    for k in range(5):
+        i=int(SR*(.0 if k==0 else r.uniform(.02,.22))); L=int(SR*.09); q=np.arange(L)/SR; x[i:i+L]+=(bp(r.standard_normal(L+300),350,5200)[:L]*np.exp(-q*70)+.7*np.sin(2*np.pi*r.uniform(110,170)*q)*np.exp(-q*45))*(1 if k==0 else r.uniform(.2,.6))
+    for k in range(26): i=int(SR*(.12+(d-.2)*r.beta(1.2,2.4))); L=int(SR*.03); q=np.arange(L)/SR; x[i:i+L]+=bp(r.standard_normal(L+300),1400,6500)[:L]*np.exp(-q*160)*r.random()**2*.35
+    return nm(x)
+def rustle(d): # leaves
+    return fade(nm(bp(W(d),2200,8200)*slow(d,.07,int(d*13))**2.2*(.3+.7*slow(d,.6,int(d*7)))),.3,.5)
+def scratch(d): # a stylus in wax
+    x=bp(W(d),900,4200); return fade(nm(x*np.interp(T(d),np.arange(int(d/.13)+3)*.13,rng.random(int(d/.13)+3)**1.4)),.05,.2)
 prev=None
 for x in SH:
     t,d,k=x['a'],x['b']-x['a'],x['kind']; u=[re.sub('[°@+].*$','',str(q)) for q in ([x['use']] if isinstance(x['use'],str) else x['use'])]; c=cnt[k]=cnt.get(k,-1)+1; pan=float(rng.uniform(-.3,.3)); has=lambda S:any(q in S or False for q in u)
-    if QUIET[0]<t<QUIET[1]: prev=u[0] if u else ''; continue
     bed='fire' if has(FIRE) else 'sea' if has(SEA) else 'str' if has(STR) else 'wind' if has(WIND) or k=='pillars' else None
     if bed: put(t-.15,{'fire':crackle,'sea':sea,'str':stream,'wind':wind}[bed](d+.45),{'fire':-27,'sea':-25,'str':-30,'wind':-32}[bed],pan*.6,.1)
     q0=u[0] if u else ''
     if q0.startswith('pen_'): e=x['done'][0][1]; n=min(1.3,.75+.07*len(q0[4:])); put(e-n,pen(n),-30,pan*.3,.05) # exactly while the nib is writing
-    elif q0=='m_ledger': [put(e-(.6 if nm_=='totals' else .7),pen(.65),-32,.05,.05) for nm_,e in x.get('done') or []]
-    elif q0=='m_coins': [put(t+.25+i*.17,clink(),-33+rng.uniform(-2,1),pan*.4,.15) for i in range(int(min(d-.4,2.6)/.17))]
-    elif q0=='m_pup' and prev!='m_pup': put(t+.1,whoosh(1.6,250,2400),-29,0,.2)
+    elif q0 in('cert','certa'): [put(e-.75,pen(.75),-30,pan*.3,.05) for nm_,e in x.get('done') or []]
+    elif q0 in('wax','waxb'): put(t+.1,scratch(d-.3),-31,.05,.05)
+    elif q0.startswith('coin'): put(t+.15,clink(),-31,pan*.4,.4)
+    elif q0.startswith(('web','flock')): put(t+.1,shim(2.2,900),-35,0,.7)
+    elif q0.startswith(('vine','three')): put(t+.05,creak(min(d,3.0),int(t)),-31,pan*.3,.2); put(t+.4,rustle(min(d,2.2)),-35,pan*.3,.2)
+    elif q0.startswith('paths') and prev!=q0: put(t+.1,shim(3.0,700),-33,0,.8)
     elif q0.startswith(('cite_','pew','tyl','rees')): put(t-.08,paper(.5,.9),-30,pan,.15)
     elif q0.startswith('rul_'): put(t-.15,whoosh(min(2.2,d)),-30,pan,.3); [put(e-.4,tick(),-28,0,.3) for nm_,e in x.get('done') or [] if ' pin ' in nm_]
-    elif q0 in('five','fiveb'): put(t+.1,shim(2.4,1050),-33,0,.7)
-    elif q0.startswith('m_ward') and prev!=q0: put(t+.1,thump(60,.6),-31,0,.4)
     prev=q0
     if k=='strata': put(t,grit(d),-31,pan,.2); put(t+.05,thump(),-25,0,.4)
     elif k=='land': put(t-.2,whoosh(min(2.6,d)),-28,pan,.35)
@@ -71,25 +84,17 @@ def at(p,phr,end=0):
     for i in range(len(L)):
         if L[i:i+len(q)]==q: w=TL['parts'][p-1]; return w[i+len(q)-1][2] if end else w[i][1]
     print('sound: not found',p,phr)
-def bristle(d): # a stiff brush pushed to and fro over sand
-    x=bp(W(d),900,6800); g=.18+.82*np.abs(np.sin(np.pi*T(d)*1.9+.4))**1.5; return fade(nm(x*g*(.6+.4*slow(d,.03,int(d*31)))),.08,.18)
-def stones(n,d,lo=1900,hi=5200): # n small stones landing within d seconds
-    x=np.zeros(int(SR*(d+.3)))
-    for _ in range(n):
-        i=int(rng.beta(2,2)*d*SR); L=int(SR*.045); q=np.arange(L)/SR; p=(np.sin(2*np.pi*rng.uniform(lo,hi)*q)*.6+bp(rng.standard_normal(L+200),1500,8000)[:L]*.4)*np.exp(-q*rng.uniform(90,190))*rng.random()**1.6; x[i:i+L]+=p
-    return nm(x)
-src=(R/'film/hook.js').read_text(); ST=[(float(a),float(b)) for a,b in re.findall(r'\[(\d+\.\d+),(\d+\.\d+),\d*\.\d+,zig',src[src.index('const ST='):src.index('const lay=')])]+[(85.6,91.6)]
-print('brush strokes in the opening',len(ST)); assert len(ST)>=12
-for a,b in ST: put(a,bristle(b-a),-28,0,.08)
-b0=at(4,'They hit')-.1; z0=at(14,'after everything')-.2
-for a,b in((b0+.1,b0+2.2),(b0+2.3,b0+5.4),(z0,z0+1.5),(z0+1.5,z0+3.4)): put(a,bristle(b-a),-28,0,.08)
-for t,f,g in[(36.4,lambda:grit(3.4),-31),(40.6,lambda:stones(170,2.6),-27),(69.6,lambda:stones(120,2.4),-30),(99.2,lambda:stones(420,2.5),-28),(104.6,lambda:stones(380,2.2),-28),(107.6,lambda:stones(15,.6),-28)]: put(t,f(),g,0,.35)
-def roll(d): x=np.zeros(int(SR*d)+4000); [x.__setitem__(slice(i,i+2400),x[i:i+2400]+tick()[:2400]*rng.uniform(.4,1)) for i in range(0,int(d*SR),int(SR*.085))]; return x
-for p,ph,dt,f,g,sn in [(1,'and do a little',.4,lambda:roll(3.2),-31,.15),(6,'A universal',.9,lambda:thump(88,.4),-25,.3),(6,'membership card',1.0,lambda:paper(.6,.9),-29,.15),(5,'The other has staff',.3,lambda:paper(2.4,1.0),-31,.2),(9,'It amplified it',.1,lambda:shim(2.4,700),-29,.7),
- (10,'your house',.1,lambda:whoosh(1.0,120,900),-28,.2),(10,'your land',.0,lambda:whoosh(1.0,120,900),-28,.2),(10,'your savings',.0,lambda:whoosh(1.0,120,900),-28,.2),(12,'After one generation',.2,lambda:roll(1.2),-31,.15),(12,'The big one has gained',.2,lambda:roll(1.2),-31,.15),(12,'After three generations',.2,lambda:roll(3.0),-31,.15),
- (14,'subscribe to the channel',-.75,tick,-20,.2),(14,'subscribe to the channel',-.73,lambda:shim(1.6,1700),-29,.6),(14,'subscribe to the channel',.15,tick,-19,.2),(14,'subscribe to the channel',.18,lambda:shim(2.4,2093),-28,.7)]:
-    t=at(p,ph)
-    if t is not None: put(t+dt,f(),g,0,sn)
+# the opening: light air on the wall, the root creeping, stone splitting where it breaks through, leaves at the end
+put(0,wind(66),-37,0,.1)
+CR=[(5.2,2.4),(8.4,3.2),(12.6,2.6),(17.0,3.0),(21.6,2.8),(26.4,2.6),(31.0,3.2),(35.4,3.0),(40.2,3.6),(44.8,3.4),(49.6,3.8),(55.0,3.6),(60.6,3.4)]
+for i,(t,d) in enumerate(CR): put(t,creak(d,i+3),-29,.25*(-1)**i,.25)
+for i,(t,g) in enumerate([(5.4,-30),(10.4,-28),(15.8,-29),(24.2,-29),(29.4,-29),(37.8,-26),(41.4,-25),(43.6,-27),(47.2,-28),(52.4,-28),(58.2,-29)]): put(t,crack(1.0,i+2),g,.3*(-1)**i,.45)
+for t,d in[(48.0,4.0),(54.0,5.0),(61.0,5.0),(77.9,4.2)]: put(t,rustle(d),-33,.1,.2)
+for x in SH:
+    q=x['use'][0] if x['use'] else ''
+    if str(q)=='hook' and x['a']>1000: put(x['a']+.1,creak(min(3.2,x['b']-x['a']-.4),int(x['a'])),-30,0,.25); put(x['a']+.5,rustle(min(3.5,x['b']-x['a']-.6)),-34,0,.2); put(x['a']+.35,crack(1.0,int(x['a'])),-29,.2,.45)
+a=at(19,'give it a like')+.55; b=at(19,'subscribe for more')+.35
+for t,f,g,sn in[(a,tick,-20,.2),(a+.02,lambda:shim(1.6,1700),-29,.6),(b,tick,-19,.2),(b+.03,lambda:shim(2.4,2093),-28,.7)]: put(t,f(),g,0,sn)
 L=SR*3; ir=np.stack([lp(rng.standard_normal(L)*np.exp(-np.arange(L)/SR*2.1),4000) for _ in 'LR'],1); ir/=np.sqrt((ir**2).sum(0))
 for c in(0,1): fx[:,c]+=.5*oaconvolve(wet[:,c],ir[:,c].astype('f4'))[:N]
 np.save(A/'fx.npy',fx); print('effects done, peak',float(np.abs(fx).max()))

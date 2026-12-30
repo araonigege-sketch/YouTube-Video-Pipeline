@@ -6,7 +6,7 @@ R=Path(__file__).resolve().parents[1]; V={str(v['id']):v for v in json.load(open
 def conf(f): # footage shot at 24 or 25 frames a second: show every real frame once at 30 (a touch slower) instead of repeating every sixth, which stutters
     r=subprocess.run(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=avg_frame_rate','-of','csv=p=0',str(f)],capture_output=True,text=True).stdout.strip().strip(',').split('/'); r=int(r[0])/int(r[1])
     return 'settb=1/30,setpts=N,fps=30,' if r<29 or 45<r<59 else 'fps=30,' # settb first: these files count time in 1/24 or 1/25 s, which rounded N/30 back onto the old beat
-BAKED=('chf3','rome1','wor1','cord','whea','parth','dhow1','lapt') # clips whose repeated frames are baked into the file itself (tools/repeats.py finds them): drop them and renumber
+BAKED=('wheat1', 'fire1', 'dawn1', 'quill1', 'sea2', 'tomb1', 'sick1x', 'candl1', 'sunst1', 'door6', 'lamp3', 'sand1') # clips whose repeated frames are baked into the file itself (tools/repeats.py finds them): drop them and renumber
 def drop(o):
     import numpy as np; from PIL import Image
     P=sorted(o.glob('[0-9][0-9][0-9].jpg')); I=[np.asarray(Image.open(p).convert('L').resize((320,180),Image.BILINEAR),'f4') for p in P]; d=[9e9]+[float(np.abs(a-b).mean()) for a,b in zip(I,I[1:])]; m=float(np.median(d)); k=[p for p,x in zip(P,d) if x>=max(.05,.22*m)]

@@ -185,3 +185,11 @@ Do not reuse the mosaic, sand or brush: repeat the method with a new object from
 4. Unchanged: ruler dates, screenshots of papers, big number moments, quotations.
 5. `node tools/texts.mjs` lists every text with its shot, times and place. `LT=1 node tools/stills.mjs ...` shows episode 6 in the new style; without it episode 6 draws as delivered.
 Status: **approved by the owner for episode 7 onwards** (2026-12-29); episode 6 stays as delivered. When copying this project for episode 7, set `LT` to true in `film/kit.js`. Everything else about the videos stays the same.
+
+## Lessons from episode 7 (`projects/christianity-rome`, 2026-12-30)
+1. **Start the hard downloads on day one, and give every slot a museum fallback.** Wikimedia refused for hours; about 65 slots went to Met and Cleveland pieces instead (their large files arrive at once). A swap means the label must be rewritten too: check that the words still name what is on screen.
+2. **Look at every late arrival at both ends of its move.** Tall statues arrive headless in a wide frame: start `y` near .15 for a standing figure and .25 for a seated one.
+3. **Check both leaves of a diptych, and every relief, for bare figures** before using the whole object; crop to the clothed half.
+4. **A place name in a label must match the building shown** (today's St Peter's is not Constantine's: say "the later church on the same site").
+5. **Name labels sit on a picture of that person, or on an object that carries the name** (Symmachus: the ivory inscribed SYMMACHORVM, framed on the inscription, not on the priestess).
+6. The hook is a new object again: a root that grows through a carved Roman stone (`film/hook.js`), returning during the later chapters and at the end. Do not reuse the stone, root or ivy.

@@ -4,9 +4,7 @@ import numpy as np,subprocess,json,sys
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 R=Path(__file__).resolve().parents[1]; A=R/'audio'; A.mkdir(exist_ok=True); SR=48000; DUR=json.load(open(R/'film/words.json'))['dur']; N=int(SR*DUR); X=3.0
-CUES=[('Hidden Wonders',0,137.4,0,1),('Digya',134.8,260,3,-1),('Journey To Ascend',257.6,354,2,0),('The Sky of our Ancestors',351.4,439.4,3,0),('Enchanted Journey',436.8,480.6,2,0),('Return of the Mummy',478,557.4,2,0),('Infados',554.8,642.6,3,-1),
- ('For Originz',640.2,773,2,0),('Dama-May',770.6,881.6,3,0),('Vulcan',879.2,954.4,3,0),('Majestic Hills',951.8,1018.6,3,0),('River Fire',1016.2,1161.2,3,0),('Lost Time',1158.8,1270.4,2,0),('Decline',1267.8,1340.6,2,0),
- ('Sad Trio',1338,1440,3,0),('Slow Heat',1437.6,1540.4,3,-1),('Trio for Piano, Cello, and Clarinet',1538,1606,2,0),('Crossing the Divide',1603.6,1694.4,2,0),('Hidden Wonders',1691.6,DUR,20,1)]
+CUES=[('Magistar',0,84.1,0,1),('Heavy Heart',81.1,228.6,2,0),('Mysterioso March',225.6,299.8,2,-1),('Myst',296.8,433.4,2,0),('Opium',430.4,517.3,2,0),('Virtutes Vocis',514.3,590.0,2,-1),('Silver Flame',587.0,704.2,2,-1),('Pride',701.2,785.5,2,0),('On the Passing of Time',782.5,884.0,2,0),('End of the Era',881.0,1009.6,2,0),('Crusade',1006.6,1118.4,2,0),('Wounded',1115.4,1220.5,2,0),('Juniper',1217.5,1307.1,2,0),('Impending Boom',1304.1,1419.6,2,0),('Rumination',1416.6,1540.8,2,0),('Ignosi',1537.8,1669.3,2,0),('String Impromptu Number 1',1666.3,1793.0,2,0),('Eternal Hope',1790.0,1892.0,2,0),('Magistar',1889.0,DUR,60,1)]
 def load(t):
     x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',str(R/f'media/music/{t}.mp3'),'-ar',str(SR),'-ac','2','-f','f32le','-'],capture_output=True,check=True).stdout,'<f4').reshape(-1,2)
     h=SR//10; m=len(x)//h; e=np.sqrt((x[:m*h].reshape(m,h*2)**2).mean(1))+1e-5; k=np.hanning(91); k/=k.sum(); s=np.sqrt(np.convolve(np.pad(e**2,45,'edge'),k,'valid')); ref=np.sqrt(np.median(e**2)); g=np.clip((ref/s)**.65,.35,4)

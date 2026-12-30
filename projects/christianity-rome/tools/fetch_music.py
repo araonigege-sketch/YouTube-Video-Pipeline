@@ -2,7 +2,7 @@
 import subprocess,urllib.parse,time
 from pathlib import Path
 M=Path(__file__).resolve().parents[1]/'media/music'; M.mkdir(parents=True,exist_ok=True)
-T='Hidden Wonders|Digya|Journey To Ascend|The Sky of our Ancestors|Enchanted Journey|Return of the Mummy|Infados|For Originz|Dama-May|Vulcan|Majestic Hills|River Fire|Lost Time|Decline|Sad Trio|Slow Heat|Trio for Piano, Cello, and Clarinet|Crossing the Divide'.split('|')
+T='Magistar|Heavy Heart|Mysterioso March|Myst|Opium|Virtutes Vocis|Silver Flame|Pride|On the Passing of Time|End of the Era|Crusade|Wounded|Juniper|Impending Boom|Rumination|Ignosi|String Impromptu Number 1|Eternal Hope'.split('|')
 for t in T:
     f=M/f'{t}.mp3'
     if f.exists(): continue

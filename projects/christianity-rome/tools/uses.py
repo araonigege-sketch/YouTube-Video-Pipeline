@@ -1,7 +1,7 @@
 """which clips and pictures the parts use: clips more than once, pictures more than twice, and what is still unused"""
 import re,glob,collections,json,os
 U=collections.defaultdict(list)
-for i in range(1,15):
+for i in range(1,20):
     for n,l in enumerate(open(f'film/parts/p{i}.js'),1):
         for k in re.findall(r"CL_\('(\w+)'",l)+re.findall(r"clip:'(\w+)'",l): U['c:'+k].append(f'p{i}:{n}')
         for k in re.findall(r"(?:A|RL|doc)\('(\w+)'",l)+re.findall(r"two\(\['(\w+)'",l)+re.findall(r"\],\['(\w+)'",l): U['a:'+k].append(f'p{i}:{n}')

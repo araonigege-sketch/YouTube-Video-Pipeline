@@ -1,0 +1,35 @@
+// Part 5: how it travelled. The empire's own roads and sea lanes, and the 2018 study.
+import{common}from'./common.js';
+export default k=>{const{S,w,we,land,line,glow,scene,K}=k,{X,W,H,E,pr,mix,ease,rnd}=K,C=common(k),{A,CL_,RL,cite,doc,name,word,note,road}=C;
+// the busiest links of Roman travel; lights run outward from Jerusalem along them, large towns first
+const N={jer:[35.2,31.8,0],ces:[34.9,32.5,.05],ant:[36.2,36.2,.12],dam:[36.3,33.5,.10],alx:[29.9,31.2,.24],cyp:[33,35,.18],tar:[34.9,36.9,.2],eph:[27.3,37.9,.32],smy:[27.1,38.4,.38],tro:[26.2,39.8,.42],thes:[22.9,40.6,.48],phi:[24.3,41,.46],cor:[22.9,37.9,.44],ath:[23.7,38,.46],rom:[12.5,41.9,.60],put:[14.1,40.8,.58],car:[10.3,36.85,.72],lyo:[4.8,45.8,.80],nic:[29.9,40.8,.50],anc:[32.9,39.9,.44],cyr:[21.9,32.8,.5],syr:[15.3,37.1,.56],mass:[5.4,43.3,.72],tarr:[1.25,41.1,.84],sal:[16.5,43.5,.66],mem:[31.3,29.9,.32],rho:[28.2,36.4,.3],cre:[25.1,35.3,.38]};
+const L_=[['jer','ces'],['jer','dam'],['dam','ant'],['ces','ant'],['ces','alx'],['ces','cyp'],['cyp','tar'],['ant','tar'],['tar','anc'],['anc','nic'],['cyp','rho'],['rho','eph'],['eph','smy'],['smy','tro'],['tro','phi'],['phi','thes'],['thes','ath'],['ath','cor'],['eph','cor'],['cor','syr'],['syr','put'],['put','rom'],['syr','car'],['rom','mass'],['mass','lyo'],['mass','tarr'],['alx','mem'],['alx','cyr'],['alx','rho'],['cre','rho'],['cre','syr'],['rom','sal'],['cyr','cre'],['nic','tro'],['car','tarr']];
+const net=(t0,t1,o={})=>land('med',o.cam||[[0,21,37.5,8.4,-4,58],[1,21,38,7.8,4,58]],{ex:4,fog:[.04,.05,.09],tint:[.42,.44,.54],id:o.id,free:1,over:(t,pj,a)=>{const p=o.p?o.p(t):pr(t,t0,t1),on=k=>E(p,N[k][2],N[k][2]+.05);X.save();X.globalCompositeOperation='screen';for(const[u,v]of L_){const q=N[u][2]<=N[v][2]?[u,v]:[v,u],g=pr(p,N[q[0]][2]+.02,N[q[1]][2]+.02);const[x0,y0]=pj(...N[q[0]]),[x1,y1]=pj(...N[q[1]]),mx=(x0+x1)/2,my=(y0+y1)/2-Math.hypot(x1-x0,y1-y0)*.12;const dr=(n,c,w_)=>{X.beginPath();X.moveTo(x0,y0);for(let i=1;i<=24*n;i++){const s=i/24;X.lineTo((1-s)**2*x0+2*s*(1-s)*mx+s*s*x1,(1-s)**2*y0+2*s*(1-s)*my+s*s*y1)}X.lineWidth=w_;X.strokeStyle=c;X.stroke()};dr(1,'rgba(150,180,220,.20)',2);if(g>0){dr(g,'rgba(255,190,100,.22)',9);dr(g,'rgba(255,224,166,.95)',2.6)}}X.restore();for(const k in N){const v=on(k),[x,y]=pj(...N[k]),big=/jer|ant|alx|eph|rom|cor|car|thes/.test(k)?1:.62;glow(x,y,18,'190,210,240',.35*(1-v));if(v>0){glow(x,y,96*big*(1+.6*(1-E(p,N[k][2]+.05,N[k][2]+.13))),'255,190,100',.85*v);glow(x,y,18*big,'255,250,230',v)}}if(o.acc){for(let i=0;i<230;i++){const c=Object.values(N)[i*7%28],x=c[0]+(rnd(i)-.5)*7,y=c[1]+(rnd(i+5)-.5)*4.4,v=E(t,o.acc+2.6*rnd(i+2)**.6,o.acc+.4+2.6*rnd(i+2)**.6);if(v>0){const[a_,b_]=pj(x,y);glow(a_,b_,34,'255,196,110',.7*v);glow(a_,b_,8,'255,250,230',v)}}}}});
+S(null,()=>CL_('road1'));
+S('But it did have',()=>A('tcolw','.5,.55,1.2 .5,.45,1.4'));
+S('The empire had built',()=>A('appia','.5,.5,1.05 .5,.45,1.3',{txt:[note('The empire had','facilitated maritime',['The Appian Way, begun in 312 BC'])]}));
+S('facilitated maritime travel',()=>CL_('sea1'),.1);
+S('and connected hundreds of',()=>net(0,1,{id:'0',p:()=>.0,cam:[[0,18,40,9.0,-4,60],[1,22,38,7.6,4,56]]}),.1);
+S('Across much of the',()=>A('ephst','.5,.5,1.05 .5,.45,1.3',{txt:[note('Across much of','All of that helped',['Ephesus, in the Greek-speaking east'])]}));
+S('All of that helped',()=>RL('sold1',2.4,'ember'));
+S('tax collectors and traders',()=>A('taxr','.5,.58,1.25 .45,.56,1.5'),.1);
+S('But anything can travel',()=>A('appi2','.5,.55,1.05 .5,.5,1.35'));
+S('including an idea',()=>CL_('road3'),.15);
+S('Take a merchant sailing',()=>land('aeg',[[0,24.6,37.6,3.4,-6,50],[1,25.4,37.8,3.1,6,50]],{ex:4,fog:[.07,.09,.13],routes:[[[[22.99,37.9],[23.9,37.45],[25.0,37.6],[26.2,37.75],[27.2,37.9]],'#ffcf7a',{d:2.6}]],labs:[['Corinth',22.88,37.9,w('Take a',.2),52,'l'],['Ephesus',27.34,37.94,w('Ephesus',-.1),52]]}));
+S("He's carrying goods",()=>A('glcon','.5,.5,1.05 .5,.45,1.3'));
+S('staying with friends',()=>A('kylix','.5,.5,1.05 .5,.5,1.35'),.1);
+S("If he's become a",()=>A('merch','.5,.45,1.05 .5,.40,1.35'));
+S('through those same',()=>CL_('hand1'),.1);
+S("He doesn't need",()=>A('paulp','.5,.42,1.05 .5,.38,1.35'));
+S('He just needs to',()=>A('talk2','.30,.42,1.6 .32,.40,2.0'));
+S('A study published in 2018',()=>cite('PLOS ONE','2018',['Spatial constraints on the','diffusion of religious innovations:','The case of early Christianity','in the Roman Empire'],'Jan Fousek and others',{px:68,h0:w('A study',.7),h1:w('tested',.9)}));
+S('Researchers took a computer',()=>net(0,1,{id:'a',p:t=>.02,cam:[[0,25,37,7.2,-6,54],[1,22,37.5,7.4,2,56]]}));
+S('along with estimates of',()=>A('plosm','.5,.5,1.05 .5,.5,1.15',{txt:[]}),.05);
+S('and asked whether',()=>A('forP','.5,.5,1.05 .5,.5,1.35'),.05);
+S('For the first two',()=>net(w('For the',.1),w('would predict',1.0),{id:'b',cam:[[0,27,35.5,5.2,-8,52],[1,20,38,7.9,4,57]]}));
+S('Bigger better connected',()=>net(-3,-2,{id:'c',p:()=>1,cam:[[0,30,34.5,4.2,-6,50],[1,14,40.5,4.4,6,50]]}));
+S('By the third century',()=>net(-3,-2,{id:'d',p:()=>1,acc:w('was accelerating',-.4),cam:[[0,19,39,7.0,-3,57],[1,18,40,9.0,3,60]]}));
+S("The study can't tell",()=>RL('valec',2.35,'indigo'));
+S('But it shows how',()=>A('appib','.5,.5,1.05 .5,.45,1.35'));
+S('could help carry the',()=>CL_('road4'),.1);
+};

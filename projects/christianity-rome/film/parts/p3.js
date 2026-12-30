@@ -1,0 +1,28 @@
+// Part 3: Pliny asks for a fire brigade.
+import{common}from'./common.js';
+export default k=>{const{S,w,we,land,wax,K}=k,{E}=K,C=common(k),{A,CL_,RL,RU,name,word,num,note,quote}=C;
+S(null,()=>CL_('door1'));
+S("And there's a wonderful",()=>RL('inkw1',1.9,'saffron'));
+S('Around the year 110',()=>RU('bith',[31.5,40.6],110,w('Around the',.1),'AD 110',['Pliny governs','Bithynia-Pontus'],{px:180}));
+S('a Roman official called',()=>A('plinc','.5,.48,1.05 .5,.46,1.5',{txt:[word('a Roman official','was governing','Pliny the Younger',['governor of Bithynia-Pontus'],{px:84})]}),-0.45);
+S('was governing a province',()=>land('bit',[[0,31.5,40.4,3.6,-10,48],[1,31.2,41.0,3.0,8,48]],{ex:4,fog:[.09,.09,.11],labs:[['Nicomedia',29.92,40.77,w('was governing',.2),50,'l'],['Black Sea',32.5,42.4,w('Black Sea',-.6),54]]}),.05);
+S('Pliny was the kind',()=>CL_('write1'));
+S('Lots of his letters',()=>A('plinm','.5,.35,1.05 .5,.45,1.45',{txt:[note('Lots of his','In one of',['Pliny’s letters in a Renaissance manuscript'])]}));
+S('In one of them',()=>CL_('fire1'));
+S('The city was poorly',()=>A('nicot','.5,.5,1.05 .5,.45,1.35',{txt:[note('The city was','So Pliny asks',['The site of Nicomedia, drawn in 1882'])]}));
+S('So Pliny asks whether',()=>CL_('fire2'));
+S('Just a hundred and',()=>wax({t:[w('Just a',-.05),w('He promises',1.2)],cam:[[.48,.48,1.04,-.02],[.52,.52,1.12,-.008]]}));
+S('Trajan says no',()=>wax({id:'b',wipe:w('Trajan says',.55),cam:[[.5,.5,1.12,-.008],[.5,.5,1.06,-.014]]}),.15);
+S('His reasoning',()=>A('trajg','.5,.36,1.05 .5,.32,1.35',{txt:[word('His reasoning','whatever their','Trajan',['emperor AD 98–117'])]}));
+S('Groups of men who',()=>A('colleg','.5,.45,1.05 .5,.42,1.35'));
+S('can quickly turn into',()=>A('tcolw','.5,.4,1.05 .5,.5,1.35'),.1);
+S('Trajan suggested providing',()=>CL_('water1'));
+S('But an organised fire',()=>A('vigil','.5,.5,1.05 .5,.45,1.35'));
+S('Absolutely not',()=>RL('trajh',2.35,'brick',{cam:[[0,.5,1.5,5.2,0,1.3,0],[1,.1,1.45,3.6,0,1.45,0]]}));
+S('Rome was so nervous',()=>CL_('foro3'));
+S('even a fire brigade',()=>A('romfi','.5,.5,1.05 .45,.45,1.35'),.1);
+S('So you can imagine',()=>CL_('dawn1'));
+S('about a group that',()=>A('catap','.5,.5,1.05 .5,.42,1.3'),.05);
+S("wouldn't sacrifice to the",()=>RL('altar1',2.1,'night'),.1);
+S('and worshipped someone they',()=>A('cruc2','.5,.38,1.05 .5,.33,1.35'),.1);
+};
