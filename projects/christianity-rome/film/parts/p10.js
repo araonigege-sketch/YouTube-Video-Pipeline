@@ -1,8 +1,9 @@
 // Part 10: plague and care, and Julian's complaint.
 import{common}from'./common.js';
 export default k=>{const{S,w,we,land,K}=k,{E,rnd}=K,C=common(k),{A,CL_,RL,RU,QB,name,word,note,quote,two}=C;
+const PL=[[29.9,31.2],[31.25,29.9],[32.5,31],[35.2,31.8],[34.9,32.5],[21.86,32.8],[35.2,33.3],[33.9,35.2],[36.16,36.2],[34.9,36.9],[30.7,36.9],[24.95,35.06],[27.34,37.94],[27.14,38.42],[23.73,37.97],[22.6,37.8],[14.3,32.64],[22.94,40.64],[32.86,39.93],[29.92,40.77],[15.28,37.07],[36.95,40.59],[28.98,41.01],[10.63,35.83],[10.3,36.85],[17.94,40.63],[14.3,40.85],[12.5,41.9],[7.75,36.9],[16.5,43.5],[6.6,36.37],[9.1,39.2]]; // Roman cities, roughly in order of distance from Alexandria
 S(null,()=>CL_('sick1x'));
-S('Around the middle of',()=>land('med',[[0,28,33,6.0,-6,54],[1,18,38,8.2,4,58]],{ex:4,fog:[.05,.05,.07],tint:[.60,.52,.48],over:(t,pj,a)=>{for(let i=0;i<70;i++){const x=30-24*rnd(i+3)*(i/70)**.5,y=31+11*rnd(i+9)*(i/70)**.4,v=E(t,a+.3+i*.045,a+.9+i*.045);if(v>0){const[p,q]=pj(x+(rnd(i)-.5)*5,y);k.glow(p,q,90,'190,40,20',.42*v)}}}}));
+S('Around the middle of',()=>land('med',[[0,28,33,6.0,-6,54],[1,18,38,8.2,4,58]],{ex:4,fog:[.05,.05,.07],tint:[.60,.52,.48],over:(t,pj,a)=>{PL.forEach(([x,y],i)=>{const v=E(t,a+.3+i*.1,a+1.1+i*.1);if(v>0){const[p,q]=pj(x,y);k.glow(p,q,150,'190,40,20',.50*v);k.glow(p,q,46,'255,110,60',.75*v)}})}}));
 S('Historians call it the',()=>A('nBish','.36,.24,1.4 .34,.20,1.7',{txt:[word('Historians call','Its origins','Plague of Cyprian',['named after the bishop of Carthage'])]}));
 S('Its origins exact',()=>A('laz1','.5,.5,1.05 .5,.45,1.35'));
 S('The bishop of Alexandria',()=>land('egy',[[0,30.6,30.4,3.4,-8,50],[1,30.1,31.0,2.6,6,50]],{ex:4,fog:[.10,.08,.07],labs:[['Alexandria',29.92,31.2,w('of Alexandria',.0),60]]}));
