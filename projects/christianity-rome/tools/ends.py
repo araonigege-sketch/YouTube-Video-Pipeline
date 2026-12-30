@@ -1,7 +1,7 @@
 """tools/ends.py : the last frames of every redrawn stretch and of every segment, against their neighbours (an encoder can starve its very last frame). Fix a named frame with tools/mend.sh <frame>."""
 import re,glob,subprocess,numpy as np
 from concurrent.futures import ThreadPoolExecutor
-P=1285;N=51227;E={s*P-1 for s in range(1,41)}
+P=1285;N=59754;E={s*P-1 for s in range(1,47)}
 for f in glob.glob('build/redo*.log')+glob.glob('build/oldlogs/*.log')+glob.glob('build/ends*.log'):
     for m in re.finditer(r'segment (\d+): frames (\d+)\.\.(\d+)',open(f).read()): E.add(int(m[1])*P+int(m[3]))
 E=sorted(e for e in E if 4<e<N-4)

@@ -35,7 +35,7 @@ const OVER=[];
 async function prep(t){const act=ALL.filter(s=>t>=s.a&&t<s.b).slice(-2);if(!act.length)act.push(ALL.find(s=>s.a>t)||ALL[ALL.length-1]);const now=new Set(act);for(const s of LAST)if(!now.has(s))s.free?.();LAST=now;await kit.ensure([...new Set(act.flatMap(s=>s.need(t)))]);return act}
 const reset=()=>{X.globalAlpha=1;X.globalCompositeOperation='source-over';X.filter='none';X.shadowColor='transparent'};
 function frame(t,act){reset();if(!act.length){X.fillStyle='#000';X.fillRect(0,0,W,H);return}
- X.save();act[0].f(t);X.restore();reset();if(act[1]){const s=act[1],k=ease((t-s.a)/(act[0].b-s.a));keep.g.setTransform(1,0,0,1,0,0);keep.g.drawImage(out,0,0);X.save();s.f(t);X.restore();reset();X.globalAlpha=1-k;X.drawImage(keep.c,0,0,W,H);reset()}
+ X.save();act[0].f(t);X.restore();reset();if(act[1]){const s=act[1],k=ease((t-s.a)/(act[0].b-s.a));keep.g.setTransform(1,0,0,1,0,0);keep.g.drawImage(out,0,0);X.save();s.f(t);X.restore();reset();if(k<1){X.globalAlpha=Math.min(1,1-k);X.drawImage(keep.c,0,0,W,H)}reset()}
  {const o=OVER.filter(c=>t>=c.t0&&t<=c.t1);if(o.length){kit.cards(t,o,1);reset()}}
  X.drawImage(vig,0,0,W,H);const f=Math.round(t*FPS);X.save();X.globalCompositeOperation='overlay';X.globalAlpha=.10;X.drawImage(grain,-Math.floor(rnd(f)*400),-Math.floor(rnd(f+77)*400));X.restore();
  const fi=1-E(t,0,.5),fo=Math.max(fi,E(t,DUR-.9,DUR-.06));if(fo>0){X.fillStyle=`rgba(0,0,0,${fo})`;X.fillRect(0,0,W,H)}}
