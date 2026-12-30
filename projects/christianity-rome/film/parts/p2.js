@@ -4,7 +4,7 @@ export default k=>{const{S,w,we,land,relic,scene,line,glow,penword,K}=k,{E,mix}=
 // the household's own collection: real bronzes, set down one after another
 const ROW=[['jupb',1.55,-2.75],['minb',1.45,-1.85],['merc',1.40,-1.0],['lar1',1.35,-.2],['isisb',1.35,.6],['harpk',1.15,1.35],['tyche',1.45,2.1],['bullb',.85,3.0]];
 const set=(o)=>relic(ROW.map(([q,h,x],i)=>({k:q,h,p:[x,0,(i%2)*-.35],ry:[.18-.02*i,-.12+.02*i],...(o.at?.[i]!=null?{at:o.at[i],dy:.5}:{})})).filter((_,i)=>o.hide!=i),{th:o.th||'ember',cam:o.cam,txt:o.txt,id:o.id});
-S(null,()=>A('foroS','.45,.52,1.04 .55,.60,1.3'));
+S(null,()=>A('foroS','.45,.52,1.04 .55,.60,1.3',{sk:1}));
 S('The Roman world was',()=>A('satur','.5,.45,1.05 .5,.42,1.25'));
 S('Jupiter Juno Mars',()=>A('triad','.5,.40,1.05 .5,.34,1.35'));
 S('Isis from Egypt',()=>RL('isist',2.3,'lapis',{txt:[word('Isis from','Mithras a','Isis',[],{y:200})]}),.05);
