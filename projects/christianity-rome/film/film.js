@@ -1,4 +1,4 @@
-// Why didn’t Judaism spread like Christianity and Islam? Film core. Deterministic: every frame is a pure function of t (seconds of narration).
+// How did Christianity conquer the Roman Empire? Film core. Deterministic: every frame is a pure function of t (seconds of narration).
 import * as THREE from 'three';
 import{makeKit}from'./kit.js';import{makeWorlds}from'./worlds.js';import{makeRuler}from'./ruler.js';import{makeHook}from'./hook.js';import{makeStage}from'./stage.js';import{makeSpecials}from'./specials.js';
 const Q=new URLSearchParams(location.search),SC=+(Q.get('s')||1),FPS=30,W=1920,H=1080,XF=.18;
@@ -15,14 +15,14 @@ const K={THREE,X,R,W,H,out,SC,FPS,cl,mix,ease,soft,pr,E,outc,back,win,rnd,nz,key
 let DUR=1;const norm=s=>s.toLowerCase().replace(/[’‘]/g,"'").normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9' ]+/g,' ').replace(/\s+/g,' ').trim();
 const ALL=[];let kit,LAST=new Set,vig,grain,keep;
 async function loadParts(){const D=await(await fetch('words.json')).json();DUR=D.dur;
- for(let n=1;n<=14;n++){let mod;try{mod=await import(`./parts/p${n}.js`)}catch(e){if(/Failed to fetch/.test(e.message)){console.log('no part '+n);continue}throw e}
+ for(let n=1;n<=19;n++){let mod;try{mod=await import(`./parts/p${n}.js`)}catch(e){if(/Failed to fetch/.test(e.message)){console.log('no part '+n);continue}throw e}
   const Wd=D.parts[n-1].map(w=>[norm(w[0]),w[1],w[2]]),toks=[];Wd.forEach((w,i)=>w[0].split(' ').filter(Boolean).forEach(x=>toks.push([x,i])));let cur=0;const list=[],bare=x=>x.replace(/'s?$/,'');
   const memo={},find=(p,from)=>memo[p+from]??(memo[p+from]=find0(p,from)),find0=(p,from)=>{const q=norm(p).split(' ');for(let i=from;i<=toks.length-q.length;i++){let k=0;while(k<q.length&&bare(toks[i+k][0])==bare(q[k]))k++;if(k==q.length)return i}console.error(`part ${n}: “${p}” not found after “${toks.slice(from,from+8).map(x=>x[0]).join(' ')}”`);return from};
   const w=(p,d=0)=>Wd[toks[find(p,cur)][1]][1]+d,we=(p,d=0)=>{const i=find(p,cur)+norm(p).split(' ').length-1;return Wd[toks[i][1]][2]+d};
-  const T0=n==1?0:D.parts[n-1][0][1]-.35,T1=n<14?D.parts[n][0][1]-.35:DUR;
+  const T0=n==1?0:D.parts[n-1][0][1]-.35,T1=n<19?D.parts[n][0][1]-.35:DUR;
   const S=(p,mk,lead=.12)=>{let a;if(p==null)a=T0;else if(typeof p=='number')a=p;else{const c=find(p,cur);cur=c;a=Wd[toks[c][1]][1]-lead}list.push({a,mk,at:p??'(start)'})};
   mod.default({S,w,we,...kit,K});cur=0;
-  list.forEach((s,i)=>{const a=s.a,b=(i+1<list.length?list[i+1].a+XF:T1+(n<14?XF:.05));if(b<=a+XF+.5)console.error(`part ${n}: “${s.at}” too short ${(b-a).toFixed(2)}`);
+  list.forEach((s,i)=>{const a=s.a,b=(i+1<list.length?list[i+1].a+XF:T1+(n<19?XF:.05));if(b<=a+XF+.5)console.error(`part ${n}: “${s.at}” too short ${(b-a).toFixed(2)}`);
    cur=typeof s.at=='string'&&s.at[0]!='('?find(s.at,cur):cur;const cc=cur,o=s.mk(a,b);if(!o||!o.f){console.error(`part ${n}: “${s.at}” gives no shot`);return}ALL.push({a,b,f:t=>{cur=cc;o.f(t,a,b)},need:t=>[...(o.need||[]),...(o.dyn?o.dyn(t,a,b):[])],done:o.done?.(a,b),use:o.use?[].concat(o.use):[],free:o.free,text:o.text,tx:o.tx,kind:o.kind||'x',part:n,at:s.at})})}
  ALL.sort((p,q)=>p.a-q.a);
  // rule: a word written with the pen or a date on the ruler must be complete, then stay whole for at least a second before the next picture starts to come in

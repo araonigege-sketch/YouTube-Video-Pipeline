@@ -1,0 +1,42 @@
+panth	Pantheon Rome interior
+partc	Parthenon Christian church painting
+clem	San Clemente Rome apse mosaic
+marim	Santa Maria Maggiore mosaic triumphal arch
+puden	Santa Pudenziana apse mosaic
+raven	Ravenna mosaic Sant'Apollinare Nuovo procession
+justn	Justinian mosaic San Vitale
+gamal	Gamaliel painting
+apost	Apostles before the council engraving Sanhedrin
+peter	Saint Peter preaching painting
+forum	Roman Forum painting Panini
+piran	Piranesi Roman Forum etching
+pira2	Piranesi Appian Way
+pira3	Piranesi Arch of Constantine
+robrt	Hubert Robert Roman ruins
+claud	Claude Lorrain harbour Rijksmuseum
+romma	map Roman Empire 1st century antique map
+nosvi	Roman funerary relief couple
+famil	Roman family relief funerary
+baker	Tomb of Eurysaces baker relief
+marke	Roman shop relief market
+taxre	Roman tax relief Neumagen
+schoo	Roman school relief Neumagen
+doctor	Roman physician relief
+templ	Temple of Saturn Rome
+maiso	Maison Carree Nimes
+segov	Roman aqueduct Segovia
+pomph	Pompeii street
+pompt	Pompeii thermopolium
+tricl	Pompeii triclinium fresco
+votiv	Roman votive healing relief
+heali	Christ healing the sick Rembrandt Hundred guilder
+heal2	healing of the paralytic catacomb fresco
+baptc	catacomb baptism fresco
+lazar	raising of Lazarus catacomb
+epita	early Christian epitaph fish loaves Priscilla
+magna	Dream of Constantine Piero della Francesca
+dream	Constantine's dream manuscript Paris Gregory
+helen	Saint Helena statue Capitoline
+arles	Constantine coin Milvian Chi-Rho helmet Ticinum medallion
+statb	Roman altar Victory coin Lugdunum
+sundi	Roman sundial

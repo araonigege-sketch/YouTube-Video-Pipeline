@@ -8,13 +8,13 @@ R=Path(__file__).resolve().parents[1];O=R/'film/img';sys.argv,K=[sys.argv[0],'-n
 sys.path.insert(0,str(R/'tools'))
 try: import land
 except KeyError: land=sys.modules['land']
-B=dict(med=(5,30,45,50,6,6),tun=(2,28,18,42,7,7),iber=(-14,28,12,48,6,6),yem=(35,9,56,24,7,7),hook=(22,3,94,43,6,6),eur=(18,22,62,60,6,6),jud=(30.5,27.5,41.5,35.5,8,8),brit=(-12,48.5,6,60,7,7),usa=(-126,23,-66,51,5,5))
+B=dict(bith=(26,36,42,45,7,7),ital=(6,36.5,19.5,47,7,7),egyp=(24,22.5,37.5,33,7,7),empi=(-11,24,44,55,5,6),med=(5,30,45,50,6,6),tun=(2,28,18,42,7,7),iber=(-14,28,12,48,6,6),yem=(35,9,56,24,7,7),hook=(22,3,94,43,6,6),eur=(18,22,62,60,6,6),jud=(30.5,27.5,41.5,35.5,8,8),brit=(-12,48.5,6,60,7,7),usa=(-126,23,-66,51,5,5))
 b=B[K][:4];dz,iz=B[K][4:];m=lambda la:math.asinh(math.tan(math.radians(la)))
 dem=np.asarray(land.mosaic('https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png',dz,b),np.float32);h=dem[...,0]*256+dem[...,1]+dem[...,2]/256-32768
 W=4200;H=round(W*(m(b[3])-m(b[1]))/math.radians(b[2]-b[0]));h=np.asarray(Image.fromarray(h).resize((W,H),Image.BICUBIC))
 sat=nd.gaussian_filter(np.asarray(land.mosaic('https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg',iz,b).resize((W,H),Image.LANCZOS),np.float32)/255,(2,2,0))
 px=(b[2]-b[0])*111000*math.cos(math.radians((b[1]+b[3])/2))/W;ex=min(16,max(3,px/70))
-lab,n=nd.label(h<=0);edge=set(np.unique(np.concatenate([lab[0],lab[-1],lab[:,0],lab[:,-1]])))-{0};sz=nd.sum(np.ones_like(h),lab,range(n+1));sea=np.isin(lab,[k for k in range(1,n+1) if (k in edge and sz[k]>6000) or (K in('eur','hook','med') and sz[k]>60000)])
+lab,n=nd.label(h<=0);edge=set(np.unique(np.concatenate([lab[0],lab[-1],lab[:,0],lab[:,-1]])))-{0};sz=nd.sum(np.ones_like(h),lab,range(n+1));sea=np.isin(lab,[k for k in range(1,n+1) if (k in edge and sz[k]>6000) or (K in('eur','hook','med','empi','bith') and sz[k]>60000)])
 G='/tmp/claude-0/s/573285870143/scratchpad/mock2/'
 def pj(q): return((q[0]-b[0])/(b[2]-b[0])*W,(m(b[3])-m(q[1]))/(m(b[3])-m(b[1]))*H)
 lk=Image.new('L',(W,H));dl=ImageDraw.Draw(lk)

@@ -1,0 +1,103 @@
+eagle	Roman eagle
+jup	Jupiter bronze statuette Roman
+lar	Lar statuette Roman bronze
+isisb	Isis statuette Roman
+merc	Mercury bronze statuette Roman
+minv	Minerva Roman bronze
+venus	Fortuna Roman statuette bronze
+herc	Hercules Roman statuette
+mithr	Mithras
+serapi	Serapis
+emper	Roman emperor portrait marble
+constn	Constantine portrait marble
+constc	Constantine coin
+solidus	solidus gold coin Roman
+victy	Victory Nike Roman bronze
+altar	Roman altar marble
+incens	Roman incense burner
+sacrif	Roman sacrifice relief
+lamp	Roman terracotta oil lamp Christian
+glassj	Roman glass jug
+glassb	Roman glass bowl
+bread	Roman banquet
+wool	spindle whorl loom Roman weaving
+shoe	Roman sandal shoe
+fayum	mummy portrait Roman period
+papyr	papyrus letter Greek Roman period
+stylus	Roman stylus writing
+ink	Roman inkwell
+helmet	Roman helmet soldier
+sarco	Roman sarcophagus
+sarcc	early Christian sarcophagus
+goldg	early Christian gold glass
+jonah	Jonah marble early Christian
+goods	Good Shepherd
+paulp	Saint Paul painting
+paulw	Saint Paul writing
+resur	Resurrection of Christ
+holyw	Holy Women at the tomb
+cruci	Crucifixion painting
+healg	Christ healing the sick
+lazar	Raising of Lazarus
+mercyw	Works of mercy
+sickv	visiting the sick
+hungr	feeding the hungry almsgiving
+martr	martyrdom saint
+lionm	Christian martyrs lions arena
+sebas	Saint Lawrence martyrdom
+cypri	Saint Cyprian
+ambr	Saint Ambrose
+milvb	Battle of the Milvian Bridge Constantine
+visio	Vision of Constantine
+helen	Saint Helena true cross
+nicae	Council of Nicaea
+bapti	Baptism of Constantine
+trajn	Trajan
+nerob	Nero
+diocl	Diocletian
+galer	Galerius
+julian	Julian the Apostate
+forum	Roman Forum
+pirap	Piranesi Appian Way
+pirac	Piranesi Arch of Constantine
+pirav	Piranesi Pantheon interior
+pirab	Piranesi basilica Saint Peter
+piras	Piranesi temple Saturn
+ruins	Hubert Robert ruins
+colos	Colosseum
+harbr	harbour ancient Claude Lorrain
+stmsh	ship in storm Saint Paul
+portt	seaport painting Roman
+fireR	fire of Rome Troy burning
+fireb	bucket fire fighting print
+senat	Roman senate
+templ	sacrifice at a temple painting
+bacch	Bacchus festival procession
+harve	harvest Roman ceres
+marrg	Roman couple portrait relief
+child	Roman child portrait
+slave	Roman slave
+apost	Apostles council Sanhedrin
+peter	Saint Peter preaching
+pente	Pentecost
+baptz	baptism early Christian
+buryd	burial of the dead
+grief	plague
+monks	scribe writing manuscript
+codex	gospel book leaf
+bibl	Bible leaf parchment
+chirho	chi-rho cross
+cross	processional cross Byzantine
+ivory	ivory plaque Christ late antique
+bishp	bishop
+theod	Theodosius
+stars	astronomy stars celestial globe
+sundl	sundial
+calnd	calendar months manuscript
+weigh	coin hoard Roman
+keys	Roman key
+signet	Roman ring intaglio
+seedp	Roman mosaic
+vinec	vine scroll relief grapes
+archm	triumphal arch
+loavs	loaves and fishes
