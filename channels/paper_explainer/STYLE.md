@@ -104,6 +104,8 @@ palette values and props are our own designs.
    whoosh and ding SFX, kept quiet. This channel uses SFX; Mr. Davos does not. Don't mix the two.
 7. **Ending:** the owner's rule, a like & subscribe prompt drawn in this style, with the host waving.
    A "share it with a friend" line can stay in the script.
+   **The channel name is on screen (owner, 2026-12-30, standing rule):** when the narrator says "subscribe to Football Telly", FOOTBALL TELLY appears as
+   he says the name, together with the SUBSCRIBE button (episodes 2, 3, 4 and 6 did this: a printed pill above the button; 7, 8 and 9 forgot it).
 
 ## Palette (our values)
 
@@ -220,6 +222,9 @@ The owner's ElevenLabs voice "Joe", exactly as in the Italian, German and French
     the AMOUNT line instead of the box, never a cheque with an empty box and the sum written elsewhere on the page. Use the `cheque(...)` helper with a
     `write_t`; the box already prints the currency sign, so write "117 million". It counts as one of the film's pencil writings; if the figure was
     already pencilled earlier, the cheque is the exception and is still filled in by pencil.
+    **Then the amount in words goes on the AMOUNT line** (owner, 2026-12-30: "That's the standard practice"): right after the figure, "three hundred and
+    twenty million euros", in the same handwriting, smaller and softer (INK2), without a second pencil, as on the Serie A cheque (`sc1.cheque_amount`).
+    Both fields are filled on every cheque that carries an amount; a cheque whose amount the script does not give keeps both empty.
 16. **Nothing half off-screen.** Characters and props must be whole in frame (feet included for full figures),
     unless the cut-off is deliberate: a waist-up close-up, a crane/hook/sign coming in from the edge — mark those
     with `item(..., bleed=True)` so QA knows.
