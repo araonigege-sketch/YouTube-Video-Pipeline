@@ -143,7 +143,7 @@ class Char:
 
     def _shoe(self, L, toe, kind, color):
         k = 1.15
-        d = (f'M{_f(-11 * toe)} {L - 10} q {_f(30 * toe * k)} -8 {_f(36 * toe * k)} 6 q 1 8 -7 8 '
+        d = (f'M{_f(-11 * toe)} {L - 10} q {_f(30 * toe * k)} -8 {_f(36 * toe * k)} 6 q {toe} 8 {-7 * toe} 8 '
              f'l {_f(-36 * toe * k + 7 * toe)} 0 q {_f(-5 * toe)} -6 0 -14 z')
         out = f'<path d="{d}" fill="{color}" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>'
         if kind == "boots":

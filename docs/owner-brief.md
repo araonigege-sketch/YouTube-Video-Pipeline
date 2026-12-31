@@ -210,3 +210,16 @@ Update this file whenever the owner gives new standing instructions.
   Kingdom Holding and Gotham FC logos by hand while Wikimedia was throttling: for one or two missing logos, asking the owner is the quickest way.
   Films over 400 MiB can't be sent in the chat (this one was 439): make the sending copy with x264 `-preset medium -crf 18 -tune animation`, audio copied
   (354 MiB, picture 99.4–99.8% the same), and check its size before sending.
+  **Owner's notes on ep. 10 (2026-12-31, "Brilliant video"), standing rules from now on:**
+  - **Music:** nine of our ten films open on the same track ("Investigations"), and all ten share the same eight tracks. Every new film opens on a track no earlier film
+    opened with, and most of its other sections are new too. Look for new tracks (docs/music.md) BEFORE staging.
+  - **Cheque words** are written as on a real cheque, not as spoken: $1.33 billion = "One billion, three hundred and thirty million dollars", never "one point three three
+    billion"; $4.2 billion = "Four billion, two hundred million dollars".
+  - **No usable photo of someone:** show the NAME alone, on a paper clip / card or beside the club's badge (as with Andres Gerber), never a stock character. A drawn
+    character only if it really looks like the person, and never in a row with real photos of others: it announces the missing picture.
+  - **A few "moment" scenes per film** (the Lagos fan and Christmas in the Man Utd film; here the plane to Abu Dhabi at 18:08 and the arrival in Thun): small, clean human or
+    place scenes between the figures, no clutter. About one every 3–4 minutes, planned at the storyboard. The agreed style stays.
+  - **Vary the props.** Ep. 10 used 42 calendars, 47 cash bundles, 26 sacks and 27 cups. Count them at the storyboard and find a different picture for repeats.
+  - **Shoes:** a foot pointing left was drawn wrongly (flat, with a spike) since the first film, so pairs did not match. Fixed in `rig._shoe` 2026-12-31.
+  - **"U-17" was said "U seventeen" (31:46).** The transcript spells both readings "U-17", so the word check passed it. `lexicon.json` now has U-15 … U-23 as
+    "Under-…", and voice.py lists every abbreviation, score and letter-number form: each one must be HEARD (phoneme check) before the narration is passed.

@@ -232,6 +232,14 @@ def respell(text: str, lex: dict) -> str:
     return text
 
 
+def spelled(text: str, lex: dict) -> list:
+    """Written forms that are not read as they look (U-17, 2–1, WSL, 1.33bn): a transcript comes back spelled the same whichever
+    way they are said, so each must be HEARD (phoneme check) before a narration is passed (owner, 2026-12-31: "U seventeen")."""
+    t = re.findall(r"[^\s“”\"(),;:?!]+", text)
+    t = {re.sub(r"[.’']s?$", "", x) for x in t if re.search(r"[A-Za-z]-?\d|\d-?[A-Za-z]|\d[–/-]\d|[A-Z]{2,}|[/&+]", x)}
+    return sorted(x for x in t if x not in lex)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("project")
@@ -282,6 +290,9 @@ def main():
     (vo / "join.json").write_text(json.dumps({"gap": GAP, "parts": join}, indent=1))
     (Path(a.project) / "words.json").write_text(json.dumps(words))
     print(f"{len(parts)} parts, {len(words)} words, {t - GAP:.2f} s")
+    todo = spelled(" ".join(f.read_text() for f in parts), lex)
+    if todo:
+        print("LISTEN to each of these (a transcript cannot tell how they were said):", ", ".join(todo))
     from .soft_check import check as soft            # openings too low or soft (owner, 2026-12-23)
     soft(Path(a.project))
     from .premier_check import check                 # locked pronunciation: a narration with a wrong "Premier" fails here
