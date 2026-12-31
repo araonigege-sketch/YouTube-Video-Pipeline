@@ -1,7 +1,7 @@
 # phrase | source[@from] | options     (ALIAS@sec = owner clip; Y: = owner slot; A: = photo; P: = pencil page; C: = chapter)
 0 | pe41329483@14.5
-paid almost 4 million dollars | GAT@48.7
-Not for a ship | GAT@8.7
+paid almost 4 million dollars | GAT@36.5
+Not for a ship | GAT@73
 For a place in a queue | DEC@238.8
 Its gas tanker needed to cross | px48347@2
 And that payment came on top | Y:ATL gas tanker crossing the lake, aerial
@@ -14,15 +14,15 @@ And technology designed specifically | BAS@27.5
 Yet here was the canal | pe41329487@40
 rationing its slots, because | pe4085112@4.5
 short of the one thing | Y:F24 low lake
-Fresh water. | px136086@9
+Fresh water. | px136086@4
 So what went wrong with | FIL@48.7
 Why is Panama now planning | Y:IND river from the air
-And was the expansion really | TRI@3.8
+And was the expansion really | TRI@5.3
 Let’s find out. | CSP@15.6 | quick=true
 To understand any of this | C:1 A canal that runs on rain
 you need to know one strange | pe6107944@5
 It runs on rain. | px152265@4
-Ships don’t cross Panama at | DEC@0.2
+Ships don’t cross Panama at | DEC@1.5
 P:lift | P:lift
 There are no pumps doing | DEC@276.2
 It’s all gravity. | DEC@98.9
@@ -53,7 +53,7 @@ with about 77% voting yes | A:certificate
 The new locks opened on | INA@44
 Their chambers are 427 metres | DEC@234.4
 about 1,400 feet | GAT@28
-They’re 55 metres wide | DEC@106
+They’re 55 metres wide | DEC@105
 And they have a water | FIL@21.3
 about 60 feet. | FIL@25.6
 But bigger locks present a | Y:MAR new locks
@@ -65,11 +65,11 @@ three basins per chamber | BAS@16.4
 Eighteen basins in total. | TRI@29.5
 P:basins | P:basins
 Instead of losing all that | FIL@27.9
-the canal gets to use | FIL@8.6
+the canal gets to use | FIL@55.4
 On paper, the numbers were | DEC@42.3
 The basins would allow about | Y:ATL basins from the air
 And even though the new | INA@90
-a crossing was projected to | GAT@2.5
+a crossing was projected to | Y:TLP ship in lock
 than one through the old | pe41329487@80 | reuse=the old locks
 Bigger ships, less water. | INA@105
 What could go wrong? | DEC@143.1

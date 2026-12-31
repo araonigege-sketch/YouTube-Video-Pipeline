@@ -11,7 +11,7 @@ None of those giants | px129181@10
 Okay, Joe, but that sounds | px12948@6
 It sounds worse than it | Y:MAR new locks aerial
 A canal doesn’t necessarily need | CSP@47.8
-to serve a commercially valuable | CSP@36.4
+to serve a commercially valuable | CSP@13.1
 And Panama has accommodated ships | Y:P4K ship
 considerably greater container capacities | Y:MAR big ship
 The expansion originally envisaged | Y:TLP ship
@@ -80,7 +80,7 @@ The 2023 figures describe | Y:P4K ship moving through
 and the old locks have | Y:GLK old lock operations
 their own water-conservation measures | Y:P4K old locks
 But the gap between the | Y:MAR basins empty
-and the operational reality | GAT@68.2
+and the operational reality | GAT@31.5
 And the canal authority’s own | Y:P4K administration or canal aerial
 illustrates the scale of | A:wrl
 That year, roughly 40% | px43629@1
@@ -88,7 +88,7 @@ associated with an average transit | Y:MAR ship in the new locks
 towards maintaining the lake’s | px208788@3
 To be fair, that doesn’t | GAT@55.6 | hold=one breath, one idea
 A much bigger ship can | Y:MAR big ship
-But how much water you | TRI@4.2 | reuse=deck cargo, the point of the line
+But how much water you | Y:P4K ship | reuse=deck cargo, the point of the line
 depends on how much the | Y:TLP loaded ship passing
 and how the locks are | Y:TLP lock
 And then there’s the sheer | px77340@3
@@ -99,7 +99,7 @@ an average of about 258 | px76936@5
 of fresh water a day | px356398@25
 to control salinity. | Y:GLK water draining from the lock
 That’s nearly a billion litres | px216722@5
-In the study’s own units | FIL@42 | crop=[0.1,0,0.72,0.72]
+In the study’s own units | FIL@42 | crop=[0.14,0,0.64,0.64]
 about 4.7 equivalent transits | Y:TLP ship in lock
 every single day, for seven | px174860@6
 Let’s turn that into money | px120177@3
@@ -110,4 +110,4 @@ And protecting the country’s drinking | px34325@4
 not something the canal can | px216060@4
 But it shows why, in | Y:WAT lake shore
 isn’t just an environmental job | px214622@5
-It’s an economic one too | CSP@0.4 | crop=[0.35,0.12,0.6,0.6]
+It’s an economic one too | px7338@4

@@ -7,8 +7,8 @@ beat_snap: 0.18
 
 shots:
   - {at: 0, src: "broll/pe41329483.mp4", from: 14.5, move: "none"}
-  - {at: "paid almost 4 million dollars", src: "pd/yt_0nDzCuDqsuk.mp4", from: 48.65, move: "none", real: true, speed: 0.963}
-  - {at: "Not for a ship", src: "pd/yt_0nDzCuDqsuk.mp4", from: 8.57, move: "none", real: true, speed: 0.922}
+  - {at: "paid almost 4 million dollars", src: "pd/yt_0nDzCuDqsuk.mp4", from: 36.5, move: "none"}
+  - {at: "Not for a ship", src: "pd/yt_0nDzCuDqsuk.mp4", from: 73.0, move: "none"}
   - {at: "For a place in a queue", src: "pd/yt_VF7cA6I3zGY.mp4", from: 238.8, move: "none"}
   - {at: "Its gas tanker needed to cross", src: "broll/px48347.mp4", from: 2.0, move: "none"}
   - {"at": "And that payment came on top", "src": "pd/pending_5.mp4"}
@@ -21,15 +21,15 @@ shots:
   - {at: "Yet here was the canal", src: "broll/pe41329487.mp4", from: 40.0, move: "none"}
   - {at: "rationing its slots, because", src: "broll/pe4085112.mp4", from: 4.5, move: "none"}
   - {"at": "short of the one thing", "src": "pd/pending_14.mp4"}
-  - {at: "Fresh water.", src: "broll/px136086.mp4", from: 9.0, move: "none", quick: true}
+  - {at: "Fresh water.", src: "broll/px136086.mp4", from: 4.0, move: "none", quick: true}
   - {at: "So what went wrong with", src: "pd/yt_kWrLidIySO8.mp4", from: 48.7, move: "none", real: true}
   - {"at": "Why is Panama now planning", "src": "pd/pending_17.mp4"}
-  - {at: "And was the expansion really", src: "pd/yt_7BiUOB1lHCM.mp4", crop: [0, 0.14, 0.86, 0.86], from: 3.8, move: "none", real: true}
+  - {at: "And was the expansion really", src: "pd/yt_7BiUOB1lHCM.mp4", crop: [0, 0.14, 0.86, 0.86], from: 5.3, move: "none", real: true}
   - {at: "Let’s find out.", src: "pd/yt_hOU7TM4-5Do.mp4", crop: [0, 0.12, 0.88, 0.88], from: 15.6, move: "none", quick: true, real: true}
   - {at: "To understand any of this", page: "chapter", n: 1, title: "A canal that runs on rain"}
   - {at: "you need to know one strange", src: "broll/pe6107944.mp4", from: 5.0, move: "none"}
   - {at: "It runs on rain.", src: "broll/px152265.mp4", from: 4.0, move: "none"}
-  - {at: "Ships don’t cross Panama at", src: "pd/yt_VF7cA6I3zGY.mp4", from: 0.2, move: "none"}
+  - {at: "Ships don’t cross Panama at", src: "pd/yt_VF7cA6I3zGY.mp4", from: 1.5, move: "none"}
   - {at: They’re lifted about 85 feet, page: illus, name: p_lift, a_sea: 0.15, a_up: 2.7, a_m: 4.1, a_lake: called Gatun Lake, a_across: sail across it, a_down: lowered back down}
   - {at: "There are no pumps doing", src: "pd/yt_VF7cA6I3zGY.mp4", from: 276.2, move: "none"}
   - {at: "It’s all gravity.", src: "pd/yt_VF7cA6I3zGY.mp4", from: 98.9, move: "none"}
@@ -90,8 +90,8 @@ shots:
   - {at: "with about 77% voting yes", page: "photo", src: "archive/certificate.png", zoom: 0.05}
   - {at: "The new locks opened on", src: "pd/yt_6Bldyo5tD_E.mp4", from: 44.0, move: "none", real: true}
   - {at: "Their chambers are 427 metres", src: "pd/yt_VF7cA6I3zGY.mp4", from: 234.33, move: "none"}
-  - {at: "about 1,400 feet", src: "pd/yt_0nDzCuDqsuk.mp4", from: 28.0, move: "none"}
-  - {at: "They’re 55 metres wide", src: "pd/yt_VF7cA6I3zGY.mp4", from: 106.0, move: "none"}
+  - {at: "about 1,400 feet", src: "pd/yt_0nDzCuDqsuk.mp4", from: 27.97, move: "none"}
+  - {at: "They’re 55 metres wide", src: "pd/yt_VF7cA6I3zGY.mp4", from: 105.0, move: "none", real: true}
   - {at: "And they have a water", src: "pd/yt_kWrLidIySO8.mp4", from: 21.3, move: "none", real: true}
   - {at: "about 60 feet.", src: "pd/yt_kWrLidIySO8.mp4", from: 25.6, move: "none", real: true}
   - {"at": "But bigger locks present a", "src": "pd/pending_57.mp4"}
@@ -103,11 +103,11 @@ shots:
   - {at: "Eighteen basins in total.", src: "pd/yt_7BiUOB1lHCM.mp4", crop: [0, 0.14, 0.86, 0.86], from: 29.5, move: "none", real: true}
   - {at: Think of them as steps, page: illus, name: p_basins, a_chamber: 0.15, a_basins: 2.7, a_fall: 4.7, a_refill: that stored water flows back, a_low: starting with the lowest}
   - {at: "Instead of losing all that", src: "pd/yt_kWrLidIySO8.mp4", from: 27.77, move: "none", real: true, speed: 0.803}
-  - {at: "the canal gets to use", src: "pd/yt_kWrLidIySO8.mp4", from: 8.6, move: "none", real: true}
+  - {at: "the canal gets to use", src: "pd/yt_kWrLidIySO8.mp4", from: 55.4, move: "none", real: true}
   - {at: "On paper, the numbers were", src: "pd/yt_VF7cA6I3zGY.mp4", from: 42.18, move: "none", real: true, speed: 0.775}
   - {"at": "The basins would allow about", "src": "pd/pending_68.mp4"}
   - {at: "And even though the new", src: "pd/yt_6Bldyo5tD_E.mp4", from: 90.0, move: "none", real: true}
-  - {at: "a crossing was projected to", src: "pd/yt_0nDzCuDqsuk.mp4", from: 1.38, move: "none"}
+  - {"at": "a crossing was projected to", "src": "pd/pending_70.mp4"}
   - {at: "than one through the old", src: "broll/pe41329487.mp4", from: 80.0, move: "none", reuse: "the old locks"}
   - {at: "Bigger ships, less water.", src: "pd/yt_6Bldyo5tD_E.mp4", from: 105.0, move: "none", real: true}
   - {at: "What could go wrong?", src: "pd/yt_VF7cA6I3zGY.mp4", from: 143.1, move: "none"}
@@ -140,12 +140,12 @@ shots:
     - {y: 8.35, yt: Article 2, t: no reservoirs, a: no reservoirs would be built, color: red, up: false}
     - {y: 10, yt: October, t: the vote, a: went to the vote, color: orange}
   - {at: "To be fair, the engineers", src: "pd/yt_VF7cA6I3zGY.mp4", from: 64.49, move: "none", real: true, speed: 0.991}
-  - {at: "According to the World Bank’s", src: "pd/yt_VF7cA6I3zGY.mp4", from: 219.5, move: "none"}
+  - {at: "According to the World Bank’s", src: "pd/yt_VF7cA6I3zGY.mp4", from: 219.2, move: "none"}
   - {at: "the canal authority studied options", src: "broll/px42701.mp4", from: 3.0, move: "none"}
   - {at: "or a much higher lake", src: "broll/px213431.mp4", from: 1.0, move: "none"}
   - {at: "Those options would have displaced", src: "broll/pe2317720.mp4", from: 2.0, move: "none"}
   - {at: "So it chose the basins", src: "pd/yt_VF7cA6I3zGY.mp4", from: 184.5, move: "none"}
-  - {at: "deeper channels and a modest", src: "pd/yt_VF7cA6I3zGY.mp4", from: 207.9, move: "none"}
+  - {at: "deeper channels and a modest", src: "pd/yt_VF7cA6I3zGY.mp4", from: 208.11, move: "none", real: true, speed: 0.772}
   - {"at": "in the lake’s maximum level", "src": "pd/pending_99.mp4"}
   - {at: "That was an understandable compromise", src: "pd/yt_VF7cA6I3zGY.mp4", from: 164.0, move: "none"}
   - {at: "The question is whether it", src: "pd/yt_VF7cA6I3zGY.mp4", from: 267.9, move: "none"}
@@ -162,7 +162,7 @@ shots:
   - {at: "Okay, Joe, but that sounds", src: "broll/px12948.mp4", from: 6.0, move: "none"}
   - {"at": "It sounds worse than it", "src": "pd/pending_113.mp4"}
   - {at: "A canal doesn’t necessarily need", src: "pd/yt_hOU7TM4-5Do.mp4", crop: [0, 0.12, 0.88, 0.88], from: 47.8, move: "none", real: true}
-  - {at: "to serve a commercially valuable", src: "pd/yt_hOU7TM4-5Do.mp4", crop: [0, 0.12, 0.88, 0.88], from: 36.34, move: "none", real: true, speed: 0.835}
+  - {at: "to serve a commercially valuable", src: "pd/yt_hOU7TM4-5Do.mp4", crop: [0, 0.12, 0.88, 0.88], from: 13.06, move: "none", real: true, speed: 0.941}
   - {"at": "And Panama has accommodated ships", "src": "pd/pending_116.mp4"}
   - {"at": "considerably greater container capacities", "src": "pd/pending_117.mp4"}
   - {"at": "The expansion originally envisaged", "src": "pd/pending_118.mp4"}
@@ -198,7 +198,7 @@ shots:
   - {"at": "To be clear, the lake", "src": "pd/pending_148.mp4"}
   - {at: "And the canal authority closely", page: "photo", src: "archive/lab5.jpg", zoom: 0.05}
   - {at: "But this is a source", src: "broll/px209665.mp4", from: 1.0, move: "none"}
-  - {at: "for a large part of", src: "pd/yt_hOU7TM4-5Do.mp4", crop: [0, 0.12, 0.88, 0.88], from: 27.6, move: "none", real: true}
+  - {at: "for a large part of", src: "pd/yt_hOU7TM4-5Do.mp4", crop: [0, 0.12, 0.88, 0.88], from: 27.41, move: "none", real: true, speed: 0.97}
   - {at: "So the salt has to", src: "broll/pe39554104.mp4", from: 4.0, move: "none"}
   - {at: "And here’s where it gets", src: "pd/yt_VF7cA6I3zGY.mp4", from: 147.0, move: "none"}
   - {at: "In May 2023, the canal", page: "photo", src: "archive/lab1.jpg", zoom: 0.05}
@@ -231,7 +231,7 @@ shots:
   - {"at": "and the old locks have", "src": "pd/pending_181.mp4"}
   - {"at": "their own water-conservation measures", "src": "pd/pending_182.mp4"}
   - {"at": "But the gap between the", "src": "pd/pending_183.mp4"}
-  - {at: "and the operational reality", src: "pd/yt_0nDzCuDqsuk.mp4", from: 68.09, move: "none", real: true}
+  - {at: "and the operational reality", src: "pd/yt_0nDzCuDqsuk.mp4", from: 31.5, move: "none", real: true}
   - {"at": "And the canal authority’s own", "src": "pd/pending_185.mp4"}
   - {at: "illustrates the scale of", page: "photo", src: "archive/wrl.jpg", zoom: 0.05}
   - {at: "That year, roughly 40%", src: "broll/px43629.mp4", from: 1.0, move: "none"}
@@ -239,7 +239,7 @@ shots:
   - {at: "towards maintaining the lake’s", src: "broll/px208788.mp4", from: 3.0, move: "none"}
   - {at: "To be fair, that doesn’t", src: "pd/yt_0nDzCuDqsuk.mp4", from: 55.6, move: "none", hold: "one breath, one idea", real: true}
   - {"at": "A much bigger ship can", "src": "pd/pending_191.mp4"}
-  - {at: "But how much water you", src: "pd/yt_7BiUOB1lHCM.mp4", crop: [0, 0.14, 0.86, 0.86], from: 4.2, move: "none", reuse: "deck cargo, the point of the line", real: true}
+  - {"at": "But how much water you", "src": "pd/pending_192.mp4"}
   - {"at": "depends on how much the", "src": "pd/pending_193.mp4"}
   - {"at": "and how the locks are", "src": "pd/pending_194.mp4"}
   - {at: "And then there’s the sheer", src: "broll/px77340.mp4", from: 3.0, move: "none"}
@@ -250,7 +250,7 @@ shots:
   - {at: "of fresh water a day", src: "broll/px356398.mp4", from: 25.0, move: "none", quick: true}
   - {"at": "to control salinity.", "src": "pd/pending_201.mp4"}
   - {at: "That’s nearly a billion litres", src: "broll/px216722.mp4", from: 5.0, move: "none"}
-  - {at: "In the study’s own units", src: "pd/yt_kWrLidIySO8.mp4", from: 42.0, move: "none", crop: [0.1, 0, 0.72, 0.72], real: true}
+  - {at: "In the study’s own units", src: "pd/yt_kWrLidIySO8.mp4", from: 42.0, move: "none", crop: [0.14, 0, 0.64, 0.64], real: true}
   - {"at": "about 4.7 equivalent transits", "src": "pd/pending_204.mp4"}
   - {at: "every single day, for seven", src: "broll/px174860.mp4", from: 6.0, move: "none"}
   - {at: "Let’s turn that into money", src: "broll/px120177.mp4", from: 3.0, move: "none"}
@@ -273,7 +273,7 @@ shots:
   - {at: "not something the canal can", src: "broll/px216060.mp4", from: 4.0, move: "none"}
   - {"at": "But it shows why, in", "src": "pd/pending_212.mp4"}
   - {at: "isn’t just an environmental job", src: "broll/px214622.mp4", from: 5.0, move: "none"}
-  - {at: "It’s an economic one too", src: "pd/yt_hOU7TM4-5Do.mp4", crop: [0.35, 0.12, 0.6, 0.6], from: 0.4, move: "none", real: true}
+  - {at: "It’s an economic one too", src: "broll/px7338.mp4", from: 4.0, move: "none"}
   - {at: "And water quality wasn’t the", page: "chapter", n: 7, title: "And then the rain stopped"}
   - {at: "Back in 2006, the expansion", src: "broll/px207982.mp4", from: 1.0, move: "none"}
   - {at: "how much municipal water", src: "broll/px25310.mp4", from: 1.0, move: "none"}
@@ -282,8 +282,8 @@ shots:
   - {at: "According to the same 2023", src: "broll/px273927.mp4", from: 4.0, move: "none"}
   - {at: "had already been exceeded by", src: "broll/px8253.mp4", from: 3.0, move: "none"}
   - {at: "The expanded canal hadn’t even", src: "pd/yt_VF7cA6I3zGY.mp4", from: 88.0, move: "none"}
-  - {at: "By the time of the", src: "pd/yt_hOU7TM4-5Do.mp4", crop: [0, 0.12, 0.88, 0.88], from: 38.6, move: "none", real: true}
-  - {at: "was approximately a third higher", src: "pd/yt_hOU7TM4-5Do.mp4", crop: [0, 0.12, 0.88, 0.88], from: 52.6, move: "none", real: true}
+  - {at: "By the time of the", src: "broll/px190323.mp4", from: 3.0, move: "none"}
+  - {at: "was approximately a third higher", src: "pd/yt_hOU7TM4-5Do.mp4", crop: [0, 0.12, 0.88, 0.88], from: 52.71, move: "none", real: true, speed: 0.928}
   - {at: "than the original projection for", src: "broll/px147075.mp4", from: 8.0, move: "none"}
   - {at: "The canal was facing greater", src: "broll/pe41329485.mp4", from: 20.0, move: "none", reuse: "lock shot from an earlier episode"}
   - {at: "than its original expansion plans", src: "pd/yt_VF7cA6I3zGY.mp4", from: 192.7, move: "none", real: true, speed: 0.915}
@@ -306,8 +306,8 @@ shots:
   - {"at": "around 36 ships a day.", "src": "pd/pending_244.mp4"}
   - {at: "December 2023, the daily", src: "broll/px11011.mp4", from: 5.0, move: "none"}
   - {"at": "with just six of those", "src": "pd/pending_246.mp4"}
-  - {at: "Ships using the new locks", src: "pd/yt_0nDzCuDqsuk.mp4", from: 36.0, move: "none"}
-  - {at: "of 44 feet, down from", src: "pd/yt_7BiUOB1lHCM.mp4", crop: [0, 0.02, 0.72, 0.72], from: 11.0, move: "none", hold: "one breath, one idea", real: true}
+  - {"at": "Ships using the new locks", "src": "pd/pending_247.mp4"}
+  - {"at": "of 44 feet, down from", "src": "pd/pending_248.mp4"}
   - {"at": "The canal had even planned", "src": "pd/pending_249.mp4"}
   - {"at": "18 ships a day in", "src": "pd/pending_250.mp4"}
   - {at: "Thankfully, improved rainfall and water-saving", src: "broll/px174773.mp4", from: 3.0, move: "none"}
@@ -450,7 +450,7 @@ shots:
   - {"at": "The main construction tender is", "src": "pd/pending_310.mp4"}
   - {"at": "with major construction expected to", "src": "pd/pending_311.mp4"}
   - {at: "and the reservoir targeted to", src: "broll/px79335.mp4", from: 8.0, move: "none"}
-  - {at: "become operational in the early", src: "broll/px137931.mp4", from: 3.0, move: "none"}
+  - {"at": "become operational in the early", "src": "pd/pending_313.mp4"}
   - {at: "In other words, the reservoir", src: "broll/px216058.mp4", from: 5.0, move: "none", hold: "one breath, one idea"}
   - {at: "But this time, the human", page: "chapter", n: 11, title: "The human cost"}
   - {"at": "According to the canal authority, around", "src": "pd/pending_316.mp4"}
@@ -481,10 +481,10 @@ shots:
   - {at: "Now, in fairness, this expansion", page: "chapter", n: 12, title: "Not a failure"}
   - {at: "In its 2026 financial year", page: "photo", src: "archive/news_fy26.png", zoom: 0.05}
   - {"at": "13,951 vessel transits in total", "src": "pd/pending_343.mp4"}
-  - {at: "up from 11,240 during the", src: "pd/yt_0nDzCuDqsuk.mp4", from: 74.0, move: "none"}
+  - {at: "up from 11,240 during the", src: "broll/px348106.mp4", from: 3.0, move: "none"}
   - {"at": "the drought-affected 2024 financial", "src": "pd/pending_345.mp4"}
-  - {at: "also reported record revenue", src: "broll/px51592.mp4", from: 4.0, move: "none"}
-  - {at: "in figures that were still", src: "broll/px1658.mp4", from: 3.0, move: "none"}
+  - {at: "also reported record revenue", src: "broll/px174006.mp4", from: 1.0, move: "none"}
+  - {at: "in figures that were still", src: "broll/px349094.mp4", from: 3.0, move: "none"}
   - {"at": "The new locks accounted for", "src": "pd/pending_348.mp4"}
   - {"at": "of the canal’s measured vessel", "src": "pd/pending_349.mp4"}
   - {"at": "That’s a volume-based measurement", "src": "pd/pending_350.mp4"}
@@ -494,7 +494,7 @@ shots:
   - {at: "The water problem, however, hasn’t", page: "chapter", n: 13, title: "The water problem hasn’t gone"}
   - {at: "In September 2026, Panama reduced", page: "photo", src: "archive/news_cut.png", zoom: 0.05}
   - {"at": "the number of daily reservation", "src": "pd/pending_356.mp4"}
-  - {at: "and the maximum permitted draught", src: "pd/yt_hOU7TM4-5Do.mp4", crop: [0, 0.12, 0.88, 0.88], from: 17.8, move: "none", real: true}
+  - {at: "and the maximum permitted draught", src: "pd/yt_0nDzCuDqsuk.mp4", from: 16.4, move: "none"}
   - {"at": "fell to 48 feet", "src": "pd/pending_358.mp4"}
   - at: Conditions improved, and by November
     page: illus

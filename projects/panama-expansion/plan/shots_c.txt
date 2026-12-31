@@ -6,7 +6,7 @@ around 1.3 billion litres | px147074@8
 According to the same 2023 | px273927@4
 had already been exceeded by | px8253@3
 The expanded canal hadn’t even | DEC@88
-By the time of the | CSP@38.6
+By the time of the | px190323@3
 was approximately a third higher | CSP@52.6
 than the original projection for | px147075@8
 The canal was facing greater | pe41329485@20 | reuse=lock shot from an earlier episode
@@ -30,8 +30,8 @@ In normal times, the canal | DEC@11.3
 around 36 ships a day. | Y:ATL ships
 December 2023, the daily | px11011@5
 with just six of those | Y:MAR new locks
-Ships using the new locks | GAT@36
-of 44 feet, down from | TRI@11.0 | crop=[0,0.02,0.72,0.72] | hold=one breath, one idea
+Ships using the new locks | Y:MAR new locks
+of 44 feet, down from | Y:MAR new locks | hold=one breath, one idea
 The canal had even planned | Y:CBS ships waiting at anchor
 18 ships a day in | Y:P4K quiet canal
 Thankfully, improved rainfall and water-saving | px174773@3
@@ -90,13 +90,13 @@ And so Panama is moving | Y:ROA road works at Río Indio
 a project it had been | Y:IND surveyors
 A new reservoir on the | Y:IND river valley
 P:indio | P:indio
-The estimated cost is about | Y:ROA machines | hold=one breath, one idea
+The estimated cost is about | Y:ROA machines | hold=one figure
 The canal authority estimates that | Y:WAT lake with ships
 support up to 15 more | Y:TLP ship
 The main construction tender is | Y:ROA workers
 with major construction expected to | Y:ROA road aerial
 and the reservoir targeted to | px79335@8
-become operational in the early | px137931@3
+become operational in the early | Y:IND Rio Indio
 In other words, the reservoir | px216058@5 | hold=one breath, one idea
 But this time, the human | C:11 The human cost
 According to the canal authority, around | Y:IND village on the river
@@ -127,10 +127,10 @@ a much bigger shipping business | Y:MAR big ship
 Now, in fairness, this expansion | C:12 Not a failure
 In its 2026 financial year | A:news_fy26
 13,951 vessel transits in total | Y:MAR ship in new locks
-up from 11,240 during the | GAT@74
+up from 11,240 during the | px348106@3
 the drought-affected 2024 financial | Y:CBS low lake
-also reported record revenue | px51592@4
-in figures that were still | px1658@3
+also reported record revenue | px174006@1
+in figures that were still | px349094@3
 The new locks accounted for | Y:ATL new locks
 of the canal’s measured vessel | Y:P4K big ship
 That’s a volume-based measurement | Y:P4K ship
@@ -140,7 +140,7 @@ have become to the business. | px216314@4
 The water problem, however, hasn’t | C:13 The water problem hasn’t gone
 In September 2026, Panama reduced | A:news_cut
 the number of daily reservation | Y:MAR new locks ship
-and the maximum permitted draught | CSP@17.8
+and the maximum permitted draught | GAT@16.4
 fell to 48 feet | Y:MAR new locks
 P:marks | P:marks
 But in December 2026, the | px234450@6
