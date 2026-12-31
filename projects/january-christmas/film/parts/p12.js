@@ -25,7 +25,7 @@ const buttons=(t,A0,l0,b0,G)=>{if(t<A0||G<=0)return;grade('#07050a',.55*E(t,A0,A
 S("And if you've now",()=>CL_('water'),.1);
 const EC=(id,o)=>hook({pics:PK,lamp:()=>1,names:0,use:'engine12'+id,...o});
 S('brilliant fact to drop',()=>EC('a',{doors:()=>DR,cam:[[T0+1,-.6,1.4,9.6,0,1.0,0],[ST,.5,1.2,9.0,0,1.0,0]],day:()=>D7,over:t=>buttons(t,w('give this a',-.35),L0,B0,1-E(t,ST-.45,ST-.05))}),.1);
-S('So the next time',()=>A('mosd','.62,.45,1.3 .4,.55,1.05',{amb:.85}),.05);
+S('So the next time',()=>A('mosd','.62,.45,1.36 .48,.55,1.14',{amb:.85}),.05);
 S('celebrate Christmas late',()=>A('snowB','.42,.55,1.35 .5,.5,1.05',{amb:.9}),.15);
 S('you can tell them',()=>Q.clocks({id:'12',still:1,num:0,l:'One calendar',r:'Another calendar',day:t=>13*60/11/5*1.0,z:[1.0,1.08],spin:t=>(t-1084)*.02}),.1);
 const rt=w("They're right on time"),dc=w('Just by a');

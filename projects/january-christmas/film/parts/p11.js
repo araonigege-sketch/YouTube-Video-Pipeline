@@ -9,7 +9,7 @@ const F4=(id,i,o={})=>Q.four({id:'11'+id,still:1,P:P4,on:(t,j)=>j==i?1:.12,...o}
 S("So let's line",()=>Q.four({id:'11a',P:P4}));
 S('The twenty-fifth of December',()=>F4('b',0,{z:[1.03,1.07]}),.1);
 S('Gregorian or Revised',()=>CL_('cyp'),.1);
-S('kept by Catholics',()=>A('snowA','.45,.68,1.25 .58,.60,1.6',{amb:.95}),.1);
+S('kept by Catholics',()=>A('snowA','.45,.55,1.32 .58,.56,1.6',{amb:.95}),.1);
 S('and many Eastern',()=>CL_('gr2'),.1);
 S('The seventh of January',()=>F4('c',2,{z:[1.03,1.07]}),.1);
 S('on the traditional Julian',()=>CL_('serb2'),.1);

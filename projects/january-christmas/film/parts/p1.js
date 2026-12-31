@@ -35,20 +35,20 @@ S('Three Christmases',()=>hook({cam:[[tc-.2,.9,1.6,7.3,1.72,2.0,0],[tc+1.7,1.72,
 S('And if you flew',()=>land('bar',[[0,38.0,34.5,7.5,-8,58],[1,41.5,37.2,5.6,6,50]],{ex:2.6,fog:[.10,.13,.18],tint:[1.0,.96,.90],routes:[[[[35.2,31.7],[37.6,35.2],[41.4,38.4],[44.5,40.18]],'#ffd27a',{d:2.4}]],labs:[['BETHLEHEM',35.2,31.7,37.7,50,'l'],['ARMENIA',44.5,40.18,38.9,56,'u']]}),.12);
 S('most Armenian Christians there',()=>CL_('arm1'),.15);
 const y6=w('sixth of January');
-S('yet another date',()=>hook({cam:[[y6-1.2,.1,2.3,6.4,-1.0,2.3,.2],[y6-.1,-1.5,2.25,4.6,-1.72,2.2,.2],[y6+1.6,-1.72,2.3,3.7,-1.72,2.22,.2]],day:()=>D6,doors:t=>[1,1,1,E(t,y6-.35,y6+.35)],lamp:t=>.55*E(t,y6-1.2,y6-.2),use:'engine7',pics:[...PK.slice(0,3),['arm1b',.5,.5,1.1]].map((p,i)=>i==3?['armint',.5,.5,1.1]:p),bells:[[3,y6]]}),.15);
+S('yet another date',()=>hook({cam:[[y6-1.2,.1,2.3,6.4,-1.0,2.3,.2],[y6-.1,-1.5,2.25,4.6,-1.72,2.2,.2],[y6+1.6,-1.72,2.3,3.7,-1.72,2.22,.2]],day:()=>D6,doors:t=>[1,1,1,E(t,y6-.330,y6+.35)],lamp:t=>.55*E(t,y6-1.2,y6-.2),use:'engine7',pics:[...PK.slice(0,3),['arm1b',.5,.5,1.1]].map((p,i)=>i==3?['armint',.5,.5,1.1]:p),bells:[[3,y6]]}),.15);
 // four dates: four plates laid side by side, the question handed to the viewer
 const f4=w('Four dates'),so=w("So what's going on"),ar=w('Are these Christians'),wr=w('Did somebody'),bd=w('Has Christianity');
 const PL=[['25 DECEMBER',D25],['6 JANUARY',D6],['7 JANUARY',D7],['19 JANUARY',D19]];
 const plates=(t,a,o={})=>{PL.forEach(([s],i)=>{const v=K.back(pr(t,o.at?.[i]??a+.1+i*.28,(o.at?.[i]??a+.1+i*.28)+.45));if(v<=0)return;const im=hook.plate(s).image,cw=790,ch=cw/4,x=W/2+(i%2?1:-1)*430+(o.dx?.(t,i)||0),y=H*.40+(i>1?1:0)*250+(1-v)*-180+(o.dy?.(t,i)||0),r=(o.r?.(t,i)||0)+[-.012,.010,.008,-.011][i];X.save();X.globalAlpha=K.cl(v*1.4);X.translate(x,y);X.rotate(r);X.shadowColor='rgba(0,0,0,.75)';X.shadowBlur=40;X.shadowOffsetY=18;X.drawImage(im,-cw/2,-ch/2,cw,ch);X.shadowColor='transparent';const hv=o.hot?.(t,i)||0;if(hv>0){X.globalCompositeOperation='screen';X.fillStyle=`rgba(255,196,90,${.30*hv})`;X.fillRect(-cw/2,-ch/2,cw,ch)}else if(o.dim){X.fillStyle=`rgba(10,6,4,${o.dim(t,i)})`;X.fillRect(-cw/2,-ch/2,cw,ch)}X.restore();if(hv>0)glow(x,y,560,'255,190,90',.38*hv)})};
 S('Four dates',()=>scene((t,e,a,b)=>{grade('#06080f',.55,'source-over');X.save();const z=mix(1.10,1,ease(pr(t,a,a+2)));X.translate(W/2,H/2);X.scale(z,z);X.translate(-W/2,-H/2);
  // the light moves from date to date, then settles nowhere: which one is it?
- plates(t,a,{hot:(t,i)=>{const q=(t-so)*3.6;if(q<0||t>ar-.1)return 0;return[0,3,1,2][Math.floor(q)%4]==i?1:0},dim:(t,i)=>t>so-.05?.34:0,dx:(t,i)=>t>ar?(i%2?-1:1)*(26*Math.max(0,Math.sin((t-ar)*9.5+(i>1?1.5:0)))*(1-E(t,wr-.4,wr)))+7*nz(t*30+i*9)*(1-E(t,wr-.4,wr)):0,r:(t,i)=>(i==2&&t>wr+.2?Math.PI*K.back(pr(t,wr+.3,wr+.9)):0)+(t>ar&&t<wr?.02*nz(t*26+i*5):0)});X.restore()},{clip:'gear1',need:[],use:'plates',motes:18,text:1,z:[1.05,1.2],L:0,txt:[{t0:so,t1:ar-.1,kind:'word',big:'Which one is right?',px:92,y:118,x:960,al:'center'}]}),.1);
+ plates(t,a,{hot:(t,i)=>{const q=(t-so)*3.6;if(q<0||t>ar-.1)return 0;return[0,3,1,2][Math.floor(q)%4]==i?1:0},dim:(t,i)=>t>=so?.34:0,dx:(t,i)=>t>ar?(i%2?-1:1)*(26*Math.max(0,Math.sin((t-ar)*9.5+(i>1?1.5:0)))*(1-E(t,wr-.4,wr)))+7*nz(t*30+i*9)*(1-E(t,wr-.4,wr)):0,r:(t,i)=>(i==2&&t>wr+.2?Math.PI*K.back(pr(t,wr+.3,wr+.9)):0)+(t>ar&&t<wr?.02*nz(t*26+i*5):0)});X.restore()},{clip:'gear1',need:[],use:'plates',motes:18,text:1,z:[1.05,1.2],L:0,txt:[{t0:so,t1:ar-.1,kind:'word',big:'Which one is right?',px:92,y:118,x:960,al:'center'}]}),.1);
 S('Has Christianity',()=>CL_('bday'),.12);
 const it=w("Here's where it gets"),ru=w('Ask a Russian');
 // the lamp travels along the shaft: a second drum has been turning in the dark all the time
 S('for the same person',()=>hook({cam:[[it-1.6,2.5,.5,5.2,1.72,.2,1],[it-.2,1.9,.5,5.4,1.3,.15,1],[it+1.0,-.6,.5,5.8,-.9,.1,1],[ru+.2,-1.4,.35,5.4,-1.72,.05,1]],day:()=>D7,doors:()=>[1,1,1,1],lamp:t=>E(t,it+.1,it+1.4),use:'engine8',pics:[...PK.slice(0,3),['armint',.5,.5,1.1]],text:1}),.1);
 S('Ask a Russian',()=>CL_('sn1'),.12);
-S('they might tell you',()=>A('mosd','.35,.6,1.05 .62,.45,1.3',{amb:.8}),.12);
+S('they might tell you',()=>A('mosd','.48,.6,1.14 .62,.45,1.36',{amb:.8}),.12);
 const r25=w('twenty-fifth of December');
 S('twenty-fifth of December',()=>hook({cam:[[r25-.3,-2.6,.4,4.6,-1.8,.03,1],[r25+2.6,-1.72,.25,4.3,-1.72,.03,1]],day:()=>D7,lamp:()=>1,doors:()=>[1,1,1,1],use:'engine9'}),.5);
 S('Even though',()=>CL_('phone2',{c:[.33,.42],z:[1.62,1.7]}),.12);

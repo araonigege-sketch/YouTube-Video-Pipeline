@@ -230,3 +230,6 @@ Status: **approved by the owner for episode 7 onwards** (2026-12-29); episode 6 
 4. Spinning drums cost about ten times a normal frame to draw. Start the render with the opening section first and let the others run beside it.
 5. Drop repeated footage frames (`BAKED` in `tools/clips.py`) as soon as `tools/repeats.py` names a clip.
 6. The downloaded clip files can be deleted once their frames are made, provided every address is in `media/cand` or `credits.json`: that frees the space the render needs.
+7. Old photographs and prints have a paper edge. `tools/borders.py` reads the check stills and lists pictures whose border comes into view as the camera moves: run it with the still checks, before rendering.
+8. A light that changes (a dimmed icon, a plate that lights up) eases over about a third of a second. A change in one frame reads as a flicker.
+9. Marker lines never run through words. When a caption is wider than its marker, the lines open and leave the words clear (`tapes` in `film/cal.js`).
