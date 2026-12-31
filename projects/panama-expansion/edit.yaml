@@ -530,8 +530,8 @@ shots:
   - {at: "Or tested tougher combinations of", src: "broll/px381413.mp4", from: 3.0, move: "none"}
   - {at: "Or given more weight to", page: "photo", src: "archive/lab2.jpg", zoom: 0.05}
   - {"at": "salt and water savings interact", "src": "pd/pending_384.mp4"}
-  - {at: "of that guarantees the crisis", src: "pd/yt_MhtwN6dihs0.mp4", box: true, from: 290.7, move: "none", quick: true}
-  - {at: "of 2023 could have been", src: "pd/yt_MhtwN6dihs0.mp4", box: true, from: 293.95, move: "none"}
+  - {at: "of that guarantees the crisis", src: "pd/yt_MhtwN6dihs0.mp4", box: true, from: 109.7, move: "none", quick: true}
+  - {at: "of 2023 could have been", src: "pd/yt_MhtwN6dihs0.mp4", box: true, from: 290.65, move: "none", real: true}
   - {at: "And securing more water would", src: "broll/px19657.mp4", from: 4.0, move: "none"}
   - {at: "environmental and human costs.", src: "broll/px191354.mp4", from: 1.0, move: "none"}
   - {at: "But a system with more", src: "pd/yt_VF7cA6I3zGY.mp4", from: 230.82, move: "none", crop: [0, 0, 0.62, 0.62], reuse: "the lake", real: true, speed: 0.795}
@@ -596,6 +596,12 @@ credits_extra:
   - ""
   - "PHOTOS"
   - "Panama Canal Authority, including “Canal de Panamá: 25 años en manos panameñas” (2025)"
+  - ""
+  - "“Emma Maersk hg” (AUTHOR TO CONFIRM), Wikimedia Commons, CC BY-SA 2.5"
+  - "“Panama Canal: Scenes of the Finished Canal” (1919), Library of Congress, public domain"
+  - ""
+  - "NEWS EXCERPTS"
+  - "France 24 English; DW Español"
   - ""
   - "HEADLINES SHOWN"
   - "gCaptain with Bloomberg, November 8, 2023; gCaptain, August 21, 2026; Panama Canal Authority, October 21, 2026"

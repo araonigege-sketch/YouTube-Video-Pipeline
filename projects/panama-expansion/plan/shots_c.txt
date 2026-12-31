@@ -166,8 +166,8 @@ additional water resources earlier | px367032@4
 Or tested tougher combinations of | px381413@3
 Or given more weight to | A:lab2
 salt and water savings interact | Y:TLP lock water
-of that guarantees the crisis | F24@290.7
-of 2023 could have been | F24@293.95
+of that guarantees the crisis | F24@109.7
+of 2023 could have been | F24@290.65
 And securing more water would | px19657@4
 environmental and human costs. | px191354@1
 But a system with more | DEC@230.9 | crop=[0,0,0.62,0.62] | reuse=the lake
