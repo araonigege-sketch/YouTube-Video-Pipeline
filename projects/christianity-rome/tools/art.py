@@ -20,7 +20,9 @@ def art(k,s):
     im=crop(k); w,h=im.size; r=(518*518/(w*h))**.5; dw,dh=[max(14,round(x*r/14)*14) for x in (w,h)]
     d=s.run(None,{s.get_inputs()[0].name:feed(im,dw,dh)})[0].squeeze(); lo,hi=np.percentile(d,[1,99]); d=np.clip((d-lo)/(hi-lo+1e-6),0,1); d=nd.gaussian_filter(nd.grey_dilation(d,5),1.6)
     D=Image.fromarray((d*255).astype('uint8')).resize((round(w*640/max(w,h)),round(h*640/max(w,h))),Image.BICUBIC); D.save(A/f'{k}_d.jpg',quality=92)
-    q=max(1,min(w,h)/1500); im=im.resize((round(w/q),round(h/q)),Image.LANCZOS) if q>1 else im
+    colour(k,im,D,1500)
+def colour(k,im,D,lim):
+    w,h=im.size; q=max(1,min(w,h)/lim); im=im.resize((round(w/q),round(h/q)),Image.LANCZOS) if q>1 else im
     if min(im.size)<1000: f=1000/min(im.size); im=im.resize((round(im.width*f),round(im.height*f)),Image.LANCZOS).filter(ImageFilter.UnsharpMask(2,60,2))
     a=np.asarray(im,'f4'); small=np.asarray(im.resize((200,200)),'f4'); ab=small-small.mean(2,keepdims=True); sat=np.abs(ab-ab.mean((0,1))).mean()
     PH=(R/'tools/photos.txt').read_text().split()
@@ -29,7 +31,7 @@ def art(k,s):
     elif sat<4.2 and k not in KEEP: # single-ink print or drawing: warm paper near, cool air far, brown ink
         g=np.asarray(ImageOps.autocontrast(im.convert('L'),cutoff=(1,2)),'f4')/255; dd=np.asarray(D.resize(im.size,Image.BICUBIC),'f4')/255; dd=nd.gaussian_filter(dd,12)[...,None]
         near,mid,far=np.array([252,224,170.]),np.array([240,214,178.]),np.array([176,202,206.]); pap=np.where(dd>.45,mid+(near-mid)*np.clip((dd-.45)/.55,0,1),far+(mid-far)*np.clip(dd/.45,0,1)); ink=np.array([40,22,14.]); a=ink+(pap-ink)*(g[...,None]**.92)
-    Image.fromarray(np.clip(a,0,255).astype('uint8')).save(A/f'{k}.jpg',quality=90); print(k,im.size,round(float(sat),1),flush=True)
+    Image.fromarray(np.clip(a,0,255).astype('uint8')).save(A/f'{k}.tmp',format='JPEG',quality=91); os.replace(A/f'{k}.tmp',A/f'{k}.jpg'); print(k,im.size,round(float(sat),1),flush=True)
 def cut(k,s): # mask aligned with art/<k>.jpg -> art/<k>_m.jpg, bounding box in art/<k>_m.json
     im=crop(k); w,h=im.size; m=s.run(None,{s.get_inputs()[0].name:feed(im,1024,1024)})[-1].squeeze(); m=1/(1+np.exp(-m)) if m.min()<-.01 or m.max()>1.01 else m
     m=Image.fromarray((np.clip(m,0,1)*255).astype('uint8')).resize((w,h),Image.BICUBIC); l,n=nd.label(np.asarray(m)>110)
@@ -45,3 +47,9 @@ mode,i,n=sys.argv[1],int(sys.argv[2]),int(sys.argv[3])
 if mode=='art': s=ses('depth.onnx'); [art(k,s) for k in [k for k in keys if k not in COIN and not (A/f'{k}.jpg').exists()][i::n]]
 if mode=='cut': s=ses('biref.onnx'); [cut(k,s) for k in [k for k in CUT if k in keys][i::n] if not (A/f'{k}_m.jpg').exists()]
 if mode=='coin': [coin(k) for k in COIN]
+if mode=='up': # sharper originals from media/up over the same picture: same crop, tint and depth, short side up to 2200
+    S=R/'media/up'
+    for k in sys.argv[4:]:
+        old=Image.open(A/f'{k}.jpg').size; im=crop(k); D=Image.open(A/f'{k}_d.jpg').convert('L')
+        if min(im.size)<=min(Image.open(R/f'media/art2/{k}.jpg').size): print('no gain',k); continue
+        assert abs(im.width/im.height-old[0]/old[1])<.02,(k,im.size,old); colour(k,im,D,2200)

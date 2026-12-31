@@ -5,6 +5,7 @@ S=json.load(open('build/shots.json'));W=json.load(open('film/words.json'))
 P=W['parts'] if isinstance(W['parts'],list) else list(W['parts'].values());w=[(q[1],re.sub(r"[^\w]",'',q[0].lower())) for p in P for q in p]
 STOP=set('a an the of in on for to and or who that which is was by with from its his their at as about ad bc now after today'.split())
 j=lambda v:' '.join(v) if isinstance(v,list) else (v or '')
+OK={'Roman graffiti: “Alexamenos worships his god”','Paul’s letters, copied about AD 200','A Roman slave’s collar','Saint Peter’s: the later church'} # looked at and wanted
 n=0;bad=0
 for s in S:
     for t in s.get('tx') or []:
@@ -13,7 +14,7 @@ for s in S:
         said=sum(x in near for x in K)/len(K) if K else 0;why=[]
         if len(sm.split())>7: why.append(f'{len(sm.split())} words')
         if said>=.5: why.append('the voice says it')
-        if not j(t.get('big')): why.append('only names the picture?')
+        if not j(t.get('big')) and sm not in OK: why.append('only names the picture?')
         if why: bad+=1
         print('!!' if why else 'ok',f'{int(a//60)}:{int(a%60):02d}',j(t.get('big')),'|',sm,'|',', '.join(why))
 lim=round(S[-1]['b']/120);print(f'{n} labels, limit {lim}; {bad} to look at');sys.exit(n>lim or bad>0)

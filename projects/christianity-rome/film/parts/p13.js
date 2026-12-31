@@ -4,12 +4,12 @@ export default k=>{const{S,w,we,land,K}=k,{E}=K,C=common(k),{A,CL_,RL,RU,QB,name
 S(null,()=>CL_('storm5'));
 S('In the year 311',()=>RU('bith',[27.9,43.1],311,w('Galerius was',-.35),'AD 311',['Galerius is dying'],{px:180}));
 S('And he issued an',()=>A('galh','.5,.5,1.05 .5,.45,1.35'));
-S('In it he complains',()=>A('edict','.5,.5,1.05 .5,.45,1.35',{txt:[note('In it',"It hadn't",['How emperors spoke: an edict of Diocletian, cut in stone'])]}));
+S('In it he complains',()=>A('edict','.5,.5,1.05 .5,.45,1.35'));
 S('The government had tried',()=>CL_('chain2'));
 S("It hadn't worked",()=>RL('key2',1.9,'night'));
 S('Many had refused',()=>A('womcat','.5,.26,1.05 .5,.22,1.35'));
 S('they were neither worshipping',()=>CL_('temp4'),.1);
-S('So Galerius announced',()=>A('galar','.42,.42,1.5 .38,.44,1.9',{txt:[note('So Galerius','And then',['The Arch of Galerius, Thessaloniki'])]}));
+S('So Galerius announced',()=>A('galar','.42,.42,1.5 .38,.44,1.9'));
 S('they could be Christians',()=>CL_('door5'),.1);
 S('And then comes the',()=>CL_('write5'));
 S('In return the edict',()=>QB([quote('In return',we('and themselves',.3),['“…it will be their duty','to pray to their god','for our safety,','for that of the state,','and for their own.”'],'Edict of Galerius, AD 311',{px:70,x:210,y:290,sd:0})],{id:'g'}));

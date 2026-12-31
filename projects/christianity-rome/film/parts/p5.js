@@ -7,10 +7,10 @@ const L_=[['jer','ces'],['jer','dam'],['dam','ant'],['ces','ant'],['ces','alx'],
 const net=(t0,t1,o={})=>land('med',o.cam||[[0,21,37.5,8.4,-4,58],[1,21,38,7.8,4,58]],{ex:4,fog:[.04,.05,.09],tint:[.42,.44,.54],id:o.id,free:1,over:(t,pj,a)=>{const p=o.p?o.p(t):pr(t,t0,t1),on=k=>E(p,N[k][2],N[k][2]+.05);X.save();X.globalCompositeOperation='screen';for(const[u,v]of L_){const q=N[u][2]<=N[v][2]?[u,v]:[v,u],g=pr(p,N[q[0]][2]+.02,N[q[1]][2]+.02);const[x0,y0]=pj(...N[q[0]]),[x1,y1]=pj(...N[q[1]]),mx=(x0+x1)/2,my=(y0+y1)/2-Math.hypot(x1-x0,y1-y0)*.12;const dr=(n,c,w_)=>{X.beginPath();X.moveTo(x0,y0);for(let i=1;i<=24*n;i++){const s=i/24;X.lineTo((1-s)**2*x0+2*s*(1-s)*mx+s*s*x1,(1-s)**2*y0+2*s*(1-s)*my+s*s*y1)}X.lineWidth=w_;X.strokeStyle=c;X.stroke()};dr(1,'rgba(150,180,220,.20)',2);if(g>0){dr(g,'rgba(255,190,100,.22)',9);dr(g,'rgba(255,224,166,.95)',2.6)}}X.restore();for(const k in N){const v=on(k),[x,y]=pj(...N[k]),big=/jer|ant|alx|eph|rom|cor|car|thes/.test(k)?1:.62;glow(x,y,18,'190,210,240',.35*(1-v));if(v>0){glow(x,y,96*big*(1+.6*(1-E(p,N[k][2]+.05,N[k][2]+.13))),'255,190,100',.85*v);glow(x,y,18*big,'255,250,230',v)}}if(o.acc){for(let i=0;i<230;i++){const c=Object.values(N)[i*7%28],x=c[0]+(rnd(i)-.5)*7,y=c[1]+(rnd(i+5)-.5)*4.4,v=E(t,o.acc+2.6*rnd(i+2)**.6,o.acc+.4+2.6*rnd(i+2)**.6);if(v>0){const[a_,b_]=pj(x,y);glow(a_,b_,34,'255,196,110',.7*v);glow(a_,b_,8,'255,250,230',v)}}}}});
 S(null,()=>CL_('road1'));
 S('But it did have',()=>A('tcolw','.5,.55,1.2 .5,.45,1.4'));
-S('The empire had built',()=>A('appia','.5,.5,1.05 .5,.45,1.3',{txt:[note('The empire had','facilitated maritime',['The Appian Way, begun in 312 BC'])]}));
+S('The empire had built',()=>A('appia','.5,.5,1.05 .5,.45,1.3'));
 S('facilitated maritime travel',()=>CL_('sea1'),.1);
 S('and connected hundreds of',()=>net(0,1,{id:'0',p:()=>.0,cam:[[0,18,40,9.0,-4,60],[1,22,38,7.6,4,56]]}),.1);
-S('Across much of the',()=>A('ephst','.5,.5,1.05 .5,.45,1.3',{txt:[note('Across much of','All of that helped',['Ephesus, in the Greek-speaking east'])]}));
+S('Across much of the',()=>A('ephst','.5,.5,1.05 .5,.45,1.3'));
 S('All of that helped',()=>RL('sold1',2.4,'ember'));
 S('tax collectors and traders',()=>A('taxr','.5,.58,1.25 .45,.56,1.5'),.1);
 S('But anything can travel',()=>A('appi2','.5,.55,1.05 .5,.5,1.35'));

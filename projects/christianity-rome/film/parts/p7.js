@@ -2,7 +2,7 @@
 import{common}from'./common.js';
 export default k=>{const{S,w,we,flock,vine,K}=k,{E}=K,C=common(k),{A,CL_,RL,RU,cite,name,word,num,note}=C;
 S(null,()=>CL_('spid1'));
-S('The honest answer',()=>A('census','.5,.45,1.05 .45,.42,1.35',{txt:[note('The honest','So historians',['From a monument that shows a Roman census, about 100 BC'])]}));
+S('The honest answer',()=>A('census','.5,.45,1.05 .45,.42,1.35'));
 S('So historians have to',()=>CL_('lib2'));
 S('comes from a sociologist',()=>cite('Princeton University Press','1996',['The Rise of Christianity'],'Rodney Stark',{px:104,h0:w('Rodney',-.2),h1:w('Rodney',.5)}),.1);
 S('Stark started with',()=>RU('empi',[33,38],40,w('about a thousand',.1),'1,000',['Christians in AD 40','(an assumption)'],{px:180,b:40,f:320,u:.0135,cam:[[w('Stark started',-.3),-2.2,2.1,5.6,-1.0,.6,0],[w('about a thousand',.9),.75,1.55,3.9,.62,.75,0],[w('about a thousand',8),.85,1.45,3.6,.66,.75,0,'lin']]}),-0.15);
