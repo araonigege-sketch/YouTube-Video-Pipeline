@@ -65,7 +65,7 @@ Update this file whenever the owner gives new standing instructions.
 "Why Didn't Judaism Spread Like Christianity and Islam?", 28:27, `projects/judaism-spread`. Built from episode 5's project; start episode 7 from this one. Lessons are in `channels/belief_files/STYLE.md`.
 Owner's verdict on episode 6: "our best yet in terms of editing quality". One change for later episodes: context texts leave the ivory cards for a clean lower third on the left, and nothing sits in the upper left.
 
-## Belief Files, episode 7 (rendered 2026-12-30, NOT accepted: labels to be fixed after the next video, see `projects/christianity-rome/LABELS_TODO.md`)
+## Belief Files, episode 7 (first version 2026-12-30 not accepted: too many labels; version 2 delivered 2026-12-31)
 "How Did Christianity Conquer the Roman Empire?", 33:12, `projects/christianity-rome`. First episode in the lower-third text style. Built from episode 6's project; start episode 8 from this one.
 Lessons are in `channels/belief_files/STYLE.md`.
 
@@ -75,3 +75,5 @@ Lessons are in `channels/belief_files/STYLE.md`.
 - **Give the owner a picture list at the start of each episode**; the files come back through a Drive folder.
   Measured 2026-12-31 with four sections at once: 5.7 frames a second before, about 7 with the faster encoder setting now in `tools/render.mjs` (short test, start-up included). Compressing the under-400 MB copy still adds 35-48 minutes.
   The under-400 MB copy of a 33-minute film gets only 1.3 Mbit/s and is visibly softer than the master (similarity .91-.94, against .96 at 7-10 Mbit/s). Owner decided 2026-12-31: **keep under 400 MB**; do not offer a larger copy again.
+- Episode 7 version 2: the owner changed the order and had it fixed first. 60 of 73 labels removed; 64 Met pictures replaced by full-size originals (`tools/met_full.py`, host images2.metmuseum.org now allowed) and 8 by the owner's Drive files (`PICTURES.md`). Use both steps at the START of every episode. Run the seam checks one after another, never all at once.
+- `tools/sources.py` in episodes 4 and 5 missed credits for pictures with capital letters in their short name; fixed, names sent to the owner.
