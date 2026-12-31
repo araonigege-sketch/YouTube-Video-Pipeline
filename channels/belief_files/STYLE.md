@@ -199,3 +199,18 @@ Status: **approved by the owner for episode 7 onwards** (2026-12-29); episode 6 
 10. **Glows on a map sit on real places**, never on random points that fall in the sea (see the list `PL` in part 10).
 11. **Look through every archway and window in place footage** for cars, scooters and visitors. When a line is about people, prefer a work of art (Rembrandt's Prodigal Son replaced a gateway with traffic behind it).
 12. **A long label must fit at both ends of the camera move**: check the first, middle and last frame of each animated shot that carries words.
+
+## Labels, corrected (owner, 2026-12-31, after episode 7; overrides anything above that says otherwise)
+1. **Bottom left corner**, ending about 94% of the way down (`LB=1018` in `film/kit.js`). Three-quarters down looked awkward. The old "nothing below y 890" no longer applies to labels.
+2. **Narrow**: lines wrap at 620 px (`LWMAX`), so a label rarely meets YouTube's centred captions.
+3. **Only vital context.** "They are meant to be used when they provide vital and essential contexts. Not always." At most one per two minutes on average. A label must pass all three: the voice does not say it; the viewer would miss the point without it; the meaning is seven words or fewer.
+4. **Never a label that only names a museum object**, however interesting. Exceptions: a real document being cited, or a picture that means nothing unexplained (a slave collar).
+5. A person the voice introduces ("a senator named Symmachus") gets no label.
+6. Unchanged: ruler dates, quotations, big numbers, screenshots of papers, and a religion's name when its passage starts.
+7. `python3 tools/labels.py` checks count, length and overlap with the narration. It must pass before rendering.
+
+## Picture list at the start of every episode (owner, 2026-12-31)
+1. Right after the shot plan, before downloading anything, give the owner a **picture list** (`PICTURES.md`): only items the museums' open collections cannot supply, mostly from Wikimedia Commons. One line each: file name to save it as, the exact Commons page, what it shows, the time it is needed, minimum width (1,920 px or the original), licence, and how badly it is needed.
+2. The owner passes the list to another room, which saves the files in **Belief Files / Episode N pictures** in Drive, keeping the file names.
+3. Collect them: list the folder with the Drive connector (`parentId = '<folder id>'`), then download each by link with `https://drive.usercontent.google.com/download?id=<id>&export=download&confirm=t` (tested 2026-12-31; needs "anyone with the link", which the Belief Files folder has). Do not pull pictures through the connector: it returns them as text.
+4. Check width, licence and content of each file before use. Keep building meanwhile: never wait on the list.

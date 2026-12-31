@@ -65,6 +65,11 @@ Update this file whenever the owner gives new standing instructions.
 "Why Didn't Judaism Spread Like Christianity and Islam?", 28:27, `projects/judaism-spread`. Built from episode 5's project; start episode 7 from this one. Lessons are in `channels/belief_files/STYLE.md`.
 Owner's verdict on episode 6: "our best yet in terms of editing quality". One change for later episodes: context texts leave the ivory cards for a clean lower third on the left, and nothing sits in the upper left.
 
-## Belief Files, episode 7 (delivered 2026-12-30)
+## Belief Files, episode 7 (rendered 2026-12-30, NOT accepted: labels to be fixed after the next video, see `projects/christianity-rome/LABELS_TODO.md`)
 "How Did Christianity Conquer the Roman Empire?", 33:12, `projects/christianity-rome`. First episode in the lower-third text style. Built from episode 6's project; start episode 8 from this one.
 Lessons are in `channels/belief_files/STYLE.md`.
+
+## Added 2026-12-31 (owner's review of Belief Files episode 7)
+- **On-screen labels: bottom left corner, short, and only for vital context.** Fewer is better (details in `channels/belief_files/STYLE.md`). The next Belief Files video must follow this; episode 7 is fixed after it.
+- **Speed: rendering should take 2.5 hours at most**, without lowering quality. Compress once, use all four cores, check everything in stills first (`tools/prof.mjs` measures where the time goes).
+- **Give the owner a picture list at the start of each episode**; the files come back through a Drive folder.
