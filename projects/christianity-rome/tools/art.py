@@ -22,7 +22,7 @@ def art(k,s):
     D=Image.fromarray((d*255).astype('uint8')).resize((round(w*640/max(w,h)),round(h*640/max(w,h))),Image.BICUBIC); D.save(A/f'{k}_d.jpg',quality=92)
     colour(k,im,D,1500)
 def colour(k,im,D,lim):
-    w,h=im.size; q=max(1,min(w,h)/lim); im=im.resize((round(w/q),round(h/q)),Image.LANCZOS) if q>1 else im
+    w,h=im.size; q=max(1,min(w,h)/lim,max(w,h)/8000); im=im.resize((round(w/q),round(h/q)),Image.LANCZOS) if q>1 else im
     if min(im.size)<1000: f=1000/min(im.size); im=im.resize((round(im.width*f),round(im.height*f)),Image.LANCZOS).filter(ImageFilter.UnsharpMask(2,60,2))
     a=np.asarray(im,'f4'); small=np.asarray(im.resize((200,200)),'f4'); ab=small-small.mean(2,keepdims=True); sat=np.abs(ab-ab.mean((0,1))).mean()
     PH=(R/'tools/photos.txt').read_text().split()
