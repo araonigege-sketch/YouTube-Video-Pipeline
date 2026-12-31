@@ -20,6 +20,7 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | ccoup | [Portrait of a Chinese Couple] | 1870s | The Met 2005.100.505.1 (38a) | CC0 |
 | confp | Portrait of Confucius | ca. 1658 | The Met 2025.981.8 | CC0 |
 | contem | The Contemplator | 1901 | Cleveland Museum of Art 1946.283 | CC0 |
+| crocS | Crocodile statue | late 1st century BCE–early 1st century CE | The Met 1992.13 | CC0 |
 | danlf | Fol. 341r, Daniel, historiated initial A, Daniel in the lions’ den | c. 1275–1300 | Cleveland Museum of Art 2008.2.341.a | CC0 |
 | danpr | Daniel Praying | 1849 | The Met 2023.675 | CC0 |
 | dvirg | Death of the Virgin | c. 1400 | Cleveland Museum of Art 1936.496 | CC0 |
@@ -29,6 +30,7 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | frame1 | The d’Orléans Family during a Fête Champêtre at Orléans House | 1864 | Cleveland Museum of Art 2024.9 | CC0 |
 | frame2 | Portrait of a Woman | 1860s | Cleveland Museum of Art 2022.13 | CC0 |
 | frame3 | Husband and Wife | c. 1860–65 | Cleveland Museum of Art 2022.11 | CC0 |
+| ghatA | The Ghat of Dasaswa Medh, Bénarès | 1865–68, published 1869–70 | Cleveland Museum of Art 2022.58.34 | CC0 |
 | grvm | Limestone grave marker | 4th century BCE | The Met 74.51.2484 | CC0 |
 | helmy | Helmet | late 1800s–early 1900s | Cleveland Museum of Art 1969.5 | CC0 |
 | hori | Book of the Dead of Hori | c. 1069–945 BCE | Cleveland Museum of Art 1921.1032 | CC0 |
@@ -100,6 +102,8 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 
 | Id | File | Author | Licence | Page |
 |---|---|---|---|---|
+| achM | Mourning of Akhilleus Louvre E643.jpg | Damon Painter | Public domain | https://commons.wikimedia.org/wiki/File:Mourning_of_Akhilleus_Louvre_E643.jpg |
+| ammitP | Early Ammit.jpg | AnonymousUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Early_Ammit.jpg |
 | ani | BD Weighing of the Heart.jpg | Photographed by the British Museum; original artist unknown | Public domain | https://commons.wikimedia.org/wiki/File:BD_Weighing_of_the_Heart.jpg |
 | avest | Videvdad Sadah (Zoroastrian religious code), opened to first chapter, unknown copyist, Yazd, Iran, 1647 AD - British Library, London - DSC00550.jpg | Daderot | CC0 | https://commons.wikimedia.org/wiki/File:Videvdad_Sadah_(Zoroastrian_religious_code),_opened_to_first_chapter,_unknown_copyist,_Yazd,_Iran,_1647_AD_-_British_Library,_London_-_DSC00550.jpg |
 | bhav | Bhavacakra Thikse.jpg | Redtigerxyz | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Bhavacakra_Thikse.jpg |
@@ -111,6 +115,10 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | egun1 | Cérémonie Egungun 17.jpg | Romario COFFI | CC0 | https://commons.wikimedia.org/wiki/File:C%C3%A9r%C3%A9monie_Egungun_17.jpg |
 | elea | Death of Eleazer.jpg | Gustave Doré | Public domain | https://commons.wikimedia.org/wiki/File:Death_of_Eleazer.jpg |
 | epi | Epikouros BM 1843.jpg | Unknown artistUnknown artist | Public domain | https://commons.wikimedia.org/wiki/File:Epikouros_BM_1843.jpg |
+| faraT | Faravahar on Fire Temple, Yazd.jpg | Bernard Gagnon | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Faravahar_on_Fire_Temple,_Yazd.jpg |
+| gilH | Hero lion Dur-Sharrukin Louvre AO19862.jpg | Unknown artistUnknown artist | Public domain | https://commons.wikimedia.org/wiki/File:Hero_lion_Dur-Sharrukin_Louvre_AO19862.jpg |
+| gilT | Tablet XI or the Flood Tablet of the Epic of Gilgamesh, currently housed in the British Museum in London.jpg | Osama Shukir Muhammed Amin FRCP(Glasg) | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Tablet_XI_or_the_Flood_Tablet_of_the_Epic_of_Gilgamesh,_currently_housed_in_the_British_Museum_in_London.jpg |
+| gilV | The Newly Discovered Tablet V of the Epic of Gilgamesh. Meeting Humbaba, with Enkidu, at the Cedar Forest. The Sulaymaniyah Museum, Iraqi Kurdistan.jpg | Osama Shukir Muhammed Amin FRCP(Glasg) | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:The_Newly_Discovered_Tablet_V_of_the_Epic_of_Gilgamesh._Meeting_Humbaba,_with_Enkidu,_at_the_Cedar_Forest._The_Sulaymaniyah_Museum,_Iraqi_Kurdistan.jpg |
 | herc | Herculanean Rolls - Papyrus 157-152.png | de:Walter Scott (scholar) (1855–1925) | Public domain | https://commons.wikimedia.org/wiki/File:Herculanean_Rolls_-_Papyrus_157-152.png |
 | hotep | BD Field of Hotep.jpg | Published by James Wasserman; facsimile made by E. A. Wallis Budge; original artist unknown | Public domain | https://commons.wikimedia.org/wiki/File:BD_Field_of_Hotep.jpg |
 | hun | The judgement of the dead in the presence of Osiris.jpg | Hunefer | Public domain | https://commons.wikimedia.org/wiki/File:The_judgement_of_the_dead_in_the_presence_of_Osiris.jpg |
@@ -119,14 +127,18 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | jossb | Burning fake money.JPG | Clemensmarabu | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Burning_fake_money.JPG |
 | jpal | Jain Temple, Palitana.jpg | Nirajdharamshi | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Jain_Temple,_Palitana.jpg |
 | lunyu | Manuscript of Lunyu, text by Kong Anguo with commentary by Zheng Xuan.jpg | anonymous | Public domain | https://commons.wikimedia.org/wiki/File:Manuscript_of_Lunyu,_text_by_Kong_Anguo_with_commentary_by_Zheng_Xuan.jpg |
+| malW | Malagasy Woman (26905387615).jpg | Rod Waddington from Kergunyah, Australia | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Malagasy_Woman_(26905387615).jpg |
 | menp | Menander I, portrait from coinage.jpg | CNG Coins | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Menander_I,_portrait_from_coinage.jpg |
 | milk | King Milinda ask questions.jpg | Horace van Ruith | Public domain | https://commons.wikimedia.org/wiki/File:King_Milinda_ask_questions.jpg |
 | nirv | Gautama Buddha gains nirvana.jpg | Chanrasmey Miech | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Gautama_Buddha_gains_nirvana.jpg |
 | nosy | Nosy-iranja-beach.jpg | Moongateclimber | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nosy-iranja-beach.jpg |
+| odyF | Fragment Odyssee 2245 2.jpg | Zunkir | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Fragment_Odyssee_2245_2.jpg |
 | ossu | Zoroastrian ossuary, 7th-8th century CE, Hirman Tepe, Uzbekistan.jpg | ALFGRN | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Zoroastrian_ossuary,_7th-8th_century_CE,_Hirman_Tepe,_Uzbekistan.jpg |
 | p46 | Ann Arbor, University of Michigan P.Mich.inv. 6238 (Papyrus 46) fol. 142r - 2 Corinthians 11,33-12,9.jpg | Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Ann_Arbor,_University_of_Michigan_P.Mich.inv._6238_(Papyrus_46)_fol._142r_-_2_Corinthians_11,33-12,9.jpg |
 | phar | Dispute of Jesus and the Pharisees (89477737).jpg | Gustave Doré | Public domain | https://commons.wikimedia.org/wiki/File:Dispute_of_Jesus_and_the_Pharisees_(89477737).jpg |
 | psq | Psalms Scroll (cropped).jpg | Photograph: the Israel Antiquities Authority 1993; photographer not named | Public domain | https://commons.wikimedia.org/wiki/File:Psalms_Scroll_(cropped).jpg |
+| qafC | Eingang der Qafzeh-Höhle.jpg | LS | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Eingang_der_Qafzeh-H%C3%B6hle.jpg |
+| qafS | Qafzeh.JPG | Wapondaponda | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Qafzeh.JPG |
 | qcity | Along the River During the Qingming Festival (detail of original).jpg | Zhang Zeduan | Public domain | https://commons.wikimedia.org/wiki/File:Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg |
 | qingm | Five coloured papers on a grave mound, Bukit Brown Cemetery, Singapore - 20110326-02.jpg | Jacklee | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Five_coloured_papers_on_a_grave_mound,_Bukit_Brown_Cemetery,_Singapore_-_20110326-02.jpg |
 | qkbig | Qur'an folio 11th century kufic.jpg | Unknown artistUnknown artist | Public domain | https://commons.wikimedia.org/wiki/File:Qur%27an_folio_11th_century_kufic.jpg |
@@ -157,6 +169,7 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | can2 | Andri Wijayanto | https://www.pexels.com/video/serene-church-ambiance-with-candlelights-39997752/ |
 | candl | Faisal Ibne Kalam | https://www.pexels.com/video/aerial-view-of-evening-candlelit-ceremony-40952244/ |
 | care | Kampus Production | https://www.pexels.com/video/a-person-talking-to-an-elderly-man-7522218/ |
+| caveL | Florian Delée | https://www.pexels.com/video/the-entrance-to-a-cave-with-trees-and-water-17360918/ |
 | chf2 | RDNE Stock project | https://www.pexels.com/video/a-chinese-family-dress-in-traditional-clothes-6691557/ |
 | chf3 | RDNE Stock project | https://www.pexels.com/video/a-family-celebrating-the-chinese-new-year-6691471/ |
 | chq | SHEMÁ    . | https://www.pexels.com/video/quiet-church-service-with-praying-worshippers-36550404/ |
@@ -248,6 +261,13 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | pup1 | Vlada Karpovich | https://www.pexels.com/video/kids-watching-a-puppet-show-7351834/ |
 | pup2 | Vlada Karpovich | https://www.pexels.com/video/kids-watching-puppet-show-7351835/ |
 | pup3 | Ron Lach | https://www.pexels.com/video/a-children-performing-shadow-play-10045858/ |
+| quA | Prime Media Photography | https://www.pexels.com/video/man-reading-quran-5788681/ |
+| quB | Alena Darmel | https://www.pexels.com/video/a-man-reading-a-prayer-from-quran-8165770/ |
+| quC | Prime Media Photography | https://www.pexels.com/video/man-reading-quran-in-a-mosque-5788724/ |
+| reedA | Geun Goh | https://www.pexels.com/video/beautiful-sunset-over-serene-river-landscape-41750326/ |
+| reedB | 정규송 Nui MALAMA | https://www.pexels.com/video/gentle-breeze-blowing-through-river-reeds-40434219/ |
+| reedC | 대정 김 | https://www.pexels.com/video/close-up-view-of-reeds-6451680/ |
+| reedD | 대정 김 | https://www.pexels.com/video/reeds-near-the-river-6178658/ |
 | sculp | Tima Miroshnichenko | https://www.pexels.com/video/man-sculpting-a-statue-6719220/ |
 | seasky | Marianna Sigov | https://www.pexels.com/video/calm-ocean-under-dramatic-cloudy-sky-40128852/ |
 | skel | Miguel Á. Padriñán | https://www.pexels.com/video/a-footage-of-a-skeleton-5762549/ |
@@ -269,6 +289,7 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | tor3 | cottonbro studio | https://www.pexels.com/video/close-up-view-of-a-person-using-a-yad-to-point-on-a-hebrew-bible-5986565/ |
 | tor4 | cottonbro studio | https://www.pexels.com/video/spreading-the-rolled-religious-scroll-5986562/ |
 | train | Kelly | https://www.pexels.com/video/train-ride-through-rural-landscape-at-sunset-37130587/ |
+| varB | Subhrajyoti Paul | https://www.pexels.com/video/scenic-boat-ride-along-varanasi-ghats-39371103/ |
 | vez1 | Taryn Elliott | https://www.pexels.com/video/fisherman-pulling-a-fishing-boat-6003342/ |
 | vez2 | Sergei Starostin | https://www.pexels.com/video/traditional-outrigger-boats-at-sunset-39613024/ |
 | vez3 | Sergei Starostin | https://www.pexels.com/video/traditional-indonesian-fishing-boat-at-sunset-39613018/ |

@@ -3,7 +3,7 @@
 import json,re
 c=json.load(open('media/art2/credits.json')); w=json.load(open('media/art2/wcredits.json')); [w.pop(k,0) for k in []]; [c.pop(k,0) for k in w]; cl=json.load(open('media/clip/credits.json')); mu=json.load(open('music.json'))['tracks']
 src=''.join(open(f,encoding='utf8').read() for f in [f'film/parts/p{i}.js' for i in range(1,15)]+['film/kit.js','film/worlds.js'])
-ids=set(re.findall(r"['\"`]([a-z][a-z0-9]+)(?:_[ab])?['\"`]",src)); A=sorted(k for k in ids if k in c); B=sorted(k for k in ids if k in w); C=sorted(k for k in ids if k in cl)
+ids=set(re.findall(r"['\"`]([a-z][A-Za-z0-9]+)(?:_[ab])?['\"`]",src)); A=sorted(k for k in ids if k in c); B=sorted(k for k in ids if k in w); C=sorted(k for k in ids if k in cl)
 nm=lambda s:re.sub(r'\s+',' ',re.sub(r'(Unknown author)+','Unknown author',s)).replace('~commonswiki','').replace(' (User:Rolfmueller)','').replace(' (talk)','').replace('No machine-readable author provided. Moongateclimber assumed (based on copyright claims)','Moongateclimber').strip(' .,') or 'see file page'
 fx={'bath2':'Wellcome Collection','isaup':'Wellcome Collection','opon2':'Brooklyn Museum'}
 for k,v in fx.items():
