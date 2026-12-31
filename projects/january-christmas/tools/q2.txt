@@ -1,0 +1,50 @@
+peut	Tabula Peutingeriana
+phoeb	Phoebe deaconess icon
+p46	Papyrus 46 Romans
+paulr	Apostle Paul writing painting
+prisc	Priscilla and Aquila icon
+tentm	Aquila Priscilla tentmakers engraving
+dura	Dura-Europos house church
+dura2	Dura Europos baptistery fresco
+insula	Ostia insula Roman apartment building
+names	catacomb epitaph inscription Greek Latin early Christian
+cobbl	Roman shoemaker relief
+fuller	fullonica Pompeii fresco
+wool	Roman textile workers fresco Pompeii
+orige	Origen Contra Celsum manuscript
+empty	Women at the tomb painting
+resur	Resurrection of Christ painting Rijksmuseum
+resu2	Resurrection of Christ medieval manuscript
+sarco	early Christian sarcophagus anastasis Vatican
+eleus	Eleusis relief Demeter Persephone
+trimal	Roman banquet fresco Pompeii
+slave	Roman slave relief
+slavc	Roman slave collar
+woman	Fayum mummy portrait woman
+fayum	Fayum mummy portrait man
+child	Roman child relief sarcophagus
+poxy	Oxyrhynchus papyrus letter
+hilar	Papyrus Oxyrhynchus 744
+didac	Didache manuscript
+cypri	Saint Cyprian of Carthage painting
+plagu	plague ancient painting Poussin Ashdod
+alexa	Alexandria ancient engraving Roman
+sick	works of mercy visiting the sick painting
+merc2	seven works of mercy Master of Alkmaar
+merc3	feeding the hungry painting works of mercy
+bucket	Roman glass jug water museum
+julia	Julian the Apostate coin
+juli2	Julian the Apostate statue Louvre
+juli3	Julian the Apostate painting
+nero	Nero bust Capitoline
+nerof	fire of Rome painting Hubert Robert
+catac	catacombs of Rome gallery
+tacit	Tacitus Annals manuscript Medicean
+deciu	Decius bust Capitoline
+decic	Decius coin antoninianus
+libel	libellus sacrifice papyrus Decius
+theade	Theadelphia Fayum
+tertu	Tertullian engraving
+perpe	Perpetua and Felicity mosaic
+perp2	Perpetua Felicity martyrs manuscript
+carth	Carthage amphitheatre ruins

@@ -1,0 +1,50 @@
+dioc	Diocletian bust Istanbul
+tetra	Tetrarchs Venice porphyry
+diocp	Diocletian palace Split
+galer	Galerius bust
+galea	Arch of Galerius Thessaloniki
+galec	Galerius coin
+rotun	Rotunda Galerius Thessaloniki
+lacta	Lactantius manuscript
+bookb	burning books painting
+milvi	Battle of the Milvian Bridge Giulio Romano
+milv2	Milvian Bridge Rome Ponte Milvio
+visio	Vision of Constantine painting
+labar	Constantine labarum coin
+chiro	Chi Rho early Christian sarcophagus
+hinto	Hinton St Mary mosaic
+euseb	Eusebius Life of Constantine manuscript
+colos	Colossus of Constantine head Capitoline
+archc	Arch of Constantine Rome
+archi	Arch of Constantine inscription instinctu divinitatis
+maxen	Maxentius bust
+licin	Licinius coin
+solst	Sol Invictus relief
+soldi	disc Sol Invictus silver
+bapti	Baptism of Constantine Raphael
+oldsp	Old St Peter's Basilica drawing
+oldsf	Old St Peter's basilica interior fresco
+later	Lateran basilica interior Dughet
+sabin	Santa Sabina interior Rome
+bisho	early Christian bishop mosaic Ambrose
+nicea	First Council of Nicaea icon
+nice2	Council of Nicaea fresco Vatican
+arius	Arius Council of Nicaea
+iznik	Iznik Lake basilica Nicaea
+theod	Theodosius missorium
+theo2	Theodosius obelisk base Istanbul
+theo3	Saint Ambrose and Theodosius painting
+codex	Codex Theodosianus manuscript
+serap	Serapeum Alexandria Pompey's Pillar
+serab	Serapis bust
+theop	Theophilus Alexandria Serapeum papyrus Goleniscev
+victo	Winged Victory Roman statue
+vict2	Victory Roman relief
+curia	Curia Julia Rome interior
+gratn	Gratian coin solidus
+symma	Symmachi diptych
+symm2	Symmachus apotheosis ivory
+valen	Valentinian II statue
+ambro	Saint Ambrose mosaic Milan Sant'Ambrogio
+ambr2	Saint Ambrose painting
+calen	Calendar of 354 Filocalus

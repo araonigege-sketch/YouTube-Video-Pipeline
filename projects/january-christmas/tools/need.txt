@@ -1,0 +1,75 @@
+foro1 foro2 foro3	roman forum|forum romanum|rome ruins
+foro4 foro5 foro6 foro7	ancient ruins columns|roman ruins sunset|temple columns
+colos1 colos2 colos3 colos4	colosseum|coliseum rome
+temp1 temp2 temp3 temp4 temp5	greek temple|ancient temple|parthenon columns
+rome1 petsq	rome city|rome skyline|st peter's square
+arcc1 arch1	arch of constantine|roman arch|triumphal arch
+river1	river spring forest|clear stream
+wheat1	wheat field|barley field wind
+coins coins2 coins3	coins falling|old coins|counting coins hand
+storm1 storm2 storm3 storm4	storm clouds|lightning night|dark clouds
+scrol1 torah1	torah scroll|hebrew scroll|parchment scroll
+lamp1 lamp2 lamp3	oil lamp|oil lamp flame|clay lamp
+candl1 candl2 candl3 candl4 candl5	candle dark|candle flame blow|church candles
+bread1 bread2 bread3 bread4	bread breaking hands|baking bread|kneading dough|bread oven
+night1 night2 dark1 dark2	night alley|dark street old town|moon clouds
+door1 door2x door3 door4	old door|wooden door opening|door handle old
+door5 door6 door7 doorl	ancient gate|door light opening|old doorway
+write1 write2 write3 write4	quill writing|feather pen writing|calligraphy ink
+write5 write6 write7 write8	dip pen ink|fountain pen writing|ink writing paper
+quill1 quill2	inkwell|quill pen
+fire1 fire2 fire3	house fire|building fire|fire night flames
+fire4 fire5 fire6	bonfire sparks|big fire|flames slow motion
+water1 water2 water3	well water bucket|pouring water|water jug
+dawn1 dawn2 dawn3 dawn4	dawn mist|sunrise fog hills|sunrise landscape
+incen1	incense smoke|incense burning
+oil1	drop water dark|oil lamp smoke
+street1 street2	cobblestone street|old town alley walking|old street people
+figs	olives bread|figs grapes|cheese bread table
+vill1	mediterranean village|old village hills
+paper1 page1 page2	letter paper old|old book pages turning|turning pages
+road1 road2 road3	old stone road|walking feet path|dirt road hills
+road4 road5 road6	ancient road|cobblestone feet|countryside road drone
+road7 road8 road9	crossroads path|appian way|cart horse road
+sea1 sea2 sea3	sailing ship sea|sailboat sunset|waves aerial sea
+greek1	fishing harbor greece|greek island harbour
+hand1 hand2 hand3	hands holding|holding hands old|handshake close
+talk1	friends talking|two people talking table
+lib1 lib2 lib3 lib4	old library|library books|bookshelf
+books1 papy1	old books|ancient manuscript|papyrus
+sew1 leath1 wool1	sewing hand needle|leather craft|spinning wool|weaving loom
+work1	craftsman workshop|carpenter workshop|blacksmith
+table1 table2	dinner table candle|family meal table|table bread wine
+spid1 web1	spider web dew|spider web
+abac1 abac2	abacus|counting beads
+sprou1 sprou2 sprou3	seedling growing timelapse|plant sprout growing|seed germination
+garden1	planting seed soil|gardening hands soil
+tree1 tree2 forest1 forest2	big old tree|forest aerial|tree roots forest|sun rays forest
+chain1 chain2	rusty chain|iron chain
+tomb1 graves	stone tomb|cemetery old|cave light entrance
+jerus1	jerusalem old city|jerusalem
+sick1x sick2x	hand holding bed elderly|comforting hands
+sunr1 sunr2 sunst1	sunrise sun rising|sunrise mountains|sunset sea sun
+gate1	dungeon door|iron gate old|prison bars
+berl1 till1	museum display|cash register receipt
+bask1	empty wicker basket|wicker basket
+run1	running feet|running path
+crack1	cracked wall|cracked earth|stone crack
+cloud1 cloud2 cloud3 sky1	clouds timelapse sky|sun through clouds|clouds sun rays
+bookb1 bookz	burning book|burning paper|paper fire
+key4 key5	old key lock|key in door old|keys rusty
+pray1x	praying hands|hands prayer
+mason1	stone mason chisel|stone carving|construction stone
+ruin1 ruin2 ruin3 ruin4 ruin5	ruins old church|abandoned ruins|broken columns|ancient ruins drone
+basil1 pews1	basilica interior|church interior|cathedral ceiling
+niclk	lake turkey|iznik|lake sunrise calm
+fog1 mist1	fog forest|mist valley|fog hills
+path1 path2 path3	footpath fields|forest path walking|winding path hill
+spark1	flint spark fire|lighting fire match|striking match
+smoke1	smoke dark|smoke rising
+hourg sand1	hourglass|sand falling|sand castle waves
+crowd1x dance1x	crowd walking blurred|people crowd|folk dance circle
+stars1 stars2	starry sky timelapse|milky way timelapse
+stars3 stars4	milky way|night sky stars|stars night mountains
+abbey1	abbey ruins|monastery|old cathedral exterior
+vines1	ivy wall|vine leaves|ivy growing
