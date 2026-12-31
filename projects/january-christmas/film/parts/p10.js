@@ -11,7 +11,7 @@ S('adopted the Revised',()=>CL_('kyi1'),.1);
 S('moving its Christmas',()=>Q.four({id:'10',gp:620,P:[['rpen',.5,.62,2.6,'7 JANUARY',w('moving its Christmas',.1)],['med4',.5,.5,1.05,'25 DECEMBER',w('to the twenty-fifth',-.1)]],on:(t,i)=>t<w('to the twenty-fifth',-.2)?1:i?1:.3}),.1);
 S('The Church identified',()=>CL_('ukr'),.1);
 S('one reason the question',()=>CL_('kyi2'),.1);
-S("Ukraine's Greek Catholic",()=>CL_('kyi3'),.1);
+S("Ukraine's Greek Catholic",()=>CL_('lviv'),.1);
 S('adopting the Gregorian',()=>A('lunario','.5,.30,1.5 .5,.12,1.15',{amb:.88}),.1);
 S("And Ukraine's parliament",()=>CL_('snowg'),.1);
 S('But provisions were',()=>CL_('pr5'),.1);

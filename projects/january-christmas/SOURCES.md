@@ -196,11 +196,11 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | krem3 | aghyadnajjar | https://pixabay.com/videos/id-44263/ |
 | kyi1 | blackmarketmusic | https://pixabay.com/videos/id-165024/ |
 | kyi2 | blackmarketmusic | https://pixabay.com/videos/id-132880/ |
-| kyi3 | ValeriyPet-ko | https://pixabay.com/videos/id-313075/ |
 | lunc | Nicole Michalou | https://www.pexels.com/video/family-having-a-sumptuous-dinner-5747358/ |
 | lund | cottonbro studio | https://www.pexels.com/video/an-elderly-woman-serving-the-roasted-turkey-for-her-family-3197795/ |
 | lune | Julia M Cameron | https://www.pexels.com/video/person-passing-a-tray-of-grilled-vegetables-8768994/ |
 | lunf | cottonbro studio | https://www.pexels.com/video/people-pouring-a-sauce-on-their-meal-5791514/ |
+| lviv | Артем Ковальчук | https://www.pexels.com/video/video-of-a-church-building-6029486/ |
 | metal | Mario_Krimer | https://pixabay.com/videos/id-183960/ |
 | mos1 | Evgenij Mikhailov | https://www.pexels.com/video/people-walking-by-christmas-decorations-at-night-10529480/ |
 | mos2 | Адам Аушев | https://www.pexels.com/video/people-are-walking-around-a-christmas-market-with-lights-27625103/ |
