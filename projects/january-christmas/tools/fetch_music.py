@@ -2,7 +2,7 @@
 import subprocess,urllib.parse,time
 from pathlib import Path
 M=Path(__file__).resolve().parents[1]/'media/music'; M.mkdir(parents=True,exist_ok=True)
-T='Magistar|Heavy Heart|Mysterioso March|Myst|Opium|Virtutes Vocis|Silver Flame|Pride|On the Passing of Time|End of the Era|Crusade|Wounded|Juniper|Impending Boom|Rumination|Ignosi|String Impromptu Number 1|Eternal Hope'.split('|')
+T='Frost Waltz|Dance of the Sugar Plum Fairy|Wish Background|Snow Drop|Moonlight Hall|Fairytale Waltz|Perspectives|Court of the Queen|Thinking Music|Despair and Triumph|Folk Round|Peaceful Desolation|Constance|Skye Cuillin|Clean Soul|Reaching Out|Windswept|Interloper|Evening of Chaos|Bittersweet Waltz|Agnus Dei X|Almost in F|Dreamy Flashback|Sovereign Quarter|Colorless Aura|Relent|Prelude and Action|Ghost Story|Private Reflection|Lightless Dawn|Promising Relationship|Danse Macabre|Celtic Impulse|Canon in D Major|Avec Soin|Parisian|Ave Marimba|God Rest Ye Merry Gentlemen|Oh Holy Night|What Child Is This|Greensleeves|Pippin the Hunchback|Simple Duet|Sonatina in C Minor|Trio for Piano Violin and Viola|Bummin on Tremelo|Gymnopedie No 1|Long Stroll|Leaving Home|Aftermath|Mechanolith|Clockworks|Deliberate Thought|Investigations|Easy Lemon|Scheming Weasel'.split('|')
 for t in T:
     f=M/f'{t}.mp3'
     if f.exists(): continue

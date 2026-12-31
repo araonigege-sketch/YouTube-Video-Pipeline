@@ -214,3 +214,19 @@ Status: **approved by the owner for episode 7 onwards** (2026-12-29); episode 6 
 2. The owner passes the list to another room, which saves the files in **Belief Files / Episode N pictures** in Drive, keeping the file names.
 3. Collect them: list the folder with the Drive connector (`parentId = '<folder id>'`), then download each by link with `https://drive.usercontent.google.com/download?id=<id>&export=download&confirm=t` (tested 2026-12-31; needs "anyone with the link", which the Belief Files folder has). Do not pull pictures through the connector: it returns them as text.
 4. Check width, licence and content of each file before use. Keep building meanwhile: never wait on the list.
+
+## The first 30 seconds (owner, 2026-12-31, episode 8)
+"If it's too slow, we may lose too many people in the first 30 seconds."
+1. **Something new about every two seconds** for the first 30 seconds: a new place, a new move or a new fact, never only a slow camera on one object, however handsome.
+2. **The hand-made object must do something readable within the first second and a half.** A long blur at the start tells the viewer nothing. No slow fade from black (0.16 s at most).
+3. **Leave the object and come back.** Episode 8: the calendar machine stops on a date, a door opens, the camera flies through it into the real Bethlehem, twice.
+4. **Give the viewer a question to answer before the voice does.** Episode 8: the drum stops on a plate reading WHICH DATE? for just over a second, then clicks to the third date.
+5. The sound follows the picture exactly: `tools/clicks.mjs` reads every click, bell and door from the machine's own motion for `tools/sound.py`.
+
+## Lessons from episode 8 (the calendar machine)
+1. The object is a brass calendar engine with two date drums, four doors and four bells (`film/hook.js`), and its smaller pieces: tapes, month sheets, thermometers, clocks, wheel (`film/cal.js`). Do not reuse them as another episode's object.
+2. Each library clip once in the film. `tools/shots.mjs` lists how often every picture and clip appears: read that list before the stills, not after.
+3. Check what a downloaded picture really shows before labelling or using it: two "Armenian Christmas" pictures were an April parade.
+4. Spinning drums cost about ten times a normal frame to draw. Start the render with the opening section first and let the others run beside it.
+5. Drop repeated footage frames (`BAKED` in `tools/clips.py`) as soon as `tools/repeats.py` names a clip.
+6. The downloaded clip files can be deleted once their frames are made, provided every address is in `media/cand` or `credits.json`: that frees the space the render needs.
