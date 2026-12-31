@@ -74,4 +74,4 @@ Lessons are in `channels/belief_files/STYLE.md`.
 - **Speed: rendering should take 2.5 hours at most**, without lowering quality. Compress once, use all four cores, check everything in stills first (`tools/prof.mjs` measures where the time goes).
 - **Give the owner a picture list at the start of each episode**; the files come back through a Drive folder.
   Measured 2026-12-31 with four sections at once: 5.7 frames a second before, about 7 with the faster encoder setting now in `tools/render.mjs` (short test, start-up included). Compressing the under-400 MB copy still adds 35-48 minutes.
-  The under-400 MB copy of a 33-minute film gets only 1.3 Mbit/s and is visibly softer than the master (similarity .91-.94, against .96 at 7-10 Mbit/s). Owner to decide whether a larger upload copy is worth it.
+  The under-400 MB copy of a 33-minute film gets only 1.3 Mbit/s and is visibly softer than the master (similarity .91-.94, against .96 at 7-10 Mbit/s). Owner decided 2026-12-31: **keep under 400 MB**; do not offer a larger copy again.
