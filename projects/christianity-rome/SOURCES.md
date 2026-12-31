@@ -18,9 +18,13 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | aposd | Diptych with Twelve Apostles & St. Paul | c. 1700 | Cleveland Museum of Art 2023.4 | CC0 |
 | appi2 | Antiquities of Rome:  The Appian Way | c. 1756–57 | Cleveland Museum of Art 1967.187 | CC0 |
 | appia | View of the stone pavement of the Appian Way (Veduta dell'antica Via Appia), from "Le Antichità Romane" | 1756 | The Met 2012.136.862.2 | CC0 |
+| arcCd | Arch of Constantine, Rome | 1535–71 | The Met 80.3.585 | CC0 |
+| archC | View of the Arch of Constantine | before 1704 | The Met 58.648.2(41) | CC0 |
+| archS | Arch of Constantine, from "Speculum Romanae Magnificentiae" | 1583 | The Met 41.72(1.83) | CC0 |
 | aris1 | Portrait Bust of an Aristocratic Woman | 280–90 CE | Cleveland Museum of Art 1965.246 | CC0 |
 | aris2 | Portrait Bust of an Aristocratic Man | 280–90 CE | Cleveland Museum of Art 1965.247 | CC0 |
 | balb | Relief Portrait Head of the Emperor Balbinus | c. 238 CE | Cleveland Museum of Art 1925.945 | CC0 |
+| bascC | [Basilica of Constantine, Rome] | 1850s | The Met 46.1.75 | CC0 |
 | bishs | Seated Bishop | ca. 1495 | The Met 1970.137.1 | CC0 |
 | bullb | Bronze statuette of a bull | 1st–2nd century CE | The Met X.21.84 | CC0 |
 | campo | View of the Campo Vaccino (Roman Forum with the Temple of Castor and Pollux to right), from "Vedute di Roma" (Roman Views), part II | ca. 1750–78 | The Met 41.71.1.17(36) | CC0 |
@@ -29,7 +33,10 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | chilmp | Lamp | 3rd–7th century | The Met 17.194.1813 | CC0 |
 | chist | Funerary Stele with Chi-Rho and Alpha and Omega | 7th–8th century | The Met 18.5.4 | CC0 |
 | colo1 | Veduta dell'Anfiteatro Flavio detto il Colosseo. From 'Vedute di Roma' (Views of Rome) | 1776 | The Met 59.570.426 | CC0 |
+| coloP | The Colosseum | 1856 | The Met 2005.100.382 (68) | CC0 |
+| coloQ | 67. Colosseum, Rome, Second View | May 1846 | The Met 2013.159.34 | CC0 |
 | consc | Gold solidus of Constantine I | 313–315 CE | The Met 2025.830.1 | CC0 |
+| constR | Relief with Scene from the Legend of the True Cross | ca. 1400 | The Met 23.79.1 | CC0 |
 | cruc2 | The Crucifixion | ca. 1420–23 | The Met 43.98.5 | CC0 |
 | cruc3 | The Crucifixion with a Carthusian Monk | 1460 | Cleveland Museum of Art 1931.449 | CC0 |
 | cruc4 | The Crucifixion | 1340s | The Met 2002.436 | CC0 |
@@ -40,6 +47,8 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | feed1 | Feeding the Hungry | 1635 | The Met 26.49.15 | CC0 |
 | feed2 | Feeding the Hungry | 1618 | The Met 51.185.2 | CC0 |
 | feed3 | A Woman Distributing Bread from a Basket: Study for "Feed the Hungry," in the Chapel of the Seven Corporal Works of Mercy (Les Oeuvres de Miséricorde), Church of Saint-Eustache, Paris | 1850–53 | The Met 1998.406.2 | CC0 |
+| forP | The Forum, Rome | 1853–56 | The Met 2005.100.382 (67) | CC0 |
+| foroS | View over the Roman Forum |  | Pixabay, The_Double_A | Pixabay Content Licence |
 | forum | Roman Forum |  | The Met 2012.136.498 | CC0 |
 | funin | Marble funerary inscription | early 3rd century CE | The Met X.248.3 | CC0 |
 | girlb | Portrait Bust of a Girl | c. 250–75 CE | Cleveland Museum of Art 1951.288 | CC0 |
@@ -54,6 +63,7 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | heal1 | Christ Healing the Blind | ca. 1570 | The Met 1978.416 | CC0 |
 | heal2 | Christ Healing the Sick, after Rembrandt  (from Sketchbook) | 1810–20 | The Met 53.182.1 recto | CC0 |
 | heal3 | Christ healing the Lepers | 1540–50 | The Met 17.50.10 | CC0 |
+| hkC | Gold solidus of Constantine I | 313–315 CE | The Met 2025.830.1 | CC0 |
 | inkw1 | Glass inkwell | 1st century CE | The Met 91.1.1334 | CC0 |
 | inkw2 | Terracotta inkwell and bronze stylus | 1st‒2nd century CE | The Met 26.60.34 | CC0 |
 | isisb | Bronze statuette of Isis with infant Horus | 664–31 BCE | The Met 74.51.5582 | CC0 |
@@ -90,6 +100,80 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | mumw1 | Mask of a woman with an ornate curled bang and loop earrings | 98–117 CE | The Met 00.2.27 | CC0 |
 | mumw2 | Mask of a woman with an austere hairstyle | 2nd century CE, perhaps about 140 CE | The Met 00.2.22 | CC0 |
 | mumw3 | Mask of a woman with ball earrings, corkscrew locks and bang | 50–100 CE | The Met 00.2.35 | CC0 |
+| nAmbr | Saint Ambrose | 1340–50 | The Met 65.97.6 | CC0 |
+| nAmbt | St. Ambrose, Archbishop of Milan, Turning Back Emperor Theodosius | 1681 | The Met 53.601.248 | CC0 |
+| nAmp | Pilgrim's Ampulla with the Crucifixion (front) | c. 600 | Cleveland Museum of Art 1999.46.a | CC0 |
+| nAnto | Aurelius Antoninus Pius | late 1400s | Cleveland Museum of Art 1939.160 | CC0 |
+| nArcg | Plate 9: Arch of Constantine in Rome (Arco di Costantino in Roma), from "Antichità Romane de' Tempi della Repubblica, e de' primi Imperatori" | ca. 1748 | The Met 37.45.3(76) | CC0 |
+| nArcp | The Arch of Constantine, Rome, from "Speculum Romanae Magnificentiae" | ca. 1514–36 | The Met 41.72(1.82) | CC0 |
+| nArge | [Arch of the Argentarii, or, Goldsmith's Gate, Rome] | 1860s | The Met 1987.1036.2 | CC0 |
+| nBann | Constantine receiving the Faith banner, after Guercino |  | The Met 22.69.8 | CC0 |
+| nBish | Bishop (Saint Ambrose?) | 1550–1600 | The Met 08.175.11 | CC0 |
+| nBowl | Bowl Base | 300–early 400s | The Met 18.145.6 | CC0 |
+| nBurn | Roundel with Allegorical Scene of Book Burning | ca. 1520–30 | The Met 1992.415 | CC0 |
+| nCald | Tablet with Calendar from the Farnese Palace, from "Speculum Romanae Magnificentiae" | late 16th century | The Met 41.72(3.18) | CC0 |
+| nCalig | Bronze portrait bust of the emperor Gaius (Caligula) | ca. 37–41 CE | The Met 23.160.23 | CC0 |
+| nCami | Bronze statue of a camillus (acolyte) | ca. 14–54 CE | The Met 97.22.25 | CC0 |
+| nCapi | Capital with a Pattern of Leaves and Vines | 6th–7th century | The Met 10.175.76 | CC0 |
+| nCapr | Sardonyx cameo of a double capricorn with a portrait of the emperor Augustus | ca. 27 BCE–14 CE | The Met 29.175.4 | CC0 |
+| nCath | Saint Catherine Disputing and Two Donors | possibly ca. 1380 | The Met 1982.35.1 | CC0 |
+| nChal | The Attarouthi Treasure - Chalice | 500–650 | The Met 1986.3.10 | CC0 |
+| nChis | Marble relief of a chisel and mallet | 2nd century CE | The Met 23.160.81 | CC0 |
+| nChr1 | Icon with Christ Pantokrator | 11th–12th century | The Met 17.190.66 | CC0 |
+| nChr2 | Icon with Christ Pantokrator | ca. 1350 or later | The Met 1979.217 | CC0 |
+| nChrm | Monogram of Christ (Chrismon) | 500s | Cleveland Museum of Art 1965.551 | CC0 |
+| nConst | Head of Emperor Constans (r. 337–50) | ca. 337–40 | The Met 67.107 | CC0 |
+| nCoup | Marble grave relief with two portrait busts | ca. 13 BCE–5 CE | The Met 09.221.2 | CC0 |
+| nCrou | Crouching Lion | ca. 5th–3rd century BCE | The Met 1975.1.1443 | CC0 |
+| nCubi | Cubiculum (bedroom) from the Villa of P. Fannius Synistor at Boscoreale | ca. 50–40 BCE | The Met 03.14.13a–g | CC0 |
+| nDeci | Saint Reparata before the Emperor Decius | ca. 1338–40 | The Met 43.98.3 | CC0 |
+| nDecr | Single Leaf from a Decretum by Gratian:  Quadruple Arcade with Concordance of Greek and Latin Alphabets  | c. 1160–1165 | Cleveland Museum of Art 1954.598.b | CC0 |
+| nDioc | Gold aureus of Diocletian | 289–290 CE | The Met 2025.830.2 | CC0 |
+| nDipl | Bronze military diploma fragment | 113/14 CE | The Met 23.160.52 | CC0 |
+| nEulo | Mold for a Eulogia (Blessing) Bread | 600s-900s | Cleveland Museum of Art 1951.152 | CC0 |
+| nFish | Fish Gem | c. 250–350 CE | Cleveland Museum of Art 1954.592 | CC0 |
+| nGirl | Portrait of a Young Girl | c. 25–30 CE | Cleveland Museum of Art 1985.138 | CC0 |
+| nGold | Spacer in the Form of a Corinthian Column | 324–26 CE | Cleveland Museum of Art 1994.98.3 | CC0 |
+| nIvy | Wreath of ivy |  | The Met 00.15.1 | CC0 |
+| nJust | Emperor Justinian and Members of His Court | early 20th century (original dated 6th century) | The Met 25.100.1a-e | CC0 |
+| nLead | Lid and end panels of a lead sarcophagus | late 2nd–mid 3rd century CE | The Met 65.148a–f | CC0 |
+| nLett | Manuscript Leaf Fragment | 4th–7th century | The Met 38.9.3 | CC0 |
+| nLihe | Lion's Head | 500–400 BCE | Cleveland Museum of Art 1927.27 | CC0 |
+| nMart | The martyrdom of Saint Paul and the condemnation of Saint Peter | 1524–27 | The Met 53.601.37 | CC0 |
+| nMilv | Ponte Molle, Rome | 18th century | The Met 40.28 | CC0 |
+| nMold | Terracotta coin molds | ca. 308–320 CE | The Met 58.179.1–.8 | CC0 |
+| nNero | Nero | 1638 | The Met 2012.136.458 | CC0 |
+| nNike | Finger Ring with Figure of Nike | 300s BCE | Cleveland Museum of Art 1985.66 | CC0 |
+| nPalA | Altar | ca. 232 | The Met 95.28 | CC0 |
+| nPalm | Funerary relief | ca. 125–150 | The Met 2012.454 | CC0 |
+| nPani | Interior of Saint Peter's, Rome | after 1754 | The Met 71.31 | CC0 |
+| nPapy | Papyrus Fragment of a Letter | 580–640 | The Met 14.1.539 | CC0 |
+| nPaulm | Medallion with Saint Paul from an Icon Frame | ca. 1100 | The Met 17.190.673 | CC0 |
+| nPend | Octagonal Pendant | 324–26 CE | Cleveland Museum of Art 1994.98.1 | CC0 |
+| nPetin | Interior of Saint Peter's | ca. 1758 | The Met 1975.1.694 | CC0 |
+| nPetr | Sarcophagus with Scenes from the Lives of Saint Peter and Christ | early 300s, with modern restoration | The Met 1991.366 | CC0 |
+| nPhil | Marble portrait head of the philosopher Chrysippos | 1st century CE | The Met 24.243 | CC0 |
+| nPhys | Sarcophagus with a Greek Physician | early 300s | The Met 48.76.1 | CC0 |
+| nPomp | Egypt and Nubia, Volume I: Pompey's Pillar, Alexandria | 1846 | Cleveland Museum of Art 2012.247 | CC0 |
+| nProd | The Return of the Prodigal Son | 1636 | The Met 66.521.49 | CC0 |
+| nPset | Clasp Set with Semiprecious Stones | 324–26 CE | Cleveland Museum of Art 1994.98.4 | CC0 |
+| nPyx | The "Apostles" Pyx (Box) | c. 980–1010 | Cleveland Museum of Art 1973.4 | CC0 |
+| nSerap | Lapis lazuli intaglio: Serapis enthroned | 2nd century CE | The Met 10.130.1388 | CC0 |
+| nSercn | Temple of Serapis, pediment and cornice, projection view | 1555 | The Met 68.529.8 | CC0 |
+| nSeva | Marble portrait bust of Severus Alexander | ca. 230–235 CE | The Met 2011.87 | CC0 |
+| nTempl | Plaque representing a Greco-Roman type temple with Corinthian columns | 1st–2nd century CE | The Met 04.2.522 | CC0 |
+| nThcb | The Base of the Column of Theodosius, from "Speculum Romanae Magnificentiae" | 16th century | The Met 41.72(1.113) | CC0 |
+| nThe2 | Solidus of Theodosius I the Great (obverse) | 383–88 CE | Cleveland Museum of Art 1968.52.a | CC0 |
+| nToga | Marble funerary relief | 2nd–3rd century CE | The Met 49.69.5 | CC0 |
+| nTomb | Tomb with Sphinxes and an Owl | c. 1779–84 | Cleveland Museum of Art 2018.207 | CC0 |
+| nTrium | The Triumph of Aemilius Paulus | 1789 | The Met 06.144 | CC0 |
+| nVeil | Marble head of a veiled man | 1st half of 1st century CE | The Met 1991.11.5 | CC0 |
+| nWom1 | Marble portrait head of a woman | early 3rd century CE | The Met 2013.456 | CC0 |
+| nWom2 | Head of a Woman | 5th century | The Met 47.100.52 | CC0 |
+| nWom4 | Marble portrait bust of a woman | ca. 100–120 CE | The Met 14.130.7 | CC0 |
+| nWom5 | Marble portrait of a young woman | ca. 98–117 CE | The Met 27.122.4 | CC0 |
+| nYazd | Plate: the king Yazdgard I, slaying a stag | ca. 399–420 CE | The Met 1970.6 | CC0 |
+| nYout | Marble head of a youth | 117–161 CE | The Met 14.130.5 | CC0 |
 | nobl | Portrait Head of a Noble or Official | 175–200 CE | Cleveland Museum of Art 1952.260 | CC0 |
 | oldm | Marble portrait of a man from a funerary relief | late 1st century BCE | The Met 17.230.133 | CC0 |
 | papl | Papyrus letter in Greek | early 3rd century CE | The Met 25.8 | CC0 |
@@ -100,6 +184,7 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | pentw | Pentecost, from "The Small Passion" | ca. 1510 | The Met 1975.653.57 | CC0 |
 | peteb | Saint Peter (?) | ca. 1440 | The Met 64.312 | CC0 |
 | petes | Plaque with Saint Peter | 550–600 | The Met 50.5.2 | CC0 |
+| planR | Plan of the City of Rome. Part 2 with the Trinità dei Monti, Palazzo Borghese and the Baths of Diocletian | 1645 | The Met 1983.1027(2) | CC0 |
 | pompr | Ruins at Pompeii | 1853 | The Met 2022.457.1 | CC0 |
 | prcr1 | Processional Cross with Hanging Ornaments | 500–599 | The Met 22.2.1 | CC0 |
 | resur2 | The Resurrection | 1510 | Cleveland Museum of Art 1926.122 | CC0 |
@@ -179,6 +264,10 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | gamal | Stephengamalielnicodemus.jpg | Carlo Saraceni | Public domain | https://commons.wikimedia.org/wiki/File:Stephengamalielnicodemus.jpg |
 | grati | Gratian Trier enhanced.jpg | SJuergen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Gratian_Trier_enhanced.jpg |
 | gshep | Good shepherd.JPG | No machine-readable author provided. Kleuske assumed (based on copyright claims) | CC BY 2.5 | https://commons.wikimedia.org/wiki/File:Good_shepherd.JPG |
+| hkA | Roma, ss. apostoli, portico esterno, aquila imperiale romana, II secolo dc, forse dal foro di traiano 01.jpg | Sailko | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Roma,_ss._apostoli,_portico_esterno,_aquila_imperiale_romana,_II_secolo_dc,_forse_dal_foro_di_traiano_01.jpg |
+| hkE | Marcus Aurelius showing sacrifice - Arch of Marcus Aurelius - Musei Capitolini - Rome 2016.jpg | José Luiz | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Marcus_Aurelius_showing_sacrifice_-_Arch_of_Marcus_Aurelius_-_Musei_Capitolini_-_Rome_2016.jpg |
+| hkF | Ara Pacis relieve 25.JPG | Miguel Hermoso Cuesta | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Ara_Pacis_relieve_25.JPG |
+| hkS | Engineering corps traian s column river crossing.jpg | CristianChirita | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Engineering_corps_traian_s_column_river_crossing.jpg |
 | insul | Insula in Ostia.jpg | Dennis G. Jarvis | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Insula_in_Ostia.jpg |
 | isiac | Isiac water ceremony.jpg | Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Isiac_water_ceremony.jpg |
 | jewsy | Jerusalem Modell BW 3.JPG | Berthold Werner | Public domain | https://commons.wikimedia.org/wiki/File:Jerusalem_Modell_BW_3.JPG |
@@ -194,6 +283,8 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | maxen | Portrait of Maxentius (SK Dresden Hm 406) 02.jpg | Mark Landon | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Portrait_of_Maxentius_(SK_Dresden_Hm_406)_02.jpg |
 | merch | La place des corporations (Ostia Antica) (5900530118).jpg | Jean-Pierre Dalbéra from Paris, France | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:La_place_des_corporations_(Ostia_Antica)_(5900530118).jpg |
 | mithm | Fresque Mithraeum Marino.jpg | see file page | Public domain | https://commons.wikimedia.org/wiki/File:Fresque_Mithraeum_Marino.jpg |
+| nJuli | Gold Solidus of Julian the Apostate, Sirmium.jpg | American Numismatic Society | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Gold_Solidus_of_Julian_the_Apostate,_Sirmium.jpg |
+| nTheo | Gold Solidus of Theodosius I, 379-383.jpg | American Numismatic Society | CC0 | https://commons.wikimedia.org/wiki/File:Gold_Solidus_of_Theodosius_I,_379-383.jpg |
 | nicon | Μιχαήλ Δαμασκηνός - Α΄ Οικουμενική Σύνοδος 7741.jpg | C messier | Public domain | https://commons.wikimedia.org/wiki/File:%CE%9C%CE%B9%CF%87%CE%B1%CE%AE%CE%BB_%CE%94%CE%B1%CE%BC%CE%B1%CF%83%CE%BA%CE%B7%CE%BD%CF%8C%CF%82_-_%CE%91%CE%84_%CE%9F%CE%B9%CE%BA%CE%BF%CF%85%CE%BC%CE%B5%CE%BD%CE%B9%CE%BA%CE%AE_%CE%A3%CF%8D%CE%BD%CE%BF%CE%B4%CE%BF%CF%82_7741.jpg |
 | nicot | Grande rue de Nicomédie - Texier Charles Félix Marie - 1882.jpg | Félix Marie Charles Texier | Public domain | https://commons.wikimedia.org/wiki/File:Grande_rue_de_Nicom%C3%A9die_-_Texier_Charles_F%C3%A9lix_Marie_-_1882.jpg |
 | oldsp | Engraving of the portico of Old St. Peter's Basilica.jpg | Giovanni Battista Falda | Public domain | https://commons.wikimedia.org/wiki/File:Engraving_of_the_portico_of_Old_St._Peter%27s_Basilica.jpg |
