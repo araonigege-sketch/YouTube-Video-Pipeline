@@ -231,7 +231,7 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | snowg | agentluca | https://pixabay.com/videos/id-192649/ |
 | summ | Jahhoo | https://pixabay.com/videos/id-21299/ |
 | sunr | D-GM | https://pixabay.com/videos/id-204006/ |
-| sunr2 | adege | https://pixabay.com/videos/id-28975/ |
+| sunr2 | Tom Fisk | https://www.pexels.com/video/aerial-view-of-misty-morning-sunrise-over-hills-29051623/ |
 | ukr | AlexKopeykin | https://pixabay.com/videos/id-110270/ |
 | vat1 | Kelly | https://www.pexels.com/video/the-dome-of-a-church-in-rome-20156158/ |
 | vat2 | Kelly | https://www.pexels.com/video/aerial-view-of-the-city-20156155/ |
