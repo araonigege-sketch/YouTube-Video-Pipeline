@@ -69,7 +69,7 @@ def about_money(c, sh, t0, t1):
 # "FIFA had proposed raising up to $4.2 billion"
 def cheque42(c, sh, t0, t1):
     bg(sh, "desk")
-    cheque(c, sh, t0, "FIFA", "4.2 billion", 960, 520, 1.5, "", "PRIVATE INVESTORS", W(c, "$4.2", t0) - .35, "up", cur="$", words="four point two billion dollars")
+    cheque(c, sh, t0, "FIFA", "4.2 billion", 960, 520, 1.5, "", "PRIVATE INVESTORS", W(c, "$4.2", t0) - .35, "up", cur="$", words="Four billion, two hundred million dollars")
 
 
 # "by selling investors a minority stake in a new company"

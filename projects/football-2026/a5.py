@@ -76,7 +76,7 @@ def forward(c, sh, t0, t1):
 
 def one_cheque(c, sh, t0, t1):
     bg(sh, "desk")
-    cheque(c, sh, t0, "FIFA", "4.2 billion", 960, 520, 1.5, "20% OF THE NEW COMPANY", "OUTSIDE INVESTORS", t0 + .1, "up", cur="$", words="four point two billion dollars")
+    cheque(c, sh, t0, "FIFA", "4.2 billion", 960, 520, 1.5, "20% OF THE NEW COMPANY", "OUTSIDE INVESTORS", t0 + .1, "up", cur="$", words="Four billion, two hundred million dollars")
 
 
 # "FIFA said the money would go to its 211 member associations."

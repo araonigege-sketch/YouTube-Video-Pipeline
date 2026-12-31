@@ -78,7 +78,7 @@ def cheque(c, sh, t, payee, amount, x=960, y=500, s=1.05, memo="", header="", wr
     if write_t is not None:
         pen(c, sh, write_t, amount, bx[0], y - 60 * s, 62 * s, col, anchor="start", box=bx, surface="cream", d=.8, sfx="scribble")
         if words:
-            c.handwrite(sh, write_t + .9, words, x - 370 * s, y + 46 * s, min(46, 20 * 46 / max(20, len(words) * .62)) * s, INK2, d=.9, pencil=False, sfx=None, surface="cream", box=(x - 372 * s, y - 14 * s, x + 500 * s, y + 66 * s))
+            c.handwrite(sh, write_t + .9, words, x - 370 * s, y + 46 * s, min(46, 820 / (.43 * len(words))) * s, INK2, d=.9, pencil=False, sfx=None, surface="cream", box=(x - 372 * s, y - 14 * s, x + 500 * s, y + 66 * s))
 
 
 def note(w=640, h=290, inner="", col=None, cur="£"):

@@ -118,7 +118,7 @@ def control(c, sh, t0, t1):
 # "The price was widely reported at around £2 billion."
 def cheque2bn(c, sh, t0, t1):
     bg(sh, "desk")
-    cheque(c, sh, t0, "FENWAY SPORTS GROUP", "2 billion", 960, 520, 1.5, "38% OF LIVERPOOL", "THE CONSORTIUM", W(c, "£2", t0) - .3, "up", words="two billion pounds")
+    cheque(c, sh, t0, "FENWAY SPORTS GROUP", "2 billion", 960, 520, 1.5, "38% OF LIVERPOOL", "THE CONSORTIUM", W(c, "£2", t0) - .3, "up", words="Two billion pounds")
 
 
 # "Fenway bought the entire club for £300 million in 2010."

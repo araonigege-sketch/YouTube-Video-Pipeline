@@ -66,7 +66,7 @@ def main():
     off = media / "credits_official.json"     # official club photos: {key: {"name", "credit", "url"}}
     for key, v in (json.loads(off.read_text()) if off.exists() else {}).items():
         if (key in used or key in kit.CREDITS) and (media / f"{key}.jpg").exists():
-            lines.append(f"{v['name']} — {v['credit']} {v['url']}")
+            lines.append(f"{v['name']} — {v['credit']} {v['url']}".rstrip())
     lines += ["", "Club, league, competition and company logos are trademarks of their owners, shown to identify them.",
               "Narration voice: ElevenLabs."]
     out = HERE / "out" / "description.md"

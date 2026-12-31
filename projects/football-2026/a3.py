@@ -143,7 +143,7 @@ def agent_bows(c, sh, t0, t1):
 # "they paid $1.33 billion to agents" / "on international transfers in men’s football,"
 def agents_cheque(c, sh, t0, t1):
     bg(sh, "desk")
-    cheque(c, sh, t0, "AGENTS", "1.33 billion", 960, 520, 1.5, "INTERNATIONAL TRANSFERS", "FOOTBALL CLUBS", W(c, "$1.33", t0) - .3, "up", cur="$", words="one point three three billion dollars")
+    cheque(c, sh, t0, "AGENTS", "1.33 billion", 960, 520, 1.5, "INTERNATIONAL TRANSFERS", "FOOTBALL CLUBS", W(c, "$1.33", t0) - .3, "up", cur="$", words="One billion, three hundred and thirty million dollars")
 
 
 # "the second-highest annual total FIFA has recorded since 2017."

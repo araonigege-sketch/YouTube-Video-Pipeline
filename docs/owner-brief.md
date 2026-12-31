@@ -223,3 +223,6 @@ Update this file whenever the owner gives new standing instructions.
   - **Shoes:** a foot pointing left was drawn wrongly (flat, with a spike) since the first film, so pairs did not match. Fixed in `rig._shoe` 2026-12-31.
   - **"U-17" was said "U seventeen" (31:46).** The transcript spells both readings "U-17", so the word check passed it. `lexicon.json` now has U-15 … U-23 as
     "Under-…", and voice.py lists every abbreviation, score and letter-number form: each one must be HEARD (phoneme check) before the narration is passed.
+  - **v2 (2026-12-31):** "Under-17" re-read, three cheques reworded, a real photo of Amit Bhatia (supplied by the owner from Bhatia's Instagram). Only the four shots were
+    rendered and laid over the finished film frame-exactly; the new sentence filled exactly the old one's time, so nothing else moved. This is the quick way to
+    correct a finished film: about 50 minutes instead of over two hours.
