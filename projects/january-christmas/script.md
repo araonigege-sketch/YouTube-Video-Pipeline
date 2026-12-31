@@ -52,7 +52,7 @@ Sorted.
 
 Except the actual seasonal year is a tiny bit shorter than that. About eleven minutes shorter.
 
-Think of a clock that gains eleven minutes every day. On day one, you don’t notice. But keep it running long enough and it will be telling you it’s lunchtime when it’s still breakfast.
+Think of a clock that loses eleven minutes every day. On day one, you don’t notice. But keep it running long enough and it will be telling you it’s still breakfast when it’s already lunchtime.
 
 Caesar’s calendar made a similar mistake once a year, every year. And nobody made a lasting correction to that leap year rule for more than fifteen centuries.
 

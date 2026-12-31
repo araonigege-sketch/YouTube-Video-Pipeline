@@ -1,0 +1,38 @@
+import{common}from'./common.js';import{cal}from'../cal.js';
+export default k=>{const{S,w,we,land,hook,K,glow,line,rule,scene,grade,write,side}=k,{E,rnd,mix,ease,pr,X,W,H,nz,cl}=K,C=common(k),{A,CL_,RL,RU,QB,name,word,note,num,doc,two,cite,medal}=C,Q=cal(k,C);
+const D25=hook.gj(2026,12,25),D7=D25+13,D19=D25+25,D6=D25+12,{spin,XR,XL}=hook;
+const DR=[1,1,1,1],PK=[['proc',.5,.45,1.1],['grotg',.36,.52,1.35],['armp',.5,.38,1.25],['armint',.5,.5,1.1]];
+// both drums, lamp on, names showing
+const EN=(id,o)=>hook({lamp:()=>1,doors:()=>DR,pics:PK,names:1,use:'engine'+id,...o});
+const RB=(y,p,big,lines,o={})=>k.ruler({map:'ital',ll:[6,36.5,19.5,47],at:[12.5,41.9],y0:-y,u:.022,from:-300,to:200,step:10,maj:100,k:1.43,fmt:q=>q<0?-q+' BC':q?'AD '+q:'',cam:[[p-1.2,-2.6,2.3,6.0,-1.3,.6,0],[p+1.0,.55,1.55,3.9,.45,.75,0],[p+9,.65,1.42,3.5,.5,.75,0,'lin']],cards:[{big,px:o.px||190,lines,w:1.75,x:1.02,z:-.42,t:p+.15,ry:-.08}],pins:[{y:-y,t:p}]});
+S('For that, we have',()=>RL('caes',2.35,'ember',{}));
+S('Well, sort of',()=>A('caes','.5,.30,1.45 .5,.275,1.8',{amb:.8}),.08);
+S('The Earth takes',()=>CL_('earth1'),.1);
+S('365 and a quarter',()=>CL_('earth2',{c:[.4,.5],z:[1.25,1.32],txt:[num('365 and a','of the seasons','365.25',['days in one cycle'],{px:160,y:470,x:130})]}),.12);
+S('If your calendar only',()=>A('calB','.45,.18,1.5 .45,.40,1.9',{amb:.85}),.1);
+S('it falls out of',()=>CL_('croc'),.1);
+S('Leave that long',()=>A('harvA','.45,.5,1.05 .60,.58,1.35',{amb:.95,over:(t,pj,s,a)=>Q.snow(t,ease(pr(t,w('midsummer in the',-1.2),w('midsummer in the',.7))))}),.1);
+S('So Julius Caesar introduced',()=>RB(46,w('46 BC',-1.1),'46 BC',['Julius Caesar reforms','the Roman calendar'],{}),.1);
+S('took effect the',()=>EN('3b',{names:0,left:j=>[(46-j)+' BC'],cam:[[w('took effect')-.3,-2.6,.6,5.0,-1.8,.1,1],[w('took effect')+2.4,-1.72,.24,4.3,-1.72,.03,1]],dayL:t=>ease(pr(t,w('took effect',.2),w('took effect',1.0))),day:()=>D7}),.1);
+S('With the help',()=>land('nil',[[0,27,34.5,8,-8,54],[1,29.9,31.6,3.4,6,48]],{ex:3,fog:[.09,.12,.16],tint:[1,.94,.84],labs:[['ALEXANDRIA',29.9,31.2,w('With the help',1.5),54,'l']]}),.1);
+S('he established a calendar',()=>A('planc','.5,.72,2.0 .5,.72,2.4',{amb:.85}),.1);
+const x4=w('plus an extra');
+S('plus an extra day',()=>scene((t,e,a,b)=>{Q.desk(e);const z=mix(1,1.07,e);X.save();X.translate(W/2,H/2);X.scale(z,z);X.rotate(-.012);for(let i=0;i<4;i++){const v=K.outc(pr(t,a+.05+i*.14,a+.5+i*.14)),y=-300+i*200,w_=1240*v;if(v<=0)continue;X.save();Q.shd(34,8,16);X.fillStyle='#efe1bd';X.fillRect(-720,y-64,w_,128);Q.noS();X.fillStyle='rgba(110,72,34,.45)';for(let j=1;j<73;j++)if(-720+j*17<-720+w_)X.fillRect(-720+j*17,y-64,1.5,26);if(v>.9)Q.tx('365 days',-110,y+12,74);X.restore()}const q=pr(t,w('extra day',.0),w('extra day',.55));if(q>0){const f=K.back(q),y=300;X.save();X.translate(622,y-(1-f)*260);X.rotate((1-f)*.5);Q.shd(34,8,18);X.fillStyle='#a3221b';X.fillRect(-84,-64,188,128);Q.noS();Q.tx('+1',10,4,84,{c:'#fff1cf'});X.restore();glow(W/2+630,H/2+y,260,'255,170,90',.5*q)}X.restore();Q.vig(.5)},{use:'fouryears',text:1,kind:'special',motes:12,L:0}),.1);
+S('Three hundred and sixty-five and',()=>A('caesr','.52,.5,1.15 .5,.46,1.6',{amb:.9}),.1);
+S('Sorted',()=>A('sund1','.45,.5,1.1 .55,.45,1.35',{amb:.85}),.08);
+S('Except the actual',()=>CL_('summ'),.1);
+S('About eleven minutes',()=>CL_('pw',{c:[.4,.5],z:[1.25,1.32],txt:[num('About eleven','shorter','11 minutes',['every year'],{px:98,y:480,x:130})]}),.12);
+const c0=w('Think of a clock'),c1=w('On day one'),c2=w('But keep it');
+S('Think of a clock',()=>Q.clocks({day:t=>0,spin:t=>0}),.1);
+S('On day one',()=>Q.clocks({id:'2',still:1,z:[1.12,1.2],day:t=>1,spin:()=>0,d0:0}),.1);
+S('But keep it',()=>Q.clocks({id:'3',still:1,z:[1.04,1.10],day:t=>1+20.8*ease(pr(t,c2+.2,c2+2.5)),d0:0}),.1);
+S("it's still breakfast",()=>CL_('brek'),.12);
+S("it's already lunchtime",()=>CL_('lune'),.1);
+S("Caesar's calendar made",()=>A('caesp','.5,.36,1.05 .5,.30,1.35',{amb:.9}),.1);
+const nb=w('And nobody made');
+S('And nobody made',()=>EN('3a',{names:0,left:j=>['AD '+j*100],cam:[[nb-.2,-2.7,.7,5.2,-1.8,.12,1],[nb+5.4,-1.5,.4,4.4,-1.72,.04,1]],dayL:t=>1+14.0*ease(pr(t,nb+.3,nb+4.3)),day:()=>D7}),.1);
+S('The calendar drifted',()=>Q.tapes({id:'3',g:t=>ease(pr(t,w('one whole day',-.1),w('one whole day',1.1))),gap:t=>t>w('128 years',-.1)?'1 day in 128 years':'',n1:'Caesar’s calendar',n2:'The real seasons',c:()=>0}),.1);
+S('Now, why would',()=>CL_('ray1'),.1);
+S('Not because of',()=>CL_('xt2'),.08);
+S('Because of Easter',()=>A('wom1','.5,.62,1.2 .5,.60,1.7',{amb:.9}),.08);
+}

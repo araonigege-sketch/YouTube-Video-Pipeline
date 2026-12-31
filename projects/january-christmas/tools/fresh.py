@@ -1,7 +1,7 @@
 """tools/fresh.py : pictures and clips in this film that earlier Belief Files episodes already used (same museum or stock id). Aim: none, or a handful at most.
 Run it on the wish list before fetching, and again after the shots are built (node tools/shots.mjs)."""
 import json,glob,os
-HERE=os.path.basename(os.getcwd()); EP=['christmas-date','oldest-religion','two-christmas-stories','islam-spread','life-after-death','judaism-spread']  # add each new episode here
+HERE=os.path.basename(os.getcwd()); EP=['christmas-date','oldest-religion','two-christmas-stories','islam-spread','life-after-death','judaism-spread','christianity-rome']  # add each new episode here
 def ids(p):
     o={}
     for f in('art','clips'):

@@ -1,0 +1,19 @@
+genna	Lalibela Christmas
+genna2	Lalibela pilgrims
+genna3	Ethiopian Orthodox priests
+armw	Armenian blessing water
+armc	Etchmiadzin Cathedral
+arms	Armenian church Jerusalem
+bethn	Church of the Nativity Bethlehem
+bethg	Grotto of the Nativity star
+bethp	Bethlehem Orthodox Christmas
+coptc	Coptic church Cairo
+coptm	Coptic mass
+athos	Mount Athos monastery
+phan	Ecumenical Patriarchate Istanbul
+serb	Serbian Orthodox Christmas badnjak
+geor	Svetitskhoveli
+russ	Russian orthodox Christmas
+thorn	Glastonbury holy thorn
+khach	khachkar
+milan	Milankovic

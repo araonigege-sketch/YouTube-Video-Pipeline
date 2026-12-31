@@ -1,0 +1,15 @@
+locbeth	Church of the Nativity Bethlehem
+locbeth2	Bethlehem Christmas procession
+locgrot	Grotto of the Nativity
+locrev	Petrograd 1917 revolution
+locrus	Moscow church
+locprok	Prokudin-Gorskii church
+locjer	Armenian Jerusalem
+locarm	Armenian priest
+loceth	Ethiopian church Jerusalem
+loccopt	Coptic church
+locath	Mount Athos
+loccon	Constantinople patriarch
+locgla	Glastonbury
+locgre	Greek Orthodox priest Jerusalem
+locjor	Epiphany Jordan River baptism

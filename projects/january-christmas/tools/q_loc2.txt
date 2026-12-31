@@ -1,0 +1,21 @@
+ltik	Tikhon patriarch
+lmel	Meletios patriarch
+lsoph	St. Sophia Constantinople
+lglas	Glastonbury Abbey
+lkiev	Kiev
+ltif	Tiflis
+lbel	Belgrade church
+lath	Athens cathedral
+lbuc	Roumania church
+lsof	Sofia Bulgaria
+letch	Etchmiadzin
+ljord	Jordan River Epiphany
+ljord2	Greek pilgrims Jordan
+lbap	pilgrims Jordan baptism
+lrome	St. Peter's Rome photochrom
+lcair	Coptic
+lthank	family Sunday dinner
+lxmas	Christmas tree 1900
+labys	Abyssinia priests
+lrpri	Russian priest
+lwin	Moscow winter

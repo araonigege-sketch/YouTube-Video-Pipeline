@@ -22,7 +22,7 @@ def seg(st,frm=None,to=None):
     B=scribe(f'{R}/vo/{st}'); A=[key(w) for w,_,_ in W]; worst=0
     for i,j,m in difflib.SequenceMatcher(None,A,[x[0] for x in B],autojunk=False).get_matching_blocks():
         for q in range(m):
-            if abs(W[i+q][1]-B[j+q][1])<=1.1: worst=max(worst,abs(W[i+q][1]-B[j+q][1])); W[i+q][1:]=B[j+q][1:]
+            if abs(W[i+q][1]-B[j+q][1])<=1.1 or abs(W[i+q][2]-B[j+q][2])<=.3: worst=max(worst,abs(W[i+q][1]-B[j+q][1])); W[i+q][1:]=B[j+q][1:]
             else: raise SystemExit(f'{st}: timing broken at {W[i+q]} vs {B[j+q]}')
     for i in range(1,len(W)): W[i][1]=max(W[i][1],W[i-1][1]+.01); W[i][2]=max(W[i][2],W[i][1]+.03)
     # cut only inside true silence (V4 pauses are digitally silent, about -86 dB): a run of 60 ms or more below -68 dB
@@ -50,15 +50,14 @@ def seg(st,frm=None,to=None):
 def lufs(y):
     r=subprocess.run(['ffmpeg','-hide_banner','-f','f32le','-ar',str(SR),'-ac','1','-i','-','-af','ebur128','-f','null','-'],input=y.astype('<f4').tobytes(),capture_output=True).stderr.decode(); return float(re.findall(r'I:\s+([-\d.]+) LUFS',r)[-1])
 # hand-set cuts, only if a pause has no true silence: {(take, from or to): seconds}
-AT={('raw/fix_r.s2','religious duty.'):11.955}
+AT={}
 # (part, take, from, to, silence before in s)
 L=[(k,f'raw/part{k}.s1',None,None,.35 if k==1 else 1.0) for k in range(1,len(D.PARTS)+1)]
 def sw(k,*r):
     i=[q[0] for q in L].index(k); L[i:i+1]=[(k,)+x for x in r]
-H='A surviving letter from'; HE='she should put it out.'; Rr='It’s a little'; RE='religious duty.'; TT='In 380, the'; TE='Nicene orthodoxy.'
-sw(9,('raw/part9.s1',None,'in the Roman world.',1.0),('raw/fix_h.s3',H,HE,.6),('raw/part9.s1','The extraordinary thing',None,.6))
-sw(11,('raw/part11.s1',None,'is dated June 250.',1.0),('raw/fix_r.s2',Rr,RE,.55),('raw/part11.s1','Dozens of documents',None,.6))
-sw(16,('raw/part16.s1',None,'take on another meaning.',1.0),('raw/fix_t.s2',TT,TE,.6),('raw/part16.s1','Christians who followed',None,.6))
+sw(3,('raw/part13.s1',None,None,1.0))
+sw(9,('raw/part9.s2',None,None,1.0))
+sw(12,('raw/part12.s2',None,None,1.0))
 if __name__=='__main__':
     out=[];T=0;words=[[] for _ in range(len(D.PARTS))];cut=[]
     for p,st,f,t,gap in L:

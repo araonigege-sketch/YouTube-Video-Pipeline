@@ -1,50 +1,67 @@
-eagle	Roman eagle relief marble Santi Apostoli
-eaglw	Roman eagle oak wreath relief
-praet	Praetorian relief Louvre
-legio	Trajan's Column relief soldiers
-cruc	early Christian crucifixion Santa Sabina door
-cruc2	Crucifixion painting Rijksmuseum
-spqr	SPQR inscription stone Rome
-rootr	tree roots ruins stone wall
-figr	fig tree growing Roman ruins wall
-coins1	Constantine Sol Invictus coin SOLI INVICTO COMITI
-coins2	Constantine I follis Sol
-gods	Roman Lararium Pompeii
-lara2	Lararium House of the Vettii
-jup	Jupiter statue Roman museum
-juno	Juno Roman statue marble head
-mars	Mars statue Roman museum armour
-isis	Isis Roman statue Capitoline
-mith	Mithras tauroctony relief
-rivg	Roman river god statue
-august	Augustus Via Labicana Pontifex Maximus
-saci	Roman sacrifice relief Marcus Aurelius
-suov	suovetaurilia relief Louvre
-arap	Ara Pacis procession relief
-incen	Roman altar relief sacrifice incense
-fest	Roman festival fresco Pompeii procession
-harv	Roman harvest mosaic
-menor	Arch of Titus menorah relief
-agape	catacomb banquet fresco agape
-bread	fractio panis catacomb Priscilla
-plin	Pliny the Younger statue Como
-plinl	Pliny letters manuscript
-plinp	Pliny Epistulae early printed edition
-traj	Trajan bust
-nicom	Nicomedia ancient ruins Izmit
-bithy	Bithynia ancient city ruins
-vigil	Roman vigiles fire brigade
-tablt	Roman wax tablet stylus
-vindo	Vindolanda tablet
-lictor	Roman fasces lictor relief
-orans	orans catacomb Priscilla fresco
-fish	early Christian fish anchor inscription catacomb
-goodsh	Good Shepherd catacomb fresco
-appia	Via Appia Roman road
-milest	Roman milestone
-ship	Roman merchant ship mosaic Ostia
-shipr	Roman ship relief
-corint	Ancient Corinth temple Apollo
-ephes	Ephesus Library of Celsus
-ephe2	Ephesus street marble
-kench	Kenchreai harbour ruins
+caesar	Julius Caesar bust
+caescoin	Julius Caesar denarius
+greg	Pope Gregory XIII
+clav	Clavius
+easter	Resurrection Christ painting
+easter2	Women at the tomb
+hours	book of hours calendar page
+hours2	calendar month labors illumination
+nativ	Nativity icon Byzantine
+nativ2	Adoration of the Shepherds
+nativ3	Nativity manuscript illumination
+bapt	Baptism of Christ
+bapt2	Baptism of Christ icon ivory
+magi	Adoration of the Magi
+armen	Armenian gospel
+armen2	Armenian cross
+armen3	Armenian ewer
+copt	Coptic textile cross
+copt2	Coptic icon
+ethi	Ethiopian processional cross
+ethi2	Ethiopian gospel illuminated
+ethi3	Ethiopian icon triptych
+russ	Russian icon
+russ2	Russian church winter
+greek	Greek icon Byzantine saint
+byz	Byzantine processional cross
+luth	Martin Luther portrait
+luth2	Lucas Cranach reformer portrait
+queen	Elizabeth I England print
+paul	Saint Paul apostle writing
+paul2	epistles of Paul manuscript
+snow	winter landscape snow skating
+harv	harvesters summer wheat
+midsum	midsummer dance village
+clock	table clock 16th century
+clock2	longcase clock
+sundial	sundial portable
+astro	astrolabe
+astro2	astronomer studying
+calen	almanac calendar print
+hawth	hawthorn blossom
+glast	Glastonbury Abbey
+thorn	crown of thorns
+family	family dinner table painting
+sunday	grandmother family interior
+grace	saying grace before meal
+xmas	Christmas tree family
+star	star of Bethlehem
+lamp	hanging oil lamp church
+censer	censer Byzantine
+constp	Constantinople view
+hagia	Hagia Sophia interior
+moscow	Moscow Kremlin view
+bethl	Bethlehem view
+jerus	Church of the Holy Sepulchre
+athos	Mount Athos
+alex	Alexandria Egypt view
+seasons	four seasons painting
+sun	sun moon zodiac print
+zodiac	zodiac calendar
+council	church council bishops
+fast	monk praying fasting
+bishop	bishop preaching
+birthday	child birthday cake
+egg	Easter egg
+saints	saints calendar menologion
+chalc	bishops patriarchs icon

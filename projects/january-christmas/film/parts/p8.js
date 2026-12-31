@@ -1,0 +1,42 @@
+import{common}from'./common.js';import{cal}from'../cal.js';
+export default k=>{const{S,w,we,land,hook,K,glow,line,rule,scene,grade,write,side}=k,{E,rnd,mix,ease,pr,X,W,H,nz,cl}=K,C=common(k),{A,CL_,RL,RU,QB,name,word,note,num,doc,two,cite,medal}=C,Q=cal(k,C);
+const D25=hook.gj(2026,12,25),D7=D25+13,D19=D25+25,D6=D25+12,{spin,XR,XL}=hook;
+const DR=[1,1,1,1],PK=[['proc',.5,.45,1.1],['grotg',.36,.52,1.35],['armp',.5,.38,1.25],['armint',.5,.5,1.1]];
+// both drums, lamp on, names showing
+const EN=(id,o)=>hook({lamp:()=>1,doors:()=>DR,pics:PK,names:1,use:'engine'+id,...o});
+S('Others retained the',()=>CL_('serb'));
+const jr=w('Russia, Serbia');
+S('These include the',()=>land('eur',[[0,36,46,10.5,-6,56],[1,35,44,9.0,6,54]],{ex:3,fog:[.07,.08,.13],tint:[.80,.80,.84],labs:[['RUSSIA',37.6,55.75,w('Russia',-.1),56],['SERBIA',20.8,44.2,w('Serbia',-.1),54,'l'],['GEORGIA',44.8,41.8,w('Georgia',-.1),54],['JERUSALEM',35.2,31.8,w('Jerusalem',-.1),54]]}),.1);
+S('as well as the',()=>CL_('ath1'),.1);
+S('And in Greece itself',()=>CL_('ath2'),.1);
+S('refused the change',()=>CL_('pr4',{txt:[word('became known as','Now, it would','Old Calendarists',[],{y:200})]}),.1);
+S('Now, it would',()=>A('tif','.5,.5,1.05 .45,.55,1.35',{amb:.95}),.1);
+const it=w("It isn't");
+S("It isn't",()=>land('wld',[[0,36,36,11,-4,56],[1,34,18,8.6,4,54]],{ex:5,fog:[.06,.07,.11],tint:[.86,.84,.80],over:(t,pj,a)=>{[[31.2,30.05],[38.75,9.0]].forEach((c,i)=>{const v=E(t,it+3.2+i*.5,it+3.8+i*.5);if(v>0){const[x,y]=pj(...c);glow(x,y,190,'255,196,100',.85*v);glow(x,y,26,'255,246,220',v)}})}}),.08);
+S('celebrate in January too',()=>A('robh','.5,.55,1.05 .42,.5,1.35',{amb:.85}),.1);
+S('They belong to a',()=>A('copm','.5,.56,1.18 .48,.47,1.5',{amb:.92,txt:[name('called the Oriental','whose separation','Oriental Orthodox',[],{y:200})]}),.1);
+S('whose separation from',()=>RU('eur',[29.0,41.0],451,w('in the fifth',-1.2),'AD 451',['Council of Chalcedon:','the break begins'],{px:175}),.1);
+S('In Egypt, the Coptic',()=>A('copch','.5,.5,1.05 .5,.45,1.45',{amb:.95}),.1);
+const kk=w('twenty-ninth of a month',0),dk=w('called Kiahk',0);
+// the Coptic and Ethiopian year on the left drum, today's calendar on the right
+S('associates the Nativity',()=>EN('8a',{names:0,left:j=>(q=>[q.d+' '+hook.COP[q.m-1].toUpperCase()])(hook.cop(j)),cam:[[kk-1.6,-2.9,.6,5.2,-1.8,.1,1],[kk+3.2,-1.7,.25,4.2,-1.72,.03,1]],day:t=>spin(t,[[0,D7-5],[kk-.8,D7-5],[dk+.3,D7],[9999,D7]])}),.1);
+S('In Ethiopia, Christmas',()=>A('genna2','.40,.5,1.05 .32,.45,1.35',{amb:.80}),.1);
+const th=w('twenty-ninth of a month',0);
+S('and its traditional date',()=>EN('8b',{names:0,left:j=>(q=>[q.d+' '+hook.ETH[q.m-1].toUpperCase()])(hook.cop(j)),cam:[[th-1.3,-.7,.55,5.2,-1.6,.1,1],[th+2.8,-1.75,.25,4.2,-1.72,.03,1]],day:t=>spin(t,[[0,D7-4],[th-.7,D7-4],[th+1.5,D7],[9999,D7]])}),.1);
+S('These are their own',()=>CL_('egyf'),.1);
+const m12=w('They have twelve'),m13=w('plus a little');
+S('They have twelve',()=>scene((t,e,a,b)=>{Q.desk(e,{ly:.45});const z=mix(1.0,1.06,e);X.save();X.translate(W/2,H/2);X.scale(z,z);const cw=250,ch=300;for(let i=0;i<13;i++){const last=i==12,t0=last?m13-.05:a+.15+i*.13,v=K.back(pr(t,t0,t0+.45));if(v<=0)continue;const x=last?0:0,cx=last?775:-775+(i%6)*cw,cy=last?0:-205+Math.floor(i/6)*410,n=last?6:30,w_=last?172:236,h_=last?420:372;X.save();X.globalAlpha=cl(v*1.5);X.translate(cx,cy+(1-v)*-70);X.rotate((rnd(i+3)-.5)*.03);Q.shd(30,8,16);X.drawImage(Q.paper(222,290,i%4),-w_/2,-h_/2,w_,h_);Q.noS();if(last){X.fillStyle='rgba(163,34,27,.16)';X.fillRect(-w_/2,-h_/2,w_,h_)}Q.tx(String(i+1),0,-h_/2+44,58,{c:last?'#a3221b':'#7a1f16'});for(let d=0;d<n;d++){const c=last?1:5,s=last?38:39,q=E(t,t0+.25+d*.012,t0+.45+d*.012);if(q<=0)continue;const six=last&&d==5;X.globalAlpha=q*(six?.35+.65*E(t,w('or six',-.1),w('or six',.3)):1);X.fillStyle=last?(six?'#c98a2c':'#a3221b'):'#3a2412';X.beginPath();X.arc((d%c-(c-1)/2)*s,-h_/2+(last?112:112)+Math.floor(d/c)*(last?52:42),last?16:10.5,0,7);X.fill()}X.restore()}if(t>m13)glow(W/2,H/2,1,'0,0,0',0);X.restore();Q.vig(.4)},{use:'thirteen',motes:12,text:1,kind:'special',L:0}),.1);
+S('Thirteen months in',()=>RL('ecr3',2.4,'ember',{}),.1);
+S('Which is a good',()=>A('clkK','.55,.55,1.2 .6,.62,1.8',{amb:.88}),.1);
+S("Ethiopia's year number",()=>A('ethc','.5,.42,1.05 .5,.35,1.4',{amb:.95}),.1);
+S('The key detail',()=>A('eleaf','.5,.35,1.1 .5,.5,1.5',{amb:.92}),.1);
+const df=w('So they drift');
+S('add an extra day',()=>A('clkD','.5,.4,1.6 .5,.4,2.2',{amb:.88}),.1);
+S('So they drift',()=>EN('8c',{names:0,left:j=>(q=>[q.d+' '+hook.ETH[q.m-1].toUpperCase()])(hook.cop(j)),cam:[[df-.2,.7,1.2,8.6,0,.45,.6],[df+2.8,0,.45,7.1,0,.1,.8]],day:t=>D7-5+5*ease(pr(t,df,df+2.4))}),.1);
+S('There are adjustments',()=>A('etri','.5,.30,1.05 .5,.24,1.35',{amb:.92}),.1);
+S('generally correspond to',()=>Q.four({id:'8',gp:540,P:[['copm',.5,.52,1.5,'7 JANUARY',w('generally correspond',.1)],['genna2',.62,.5,1.05,'7 JANUARY',w('generally correspond',.5)],['bethgreek',.5,.48,1.5,'7 JANUARY',w('the same day as',-.1)]]}),.1);
+S('In Ethiopia, many',()=>A('ethi','.45,.45,1.05 .5,.4,1.35',{amb:.95}),.1);
+S('then gather on',()=>A('genna','.45,.45,1.05 .40,.42,1.5',{amb:1}),.1);
+S('for services that run',()=>A('genna3','.5,.65,1.05 .55,.60,1.3',{amb:.95}),.1);
+S('In Egypt, the seventh',()=>RU('egyp',[31.2,30.05],2003,w('since 2003',-.6),'AD 2003',['7 January becomes','a national holiday'],{px:170}),.1);
+}
