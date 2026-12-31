@@ -1,0 +1,271 @@
+In November 2023, a Japanese company paid almost 4 million dollars at an auction. Not for a ship. Not for cargo. For a place in a queue.
+
+Its gas tanker needed to cross the Panama Canal. And that payment came on top of the normal fee for using it.
+
+Here’s what makes that so strange. Seven years earlier, Panama had finished a multi-billion-dollar expansion. Bigger locks. Deeper channels. And technology designed specifically to save water.
+
+Yet here was the canal, rationing its slots, because it was running short of the one thing that expansion promised to use more wisely. Fresh water.
+
+So what went wrong with the water-saving system? Why is Panama now planning a brand-new lake? And was the expansion really as badly designed as that queue suggests? Let’s find out.
+
+To understand any of this, you need to know one strange fact about the Panama Canal. It runs on rain.
+
+Ships don’t cross Panama at sea level. They’re lifted about 85 feet, around 26 metres, into a giant man-made lake called Gatun Lake, sail across it, and are lowered back down on the other side.
+
+There are no pumps doing the lifting. It’s all gravity. Fresh water from the lake flows into a lock chamber, and the ship floats up. When the ship is lowered again, water drains towards the sea.
+
+In its 2024 financial year, according to the canal authority’s own figures, an average crossing through the original locks required 144 million litres of fresh water, around 38 million gallons. And the same lakes that feed the canal also supply drinking water to around half of Panama’s population.
+
+So a canal like Suez is a passage through land. Panama’s canal is something stranger. It’s a transport system powered by fresh water.
+
+Hold on to that. Because it’s the key to this whole story.
+
+Now, Panama had a very good reason to expand.
+
+By the early 2000s, many ships had outgrown the locks built in 1914. So in April 2006, the canal authority proposed a 5.25 billion dollar expansion: a new lane with a third set of locks, far bigger than the old ones, designed to double the canal’s capacity. In October that year, Panamanians approved it in a referendum, with about 77% voting yes.
+
+The new locks opened on June 26, 2016. Their chambers are 427 metres long, about 1,400 feet. They’re 55 metres wide, about 180 feet. And they have a water depth of 18.3 metres, about 60 feet.
+
+But bigger locks present a bigger water problem. So the designers added something genuinely clever.
+
+Beside each lock chamber sit three huge water-saving basins. Two lock complexes, three chambers each, three basins per chamber. Eighteen basins in total.
+
+Think of them as steps for water. As the water level in a lock chamber falls, water flows by gravity into three storage basins at progressively lower elevations. When the chamber needs to be filled again, that stored water flows back in, starting with the lowest basin.
+
+Instead of losing all that water downstream, the canal gets to use much of it again.
+
+On paper, the numbers were impressive. The basins would allow about 60% of the water to be reused. And even though the new locks were far bigger, a crossing was projected to use about 7% less fresh water than one through the old locks.
+
+Bigger ships, less water. What could go wrong?
+
+To see that, we need to go back to 2006, and a promise.
+
+When the expansion was proposed, the canal authority presented its water-saving technology as a way to avoid building new dams, flooding land and displacing communities. The canal’s administrator at the time, Alberto Alemán, put it bluntly: “The project does not require any new dams, new reservoirs.”
+
+That mattered. By 2006, farming communities near the canal were already campaigning against new dams.
+
+Then, in June 2006, four months before the referendum, Panama’s National Assembly repealed a 1999 law. That law had set the canal’s watershed limits wide enough to include nearby rivers that had long been studied as potential reservoir sites.
+
+A month later, the Assembly passed the law approving the expansion itself. Its second article said, in plain terms, that no reservoirs would be built to operate the new locks.
+
+So the expansion went to the vote with new reservoirs excluded from the project.
+
+To be fair, the engineers didn’t forget about water. According to the World Bank’s International Finance Corporation, the canal authority studied options like new reservoirs or a much higher lake level. Those options would have displaced numerous communities. So it chose the basins, deeper channels and a modest rise in the lake’s maximum level instead.
+
+That was an understandable compromise. The question is whether it was a resilient one.
+
+Before we answer that, let’s clear up two other charges people often throw at this expansion.
+
+Charge one. The new locks were too small.
+
+Two months before the 2006 vote, Maersk took delivery of the Emma Maersk, at the time by far the biggest container ship in the world. According to the shipping association BIMCO, it was 56 metres wide. The new chambers? 55.
+
+Today’s largest container ships can carry the equivalent of around 24,000 twenty-foot containers. None of those giants can use the canal.
+
+Okay, Joe, but that sounds damning.
+
+It sounds worse than it is. A canal doesn’t necessarily need to accommodate the world’s biggest ships to serve a commercially valuable market. And Panama has accommodated ships with considerably greater container capacities than originally anticipated.
+
+The expansion originally envisaged container ships with capacities of up to about 12,600 twenty-foot container equivalents. In 2024, the MSC Marie, with a rated capacity equivalent to more than 17,600 twenty-foot containers, set a new record at the time for the largest-capacity container ship to cross.
+
+Charge two. The construction was a mess.
+
+It had problems, for sure. Delays, cost disputes, and even a concrete sill that developed leaks during testing. But the sill was repaired before opening, and the expanded canal entered commercial operation.
+
+Neither of those criticisms explains why ships were queuing in 2023.
+
+For that, we need to talk about salt.
+
+The Panama Canal joins two salty oceans through a freshwater lake. And every time a lock gate opens between waters of different salinities, those two kinds of water can mix.
+
+Seawater is denser than fresh water, so it tends to slide along the bottom of a chamber. Ships moving in and out push water around. And lock after lock, day after day, salt can gradually make its way towards the lake.
+
+The old locks already let some through. But a 2025 study by researchers at TU Delft and IHE Delft found that average salinity in Gatun Lake had increased more than fourfold following the expansion. And particularly high salinity readings were recorded near the new locks.
+
+To be clear, the lake remains a freshwater reservoir. And the canal authority closely monitors its salinity. But this is a source of drinking water for a large part of the country. So the salt has to be controlled.
+
+And here’s where it gets uncomfortable.
+
+In May 2023, the canal authority and the US Army Corps of Engineers published a study of the canal’s water resources. It identified a major consequence of controlling salinity: the canal couldn’t always use its water-saving basins as intended.
+
+The result? The new locks were using more water than originally designed.
+
+That’s not because the basins are broken. They still work, and the canal continues to use them as part of its water-conservation strategy, including during droughts.
+
+But there’s a trade-off. Reusing water can also recirculate some of the salt within the lock system. Fight that salt with freshwater flushing and other measures, and you can give up some of the savings.
+
+Now look at what that does to the numbers.
+
+The study measures water in a unit it calls an “equivalent transit.” One equivalent transit represents about 208 million litres, or 55 million gallons.
+
+Under the operating conditions described in the report, a ship through the old locks uses about 0.8 of one. A ship through the new locks uses anywhere from 1.0 to 2.4, depending on how the basins and salt control are being run.
+
+So the promise was bigger ships using slightly less water. In practice, under certain operating conditions, a ship in the new locks can use up to three times as much water as a ship in the old ones.
+
+Now, these aren’t perfectly like-for-like comparisons. The original promise was a design estimate. The 2023 figures describe real operating conditions, and the old locks have benefited from their own water-conservation measures over the years.
+
+But the gap between the original promise and the operational reality is hard to ignore.
+
+And the canal authority’s own 2024 annual report illustrates the scale of the problem. That year, roughly 40% of the water associated with an average transit through the new locks went towards maintaining the lake’s water quality.
+
+To be fair, that doesn’t automatically make the new locks less efficient. A much bigger ship can carry far more cargo on a single crossing. But how much water you save per unit of cargo depends on how much the ship actually carries, and how the locks are being run.
+
+And then there’s the sheer volume of water spent controlling salt.
+
+The same 2023 engineering study says that between January and July 2020, the canal used an average of about 258 million gallons of fresh water a day to control salinity.
+
+That’s nearly a billion litres a day.
+
+In the study’s own units, that’s about 4.7 equivalent transits’ worth of water, every single day, for seven months.
+
+Let’s turn that into money, with an invented example.
+
+Imagine the canal had enough additional water to support four extra ships a day. Assuming there was demand and room in the schedule, and each ship paid 250,000 dollars in tolls, that would represent a million dollars a day in additional revenue. Or 30 million dollars over a month.
+
+To be clear, that’s a hypothetical, not money Panama actually lost. And protecting the country’s drinking water is an essential responsibility, not something the canal can simply choose to stop doing.
+
+But it shows why, in Panama, keeping a lake fresh isn’t just an environmental job. It’s an economic one too.
+
+And water quality wasn’t the only assumption that ran into trouble.
+
+Back in 2006, the expansion plan estimated how much municipal water would be needed by 2025: about 340 million gallons a day, around 1.3 billion litres.
+
+According to the same 2023 engineering report, that projection had already been exceeded by 2012.
+
+The expanded canal hadn’t even opened yet.
+
+By the time of the report, municipal and industrial water demand was approximately a third higher than the original projection for 2025.
+
+The canal was facing greater demands on its water supply than its original expansion plans had anticipated.
+
+And then the rain stopped coming.
+
+On October 3, 2023, the canal authority reported that Gatun Lake was taking in about 7 million cubic metres of water a day. Under normal conditions, it would expect around 15 million.
+
+Meanwhile, the combined water requirements of canal operations, homes and industry, along with losses through evaporation, amounted to around 10 million cubic metres a day.
+
+That’s a deficit of 3 million cubic metres, every day.
+
+That October was the driest October on record in the canal watershed, with 41% less rainfall than usual.
+
+So the canal began imposing increasingly severe restrictions on international shipping.
+
+Panama had two different problems to manage. To conserve water, it could reduce the number of ships passing through. And as the lake became shallower, it had to reduce how deep those ships were allowed to sit in the water. For some ships, that meant carrying less cargo.
+
+In normal times, the canal can accommodate around 36 ships a day. By December 2023, the daily allocation was down to 22, with just six of those slots available through the new locks.
+
+Ships using the new locks faced a maximum permitted draught of 44 feet, down from the normal maximum of 50.
+
+The canal had even planned to go as low as 18 ships a day in February 2024. Thankfully, improved rainfall and water-saving measures meant that never happened.
+
+Was this climate change?
+
+A 2024 study by the World Weather Attribution group identified El Niño as the main driver of the unusually low rainfall. Growing demand for water placed additional pressure on the available supplies.
+
+The researchers couldn’t establish a clear human-caused climate change signal for that particular rainfall deficit. But they warned that, as demand grows, restrictions could return during future El Niño events.
+
+A canal can look like the simplest thing in the world on a map. But underneath it are engineering decisions that can change the cost of moving goods across entire oceans. If that’s the side of shipping you find fascinating, subscribe to By Design With Joe. There’s plenty more of it to explore.
+
+And in 2023, the canal’s water problems got very expensive for the ships waiting outside Panama.
+
+Which brings us back to that auction.
+
+The ship was an LPG tanker called the Sunny Bright, owned by Japan’s Eneos Group. The 3.975 million dollar bid was a record at the time, and it still only secured the ship a crossing about a week later.
+
+Another LPG tanker was reported heading around South America instead, a detour adding about a month to its journey.
+
+Shipping companies facing the restrictions had four unattractive options. Wait, and pay for the delay. Pay for an auction slot. Carry less cargo where necessary. Or take a much longer route.
+
+Over the canal’s 2024 financial year, it recorded 9,944 deep-draught vessel transits, a decline of 21%.
+
+And yet, here’s the twist.
+
+That same year, according to its preliminary financial results, the canal’s net income rose about 9.5%, to around 3.45 billion dollars.
+
+Lower operating costs, pricing measures, auction revenue and changes in the mix of vessels helped support its financial performance.
+
+That doesn’t mean the drought was good for the canal. But it shows that an operator’s profits don’t always reveal the full cost being paid by its customers.
+
+So, what’s the long-term fix?
+
+In July 2024, a Supreme Court ruling was made public that restored the canal’s original watershed boundaries.
+
+That brought Río Indio back within the canal authority’s jurisdiction. It didn’t overturn the separate provision excluding new reservoirs from the original expansion. But the canal authority maintains that its constitutional responsibilities give it the power to build additional reservoirs.
+
+And so Panama is moving forward with a project it had been studying for decades.
+
+A new reservoir on the Río Indio.
+
+The plan is a dam, a new lake holding about 1.25 billion cubic metres of water, and a tunnel approximately eight kilometres long, about five miles, carrying water to Gatun Lake.
+
+The estimated cost is about 1.6 billion dollars.
+
+The canal authority estimates that the additional water supply could support up to 15 more transits a day during the dry season.
+
+The main construction tender is planned for 2027, with major construction expected to begin around 2028 and the reservoir targeted to become operational in the early 2030s.
+
+In other words, the reservoir the expansion said it didn’t need.
+
+But this time, the human cost is front and centre.
+
+According to the canal authority, around 550 families across 38 communities live within the proposed reservoir area and would have to be resettled.
+
+The canal authority has promised housing, compensation and economic support, and says it has held more than 200 meetings with communities and individual families in the area.
+
+Some farming groups favour expanding water storage at a different reservoir instead, an alternative they say would avoid the need to relocate communities. The canal authority says it has studied that option and considers the Río Indio project more technically viable.
+
+NPR met people like Olegario Cedeño, a resident of the village of Limón de Chagres, who joined other community members rallying against the dam.
+
+Villagers say the project would destroy fertile agricultural land and threaten the livelihoods of many families.
+
+Opponents have pursued legal challenges against the project in Panama and have also sought intervention from the Inter-American Commission on Human Rights.
+
+That’s exactly the kind of trade-off Panama sought to avoid in 2006.
+
+The original decision didn’t make the reservoir question disappear. It returned years later, after demand for water had grown and a much bigger shipping business depended on the answer.
+
+Now, in fairness, this expansion is not a failure.
+
+In its 2026 financial year, the canal handled 13,951 vessel transits in total, up from 11,240 during the drought-affected 2024 financial year.
+
+It also reported record revenue of about 6.6 billion dollars, in figures that were still unaudited at the time of their announcement.
+
+The new locks accounted for more than half of the canal’s measured vessel tonnage.
+
+That’s a volume-based measurement of vessels, not the physical weight of their cargo. But it gives you an idea of just how important the expanded locks have become to the business.
+
+The water problem, however, hasn’t gone away.
+
+In September 2026, Panama reduced the number of daily reservation slots, and the maximum permitted draught in the new locks fell to 48 feet.
+
+Conditions improved, and by November, the limit was back at 50 feet.
+
+But November brought exceptionally low rainfall. And from December 27, the canal reduced that limit again, this time to 49 feet.
+
+That’s considerably milder than the 2023 crisis. But in December 2026, the World Meteorological Organization described the ongoing El Niño as the strongest since modern records began in 1950, and forecast that it would continue into 2027.
+
+So, was the expansion terribly designed?
+
+The locks? No. They’re an extraordinary piece of civil engineering. The decision to build them? Commercially justified. The revenue backs that up.
+
+But the system around them was built on a fragile assumption. That smarter water management within the existing lakes would be enough, for decades, even as demand grew and the rain did what rain does.
+
+And the very feature that was meant to help make that assumption work, the water-saving basins, ran into a second problem.
+
+Saving water and keeping it fresh pulled in opposite directions.
+
+A more resilient plan might have secured additional water resources earlier. Or tested tougher combinations of drought and demand. Or given more weight to how salt and water savings interact.
+
+None of that guarantees the crisis of 2023 could have been avoided. And securing more water would have involved real financial, environmental and human costs.
+
+But a system with more flexibility to withstand unexpected conditions would have been better prepared.
+
+Panama didn’t just need bigger locks.
+
+It needed enough water to run them.
+
+If you were in charge of the expansion back in 2006, would you have built the extra reservoir from the start, knowing whole communities might have to move?
+
+Let me know in the comments. And subscribe if you’d like to explore more of the engineering behind global shipping.
+
+Thanks for watching.

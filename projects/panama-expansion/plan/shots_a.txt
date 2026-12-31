@@ -1,0 +1,103 @@
+# phrase | source[@from] | options     (ALIAS@sec = owner clip; Y: = owner slot; A: = photo; P: = pencil page; C: = chapter)
+0 | pe41329483@14.5
+paid almost 4 million dollars | GAT@48.7
+Not for a ship | GAT@8.7
+For a place in a queue | DEC@238.8
+Its gas tanker needed to cross | px48347@2
+And that payment came on top | Y:ATL gas tanker crossing the lake, aerial
+Here’s what makes that so strange | GAT@60.6
+Seven years earlier, Panama had | INA@60
+finished a multi-billion-dollar expansion | DEC@14.6
+Bigger locks. | GAT@12.8 | quick=true
+Deeper channels. | DEC@22.8 | quick=true
+And technology designed specifically | BAS@27.5
+Yet here was the canal | pe41329487@40
+rationing its slots, because | pe4085112@4.5
+short of the one thing | Y:F24 low lake
+Fresh water. | px136086@9
+So what went wrong with | FIL@48.7
+Why is Panama now planning | Y:IND river from the air
+And was the expansion really | TRI@3.8
+Let’s find out. | CSP@15.6 | quick=true
+To understand any of this | C:1 A canal that runs on rain
+you need to know one strange | pe6107944@5
+It runs on rain. | px152265@4
+Ships don’t cross Panama at | DEC@0.2
+P:lift | P:lift
+There are no pumps doing | DEC@276.2
+It’s all gravity. | DEC@98.9
+Fresh water from the lake | Y:GLK lock chamber filling
+and the ship floats up | pe41329481@3 | quick=true
+When the ship is lowered | Y:TLP ship going down in the lock
+In its 2024 financial year | Y:P4K old locks
+according to the canal authority’s | DEC@279.6
+an average crossing through the | Y:GLK ship and locomotives
+required 144 million litres | pe13448387@1
+around 38 million gallons | pe31358303@4
+And the same lakes that | DEC@213.7
+supply drinking water to around | px38116@6 | hold=one breath, one idea
+P:suez | P:suez
+Panama’s canal is something stranger | GAT@43
+It’s a transport system powered | DEC@200
+Hold on to that. | Y:WAT rainforest and lake
+Now, Panama had a very | C:2 The water-saving machine
+By the early 2000s | DEC@5.9
+had outgrown the locks built | F:loc_b@0.4 | box=false
+So in April 2006 | pe33857179@1
+a 5.25 billion dollar expansion | DEC@114.5
+a new lane with a third | DEC@83.2
+far bigger than the old | DEC@54.9
+designed to double the canal’s | DEC@154
+In October that year | A:tribunal
+with about 77% voting yes | A:certificate
+The new locks opened on | INA@44
+Their chambers are 427 metres | DEC@234.4
+about 1,400 feet | GAT@28
+They’re 55 metres wide | DEC@106
+And they have a water | FIL@21.3
+about 60 feet. | FIL@25.6
+But bigger locks present a | Y:MAR new locks
+So the designers added something | px161739@6
+Beside each lock chamber sit | BAS@22.6
+water-saving basins. | BAS@8.4
+Two lock complexes | INA@75
+three basins per chamber | BAS@16.4
+Eighteen basins in total. | TRI@29.5
+P:basins | P:basins
+Instead of losing all that | FIL@27.9
+the canal gets to use | FIL@8.6
+On paper, the numbers were | DEC@42.3
+The basins would allow about | Y:ATL basins from the air
+And even though the new | INA@90
+a crossing was projected to | GAT@2.5
+than one through the old | pe41329487@80 | reuse=the old locks
+Bigger ships, less water. | INA@105
+What could go wrong? | DEC@143.1
+To see that, we need | C:3 The promise of 2006
+to 2006, and a promise | pe32210910@3
+When the expansion was proposed | pe33811918@1.5
+presented its water-saving technology | DEC@79.7
+to avoid building new dams | px172575@3
+flooding land and displacing communities | px142493@2
+The canal’s administrator at the | A:aleman
+The project does not require | A:aleman2
+any new dams, new | px132860@26
+That mattered. | px123451@2
+farming communities near the canal | pe35258741@1
+campaigning against new dams | px147803@2
+Then, in June 2006, four | px349087@2
+Panama’s National Assembly repealed | A:assembly
+That law had set the | Y:WAT watershed from the air
+wide enough to include nearby | pe19669264@3
+that had long been studied | pe2316938@2
+P:laws | P:laws
+To be fair, the engineers | DEC@64.6
+According to the World Bank’s | DEC@219.5
+the canal authority studied options | px42701@3
+or a much higher lake | px213431@1
+Those options would have displaced | pe2317720@2
+So it chose the basins | DEC@184.5
+deeper channels and a modest | DEC@207.9
+in the lake’s maximum level | Y:GLK lake
+That was an understandable compromise | DEC@164
+The question is whether it | DEC@267.9

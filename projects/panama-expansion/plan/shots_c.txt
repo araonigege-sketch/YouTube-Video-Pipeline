@@ -1,0 +1,179 @@
+And water quality wasn’t the | C:7 And then the rain stopped
+Back in 2006, the expansion | px207982@1
+how much municipal water | px25310@1
+about 340 million gallons a | px200439@4
+around 1.3 billion litres | px147074@8
+According to the same 2023 | px273927@4
+had already been exceeded by | px8253@3
+The expanded canal hadn’t even | DEC@88
+By the time of the | CSP@38.6
+was approximately a third higher | CSP@52.6
+than the original projection for | px147075@8
+The canal was facing greater | pe41329485@20 | reuse=lock shot from an earlier episode
+than its original expansion plans | DEC@192.8
+And then the rain stopped | px89769@8
+On October 3, 2023, the | Y:CBS low water at Gatun Lake
+reported that Gatun Lake was | Y:GLK Gatun Lake
+taking in about 7 million | Y:F24 dead trees in the lake
+Under normal conditions, it would | px17013@5
+P:tub | P:tub
+That October was the driest | Y:CBS dry shore
+with 41% less rainfall than | Y:F24 lake level marker
+So the canal began imposing | C:8 Fewer ships, lighter ships
+severe restrictions on international shipping | px209900@3
+Panama had two different problems | Y:GLK lake
+To conserve water, it could | Y:TLP one ship passing
+And as the lake became | Y:CBS lake bed
+it had to reduce how | pe15148911@3
+For some ships, that meant | px141044@4
+In normal times, the canal | DEC@11.3
+around 36 ships a day. | Y:ATL ships
+December 2023, the daily | px11011@5
+with just six of those | Y:MAR new locks
+Ships using the new locks | GAT@36
+of 44 feet, down from | TRI@11.0 | crop=[0,0.02,0.72,0.72] | hold=one breath, one idea
+The canal had even planned | Y:CBS ships waiting at anchor
+18 ships a day in | Y:P4K quiet canal
+Thankfully, improved rainfall and water-saving | px174773@3
+meant that never happened. | px151629@6
+Was this climate change? | px223788@2
+A 2024 study by the | px41646@4
+identified El Niño as the | px42481@2
+the main driver of | px201766@4
+Growing demand for water placed | px15133@0.5
+pressure on the available | px360527@3
+The researchers couldn’t establish | px218873@5
+for that particular rainfall deficit | px233772@5
+But they warned that, as | px118033@6
+restrictions could return during future | pe35573071@6
+P:line | P:line
+But underneath it are engineering | DEC@44.7
+that can change the cost | Y:ATL tanker close
+If that’s the side of | px31367@4
+There’s plenty more of it | Y:ATL ship leaving the locks
+And in 2023, the canal’s | C:9 Paying to jump the queue
+got very expensive for the | Y:F24 ships waiting
+Which brings us back to | A:news_lpg
+The ship was an LPG | pe41329483@11 | reuse=the gas tanker from the opening
+owned by Japan’s Eneos Group | px256109@4
+The 3.975 million dollar bid | px153460@1
+and it still only secured | pe33302243@2
+P:detour | P:detour
+companies facing the restrictions | Y:ATL ship from above
+Wait, and pay for the | px235369@8
+Pay for an auction slot | px109146@3 | quick=true
+Carry less cargo where necessary | px141056@2
+Or take a much longer | pe35230426@1
+Over the canal’s 2024 financial | Y:TLP ships passing, empty lane
+it recorded 9,944 deep-draught | Y:P4K old locks
+vessel transits, a decline | Y:ATL canal
+of 21%. | Y:P4K single ship
+And yet, here’s the twist | Y:P4K canal
+That same year, according to | px3132@5
+the canal’s net income rose | px50628@1
+to around 3.45 billion dollars | px172891@1
+Lower operating costs, pricing measures | px27092@4
+auction revenue and changes in | px123146@2
+helped support its financial performance | Y:P4K car carrier or tanker
+That doesn’t mean the drought | Y:CBS dry lake
+But it shows that an | px48342@2
+the full cost being paid | px23232@5
+So, what’s the long-term fix | C:10 The lake it said it didn’t need
+In July 2024, a Supreme | px198901@2 | reuse=gavel, a new line of law
+that restored the canal’s original | A:indio_map
+That brought Río Indio back | Y:IND Río Indio from the air
+It didn’t overturn the separate | px198888@6
+excluding new reservoirs from the | px214916@6
+the canal authority maintains that | Y:P4K administration building
+power to build additional reservoirs | px76937@6
+And so Panama is moving | Y:ROA road works at Río Indio
+a project it had been | Y:IND surveyors
+A new reservoir on the | Y:IND river valley
+P:indio | P:indio
+The estimated cost is about | Y:ROA machines | hold=one breath, one idea
+The canal authority estimates that | Y:WAT lake with ships
+support up to 15 more | Y:TLP ship
+The main construction tender is | Y:ROA workers
+with major construction expected to | Y:ROA road aerial
+and the reservoir targeted to | px79335@8
+become operational in the early | px137931@3
+In other words, the reservoir | px216058@5 | hold=one breath, one idea
+But this time, the human | C:11 The human cost
+According to the canal authority, around | Y:IND village on the river
+550 families across 38 | Y:RES families
+live within the proposed reservoir | px200817@5
+and would have to be | Y:RES houses
+The canal authority has promised | Y:RES meeting
+economic support, and says it | A:sem2
+with communities and individual families | A:sem1
+Some farming groups favour expanding | Y:DWE farmers
+a different reservoir instead, an | px90029@6
+avoid the need to relocate | px86173@4
+The canal authority says it | Y:IND engineers
+considers the Río Indio project | Y:IND river again
+NPR met people like Olegario | Y:PRE villagers of Limón de Chagres
+a resident of the village | Y:PRE village street
+who joined other community members | Y:PRE rally
+Villagers say the project would | px136467@4
+threaten the livelihoods of many | pe27534210@6
+Opponents have pursued legal challenges | Y:DWE protest
+have also sought intervention from | Y:DWE marchers
+Commission on Human Rights | Y:DWE protest close
+That’s exactly the kind of | Y:RES community
+Panama sought to avoid in | px70628@8
+The original decision didn’t make | px239088@3
+It returned years later, after | pe33811918@4.5 | reuse=the city grown around the canal
+a much bigger shipping business | Y:MAR big ship
+Now, in fairness, this expansion | C:12 Not a failure
+In its 2026 financial year | A:news_fy26
+13,951 vessel transits in total | Y:MAR ship in new locks
+up from 11,240 during the | GAT@74
+the drought-affected 2024 financial | Y:CBS low lake
+also reported record revenue | px51592@4
+in figures that were still | px1658@3
+The new locks accounted for | Y:ATL new locks
+of the canal’s measured vessel | Y:P4K big ship
+That’s a volume-based measurement | Y:P4K ship
+not the physical weight of | px59269@2
+But it gives you an | Y:TLP lock
+have become to the business. | px216314@4
+The water problem, however, hasn’t | C:13 The water problem hasn’t gone
+In September 2026, Panama reduced | A:news_cut
+the number of daily reservation | Y:MAR new locks ship
+and the maximum permitted draught | CSP@17.8
+fell to 48 feet | Y:MAR new locks
+P:marks | P:marks
+But in December 2026, the | px234450@6
+described the ongoing El Niño | px39220@6
+since modern records began in | px181916@8
+and forecast that it would | px141367@8
+So, was the expansion terribly | C:14 The verdict
+The locks? No. | INA@84 | reuse=the finished locks
+The decision to build them | Y:MAR new locks
+The revenue backs that up | px214768@0.5
+But the system around them | Y:GLK lake
+That smarter water management within | Y:WAT lake wide
+within the existing lakes would | DEC@223.8
+even as demand grew and | px28381@4
+And the very feature that | BAS@26 | reuse=the basins again
+make that assumption work, the | INA@122 | reuse=the basins again
+ran into a second problem | DEC@128
+P:pull | P:pull
+A more resilient plan might | px159678@6
+additional water resources earlier | px367032@4
+Or tested tougher combinations of | px381413@3
+Or given more weight to | A:lab2
+salt and water savings interact | Y:TLP lock water
+of that guarantees the crisis | Y:F24 ships and low water
+And securing more water would | px19657@4
+environmental and human costs. | px191354@1
+But a system with more | DEC@230.9 | crop=[0,0,0.62,0.62] | reuse=the lake
+would have been better prepared | px256282@6
+Panama didn’t just need bigger | INA@66 | reuse=the new locks
+It needed enough water to | px28385@4
+If you were in charge | DEC@132
+would you have built the | Y:IND Rio Indio
+knowing whole communities might have | px142199@2
+Let me know in the | Y:ATL tanker heading out
+subscribe if you’d like to | pe37287417@4
+the engineering behind global shipping | pe13752447@17

@@ -41,6 +41,15 @@ def _db(P: Path) -> tuple[Path, dict]:
     return f, (json.loads(f.read_text()) if f.exists() else {})
 
 
+def _save(f: Path, db: dict) -> None:
+    """Merge into the pool under a lock, so searches can run in parallel without losing each other's finds."""
+    import fcntl
+    with open(f.with_suffix(".lock"), "w") as lk:
+        fcntl.flock(lk, fcntl.LOCK_EX)
+        old = json.loads(f.read_text()) if f.exists() else {}
+        f.write_text(json.dumps({**old, **db}, indent=1))
+
+
 def _dl(url: str, out: Path) -> bool:
     out.parent.mkdir(parents=True, exist_ok=True)
     r = subprocess.run(["curl", "-sSL", "-m", "300", "-A", UA["User-Agent"], "-o", str(out), "-w", "%{http_code}", url],
@@ -77,7 +86,7 @@ def pixabay(slug: str, query: str, n: int = 12, min_h: int = 1080):
         db[cid] = {"src": "pixabay", "tag": query, "w": best["width"], "h": best["height"], "dur": h["duration"],
                    "url": best["url"], "page": h["pageURL"], "credit": f"{h['user']} (Pixabay)"}
         added += 1
-    f.write_text(json.dumps(db, indent=1))
+    _save(f, db)
     print(f"pixabay {query!r}: +{added} ({len(hits)} hits)")
 
 
@@ -98,7 +107,7 @@ def pexels(slug: str, tag: str, pairs: list[str]):
             continue
         db[cid] = {"src": "pexels", "tag": tag, "url": url, "page": f"https://www.pexels.com/video/{m.group(1)}/",
                    "credit": f"{who} (Pexels)"}
-    f.write_text(json.dumps(db, indent=1))
+    _save(f, db)
     print(f"pexels {tag!r}: {len(db)} candidates in pool")
 
 

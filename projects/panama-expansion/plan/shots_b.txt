@@ -1,0 +1,113 @@
+Before we answer that, let’s | C:4 Two charges that miss
+people often throw at this | INA@120
+Charge one. | Y:TLP ship in lock
+Two months before the 2006 | px264433@13.4
+Maersk took delivery of the | A:emma1
+at the time by far | A:emma2
+P:width | P:width
+Today’s largest container ships | px216315@3
+24,000 twenty-foot containers. | px23215@4
+None of those giants | px129181@10
+Okay, Joe, but that sounds | px12948@6
+It sounds worse than it | Y:MAR new locks aerial
+A canal doesn’t necessarily need | CSP@47.8
+to serve a commercially valuable | CSP@36.4
+And Panama has accommodated ships | Y:P4K ship
+considerably greater container capacities | Y:MAR big ship
+The expansion originally envisaged | Y:TLP ship
+with capacities of up to | Y:ATL ship
+twenty-foot container equivalents | pe26893765@2
+In 2024, the MSC Marie | A:marie2
+with a rated capacity equivalent | A:marie4
+more than 17,600 twenty-foot | px141045@10
+set a new record at | A:marie1
+the largest-capacity container ship | A:marie3
+Charge two. | DEC@242 | quick=true
+The construction was a mess | DEC@58.2
+It had problems, for sure. | DEC@62.15
+Delays, cost disputes, and even | DEC@256.3
+a concrete sill that developed | Y:SIL the sill leaking
+But the sill was repaired | Y:SIL workers repairing the sill
+and the expanded canal entered | INA@50
+Neither of those criticisms explains | pe41329486@4
+why ships were queuing | pe41067923@2
+For that, we need to | C:5 The salt
+The Panama Canal joins two | DEC@17.5
+through a freshwater lake | Y:GLK lake
+And every time a lock | Y:GLK gates opening
+those two kinds of water | px71122@3
+P:wedge | P:wedge
+The old locks already let | Y:TLP old locks
+But a 2025 study by | pe9373238@3
+at TU Delft and IHE | pe3195394@3
+found that average salinity in | A:lab4
+had increased more than fourfold | DEC@230.9 | crop=[0,0,0.62,0.62]
+And particularly high salinity readings | BAS@5.4
+recorded near the new locks | Y:MAR new locks
+To be clear, the lake | Y:WAT Gatun Lake
+And the canal authority closely | A:lab5
+But this is a source | px209665@1
+for a large part of | CSP@27.6
+So the salt has to | pe39554104@4
+And here’s where it gets | DEC@147
+In May 2023, the canal | A:lab1
+and the US Army Corps | Y:WAT dam or lake aerial
+published a study of the | DEC@191
+It identified a major consequence | pe16636239@2
+couldn’t always use its water-saving | FIL@12.2
+The result? | pe31372221@5
+were using more water than | DEC@177.7
+That’s not because the basins | FIL@19
+They still work, and the | BAS@32.5
+continues to use them as | Y:MAR basins
+including during droughts. | px276144@8
+But there’s a trade-off. | Y:ATL locks
+can also recirculate some of | px232921@10
+Fight that salt with freshwater | px2969@4
+you can give up some | FIL@16.65
+Now look at what that | C:6 What the numbers say
+The study measures water in | px148596@3
+One equivalent transit represents | px37088@3
+or 55 million gallons | pe5115937@3
+Under the operating conditions described | px11453@2
+P:range | P:range
+So the promise was bigger | Y:P4K ship
+In practice, under certain operating | Y:P4K ship in the new locks
+use up to three times | px64161@3
+Now, these aren’t perfectly like-for-like | Y:ATL new locks
+The original promise was a | DEC@73.7
+The 2023 figures describe | Y:P4K ship moving through
+and the old locks have | Y:GLK old lock operations
+their own water-conservation measures | Y:P4K old locks
+But the gap between the | Y:MAR basins empty
+and the operational reality | GAT@68.2
+And the canal authority’s own | Y:P4K administration or canal aerial
+illustrates the scale of | A:wrl
+That year, roughly 40% | px43629@1
+associated with an average transit | Y:MAR ship in the new locks
+towards maintaining the lake’s | px208788@3
+To be fair, that doesn’t | GAT@55.6 | hold=one breath, one idea
+A much bigger ship can | Y:MAR big ship
+But how much water you | TRI@4.2 | reuse=deck cargo, the point of the line
+depends on how much the | Y:TLP loaded ship passing
+and how the locks are | Y:TLP lock
+And then there’s the sheer | px77340@3
+water spent controlling salt | px244839@5
+The same 2023 engineering study | px87592@3
+between January and July 2020 | Y:MAR lock gates
+an average of about 258 | px76936@5
+of fresh water a day | px356398@25
+to control salinity. | Y:GLK water draining from the lock
+That’s nearly a billion litres | px216722@5
+In the study’s own units | FIL@42 | crop=[0.1,0,0.72,0.72]
+about 4.7 equivalent transits | Y:TLP ship in lock
+every single day, for seven | px174860@6
+Let’s turn that into money | px120177@3
+P:money | P:money
+To be clear, that’s a | px50622@4
+not money Panama actually lost | px59139@12
+And protecting the country’s drinking | px34325@4
+not something the canal can | px216060@4
+But it shows why, in | Y:WAT lake shore
+isn’t just an environmental job | px214622@5
+It’s an economic one too | CSP@0.4 | crop=[0.35,0.12,0.6,0.6]

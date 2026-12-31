@@ -1,0 +1,147 @@
+# Pencil pages: one cue per mark, at least 0.6 s apart. `at` = first words, `to` = words where the next shot starts.
+lift:
+  at: "They’re lifted about 85 feet"
+  to: "There are no pumps doing"
+  name: p_lift
+  a_sea: 0.15
+  a_up: 2.7
+  a_m: 4.1
+  a_lake: "called Gatun Lake"
+  a_across: "sail across it"
+  a_down: "lowered back down"
+suez:
+  at: "So a canal like Suez"
+  to: "Panama’s canal is something stranger"
+  name: p_map
+  seed: 1611
+  topo: world-atlas/land-10m.json
+  fit: [[29.6, 28.9], [35.6, 32.4]]
+  step: 1
+  wipe: 0.6
+  places:
+    - {name: N, ll: [32.31, 31.27], label: Suez, color: red, a: 0.75, size: 96, dot: false, dx: 70, dy: 190}
+  routes:
+    - {legs: [[32.33, 31.35], [32.32, 30.95], [32.31, 30.6], [32.33, 30.4], [32.55, 30.1], [32.56, 29.9]], a: 1.7, dur: 0.9, w: 9, color: red}
+basins:
+  at: "Think of them as steps"
+  to: "Instead of losing all that"
+  name: p_basins
+  a_chamber: 0.15
+  a_basins: 2.7
+  a_fall: 4.7
+  a_refill: "that stored water flows back"
+  a_low: "starting with the lowest"
+laws:
+  at: "A month later, the Assembly"
+  to: "To be fair, the engineers"
+  name: p_dates
+  seed: 1612
+  title: "2006"
+  years: [4, 10]
+  points:
+    - {y: 6, yt: June, t: "old limits repealed", a: 1.1, color: blue, up: false}
+    - {y: 7, yt: July, t: "expansion law passed", a: 2.9, color: teal}
+    - {y: 8.35, yt: "Article 2", t: "no reservoirs", a: "no reservoirs would be built", color: red, up: false}
+    - {y: 10, yt: October, t: "the vote", a: "went to the vote", color: orange}
+width:
+  at: "According to the shipping association"
+  to: "Today’s largest container ships"
+  name: p_width
+  a_ship: 0.1
+  a_w: "56 metres wide"
+  a_ch: "The new chambers"
+  a_cw: "55."
+wedge:
+  at: "Seawater is denser than fresh"
+  to: "The old locks already let"
+  name: p_wedge
+  a_sea: 0.2
+  a_slide: "slide along the bottom"
+  a_stir: "Ships moving in and"
+  a_next: "And lock after lock"
+  a_lake: "make its way towards"
+range:
+  at: "a ship through the old"
+  to: "So the promise was bigger"
+  name: p_range
+  a_old: 0.2
+  a_oldn: "0.8 of one"
+  a_new: "through the new locks"
+  a_lo: "from 1.0 to"
+  a_hi: "to 2.4"
+money:
+  at: "Imagine the canal had enough"
+  to: "To be clear, that’s a hypothetical"
+  name: p_sum
+  seed: 1613
+  title: "an invented example"
+  size: 92
+  lh: 165
+  y: 380
+  x: 300
+  rows:
+    - {t: "4 extra ships a day", a: "four extra ships a"}
+    - {t: "× $250,000 in tolls =", a: "each ship paid 250,000", r: "$1 million", ra: "a million dollars a day", rcolor: blue}
+    - {t: "× 30 days =", a: "Or 30 million dollars", r: "$30 million", ra: "dollars over a month", rcolor: red}
+tub:
+  at: "Meanwhile, the combined water"
+  to: "That October was the driest"
+  name: p_tub
+  a_tub: 0.15
+  a_in: 2.2
+  a_out: "to around 10 million"
+  a_gap: "deficit of 3 million"
+line:
+  at: "A canal can look like"
+  to: "But underneath it are engineering"
+  name: p_map
+  seed: 1614
+  topo: world-atlas/land-10m.json
+  fit: [[-81.6, 7.4], [-77.6, 10.1]]
+  step: 1
+  wipe: 0.6
+  places:
+    - {name: P, ll: [-79.9, 9.36], label: Panama, color: graphite, a: 0.75, size: 96, dot: false, anchor: end, dx: -60, dy: 250}
+  routes:
+    - {legs: [[-79.95, 9.45], [-79.91, 9.27], [-79.84, 9.2], [-79.68, 9.1], [-79.56, 8.9]], a: 1.7, dur: 1.0, w: 10, color: red}
+detour:
+  at: "Another LPG tanker was reported"
+  to: "Shipping companies facing the"
+  name: p_map
+  seed: 1615
+  fit: [[-125, -58], [-15, 40]]
+  wipe: 0.7
+  places:
+    - {name: Panama, ll: [-79.7, 9.1], label: Panama, color: red, a: 0.9, size: 64, anchor: end, dx: -22, dy: 12}
+    - {name: Horn, ll: [-67.3, -56.5], label: Cape Horn, color: graphite, a: 4.5, size: 60, dx: 40, dy: 10}
+  routes:
+    - {legs: [[-92, 28], [-85, 23], [-74, 20.5], [-60, 18], [-45, 5], [-32, -6], [-36, -20], [-48, -38], [-60, -52], [-67, -57.2], [-77, -52], [-80, -35], [-90, -14], [-122, -6]], a: "heading around South America", dur: 2.4, w: 7, color: orange}
+  notes:
+    - {t: "+ about a month", x: 1150, y: 745, a: "about a month to its", color: red, size: 88}
+indio:
+  at: "The plan is a dam"
+  to: "The estimated cost is about"
+  name: p_indio
+  a_dam: 0.95
+  a_lake: "a new lake holding"
+  a_vol: "1.25 billion cubic"
+  a_tunnel: "and a tunnel approximately"
+  a_len: "eight kilometres long"
+  a_gatun: "carrying water to Gatun"
+marks:
+  at: "Conditions improved, and by November"
+  to: "But in December 2026, the"
+  name: p_marks
+  a_hull: 0.5
+  marks:
+    - {ft: 48, sub: September, a: 2.2, color: red}
+    - {ft: 50, sub: November, a: "back at 50 feet", color: blue}
+    - {ft: 49, sub: December 27, a: "to 49 feet", color: orange}
+  note: {t: "very little rain", a: "exceptionally low rainfall"}
+pull:
+  at: "Saving water and keeping it"
+  to: "A more resilient plan might"
+  name: p_pull
+  a_save: 0.15
+  a_fresh: 1.2
+  a_pull: "pulled in opposite directions"
