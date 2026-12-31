@@ -678,6 +678,8 @@ def build_overlay(P, edit, ch, words, shots, log=print) -> tuple[Path, list[floa
             c.subscribe(end - 5.2, end)
     for n in edit.get("nudges", []):               # owner, 2026-11-26: two mid-video like & subscribe nudges
         t0 = resolve(words, n, 0.0, 0.0) - a
+        if ch.get("end_cta", True) and end - 15 < t0 < end:      # ep15: a nudge sat on top of the end card's own buttons
+            raise PipelineError(f"nudge '{n}' overlaps the closing like & subscribe: move it to mid-video")
         if 0 <= t0 < end - 1:
             c.subscribe(t0, min(end, t0 + 4.5), mini=True)
     for d in edit.get("music_dips", []):
