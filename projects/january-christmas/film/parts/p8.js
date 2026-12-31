@@ -12,7 +12,7 @@ S('And in Greece itself',()=>CL_('ath2'),.1);
 S('refused the change',()=>CL_('pr4',{txt:[word('became known as','Now, it would','Old Calendarists',[],{y:200})]}),.1);
 S('Now, it would',()=>A('tif','.5,.5,1.05 .45,.55,1.35',{amb:.95}),.1);
 const it=w("It isn't");
-S("It isn't",()=>land('wld',[[0,36,36,11,-4,56],[1,34,18,8.6,4,54]],{ex:5,fog:[.06,.07,.11],tint:[.86,.84,.80],over:(t,pj,a)=>{[[31.2,30.05],[38.75,9.0]].forEach((c,i)=>{const v=E(t,it+3.2+i*.5,it+3.8+i*.5);if(v>0){const[x,y]=pj(...c);glow(x,y,190,'255,196,100',.85*v);glow(x,y,26,'255,246,220',v)}})}}),.08);
+S("It isn't",()=>land('wld',[[0,38,16,6.9,2,42],[1,36,15,6.1,5,46]],{ex:5,fog:[.06,.07,.11],tint:[.86,.84,.80],over:(t,pj,a)=>{[[31.2,30.05],[38.75,9.0]].forEach((c,i)=>{const v=E(t,it+3.2+i*.5,it+3.8+i*.5);if(v>0){const[x,y]=pj(...c);glow(x,y,190,'255,196,100',.85*v);glow(x,y,26,'255,246,220',v)}})}}),.08);
 S('celebrate in January too',()=>A('robh','.5,.55,1.05 .42,.5,1.35',{amb:.85}),.1);
 S('They belong to a',()=>A('copm','.5,.56,1.18 .48,.47,1.5',{amb:.92,txt:[name('called the Oriental','whose separation','Oriental Orthodox',[],{y:200})]}),.1);
 S('whose separation from',()=>RU('eur',[29.0,41.0],451,w('in the fifth',-1.2),'AD 451',['Council of Chalcedon:','the break begins'],{px:175}),.1);

@@ -8,7 +8,7 @@ S('So far, the January',()=>A('clkI','.5,.25,2.0 .5,.22,2.8',{amb:.88}));
 const o9=w('owe their dates');
 S('owe their dates',()=>EN('9a',{cam:[[o9-.2,-.8,.6,7.4,0,.2,.8],[o9+3.0,.5,.45,6.8,0,.1,.8]],day:t=>D7-2+2*ease(pr(t,o9,o9+1.4))}),.1);
 S('But none of that',()=>A('armpr','.5,.50,1.02 .5,.44,1.25',{amb:.95}),.1);
-S('Most Armenian Apostolic',()=>CL_('arm2',{txt:[name('Most Armenian Apostolic','sixth of January','Armenian Apostolic',[],{y:200})]}),.1);
+S('Most Armenian Apostolic',()=>CL_('arm2',{txt:[name('Most Armenian Apostolic','on the sixth of January','Armenian Apostolic',[],{y:200})]}),.1);
 const s6=w('on the sixth of January',0);
 S('on the sixth of',()=>EN('9b',{names:0,cam:[[s6-.2,2.4,.5,5.0,1.8,.08,1],[s6+2,1.72,.25,4.2,1.72,.03,1]],day:()=>D6}),.12);
 S("And that isn't",()=>A('clkH','.5,.165,1.25 .5,.165,1.9',{amb:.85}),.1);

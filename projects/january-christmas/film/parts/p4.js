@@ -26,7 +26,7 @@ const OL=j=>[`${j<=4?j:j+10} OCTOBER`];
 S('Thursday the fourth',()=>EN('4a',{names:0,lamp:()=>0,right:OL,cam:[[t4-.2,2.5,.6,5.2,1.8,.1,1],[t4+4.8,1.5,.3,4.3,1.72,.03,1]],day:t=>4+ease(pr(t,t15-.55,t15-.05)),dayL:()=>4}),.1);
 S('No one lost',()=>A('danc','.5,.58,1.1 .55,.62,1.6',{amb:.88}),.1);
 S('The dates just',()=>EN('4b',{names:0,lamp:()=>0,right:OL,cam:[[vz-.2,1.9,.4,6.4,1.72,.35,1],[vz+2.6,2.3,1.1,7.4,1.8,.75,.8]],day:()=>5,fly:(t,i)=>{const q=t-(vz+.1+i*.09);if(q<0||q>2.3)return null;return{s:`${5+i} OCTOBER`,p:[1.72+(i%2?1:-1)*(.4+1.5*rnd(i+2))*q*1.5,.2+3.3*q-1.7*q*q,1.6+.5*q*rnd(i+5)],r:[q*(1.2+2*rnd(i+3)),q*(rnd(i+7)-.5)*3,q*(rnd(i+9)-.5)*2]}}}),.1);
-S('But spare a thought',()=>A('fam1','.45,.6,1.15 .62,.62,1.6',{amb:.9}),.1);
+S('But spare a thought',()=>A('fam1','.36,.42,1.35 .34,.38,1.6',{amb:.9}),.1);
 S('was the tenth of',()=>CL_('bday2',{L:0}),.2);
 S('Sorry',()=>scene((t,e,a,b)=>{const q=ease(pr(t,w('Not this year',-.1),w('Not this year',.25)));grade('#040305',.92*q,'source-over')},{clip:'bday2',from:112,use:'bday2b',z:[1.12,1.2],L:0}),.08);
 S('Gregory also changed',()=>A('calG','.35,.20,1.35 .40,.32,1.8',{amb:.85}),.1);
