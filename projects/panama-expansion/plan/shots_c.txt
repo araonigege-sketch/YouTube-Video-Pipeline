@@ -14,11 +14,11 @@ than its original expansion plans | DEC@192.8
 And then the rain stopped | px89769@8
 On October 3, 2023, the | Y:CBS low water at Gatun Lake
 reported that Gatun Lake was | Y:GLK Gatun Lake
-taking in about 7 million | Y:F24 dead trees in the lake
+taking in about 7 million | F24@8.75
 Under normal conditions, it would | px17013@5
 P:tub | P:tub
 That October was the driest | Y:CBS dry shore
-with 41% less rainfall than | Y:F24 lake level marker
+with 41% less rainfall than | F24@33.4 | quick=true
 So the canal began imposing | C:8 Fewer ships, lighter ships
 severe restrictions on international shipping | px209900@3
 Panama had two different problems | Y:GLK lake
@@ -52,7 +52,8 @@ that can change the cost | Y:ATL tanker close
 If that’s the side of | px31367@4
 There’s plenty more of it | Y:ATL ship leaving the locks
 And in 2023, the canal’s | C:9 Paying to jump the queue
-got very expensive for the | Y:F24 ships waiting
+got very expensive for the | F24@64.85
+waiting outside Panama | F24@68 | quick=true
 Which brings us back to | A:news_lpg
 The ship was an LPG | pe41329483@11 | reuse=the gas tanker from the opening
 owned by Japan’s Eneos Group | px256109@4
@@ -106,19 +107,20 @@ and would have to be | Y:RES houses
 The canal authority has promised | Y:RES meeting
 economic support, and says it | A:sem2
 with communities and individual families | A:sem1
-Some farming groups favour expanding | Y:DWE farmers
+Some farming groups favour expanding | DWE@43.4
 a different reservoir instead, an | px90029@6
 avoid the need to relocate | px86173@4
 The canal authority says it | Y:IND engineers
 considers the Río Indio project | Y:IND river again
+# France 24 clip shows Olegario HERNANDEZ (86), not Olegario Cedeño (38, NPR): never use that face here
 NPR met people like Olegario | Y:PRE villagers of Limón de Chagres
 a resident of the village | Y:PRE village street
 who joined other community members | Y:PRE rally
 Villagers say the project would | px136467@4
 threaten the livelihoods of many | pe27534210@6
-Opponents have pursued legal challenges | Y:DWE protest
-have also sought intervention from | Y:DWE marchers
-Commission on Human Rights | Y:DWE protest close
+Opponents have pursued legal challenges | DWE@64.5
+have also sought intervention from | DWE@49.5
+Commission on Human Rights | DWE@38.6
 That’s exactly the kind of | Y:RES community
 Panama sought to avoid in | px70628@8
 The original decision didn’t make | px239088@3
@@ -164,7 +166,8 @@ additional water resources earlier | px367032@4
 Or tested tougher combinations of | px381413@3
 Or given more weight to | A:lab2
 salt and water savings interact | Y:TLP lock water
-of that guarantees the crisis | Y:F24 ships and low water
+of that guarantees the crisis | F24@290.7
+of 2023 could have been | F24@293.95
 And securing more water would | px19657@4
 environmental and human costs. | px191354@1
 But a system with more | DEC@230.9 | crop=[0,0,0.62,0.62] | reuse=the lake

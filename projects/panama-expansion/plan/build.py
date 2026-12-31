@@ -6,7 +6,7 @@ w=Words.load(P/'words.json'); pg=yaml.safe_load((P/'pages.yaml').read_text())
 rows=[]; prev=0.0; err=0
 # owner clips: alias -> (file, crop that removes a burned-in signature, logo or subtitle)
 LOW=[0.06,0,0.88,0.88]                              # burnt-in subtitle or caption line at the bottom
-CLIPS={'BAS':('JI7r0EX1UE4',None),'GAT':('0nDzCuDqsuk',None),'TRI':('7BiUOB1lHCM',[0,0.14,0.86,0.86]),'MAR':('bUh9aLwR3Cc',None),'FIL':('kWrLidIySO8',None),'DEC':('VF7cA6I3zGY',None),'INA':('6Bldyo5tD_E',None),'ATL':('V58j-xIeqDs',[0,0.14,0.86,0.86]),'CSP':('hOU7TM4-5Do',[0,0.12,0.88,0.88]),
+CLIPS={'BAS':('JI7r0EX1UE4',None),'GAT':('0nDzCuDqsuk',None),'TRI':('7BiUOB1lHCM',[0,0.2,0.8,0.8]),'MAR':('bUh9aLwR3Cc',None),'FIL':('kWrLidIySO8',None),'DEC':('VF7cA6I3zGY',None),'INA':('6Bldyo5tD_E',None),'ATL':('V58j-xIeqDs',[0,0.14,0.86,0.86]),'CSP':('hOU7TM4-5Do',[0,0.12,0.88,0.88]),
        'P4K':('mkxtTGygwMk',[0,0,0.88,0.88]),'TLP':('285D9n4dA04',None),'GLK':('wue0CGVKPsE',None),'F24':('MhtwN6dihs0',None),'PRE':('8J0dUE5wJLs',None),'DWE':('dwgD54O8Qe8',None),
        'CBS':('8ghTWrz-rrA',None),'IND':('_gcisczyMB8',None),'ROA':('H1qOlxzvRqw',None),'RES':('06G_uxZzOSw',None),'WAT':('MCd0Zib_apw',None),'SIL':('Z1Ig5BD8n94',None),'EXT':('Raub70XtNKk',None)}
 BOX={'F24','PRE','DWE','CBS'}                               # news: shown in a window

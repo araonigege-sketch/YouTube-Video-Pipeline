@@ -13,7 +13,8 @@ Deeper channels. | DEC@22.8 | quick=true
 And technology designed specifically | BAS@27.5
 Yet here was the canal | pe41329487@40
 rationing its slots, because | pe4085112@4.5
-short of the one thing | Y:F24 low lake
+short of the one thing | F24@12.6
+promised to use more | F24@15.55 | quick=true
 Fresh water. | px136086@4
 So what went wrong with | FIL@48.7
 Why is Panama now planning | Y:IND river from the air
@@ -49,7 +50,8 @@ a new lane with a third | DEC@83.2
 far bigger than the old | DEC@54.9
 designed to double the canal’s | DEC@154
 In October that year | A:tribunal
-with about 77% voting yes | A:certificate
+it in a referendum | A:certificate | quick=true
+with about 77% voting yes | pe7103445@3
 The new locks opened on | INA@44
 Their chambers are 427 metres | DEC@234.4
 about 1,400 feet | GAT@28
@@ -65,7 +67,8 @@ three basins per chamber | BAS@16.4
 Eighteen basins in total. | TRI@29.5
 P:basins | P:basins
 Instead of losing all that | FIL@27.9
-the canal gets to use | FIL@55.4
+the canal gets to use | FIL@8.55 | quick=true
+much of it again | FIL@10.35 | quick=true
 On paper, the numbers were | DEC@42.3
 The basins would allow about | Y:ATL basins from the air
 And even though the new | INA@90
