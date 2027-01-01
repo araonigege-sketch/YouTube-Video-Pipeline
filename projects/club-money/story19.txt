@@ -1,0 +1,13 @@
+[
+    ("matters", "For now, what", [], "whoosh"),
+    ("without", "A club without", [], None),
+    ("ownadv", "can still build", [], None),
+    ("talent", "Talent.", [], None),
+    ("signpost", "And once you see", [], None),
+    ("way_rm", "Real Madrid builds", [], None),
+    ("way_bre", "Brentford benefits from", [], None),
+    ("way_ben", "Benfica and Brighton", [], None),
+    ("flamengo", "And in South", [], None),
+    ("maracana", "around enormous domestic", [], None),
+    ("notsame", "without relying on", [], None),
+]

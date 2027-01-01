@@ -1,0 +1,14 @@
+[
+    ("backwrx", "Which brings us back", [], "whoosh"),
+    ("thirdtier", "In that same season,", [], None),
+    ("spons173", "earned £17.3", [], None),
+    ("morehalf", "More than half", [], None),
+    ("notprofit", "It didn’t make", [], None),
+    ("stillloss", "Wrexham spent heavily", [], None),
+    ("gift", "But the documentary", [], None),
+    ("beyondtown", "An audience far", [], None),
+    ("bought", "That audience bought", [], None),
+    ("doors", "and opened doors", [], None),
+    ("care", "Wrexham had found", [], None),
+    ("packing", "even before they’ve", [], None),
+]

@@ -1,0 +1,13 @@
+[
+    ("catch", "But trading talent", [], None),
+    ("hole", "Sell your best", [], None),
+    ("luck", "It also takes", [], None),
+    ("scouts", "It needs scouts", [], None),
+    ("coaches", "coaches who improve", [], None),
+    ("debut", "and a first team", [], None),
+    ("again", "Again and again.", [], None),
+    ("onemore", "One more thing.", [], None),
+    ("excluded", "Transfer proceeds are", [], None),
+    ("feeprofit", "And the fee", [], None),
+    ("closebook", "That difference is", [], None),
+]

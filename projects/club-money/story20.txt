@@ -1,0 +1,13 @@
+[
+    ("gardens", "Different markets create", [], None),
+    ("certainty", "Each model also", [], None),
+    ("multiyear", "A multi-year sponsorship", [], None),
+    ("forecast", "Season-ticket income is", [], None),
+    ("maycall", "than what another", [], None),
+    ("ownerbank", "And money from", [], None),
+    ("halfjob", "Earning money is", [], None),
+    ("pl68", "Premier League clubs", [], None),
+    ("season68", "in the twenty twenty-four to twenty-five season, and", [], None),
+    ("loss948", "and still lost", [], None),
+    ("huge", "A huge revenue", [], None),
+]

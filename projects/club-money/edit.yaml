@@ -1,0 +1,283 @@
+# 15 Minutes to Understand How Football Clubs Make Money — Football Telly ep. 12 (Serie A / Bundesliga benchmark). Written by story.py.
+range: [0, end]
+inserts:
+  - {after: "part of the business.", file: intro.mp4}
+end_cta: 3.6
+outro: intro.mp4
+shots:
+  - {at: "There’s something strange", scene: doc_tv, cam: push}
+  - {at: "Millions of people", scene: north_wales, cam: none}
+  - {at: "They learnt the", scene: names, cam: pull}
+  - {at: "lived through its", scene: battles, cam: none}
+  - {at: "and started wearing", scene: wearing, cam: push}
+  - {at: "And yet, by", scene: account, cam: none}
+  - {at: "the documentary itself", scene: noreturn, cam: pull}
+  - {at: "But in the twenty", scene: third, cam: none}
+  - {at: "Wrexham brought in", scene: rec33, cam: push}
+  - {at: "Almost 60%", scene: outside, cam: none}
+  - {at: "So how does", scene: howpay, cam: pull}
+  - {at: "To answer that,", scene: sells, cam: none}
+  - {at: "Because it turns", scene: onlypart, cam: push}
+  - {at: "Let’s start with", scene: counter, cam: none, sfx: whoosh}
+  - {at: "Buying a ticket.", scene: one_ticket, cam: pull}
+  - {at: "Imagine you own", scene: own, cam: none}
+  - {at: "You sell every", scene: every40, cam: push}
+  - {at: "and you’ve made", scene: m16, cam: none}
+  - {at: "Do that for", scene: m25, cam: pull}
+  - {at: "Lovely.", scene: lovely, cam: none}
+  - {at: "Except you’ve now", scene: noseats, cam: push}
+  - {at: "And unless you", scene: authorities, cam: none}
+  - {at: "you’ve also run", scene: nomatches, cam: pull}
+  - {at: "You could raise", scene: raise_, cam: none}
+  - {at: "but supporters have", scene: objection, cam: push}
+  - {at: "for something they’ve", scene: decades, cam: none}
+  - {at: "So clubs found", scene: rope, cam: pull}
+  - {at: "Instead of selling", scene: different, cam: none}
+  - {at: "Someone paying £40", scene: plastic, cam: push}
+  - {at: "Someone paying £400", scene: lounge400, cam: none}
+  - {at: "drinks and somewhere", scene: clients, cam: pull}
+  - {at: "Both watch exactly", scene: same, cam: none}
+  - {at: "One brings in", scene: tentimes, cam: push}
+  - {at: "That’s why modern", scene: devote, cam: none}
+  - {at: "Earning more from", scene: eachcust, cam: pull}
+  - {at: "Some clubs have started", scene: future, cam: none}
+  - {at: "In December 2024,", scene: barca100, cam: push, sfx: whoosh}
+  - {at: "long-term licences", scene: longterm, cam: none}
+  - {at: "covering 475 VIP", scene: vip475, cam: pull}
+  - {at: "lasting up to", scene: thirty, cam: none}
+  - {at: "before those seats", scene: beforebuilt, cam: push}
+  - {at: "Add season tickets,", scene: season, cam: none}
+  - {at: "plus food, drink,", scene: extras, cam: pull}
+  - {at: "and the stadium becomes", scene: ownbiz, cam: none}
+  - {at: "Across the world’s", scene: top20, cam: push}
+  - {at: "matchday revenue grew", scene: up16, cam: none}
+  - {at: "faster than any", scene: faster, cam: pull}
+  - {at: "And yet it", scene: only19, cam: none}
+  - {at: "of the €12.4", scene: sum124, cam: push}
+  - {at: "Further down the", scene: further, cam: none}
+  - {at: "without enormous television", scene: bareground, cam: pull}
+  - {at: "the supporters walking", scene: lifeblood, cam: none}
+  - {at: "But at the top of", scene: topgame, cam: push}
+  - {at: "much of the money comes", scene: notin, cam: none}
+  - {at: "Which brings us to", scene: invention, cam: pull, sfx: whoosh}
+  - {at: "Selling a match to", scene: notthere, cam: none}
+  - {at: "Without television, once", scene: full40, cam: push}
+  - {at: "With television, another", scene: million, cam: none}
+  - {at: "Then ten million.", scene: ten_m, cam: pull}
+  - {at: "Then a hundred", scene: hundred_m, cam: none}
+  - {at: "And nobody has", scene: noseat, cam: push}
+  - {at: "Clubs don’t usually", scene: notdirect, cam: none}
+  - {at: "Broadcasters buy the", scene: rights, cam: pull}
+  - {at: "The league then", scene: shares, cam: none}
+  - {at: "And broadcasters pay", scene: sums_, cam: push}
+  - {at: "because football does", scene: useful, cam: none}
+  - {at: "It gives people", scene: reason, cam: pull}
+  - {at: "You might finish", scene: weekend, cam: none}
+  - {at: "Your football club", scene: saturday, cam: push}
+  - {at: "and the Saturday", scene: allyear, cam: none}
+  - {at: "Broadcasting accounted for", scene: b38, cam: pull}
+  - {at: "of the combined", scene: b38b, cam: none}
+  - {at: "But how much", scene: twothings, cam: push, sfx: whoosh}
+  - {at: "How valuable its", scene: valuable, cam: none}
+  - {at: "and how that league", scene: slices, cam: pull}
+  - {at: "In the Premier League, half", scene: half, cam: none}
+  - {at: "a quarter depends", scene: quarter1, cam: push}
+  - {at: "and a quarter on", scene: quarter2, cam: none}
+  - {at: "International rights and", scene: ontop, cam: pull}
+  - {at: "with part of the growth", scene: growth, cam: none}
+  - {at: "In the twenty twenty-four to twenty-five season, every", scene: every97, cam: push}
+  - {at: "from equal shares", scene: pigeon, cam: none}
+  - {at: "Each place in", scene: place27, cam: pull}
+  - {at: "And champions Liverpool,", scene: liv30, cam: none}
+  - {at: "earned £24.9", scene: liv_fee, cam: push}
+  - {at: "against £8.9", scene: ips_fee, cam: none}
+  - {at: "The result is that", scene: plugin, cam: pull}
+  - {at: "simply by being", scene: lights_on, cam: none}
+  - {at: "Brentford’s turnover reached", scene: brent173, cam: push}
+  - {at: "and roughly four", scene: fourfive, cam: none}
+  - {at: "It didn’t need a stadium", scene: wembley_, cam: pull}
+  - {at: "or a global following", scene: following, cam: none}
+  - {at: "Membership of the", scene: member, cam: push}
+  - {at: "to a far bigger", scene: bigger, cam: none}
+  - {at: "Which is also why", scene: releg, cam: pull}
+  - {at: "The club might keep", scene: samestaff, cam: none}
+  - {at: "But it loses", scene: unplugged, cam: push}
+  - {at: "And that reveals", scene: hush, cam: none}
+  - {at: "The money a business", scene: kick, cam: pull}
+  - {at: "Take the Champions", scene: ucl_, cam: none, sfx: whoosh}
+  - {at: "UEFA sells the", scene: uefasells, cam: push}
+  - {at: "and shares much", scene: uefashares, cam: none}
+  - {at: "In the twenty twenty-five to", scene: phasegate, cam: pull}
+  - {at: "simply reaching the", scene: phase18, cam: none}
+  - {at: "Every win added", scene: windraw, cam: push}
+  - {at: "and additional payments", scene: progress, cam: none}
+  - {at: "There’s also money", scene: tvmarkets, cam: pull}
+  - {at: "and clubs’ historical", scene: history, cam: none}
+  - {at: "So two clubs", scene: samediff, cam: push}
+  - {at: "But qualifying is", scene: morethan, cam: none}
+  - {at: "It means extra", scene: extrahome, cam: pull}
+  - {at: "more hospitality, and", scene: exposure, cam: none}
+  - {at: "One sporting achievement", scene: switches, cam: push}
+  - {at: "Celtic shows this", scene: celtic1, cam: none, sfx: whoosh}
+  - {at: "In the twenty twenty-four to twenty-five season, a strong", scene: eunight, cam: pull}
+  - {at: "helped lift its", scene: jack, cam: none}
+  - {at: "from £124.6", scene: up143, cam: push}
+  - {at: "The following season,", scene: norun, cam: none}
+  - {at: "revenue fell to", scene: down111, cam: pull}
+  - {at: "The club hadn’t", scene: nochange, cam: none}
+  - {at: "Its access to one", scene: doorshut, cam: push}
+  - {at: "That’s also why", scene: dice, cam: none}
+  - {at: "A club can build", scene: budget, cam: pull}
+  - {at: "only to discover", scene: sameplan, cam: none}
+  - {at: "Which is why the", scene: workhard, cam: push}
+  - {at: "that doesn’t depend", scene: notable, cam: none}
+  - {at: "Look closely at", scene: lookshirt, cam: pull}
+  - {at: "another on the", scene: lookshirt2, cam: none}
+  - {at: "The stadium might", scene: namestad, cam: push}
+  - {at: "So might the", scene: nametrain, cam: none}
+  - {at: "Every one of those", scene: everyone, cam: pull}
+  - {at: "And what those", scene: audience, cam: none}
+  - {at: "Imagine you sell", scene: phones, cam: push, sfx: whoosh}
+  - {at: "You could buy advertising", scene: dozens, cam: none}
+  - {at: "trying to persuade", scene: strangers, cam: pull}
+  - {at: "Or you could put", scene: teamshirt, cam: none}
+  - {at: "week after week,", scene: emotion, cam: push}
+  - {at: "That’s something ordinary", scene: machine, cam: none}
+  - {at: "And clubs have learnt", scene: layers, cam: pull}
+  - {at: "An official airline,", scene: officials, cam: none}
+  - {at: "Global deals, and", scene: regional, cam: push}
+  - {at: "each with its own", scene: shoot, cam: none}
+  - {at: "Among the world’s", scene: rail, cam: pull}
+  - {at: "commercial revenue reached", scene: b53, cam: none}
+  - {at: "in the twenty twenty-four to twenty-five season, accounting", scene: b53season, cam: push}
+  - {at: "accounting for 43%", scene: b43, cam: none}
+  - {at: "That makes it", scene: threepiles, cam: pull}
+  - {at: "ahead of broadcasting", scene: podium, cam: none}
+  - {at: "Real Madrid alone", scene: rm594, cam: push}
+  - {at: "enough on its own", scene: rank10, cam: none}
+  - {at: "Much of that", scene: kidposter, cam: pull}
+  - {at: "And because TV", scene: sharednot, cam: none}
+  - {at: "commercial money is where", scene: gaps, cam: push}
+  - {at: "In the Premier League, the", scene: sixcrests, cam: none}
+  - {at: "earned 73%", scene: six73, cam: pull}
+  - {at: "Of course, there’s another", scene: another, cam: none, sfx: whoosh}
+  - {at: "But first, one", scene: myth, cam: push}
+  - {at: "Sign an expensive", scene: signing, cam: none}
+  - {at: "Say an adult", scene: cost100, cam: pull}
+  - {at: "£16.67 of that", scene: vat, cam: none}
+  - {at: "The rest has", scene: restcover, cam: push}
+  - {at: "the retailer’s margin", scene: restcover2, cam: none}
+  - {at: "The club’s share", scene: depends, cam: pull}
+  - {at: "But let’s imagine", scene: tenner, cam: none}
+  - {at: "To recover a", scene: fee100, cam: push}
+  - {at: "it would need to", scene: tenmillion, cam: none}
+  - {at: "And that’s before", scene: wages, cam: pull}
+  - {at: "For many of the", scene: kitdeal, cam: none, sfx: whoosh}
+  - {at: "When Manchester United", scene: adidas, cam: push}
+  - {at: "the club announced", scene: g900, cam: none}
+  - {at: "The heart of the", scene: notper, cam: pull}
+  - {at: "It’s a guarantee,", scene: guarantee, cam: none}
+  - {at: "Adidas is paying", scene: utdname, cam: push}
+  - {at: "associated with one", scene: utdglobe, cam: none}
+  - {at: "And even here,", scene: winning, cam: pull}
+  - {at: "Under the extension,", scene: minus10, cam: none}
+  - {at: "for every season", scene: failucl, cam: push}
+  - {at: "Some clubs have", scene: shutter, cam: none}
+  - {at: "Barcelona regained control", scene: barcakeys, cam: pull}
+  - {at: "and in the twenty", scene: barcashop, cam: none}
+  - {at: "its merchandising", scene: m170, cam: push}
+  - {at: "with online sales", scene: parcels, cam: none}
+  - {at: "Running your own", scene: shopcost, cam: pull}
+  - {at: "But you can capture", scene: greater, cam: none}
+  - {at: "and you have a more", scene: direct, cam: push}
+  - {at: "And it goes well", scene: beyond, cam: none}
+  - {at: "Clubs can license", scene: game, cam: pull}
+  - {at: "operate football schools", scene: school, cam: none}
+  - {at: "charge for digital", scene: digital, cam: push}
+  - {at: "and receive appearance", scene: tour, cam: none}
+  - {at: "A football club can", scene: lifestyle, cam: pull}
+  - {at: "finding new ways", scene: relation, cam: none}
+  - {at: "And the next one", scene: emptyroom, cam: push, sfx: whoosh}
+  - {at: "Because there’s one more", scene: lastdome, cam: none}
+  - {at: "Imagine two clubs.", scene: twoclubs, cam: pull}
+  - {at: "One can afford", scene: canafford, cam: none}
+  - {at: "The other can’t.", scene: cannot, cam: push}
+  - {at: "The second club", scene: complain, cam: none}
+  - {at: "Or it could build", scene: supply, cam: pull}
+  - {at: "That’s essentially what", scene: benfica, cam: none}
+  - {at: "Portugal’s TV market", scene: ptmap, cam: push}
+  - {at: "So Benfica recruits", scene: grow, cam: none}
+  - {at: "showcases them in", scene: showcase, cam: pull}
+  - {at: "João Neves joined", scene: neves, cam: none}
+  - {at: "In 2024, at", scene: toparis, cam: push}
+  - {at: "for around €60", scene: neves60, cam: none}
+  - {at: "Brighton does something", scene: scouting, cam: pull, sfx: whoosh}
+  - {at: "In 2021,", scene: ecuador, cam: none}
+  - {at: "for a reported", scene: boot45, cam: push}
+  - {at: "Two and a half", scene: later, cam: none}
+  - {at: "an initial fee", scene: caicedo, cam: pull}
+  - {at: "with up to £15", scene: addons, cam: none}
+  - {at: "And the money doesn’t", scene: dontstop, cam: push}
+  - {at: "Clubs can negotiate", scene: sellon, cam: none}
+  - {at: "or profit if", scene: string_, cam: pull}
+  - {at: "And FIFA’s solidarity", scene: fifaletter, cam: none}
+  - {at: "distributes up to", scene: fifa5, cam: push}
+  - {at: "among the clubs that", scene: trainclubs, cam: none}
+  - {at: "So a small", scene: oldcoach, cam: pull}
+  - {at: "when a player it", scene: giants, cam: none}
+  - {at: "But trading talent", scene: catch, cam: push}
+  - {at: "Sell your best", scene: hole, cam: none}
+  - {at: "It also takes", scene: luck, cam: pull}
+  - {at: "It needs scouts", scene: scouts, cam: none}
+  - {at: "coaches who improve", scene: coaches, cam: push}
+  - {at: "and a first team", scene: debut, cam: none}
+  - {at: "Again and again.", scene: again, cam: pull}
+  - {at: "One more thing.", scene: onemore, cam: none}
+  - {at: "Transfer proceeds are", scene: excluded, cam: push}
+  - {at: "And the fee", scene: feeprofit, cam: none}
+  - {at: "That difference is", scene: closebook, cam: pull}
+  - {at: "By the way,", scene: ctalove, cam: none}
+  - {at: "about the money behind", scene: cta, cam: push}
+  - {at: "For now, what", scene: matters, cam: none, sfx: whoosh}
+  - {at: "A club without", scene: without, cam: pull}
+  - {at: "can still build", scene: ownadv, cam: none}
+  - {at: "Talent.", scene: talent, cam: push}
+  - {at: "And once you see", scene: signpost, cam: none}
+  - {at: "Real Madrid builds", scene: way_rm, cam: pull}
+  - {at: "Brentford benefits from", scene: way_bre, cam: none}
+  - {at: "Benfica and Brighton", scene: way_ben, cam: push}
+  - {at: "And in South", scene: flamengo, cam: none}
+  - {at: "around enormous domestic", scene: maracana, cam: pull}
+  - {at: "without relying on", scene: notsame, cam: none}
+  - {at: "Different markets create", scene: gardens, cam: push}
+  - {at: "Each model also", scene: certainty, cam: none}
+  - {at: "A multi-year sponsorship", scene: multiyear, cam: pull}
+  - {at: "Season-ticket income is", scene: forecast, cam: none}
+  - {at: "than what another", scene: maycall, cam: push}
+  - {at: "And money from", scene: ownerbank, cam: none}
+  - {at: "Earning money is", scene: halfjob, cam: pull}
+  - {at: "Premier League clubs", scene: pl68, cam: none}
+  - {at: "in the twenty twenty-four to twenty-five season, and", scene: season68, cam: push}
+  - {at: "and still lost", scene: loss948, cam: none}
+  - {at: "A huge revenue", scene: huge, cam: pull}
+  - {at: "Which brings us back", scene: backwrx, cam: none, sfx: whoosh}
+  - {at: "In that same season,", scene: thirdtier, cam: push}
+  - {at: "earned £17.3", scene: spons173, cam: none}
+  - {at: "More than half", scene: morehalf, cam: pull}
+  - {at: "It didn’t make", scene: notprofit, cam: none}
+  - {at: "Wrexham spent heavily", scene: stillloss, cam: push}
+  - {at: "But the documentary", scene: gift, cam: none}
+  - {at: "An audience far", scene: beyondtown, cam: pull}
+  - {at: "That audience bought", scene: bought, cam: none}
+  - {at: "and opened doors", scene: doors, cam: push}
+  - {at: "Wrexham had found", scene: care, cam: none}
+  - {at: "even before they’ve", scene: packing, cam: pull}
+  - {at: "And perhaps that’s", scene: answer, cam: none}
+  - {at: "They can sell you", scene: sellseat, cam: push}
+  - {at: "They can sell a broadcaster", scene: sellmatch, cam: none}
+  - {at: "They can sell a company", scene: sellcompany, cam: pull}
+  - {at: "and sell another", scene: sellplayer, cam: none}
+  - {at: "But behind every", scene: behind, cam: push}
+  - {at: "People care what", scene: peoplecare, cam: none}
+  - {at: "And the more", scene: morecare, cam: pull}
+  - {at: "Everything else is", scene: last_, cam: none}

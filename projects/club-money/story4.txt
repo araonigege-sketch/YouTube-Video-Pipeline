@@ -1,0 +1,12 @@
+[
+    ("top20", "Across the world’s", [], None),
+    ("up16", "matchday revenue grew", [], None),
+    ("faster", "faster than any", [], None),
+    ("only19", "And yet it", [], None),
+    ("sum124", "of the €12.4", [], None),
+    ("further", "Further down the", [], None),
+    ("bareground", "without enormous television", [], None),
+    ("lifeblood", "the supporters walking", [], None),
+    ("topgame", "But at the top of", [], None),
+    ("notin", "much of the money comes", [], None),
+]

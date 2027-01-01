@@ -1,0 +1,13 @@
+[
+    ("celtic1", "Celtic shows this", [], "whoosh"),
+    ("eunight", "In the twenty twenty-four to twenty-five season, a strong", [], None),
+    ("jack", "helped lift its", [], None),
+    ("up143", "from £124.6", [], None),
+    ("norun", "The following season,", [], None),
+    ("down111", "revenue fell to", [], None),
+    ("nochange", "The club hadn’t", [], None),
+    ("doorshut", "Its access to one", [], None),
+    ("dice", "That’s also why", [], None),
+    ("budget", "A club can build", [], None),
+    ("sameplan", "only to discover", [], None),
+]

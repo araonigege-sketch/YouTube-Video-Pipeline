@@ -1,0 +1,11 @@
+[
+    ("answer", "And perhaps that’s", [], None),
+    ("sellseat", "They can sell you", [], None),
+    ("sellmatch", "They can sell a broadcaster", [], None),
+    ("sellcompany", "They can sell a company", [], None),
+    ("sellplayer", "and sell another", [], None),
+    ("behind", "But behind every", [], None),
+    ("peoplecare", "People care what", [], None),
+    ("morecare", "And the more", [], None),
+    ("last_", "Everything else is", [], None),
+]

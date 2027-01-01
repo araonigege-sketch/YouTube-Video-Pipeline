@@ -1,0 +1,16 @@
+[
+    ("emptyroom", "And the next one", [], "whoosh"),
+    ("lastdome", "Because there’s one more", [], None),
+    ("twoclubs", "Imagine two clubs.", [], None),
+    ("canafford", "One can afford", [], None),
+    ("cannot", "The other can’t.", [], None),
+    ("complain", "The second club", [], None),
+    ("supply", "Or it could build", [], None),
+    ("benfica", "That’s essentially what", [], None),
+    ("ptmap", "Portugal’s TV market", [], None),
+    ("grow", "So Benfica recruits", [], None),
+    ("showcase", "showcases them in", [], None),
+    ("neves", "João Neves joined", [], None),
+    ("toparis", "In 2024, at", [], None),
+    ("neves60", "for around €60", [], None),
+]

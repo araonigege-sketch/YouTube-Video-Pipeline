@@ -1,0 +1,4 @@
+[
+    ("ctalove", "By the way,", [], None),
+    ("cta", "about the money behind", [], None),
+]

@@ -1,0 +1,18 @@
+[
+    ("twothings", "But how much", [], "whoosh"),
+    ("valuable", "How valuable its", [], None),
+    ("slices", "and how that league", [], None),
+    ("half", "In the Premier League, half", [], None),
+    ("quarter1", "a quarter depends", [], None),
+    ("quarter2", "and a quarter on", [], None),
+    ("ontop", "International rights and", [], None),
+    ("growth", "with part of the growth", [], None),
+    ("every97", "In the twenty twenty-four to twenty-five season, every", [], None),
+    ("pigeon", "from equal shares", [], None),
+    ("place27", "Each place in", [], None),
+    ("liv30", "And champions Liverpool,", [], None),
+    ("liv_fee", "earned £24.9", [], None),
+    ("ips_fee", "against £8.9", [], None),
+    ("plugin", "The result is that", [], None),
+    ("lights_on", "simply by being", [], None),
+]

@@ -1,0 +1,15 @@
+[
+    ("counter", "Let’s start with", [], "whoosh"),
+    ("one_ticket", "Buying a ticket.", [], None),
+    ("own", "Imagine you own", [], None),
+    ("every40", "You sell every", [], None),
+    ("m16", "and you’ve made", [], None),
+    ("m25", "Do that for", [], None),
+    ("lovely", "Lovely.", [], None),
+    ("noseats", "Except you’ve now", [], None),
+    ("authorities", "And unless you", [], None),
+    ("nomatches", "you’ve also run", [], None),
+    ("raise_", "You could raise", [], None),
+    ("objection", "but supporters have", [], None),
+    ("decades", "for something they’ve", [], None),
+]

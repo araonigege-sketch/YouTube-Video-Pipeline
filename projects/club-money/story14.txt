@@ -1,0 +1,17 @@
+[
+    ("shutter", "Some clubs have", [], None),
+    ("barcakeys", "Barcelona regained control", [], None),
+    ("barcashop", "and in the twenty", [], None),
+    ("m170", "its merchandising", [], None),
+    ("parcels", "with online sales", [], None),
+    ("shopcost", "Running your own", [], None),
+    ("greater", "But you can capture", [], None),
+    ("direct", "and you have a more", [], None),
+    ("beyond", "And it goes well", [], None),
+    ("game", "Clubs can license", [], None),
+    ("school", "operate football schools", [], None),
+    ("digital", "charge for digital", [], None),
+    ("tour", "and receive appearance", [], None),
+    ("lifestyle", "A football club can", [], None),
+    ("relation", "finding new ways", [], None),
+]

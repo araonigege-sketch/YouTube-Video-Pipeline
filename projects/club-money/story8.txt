@@ -1,0 +1,16 @@
+[
+    ("ucl_", "Take the Champions", [], "whoosh"),
+    ("uefasells", "UEFA sells the", [], None),
+    ("uefashares", "and shares much", [], None),
+    ("phasegate", "In the twenty twenty-five to", [], None),
+    ("phase18", "simply reaching the", [], None),
+    ("windraw", "Every win added", [], None),
+    ("progress", "and additional payments", [], None),
+    ("tvmarkets", "There’s also money", [], None),
+    ("history", "and clubs’ historical", [], None),
+    ("samediff", "So two clubs", [], None),
+    ("morethan", "But qualifying is", [], None),
+    ("extrahome", "It means extra", [], None),
+    ("exposure", "more hospitality, and", [], None),
+    ("switches", "One sporting achievement", [], None),
+]

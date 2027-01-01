@@ -1,0 +1,16 @@
+[
+    ("workhard", "Which is why the", [], None),
+    ("notable", "that doesn’t depend", [], None),
+    ("lookshirt", "Look closely at", [], None),
+    ("lookshirt2", "another on the", [], None),
+    ("namestad", "The stadium might", [], None),
+    ("nametrain", "So might the", [], None),
+    ("everyone", "Every one of those", [], None),
+    ("audience", "And what those", [], None),
+    ("phones", "Imagine you sell", [], "whoosh"),
+    ("dozens", "You could buy advertising", [], None),
+    ("strangers", "trying to persuade", [], None),
+    ("teamshirt", "Or you could put", [], None),
+    ("emotion", "week after week,", [], None),
+    ("machine", "That’s something ordinary", [], None),
+]

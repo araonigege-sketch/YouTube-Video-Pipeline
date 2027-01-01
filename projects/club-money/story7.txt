@@ -1,0 +1,13 @@
+[
+    ("brent173", "Brentford’s turnover reached", [], None),
+    ("fourfive", "and roughly four", [], None),
+    ("wembley_", "It didn’t need a stadium", [], None),
+    ("following", "or a global following", [], None),
+    ("member", "Membership of the", [], None),
+    ("bigger", "to a far bigger", [], None),
+    ("releg", "Which is also why", [], None),
+    ("samestaff", "The club might keep", [], None),
+    ("unplugged", "But it loses", [], None),
+    ("hush", "And that reveals", [], None),
+    ("kick", "The money a business", [], None),
+]

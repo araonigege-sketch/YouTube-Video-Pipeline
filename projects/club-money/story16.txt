@@ -1,0 +1,16 @@
+[
+    ("scouting", "Brighton does something", [], "whoosh"),
+    ("ecuador", "In 2021,", [], None),
+    ("boot45", "for a reported", [], None),
+    ("later", "Two and a half", [], None),
+    ("caicedo", "an initial fee", [], None),
+    ("addons", "with up to £15", [], None),
+    ("dontstop", "And the money doesn’t", [], None),
+    ("sellon", "Clubs can negotiate", [], None),
+    ("string_", "or profit if", [], None),
+    ("fifaletter", "And FIFA’s solidarity", [], None),
+    ("fifa5", "distributes up to", [], None),
+    ("trainclubs", "among the clubs that", [], None),
+    ("oldcoach", "So a small", [], None),
+    ("giants", "when a player it", [], None),
+]

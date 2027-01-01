@@ -1,0 +1,72 @@
+{
+ "Brentford_Gtech_Community_Stadium.jpg": {
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "AndyScott",
+  "page": "https://commons.wikimedia.org/wiki/File:Brentford_Gtech_Community_Stadium.jpg",
+  "key": "brentford"
+ },
+ "Racecourse_Ground,_Wrexham_(1).JPG": {
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Rept0n1x",
+  "page": "https://commons.wikimedia.org/wiki/File:Racecourse_Ground,_Wrexham_(1).JPG",
+  "key": "rc1"
+ },
+ "Racecourse_Ground,_Wrexham_(3).JPG": {
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Rept0n1x",
+  "page": "https://commons.wikimedia.org/wiki/File:Racecourse_Ground,_Wrexham_(3).JPG",
+  "key": "rc3"
+ },
+ "Manchester_United_Old_Trafford.jpg": {
+  "license": "CC BY-SA 3.0 de",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "artist": "Arne Müseler / arne-mueseler.com",
+  "page": "https://commons.wikimedia.org/wiki/File:Manchester_United_Old_Trafford.jpg",
+  "key": "ot_air"
+ },
+ "Estadio_Santiago_Bernabéu_-_Real_Madrid-Real_Sociedad.jpg": {
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "artist": "Badefa",
+  "page": "https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernabéu_-_Real_Madrid-Real_Sociedad.jpg",
+  "key": "bernabeu"
+ },
+ "flickr:luz": {
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "stephendgardner",
+  "page": "https://www.flickr.com/photos/62612755@N06/8633398311",
+  "key": "luz"
+ },
+ "flickr:racecourse": {
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "yellow book",
+  "page": "https://www.flickr.com/photos/57899800@N00/49329447362",
+  "key": "racecourse"
+ },
+ "flickr:amex": {
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Jonathan Rolande",
+  "page": "https://www.flickr.com/photos/110671496@N06/14142477142",
+  "key": "amex"
+ },
+ "official:neves": {
+  "license": "official club photo",
+  "license_url": "",
+  "artist": "Paris Saint-Germain",
+  "page": "https://www.psg.fr/en/players/joao-neves",
+  "key": "neves"
+ },
+ "official:caicedo": {
+  "license": "official club photo",
+  "license_url": "",
+  "artist": "Chelsea FC",
+  "page": "https://www.chelseafc.com/en/teams/profile/moises-caicedo",
+  "key": "caicedo"
+ }
+}

@@ -1,0 +1,14 @@
+[
+    ("another", "Of course, there’s another", [], "whoosh"),
+    ("myth", "But first, one", [], None),
+    ("signing", "Sign an expensive", [], None),
+    ("cost100", "Say an adult", [], None),
+    ("vat", "£16.67 of that", [], None),
+    ("restcover", "The rest has", [], None),
+    ("restcover2", "the retailer’s margin", [], None),
+    ("depends", "The club’s share", [], None),
+    ("tenner", "But let’s imagine", [], None),
+    ("fee100", "To recover a", [], None),
+    ("tenmillion", "it would need to", [], None),
+    ("wages", "And that’s before", [], None),
+]

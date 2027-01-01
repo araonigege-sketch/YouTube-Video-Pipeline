@@ -1,0 +1,12 @@
+[
+    ("kitdeal", "For many of the", [], "whoosh"),
+    ("adidas", "When Manchester United", [], None),
+    ("g900", "the club announced", [], None),
+    ("notper", "The heart of the", [], None),
+    ("guarantee", "It’s a guarantee,", [], None),
+    ("utdname", "Adidas is paying", [], None),
+    ("utdglobe", "associated with one", [], None),
+    ("winning", "And even here,", [], None),
+    ("minus10", "Under the extension,", [], None),
+    ("failucl", "for every season", [], None),
+]
