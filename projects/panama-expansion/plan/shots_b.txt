@@ -8,9 +8,10 @@ P:width | P:width
 Today’s largest container ships | px216315@3
 24,000 twenty-foot containers. | px23215@4
 None of those giants | px129181@10
-Okay, Joe, but that sounds | px12948@6
-It sounds worse than it | Y:MAR new locks aerial
-A canal doesn’t necessarily need | CSP@47.8
+Now, you might be wondering | px12948@6
+how could Panama spend billions | SIL@50.6
+and still make the locks | TRI@10.9 | crop=[0,0.04,0.7,0.7]
+Well, a canal doesn’t necessarily | CSP@47.8
 to serve a commercially valuable | CSP@13.1
 And Panama has accommodated ships | Y:P4K ship
 considerably greater container capacities | Y:MAR big ship

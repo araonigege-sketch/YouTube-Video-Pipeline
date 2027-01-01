@@ -1,0 +1,6 @@
+# Words the ElevenLabs voice reads wrongly → how to spell them for the voice. Applies to every episode of every channel.
+# Only the voice sees the respelling: words.json, captions and shot anchors keep the script's word. Whole words only, any case.
+# Add a word as soon as a viewer or the owner reports it; check the respelling by ear or with a phoneme check first.
+quay: key            # ep14: read "kway" four times out of five; a viewer noticed (2027-01-01)
+quays: keys
+quayside: keyside

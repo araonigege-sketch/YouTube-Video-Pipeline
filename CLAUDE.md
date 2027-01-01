@@ -21,6 +21,11 @@ instructions, channels and decisions from earlier sessions. The owner's standard
 - **Script check before the voice** (owner, 2026-12-29): fact-check every script as soon as it arrives (names, dates, figures, arithmetic, claims that
   conflict with a source) and send the owner one list of the issues, with sources and what could not be confirmed, BEFORE recording. Wait for the
   corrected script; never record first and flag at delivery. Sourcing and the download list can go ahead meanwhile. No issues: say so and record.
+  The check also covers how it sounds to a first-time viewer (owner, 2027-01-01; ep15's bare "Okay, Joe, but that sounds damning." read like a mistake):
+  when Joe voices the viewer's doubt, the line must be introduced and hold the whole question ("Now, you might be wondering, 'Okay, Joe, how could …?' Well, …").
+  Flag any aside where it is unclear who is speaking, and list words the voice may mispronounce.
+- **Pronunciation** (viewer comment, 2027-01-01: "quay" read "kway" in ep14; it is "key"): `pipeline/say.yaml` respells words for the voice in every
+  episode. Add each reported word there. Checked and fine without help: draught, buoy, boatswain, bow, forecastle, lien.
 - **By Design With Joe render flow** (`pipeline/fastrender.py`, `pipeline/deliver.py`; the browser draws only the graphics, footage is never re-rendered,
   every shot is cached, so a fix costs only its own shot):
   1. As soon as edit.yaml, the photos and the music exist, even while downloads are missing: `compose <project> --ahead` in the background. Again after

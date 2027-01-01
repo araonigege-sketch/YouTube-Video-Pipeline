@@ -4,7 +4,8 @@
 
 Reads vo/vo.txt (paragraphs separated by blank lines). Each paragraph is generated with the paragraphs around it as
 `previous_text` / `next_text` so the read flows, and cached in vo/parts/pNN.{mp3,json} keyed by a hash of its text and
-settings: editing one paragraph (or `--redo N`) regenerates only that one. Word times come from ElevenLabs' own
+settings: editing one paragraph (or `--redo N`) regenerates only that one (a paragraph whose own words did not change keeps its
+take even when its neighbours changed or it moved). Words the voice mispronounces are respelled from pipeline/say.yaml. Word times come from ElevenLabs' own
 character alignment, so no transcription is needed; `--verify` also runs Whisper and lists words it heard differently
 (spot numbers and names read wrongly).
 The API key is injected by the sandbox proxy (ELEVENLABS_API_KEY secret); never put it in files.
@@ -63,6 +64,13 @@ def words_from_alignment(al, offset):
     return out
 
 
+def respell(text, say):
+    """What the voice reads: whole words from `say` replaced, capitals kept ("Quay" → "Key")."""
+    for a, b in say.items():
+        text = re.sub(rf"\b{re.escape(a)}\b", lambda m: b[:1].upper() + b[1:] if m.group()[:1].isupper() else b, text, flags=re.I)
+    return text
+
+
 def decode(mp3: Path):
     pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(mp3), "-ac", "1", "-ar", str(SR), "-f", "s16le", "-"],
                          capture_output=True, check=True).stdout
@@ -70,37 +78,52 @@ def decode(mp3: Path):
 
 
 def build(P: Path, voice, model, gap=0.45, lead=0.25, redo=(), settings=None, say=None):
-    """`say` (episode.yaml tts.say): {script word: respelling the voice reads}; words.json keeps the script's spelling."""
-    say = say or {}
+    """`say` (episode.yaml tts.say): {script word: respelling the voice reads}, on top of pipeline/say.yaml. words.json keeps the script's spelling."""
+    import yaml
+    say = {**yaml.safe_load((Path(__file__).parent / "say.yaml").read_text()), **(say or {})}
     paras = [re.sub(r"\s+", " ", p).strip() for p in (P / "vo/vo.txt").read_text().split("\n\n") if p.strip()]
     parts = P / "vo/parts"
     parts.mkdir(parents=True, exist_ok=True)
+    cfg, takes = [voice, model, settings], {}                # every take on disk, by the words it actually speaks
+    for js in sorted(parts.glob("p*.json")):
+        m = json.loads(js.read_text())
+        if js.with_suffix(".mp3").exists() and m.get("cfg", cfg) == cfg:
+            takes.setdefault("".join(m["alignment"]["characters"]), []).append((js.stem, m, js.with_suffix(".mp3").read_bytes()))
     out = [np.zeros(int(lead * SR), np.float32)]
     t, words, used = lead, [], 0
     for i, text in enumerate(paras):
         prev = " ".join(paras[max(0, i - 2):i])[-1000:] or None
         nxt = paras[i + 1][:500] if i + 1 < len(paras) else None
-        spoken = text
-        for a, b in say.items():
-            spoken = spoken.replace(a, b)
+        spoken = respell(text, say)
         key = hashlib.sha1(json.dumps([spoken, prev, nxt, voice, model, settings]).encode()).hexdigest()[:12]
         mp3, js = parts / f"p{i:02d}.mp3", parts / f"p{i:02d}.json"
-        meta = json.loads(js.read_text()) if js.exists() else {}
-        if meta.get("key") != key or i in redo or not mp3.exists():
+        old = takes.get(spoken, []) if i not in redo else []
+        if old:
+            _, meta, audio = old.pop(next((n for n, x in enumerate(old) if x[0] == js.stem), 0))
+            mp3.write_bytes(audio)
+            meta = {**meta, "key": key, "text": text}
+            js.write_text(json.dumps(meta))
+        else:
             d = tts(spoken, voice, model, prev, nxt, settings)
             mp3.write_bytes(base64.b64decode(d["audio_base64"]))
-            meta = {"key": key, "text": text, "alignment": d["alignment"]}
+            meta = {"key": key, "cfg": cfg, "text": text, "alignment": d["alignment"]}
             js.write_text(json.dumps(meta))
             used += len(text)
             print(f"  p{i:02d} generated ({len(text)} chars)")
         x = decode(mp3)
         ws = words_from_alignment(meta["alignment"], t)
-        for x_ in ws:
-            for a, b in say.items():
-                x_["w"] = x_["w"].replace(b, a)
+        if spoken != text:
+            if len(ws) != len(text.split()):
+                raise SystemExit(f"p{i:02d}: a respelling changed the number of words; keep it one word")
+            for x_, w in zip(ws, text.split()):
+                x_["w"] = w
         words += ws
-        out += [x, np.zeros(int(gap * SR), np.float32)]
-        t += len(x) / SR + gap
+        pad = gap + meta.get("pad", 0)                       # `pad`: extra silence, so a replaced paragraph can move the rest by whole frames
+        out += [x, np.zeros(int(pad * SR), np.float32)]
+        t += len(x) / SR + pad
+    for js in parts.glob("p*.json"):                         # takes left over from a longer script
+        if int(js.stem[1:]) >= len(paras):
+            js.unlink(); js.with_suffix(".mp3").unlink(missing_ok=True)
     y = np.concatenate(out)
     pcm = (np.clip(y, -1, 1) * 32767).astype(np.int16).tobytes()
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-",
