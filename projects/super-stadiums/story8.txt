@@ -1,0 +1,15 @@
+[
+    ("legends", "Working with Legends", [], "whoosh"),
+    ("licence", "Barcelona launched 2,000", [], None),
+    ("your_seat", "Each one gives the", ["for either 15"], None),
+    ("pricing", "Under pricing published", ["the licence itself"], None),
+    ("depending", "depending on the seat", [], None),
+    ("annual", "On top of that,", ["ranged from"], None),
+    ("sum15", "So a 15-year licence", ["might cost €40,000", "That’s €160,000"], None),
+    ("sum30", "A 30-year licence", ["would come to"], None),
+    ("forecast", "Barcelona expects the 2,000", ["over the course"], None),
+    ("per_seat", "If that forecast", ["to an average"], None),
+    ("not_own", "The holder doesn’t", [], None),
+    ("resell", "But the arrangements", [], None),
+    ("resale", "or make the seat", [], None),
+]

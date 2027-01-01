@@ -1,0 +1,9 @@
+[
+    ("attraction", "For Barcelona, the", [], "whoosh"),
+    ("renew", "Instead of persuading", ["every year,"], None),
+    ("decades", "it can establish", ["lasting decades,"], None),
+    ("not_ticket", "Barcelona isn’t simply", [], None),
+    ("thirty", "It’s selling them", ["for the next 30"], None),
+    ("hidden", "By the way,", [], None),
+    ("cta", "consider subscribing", [], None),
+]

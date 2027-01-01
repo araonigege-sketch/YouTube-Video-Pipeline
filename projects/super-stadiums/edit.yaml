@@ -1,0 +1,302 @@
+# The Rather Interesting Business Behind Football’s New Super-Stadiums — Football Telly ep. 11 (Serie A / Bundesliga benchmark). Written by story.py.
+range: [0, end]
+inserts:
+  - {after: "spend on its players.", file: intro.mp4}
+end_cta: 3.6
+outro: intro.mp4
+shots:
+  - {at: "In July 2015,", scene: signed, cam: push}
+  - {at: "to host American football", scene: crossing, cam: none}
+  - {at: "There was just one", scene: no_stadium, cam: none}
+  - {at: "The stadium didn’t", scene: no_stadium, cam: push}
+  - {at: "So Tottenham designed", scene: unusual, cam: none}
+  - {at: "Beneath the grass", scene: two_layers, cam: none}
+  - {at: "it installed an", scene: two_layers, cam: push}
+  - {at: "built for a completely", scene: two_layers, cam: pull}
+  - {at: "It even built", scene: dressing, cam: none}
+  - {at: "When the stadium opened", scene: opened, cam: pull}
+  - {at: "its grass pitch could", scene: split3, cam: none}
+  - {at: "each weighing more", scene: tonnes, cam: push}
+  - {at: "and slide away", scene: away25, cam: none, sfx: whoosh}
+  - {at: "Now, why would a", scene: why_trouble, cam: pull}
+  - {at: "Because Tottenham had", scene: recognised, cam: none}
+  - {at: "that was remarkably", scene: overlook, cam: push}
+  - {at: "And once you understand", scene: make_sense, cam: none}
+  - {at: "Like why Barcelona", scene: barca700, cam: pull}
+  - {at: "over the coming decades", scene: seats2k, cam: none}
+  - {at: "And why a pop concert", scene: pop_night, cam: push}
+  - {at: "how much a football club", scene: spend_players, cam: none}
+  - {at: "The problem with a", scene: attract, cam: none, sfx: whoosh}
+  - {at: "it struggles", scene: attract, cam: push}
+  - {at: "It’s that the customers", scene: same_time, cam: none}
+  - {at: "League club plays 19", scene: year19, cam: none}
+  - {at: "Add cup ties", scene: year19, cam: push}
+  - {at: "and a big club", scene: year19, cam: pull}
+  - {at: "But the building doesn’t", scene: empty_night, cam: none}
+  - {at: "It still has to", scene: maintained, cam: pull}
+  - {at: "secured, insured", scene: secured, cam: none}
+  - {at: "every day of the year.", scene: every_day, cam: push}
+  - {at: "That doesn’t mean old", scene: not_empty, cam: none}
+  - {at: "Many already offered", scene: tours, cam: pull}
+  - {at: "But the main business", scene: few_hours, cam: none}
+  - {at: "idea was to sell", scene: idea, cam: push}
+  - {at: "several completely", scene: groups, cam: none}
+  - {at: "Football supporters,", scene: supporters, cam: pull}
+  - {at: "But also American", scene: nfl_fans, cam: none}
+  - {at: "many of whom", scene: nfl_fans, cam: push}
+  - {at: "Concert audiences.", scene: audiences, cam: push}
+  - {at: "Boxing and rugby", scene: ring_, cam: none}
+  - {at: "Companies hiring", scene: conference, cam: pull}
+  - {at: "Tourists climbing", scene: skywalk, cam: none}
+  - {at: "or racing go-karts", scene: karts, cam: push}
+  - {at: "Each of those customers", scene: needs, cam: none, sfx: whoosh}
+  - {at: "The retractable pitch", scene: protect, cam: none}
+  - {at: "while protecting", scene: protect, cam: push}
+  - {at: "And the local council", scene: council, cam: none}
+  - {at: "to stage up to", scene: council, cam: push}
+  - {at: "That’s a limit,", scene: limit, cam: push}
+  - {at: "But it shows how", scene: travelled, cam: none}
+  - {at: "You can see the", scene: accounts, cam: none}
+  - {at: "In the twenty twenty-four", scene: accounts, cam: push}
+  - {at: "match receipts were", scene: receipts, cam: none}
+  - {at: "Its commercial revenues", scene: receipts, cam: push}
+  - {at: "which include stadium", scene: others, cam: push}
+  - {at: "reached £277", scene: receipts2, cam: none}
+  - {at: "It’s worth being", scene: careful, cam: pull}
+  - {at: "When a global star", scene: sells_out, cam: none}
+  - {at: "the club doesn’t", scene: not_all, cam: push}
+  - {at: "Promoters and performers", scene: arrangements, cam: none}
+  - {at: "Depending on the agreement,", scene: fee, cam: pull}
+  - {at: "alongside income", scene: food_drink, cam: none}
+  - {at: "An extra customer is", scene: extra, cam: push, sfx: whoosh}
+  - {at: "But in football,", scene: dominoes, cam: none}
+  - {at: "a rather more interesting", scene: dominoes, cam: push}
+  - {at: "From the twenty twenty-six", scene: new_rules, cam: none}
+  - {at: "with a new system", scene: new_rules, cam: push}
+  - {at: "It sounds fancy,", scene: fancy, cam: none}
+  - {at: "spending on its squad,", scene: wages, cam: push}
+  - {at: "agents’ fees", scene: agents_fee, cam: none}
+  - {at: "and the cost of", scene: spread, cam: pull}
+  - {at: "is measured against", scene: measured, cam: none}
+  - {at: "and net profits or", scene: measured, cam: push}
+  - {at: "The main threshold", scene: threshold, cam: push}
+  - {at: "And here’s the interesting", scene: part_open, cam: none}
+  - {at: "that football-related revenue includes", scene: guidance, cam: none}
+  - {at: "the net profits from", scene: guidance, cam: push}
+  - {at: "Such as concerts.", scene: such_as, cam: none}
+  - {at: "So imagine a club", scene: sums, cam: none, sfx: whoosh}
+  - {at: "and it costs", scene: sums, cam: push}
+  - {at: "That leaves", scene: sums, cam: pull}
+  - {at: "Under an 85%", scene: allow85, cam: none}
+  - {at: "could allow the club", scene: allow85, cam: push}
+  - {at: "up to £8.5", scene: allow85, cam: pull}
+  - {at: "That’s only an", scene: illustration, cam: pull}
+  - {at: "A higher allowance", scene: not_bank, cam: none}
+  - {at: "It’s permission to", scene: permission, cam: push}
+  - {at: "And it isn’t a", scene: on_purpose, cam: none}
+  - {at: "The rules were written", scene: on_purpose, cam: push}
+  - {at: "to reward clubs", scene: grow, cam: pull}
+  - {at: "But it does create", scene: thread, cam: none}
+  - {at: "The person buying", scene: popfan, cam: none}
+  - {at: "might have absolutely", scene: popfan, cam: push}
+  - {at: "Yet part of the", scene: her_night, cam: none}
+  - {at: "can create room", scene: room, cam: pull}
+  - {at: "Barcelona discovered just", scene: barca24, cam: none, sfx: whoosh}
+  - {at: "at the end of", scene: barca24, cam: push}
+  - {at: "With the club struggling", scene: rules_, cam: push}
+  - {at: "it agreed to sell", scene: seats475, cam: none}
+  - {at: "to two Middle", scene: investors, cam: pull}
+  - {at: "in deals valued", scene: hundred, cam: none}
+  - {at: "The seats hadn’t", scene: not_built, cam: push}
+  - {at: "Barcelona presented", scene: crucial, cam: none}
+  - {at: "La Liga subsequently", scene: disputed, cam: pull}
+  - {at: "and the registration", scene: two_players, cam: none}
+  - {at: "But consider what", scene: consider, cam: push}
+  - {at: "It was using", scene: time_bridge, cam: none}
+  - {at: "to solve a football", scene: time_bridge, cam: push}
+  - {at: "And that was only", scene: beginning, cam: pull}
+  - {at: "The financial value", scene: how_many, cam: none, sfx: whoosh}
+  - {at: "Two seats overlooking", scene: two_seats, cam: push}
+  - {at: "One gets you into", scene: one_gets, cam: none}
+  - {at: "The other might", scene: private, cam: pull}
+  - {at: "a restaurant,", scene: restaurant, cam: none}
+  - {at: "a parking space", scene: parking_, cam: push}
+  - {at: "and a room full", scene: business, cam: none}
+  - {at: "When the Camp Nou", scene: nine4, cam: none}
+  - {at: "around 9,400 VIP", scene: nine4, cam: push}
+  - {at: "more than three times", scene: three_times, cam: none}
+  - {at: "By September 2026,", scene: sold5, cam: none}
+  - {at: "with more than €380", scene: sold5, cam: push}
+  - {at: "Every suite and box", scene: boxes, cam: none}
+  - {at: "Then the club tried", scene: unveil, cam: pull}
+  - {at: "Working with Legends", scene: legends, cam: none, sfx: whoosh}
+  - {at: "Barcelona launched 2,000", scene: licence, cam: push}
+  - {at: "Each one gives the", scene: your_seat, cam: none}
+  - {at: "for either 15", scene: your_seat, cam: push}
+  - {at: "Under pricing published", scene: pricing, cam: none}
+  - {at: "the licence itself", scene: pricing, cam: push}
+  - {at: "depending on the seat", scene: depending, cam: none}
+  - {at: "On top of that,", scene: annual, cam: none}
+  - {at: "ranged from", scene: annual, cam: push}
+  - {at: "So a 15-year licence", scene: sum15, cam: none}
+  - {at: "might cost €40,000", scene: sum15, cam: push}
+  - {at: "That’s €160,000", scene: sum15, cam: pull}
+  - {at: "A 30-year licence", scene: sum30, cam: none}
+  - {at: "would come to", scene: sum30, cam: push}
+  - {at: "Barcelona expects the 2,000", scene: forecast, cam: none}
+  - {at: "over the course", scene: forecast, cam: push}
+  - {at: "If that forecast", scene: per_seat, cam: none}
+  - {at: "to an average", scene: per_seat, cam: push}
+  - {at: "The holder doesn’t", scene: not_own, cam: none}
+  - {at: "But the arrangements", scene: resell, cam: pull}
+  - {at: "or make the seat", scene: resale, cam: none}
+  - {at: "For Barcelona, the", scene: attraction, cam: push, sfx: whoosh}
+  - {at: "Instead of persuading", scene: renew, cam: none}
+  - {at: "every year,", scene: renew, cam: push}
+  - {at: "it can establish", scene: decades, cam: none}
+  - {at: "lasting decades,", scene: decades, cam: push}
+  - {at: "Barcelona isn’t simply", scene: not_ticket, cam: none}
+  - {at: "It’s selling them", scene: thirty, cam: none}
+  - {at: "for the next 30", scene: thirty, cam: push}
+  - {at: "By the way,", scene: hidden, cam: none}
+  - {at: "consider subscribing", scene: cta, cam: pull}
+  - {at: "Now, the really", scene: future, cam: none, sfx: whoosh}
+  - {at: "is what it allows", scene: future, cam: push}
+  - {at: "Because there’s a timing", scene: timing, cam: push}
+  - {at: "A club has to pay", scene: pay_first, cam: none}
+  - {at: "Hundreds of millions,", scene: out_door, cam: pull}
+  - {at: "years before the first", scene: years_before, cam: none}
+  - {at: "Which means that,", scene: mortgage_, cam: push}
+  - {at: "Tottenham handled theirs", scene: site_photo, cam: none, sfx: whoosh}
+  - {at: "The wider stadium", scene: billion, cam: pull}
+  - {at: "In September 2019,", scene: refi, cam: none}
+  - {at: "construction-related borrowing,", scene: refi, cam: push}
+  - {at: "replacing shorter-term", scene: refi, cam: pull}
+  - {at: "carrying a weighted", scene: rate266, cam: push}
+  - {at: "By June 2025,", scene: borrow851, cam: none}
+  - {at: "stood at", scene: borrow851, cam: push}
+  - {at: "More than 90%", scene: fixed, cam: none}
+  - {at: "with an average", scene: fixed, cam: push}
+  - {at: "Some of it won’t", scene: y2051, cam: none}
+  - {at: "Why would investors", scene: lend, cam: push}
+  - {at: "Because season tickets,", scene: steady, cam: none}
+  - {at: "make a modern stadium", scene: infra, cam: pull}
+  - {at: "But Tottenham also", scene: watch_, cam: none}
+  - {at: "It borrowed when", scene: lows, cam: none}
+  - {at: "And that matters", scene: lows, cam: push}
+  - {at: "Imagine a club", scene: compare, cam: none}
+  - {at: "At an interest rate", scene: compare, cam: push}
+  - {at: "At 6%,", scene: compare, cam: pull}
+  - {at: "Same stadium.", scene: same, cam: pull}
+  - {at: "But the club would", scene: more22, cam: none}
+  - {at: "every single year", scene: more22, cam: push}
+  - {at: "That isn’t just", scene: waterfront, cam: none, sfx: whoosh}
+  - {at: "Everton built its", scene: waterfront, cam: push}
+  - {at: "during a period", scene: rising, cam: none}
+  - {at: "and for a time", scene: short_term, cam: pull}
+  - {at: "In March 2025,", scene: ev_photo, cam: none}
+  - {at: "it agreed a £350", scene: cheque350, cam: none}
+  - {at: "with a group", scene: cheque350, cam: push}
+  - {at: "Contemporary reports", scene: save_, cam: none}
+  - {at: "could save the club", scene: save_, cam: push}
+  - {at: "The building hadn’t", scene: unchanged, cam: pull}
+  - {at: "There’s another way", scene: another, cam: none}
+  - {at: "In 2022,", scene: another, cam: push}
+  - {at: "Real Madrid agreed", scene: partners, cam: none}
+  - {at: "and the stadium entertainment", scene: partners, cam: push}
+  - {at: "Real Madrid would", scene: rm360, cam: none}
+  - {at: "In return, Sixth", scene: right_to, cam: none}
+  - {at: "for 20 years.", scene: right_to, cam: push}
+  - {at: "Unlike a conventional", scene: no_loan, cam: none}
+  - {at: "But it does mean", scene: not_all_12, cam: none}
+  - {at: "the economic benefits", scene: not_all_12, cam: push}
+  - {at: "And just because", scene: watching, cam: none}
+  - {at: "doesn’t mean they", scene: watching, cam: push}
+  - {at: "Because all of these", scene: assumption, cam: none, sfx: whoosh}
+  - {at: "That the building will", scene: assumption, cam: push}
+  - {at: "Real Madrid has invested", scene: rm14, cam: none}
+  - {at: "in rebuilding the", scene: rm14, cam: push}
+  - {at: "It now has a", scene: roof_, cam: push}
+  - {at: "a pitch that can", scene: sections, cam: none}
+  - {at: "and a business plan", scene: busy, cam: pull}
+  - {at: "But in September", scene: suspended, cam: none}
+  - {at: "after residents complained", scene: noise, cam: push}
+  - {at: "Real Madrid subsequently", scene: soundproof, cam: none}
+  - {at: "In November 2026,", scene: halftime, cam: pull}
+  - {at: "was monitored by", scene: police_, cam: none}
+  - {at: "and the noise remained", scene: police_, cam: push}
+  - {at: "But one half-time", scene: not_full, cam: push}
+  - {at: "And in December", scene: no_app, cam: none}
+  - {at: "no application", scene: no_app, cam: push}
+  - {at: "According to the Spanish", scene: voz, cam: pull}
+  - {at: "The club had budgeted", scene: budget, cam: none}
+  - {at: "partly expecting", scene: budget, cam: push}
+  - {at: "The newspaper also", scene: y2043, cam: none}
+  - {at: "extending its", scene: y2043, cam: push}
+  - {at: "with a €32.5", scene: inaug, cam: none}
+  - {at: "under conditions linked", scene: inaug, cam: push}
+  - {at: "And yet, here’s", scene: surprise, cam: pull, sfx: whoosh}
+  - {at: "Even without its", scene: doubled, cam: none}
+  - {at: "in stadium revenue in", scene: doubled, cam: push}
+  - {at: "Before the rebuild,", scene: doubled, cam: pull}
+  - {at: "Stadium revenue had", scene: doubled, cam: none}
+  - {at: "So concerts were", scene: whole, cam: push}
+  - {at: "Even with its concert", scene: quiet_stage, cam: none}
+  - {at: "the rest of the", scene: rest_biz, cam: none}
+  - {at: "substantially more revenue", scene: rest_biz, cam: push}
+  - {at: "Barcelona’s problem has", scene: not_noise, cam: none, sfx: whoosh}
+  - {at: "When work began,", scene: braces, cam: none}
+  - {at: "structural reinforcements", scene: braces, cam: push}
+  - {at: "By September 2026,", scene: braces3, cam: none}
+  - {at: "That same month,", scene: vote510, cam: pull}
+  - {at: "€300 million is", scene: finish300, cam: none}
+  - {at: "The other €210", scene: notes210, cam: none}
+  - {at: "future television money", scene: notes210, cam: push}
+  - {at: "Think about that", scene: loop_, cam: none}
+  - {at: "less dependent", scene: loop_, cam: push}
+  - {at: "Barcelona borrowed against", scene: loop_, cam: pull}
+  - {at: "And the delays", scene: delays, cam: pull}
+  - {at: "two seasons at", scene: climb, cam: none}
+  - {at: "involved nearly €17", scene: hill_costs, cam: none}
+  - {at: "and €24 million", scene: hill_costs, cam: push}
+  - {at: "Under the plans", scene: return_, cam: none}
+  - {at: "for the first half", scene: return_, cam: push}
+  - {at: "while the Camp", scene: roof_wait, cam: pull}
+  - {at: "That’s the double", scene: penalty, cam: none}
+  - {at: "The building costs", scene: penalty, cam: push}
+  - {at: "Even a stadium that", scene: no_guarantee, cam: push, sfx: whoosh}
+  - {at: "In the same season", scene: loss, cam: none}
+  - {at: "Tottenham reported an", scene: loss, cam: push}
+  - {at: "of £94.7 million.", scene: loss, cam: pull}
+  - {at: "A super-stadium can", scene: ways, cam: pull}
+  - {at: "It can also give", scene: obligations, cam: none}
+  - {at: "before it earns", scene: obligations, cam: push}
+  - {at: "None of these risks", scene: appetite, cam: push}
+  - {at: "Manchester United has", scene: ot_photo, cam: none}
+  - {at: "at the heart of", scene: regen, cam: pull}
+  - {at: "By 2026, it", scene: land, cam: none}
+  - {at: "But it had yet", scene: mu_pay, cam: push}
+  - {at: "And for supporters,", scene: question, cam: none}
+  - {at: "If the most valuable", scene: outside, cam: none}
+  - {at: "where does that leave", scene: outside, cam: push}
+  - {at: "In Milan, the new", scene: milan, cam: none}
+  - {at: "is expected to accommodate", scene: fewer, cam: push}
+  - {at: "Yet published design", scene: boxes2, cam: none}
+  - {at: "Fewer seats.", scene: swap, cam: pull}
+  - {at: "Premium income can", scene: affordable, cam: none, sfx: whoosh}
+  - {at: "It can also encourage", scene: around, cam: push}
+  - {at: "Neither outcome is", scene: choices, cam: none}
+  - {at: "For most of football’s", scene: history, cam: pull}
+  - {at: "The supporters arrived,", scene: arrive, cam: none}
+  - {at: "the match was played,", scene: played, cam: push}
+  - {at: "everybody went home,", scene: home, cam: none}
+  - {at: "and the building waited", scene: waited, cam: pull}
+  - {at: "Tottenham found ways", scene: rec_s, cam: none}
+  - {at: "Barcelona began selling", scene: rec_b, cam: push}
+  - {at: "And Real Madrid discovered", scene: rec_r, cam: none}
+  - {at: "when the business", scene: rec_r, cam: push}
+  - {at: "When those decisions", scene: generations, cam: pull}
+  - {at: "But the managers,", scene: move_on, cam: none}
+  - {at: "long before the financing", scene: still_owing, cam: push}
+  - {at: "Because in modern football,", scene: home_for, cam: none}
+  - {at: "You’re building a", scene: inside, cam: pull}

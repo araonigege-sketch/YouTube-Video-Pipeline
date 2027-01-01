@@ -1,0 +1,15 @@
+[
+    ("not_noise", "Barcelona’s problem has", [], "whoosh"),
+    ("braces", "When work began,", ["structural reinforcements"], None),
+    ("braces3", "By September 2026,", [], None),
+    ("vote510", "That same month,", [], None),
+    ("finish300", "€300 million is", [], None),
+    ("notes210", "The other €210", ["future television money"], None),
+    ("loop_", "Think about that", ["less dependent", "Barcelona borrowed against"], None),
+    ("delays", "And the delays", [], None),
+    ("climb", "two seasons at", [], None),
+    ("hill_costs", "involved nearly €17", ["and €24 million"], None),
+    ("return_", "Under the plans", ["for the first half"], None),
+    ("roof_wait", "while the Camp", [], None),
+    ("penalty", "That’s the double", ["The building costs"], None),
+]

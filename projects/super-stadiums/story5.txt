@@ -1,0 +1,13 @@
+[
+    ("sums", "So imagine a club", ["and it costs", "That leaves"], "whoosh"),
+    ("allow85", "Under an 85%", ["could allow the club", "up to £8.5"], None),
+    ("illustration", "That’s only an", [], None),
+    ("not_bank", "A higher allowance", [], None),
+    ("permission", "It’s permission to", [], None),
+    ("on_purpose", "And it isn’t a", ["The rules were written"], None),
+    ("grow", "to reward clubs", [], None),
+    ("thread", "But it does create", [], None),
+    ("popfan", "The person buying", ["might have absolutely"], None),
+    ("her_night", "Yet part of the", [], None),
+    ("room", "can create room", [], None),
+]

@@ -1,0 +1,18 @@
+[
+    ("assumption", "Because all of these", ["That the building will"], "whoosh"),
+    ("rm14", "Real Madrid has invested", ["in rebuilding the"], None),
+    ("roof_", "It now has a", [], None),
+    ("sections", "a pitch that can", [], None),
+    ("busy", "and a business plan", [], None),
+    ("suspended", "But in September", [], None),
+    ("noise", "after residents complained", [], None),
+    ("soundproof", "Real Madrid subsequently", [], None),
+    ("halftime", "In November 2026,", [], None),
+    ("police_", "was monitored by", ["and the noise remained"], None),
+    ("not_full", "But one half-time", [], None),
+    ("no_app", "And in December", ["no application"], None),
+    ("voz", "According to the Spanish", [], None),
+    ("budget", "The club had budgeted", ["partly expecting"], None),
+    ("y2043", "The newspaper also", ["extending its"], None),
+    ("inaug", "with a €32.5", ["under conditions linked"], None),
+]

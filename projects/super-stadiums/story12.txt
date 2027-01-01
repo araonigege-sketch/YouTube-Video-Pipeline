@@ -1,0 +1,16 @@
+[
+    ("waterfront", "That isn’t just", ["Everton built its"], "whoosh"),
+    ("rising", "during a period", [], None),
+    ("short_term", "and for a time", [], None),
+    ("ev_photo", "In March 2025,", [], None),
+    ("cheque350", "it agreed a £350", ["with a group"], None),
+    ("save_", "Contemporary reports", ["could save the club"], None),
+    ("unchanged", "The building hadn’t", [], None),
+    ("another", "There’s another way", ["In 2022,"], None),
+    ("partners", "Real Madrid agreed", ["and the stadium entertainment"], None),
+    ("rm360", "Real Madrid would", [], None),
+    ("right_to", "In return, Sixth", ["for 20 years."], None),
+    ("no_loan", "Unlike a conventional", [], None),
+    ("not_all_12", "But it does mean", ["the economic benefits"], None),
+    ("watching", "And just because", ["doesn’t mean they"], None),
+]

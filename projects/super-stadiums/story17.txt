@@ -1,0 +1,18 @@
+[
+    ("affordable", "Premium income can", [], "whoosh"),
+    ("around", "It can also encourage", [], None),
+    ("choices", "Neither outcome is", [], None),
+    ("history", "For most of football’s", [], None),
+    ("arrive", "The supporters arrived,", [], None),
+    ("played", "the match was played,", [], None),
+    ("home", "everybody went home,", [], None),
+    ("waited", "and the building waited", [], None),
+    ("rec_s", "Tottenham found ways", [], None),
+    ("rec_b", "Barcelona began selling", [], None),
+    ("rec_r", "And Real Madrid discovered", ["when the business"], None),
+    ("generations", "When those decisions", [], None),
+    ("move_on", "But the managers,", [], None),
+    ("still_owing", "long before the financing", [], None),
+    ("home_for", "Because in modern football,", [], None),
+    ("inside", "You’re building a", [], None),
+]

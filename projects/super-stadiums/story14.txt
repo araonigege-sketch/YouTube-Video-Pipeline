@@ -1,0 +1,7 @@
+[
+    ("surprise", "And yet, here’s", [], "whoosh"),
+    ("doubled", "Even without its", ["in stadium revenue in", "Before the rebuild,", "Stadium revenue had"], None),
+    ("whole", "So concerts were", [], None),
+    ("quiet_stage", "Even with its concert", [], None),
+    ("rest_biz", "the rest of the", ["substantially more revenue"], None),
+]

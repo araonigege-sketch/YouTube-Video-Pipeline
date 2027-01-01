@@ -1,0 +1,8 @@
+[
+    ("future", "Now, the really", ["is what it allows"], "whoosh"),
+    ("timing", "Because there’s a timing", [], None),
+    ("pay_first", "A club has to pay", [], None),
+    ("out_door", "Hundreds of millions,", [], None),
+    ("years_before", "years before the first", [], None),
+    ("mortgage_", "Which means that,", [], None),
+]

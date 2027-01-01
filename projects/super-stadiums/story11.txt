@@ -1,0 +1,17 @@
+[
+    ("site_photo", "Tottenham handled theirs", [], "whoosh"),
+    ("billion", "The wider stadium", [], None),
+    ("refi", "In September 2019,", ["construction-related borrowing,", "replacing shorter-term"], None),
+    ("rate266", "carrying a weighted", [], None),
+    ("borrow851", "By June 2025,", ["stood at"], None),
+    ("fixed", "More than 90%", ["with an average"], None),
+    ("y2051", "Some of it won’t", [], None),
+    ("lend", "Why would investors", [], None),
+    ("steady", "Because season tickets,", [], None),
+    ("infra", "make a modern stadium", [], None),
+    ("watch_", "But Tottenham also", [], None),
+    ("lows", "It borrowed when", ["And that matters"], None),
+    ("compare", "Imagine a club", ["At an interest rate", "At 6%,"], None),
+    ("same", "Same stadium.", [], None),
+    ("more22", "But the club would", ["every single year"], None),
+]

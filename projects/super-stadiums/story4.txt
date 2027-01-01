@@ -1,0 +1,14 @@
+[
+    ("extra", "An extra customer is", [], "whoosh"),
+    ("dominoes", "But in football,", ["a rather more interesting"], None),
+    ("new_rules", "From the twenty twenty-six", ["with a new system"], None),
+    ("fancy", "It sounds fancy,", [], None),
+    ("wages", "spending on its squad,", [], None),
+    ("agents_fee", "agents’ fees", [], None),
+    ("spread", "and the cost of", [], None),
+    ("measured", "is measured against", ["and net profits or"], None),
+    ("threshold", "The main threshold", [], None),
+    ("part_open", "And here’s the interesting", [], None),
+    ("guidance", "that football-related revenue includes", ["the net profits from"], None),
+    ("such_as", "Such as concerts.", [], None),
+]

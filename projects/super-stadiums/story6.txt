@@ -1,0 +1,14 @@
+[
+    ("barca24", "Barcelona discovered just", ["at the end of"], "whoosh"),
+    ("rules_", "With the club struggling", [], None),
+    ("seats475", "it agreed to sell", [], None),
+    ("investors", "to two Middle", [], None),
+    ("hundred", "in deals valued", [], None),
+    ("not_built", "The seats hadn’t", [], None),
+    ("crucial", "Barcelona presented", [], None),
+    ("disputed", "La Liga subsequently", [], None),
+    ("two_players", "and the registration", [], None),
+    ("consider", "But consider what", [], None),
+    ("time_bridge", "It was using", ["to solve a football"], None),
+    ("beginning", "And that was only", [], None),
+]

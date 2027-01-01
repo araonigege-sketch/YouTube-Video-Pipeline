@@ -1,0 +1,17 @@
+[
+    ("no_guarantee", "Even a stadium that", [], "whoosh"),
+    ("loss", "In the same season", ["Tottenham reported an", "of £94.7 million."], None),
+    ("ways", "A super-stadium can", [], None),
+    ("obligations", "It can also give", ["before it earns"], None),
+    ("appetite", "None of these risks", [], None),
+    ("ot_photo", "Manchester United has", [], None),
+    ("regen", "at the heart of", [], None),
+    ("land", "By 2026, it", [], None),
+    ("mu_pay", "But it had yet", [], None),
+    ("question", "And for supporters,", [], None),
+    ("outside", "If the most valuable", ["where does that leave"], None),
+    ("milan", "In Milan, the new", [], None),
+    ("fewer", "is expected to accommodate", [], None),
+    ("boxes2", "Yet published design", [], None),
+    ("swap", "Fewer seats.", [], None),
+]

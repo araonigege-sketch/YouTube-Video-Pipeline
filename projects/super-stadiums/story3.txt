@@ -1,0 +1,17 @@
+[
+    ("needs", "Each of those customers", [], "whoosh"),
+    ("protect", "The retractable pitch", ["while protecting"], None),
+    ("council", "And the local council", ["to stage up to"], None),
+    ("limit", "That’s a limit,", [], None),
+    ("travelled", "But it shows how", [], None),
+    ("accounts", "You can see the", ["In the twenty twenty-four"], None),
+    ("receipts", "match receipts were", ["Its commercial revenues"], None),
+    ("others", "which include stadium", [], None),
+    ("receipts2", "reached £277", [], None),
+    ("careful", "It’s worth being", [], None),
+    ("sells_out", "When a global star", [], None),
+    ("not_all", "the club doesn’t", [], None),
+    ("arrangements", "Promoters and performers", [], None),
+    ("fee", "Depending on the agreement,", [], None),
+    ("food_drink", "alongside income", [], None),
+]

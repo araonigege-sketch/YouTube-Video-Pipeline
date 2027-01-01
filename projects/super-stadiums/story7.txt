@@ -1,0 +1,14 @@
+[
+    ("how_many", "The financial value", [], "whoosh"),
+    ("two_seats", "Two seats overlooking", [], None),
+    ("one_gets", "One gets you into", [], None),
+    ("private", "The other might", [], None),
+    ("restaurant", "a restaurant,", [], None),
+    ("parking_", "a parking space", [], None),
+    ("business", "and a room full", [], None),
+    ("nine4", "When the Camp Nou", ["around 9,400 VIP"], None),
+    ("three_times", "more than three times", [], None),
+    ("sold5", "By September 2026,", ["with more than €380"], None),
+    ("boxes", "Every suite and box", [], None),
+    ("unveil", "Then the club tried", [], None),
+]
