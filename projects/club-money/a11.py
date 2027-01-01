@@ -51,9 +51,9 @@ def shoot(c, sh, t0, t1):
 def b53(c, sh, t0, t1):
     bg(sh)
     tp = W(c, "€5.3", t0)
-    c.item(sh, bigshirt_(), 440, 560, 1, None)
+    c.item(sh, bigshirt_(), 470, 560, .9, None)
     for k in range(4):
-        c.item(sh, rect(-130, -32, 260, 64, (WHITE, MUSTARD, "#BFD6DA", "#E9B7A4")[k], 4, 8) + T(("AIRLINE", "BANK", "TYRES", "PHONES")[k], 0, 15, 42), 440, 470 + k * 90, 1, t0 + .3 + k * .45, "pop", .25)
+        c.item(sh, rect(-130, -32, 260, 64, (WHITE, MUSTARD, "#BFD6DA", "#E9B7A4")[k], 4, 8) + T(("AIRLINE", "BANK", "TYRES", "PHONES")[k], 0, 15, 42), 470, 470 + k * 84, .92, t0 + .3 + k * .45, "pop", .25)
     printed(c, sh, t0 + .15, "COMMERCIAL REVENUE", 1370, 300, 54, "tag")
     pen(c, sh, tp - .1, "€5.3bn", 1370, 560, 230, INK, sfx="scribble")
 
@@ -202,5 +202,5 @@ def b53season(c, sh, t0, t1):
     bg(sh, "wall")
     sh.add(rect(160, 860, 1600, 30, DARKWOOD, 6, 8))
     for k in range(5):
-        c.item(sh, rect(-120, -260, 240, 260, ("#B8333B", NAVY, INK2, MUSTARD, "#7A2A45")[k], 6, 6) + rect(-80, -210, 160, 60, CREAM, 4, 4) + T(("AIRLINE", "BANK", "TYRES", "PHONES", "WATCHES")[k], 0, -168, 30), 440 + k * 260, 860, 1, None if k == 0 else t0 + .1 + k * .2, "drop", .3)
+        c.item(sh, rect(-120, -260, 240, 260, ("#B8333B", NAVY, INK2, MUSTARD, "#7A2A45")[k], 6, 6) + rect(-92, -210, 184, 60, CREAM, 4, 4) + T(("AIRLINE", "BANK", "TYRES", "PHONES", "WATCHES")[k], 0, -168, 30), 440 + k * 260, 860, 1, None if k == 0 else t0 + .1 + k * .2, "drop", .3)
     printed(c, sh, t0 + .9, "2024–25", 960, 380, 62, "pill")

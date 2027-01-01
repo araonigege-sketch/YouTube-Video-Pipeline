@@ -69,7 +69,7 @@ def way_bre(c, sh, t0, t1):
     c.item(sh, rect(-470, -330, 940, 560, PURPLE, 8, 30) + rect(-380, -290, 760, 250, WHITE, 5, 16) + X.logo(L("premierleague"), 0, -165, 190), 960, 470, 1, None)
     sh.add("")
     for k, n in enumerate(("arsenal", "liverpool", "brentford", "manutd", "chelsea")):
-        c.item(sh, disc(n, 150 if n == "brentford" else 120), 620 + k * 170, 590, 1, t0 + .15 if n == "brentford" else t0 + .5 + k * .15, "pop")
+        c.item(sh, disc(n, 150 if n == "brentford" else 120), 600 + k * 180, 590, 1, t0 + .15 if n == "brentford" else t0 + .5 + k * .15, "pop")
     ring(c, sh, W(c, "extraordinarily", t0) - .1, 960, 590, 104, 104, MUSTARD, 12)
 
 

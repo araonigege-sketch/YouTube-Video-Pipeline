@@ -52,7 +52,7 @@ def coaches(c, sh, t0, t1):
     sh.add("".join(path(f"M{860 + k * 210 - 34} 980 L{860 + k * 210} 890 L{860 + k * 210 + 34} 980 Z", "#E07B39", 5) for k in range(4)))
     a = char(c, sh, 420, 1000, 1.3, COACH, 1, "point", "smile", t0, t1, 2)
     q = player(c, sh, "blu", 760, 1030, .9, 1, "rest", "grin", 9, 2, t0, t1, 4)
-    q.walk(t0, t1, 1540)
+    q.walk(t0, t1, 1610)
 
 
 # "and a first team willing to play them."
@@ -117,4 +117,4 @@ def onemore(c, sh, t0, t1):
     a = char(c, sh, 960, 1010, 1.4, ACCT, 0, "rest", "smile", t0, t1, 2)
     a.pose(t0 + .1, "holdup")
     hx, hy = hand_xy(960, 1010, 1.4, "holdup")
-    c.item(sh, folder("TRANSFERS", "#E9B7A4", 300, 215), hx + 60, hy - 60, 1, t0 + .2, "pop")
+    c.item(sh, folder("TRANSFERS", "#E9B7A4", 300, 215), hx + 130, hy - 60, 1, t0 + .2, "pop")

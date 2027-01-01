@@ -97,7 +97,7 @@ def growth(c, sh, t0, t1):
     for k, a in enumerate(to):
         route(c, sh, g_, f"london-{a}", t0 + .05 + k * .1, 1.0, "#6B4A94", 7)
         x, y = g_["points"][a]
-        c.item(sh, minitv(100), x, y, 1, None if k == 0 else t0 + .5 + k * .15, "pop")
+        c.item(sh, minitv(100), min(x, 1850), y, 1, None if k == 0 else t0 + .5 + k * .15, "pop")
     c.item(sh, pl_badge(84), *g_["points"]["london"], .8, None)
     printed(c, sh, t0 + .3, "INTERNATIONAL RIGHTS", 960, 1010, 44, "tag")
     printed(c, sh, W(c, "league position", t0) - .15, "BY POSITION", 960, 900, 44, "pill")

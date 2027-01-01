@@ -43,11 +43,11 @@ def names(c, sh, t0, t1):
     bg(sh, "cork")
     for k in range(4):
         x = 330 + k * 420
-        c.item(sh, rect(-165, -250, 330, 500, WHITE, 5, 8) + rect(-140, -226, 280, 340, ("#CFE0DC", "#F0DDB6", "#E3D2DC", "#D5DFC8")[k], 4, 4) + rect(-110, 150, 220, 18, INK2, 0, 9, .5) + rect(-70, 186, 140, 14, INK2, 0, 7, .3), x, 540, 1, None if k == 0 else t0 + k * .28, "drop", rot=(-3, 2, -2, 3)[k])
-        q = bust(c, sh, {**C.player("wrx", str((9, 10, 7, 1)[k])), "hair": HAIRS[k], "skin": SKINS[k], "hair_color": ("#22282C", "#5A4632", "#8A6A3A", "#22282C")[k]}, x, 650, 1.0, t0, t1, k)
-        if k:
-            q.enter(t0 + .1 + k * .28, "pop")
-        sh.add(g(rect(-140, 100, 280, 24, WHITE, 0), x, 540))
+        sh.add(rect(x - 165, 290, 330, 500, WHITE, 5, 8) + rect(x - 140, 314, 280, 350, ("#CFE0DC", "#F0DDB6", "#E3D2DC", "#D5DFC8")[k], 4, 4))
+        q = bust(c, sh, {**C.player("wrx", str((9, 10, 7, 1)[k])), "hair": HAIRS[k], "skin": SKINS[k], "hair_color": ("#22282C", "#5A4632", "#8A6A3A", "#22282C")[k]}, x, 676, 1.0, t0, t1, k)
+        c.tw(f'tl.set("{q.sel("pos")} ellipse[opacity=\'0.13\']",{{opacity:0}},0);')
+        sh.add(rect(x - 161, 662, 322, 124, WHITE, 0) + line(x - 140, 662, x + 140, 662, INK, 4))
+        c.item(sh, rect(-115, -20, 230, 22, INK2, 0, 11) + rect(-70, 24, 140, 14, INK2, 0, 7, .45), x, 722, 1, None if k == 0 else t0 + .15 + k * .38, "pop")
 
 
 # "lived through its promotion battles" / "and started wearing its shirt."

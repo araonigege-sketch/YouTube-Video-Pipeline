@@ -42,7 +42,7 @@ def notper(c, sh, t0, t1):
     bg(sh)
     c.item(sh, shirt(RED, "", 2.0), 700, 540, 1, None)
     c.item(sh, price_tag("FEE PER SHIRT", 1.0, MUSTARD, 560), 1290, 540, 1, t0 + .1, "pop", rot=-4)
-    c.item(sh, cross(70), 1290, 760, 1, W(c, "isn’t", t0), "pop")
+    c.item(sh, line(-250, 30, 250, -30, RED, 16), 1290, 560, 1, W(c, "isn’t", t0), "pop")
 
 
 # "It’s a guarantee, with the potential for additional royalties."
@@ -106,6 +106,6 @@ def utdglobe(c, sh, t0, t1):
     bg(sh)
     c.item(sh, globe(300), 960, 560, 1, None)
     for k in range(6):
-        a_ = k * math.pi / 3 - math.pi / 2
+        a_ = k * math.pi / 3
         c.item(sh, busts(0, 0, 1, 1, 1.0, ("#C02A30",), k + 2), 960 + 470 * math.cos(a_) * 1.25, 590 + 380 * math.sin(a_), 1, t0 + .15 + k * .2, "pop", .25)
     c.item(sh, disc("manutd", 250), 960, 560, 1, t0 + .1, "pop")

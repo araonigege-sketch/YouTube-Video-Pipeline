@@ -111,7 +111,7 @@ def trainclubs(c, sh, t0, t1):
     for k in range(3):
         x = 380 + k * 580
         sh.add(g(small_stand(.52, GCOLS[k + 1], "", False), x, 850))
-        c.item(sh, g(envelope(190, 120, "", CREAM) + T("£", 0, 46, 56, MONEY)), x, 560, 1, None if k == 0 else t0 + .1 + k * .35, "drop")
+        c.item(sh, g(envelope(190, 120, "", CREAM) + T("£", 0, 46, 56, MONEY)), x, (560, 560, 470)[k], 1, None if k == 0 else t0 + .1 + k * .35, "drop")
         q = player(c, sh, "blu", x, 1010, (.55, .7, .9)[k], 0, "rest", "smile", 10, 1, t0, t1, k + 1)
 
 

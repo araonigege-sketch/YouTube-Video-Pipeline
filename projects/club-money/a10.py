@@ -117,7 +117,7 @@ def dozens(c, sh, t0, t1):
     g_ = world_map(c, sh, {}, [("london", a) for a in ct[1:]])
     for k, a in enumerate(ct):
         x, y = g_["points"][a]
-        c.item(sh, rect(-5, -10, 10, 50, INK, 0) + rect(-66, -92, 132, 88, MUSTARD, 5, 5) + rect(-14, -84, 28, 54, BLACK, 0, 5) + rect(-10, -78, 20, 42, WHITE, 0, 2) + rect(-44, -22, 88, 8, INK, 0, 3), x, y - 30, 1, None if k < 2 else t0 + .1 + k * .2, "drop", .3)
+        c.item(sh, rect(-5, -10, 10, 50, INK, 0) + rect(-66, -92, 132, 88, MUSTARD, 5, 5) + rect(-14, -84, 28, 54, BLACK, 0, 5) + rect(-10, -78, 20, 42, WHITE, 0, 2) + rect(-44, -22, 88, 8, INK, 0, 3), min(x, 1840), y - 30, 1, None if k < 2 else t0 + .1 + k * .2, "drop", .3)
 
 
 def strangers(c, sh, t0, t1):

@@ -35,7 +35,7 @@ def phasegate(c, sh, t0, t1):
     bg(sh, "wall")
     sh.add(rect(640, 200, 60, 760, NAVY, 6, 6) + rect(1220, 200, 60, 760, NAVY, 6, 6) + rect(600, 130, 720, 130, NAVY, 6, 12) + T("LEAGUE PHASE", 960, 218, 66, WHITE))
     for k in range(4):
-        a = c.item(sh, gshield(GCOLS[k * 2 % 8], 150), 960, 760, 1, None if k == 0 else t0 + .3 + k * .45, "fade", .1)
+        a = c.item(sh, gshield(GCOLS[k * 2 % 8], 112), 960, 760, 1, None if k == 0 else t0 + .3 + k * .45, "fade", .1)
         slide(c, a, t0 + .05 + k * .45, .8, -800, 0, (k - 1.5) * 128, 0)
     printed(c, sh, t0 + .1, "2025–26", 300, 200, 50, "pill")
 

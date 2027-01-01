@@ -6,9 +6,9 @@ from clubs import *
 def another(c, sh, t0, t1):
     shopset(sh, "CLUB SHOP")
     ts = W(c, "Sell them", t0)
-    sh.add("".join(g(shirt((WXR, WHITE, INK2)[k], "", .8), 1290 + k * 165, 285) for k in range(3)))
+    sh.add("".join(g(shirt((WHITE, INK2)[k], "", .8), 1280 + k * 165, 285) for k in range(2)))
     sh.add(rect(900, 760, 900, 30, DARKWOOD, 6, 6) + rect(930, 790, 840, 300, "#B98B5A", 6))
-    a = char(c, sh, 1560, 900, 1.15, SHOPK, -1, "rest", "smile", t0, t1, 2)
+    a = char(c, sh, 1650, 900, 1.15, SHOPK, -1, "rest", "smile", t0, t1, 2)
     sh.add(rect(1420, 760, 380, 30, DARKWOOD, 6, 6) + rect(1420, 790, 350, 300, "#B98B5A", 6, 0))
     c.item(sh, till(1.0), 1120, 760, 1, None)
     b = char(c, sh, 250, 1010, 1.25, VIEW0, 1, "rest", "smile", t0, t1, 3)

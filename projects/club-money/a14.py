@@ -19,7 +19,7 @@ def barcakeys(c, sh, t0, t1):
     a = char(c, sh, 1280, 1010, 1.4, {**INV3, "pin": GRANA}, -1, "holdup", "smile", t0, t1, 2)
     c.item(sh, badge("barcelona", 300), 560, 430, 1, None)
     hx, hy = hand_xy(1280, 1010, 1.4, "holdup")
-    c.item(sh, key(1.3), 2 * 1280 - hx - 20, hy - 30, 1, t0 + .3, "pop", rot=180)
+    c.item(sh, key(1.3), 2 * 1280 - hx - 115, hy - 20, 1, t0 + .3, "pop", rot=180)
     for k, n in enumerate(("SHOPS", "ONLINE")):
         printed(c, sh, W(c, ("retail", "online")[k], t0) - .1, n, 430 + k * 260, 700, 50, "tag")
 
@@ -47,7 +47,7 @@ def parcels(c, sh, t0, t1):
     for k, a in enumerate(ct):
         route(c, sh, g_, f"barcelona-{a}", t0 + .05 + k * .09, .9, GRANA, 6)
         x, y = g_["points"][a]
-        c.item(sh, g(parcel(.5)), x, y + 20, 1, None if k == 0 else t0 + .4 + k * .18, "drop", .3)
+        c.item(sh, g(parcel(.5)), min(x, 1850), y + 20, 1, None if k == 0 else t0 + .4 + k * .18, "drop", .3)
     c.item(sh, disc("barcelona", 92), *g_["points"]["barcelona"], 1, None)
     printed(c, sh, W(c, "170", t0) - .1, "170+ COUNTRIES", 960, 1000, 56, "card")
 
@@ -86,23 +86,22 @@ def parcelbag():
 # "And it goes well beyond shirts."
 def beyond(c, sh, t0, t1):
     bg(sh, "wall")
-    c.item(sh, globe(250), 960, 590, 1, None)
-    sh.add(line(200, 250, 1720, 250, STEEL2, 12))
-    for k in range(5):
-        i = c.item(sh, g(shirt((WXR, WHITE, INK2, MUSTARD, WXR)[k], "", 1.5), 0, 130) + path("M0 20 q20 -16 8 -30 q-18 -10 -18 10 M0 20 L-60 52 M0 20 L60 52", sw=6), 440 + k * 260, 250, 1, None)
-        slide(c, i, t0 + .35, 1.1, 0, 0, (k - 2) * 420 if k != 2 else 900, 0) if k != 2 else c.hide(i, t0 + .9)
-    c.item(sh, door_(260, 480, INK2, ""), 960, 860, 1, None) if False else None
+    c.item(sh, shirt(WXR, "", 2.0), 960, 560, 1, None)
+    for k, s_ in enumerate((g(gamepad(.8)), g(p.football(80)), g(globe(95)), g(phone(rect(-50, -96, 100, 188, "#BFD6DA", 0, 6), .9)))):
+        x, y = ((470, 380), (470, 780), (1450, 380), (1450, 780))[k]
+        i = c.item(sh, s_, x, y, 1, t0 + .25 + k * .2, "pop")
+        arrow(c, sh, t0 + .2 + k * .2, 960 + (-210 if x < 960 else 210), 560 + (-70 if y < 560 else 70), 960 + (-310 if x < 960 else 340), 560 + (-120 if y < 560 else 130), INK, 0, 9)
 
 
 # "Clubs can license their identity to video game developers,"
 def game(c, sh, t0, t1):
     den(sh, True, "#B9CBC9")
-    sh.add(rect(560, 760, 800, 130, DARKWOOD, 5, 8))
-    c.item(sh, tv(820, 480, pitch_tv(820, 480) + rect(-390, -226, 250, 54, INK, 0, 8) + T("2", -310, -186, 40, WHITE) + T("1", -220, -186, 40, WHITE)), 960, 440, 1, None)
+    sh.add(rect(780, 715, 800, 120, DARKWOOD, 5, 8))
+    c.item(sh, tv(820, 480, pitch_tv(820, 480) + rect(-390, -226, 250, 54, INK, 0, 8) + T("2", -310, -186, 40, WHITE) + T("1", -220, -186, 40, WHITE)), 1180, 400, 1, None)
     for k in range(2):
-        a = c.item(sh, g(C.__dict__.get("x", "") or circ(0, 0, 26, (RED, "#4F7FB8")[k], 5)), 960, 440, 1, None)
+        a = c.item(sh, g(C.__dict__.get("x", "") or circ(0, 0, 26, (RED, "#4F7FB8")[k], 5)), 1180, 400, 1, None)
         slide(c, a, t0, 2.4, (-200, 160)[k], (60, -70)[k], (110, -90)[k], (-40, 90)[k], ease="sine.inOut")
-    c.item(sh, g(gamepad(1.5)), 960, 960, 1, t0 + .2, "up")
+    c.item(sh, g(gamepad(1.25)), 620, 900, 1, t0 + .2, "up")
 
 
 # "operate football schools overseas,"
@@ -127,12 +126,12 @@ def digital(c, sh, t0, t1):
 # "and receive appearance fees for international tours."
 def tour(c, sh, t0, t1):
     CITY.update({"chicago": (-87.6, 41.9), "hongkong": (114.2, 22.3), "sgp": (103.8, 1.35)})
-    ct = [("london", "new_york"), ("new_york", "chicago"), ("london", "sgp"), ("sgp", "hongkong")]
+    ct = [("london", "new_york"), ("london", "sgp"), ("sgp", "hongkong")]
     g_ = world_map(c, sh, {"United States of America": "#CDBDE0", "Singapore": MUSTARD}, ct)
     for k, (a, b) in enumerate(ct):
         route(c, sh, g_, f"{a}-{b}", t0 + .05 + (k % 2) * .7, .8, BRICK, 8)
     fly(c, sh, g_, "london-sgp", t0 + .1, 1.4, g(airliner(.5, "", INK2)), .62)
-    for k, a in enumerate(("new_york", "chicago", "sgp", "hongkong")):
+    for k, a in enumerate(("new_york", "sgp", "hongkong")):
         x, y = g_["points"][a]
         c.item(sh, g(bundle(3, 110), 0, -20), x, y - (60 if a == "sgp" else 0), 1, t0 + .7 + k * .35, "drop")
 
@@ -178,9 +177,9 @@ def relation(c, sh, t0, t1):
 # "and in the 2024 to 25 season"
 def barcashop(c, sh, t0, t1):
     bg(sh, "wall")
-    sh.add(rect(150, 190, 1620, 110, GRANA, 6, 8) + T("FC BARCELONA STORE", 960, 268, 74, CREAM) + line(240, 400, 1000, 400, STEEL2, 12) + "".join(g(shirt((BLAU, GRANA)[k % 2], "", 1.1), 330 + k * 190, 490) for k in range(4)))
+    sh.add(rect(150, 190, 1620, 110, GRANA, 6, 8) + T("FC BARCELONA STORE", 960, 268, 74, CREAM) + line(240, 332, 1000, 332, STEEL2, 12) + "".join(g(shirt((BLAU, GRANA)[k % 2], "", 1.1), 330 + k * 190, 420) for k in range(4)))
     sh.add(rect(1240, 690, 560, 36, DARKWOOD, 6, 6) + rect(1270, 726, 500, 360, GRANA, 6))
     c.item(sh, till(.9), 1540, 690, 1, None)
     for k, lk in enumerate((fan_in(1, "#5F7F8E"), fan_in(3, MUSTARD), fan_in(0, "#7A8B6E"))):
-        a = char(c, sh, 760 - k * 270, 1010, 1.15, lk, 1, "rest", "smile", t0, t1, k)
+        a = char(c, sh, 760 - k * 270, 1020, 1.05, lk, 1, "rest", "smile", t0, t1, k)
         a.walk(t0 + k * .1, t1, 1010 - k * 270)

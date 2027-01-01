@@ -135,7 +135,7 @@ def shares(c, sh, t0, t1):
     for k in range(6):
         x = 290 + k * 268
         c.item(sh, gshield(GCOLS[k], 120), x, 960, 1, None)
-        i = c.item(sh, note(200, 92), x, 842, 1, t0 + .3 + k * .2, "fade", .05)
+        i = c.item(sh, bundle(2, 190), x, 880, 1, t0 + .3 + k * .2, "fade", .05)
         slide(c, i, t0 + .3 + k * .2, .45, 960 - x, -270, 0, 0)
 
 

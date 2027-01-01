@@ -20,8 +20,9 @@ def thirdtier(c, sh, t0, t1):
 
 # "earned £17.3 million from sponsorship alone."
 def spons173(c, sh, t0, t1):
+    from a10 import bigshirt
     bg(sh, "wall")
-    c.item(sh, shirt(WXR, "", 3.6), 560, 560, 1, None)
+    c.item(sh, bigshirt(.74, WXR), 560, 560, 1, None)
     c.item(sh, rect(-200, -54, 400, 108, WHITE, 5, 10) + T("SPONSOR", 0, 25, 70), 560, 600, 1, t0 + .1, "pop")
     pen(c, sh, W(c, "£17.3", t0) - .1, "£17.3m", 1420, 480, 210, INK, sfx="scribble")
     printed(c, sh, W(c, "sponsorship", t0) - .05, "SPONSORSHIP", 1420, 640, 52, "tag")
@@ -110,7 +111,7 @@ def doors(c, sh, t0, t1):
     a = player(c, sh, "wrx", 320, 1010, 1.25, 1, "rest", "smile", 9, 1, t0, t1, 3)
     a.feel(to + .7, "shocked")
     a.feel(to + 2.0, "happy")
-    a.walk(to + 2.6, t1, 470)
+    a.walk(to + 2.6, t1, 420)
 
 
 # "Wrexham had found that there’s a business in getting people to care about a football club,"
