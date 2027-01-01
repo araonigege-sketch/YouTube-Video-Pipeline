@@ -464,7 +464,7 @@ class Joe(Composition):
         gid = self.nid("df")
         inner = (f'<div class="df-page"><div class="df-term">{esc(s["term"])}</div>'
                  f'<div class="df-phon">{esc(s.get("phon", ""))}<span class="df-pos">{esc(s.get("pos", "noun"))}</span></div>'
-                 f'<div class="df-rule"></div><div class="df-text">{esc(s["text"])}</div></div>')
+                 f'<div class="df-rule"></div><div class="df-text" style="text-wrap:balance">{esc(s["text"])}</div></div>')
         self.add(gid, t0, t1, inner, z=10, cls="page")
         self.rise(f"#{gid} .df-term", t0, 0.6, 18, 0.1)
         self.rise(f"#{gid} .df-phon", t0, 0.5, 10, 0.45)
@@ -838,6 +838,19 @@ def check(P: Path, log=print) -> int:
             warn += 1
         if d < r["min_shot"] and not s.get("quick"):     # `quick: reason` = a deliberate rapid list ("your phone, your shoes…")
             log(f"!  {s['t0']:7.2f}s  {d:4.1f}s shot ({s['src']}) — very short")
+            warn += 1
+    # owner (2027-01-01): the dictionary cards were dropped from ep10 to ep15; every full episode has 3-4 of them again
+    cards = [s for s in shots if s.get("page") == "define"]
+    if edit["range"][1] - edit["range"][0] > 300 and not 3 <= len(cards) <= 4:
+        log(f"!  {len(cards)} definition card(s): a full episode has 3 or 4 (`page: define`, see STYLE.md)")
+        warn += 1
+    for s in cards:
+        need = max(3.5, 1.5 + len(s["text"].split()) / 5)          # the text is complete after 1.5 s, then time to read it
+        if s["t1"] - s["t0"] < need - 0.05:
+            log(f"!  {s['t0']:7.2f}s  definition card \"{s['term']}\" is up {s['t1'] - s['t0']:.1f}s, reading it takes {need:.1f}s: start it earlier, hold it longer or shorten the text")
+            warn += 1
+        if not s.get("phon"):
+            log(f"!  {s['t0']:7.2f}s  definition card \"{s['term']}\" has no pronunciation line (`phon:`)")
             warn += 1
     a, b = edit["range"]
     log(f"{len(shots)} shots over {b - a:.1f}s, footage {100 * foot / (b - a):.0f}% of the time; {warn} warning(s)")

@@ -52,8 +52,8 @@ follows. Keep the two style guides in step: when the owner adds a rule for Mr. D
 - **Draw step by step, one pencil (owner, 2026-12-14, after ep8).** Viewers follow the pencil as it writes each figure; nothing may pop in. Give every row, step, bar and result its own cue, spoken in turn; leave out a result's `ra` so it is written right after its label (an `ra` equal to the label's `a` writes both at once). A page that repeats an earlier one (the same chain with a ring added, a sum carried over) redraws its old items one after another with numeric offsets (0.2, 1.0, 1.8 …), never all on the page's first phrase. `--check` flags any page where marks start within 0.6 s of each other; fix every one before rendering, and watch a page's first seconds in the 90 s test.
 - **Pencil pages are earned, not filler.** Use one only where no footage can show the idea (a process, a mechanism, a
   sum that teaches: the ep1 canal lock, the ep2 salvage maths). Never two pencil pages back to back; never a page for
-  a small detail. If a page can't make its point fast, use B-roll with on-screen text instead. Lists and definitions
-  (types of insurance, rules) go on footage as text, not on paper. Maps of real events give way to real photos or
+  a small detail. If a page can't make its point fast, use B-roll with on-screen text instead. Lists and rules
+  (types of insurance) go on footage as text, not on paper; key terms get a definition card (below). Maps of real events give way to real photos or
   footage of the event when they exist.
 - **Every shot must match its line exactly.** If the script names a document or object (a bill of lading, a marine
   insurance policy, a court), show that thing, or show nothing specific: no home-insurance form for a bill of lading.
@@ -127,7 +127,13 @@ The owner supplies the **script and voiceover** for every episode. The edit is b
 - **Big centred number** over darkened B-roll for the episode's headline figures.
 - **Split screen:** footage on the left half and a black panel on the right that builds a short stacked list
   (costs, steps, comparisons) line by line.
-- **Definition card:** cream background, the term, its phonetic spelling and a one-line definition, for key jargon.
+- **Definition card, 3–4 per episode (owner, 2027-01-01; they had been dropped from ep10 to ep15, "bring it back"):** `page: define`, a cream page that
+  reads like an entry in a maritime dictionary: the term in bold black, its pronunciation and word class, a line, then the definition.
+  Pick the terms while planning the shots: real shipping jargon the narration uses and a newcomer would not know (draught, berth, transshipment,
+  general average, deadweight), spread through the episode, never in the opening hook and not next to a pencil page. Put the card on the words that
+  introduce the term and hold it 3.5–6 s so it can be read. The definition is one or two plain sentences (8–18 words), checked against a
+  source (IMO, a port authority, a maritime dictionary), and must agree with the narration. `--check` warns when a full episode has fewer than 3 or more than 4,
+  when a card is too short to read, or when it lacks the pronunciation.
 - **CineCode illustrations** for mechanisms, flows, maps and comparisons, in multi-colour on a consistent
   canvas. They animate fully before cutting away.
 

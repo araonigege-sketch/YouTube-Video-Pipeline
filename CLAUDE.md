@@ -26,6 +26,7 @@ instructions, channels and decisions from earlier sessions. The owner's standard
   Flag any aside where it is unclear who is speaking, and list words the voice may mispronounce.
 - **Pronunciation** (viewer comment, 2027-01-01: "quay" read "kway" in ep14; it is "key"): `pipeline/say.yaml` respells words for the voice in every
   episode. Add each reported word there. Checked and fine without help: draught, buoy, boatswain, bow, forecastle, lien.
+- **Definition cards in every By Design With Joe episode** (owner, 2027-01-01): 3–4 maritime terms on the cream dictionary page (`page: define`); rules in its STYLE.md, enforced by `--check`.
 - **By Design With Joe render flow** (`pipeline/fastrender.py`, `pipeline/deliver.py`; the browser draws only the graphics, footage is never re-rendered,
   every shot is cached, so a fix costs only its own shot):
   1. As soon as edit.yaml, the photos and the music exist, even while downloads are missing: `compose <project> --ahead` in the background. Again after

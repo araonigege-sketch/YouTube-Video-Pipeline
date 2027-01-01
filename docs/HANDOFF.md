@@ -74,7 +74,7 @@ Read the script line by line and list:
 - **news moments** (a report, an outlet cited): a framed news reel or screenshot;
 - **places**: shown through their modern cities and ports, never scenery or wildlife;
 - **mechanisms, sums, comparisons, maps** that footage can't show: these become pencil pages, and only these;
-- **jargon**: `define` cards;
+- **jargon**: `define` cards, 3–4 per episode (required; see STYLE.md);
 - the chapters (the script's section turns): `chapter` cards.
 
 Then write the shot list (which clip goes under which words) **before** asking the owner for anything.
