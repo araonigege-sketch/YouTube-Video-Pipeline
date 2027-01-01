@@ -233,3 +233,10 @@ Update this file whenever the owner gives new standing instructions.
   SUBSCRIBE button in the call to action. Money cards keep the unit lower-case (£15m), via `printed()`. When people leave a
   scene one by one, place the first to go nearest the exit, so nobody walks across another face: frame QA looks at only two
   moments per shot, so look at middle frames too.
+- **Ep. 12, how football clubs make money (`projects/club-money`, 2027-01-01).** 276 shots, 36 pencil writings (one every 28 s), 92 printed texts, 16 maps, eleven
+  music tracks never used before. The script had no subscribe line, so the usual one was added (part 18, after "…a story for another time."); the film runs 16:51.
+  New respellings: Celtic "Seltic", Moisés "Moy-SESS". No Independiente del Valle logo: map pin + printed name.
+  **Photos:** Wikimedia now refuses automated downloads here ("does not comply with our robot policy"): do not retry. Flickr CC BY photos (found through Openverse)
+  and the clubs' official player pages (PSG, Chelsea) worked.
+  **Review:** render the end AND middle frame of every shot on contact sheets (about 30 s for the whole film) before the frame QA; the middle frames caught what the QA
+  did not (a key across a face, name cards arriving after their footers, a television over a window).
