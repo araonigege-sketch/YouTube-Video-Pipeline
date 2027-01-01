@@ -20,9 +20,9 @@ def up16(c, sh, t0, t1):
     c.tween(i, t0 + .1, 3.6, "rotate(0)", "rotate(-360)", "none")
     a = char(c, sh, 130, 1010, 1.25, FAN_BL, 1, "rest", "smile", t0, t1, 3)
     a.walk(t0, t0 + 1.5, 330)
-    pen(c, sh, tp - .15, "+16%", 1330, 520, 230, MONEY, sfx="scribble")
+    pen(c, sh, tp - .15, "+16%", 1330, 560, 200, MONEY, sfx="scribble")
     printed(c, sh, t0 + .15, "MATCHDAY REVENUE", 1330, 300, 52, "tag")
-    printed(c, sh, tp + .8, "2024–25", 1330, 740, 46, "pill")
+    printed(c, sh, tp + .8, "2024–25", 1330, 800, 46, "pill")
 
 
 # "faster than any other major income stream."

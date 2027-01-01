@@ -220,7 +220,7 @@ def b38(c, sh, t0, t1):
             pass
         if k < 38:
             c.item(sh, rect(-34, -24, 68, 48, MUSTARD, 4, 4) + line(0, -24, 0, 24, WHITE, 3), x, y, 1, t0 + .2 + k * .045, "fade", .1)
-    pen(c, sh, tp - .1, "38%", 1480, 580, 240, INK, sfx="scribble")
+    pen(c, sh, tp - .1, "38%", 1480, 620, 210, INK, sfx="scribble")
     printed(c, sh, t0 + .1, "BROADCASTING", 1480, 350, 52, "tag")
 
 

@@ -70,7 +70,7 @@ def battles(c, sh, t0, t1):
 def wearing(c, sh, t0, t1):
     sky_scene(sh, 860)
     crest_ = C.KITS["wrx"]["crest"]
-    for k, x in enumerate((230, 620, 1010, 1400, 1760)):
+    for k, x in enumerate((210, 570, 930, 1290, 1640)):
         lk = {**(VIEW1 if k == 2 else fan_in(k, WXR, collar=WHITE)), "crest": crest_}
         a = char(c, sh, x, 1000, 1.18, lk, 0, ("rest", "hips", "wave", "rest", "fistup")[k], "smile", t0, t1, k)
         if k not in (2,):

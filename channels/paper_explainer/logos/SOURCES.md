@@ -86,3 +86,9 @@ Added for Football Telly ep. 3 (Bundesliga), 2026-12-17:
 | wsj.svg | https://commons.wikimedia.org/wiki/File:WSJ_Logo.svg |
 | alhilal.svg | https://commons.wikimedia.org/wiki/File:Al_Hilal_SFC_Logo.svg |
 | cbf.svg | Wikimedia, File:Brazilian_Football_Confederation_logo.svg |
+| wrexham.svg | Wikimedia, File:Wrexham A.F.C. Logo.svg |
+| celtic.svg | Wikimedia, File:Celtic FC crest.svg |
+| benfica.svg | Wikimedia, File:SL Benfica logo.svg |
+| ipswich.svg | Wikimedia, File:Ipswich Town.svg |
+| flamengo.svg | Wikimedia, File:Clube de Regatas do Flamengo logo.svg |
+| stuttgart.svg | Wikimedia, File:VfB Stuttgart 1893 Logo.svg (not used yet) |

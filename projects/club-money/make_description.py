@@ -1,6 +1,6 @@
 """Write out/description.md: chapters (from the shot list), music and photo credits (from the records), logo note.
 
-  python projects/super-stadiums/make_description.py
+  python projects/club-money/make_description.py
 """
 import json
 import re
@@ -12,21 +12,26 @@ sys.path.insert(0, str(HERE.parent.parent))
 from channels.paper_explainer.compose import Plan  # noqa: E402
 
 CHAPTERS = [  # (first shot of the chapter, title)
-    ("signed", "The stadium with an NFL pitch under the grass"),
-    ("attract", "A building that earns on 25 days and costs on 365"),
-    ("accounts", "Tottenham: more from everything else than from matches"),
-    ("new_rules", "Why a concert can help pay for a squad"),
-    ("barca24", "Barcelona sells 475 seats that aren’t built yet"),
-    ("how_many", "Not how many people, but which people"),
-    ("unveil", "A 30-year licence to sit down"),
-    ("future", "The timing problem: a very large mortgage"),
-    ("site_photo", "Tottenham and the value of borrowing early"),
-    ("waterfront", "Everton’s expensive wait, Real Madrid’s American partner"),
-    ("assumption", "The Bernabéu goes quiet"),
-    ("surprise", "Even in silence, it more than doubled"),
-    ("not_noise", "Barcelona’s problem: time"),
-    ("no_guarantee", "Who gets the good seats?"),
-    ("affordable", "A balance sheet you have to live inside"),
+    ("doc_tv", "Wrexham, a documentary and a £33.3m turnover"),
+    ("counter", "The simplest sale in football: a ticket"),
+    ("rope", "Same match, ten times the price"),
+    ("top20", "What matchday is really worth"),
+    ("invention", "Selling a match to people who aren’t there"),
+    ("twothings", "How the Premier League shares the money"),
+    ("brent173", "Brentford: four pounds in every five from TV"),
+    ("ucl_", "The Champions League effect"),
+    ("celtic1", "Celtic, with and without Europe"),
+    ("workhard", "Renting out a shirt"),
+    ("layers", "The biggest business of all: sponsors"),
+    ("another", "Football’s favourite myth: shirt sales"),
+    ("kitdeal", "Inside Manchester United’s kit deal"),
+    ("shutter", "Why Barcelona took back its shops"),
+    ("emptyroom", "Selling the players you pay to watch"),
+    ("scouting", "Brighton, Ecuador and a £100m midfielder"),
+    ("catch", "The catch in selling talent"),
+    ("matters", "There is no single model"),
+    ("gardens", "Record revenue, and still a loss"),
+    ("backwrx", "Back to Wrexham: what clubs really sell"),
 ]
 
 
@@ -61,7 +66,8 @@ def main():
     used = {k.split(" ")[0] for k in kit.FRAMING}             # every photo the build cropped and placed
     for name, v in cm.items():
         if v.get("key") in used and (media / f"{v['key']}.jpg").exists():
-            lines.append(f"{name.replace('_', ' ')} — {clean(v['artist'])} ({v['license']}) {v['page']}")
+            name = {"flickr:luz": "Estádio da Luz", "flickr:racecourse": "The Racecourse Ground, Wrexham", "official:neves": "João Neves", "official:caicedo": "Moisés Caicedo"}.get(name, name)
+            lines.append(f"{name.replace('_', ' ').removesuffix('.jpg')} — {clean(v['artist'])} ({v['license']}) {v['page']}")
     off = media / "credits_official.json"     # official club photos: {key: {"name", "credit", "url"}}
     for key, v in (json.loads(off.read_text()) if off.exists() else {}).items():
         if (key in used or key in kit.CREDITS) and (media / f"{key}.jpg").exists():

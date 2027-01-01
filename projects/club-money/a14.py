@@ -161,8 +161,8 @@ def relation(c, sh, t0, t1):
     den(sh, False)
     b, f = sofa(560, 1110, 760)
     sh.add(b)
-    a = char(c, sh, 430, 1110, 1.2, GRAN, 1, "rest", "smile", t0, t1, 3)
-    k_ = char(c, sh, 720, 1110, .9, {**KID, **C.casual(WXR, "#22385E")}, -1, "rest", "grin", t0, t1, 4)
+    a = char(c, sh, 430, 1085, 1.2, GRAN, 1, "rest", "smile", t0, t1, 3)
+    k_ = char(c, sh, 720, 1085, .9, {**KID, **C.casual(WXR, "#22385E")}, -1, "rest", "grin", t0, t1, 4)
     sh.add(f)
     sh.add(rect(1160, 860, 560, 40, DARKWOOD, 5, 8) + rect(1200, 900, 30, 150, DARKWOOD, 5) + rect(1650, 900, 30, 150, DARKWOOD, 5))
     for k, s_ in enumerate((mug(.9), g(cap(1.1)), g(p.football(50), 0, -50))):
