@@ -226,3 +226,10 @@ Update this file whenever the owner gives new standing instructions.
   - **v2 (2026-12-31):** "Under-17" re-read, three cheques reworded, a real photo of Amit Bhatia (supplied by the owner from Bhatia's Instagram). Only the four shots were
     rendered and laid over the finished film frame-exactly; the new sentence filled exactly the old one's time, so nothing else moved. This is the quick way to
     correct a finished film: about 50 minutes instead of over two hours.
+- **Ep. 11, super-stadiums (`projects/super-stadiums`, 2027-01-01).** First episode made under the ep. 10 comments: ten music
+  tracks never used before; cheque with the figure pencilled in the box and the amount in words on the line; companies
+  without a usable logo (Legends Global, Sixth Street) shown as a name on a paper clip; five or six quiet "moment" scenes;
+  new props (hourglass, telescope, dominoes, cake, bucket, stopwatch) instead of repeating old ones; FOOTBALL TELLY over the
+  SUBSCRIBE button in the call to action. Money cards keep the unit lower-case (£15m), via `printed()`. When people leave a
+  scene one by one, place the first to go nearest the exit, so nobody walks across another face: frame QA looks at only two
+  moments per shot, so look at middle frames too.
