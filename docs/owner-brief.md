@@ -245,3 +245,6 @@ Update this file whenever the owner gives new standing instructions.
   clip of Joe saying every club, brand, person and place name the channel has no approved reading for, famous ones included, in its real sentence, and wait for the OK.
   When in doubt, ask. eleven_v4 follows IPA written between slashes in the text (e.g. /ˈædiˌdæs/): steadier than respellings. Check each mention in the final take, not a test line.
   Readings sent for approval: Adidas A /ˈædiˌdæs/ or B /əˈdiːdəs/; Paris Saint-Germain A "Paris /sɑ̃ ʒɛəˈmæn/" or B /paˈʁi sɛ̃ ʒɛʁˈmɛ̃/. The chosen ones go in the channel lexicon.
+  **Owner's choices (2027-01-02): Adidas = "uh-DEE-duss"; Paris Saint-Germain = "Paris san zhuh-MAN"** (both in the channel lexicon, for all films). Same day: João Neves was wrong too
+  ("zhan NEV-ez"): a Portuguese name, João = "zhoo-OW" (nasal), Neves = "NEH-vesh". **Every foreign name is looked up in its own language before Joe reads it** (as already
+  asked with Salah and Sané), and `name_check.py` now stops any build while a name is missing from `names_ok.json`; a name goes in there only after the owner has heard it.

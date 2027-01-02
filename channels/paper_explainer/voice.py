@@ -70,8 +70,13 @@ def words_of(al: dict, off: float, lex: dict | None = None) -> list:
     ch, st = al["characters"], al["character_start_times_seconds"]
     en = al["character_end_times_seconds"]
     out, cur = [], None
+    ipa_on = False                                         # a name written in IPA ("/sɑ̃ ʒɛəˈmæn/") is one word, spaces and all
+    spoken_ipa = [v for v in (lex or {}).values() if v.startswith("/")]
+    text = "".join(ch)
     for i, c in enumerate(ch):
-        if c.isspace():
+        if c == "/" and (ipa_on or any(text.startswith(v, i) for v in spoken_ipa)):
+            ipa_on = not ipa_on
+        if c.isspace() and not ipa_on:
             if cur:
                 out.append(cur)
                 cur = None

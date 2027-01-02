@@ -807,6 +807,9 @@ def compose(P: Path, check_only=False, no_render=False, preview: str | None = No
         sheet(shots(P / "build", ts, 0.5), ts, out, cols=3)
         log(f"preview → {out}")
         return
+    from .name_check import check as names_wait
+    if names_wait(P):                                       # owner, 2027-01-02: no build before every name is approved by ear
+        sys.exit(1)
     mix_audio(P, c, pl, log)
     if no_render:
         return
