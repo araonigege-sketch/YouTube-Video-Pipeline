@@ -240,3 +240,8 @@ Update this file whenever the owner gives new standing instructions.
   and the clubs' official player pages (PSG, Chelsea) worked.
   **Review:** render the end AND middle frame of every shot on contact sheets (about 30 s for the whole film) before the frame QA; the middle frames caught what the QA
   did not (a key across a face, name cards arriving after their footers, a television over a window).
+  **Owner, 2027-01-02: Adidas and Paris Saint-Germain were said wrongly in ep. 12** ("AY-dee-dass", "San JER-mun"). Both came from respellings in
+  vo/lexicon.json ("AH-dee-dass", "San-Zhermann") that were not listened to inside the finished paragraphs. **Standing rule:** before ANY render, send the owner a short
+  clip of Joe saying every club, brand, person and place name the channel has no approved reading for, famous ones included, in its real sentence, and wait for the OK.
+  When in doubt, ask. eleven_v4 follows IPA written between slashes in the text (e.g. /ˈædiˌdæs/): steadier than respellings. Check each mention in the final take, not a test line.
+  Readings sent for approval: Adidas A /ˈædiˌdæs/ or B /əˈdiːdəs/; Paris Saint-Germain A "Paris /sɑ̃ ʒɛəˈmæn/" or B /paˈʁi sɛ̃ ʒɛʁˈmɛ̃/. The chosen ones go in the channel lexicon.
