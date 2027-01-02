@@ -64,11 +64,11 @@ Before we follow Cronus, though, let’s meet the generation everyone forgets. B
 
 Oceanus was the great river the Greeks believed flowed around the edge of the world. He and his sister Tethys had three thousand daughters, the Oceanids, and as many river gods. Imagine the school run. Among those daughters were Styx, goddess of the river of the underworld, and Metis, whose name means cunning. Both will come back.
 
-Hyperion and Theia had the Sun, the Moon and the Dawn: Helios, Selene and Eos. Now, you might have heard that Apollo is the sun god and Artemis is the moon goddess. Later Greeks and Romans did link them that way. But in the older family tree, the Sun and Moon are their own gods, Helios and Selene, and they’re Apollo and Artemis’s cousins.
+Hyperion and Theia had the Sun, the Moon and the Dawn: Helios, Selene and Eos. Now, you might have heard that Apollo is the sun god and Artemis is the moon goddess. Later Greeks and Romans did link them that way. But in the older family tree, the Sun and Moon are their own gods, Helios and Selene, and they’re cousins of Apollo and Artemis’s parents, Zeus and Leto.
 
 Crius married a daughter of the sea, and their sons included Astraeus, who with the Dawn became father of the winds and the stars, and Pallas, who married Styx. Their children were Victory, Rivalry, Power and Force. So Victory, the goddess Nike, is a granddaughter of a Titan.
 
-Coeus and Phoebe had two daughters. Leto, who we’ll meet again very soon. And Asteria, who married Perses, another son of Crius. Their daughter was Hecate, the goddess of crossroads and magic. Hesiod says Zeus honoured Hecate above almost every other god. A powerful goddess, from the older generation, right outside Zeus’s immediate family.
+Coeus and Phoebe had two daughters. Leto, who we’ll meet again very soon. And Asteria, who married Perses, another son of Crius. Their daughter was Hecate, the goddess of crossroads and magic. Hesiod says Zeus honoured Hecate above all others. A powerful goddess, from the older generation, right outside Zeus’s immediate family.
 
 And Iapetus married an Oceanid called Clymene. Their sons included Prometheus, Epimetheus and Atlas. Atlas, by the way, holds up the sky, not the Earth. The image of him carrying a globe comes much later. Prometheus and Epimetheus we’ll save for later, because they matter enormously for us humans.
 
@@ -142,7 +142,7 @@ Or take Hephaestus. In Hesiod, Hera, angry with Zeus, produced Hephaestus withou
 
 Or Eros. In Hesiod, he’s one of the very first beings in the universe. In later art and poetry, he’s a mischievous winged boy, the son of Aphrodite. Same name. Very different place on the tree.
 
-There were even whole rival trees. In 1962, in a tomb near Thessaloniki in northern Greece, archaeologists found the charred remains of a papyrus scroll on top of an old funeral pyre. It’s called the Derveni papyrus. It dates to around 340 BC, making it the oldest known surviving European book. And it’s a commentary on an alternative poem about the birth of the gods, linked to followers of the legendary singer Orpheus, in which Night plays a far bigger role.
+There were even whole rival trees. In 1962, at a tomb near Thessaloniki in northern Greece, archaeologists found the charred remains of a papyrus scroll among the ashes of a funeral pyre. It’s called the Derveni papyrus. It dates to around 340 BC, making it the oldest known surviving European book. And it’s a commentary on an alternative poem about the birth of the gods, linked to followers of the legendary singer Orpheus, in which Night plays a far bigger role.
 
 So one of the oldest books in Europe is, essentially, an argument about the family tree.
 
@@ -246,7 +246,7 @@ And it was at Thetis’s wedding that the trouble began. Eris, the goddess of st
 
 Now look at Helen. In the best-known version, she was Zeus’s daughter, by Leda, though her sister Clytemnestra and her brother Castor were said to be the children of Leda’s mortal husband. Her other brother, Pollux, shared Zeus as her father. The two brothers were known as the Dioscuri. Helen married Menelaus. Clytemnestra married his brother Agamemnon. So the two sisters married into that cursed House of Atreus.
 
-And on the other side of the war? The Trojan royal family goes back to Dardanus, son of Zeus. His descendants run down through a line of kings to Priam, the king of Troy during the war, and to his sons Hector and Paris. Aeneas, one of Troy’s great heroes, was the son of a Trojan prince and Aphrodite herself. And Achilles’ cousin, the giant warrior Ajax, was another grandson of Zeus through Aeacus. Even Odysseus, according to later writers, was a great-grandson of the god Hermes through his mother.
+And on the other side of the war? The Trojan royal family goes back to Dardanus, son of Zeus. His descendants run down through a line of kings to Priam, the king of Troy during the war, and to his sons Hector and Paris. Aeneas, one of Troy’s great heroes, was the son of a Trojan prince and Aphrodite herself. And Achilles’ cousin, the giant warrior Ajax, was another great-grandson of Zeus through Aeacus. Even Odysseus, according to later writers, was a great-grandson of the god Hermes through his mother.
 
 So put it all together. Achilles, Ajax, Agamemnon, Menelaus, Hector, Priam and Helen herself all trace their families back to Zeus. The Trojan War was, among other things, a war between Zeus’s own descendants, over Zeus’s own daughter.
 

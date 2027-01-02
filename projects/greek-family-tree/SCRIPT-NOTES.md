@@ -1,5 +1,7 @@
 # Episode 9: four lines to settle before recording
 
+**Approved by the owner on 2027-01-02. All four are in `script.md`.**
+
 | # | Now | Suggested | Why |
 |---|---|---|---|
 | 1 | "the giant warrior Ajax, was another grandson of Zeus through Aeacus" | "was another **great-grandson** of Zeus through Aeacus" | Error. Zeus, Aeacus, Telamon, Ajax. The tree on screen will show it. |
