@@ -248,3 +248,7 @@ Update this file whenever the owner gives new standing instructions.
   **Owner's choices (2027-01-02): Adidas = "uh-DEE-duss"; Paris Saint-Germain = "Paris san zhuh-MAN"** (both in the channel lexicon, for all films). Same day: João Neves was wrong too
   ("zhan NEV-ez"): a Portuguese name, João = "zhoo-OW" (nasal), Neves = "NEH-vesh". **Every foreign name is looked up in its own language before Joe reads it** (as already
   asked with Salah and Sané), and `name_check.py` now stops any build while a name is missing from `names_ok.json`; a name goes in there only after the owner has heard it.
+  **João Neves: the owner chose the English commentators' reading, "zhwow NEV-iss"** (ep. 12 lexicon, names_ok.json); the film's other foreign names were approved as read.
+  **v2 (2027-01-02), the quick repair:** each approved reading was laid into the old paced part at the old sentence's first sound, and the pause after it took up the
+  difference, so no other word moved; only eight shots changed. Rendered from keyframe to keyframe (600–634.7, 634.7–699.2, 720–763.7 s: 9 minutes) and joined without
+  re-encoding the rest. Compare the built index.html before and after to see which shots changed.
