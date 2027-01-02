@@ -6,6 +6,7 @@ R=Path(__file__).resolve().parents[1]; V={str(v['id']):v for v in json.load(open
 def conf(f): # footage shot at 24 or 25 frames a second: show every real frame once at 30 (a touch slower) instead of repeating every sixth, which stutters
     r=subprocess.run(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=avg_frame_rate','-of','csv=p=0',str(f)],capture_output=True,text=True).stdout.strip().strip(',').split('/'); r=int(r[0])/int(r[1])
     return 'settb=1/30,setpts=N,fps=30,' if r<29 or 45<r<59 else 'fps=30,' # settb first: these files count time in 1/24 or 1/25 s, which rounded N/30 back onto the old beat
+CROP={'parth1':'1600:900:320:0','stars':'1216:684:672:0','parth3':'1440:810:190:0','sounion2':'1632:918:288:60','milky':'1536:864:225:0','bolt1':'1568:882:210:0','bolt2':'1652:929:134:0','bolt3':'1652:929:134:0','bolt4':'1568:882:210:0'} # modern things kept out of the frame: town lights, a pole, scaffolding, visitors
 BAKED=('phone2','icono','chand','clk1') # clips whose repeated frames are baked into the file itself (tools/repeats.py finds them): drop them and renumber
 def drop(o):
     import numpy as np; from PIL import Image
@@ -20,7 +21,7 @@ def one(l):
         if r==0: Path(str(f)+'.p').rename(f)
         else: time.sleep(12)
     o=F/k
-    if not o.exists(): o.mkdir(); subprocess.run(['ffmpeg','-v','error','-ss',s,'-t',d,'-i',str(f),'-vf',conf(f)+'scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080','-q:v','4','-start_number','0',str(o/'%03d.jpg')])
+    if not o.exists(): o.mkdir(); subprocess.run(['ffmpeg','-v','error','-ss',s,'-t',d,'-i',str(f),'-vf',conf(f)+(f'scale=1920:1080:flags=lanczos,crop={CROP[k]},' if k in CROP else '')+'scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080','-q:v','4','-start_number','0',str(o/'%03d.jpg')])
     if k in BAKED: drop(o); drop(o)
     return k,len(list(o.glob('*.jpg')))
 L=[l for l in (R/'tools/clips.tsv').read_text().splitlines() if l.strip()]

@@ -37,6 +37,7 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | Terracotta lekythos (oil flask) | Providence Painter | ca. 480 BCE | The Met 41.162.18 | CC0 | https://www.metmuseum.org/art/collection/search/254185 |
 | Terracotta lekythos (oil flask) | Sappho Painter | ca. 500 BCE | The Met 41.162.29 | CC0 | https://www.metmuseum.org/art/collection/search/254196 |
 | Terracotta amphora (jar) | Taleides | ca. 540–530 BCE | The Met 47.11.5 | CC0 | https://www.metmuseum.org/art/collection/search/254578 |
+| Terracotta Panathenaic prize amphora (jar) | Painter of Boulogne 441 | ca. 520 BCE | The Met 56.171.4 | CC0 | https://www.metmuseum.org/art/collection/search/254862 |
 | Terracotta amphora (jar) | Group E | ca. 540 BCE | The Met 56.171.12 | CC0 | https://www.metmuseum.org/art/collection/search/254870 |
 | Terracotta neck-amphora (jar) | Medea Group | ca. 520 BCE | The Met 56.171.21 | CC0 | https://www.metmuseum.org/art/collection/search/254879 |
 | Terracotta neck-amphora (jar) | Diosphos Painter | ca. 500 BCE | The Met 56.171.26 | CC0 | https://www.metmuseum.org/art/collection/search/254884 |
@@ -166,14 +167,14 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | bolt2 | Tom Fisk | https://www.pexels.com/video/lightning-strikes-over-the-ocean-at-night-18851812/ |
 | bolt3 | Tom Fisk | https://www.pexels.com/video/lightning-strikes-over-the-ocean-at-night-18851812/ |
 | bolt4 | Stefano Barbieri | https://www.pexels.com/video/lightnings-on-sky-13205825/ |
-| bull | suellen baker | https://www.pexels.com/video/a-black-bull-bellowing-by-a-fence-9437580/ |
+| bull | Ertugrul KUM | https://www.pexels.com/video/close-up-of-a-black-bull-in-nature-37979205/ |
 | cave1 | Florian Delée | https://www.pexels.com/video/the-entrance-to-a-cave-with-water-in-it-17360919/ |
 | cave2 | Sergey Guk | https://www.pexels.com/video/explore-the-majestic-prohodna-cave-in-bulgaria-32818784/ |
 | cave3 | Sergey Guk | https://www.pexels.com/video/majestic-cave-entrance-with-lush-foliage-30575173/ |
 | cloud1 | CESAR A RAMIREZ VALLEJO TRAPHITHO | https://www.pexels.com/video/time-lapse-video-of-clouds-4787839/ |
 | cloud2 | CESAR A RAMIREZ VALLEJO TRAPHITHO | https://www.pexels.com/video/timelapse-footage-of-cloudy-sky-4999901/ |
 | cloud3 | Dmitry Marchenkov | https://www.pexels.com/video/timelapse-of-cloudy-sky-and-sun-shining-11783695/ |
-| crete | Mike Kw | https://www.pexels.com/video/aerial-view-of-crete-s-stunning-coastline-41741000/ |
+| crete | Frank Litschel | https://www.pexels.com/video/scenic-rocky-coastline-of-crete-greece-29081059/ |
 | dawn | James Cheney | https://www.pexels.com/video/time-lapse-of-sunrise-over-the-ocean-6289176/ |
 | eagle | Ton Souza | https://www.pexels.com/video/bird-flying-freely-4438485/ |
 | ember | Dylan Omed | https://www.pexels.com/video/a-burning-charcoal-2339304/ |
@@ -212,7 +213,7 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | rocks | Tima Miroshnichenko | https://www.pexels.com/video/rockslides-on-the-mountain-cliffside-6010498/ |
 | seadark | Kelly | https://www.pexels.com/video/aerial-footage-of-open-sea-6749362/ |
 | sheep | Erhan Anbar | https://www.pexels.com/video/flock-of-sheep-grazing-on-a-foggy-hillside-32332404/ |
-| sheep2 | Marian Croitoru | https://www.pexels.com/video/flock-of-sheep-resting-at-the-mountains-5768302/ |
+| sheep2 | Cezar Bulat | https://www.pexels.com/video/sheep-grazing-on-green-grass-10981924/ |
 | snake1 | KoolShooters | https://www.pexels.com/video/close-up-of-a-crawling-snake-8986527/ |
 | sounion | Kelly | https://www.pexels.com/video/temple-of-poseidon-at-sunset-aerial-view-37903237/ |
 | sounion2 | Kelly | https://www.pexels.com/video/aerial-view-of-temple-of-poseidon-at-twilight-37903254/ |
@@ -230,7 +231,6 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | wavetop | Ivan A | https://www.pexels.com/video/top-view-of-waves-crashing-on-a-rocky-shore-11835633/ |
 | wheat1 | Nastya Gorskaya | https://www.pexels.com/video/crops-waving-on-wind-on-field-11355346/ |
 | wheat2 | Melih Akkus | https://www.pexels.com/video/golden-wheat-field-swaying-in-the-breeze-30511075/ |
-| zither | Daniela Tocan | https://www.pexels.com/video/close-up-video-of-a-zither-9039652/ |
 
 ## Music (Kevin MacLeod, incompetech.com, CC BY 4.0)
 
