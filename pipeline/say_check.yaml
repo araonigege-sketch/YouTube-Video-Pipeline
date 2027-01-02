@@ -1,0 +1,28 @@
+# Words that are easy to mispronounce: how they must sound, and the wrong readings to listen for (ARPABET sounds; several separated by " / ").
+# `python -m pipeline.say_check <project>` listens to every one of them in the finished narration. Add a word whenever one is reported or looks risky.
+quay:        {right: K IY, wrong: K W EY / K W AY}
+quays:       {right: K IY Z, wrong: K W EY Z / K W AY Z}
+quayside:    {right: K IY S AY D, wrong: K W EY S AY D}
+cay:         {right: K IY / K EY, wrong: K AY / S EY}
+buoy:        {right: B UW IY / B OY, wrong: B Y UW OY / B AW IY}
+buoys:       {right: B UW IY Z / B OY Z, wrong: B Y UW OY Z / B AW IY Z}
+gunwale:     {right: G AH N AH L, wrong: G AH N W EY L}
+forecastle:  {right: F OW K S AH L, wrong: F AO R K AE S AH L}
+boatswain:   {right: B OW S AH N, wrong: B OW T S W EY N}
+draught:     {right: D R AE F T / D R AA F T, wrong: D R AO T / D R AO G T}
+draughts:    {right: D R AE F T S / D R AA F T S, wrong: D R AO T S}
+berth:       {right: B ER TH, wrong: B IH R TH / B EH R TH}
+lien:        {right: L IY N / L IY AH N, wrong: L AY N / L AY AH N}
+tonnage:     {right: T AH N IH JH, wrong: T OW N IH JH / T AA N EY JH}
+demurrage:   {right: D IH M ER IH JH / D AH M ER IH JH / D AH M IY R IH JH, wrong: D EH M Y UH R EY JH / D IY M Y UH R AA ZH}
+victuals:    {right: V IH T AH L Z, wrong: V IH K CH UW AH L Z}
+dinghy:      {right: D IH NG IY / D IH NG G IY, wrong: D IH N JH IY}
+bow:         {right: B AW, wrong: B OW}
+archipelago: {right: AA R K AH P EH L AH G OW, wrong: AA R CH IH P EH L AH G OW}
+maersk:      {right: M EH R S K / M ER S K, wrong: M AA R S K / M EY AH R S K}
+thames:      {right: T EH M Z, wrong: TH EY M Z / T EY M Z}
+piraeus:     {right: P AY R IY AH S / P IH R EY AH S, wrong: P IH R AW S}
+felixstowe:  {right: F IY L IH K S T OW, wrong: F IY L IH K S T AW}
+qingdao:     {right: CH IH NG D AW, wrong: K W IH NG D AW / K IH NG D AW}
+houthi:      {right: HH UW TH IY, wrong: HH AW TH IY}
+djibouti:    {right: JH IH B UW T IY, wrong: D IH JH IH B UW T IY / JH IH B AW T IY}

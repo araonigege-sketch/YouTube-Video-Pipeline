@@ -24,8 +24,12 @@ instructions, channels and decisions from earlier sessions. The owner's standard
   The check also covers how it sounds to a first-time viewer (owner, 2027-01-01; ep15's bare "Okay, Joe, but that sounds damning." read like a mistake):
   when Joe voices the viewer's doubt, the line must be introduced and hold the whole question ("Now, you might be wondering, 'Okay, Joe, how could …?' Well, …").
   Flag any aside where it is unclear who is speaking, and list words the voice may mispronounce.
-- **Pronunciation** (viewer comment, 2027-01-01: "quay" read "kway" in ep14; it is "key"): `pipeline/say.yaml` respells words for the voice in every
-  episode. Add each reported word there. Checked and fine without help: draught, buoy, boatswain, bow, forecastle, lien.
+- **Pronunciation** (owner, 2027-01-02: viewers roasted "quay" read as "kway" in ep14; it must not happen again). Three steps, every episode:
+  1. Before recording: `python -m pipeline.say_check <project> --script` lists the risky and the unusual words. Look up how each unusual one (names,
+     ports, companies, foreign words, acronyms) is said; respell any the voice may miss in `pipeline/say.yaml` and add its sounds to `pipeline/say_check.yaml`.
+  2. Recording runs the sound check by itself (`pipeline/say_check.py`): every risky word is matched against its right and wrong reading, and a wrong one
+     stops the step. It finds ep14's four bad "quay"s and passes the good one. One good take proves nothing: the voice varies from take to take.
+  3. Never build the edit on a voice that has not passed. Add every word a viewer or the owner reports to both files.
 - **Definition cards in every By Design With Joe episode** (owner, 2027-01-01): 3–4 maritime terms on the cream dictionary page (`page: define`); rules in its STYLE.md, enforced by `--check`.
 - **By Design With Joe render flow** (`pipeline/fastrender.py`, `pipeline/deliver.py`; the browser draws only the graphics, footage is never re-rendered,
   every shot is cached, so a fix costs only its own shot):

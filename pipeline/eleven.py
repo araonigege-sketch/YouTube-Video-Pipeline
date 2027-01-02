@@ -192,3 +192,7 @@ if __name__ == "__main__":
           redo={int(x) for x in a.redo.split(",") if x}, settings=tv.get("settings"), say=tv.get("say"), provider=tv.get("provider", "elevenlabs"))
     if a.verify:
         verify(P)
+    from pipeline import say_check                           # always: viewers noticed "quay" read as "kway" in ep14
+    print("pronunciation, by sound:")
+    if say_check.check(P):
+        raise SystemExit("fix the words above before building on this voice: respell them in pipeline/say.yaml, or --redo their paragraph")

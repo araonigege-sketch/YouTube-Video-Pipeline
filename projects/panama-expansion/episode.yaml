@@ -2,6 +2,6 @@ title: "Why the Panama Canal’s Expansion Was Terribly Designed"
 hashtags: ["#panamacanal", "#shipping", "#engineering"]
 channel: by_design_with_joe
 script_doc: https://docs.google.com/document/d/1np1t57JR18p43ZErlAobPb4w68bzbugG9jGeI32fQSY
-tts: {voice: XA3P1cj7XJexe6Zq0ATX, voice_name: "Dan - Friendly, Relaxed & Real", model: eleven_v4}
+tts: {voice: XA3P1cj7XJexe6Zq0ATX, voice_name: "Dan - Friendly, Relaxed & Real", model: eleven_v4, say: {draught: draught}}   # its two "draught" takes are right: keep them
 voice:
   - {file: vo/vo.wav, text: vo/vo.txt}
