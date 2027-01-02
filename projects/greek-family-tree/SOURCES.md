@@ -82,7 +82,6 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | Priest-King or Deity |  | c. 1600 BCE | Cleveland Museum of Art 1971.45 | CC0 | https://clevelandart.org/art/1971.45 |
 | Dish depicting the Trojan Horse |  | mid-16th century | The Met 59.23.2 | CC0 | https://www.metmuseum.org/art/collection/search/202259 |
 | Vessel terminating in the forepart of a stag |  | ca. 14th–13th century BCE | The Met 1989.281.10 | CC0 | https://www.metmuseum.org/art/collection/search/327399 |
-| Cuneiform tablet: fragment of the Weidner God List |  | ca. late 1st millennium BCE | The Met 86.11.357 | CC0 | https://www.metmuseum.org/art/collection/search/321981 |
 | Bronze bust of Jupiter |  | late 1st century BCE–1st century CE | The Met 17.230.2 | CC0 | https://www.metmuseum.org/art/collection/search/250540 |
 | Jupiter (from the Tarocchi, series A:  Firmaments of the Universe, #46) | Master of the E-Series Tarocchi (Italian, active 1460s) | before 1467 | Cleveland Museum of Art 1924.432.46 | CC0 | https://clevelandart.org/art/1924.432.46 |
 | View of Karnak Temple, Hypostyle Hall | Wilhelm Hammerschmidt (German, 1869) | c. 1880s-90s | Cleveland Museum of Art 2019.102 | CC0 | https://clevelandart.org/art/2019.102 |
@@ -151,6 +150,7 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | Herakles, Kerberos and Eurystheus, Louvre E701 | Eagle Painter | Public domain | https://commons.wikimedia.org/wiki/File:Herakles_Kerberos_Eurystheus_Louvre_E701.jpg |
 | Achilles and Ajax playing, amphora by Exekias, Vatican | Daderot | Public domain | https://commons.wikimedia.org/wiki/File:Achilles_and_Ajax_playing_dice,_detail,_Attic_black-figured_amphora,_signed_by_Exekias_as_both_painter_and_potter,_540-530_BC,_inv._16757_-_Museo_Gregoriano_Etrusco_-_Vatican_Museums_-_DSC01051.jpg |
 | Valley of the Muses, Mount Helicon | MGVH | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:ValleyOfMuses2.jpg |
+| Hittite version of the Egyptian-Hittite peace treaty (Treaty of Kadesh), Istanbul Archaeology Museum | Carole Raddato | CC BY-SA 2.0 | https://www.flickr.com/photos/carolemage/30160512382/ |
 | Oedipus and the Sphinx, kylix, Vatican | Gary Todd | Public domain | https://commons.wikimedia.org/wiki/File:Attic_red-figured_ceramic_Kylix_depicting_Oedipus_listening_to_the_riddle_of_the_Theban_Sphinx%3B_attributed_to_Oedipus_Painter_or_to_Douris%3B_from_Vulci,_c._500-450_BC_(48465623472).jpg |
 | Hesiod, Theogony, Venice, Gr. 464 | manuscript | Public domain | https://commons.wikimedia.org/wiki/File:Hesiod,_Theogony,_Venice,_Gr._464.jpg |
 | Zeus fighting Typhon, hydria, Munich 596 | ArchaiOptix | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Group_of_the_Inscribed_Amphorai_-_horsemen_-_Atalante_wrestling_Peleus_-_Zeus_fighting_Typhon_-_animal_frieze_-_M%C3%BCnchen_AS_596_-_16.jpg |

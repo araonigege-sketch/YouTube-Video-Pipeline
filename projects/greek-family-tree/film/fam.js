@@ -9,7 +9,7 @@ const blend=(A,B,v)=>{const d=Math.hypot(B.x-A.x,(B.y-A.y)*1.5),far=Math.max(0,d
 // keys: [[time, place, how long the move takes],...]; the first place holds from the start
 const path=(t,ks)=>{let c=ks[0][1];for(const[t0,to,d=1.2]of ks.slice(1)){const v=ease(pr(t,t0,t0+d));if(v>0)c=blend(c,to,v)}return c};
 // a set that grows: 'a b c' or [['a b',time],['c',time2]]
-const grow=(q,t)=>{if(!q)return null;if(typeof q=='string')return new Set(ids(q));const s=new Set;for(const[i,t0]of q)if(t>=(t0??-1))ids(i).forEach(x=>s.add(x));return s};
+const grow=(q,t)=>{if(!q)return null;const s=new Map;if(typeof q=='string'){ids(q).forEach(x=>s.set(x,1));return s}for(const[i,t0]of q){const e=t0==null?1:ease(cl((t-t0+.04)/.32));if(e>0)ids(i).forEach(x=>s.set(x,Math.max(e,s.get(x)||0)))}return s};
 const shadowText=(s,x,y,px,a,o={})=>{if(a<=0)return;X.save();X.globalAlpha=a;X.font=`${px}px ${o.f||'CorB'}`;X.textAlign='center';X.textBaseline='middle';X.lineJoin='round';X.strokeStyle='rgba(10,7,6,.94)';X.lineWidth=px*.30;X.strokeText(s,x,y);X.fillStyle=o.c||'#f0cf95';X.fillText(s,x,y);X.restore()};
 // a role written under a name, in screen pixels so that it is always readable
 const role=(x,y,w,s,a,c)=>{const[u,v]=V.at(x,y),px=Math.max(50,Math.min(66,1920/w*.235));if(window.NLOG&&a>0)window.NLOG.push(["·"+s,u,v+px*.5,-1]);shadowText(s,u,v,px,a,{c})};

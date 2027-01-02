@@ -34,6 +34,6 @@ Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution
 
 PICTURES AND MAPS
 Pictures: public domain and open-access (CC0) works from The Metropolitan Museum of Art and the Cleveland Museum of Art, cropped, tinted and animated.
-Wikimedia Commons pictures needing credit: Derveni Papyrus, fragments on display in the Archaeological Museum of Thessaloniki, Gts-tg (CC BY-SA 4.0); The Derveni Papyrus, Fkitselis (CC BY-SA 3.0); The François Vase (Kleitias), Florence, ArchaiOptix (CC BY-SA 4.0); Valley of the Muses, Mount Helicon, MGVH (CC BY-SA 4.0); Zeus fighting Typhon, hydria, Munich 596, ArchaiOptix (CC BY-SA 4.0).
+Pictures needing credit: Derveni Papyrus, fragments on display in the Archaeological Museum of Thessaloniki, Gts-tg (CC BY-SA 4.0); The Derveni Papyrus, Fkitselis (CC BY-SA 3.0); The François Vase (Kleitias), Florence, ArchaiOptix (CC BY-SA 4.0); Valley of the Muses, Mount Helicon, MGVH (CC BY-SA 4.0); Hittite version of the Egyptian-Hittite peace treaty (Treaty of Kadesh), Istanbul Archaeology Museum, Carole Raddato (CC BY-SA 2.0); Zeus fighting Typhon, hydria, Munich 596, ArchaiOptix (CC BY-SA 4.0).
 Footage: Pexels. Maps: Sentinel-2 cloudless 2016 by EOX (contains modified Copernicus Sentinel data 2016), CC BY 4.0; elevation from AWS Terrain Tiles.
 No AI-generated pictures, video or music are used.

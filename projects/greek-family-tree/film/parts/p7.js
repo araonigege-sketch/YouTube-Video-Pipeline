@@ -41,7 +41,7 @@ S('in which Night',()=>B([['nyx',0,3.0,-9,{r:1.35,hot:1,mw:4,role:['the first po
 S('So one of the oldest',()=>A('derv1','.5,.80,1.5 .55,.78,1.9'),.12);
 S('an argument about',()=>T({cam:[[w('an argument'),{x:0,y:2.5,w:9}],[w('an argument'),{x:0,y:3.2,w:14},2.4]]}),.12);
 S('And the story may',()=>LD('eur',[[0,28.8,38.6,3.4,-3,50],[1,28.9,38.6,3.0,3,47]],{ex:2.6,labs:[['HITTITE EMPIRE',34.6,40.0,0,56,'u'],['GREECE',22.9,38.5,0,56,'l']],routes:[[[[34.6,40.0],[31.5,40.4],[28.2,39.8],[25.2,39.0],[22.9,38.5]],'#d79b3c']]}),.12);
-S('preserve a myth',()=>Q('htab','.5,.5,1.16 .5,.5,.96',{txt:[lb('preserve a myth',w('In it, a sky',-.1),'The Song of Kumarbi','A Hittite myth on clay')]}),.12);
+S('preserve a myth',()=>Q('kadt','.5,.5,1.22 .5,.5,1.04',{txt:[lb('preserve a myth',w('In it, a sky',-.1),'The Song of Kumarbi','Kept on Hittite tablets like this')]}),.12);
 const HT=(o)=>B([['uranus',-2.9,o.y||2.9,-9,{r:.70,name:'SKY GOD',mw:2.5,...o.a}],['cronus',0,o.y||2.9,o.t1??-9,{r:.70,name:'KUMARBI',mw:2.5,...o.b}],['hades',2.9,o.y||2.9,o.t2??-9,{r:.70,name:'STORM GOD',k:'m3',mw:2.5,...o.c}]],[['c','uranus','cronus',o.l1??-9],['c','cronus','hades',o.l2??-9]],{cam:{x:0,y:3.0,w:10.2}});
 S('In it, a sky god',()=>HT({t1:w('by his successor',-.2),l1:w('is overthrown',0),t2:99,l2:99,a:{dim:t=>E(t,w('by his',0),w('by his',.7))*.9}}),.12);
 S('who bites off',()=>Q('hgod','.5,.25,.50 .5,.22,.34'),.12);
