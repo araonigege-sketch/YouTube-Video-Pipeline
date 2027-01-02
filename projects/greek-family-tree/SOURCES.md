@@ -51,7 +51,6 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | The Abduction of Helen | Jean Mignon | 1535–55 | The Met 32.92.6 | CC0 | https://www.metmuseum.org/art/collection/search/336826 |
 | The Abduction of Helen from a set of The Story of Troy | Bernard Salomon | ca. 1625 | The Met 1979.282 | CC0 | https://www.metmuseum.org/art/collection/search/229601 |
 | Achilles about to kill Hector, Pallas Athena between them | Giovanni Maria Benzoni | 19th century | The Met 99.9d | CC0 | https://www.metmuseum.org/art/collection/search/209060 |
-| Group of fifteen terracotta comic actors |  | late 5th–early 4th century BCE | The Met 13.225.13–.14, .16–.28 | CC0 | https://www.metmuseum.org/art/collection/search/844483 |
 | Plate 26: Actaeon Killed by His Dogs (Actaeon a proprÿs canibus discerpitur), from Ovid's 'Metamorphoses' | Antonio Tempesta | 1606 | The Met 51.501.3877 | CC0 | https://www.metmuseum.org/art/collection/search/401144 |
 | Tetradrachm: Head of Young Herakles, r., with Lion Skin (obverse) |  | 336–323 BCE | Cleveland Museum of Art 1941.294.a | CC0 | https://clevelandart.org/art/1941.294.a |
 | Head of Alexander the Great |  | c. 300–200 BCE | Cleveland Museum of Art 1927.209 | CC0 | https://clevelandart.org/art/1927.209 |
@@ -110,7 +109,6 @@ Pictures were cropped, tinted, relit and animated. Pictures under a CC BY-SA lic
 | The God's Father, Prophet of Amun in Karnak, Ankhpakhered, son of Nesmin and Tadisetdiankh |  | 380–300 BCE | The Met 08.202.1 | CC0 | https://www.metmuseum.org/art/collection/search/551996 |
 | The Chariot of Apollo | Odilon Redon | 1905–16 | The Met 27.29 | CC0 | https://www.metmuseum.org/art/collection/search/437380 |
 | Rhea Outwitting Saturn | Edme Bouchardon | 18th century | The Met 2003.145 | CC0 | https://www.metmuseum.org/art/collection/search/359646 |
-| Saturn (from the Tarocchi, series A:  Firmaments of the Universe, #47) | Master of the E-Series Tarocchi (Italian, active 1460s) | before 1467 | Cleveland Museum of Art 1924.432.47 | CC0 | https://clevelandart.org/art/1924.432.47 |
 | Saturn | Sir Nicolas Dorigny | 1695 | The Met 66.747.109 | CC0 | https://www.metmuseum.org/art/collection/search/821716 |
 | The Trojan Women Setting Fire to Their Fleet | Claude Lorrain (Claude Gellée) | ca. 1643 | The Met 55.119 | CC0 | https://www.metmuseum.org/art/collection/search/435908 |
 | Marble stele (grave marker) of Phainippe |  | ca. 400–390 BCE | The Met 53.11.7 | CC0 | https://www.metmuseum.org/art/collection/search/254780 |

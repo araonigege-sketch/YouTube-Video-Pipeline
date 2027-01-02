@@ -27,7 +27,7 @@ S('There is no official',()=>T({v:()=>0,use:'blank',cam:[[w('There is no'),{x:4,
 S('The Greeks had no',()=>Q('homer','.5,.44,.9 .5,.55,.72'),.12);
 S('and no central church',()=>CV('parth1'),.12);
 S('Different poets',()=>Q('kithd','.5,.42,.46 .5,.38,.34'),.12);
-S('playwrights and',()=>A('actors','.5,.3,1.02 .5,.62,1.14'),.10);
+S('playwrights and',()=>Q('philos','.5,.43,.76 .5,.41,.66'),.10);
 S('cities told',()=>CV('sounion'),.12);
 S("So we'll follow",()=>Q('musar','.5,.52,.62 .60,.47,.44'),.12);
 S('and point out the big',()=>B([['aphrodite',0,4.3,-9,{r:.62,hot:1}],['uranus',-2.3,1.7,w('point out',-.2),{r:.54}],['zeus',2.3,1.7,w('point out',.1),{r:.54}]],[['d','uranus','aphrodite',w('big disagreements',-.3),{dash:1}],['d','zeus','aphrodite',w('big disagreements',.05),{dash:1}]]),.12);
