@@ -1,0 +1,13 @@
+vo/*.wav
+vo/*.mp3
+audio/
+build/
+renders/
+film/fig/
+film/art/
+film/img
+film/clip
+film/lib
+film/fonts/*
+!film/fonts/cormorant*
+!film/fonts/cinzel-deco*

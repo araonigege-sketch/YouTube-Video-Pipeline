@@ -47,21 +47,21 @@ screen, 1–6 words (quotes a little longer), never over a face, bottom captions
    (`doc()` in `projects/oldest-religion/film/parts/p2.js`, `tools/undoc.py`). Blur pictures on the page that belong to someone else.
 No burned-in subtitles; supply an .srt for YouTube captions instead. Never repeat the narration word for word.
 
-## Narration (owner's rules, 2026-12-24)
-- **Always ElevenLabs `eleven_v4`** (never turbo or another version), voice "Olumide", stability 0.45. The script's words are never changed;
-  direction goes in square-bracket tags, one per paragraph plus a few at turns. Avoid a bare `[clear]`: V4 clears its throat.
-  **Never direct it to whisper**: no `hushed`, `quiet`, `leaning in`, `gentle` (the owner rejected them); write `full clear voice`. Check with
-  `tools/voice_check.py` and `tools/sent_check.py`. Join takes only between sentences and in true silence, then run `tools/joins.sh`.
+## Narration (owner's rules, 2026-12-24; direction dropped 2027-01-02)
+- **Always ElevenLabs `eleven_v4`** (never turbo or another version), voice "Olumide". The script's words are never changed.
+- **No direction at all, from episode 9 on.** Owner: "the narrator is too excitable and tends to laugh a lot ... let it just generate the scripts on
+  ElevenLabs V4 without guiding how it says it ... We can only guide regarding how to say names correctly." No square-bracket tags of any kind
+  (episode 8 carried 160 of them, many "amused", "playful", "bright"). Only a name or foreign word may be respelt or put in IPA so it is said correctly.
+- The checks stay, as checks: if a passage comes out whispered, laughing, or with a wrong word, record that passage again (new seed); never add a direction.
 - **Check every word** before building: `tools/check_vo.py` (Scribe vs script, stray sounds, gaps), then read back the joined file.
-- **Yoruba words are written as they must sound.** Tag the paragraph `native Yoruba speaker, Yoruba words with their true Yoruba tones`; score
+- **Yoruba words are written as they must sound.** (No tag since 2027-01-02: spelling and IPA only.) Score
   tones with `tools/yoscore.py` (accent = high, grave = low, unmarked = mid). If a word still slips into English melody, write it in IPA with tone
   and stress marks between slashes, e.g. `/bàbàˈláwō/`, in a short take of the whole sentence. ElevenLabs' own timings can be seconds off
   in IPA takes: `tools/assemble.py` uses Scribe's timings, stops on a mismatch, and joins only in silences. Transcribe the finished file end to end.
 - V4 costs about 0.44 credits per character (a 24-minute script ≈ 12,000 including tags).
 
-- **Whispered lines come from soft directions.** In episode 2 the tag `leaning in` made the line at 3:10 a whisper, and `reflective`/`thoughtful` alone
-  sank others. Add `full clear voice` to every soft tag, then run `tools/whisper_scan.py` on the finished narration: it flags sentences that are
-  quieter or breathier than their neighbours. To replace single sentences without moving anything else: `tools/fix_takes.py` → `fix_pick.py` → `fix_apply.py`.
+- **Whispered lines** in episodes 2 to 8 came from soft directions. Still run `tools/whisper_scan.py` on the finished narration: it flags sentences that are
+  quieter or breathier than their neighbours. To replace single sentences without moving anything else: `tools/fix_takes.py` -> `fix_pick.py` -> `fix_apply.py`.
 
 ## Music
 - Policy: `docs/music.md`. Kevin MacLeod, one track per mood section, 3–4 s crossfades, credit line in the description.
