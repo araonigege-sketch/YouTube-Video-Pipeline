@@ -32,7 +32,8 @@ S('The Trojan royal family',()=>T({at:'zeus dardanus',hot:'zeus dardanus',lit:'z
 S('His descendants run',()=>T({at:'dardanus priam hector paris aeneas',on:[['priam',w('to Priam',-.1)],['hector',w('sons Hector',0)],['paris',w('and Paris',0)]],hot:'dardanus priam hector paris',lit:'dardanus priam hector paris'}),.12);
 S("Aeneas, one of Troy's",()=>Q('aene','.5,.54,.54 .5,.48,.36'),.12);
 S('was the son of a',()=>T({at:'aphrodite aeneas dardanus',on:[['aeneas',w('was the son',-.1)]],hot:'aphrodite aeneas',lit:'aphrodite aeneas dardanus',link:[['aphrodite','aeneas',w('and Aphrodite herself',-.1),{bow:.6}]]}),.12);
-S("And Achilles' cousin",()=>T({at:'zeus aeacus telamon peleus ajax achilles',on:[['telamon ajax',w('warrior Ajax',-.2)]],hot:'aeacus telamon ajax',lit:'zeus aeacus telamon peleus ajax achilles'}),.12);
+S("And Achilles' cousin",()=>A('exekd','.50,.50,1.22 .50,.52,1.42'),.12);
+S('was another great-grandson of Zeus',()=>T({at:'zeus aeacus telamon peleus ajax achilles',on:[['telamon ajax',w('was another great-grandson of Zeus',.1)]],hot:'aeacus telamon ajax',lit:'zeus aeacus telamon peleus ajax achilles'}),.12);
 S('Even Odysseus',()=>A('penel','.5,.5,1.05 .55,.42,1.3'),.12);
 S('was a great-grandson',()=>T({at:'hermes odysseus',on:[['odysseus',w('was a great-grandson',-.1)]],hot:'hermes odysseus',lit:'maia hermes odysseus'}),.10);
 S('So put it all',()=>T({cam:[[w('So put it'),{x:0,y:4,w:14}],[w('So put it'),{x:.4,y:4.7,w:13.2},6]],lit:[['zeus',0],['achilles',w('Achilles, Ajax',0)],['ajax',w('Ajax',0)],['agamemnon',w('Agamemnon, Menelaus',0)],['menelaus',w('Menelaus, Hector',0)],['hector',w('Hector, Priam',0)],['priam',w('Priam and',0)],['helen',w('and Helen herself',0)],['aeacus peleus telamon tantalus pelops atreus dardanus',w('trace their',-.1)]],hot:[['zeus',0],['achilles',w('Achilles, Ajax',0)],['ajax',w('Ajax',0)],['agamemnon',w('Agamemnon, Menelaus',0)],['menelaus',w('Menelaus, Hector',0)],['hector',w('Hector, Priam',0)],['priam',w('Priam and',0)],['helen',w('and Helen herself',0)],['aeacus peleus telamon tantalus pelops atreus dardanus',w('trace their',-.1)]]}),.12);
@@ -43,6 +44,6 @@ S('When Sarpedon is about',()=>Q('pridth','.5,.50,.54 .5,.46,.38'),.12);
 S('Zeus considers saving',()=>Q('sarp','.57,.40,.44 .57,.36,.32'),.12);
 S('sends a rain of blood',()=>CV('rain',{tint:'#ff3a22',ta:.62}),.12);
 S('The family tree that',()=>T({cam:[[w('The family tree that'),{x:-15,y:2,w:8}],[w('The family tree that',.2),{x:-7,y:3.6,w:17},2.4]]}),.12);
-S('ends in grief',()=>A('hefun','.45,.5,1.05 .5,.45,1.4'),.12);
+S('ends in grief',()=>A('hefun','.52,.35,1.5 .60,.35,1.8'),.12);
 S("among the king of",()=>T({at:'zeus sarpedon helen aeacus',hot:'zeus',lit:'zeus sarpedon helen aeacus minos'}),.12);
 };

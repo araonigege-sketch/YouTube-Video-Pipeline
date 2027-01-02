@@ -7,7 +7,7 @@ S('It means something closer',()=>CV('cave1'),.12);
 S('Empty space, before',()=>CV('stars2'),.12);
 const ROW=(o)=>B([['chaos',-3.3,2.2,-9,{r:.62}],['gaia',-1.1,2.2,w('came Gaia',.1),{r:.62,hot:o.h==1?1:0,role:['the Earth',w('the Earth')]}],['tartarus',1.1,2.2,w('Tartarus',0),{r:.62,hot:o.h==2?1:0,role:['the pit below',w('dark pit',0)]}],['eros',3.3,2.2,w('And Eros',.1),{r:.62,hot:o.h==3?1:0,role:['desire',w('desire',0)]}]],[],{cam:{x:0,y:2.5,w:9.6}});
 S('Then, Hesiod says',()=>ROW({h:1}),.12);
-S('a dark pit far',()=>CV('cave3',{z:[1.02,1.22]}),.15);
+S('pit far beneath',()=>CV('cave3',{z:[1.02,1.22]}),.15);
 S('And Eros, desire',()=>Q('eroshd','.5,.46,.98 .5,.40,.66'),.12);
 S('Notice he',()=>{const r=.62,n=w("doesn't say",.1),x=w('simply came',-.1);return B([['chaos',0,1.35,-9,{r,hot:1}],['gaia',-2.4,3.9,-9,{r}],['tartarus',0,3.9,-9,{r}],['eros',2.4,3.9,-9,{r}]],[['d','chaos','gaia',n,{dash:1,hot:0}],['d','chaos','tartarus',n+.1,{dash:1,hot:0}],['d','chaos','eros',n+.2,{dash:1,hot:0}]],{cam:{x:0,y:2.95,w:9.2},paint:(g,t)=>{const v=E(t,x-.5,x+.1);if(v>0){V.line(g,[[-.5,2.95],[.5,2.35]],v,{c:'#d23a1e',w:.10,r:0})}}})},.12);
 S('They simply came into',()=>T({on:[['gaia tartarus eros',w('They simply',.2),.3]],cam:[[w('They simply'),{x:-11,y:3.2,w:15}],[w('They simply'),{x:-8,y:3.4,w:20},3]]}),.12);

@@ -41,11 +41,11 @@ S('He swallowed Metis',()=>{const g=w('swallowed Metis',-.05);return B([['metis'
 S('That baby came out',()=>{const g=w('Through his head',0);return B([['athena',0,1.15,g,{r:.78,hot:1,mw:3,at:'r',pos:t=>{const v=ease(pr(t,g,g+1));return[0,mix(3.3,1.15,v),mix(.2,1,v)]}}],['zeus',0,3.9,-9,{r:1.0,mw:3}]],[],{cam:{x:.3,y:3.0,w:10.4}})},.12);
 S('born fully grown',()=>Q('athm','.5,.48,.84 .5,.38,.52'),.12);
 S('Next came Themis',()=>wed('themis',"his aunt",w('came Themis',-.2),w("Zeus's aunt",-.1),[['seasons',w('the Seasons',-.1)],['fates',w('the Fates',-.1)]]),.12);
-S('Then Eurynome',()=>wed('eurynome','his cousin',w('Eurynome',-.1),w('another Oceanid',.1),[['graces',w('another Oceanid',.9)]]),.12);
+S('Then Eurynome',()=>wed('eurynome','his cousin',w('Eurynome',-.1),w('another Oceanid',.1),[['graces',w('another Oceanid',.15)]]),.12);
 S('mother of the three',()=>A('dance','.75,.35,1.5 .70,.32,1.8'),.12);
 S('Then his sister Demeter',()=>wed('demeter','his sister',w('sister Demeter',0),w('sister Demeter',.3),[['persephone',w('Persephone',-.2)]]),.12);
-S('Then Mnemosyne',()=>wed('mnemosyne','his aunt',w('Mnemosyne',-.1),w('Another aunt',0),[['muses',w('Another aunt',.8)]]),.12);
-S('Their daughters were the nine',()=>Q('musard','.40,.50,.66 .44,.47,.46'),.12);
+S('Then Mnemosyne',()=>wed('mnemosyne','his aunt',w('Mnemosyne',-.1),w('Another aunt',0),[['muses',w('Another aunt',.45)]]),.12);
+S('were the nine',()=>Q('musard','.40,.50,.66 .44,.47,.46'),.12);
 S('Then Leto, daughter',()=>wed('leto','his cousin',w('Then Leto',0),w('his cousin',-.1),[]),.12);
 S('She gave birth to the',()=>Q('letod','.5,.49,.56 .5,.45,.40'),.12);
 S('whom Hesiod calls',()=>T({at:'zeus hera leto apollo artemis',on:[['athena graces seasons fates persephone muses apollo artemis',w('whom Hesiod',.1),.12]],hot:'zeus leto apollo artemis',lit:'zeus leto apollo artemis'}),.12);

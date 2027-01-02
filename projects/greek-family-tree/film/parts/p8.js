@@ -35,7 +35,7 @@ S('Eventually, a deal',()=>Q('kratd','.44,.47,.52 .42,.44,.38'),.12);
 S('Because Persephone has',()=>CV('pome'),.12);
 S('she must spend',()=>{const a=w('a third of',0),b=w('the remaining',.1);return B([['persephone',0,3.15,-9,{r:.80,hot:1,mw:1.5}]],[],{cam:{x:0,y:3.15,w:9.0},under:(g,t)=>year(g,0,3.15,2.15,t,a,b),over:t=>{}})},.12);
 S('with her mother above',()=>CV('wheat2'),.10);
-S('In other words, a family',()=>B([['hades',-2.6,2.8,w('her two brothers',0),{r:.74}],['demeter',0,2.8,-9,{r:.74,hot:1}],['zeus',2.6,2.8,w('her two brothers',.2),{r:.74}]],[['h','demeter','hades',w('her two brothers',.1),{dash:0,hot:0}],['h','demeter','zeus',w('her two brothers',.3),{hot:0}]].map(q=>(q[0]='c',q)),{cam:{x:0,y:2.9,w:9.6}}),.12);
+S('In other words, a family',()=>B([['hades',-2.6,2.8,w('her two brothers',-.25),{r:.74}],['demeter',0,2.8,-9,{r:.74,hot:1}],['zeus',2.6,2.8,w('her two brothers',-.05),{r:.74}]],[['h','demeter','hades',w('her two brothers',-.15),{dash:0,hot:0}],['h','demeter','zeus',w('her two brothers',.05),{hot:0}]].map(q=>(q[0]='c',q)),{cam:{x:0,y:2.9,w:9.6}}),.12);
 S('becomes the reason',()=>CV('straw',{from:60}),.12);
 S("And Greeks didn't just",()=>Q('trip','.52,.37,.42 .52,.33,.30'),.12);
 S('At Eleusis, near',()=>LD('aeg',[[0,23.5,38.0,1.5,-6,52],[1,23.6,38.0,1.15,3,48]],{ex:2.6,labs:[['ELEUSIS',23.54,38.04,0,64,'l'],['ATHENS',23.73,37.97,0,54,'r']],routes:[[[[23.73,37.97],[23.66,38.01],[23.54,38.04]],'#d79b3c']]}),.12);

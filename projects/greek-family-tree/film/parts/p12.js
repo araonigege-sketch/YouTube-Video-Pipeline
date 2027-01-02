@@ -16,9 +16,9 @@ S("Another daughter's son",()=>T({at:'autonoe actaeon agave polydorus',on:[['act
 S('was turned into a stag',()=>CV('stag2'),.10);
 S('and killed by his own',()=>A('actpl','.45,.62,1.15 .5,.66,1.5'),.10);
 S("And Cadmus's son, Polydorus",()=>T({at:'cadmus polydorus oedipus actaeon',on:[['oedipus',w('of Oedipus',-.1)]],hot:'cadmus polydorus oedipus',lit:'cadmus polydorus oedipus'}),.12);
-S('The man who was told',()=>A('oedco','.42,.42,1.05 .44,.48,1.5'),.12);
+S('The man who was told',()=>Q('oedsp','.5,.51,.96 .5,.53,.56'),.12);
 S('tried desperately to',()=>Q('sphst','.46,.43,.80 .46,.38,.56'),.12);
-S('and did both',()=>A('oedco','.43,.46,1.8 .43,.45,2.1'),.10);
+S('and did both',()=>A('oedco','.42,.42,1.15 .44,.47,1.6'),.10);
 S('His children included',()=>T({at:'oedipus antigone polydorus',on:[['antigone',w('included Antigone',-.1)]],hot:'oedipus antigone',lit:'polydorus oedipus antigone'}),.12);
 S('whose own story ends',()=>A('antig','.5,.45,1.05 .55,.40,1.35'),.12);
 const SF=(z)=>{const P=[['uranus',-3.1,w('through Uranus',0)],['cronus',-1.03,w('Cronus and',-.1)],['zeus',1.03,w('and Zeus',0)],['oedipus',3.1,w('now playing',0)]];return B(P.map(([i,x,t0])=>[i,x,2.9,i=='oedipus'?t0:w('The same fear',-.1),{r:.66,mw:1.9,hot:t=>E(t,t0,t0+.3)}]),[['c','uranus','cronus',w('Cronus and',-.1)],['c','cronus','zeus',w('and Zeus',0)],['c','zeus','oedipus',w('now playing',0)]],{cam:z?{x:0,y:2.9,w:10.2}:{x:0,y:2.9,w:8.6},paint:(g,t)=>{const v=E(t,w('A father warned'),w('A father warned',.5))*(1-E(t,w('The same fear',-.15),w('The same fear',.05)));if(v<=0)return;const n=[['“One day your son',0],['will overthrow you.”',1]];n.forEach(([s,i])=>{g.save();g.globalAlpha=v;g.translate(0,2.55+i*.72);g.scale(.0060,.0060);g.textAlign='center';g.textBaseline='middle';g.font='italic 100px CorB';g.fillStyle='#f0cf95';g.fillText(s,0,0);g.restore()})}})};

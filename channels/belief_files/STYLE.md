@@ -241,3 +241,12 @@ Status: **approved by the owner for episode 7 onwards** (2026-12-29); episode 6 
 3. **Maps: nothing of the earlier progress is lost.** Both ends, both names and the whole route stay on screen for the whole shot; frame as close as that allows; `node tools/maps.mjs` must say ok. Raised lettering may be added but never at the cost of this.
 4. **Complicated subjects need one constant map of where we are.** Episode 9: the family vase (`film/vase.js`, `film/tree.js`): each person has one fixed place, generations run downwards, a double line is a couple, the branch being told is lit and all others step back,
    and the picture returns to the whole vase between chapters. Silhouettes stand for people with no genuine ancient portrait; a real ancient figure is only used for the person the museum names.
+
+## Lessons from episode 9 (`projects/greek-family-tree`, the family vase)
+- **One object carries the whole story.** The family is painted round one vase (`film/tree.js` places, `film/vase.js` the pot, `film/fam.js` the shots `T` on the vase and `B` for a small group). Each person has one fixed place; the told branch is lit, the rest dimmed; every chapter ends by pulling back to the whole. Use this whenever a script has many people, peoples or books to keep apart.
+- **Two shots in a row on the same object are one camera journey** (0.75 to 1.5 s, only the light changes), never a dissolve. Anything else is a clean cut (`film/film.js`).
+- Faces come from real ancient pieces, and only for a person the museum names. Everyone else is a plain silhouette.
+- `tools/names.mjs` finds names cut by the frame, `tools/maps.mjs` checks that maps arrive and hold, and the events in `build/shots.json` show names that go up less than a second before the cut. Run all three before the render.
+- **Check every museum picture's real title before labelling it** (`tools/mpmeta.py`, then list title beside line). A Babylonian god list nearly went out as the "Song of Kumarbi".
+- **Look at the owner's Drive folder again just before the render, and turn every page of the listing.** The first look showed 5 of 31 files. The connector refuses files over 10 MB: ask for copies under 10 MB.
+- `tools/render.mjs` loads the film when a piece starts. Edit parts while it renders, then stop only the running pieces that hold the old shots: `render.sh` starts them again by itself.

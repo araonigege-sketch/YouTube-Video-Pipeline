@@ -10,7 +10,7 @@ S('made a great sickle',()=>T({v:()=>0,use:'sickle',cam:[[w('made a great'),{x:0
 S('brave enough',()=>B([...'oceanus coeus crius hyperion iapetus'.split(' ').map((i,n)=>[i,(n-2)*1.9,2.2,-9,{r:.58,dim:t=>E(t,w('to use it',-.2)+n*.12,w('to use it',.3)+n*.12)}]),['cronus',0,4.35,-9,{r:.58}]],[],{cam:{x:0,y:3.35,w:10.6}}),.12);
 S('Only one volunteered',()=>B([...'oceanus coeus crius hyperion iapetus'.split(' ').map((i,n)=>[i,(n-2)*1.9,1.9,-9,{r:.50,dim:1}]),['cronus',0,4.1,-9,{r:.95,hot:1,mw:3,role:['the youngest son',w('The youngest',0)]}]],[],{cam:[[w('Only one'),{x:0,y:3.3,w:10.4}],[w('Only one',.3),{x:0,y:3.95,w:7.9},2.2]]}),.12);
 S('That night, when',()=>CV('moon'),.15);
-S('Cronus sprang out',()=>A('saturn','.5,.72,1.5 .48,.66,1.9'),.12);
+S('Cronus sprang out',()=>A('saturn','.585,.70,2.0 .575,.67,2.3'),.12);
 S('castrated him with',()=>T({v:()=>0,use:'sickle2',cam:[[w('castrated'),{x:0,y:3.2,w:6.4}],[w('castrated'),{x:.2,y:3.3,w:5.6},2]],paint:(g,t)=>{const s=ease(pr(t,w('castrated',-.05),w('castrated',.38)));sickle(g,mix(-2.2,.5,s),mix(2.2,3.5,s),1.25,1,mix(-1.1,.35,s),E(t,w('castrated',.25),w('castrated',.6)))}}),.12);
 S("and flung what",()=>CV('seadark'),.12);
 S('And that one act',()=>T({cam:[[w('And that one'),{x:0,y:1.8,w:7}],[w('And that one'),WHOLE(2),2.4]],hot:'uranus'}),.12);
