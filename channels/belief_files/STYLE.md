@@ -233,3 +233,11 @@ Status: **approved by the owner for episode 7 onwards** (2026-12-29); episode 6 
 7. Old photographs and prints have a paper edge. `tools/borders.py` reads the check stills and lists pictures whose border comes into view as the camera moves: run it with the still checks, before rendering.
 8. A light that changes (a dimmed icon, a plate that lights up) eases over about a third of a second. A change in one frame reads as a flicker.
 9. Marker lines never run through words. When a caption is wider than its marker, the lines open and leave the words clear (`tapes` in `film/cal.js`).
+
+## Look from episode 9 (owner, 2027-01-02, after the look test)
+1. **Scripture and other quotations stay exactly as in episode 8.** The purple vellum of the look test is not used for quotations. Only the overall look is being raised.
+2. **Lower-left labels start at the left margin** (`LX=48` in `film/kit.js`), flush, with **no gold line**. The old x=132 left room for the line and looked indented. Term in lit gold leaf (`type.low`), meaning in ivory beneath.
+   Every other label rule stays (bottom about 94% down, 620 px, vital context only).
+3. **Maps: nothing of the earlier progress is lost.** Both ends, both names and the whole route stay on screen for the whole shot; frame as close as that allows; `node tools/maps.mjs` must say ok. Raised lettering may be added but never at the cost of this.
+4. **Complicated subjects need one constant map of where we are.** Episode 9: the family vase (`film/vase.js`, `film/tree.js`): each person has one fixed place, generations run downwards, a double line is a couple, the branch being told is lit and all others step back,
+   and the picture returns to the whole vase between chapters. Silhouettes stand for people with no genuine ancient portrait; a real ancient figure is only used for the person the museum names.
