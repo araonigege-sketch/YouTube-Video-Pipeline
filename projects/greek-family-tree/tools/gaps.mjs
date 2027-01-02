@@ -1,0 +1,6 @@
+// gaps.mjs [worker of] : names on the vase that stand on one line almost touching (gap under 45% of the letter height) or overlap; only names in the frame
+import{createRequire}from'module';const{chromium}=createRequire('/')('playwright');const[,,wi=0,wn=1]=process.argv;const b=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']}),p=await b.newPage();await p.goto('http://localhost:8388/index.html?s=.1');await p.evaluate(()=>window.READY);
+const S=await p.evaluate(()=>window.shots().map(s=>({a:s.a,b:s.b,part:s.part,at:s.at})));let n=0;
+for(const s of S.filter((_,i)=>i%wn==wi)){const seen={};const r=await p.evaluate(async t=>{window.BLOG=[];await window.at(t);const L=window.BLOG;window.BLOG=null;return L.map(q=>[...q,...window.VASE.at(q[1],q[2])])},s.b-.25);n++;
+for(let i=0;i<r.length;i++)for(let j=i+1;j<r.length;j++){const A=r[i],B=r[j];if(A[5]>=.5||B[5]>=.5||A[0]==B[0])continue;const h=Math.min(A[4],B[4]),on=q=>q[6]>0&&q[6]<1920&&q[7]>0&&q[7]<1080;if(!on(A)&&!on(B))continue;if(Math.abs(A[2]-B[2])>h*.75)continue;const gap=Math.abs(A[1]-B[1])-A[3]-B[3];if(gap<h*.45)seen[A[0]+'|'+B[0]]=+(gap/h).toFixed(2)}
+if(Object.keys(seen).length)console.log(s.part,s.a.toFixed(1),s.at,JSON.stringify(seen))}console.log('shots',n);await b.close();
