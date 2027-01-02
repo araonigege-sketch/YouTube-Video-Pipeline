@@ -1,0 +1,39 @@
+r_hitt	Hittite
+r_hittg	Hittite god storm
+r_cune	cuneiform tablet
+r_wood	Egyptian priest statue wood
+r_karn	Karnak temple photograph
+r_thebe	Thebes Egypt statue seated row
+r_alex	Alexander the Great Herakles coin
+r_alexh	Alexander the Great head marble
+r_mino	Minoan bull
+r_minos	Crete Minoan gold
+r_eleu	Eleusis relief Demeter
+r_papy	Greek papyrus
+r_cerb	Cerberus
+r_hydra	Hercules Hydra print
+r_gery	Geryon
+r_diosc	Dioscuri
+r_leda	Helen Paris abduction
+r_judg	Judgment of Paris
+r_thet	Thetis Peleus wedding
+r_tant	Tantalus
+r_pent	Pentheus maenad
+r_acta	Actaeon
+r_cadm	Cadmus dragon
+r_dani	Danae
+r_gian	Giants battle gods gigantomachy
+r_styx	Styx Charon underworld
+r_selen	Selene Endymion sarcophagus
+r_helio	Helios sun god chariot
+r_eros	Eros statue bronze sleeping
+r_sleep	Sleep and Death
+r_icar	Callimachus Homer teaching poet lyre
+r_symp	symposium vase reciting lyre
+r_wedd	Greek wedding vase procession
+r_grave	Greek family grave stele
+r_argo	Argonauts Jason ship
+r_noah	Flood deluge print
+r_aten	Athena birth head of Zeus
+r_plato	Plato bust
+r_shee	shepherd landscape classical painting

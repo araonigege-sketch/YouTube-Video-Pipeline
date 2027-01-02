@@ -1,0 +1,35 @@
+// The sickle, the Furies, the Giants and Aphrodite; Cronus is king
+import{vk,ready}from'../vk.js';export{ready};
+export default k=>{const{S,w,we,T,B,TURN,WHOLE,OBJ,fit,Q,A,CV,RB,LD,people,lb,E,V,pr,ease,mix,soft}=vk(k);
+// the sickle, painted in clay on the black vase. v = drawn so far, red = blood on the blade
+const sickle=(g,x,y,s,v,rot=0,red=0)=>{if(v<=0)return;g.save();g.translate(x,y);g.rotate(rot);g.scale(s,s);g.globalAlpha=Math.min(1,v*3);g.beginPath();g.rect(-1.3,-1.4,2.6*v,2.8);g.clip();g.beginPath();g.moveTo(-.95,.62);g.lineTo(-.58,.40);g.bezierCurveTo(-.95,-.95,.45,-1.30,1.05,-.30);g.bezierCurveTo(.45,-.92,-.42,-.70,-.34,.27);g.lineTo(-.30,.24);g.closePath();g.fillStyle='#dfe3e6';g.fill();g.lineWidth=.03;g.strokeStyle='#0b0808';g.stroke();g.beginPath();g.moveTo(-.98,.78);g.lineTo(-.28,.36);g.lineWidth=.15;g.lineCap='round';g.strokeStyle='#d9772f';g.stroke();if(red>0){g.globalAlpha=red;g.beginPath();g.moveTo(1.05,-.30);g.bezierCurveTo(.60,-.76,.20,-.84,-.05,-.74);g.bezierCurveTo(.2,-1.0,.72,-.86,1.05,-.30);g.fillStyle='#b3261a';g.fill()}g.restore()};
+S(null,()=>T({at:'gaia uranus cronus rhea',min:6.5,hot:'uranus',lit:'gaia uranus cronus rhea'}));
+S('As each one was born',()=>{const t0=w('pushed them'),go=(x,i)=>t=>{const v=ease(pr(t,t0+i*.28,t0+i*.28+.7));return[mix(x,0,v),mix(4.35,2.35,v),1-.98*v*v]};return B([...['oceanus','hyperion','themis','rhea','crius','cronus'].map((i,n)=>[i,(n-2.5)*1.5,4.35,w('As each one',-.3)+n*.16,{r:.46,pos:go((n-2.5)*1.5,n)}]),['gaia',0,2.35,-9,{r:.95,hot:1,mw:3}]],[],{cam:{x:0,y:3.15,w:10.4}})},.12);
+S('Gaia, in agony',()=>CV('lava'),.12);
+S('made a great sickle',()=>T({v:()=>0,use:'sickle',cam:[[w('made a great'),{x:0,y:3.3,w:6.6}],[w('made a great'),{x:0,y:3.2,w:5.8},3]],paint:(g,t)=>sickle(g,0,3.3,1.25,E(t,w('great sickle',-.3),w('great sickle',.7)))}),.12);
+S('brave enough',()=>B([...'oceanus coeus crius hyperion iapetus'.split(' ').map((i,n)=>[i,(n-2)*1.9,2.2,-9,{r:.58,dim:t=>E(t,w('to use it',-.2)+n*.12,w('to use it',.3)+n*.12)}]),['cronus',0,4.35,-9,{r:.58}]],[],{cam:{x:0,y:3.35,w:10.6}}),.12);
+S('Only one volunteered',()=>B([...'oceanus coeus crius hyperion iapetus'.split(' ').map((i,n)=>[i,(n-2)*1.9,1.9,-9,{r:.50,dim:1}]),['cronus',0,4.1,-9,{r:.95,hot:1,mw:3,role:['the youngest son',w('The youngest',0)]}]],[],{cam:[[w('Only one'),{x:0,y:3.3,w:10.4}],[w('Only one',.3),{x:0,y:3.95,w:7.9},2.2]]}),.12);
+S('That night, when',()=>CV('moon'),.15);
+S('Cronus sprang out',()=>A('saturn','.5,.72,1.5 .48,.66,1.9'),.12);
+S('castrated him with',()=>T({v:()=>0,use:'sickle2',cam:[[w('castrated'),{x:0,y:3.2,w:6.4}],[w('castrated'),{x:.2,y:3.3,w:5.6},2]],paint:(g,t)=>{const s=ease(pr(t,w('castrated',-.05),w('castrated',.38)));sickle(g,mix(-2.2,.5,s),mix(2.2,3.5,s),1.25,1,mix(-1.1,.35,s),E(t,w('castrated',.25),w('castrated',.6)))}}),.12);
+S("and flung what",()=>CV('seadark'),.12);
+S('And that one act',()=>T({cam:[[w('And that one'),{x:0,y:1.8,w:7}],[w('And that one'),WHOLE(2),2.4]],hot:'uranus'}),.12);
+S("Where the sky god's",()=>CV('rain2',{tint:'#ff5a3a',ta:.55}),.12);
+S('Gaia gave birth',()=>T({at:'uranus furies giants',on:[['furies',w('the Furies',0)],['giants',w('and to the Giants',.1)]],hot:'uranus furies giants',role:{furies:['vengeance',w('vengeance',-.2)]}}),.12);
+S('And by the way',()=>{const x=w('completely different groups'),y=w('completely different wars');return B([['giants',-2.3,2.9,-9,{r:.86,hot:1,mw:3,role:['children of the blood',x-.5]}],['cronus',2.3,2.9,-9,{r:.86,name:'TITANS',mw:3,role:['children of Earth and Sky',x]}]],[],{cam:{x:0,y:3.25,w:9.4},paint:(g,t)=>V.line(g,[[0,1.5],[0,4.9]],E(t,x-.3,x+.5),{c:'#d23a1e',w:.05,r:0})})},.12);
+S('Meanwhile, where',()=>CV('foam'),.12);
+S('foam gathered',()=>CV('foam2'),.12);
+S('out of the foam rose',()=>T({at:'uranus aphrodite',min:5,on:[['aphrodite',w('rose Aphrodite',-.1)]],hot:'uranus aphrodite'}),.12);
+S('the goddess of love',()=>B([['aphrodite',0,2.9,-9,{r:1.25,hot:1,mw:4,role:['goddess of love',w('the goddess of love',.1)]}]],[],{cam:{x:0,y:3.2,w:8.9}}),.12);
+S('their word for foam',()=>T({v:()=>0,use:'aphros',cam:[[w('their word'),{x:0,y:3.3,w:7.2}],[w('their word'),{x:0,y:3.3,w:6.6},3]],paint:(g,t)=>{[['ΑΦΡΟΣ',2.6,'foam',w('word for foam',-.2)],['ΑΦΡΟΔΙΤΗ',4.0,'Aphrodite',w('aphros',-.2)]].forEach(([s,y,m,t0],j)=>{const v=E(t,t0,t0+.6);if(v<=0)return;g.save();g.globalAlpha=v;g.translate(-2.5,y);g.scale(.0092,.0092);g.textBaseline='middle';g.font='100px Cz,CorB';g.letterSpacing='8px';g.fillStyle='#ffcf6a';const a=s.slice(0,4),b=s.slice(4);g.fillText(a,0,0);const wa=g.measureText(a).width;g.fillStyle='#d9772f';g.fillText(b,wa,0);g.restore()})}}),.12);
+const TK=(n,hot)=>['uranus cronus','cronus zeus'].slice(0,n);
+S("So that's the first",()=>B([['uranus',-2.1,2.9,-9,{r:.86,mw:3,dim:t=>E(t,w('overthrown',.1),w('overthrown',.8))}],['cronus',2.1,2.9,-9,{r:.86,mw:3,hot:1,role:['king',w('becomes king',0)]}]],[['c','uranus','cronus',w('first takeover',-.1)]],{cam:{x:0,y:3.0,w:9.4},txt:[lb('So that\'s the first',w('Cronus becomes',.9),'The first takeover')]}),.12);
+S('Quick note on his name',()=>A('sattar','.55,.26,1.0 .55,.22,1.3'),.12);
+S('is not the same as',()=>A('saturn','.5,.28,1.02 .5,.25,1.25'),.12);
+S('They sound alike',()=>T({v:()=>0,use:'names',cam:[[w('They sound'),{x:0,y:3.3,w:7.6}],[w('They sound'),{x:0,y:3.3,w:7.0},5]],paint:(g,t)=>{[['ΚΡΟΝΟΣ','Cronus, the Titan',2.55,w('They sound',-.1),'#ffcf6a'],['ΧΡΟΝΟΣ','Chronos, time',4.05,w('They sound',.35),'#c9874f']].forEach(([s,m,y,t0,c])=>{const v=E(t,t0,t0+.6);if(v<=0)return;g.save();g.globalAlpha=v;g.translate(0,y);g.scale(.0094,.0094);g.textAlign='center';g.textBaseline='middle';g.font='100px Cz,CorB';g.letterSpacing='8px';g.fillStyle=c;g.fillText(s,0,0);g.font='46px CorB';g.letterSpacing='1px';g.fillStyle='#f0cf95';g.fillText(m,0,78);g.restore()})}}),.12);
+S('But in Hesiod, Cronus',()=>T({at:'gaia uranus cronus rhea',min:5.6,hot:'gaia uranus cronus',lit:'gaia uranus cronus'}),.12);
+S('And Cronus had a problem',()=>CV('cloud1'),.12);
+S('His parents warned',()=>{const x=w('one of his own',0);return B([['gaia',-1.5,1.35,-9,{r:.56}],['uranus',1.5,1.35,-9,{r:.56}],['cronus',0,3.0,-9,{r:.66,hot:1}],['zeus',0,5.0,x+.2,{r:.60,name:'?',k:'void',s:0,mw:1}]],[['h','gaia','uranus',-9,{hot:0}],['d','gaia+uranus','cronus',-9,{hot:0}],['d','cronus','zeus',x,{dash:1}]],{cam:{x:0,y:3.35,w:11}})},.12);
+S("just as he'd",()=>CV('bolt2',{from:26}),.12);
+S('Hold that thought',()=>TURN({x:0,y:2,w:9},{x:-2,y:2.4,w:13},{})(w('Hold that'),we('entire family')+.4),.12);
+};

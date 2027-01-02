@@ -1,0 +1,43 @@
+w_hesiod	Hesiod Monnus mosaic Trier
+w_helicon	Valley of the Muses Mount Helicon
+w_derveni	Derveni papyrus
+w_derkrat	Derveni krater
+w_kumarbi	Hittite cuneiform tablet Hattusa Istanbul museum
+w_yazili	Yazilikaya Hittite gods relief
+w_eleusis	Eleusis archaeological site Telesterion
+w_plouton	Ploutonion Eleusis cave
+w_ninnion	Ninnion Tablet Eleusis
+w_proserp	Rossetti Proserpine painting
+w_leighp	Return of Persephone Leighton
+w_waterc	Waterhouse Circe Offering the Cup to Odysseus
+w_waterp	Waterhouse Pandora
+w_medea	Evelyn De Morgan Medea
+w_helen	Evelyn De Morgan Helen of Troy
+w_fates	Strudwick A Golden Thread
+w_night	Evelyn De Morgan Night and Sleep
+w_cronrel	Rhea Cronus stone relief Capitoline
+w_perga	Pergamon altar Zeus Athena giants frieze
+w_franc	François Vase Florence
+w_exek	Exekias Achilles Ajax Vatican
+w_laoco	Troy Hisarlik walls ruins
+w_thebes	Cadmea Thebes Greece ruins
+w_miletus	Miletus theatre ruins
+w_dictae	Dikteon cave Psychro Crete
+w_idaean	Ideon cave Crete
+w_typhon	Zeus Typhon Chalcidian hydria Munich
+w_phanes	Phanes relief Modena
+w_hecate	Hecate Chiaramonti triple statue
+w_cerber	Heracles Cerberus Eurystheus Caeretan hydria
+w_europa	Europa bull mosaic
+w_knossos	Knossos bull leaping fresco
+w_herod	Herodotus bust
+w_linearb	Linear B tablet
+w_homer	Homer bust British Museum
+w_theog	Theogony Hesiod manuscript
+w_venetus	Venetus A Iliad manuscript
+w_parth	Parthenon frieze gods Poseidon Apollo Artemis
+w_amphi	Amphitrite Poseidon mosaic Cirta Louvre
+w_oceanu	Oceanus mosaic Zeugma Tethys
+w_io	Io Hermes Argus vase
+w_danaid	Danaids Waterhouse
+w_ion	Erechtheion Athens caryatids

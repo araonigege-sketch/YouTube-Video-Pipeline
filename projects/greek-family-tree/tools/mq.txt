@@ -1,0 +1,36 @@
+q_zeus	Zeus Jupiter painting
+q_prom	Prometheus
+q_pand	Pandora
+q_orph	Orpheus
+q_pers	Persephone Proserpina
+q_medea	Medea
+q_circe	Circe
+q_oedi	Oedipus
+q_anti	Antigone
+q_troy	Trojan War
+q_achi	Achilles
+q_hect	Hector Andromache
+q_hele	Helen of Troy
+q_iphi	Iphigenia
+q_aria	Ariadne
+q_mino	Minotaur Theseus
+q_muse	Muses
+q_fate	Three Fates
+q_atla	Atlas
+q_satu	Saturn
+q_nept	Neptune
+q_hera	Hercules
+q_pega	Pegasus Bellerophon
+q_icar	Hesiod
+q_home	Homer
+q_ulys	Ulysses Polyphemus
+q_nigh	Night and sleep allegory Greek
+q_demi	Demeter Ceres
+q_cent	gods of Olympus
+q_apul	Greek vase Apulian krater
+q_black	Greek black-figure amphora Herakles
+q_sphx	Sphinx Greek
+q_trag	Greek tragedy actor mask
+q_aene	Aeneas
+q_phae	Phaedra
+q_flood	Deucalion

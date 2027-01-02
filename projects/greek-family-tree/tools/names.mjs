@@ -1,0 +1,5 @@
+// names.mjs [worker of] : every lit name on the vase, checked at four moments of each shot: is the name or its role cut by the frame?
+import{createRequire}from'module';const{chromium}=createRequire('/')('playwright');const[,,wi=0,wn=1]=process.argv;const b=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']}),p=await b.newPage();await p.goto('http://localhost:8388/index.html?s=.2');await p.evaluate(()=>window.READY);
+const S=await p.evaluate(()=>window.shots().map(s=>({a:s.a,b:s.b,part:s.part,at:s.at,k:s.kind,u:s.use}))),out=[];
+for(const s of S.filter((_,i)=>i%wn==wi)){const seen={};for(const f of[.45,.93]){const r=await p.evaluate(async t=>{window.NLOG=[];await window.at(t);const L=window.NLOG;window.NLOG=null;const V=window.VASE;return L.map(n=>n[3]==-1?[n[0],n[1],n[2],1,0]:[n[0],...V.at(n[1],n[2]),n[5],n[6]])},Math.min(s.b-.2,s.a+(s.b-s.a)*f));for(const[n,x,y,h,d]of r)if(d<.5&&h&&(y>1076||y<8||x<50||x>1870))seen[n]=[Math.round(x),Math.round(y),f]}
+if(Object.keys(seen).length)console.log(s.part,s.a.toFixed(1),s.at,JSON.stringify(seen))}await b.close();

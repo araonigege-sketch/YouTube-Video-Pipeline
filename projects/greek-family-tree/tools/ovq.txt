@@ -1,0 +1,25 @@
+o_helicon	Mount Helicon Greece
+o_eleusis	Eleusis sanctuary ruins
+o_troy	Troy walls archaeological site Hisarlik
+o_thebes	Thebes Greece Cadmea Mycenaean
+o_hattusa	Hattusa
+o_yazili	Yazilikaya relief gods
+o_hittab	Hittite cuneiform tablet
+o_knossos	Knossos palace
+o_minfres	Knossos fresco
+o_dictae	Psychro cave Crete Dikteon
+o_delphi	Delphi temple ruins
+o_derveni	Derveni krater Thessaloniki
+o_francois	Francois vase Florence
+o_perga	Pergamon altar frieze gods giants
+o_hesiod	Hesiod
+o_homer	Homer bust marble
+o_herod	Herodotus bust
+o_miletus	Miletus ruins
+o_europa	Europa and the bull mosaic
+o_poseido	Poseidon Amphitrite mosaic
+o_epid	Epidaurus theatre
+o_sparta	Leonidas statue Sparta
+o_alexa	Alexander mosaic Pompeii
+o_mycen	Mycenae Lion Gate
+o_luxor	Karnak priest statue wood Egyptian museum

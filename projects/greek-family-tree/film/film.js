@@ -15,16 +15,20 @@ const K={THREE,X,R,W,H,out,SC,FPS,cl,mix,ease,soft,pr,E,outc,back,win,rnd,nz,key
 let DUR=1;const norm=s=>s.toLowerCase().replace(/[’‘]/g,"'").normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9' ]+/g,' ').replace(/\s+/g,' ').trim();
 const ALL=[];let kit,LAST=new Set,vig,grain,keep;
 async function loadParts(){const D=await(await fetch('words.json')).json();DUR=D.dur;
- for(let n=1;n<=1;n++){let mod;try{mod=await import(`./parts/p${n}.js`)}catch(e){if(/Failed to fetch/.test(e.message)){console.log('no part '+n);continue}throw e}
+ for(const n of (Q.get('p')?Q.get('p').split(',').map(Number):[...Array(14).keys()].map(i=>i+1))){let mod;try{mod=await import(`./parts/p${n}.js`)}catch(e){if(/Failed to fetch/.test(e.message)){console.log('no part '+n);continue}throw e}
   const Wd=D.parts[n-1].map(w=>[norm(w[0]),w[1],w[2]]),toks=[];Wd.forEach((w,i)=>w[0].split(' ').filter(Boolean).forEach(x=>toks.push([x,i])));let cur=0;const list=[],bare=x=>x.replace(/'s?$/,'');
   const memo={},find=(p,from)=>memo[p+from]??(memo[p+from]=find0(p,from)),find0=(p,from)=>{const q=norm(p).split(' ');for(let i=from;i<=toks.length-q.length;i++){let k=0;while(k<q.length&&bare(toks[i+k][0])==bare(q[k]))k++;if(k==q.length)return i}console.error(`part ${n}: “${p}” not found after “${toks.slice(from,from+8).map(x=>x[0]).join(' ')}”`);return from};
   const w=(p,d=0)=>Wd[toks[find(p,cur)][1]][1]+d,we=(p,d=0)=>{const i=find(p,cur)+norm(p).split(' ').length-1;return Wd[toks[i][1]][2]+d};
-  const T0=n==1?0:D.parts[n-1][0][1]-.35,T1=n<1?D.parts[n][0][1]-.35:DUR;
+  const T0=n==1?0:D.parts[n-1][0][1]-.35,T1=n<14?D.parts[n][0][1]-.35:DUR;
   const S=(p,mk,lead=.12)=>{let a;if(p==null)a=T0;else if(typeof p=='number')a=p;else{const c=find(p,cur);cur=c;a=Wd[toks[c][1]][1]-lead}list.push({a,mk,at:p??'(start)'})};
   mod.default({S,w,we,...kit,K});await mod.ready?.();cur=0;
-  list.forEach((s,i)=>{const a=s.a,b=(i+1<list.length?list[i+1].a+XF:T1+(n<1?XF:.05));if(b<=a+XF+.5)console.error(`part ${n}: “${s.at}” too short ${(b-a).toFixed(2)}`);
-   cur=typeof s.at=='string'&&s.at[0]!='('?find(s.at,cur):cur;const cc=cur,o=s.mk(a,b);if(!o||!o.f){console.error(`part ${n}: “${s.at}” gives no shot`);return}ALL.push({a,b,f:t=>{cur=cc;o.f(t,a,b)},need:t=>[...(o.need||[]),...(o.dyn?o.dyn(t,a,b):[])],done:o.done?.(a,b),use:o.use?[].concat(o.use):[],free:o.free,text:o.text,tx:o.tx,kind:o.kind||'x',part:n,at:s.at})})}
+  list.forEach((s,i)=>{const a=s.a,b=(i+1<list.length?list[i+1].a+XF:T1+(n<14?XF:.05));if(b<=a+XF+.5)console.error(`part ${n}: “${s.at}” too short ${(b-a).toFixed(2)}`);
+   cur=typeof s.at=='string'&&s.at[0]!='('?find(s.at,cur):cur;const cc=cur,o=(q=>typeof q=='function'?q(a,b):q)(s.mk(a,b));if(!o||!o.f){console.error(`part ${n}: “${s.at}” gives no shot`);return}ALL.push({a,b,f:t=>{cur=cc;o.f(t,a,b)},need:t=>[...(o.need||[]),...(o.dyn?o.dyn(t,a,b):[])],done:o.done?.(a,b),use:o.use?[].concat(o.use):[],free:o.free,text:o.text,tx:o.tx,kind:o.kind||'x',part:n,at:s.at,o})})}
  ALL.sort((p,q)=>p.a-q.a);
+ // two shots of the same painting on the vase in a row: no dissolve of one view over another; the camera travels from where it stood to the new place. Any other vase-to-vase change is a clean cut
+ const same=(p,q)=>{if(!p||!q)return 0;if(typeof p=='string'||typeof q=='string')return p===q;const P=Object.fromEntries(p),c=q.filter(([i])=>P[i]);return c.length>=Math.min(2,p.length,q.length)&&c.length>=.5*Math.min(p.length,q.length)&&c.every(([i,x])=>x==P[i]&&x!='~')};
+ ALL.forEach((s,i)=>{const p=ALL[i-1];if(!p||p.kind!='vase'||s.kind!='vase')return;if(!p.o.view||!s.o.view||!same(p.o.sig,s.o.sig)){s.cut=1;return}s.join=p;const P=p.o.eff||p.o.view,V0=s.o.view,A=P(s.a),Z=V0(s.a+1),d=Math.hypot(Z.x-A.x,(Z.y-A.y)*1.5),far=Math.max(0,d-Math.max(A.w,Z.w)*.45),D=Math.min(1.5,.75+d/22,(s.b-s.a)*.55);
+  s.travel=[d,D];s.o.eff=t=>{const v=ease(pr(t,s.a,s.a+D));if(v>=1)return V0(t);const q=P(Math.min(t,s.a+.3)),z=V0(t);return{x:mix(q.x,z.x,v),y:mix(q.y,z.y,v),w:mix(q.w,z.w,v)+Math.min(14,far)*Math.sin(Math.PI*v),up:mix(q.up,z.up,v)}}});
  // rule: a word written with the pen or a date on the ruler must be complete, then stay whole for at least a second before the next picture starts to come in
  ALL.forEach((s,i)=>{for(const[n,d]of s.done||[]){const h=(ALL[i+1]?.a??DUR)-d;s.hold=Math.min(s.hold??9,h);if(h<1)console.error(`“${n}” (${s.at}) is complete for only ${h.toFixed(2)} s before the cut at ${s.b.toFixed(2)}`)}});
  // a card that would leave before it can be read (or is marked hold) stays up over the next cut, until the next card needs the space
@@ -35,7 +39,7 @@ const OVER=[];
 async function prep(t){const act=ALL.filter(s=>t>=s.a&&t<s.b).slice(-2);if(!act.length)act.push(ALL.find(s=>s.a>t)||ALL[ALL.length-1]);const now=new Set(act);for(const s of LAST)if(!now.has(s))s.free?.();LAST=now;await kit.ensure([...new Set(act.flatMap(s=>s.need(t)))]);return act}
 const reset=()=>{X.globalAlpha=1;X.globalCompositeOperation='source-over';X.filter='none';X.shadowColor='transparent'};
 function frame(t,act){reset();if(!act.length){X.fillStyle='#000';X.fillRect(0,0,W,H);return}
- X.save();act[0].f(t);X.restore();reset();if(act[1]){const s=act[1],k=ease((t-s.a)/(act[0].b-s.a));keep.g.setTransform(1,0,0,1,0,0);keep.g.drawImage(out,0,0);X.save();s.f(t);X.restore();reset();if(k<1){X.globalAlpha=Math.min(1,1-k);X.drawImage(keep.c,0,0,W,H)}reset()}
+ X.save();act[0].f(t);X.restore();reset();if(act[1]){const s=act[1],k=s.cut?1:ease((t-s.a)/(act[0].b-s.a)),pe=s.join&&act[0].o.eff;if(s.join){act[0].o.eff=s.o.eff;reset();X.save();act[0].f(t);X.restore();reset();act[0].o.eff=pe}keep.g.setTransform(1,0,0,1,0,0);keep.g.drawImage(out,0,0);X.save();s.f(t);X.restore();reset();if(k<1){X.globalAlpha=Math.min(1,1-k);X.drawImage(keep.c,0,0,W,H)}reset()}
  {const o=OVER.filter(c=>t>=c.t0&&t<=c.t1);if(o.length){kit.cards(t,o,1);reset()}}
  X.drawImage(vig,0,0,W,H);const f=Math.round(t*FPS);X.save();X.globalCompositeOperation='overlay';X.globalAlpha=.10;X.drawImage(grain,-Math.floor(rnd(f)*400),-Math.floor(rnd(f+77)*400));X.restore();
  const fi=1-E(t,0,.16),fo=Math.max(fi,E(t,DUR-.9,DUR-.06));if(fo>0){X.fillStyle=`rgba(0,0,0,${fo})`;X.fillRect(0,0,W,H)}}
@@ -45,7 +49,7 @@ window.READY=(async()=>{await Promise.all([...['Cz','CzL','Fell','FellSC','Gar',
 // frames where the software GL draws a map triangle wrongly at exactly that camera position; a millisecond later it is right
 const NUDGE=new Set([]);window.captureFrame=async i=>{const t=i/FPS+(NUDGE.has(i)?.001:0);frame(t,await prep(t));return out.toDataURL('image/jpeg',.95)};window.at=async t=>{frame(t,await prep(t));return out.toDataURL('image/jpeg',.9)};
 window.cardSizes=()=>ALL.flatMap(s=>(s.tx||[]).map(c=>{const q=kit.bake(c);return{t:c.t0,t1:c.t1,big:[].concat(c.big||'').join(' '),small:[].concat(c.small||[]).join(' / '),kind:c.kind,px:c.px,ivory:q.ivory||0,w:Math.round(q.w),h:Math.round(q.h)}}));
-window.shots=()=>ALL.map(s=>({a:s.a,b:s.b,part:s.part,at:s.at,use:s.use,kind:s.kind,text:s.text||0,tx:s.tx,hold:s.hold,done:s.done}));
+window.shots=()=>ALL.map(s=>({a:s.a,b:s.b,part:s.part,at:s.at,use:s.use,kind:s.kind,text:s.text||0,tx:s.tx,hold:s.hold,done:s.done,cut:s.cut||0,travel:s.travel,ev:s.o.ev}));
 
 // a bench for one shot at a time: window.bench(source of (kit,K)=>shot, t, a, b)
 window.bench=async(src,t,a,b)=>{const s=(0,eval)(src)(kit,K);await kit.ensure([...(s.need||[]),...(s.dyn?s.dyn(t,a,b):[])]);reset();X.save();s.f(t,a,b);X.restore();reset();return out.toDataURL('image/jpeg',.9)};
