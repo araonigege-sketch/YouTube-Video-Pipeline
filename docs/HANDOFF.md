@@ -62,7 +62,7 @@ fact-check and rewrite (they did on ep8).
 
 ### 3.1 Project and voice
 1. Create `projects/<slug>/episode.yaml` (copy ep9's): `title`, `hashtags` (the three best), `channel: by_design_with_joe`,
-   `script_doc`, `tts: {voice: XA3P1cj7XJexe6Zq0ATX, voice_name: "Dan - Friendly, Relaxed & Real", model: eleven_v4}`,
+   `script_doc`, `tts: {voice: XA3P1cj7XJexe6Zq0ATX, voice_name: "Dan - Friendly, Relaxed & Real", model: eleven_v4}` (voice service: AI84 Pro, set in the channel's channel.yaml),
    `voice: [{file: vo/vo.wav, text: vo/vo.txt}]`.
 2. Put the script text in `vo/vo.txt`: one paragraph per block, blank lines between, curly apostrophes as in the Doc.
 3. `python -m pipeline.eleven projects/<slug> --verify` sends one request per paragraph (cached) and writes `vo/vo.wav`

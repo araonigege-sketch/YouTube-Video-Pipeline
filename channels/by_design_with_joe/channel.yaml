@@ -3,6 +3,9 @@
 name: By Design With Joe
 composer: by_design_with_joe
 
+# voiceover service for every episode (owner, 2027-01-02): AI84 Pro, same Dan, same model. episode.yaml `tts:` can override any of these.
+tts: {provider: ai84, voice: XA3P1cj7XJexe6Zq0ATX, voice_name: "Dan - Friendly, Relaxed & Real", model: eleven_v4}
+
 fps: 30
 
 palette:

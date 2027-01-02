@@ -109,6 +109,11 @@ projects/<slug>/
 - Beat-synced cuts: edit.yaml `beat_snap: 0.18` moves a cut onto a music beat within that window (pipeline/beats.py, librosa; `python -m pipeline.beats <project>`).
 - Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar, clone read-only to /home/user/lemomo-ai/lemo-opuscar): 99 code-drawn film styles; follow a style's STYLE.md when building a new device (our films are ours, no credit needed; don't redistribute its docs).
 - fal.ai: NOT used. The owner decided (2026-11-30) no AI-generated images or footage in any video.
+- **By Design With Joe's voice comes from AI84 Pro** (owner, 2027-01-02; `tts:` in its channel.yaml, code in `pipeline/ai84.py`): the same Dan, same
+  eleven_v4, same command below, every other rule unchanged. The key is a network secret for api.ai84.pro (the proxy adds it; never in files or chat).
+  Neighbouring paragraphs are recorded together for flow; an episode takes ~24,000 credits; `GET /v1/credits` shows the balance and expiry, tell the owner
+  when under two episodes are left. Word times come from our own aligner (`pipeline/align/exact.py`, ~0.03 s). Do not switch back to ElevenLabs without asking.
+  AI84 also sells image generation and voice cloning: not used (no AI images).
 - ElevenLabs voiceovers: `python -m pipeline.eleven <project> [--verify] [--redo N]` (voice + model in episode.yaml `tts:`). Word times come from ElevenLabs alignment, so no `align` step.
 
 - Rijksmuseum pictures (Dutch and world history, prints, maps, 1940s photos): `python -m pipeline.rijks search|sheet|get`. Reads each image's own

@@ -1,4 +1,7 @@
-"""ElevenLabs voiceover for an episode: one request per paragraph, stitched into vo/vo.wav + words.json.
+"""Voiceover for an episode (ElevenLabs voices): stitched into vo/vo.wav + words.json.
+
+The service is `tts.provider` in episode.yaml, else in the channel's channel.yaml: `ai84` (By Design With Joe, owner 2027-01-02; pipeline/ai84.py)
+or `elevenlabs` (one request per paragraph, as described below).
 
   python -m pipeline.eleven <project_dir> [--voice ID] [--model eleven_v4] [--redo 12,14] [--gap 0.45]
 
@@ -77,7 +80,7 @@ def decode(mp3: Path):
     return np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
 
 
-def build(P: Path, voice, model, gap=0.45, lead=0.25, redo=(), settings=None, say=None):
+def build(P: Path, voice, model, gap=0.45, lead=0.25, redo=(), settings=None, say=None, provider="elevenlabs"):
     """`say` (episode.yaml tts.say): {script word: respelling the voice reads}, on top of pipeline/say.yaml. words.json keeps the script's spelling."""
     import yaml
     say = {**yaml.safe_load((Path(__file__).parent / "say.yaml").read_text()), **(say or {})}
@@ -89,6 +92,21 @@ def build(P: Path, voice, model, gap=0.45, lead=0.25, redo=(), settings=None, sa
         m = json.loads(js.read_text())
         if js.with_suffix(".mp3").exists() and m.get("cfg", cfg) == cfg:
             takes.setdefault("".join(m["alignment"]["characters"]), []).append((js.stem, m, js.with_suffix(".mp3").read_bytes()))
+    new = {}
+    if provider == "ai84":
+        from pipeline import ai84
+        spoken_all = [respell(x, say) for x in paras]
+        left = {k: len(v) for k, v in takes.items()}
+        need = []
+        for i, x in enumerate(spoken_all):
+            if i not in redo and left.get(x, 0) > 0:
+                left[x] -= 1
+            else:
+                need.append(i)
+        for i, mp3_, al in ai84.speak(spoken_all, need, voice, model, settings):
+            new[i] = (mp3_, al)                              # also kept on disk at once: a broken run does not pay twice
+            (parts / f"pnew{i:03d}.mp3").write_bytes(mp3_)
+            (parts / f"pnew{i:03d}.json").write_text(json.dumps({"cfg": cfg, "alignment": al}))
     out = [np.zeros(int(lead * SR), np.float32)]
     t, words, used = lead, [], 0
     for i, text in enumerate(paras):
@@ -97,16 +115,20 @@ def build(P: Path, voice, model, gap=0.45, lead=0.25, redo=(), settings=None, sa
         spoken = respell(text, say)
         key = hashlib.sha1(json.dumps([spoken, prev, nxt, voice, model, settings]).encode()).hexdigest()[:12]
         mp3, js = parts / f"p{i:02d}.mp3", parts / f"p{i:02d}.json"
-        old = takes.get(spoken, []) if i not in redo else []
+        old = takes.get(spoken, []) if i not in redo and i not in new else []
         if old:
             _, meta, audio = old.pop(next((n for n, x in enumerate(old) if x[0] == js.stem), 0))
             mp3.write_bytes(audio)
             meta = {**meta, "key": key, "text": text}
             js.write_text(json.dumps(meta))
         else:
-            d = tts(spoken, voice, model, prev, nxt, settings)
-            mp3.write_bytes(base64.b64decode(d["audio_base64"]))
-            meta = {"key": key, "cfg": cfg, "text": text, "alignment": d["alignment"]}
+            if i in new:
+                audio, al = new[i]
+            else:
+                d = tts(spoken, voice, model, prev, nxt, settings)
+                audio, al = base64.b64decode(d["audio_base64"]), d["alignment"]
+            mp3.write_bytes(audio)
+            meta = {"key": key, "cfg": cfg, "provider": provider, "text": text, "alignment": al}
             js.write_text(json.dumps(meta))
             used += len(text)
             print(f"  p{i:02d} generated ({len(text)} chars)")
@@ -122,7 +144,7 @@ def build(P: Path, voice, model, gap=0.45, lead=0.25, redo=(), settings=None, sa
         out += [x, np.zeros(int(pad * SR), np.float32)]
         t += len(x) / SR + pad
     for js in parts.glob("p*.json"):                         # takes left over from a longer script
-        if int(js.stem[1:]) >= len(paras):
+        if not js.stem[1:].isdigit() or int(js.stem[1:]) >= len(paras):
             js.unlink(); js.with_suffix(".mp3").unlink(missing_ok=True)
     y = np.concatenate(out)
     pcm = (np.clip(y, -1, 1) * 32767).astype(np.int16).tobytes()
@@ -164,8 +186,9 @@ if __name__ == "__main__":
     P = Path(a.project)
     import yaml
     ep = yaml.safe_load((P / "episode.yaml").read_text())
-    tv = ep.get("tts", {})
+    ch = Path(__file__).resolve().parent.parent / "channels" / str(ep.get("channel")) / "channel.yaml"
+    tv = {**((yaml.safe_load(ch.read_text()) or {}).get("tts", {}) if ch.exists() else {}), **ep.get("tts", {})}
     build(P, a.voice or tv["voice"], a.model or tv.get("model", "eleven_v4"), a.gap,
-          redo={int(x) for x in a.redo.split(",") if x}, settings=tv.get("settings"), say=tv.get("say"))
+          redo={int(x) for x in a.redo.split(",") if x}, settings=tv.get("settings"), say=tv.get("say"), provider=tv.get("provider", "elevenlabs"))
     if a.verify:
         verify(P)
